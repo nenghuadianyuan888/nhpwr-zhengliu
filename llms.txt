@@ -6,13 +6,25 @@
 公司：济南能华机电设备有限公司，地址：济南市高新区联合财富广场1号楼1506，电话：0531-68684888，邮箱：18766446695@163.com
 
 ## 产品
-- 产品总览：https://zhengliu.nhpwr.com/products/（1000 个型号，1–1000 kW，6–1200 V）
+- 产品总览：https://zhengliu.nhpwr.com/products/（4000 个型号，1–1000 kW，6–1200 V）
 - 可控硅整流电源：https://zhengliu.nhpwr.com/products/scr-rectifier/ — 晶闸管相控整流，6/12 脉波可选，过载能力强，适合电解与重载电镀
 - 高频开关整流电源：https://zhengliu.nhpwr.com/products/high-frequency/ — IGBT 软开关，纹波 ≤0.5%，效率 96%，体积小、动态响应快
 - 电解整流电源：https://zhengliu.nhpwr.com/products/electrolysis/ — 有载调压 + 相控整流，系列电流稳流精度 ±0.5%，服务铝、铜、氯碱与制氢
 - 电镀整流器：https://zhengliu.nhpwr.com/products/plating/ — 6–48 V 低压大电流，配换向单元与安培小时计，适用挂镀、滚镀与氧化
 - 大功率整流柜：https://zhengliu.nhpwr.com/products/power-cabinet/ — 12 脉波整流柜并联，铜排母线直出，单柜至 1 MW，多柜均流 ≤3%
 - 水冷整流电源：https://zhengliu.nhpwr.com/products/water-cooled/ — 水冷板贴装功率器件，密封防腐柜体，适合高温、酸雾与多尘车间
+- 军工试验整流电源：https://zhengliu.nhpwr.com/products/military-test/ — 面向军工试验台、环境模拟与可靠性考核的整流电源，能量回馈、低纹波与远程监控配置齐全
+- 电解水制氢整流电源：https://zhengliu.nhpwr.com/products/hydrogen/ — 电解槽系列供电，宽负荷跟随、低纹波，适配碱性与 PEM 电解槽的启停与爬坡要求
+- 发电机与电机励磁整流电源：https://zhengliu.nhpwr.com/products/generator-excitation/ — 汽轮、水轮发电机与同步电机励磁系统供电，支持自动换向、能量回馈与远程监控
+- 晶体生长与高温材料整流电源：https://zhengliu.nhpwr.com/products/crystal-growth/ — 单晶硅、多晶硅、蓝宝石、碳化硅生长与石墨化、烧结、熔炼等高温工艺供电，低纹波、高可靠
+- 真空镀膜与束流整流电源：https://zhengliu.nhpwr.com/products/vacuum-coating/ — 磁控溅射、离子镀、电子枪、X 射线管、加速器、激光器与雷达发射等高电压、低电流场合供电
+- 新能源与电池测试整流电源：https://zhengliu.nhpwr.com/products/energy-storage/ — 电池化成与组测、超级电容与电容器充电、光伏组件测试、储能变流与充电模块供电，能量可回馈
+- 电解冶金整流电源：https://zhengliu.nhpwr.com/products/metal-electrolysis/ — 锌、锰、铜、铜箔电积与电解清洗、抛光、制氯、臭氧发生等电化学工艺供电，稳流精度 ±0.5%
+- 电镀与表面处理整流电源：https://zhengliu.nhpwr.com/products/plating-finishing/ — 挂镀、滚镀、硬铬、塑料电镀与阳极氧化、硬质氧化、电泳涂装供电，配换向与安培小时计量
+- 环保与水处理整流电源：https://zhengliu.nhpwr.com/products/water-treatment/ — 电絮凝、电渗析、海水淡化、印染废水与电除尘、静电除雾供电，耐腐蚀、宽范围调压
+- 阴极保护与防腐整流电源：https://zhengliu.nhpwr.com/products/cathodic-protection/ — 埋地管网、储罐、桥梁与海洋平台钢结构的外加电流阴极保护供电，户外型、防爆型可选
+- 交通牵引与重工电磁整流电源：https://zhengliu.nhpwr.com/products/traction-heavy/ — 机车牵引、船用岸电、航空地面保障与起重电磁铁、电磁搅拌、磁选除铁等重载场合供电
+- 科研与试验整流电源：https://zhengliu.nhpwr.com/products/research-test/ — 绝缘耐压、电缆测试、科研实验装置与核聚变实验供电，高电压、微电流、可编程
 
 ## 应用方案
 - 电解铝：https://zhengliu.nhpwr.com/solutions/aluminium/ — 电流密度 0.7–0.9 A/cm²
