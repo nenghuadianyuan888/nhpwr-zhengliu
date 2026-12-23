@@ -349,3 +349,234 @@ ul,ol{list-style:none}
 .keybox li{font-size:13.5px;color:#3c536b;padding-left:0}
 .keybox li::before{display:none}
 .keybox b{color:var(--ink)}
+
+/* ================================================================
+   城铭式工业模板皮肤（蓝 #005bac / 深蓝 #013c71 / 橙 #e99400）
+   —— 覆盖变量与关键组件，保持既有 DOM 结构可用
+   ================================================================ */
+:root{
+  --ink:#013c71;--ink2:#005bac;--ink3:#0073d6;
+  --acc:#e99400;--acc2:#005bac;
+  --paper:#f4f6f9;--card:#ffffff;--line:#e4e4e4;--line2:#f0f0f0;
+  --text:#2b2b2b;--muted:#666;--muted2:#8a8a8a;
+  --sh:0 1px 3px rgba(0,0,0,.05);--sh2:0 8px 22px -12px rgba(1,60,113,.35);
+  --r:2px;
+}
+
+/* ---- 顶部信息条 ---- */
+.topbar{background:#013c71;color:#d8e6f5;font-size:13px;line-height:36px}
+.topbar a{color:#ffd28a}
+
+/* ---- 头部：白底 + logo + 口号 + 橙色电话 ---- */
+.header{background:#fff;border-bottom:0;backdrop-filter:none;position:relative;top:auto}
+.header .wrap{height:100px;gap:24px;align-items:center}
+.logo .mark{width:52px;height:52px;border-radius:0;background:#005bac}
+.logo b{font-size:26px;color:#013c71;letter-spacing:1px;font-weight:700}
+.logo small{font-size:10px;color:#8a8a8a;letter-spacing:1.4px}
+.hd-slogan{margin-left:8px;padding-left:22px;border-left:1px solid #e4e4e4;line-height:1.45}
+.hd-slogan b{display:block;font-size:15px;color:#333;font-weight:600}
+.hd-slogan span{font-size:12px;color:#8a8a8a}
+.hd-cta{margin-left:auto;gap:16px}
+.lang-sw{font-size:13px;font-weight:600;color:#005bac;border:1px solid #cfe0f0;padding:4px 10px;white-space:nowrap}
+.lang-sw:hover{background:#005bac;color:#fff;border-color:#005bac}
+.hd-tel{text-align:left;line-height:1.2}
+.hd-tel span{display:block;font-size:12px;color:#8a8a8a;letter-spacing:0}
+.hd-tel b{font-size:26px;color:#e99400;font-family:Arial,"DIN Alternate";font-weight:700;letter-spacing:.5px}
+
+/* ---- 主导航：整条深蓝色 ---- */
+.navbar{background:#005bac;position:sticky;top:0;z-index:60;box-shadow:0 2px 6px rgba(1,60,113,.18)}
+.navbar .wrap{display:flex;align-items:stretch;justify-content:space-between;padding:0 24px}
+.navbar .nav{display:flex;gap:0;margin:0;background:none}
+.navbar .nav>li{position:relative}
+.navbar .nav>li>a{display:block;height:50px;line-height:50px;padding:0 26px;font-size:16px;font-weight:500;color:#fff;position:relative}
+.navbar .nav>li>a:hover,.navbar .nav>li>a.on{background:#e99400;color:#fff}
+.navbar .nav>li>a.on::after{display:none}
+.navbar .nav .sub{top:50px;left:0;border:0;border-top:3px solid #e99400;box-shadow:0 10px 24px rgba(1,60,113,.22);padding:6px 0;min-width:230px;background:#fff}
+.navbar .nav .sub a{padding:10px 18px;font-size:14px;color:#33475c;border-radius:0}
+.navbar .nav .sub a:hover{background:#f4f6f9;color:#005bac}
+.nav-cta{display:flex;align-items:center;height:50px;padding:0 22px;background:#e99400;color:#fff;font-size:15px;font-weight:600}
+.nav-cta:hover{background:#d98800}
+
+/* ---- 首页大图 banner ---- */
+.hero{position:relative;min-height:520px;display:block;background:#013c71;color:#fff;overflow:hidden}
+.hero .hero-bg{position:absolute;inset:0}
+.hero .hero-bg img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .hero-mask{position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(1,44,84,.94) 0%,rgba(1,60,113,.86) 42%,rgba(1,60,113,.28) 72%,rgba(1,60,113,.12) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:56px 24px 60px;display:flex;align-items:center;min-height:520px}
+.hero-copy{max-width:660px;background:rgba(1,44,84,.55);border-left:5px solid #e99400;padding:26px 30px 30px}
+.hero-badge{display:inline-block;background:#e99400;color:#fff;font-size:13px;font-weight:700;letter-spacing:1px;padding:5px 12px;margin-bottom:16px}
+.hero h1{font-size:44px;line-height:1.25;font-weight:700;letter-spacing:0;color:#fff}
+.hero h1 em{font-style:normal;color:#ffc457;font-weight:700}
+.hero-sub{margin-top:16px;font-size:16px;line-height:1.85;color:#dbe7f3;max-width:620px}
+.hero-points{display:grid;gap:7px;margin-top:18px;font-size:14px;color:#cfe0ef}
+.hero-points li{padding-left:20px;position:relative}
+.hero-points li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;background:#e99400}
+.hero-acts{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap}
+
+/* ---- 数据带 ---- */
+.stat-band{background:#013c71;border-top:3px solid #e99400}
+.stat-band .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding:0 24px}
+.stat-band div{padding:22px 10px;text-align:center;border-right:1px solid rgba(255,255,255,.12)}
+.stat-band div:last-child{border-right:0}
+.stat-band b{display:block;font-size:28px;color:#fff;font-family:Arial,"DIN Alternate";line-height:1.15;white-space:nowrap}
+.stat-band b span{font-size:14px;color:#cfe0ef}
+.stat-band span{font-size:13px;color:#a8c2da}
+
+/* ---- 按钮 ---- */
+.btn{border-radius:0;font-weight:600;height:46px;padding:0 26px}
+.btn-pri{background:#e99400;color:#fff;box-shadow:none}
+.btn-pri:hover{background:#d98800;transform:none;box-shadow:none}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{background:#fff;color:#005bac;border-color:#fff}
+.btn-line{border-color:#e4e4e4;color:#005bac}
+.btn-line:hover{border-color:#005bac;color:#005bac}
+
+/* ---- 信任条 ---- */
+.trust{border-bottom:3px solid #f0f0f0}
+.trust .item{border-right:1px solid #f0f0f0}
+.trust b{color:#013c71}
+.trust .ico{border-radius:0;background:#005bac;color:#fff}
+
+/* ---- 区块标题：蓝色实心条 + 橙色左侧块 + 橙色“了解更多” ---- */
+.section{padding:56px 0}
+.section.alt{background:#f4f6f9}
+.sec-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;background:#005bac;border-left:6px solid #e99400;padding:12px 18px;margin-bottom:26px}
+.sec-head .eyebrow{display:none}
+.sec-head h2{font-size:22px;color:#fff;margin:0;font-weight:600;letter-spacing:0}
+.sec-head h2::before{content:"";display:inline-block;width:4px;height:18px;background:#e99400;margin-right:10px;vertical-align:-3px}
+.sec-head p{flex-basis:100%;margin:0;color:rgba(255,255,255,.82);font-size:13.5px;max-width:none}
+.sec-head .more{background:#e99400;color:#fff;font-size:13px;padding:5px 12px;border:0;white-space:nowrap}
+.sec-head .more:hover{background:#d98800}
+
+/* ---- 产品分类卡：白底细框 + 居中蓝标题 ---- */
+.cat-card{background:#fff;border:1px solid #e4e4e4;border-radius:0;min-height:0;isolation:auto;overflow:hidden;transition:.2s}
+.cat-card::after{display:none}
+.cat-card img{position:static;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;opacity:1;transform:none}
+.cat-card .cc-body{position:static;min-height:0;padding:16px 16px 18px;color:#2b2b2b;justify-content:flex-start;height:auto}
+.cat-card h3{font-size:17px;color:#005bac;text-align:center;font-weight:600}
+.cat-card p{color:#777;font-size:13px;margin-top:6px;text-align:center;line-height:1.7;min-height:44px}
+.cat-card .cc-meta{margin-top:10px;font-size:12.5px;color:#e99400;text-align:center;letter-spacing:0;padding-top:10px;border-top:1px dashed #eee}
+.cat-card:hover{border-color:#005bac;box-shadow:var(--sh2)}
+.cat-card:hover img{transform:none;opacity:1}
+
+/* ---- 产品卡 ---- */
+.prod-card{border-radius:0;border:1px solid #e4e4e4}
+.prod-card:hover{border-color:#005bac;transform:none}
+.pc-media{background:#f7f9fb}
+.pc-tag{background:#e99400;color:#fff;border-radius:0}
+.pc-title{color:#013c71;text-align:center}
+.pc-title:hover{color:#e99400}
+.pc-foot{border-top:1px solid #f0f0f0;padding-top:10px}
+.pc-foot .go{color:#e99400}
+
+/* ---- 栏目/内容页 banner ---- */
+.banner{background:#005bac;padding:38px 0 34px}
+.banner::before{background:linear-gradient(110deg,#013c71 0%,#005bac 60%,#0a6ac4 100%)}
+.banner .pattern{opacity:.14}
+.banner h1{font-size:30px;font-weight:700}
+.banner .b-sub{color:#d5e5f4}
+.banner .b-meta{color:#ffcf85}
+.banner .b-meta b{color:#fff}
+.crumb{color:#b9d3ea;margin-bottom:12px}
+
+/* ---- 侧栏 ---- */
+.aside-card{border-radius:0}
+.aside-card .ac-h{background:#005bac}
+.aside-tel{color:#e99400}
+.aside-list a:hover{color:#e99400}
+
+/* ---- 正文 ---- */
+.prose h2{border-left:4px solid #e99400;color:#013c71;font-size:22px;padding-left:12px}
+.prose ul li::before{background:#005bac;border-radius:0}
+.prose ol li::before{background:#005bac;color:#fff;border-radius:0}
+.prose blockquote{border-left:4px solid #e99400;background:#f7f9fb;color:#33475c}
+.prose th{background:#eef3f8;color:#013c71}
+.spec-table th{background:#eef3f8;color:#013c71}
+
+/* ---- FAQ ---- */
+.faq details{border-radius:0}
+.faq summary{color:#013c71}
+.faq summary::after{color:#e99400}
+
+/* ---- 资讯 ---- */
+.news-card{border-radius:0}
+.news-card:hover{border-color:#005bac}
+.nc-cat{color:#e99400}
+.nc-title{color:#013c71}
+.nc-title:hover{color:#e99400}
+.news-row h3{color:#013c71}
+.news-row h3:hover{color:#e99400}
+.news-row .tag{color:#e99400;background:rgba(233,148,0,.1);border-radius:0}
+
+/* ---- 分页 ---- */
+.pager a,.pager span{border-radius:0}
+.pager a:hover{border-color:#005bac;color:#005bac}
+.pager .cur{background:#005bac;border-color:#005bac}
+
+/* ---- CTA 条 ---- */
+.cta-strip{background:linear-gradient(110deg,#013c71,#005bac 70%,#0a6ac4);border-top:3px solid #e99400}
+.cta-strip p{color:#cfe0ef}
+
+/* ---- 特性卡 ---- */
+.feat{border-radius:0;border-left:4px solid #e99400;background:#fff}
+.feat .n{color:#e99400;font-size:14px}
+.feat h3{color:#013c71}
+.feat:hover{box-shadow:var(--sh2)}
+
+/* ---- 页脚 ---- */
+.footer{background:#013c71;color:#b9cee2;padding:46px 0 0}
+.footer .cols{border-bottom:1px solid rgba(255,255,255,.14)}
+.footer h4{color:#fff;font-size:16px;border-left:3px solid #e99400;padding-left:10px}
+.footer a:hover{color:#ffc457}
+.footer .f-brand small{color:#8fabc6}
+.footer .f-contact span{color:#8fabc6}
+.ai-index{border-color:rgba(255,255,255,.16);background:rgba(255,255,255,.05);color:#b9cee2}
+.ai-index .ai-h{color:#fff}
+.ai-index .ai-h::before{background:#e99400;box-shadow:none;border-radius:0}
+.ai-index b{color:#fff}
+.footer .bottom{color:#9db8d2}
+.footer .bottom a{color:#9db8d2}
+
+/* ---- 悬浮客服：橙蓝配色 ---- */
+.cs-btn{border-radius:0;border:1px solid #cfe0f0;color:#005bac}
+.cs-btn:hover{background:#005bac;color:#fff;border-color:#005bac}
+.cs-panel{border-radius:0}
+.cs-panel .cs-head{background:#005bac;border-bottom:3px solid #e99400}
+.cs-panel .cs-row b{color:#013c71}
+
+/* ---- 移动端菜单 ---- */
+.mnav a{color:#013c71}
+.mnav-tel{color:#e99400}
+.burger{border-color:#cfe0f0}
+.burger span{background:#005bac}
+
+/* ---- 响应式补充 ---- */
+@media(max-width:1080px){
+  .hd-slogan{display:none}
+  .navbar{position:relative}
+  .navbar .wrap{padding:0 12px;justify-content:flex-start}
+  .navbar .nav{display:flex;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .navbar .nav::-webkit-scrollbar{display:none}
+  .navbar .nav>li>a{padding:0 16px;font-size:15px;white-space:nowrap;height:46px;line-height:46px}
+  .navbar .nav .sub{display:none}
+  .nav-cta{display:none}
+}
+@media(max-width:760px){
+  .header .wrap{height:72px}
+  .logo b{font-size:20px}
+  .logo .mark{width:40px;height:40px}
+  .hd-tel b{font-size:19px}
+  .hero .wrap{min-height:0;padding:30px 16px 34px}
+  .hero-copy{background:rgba(1,44,84,.78);padding:18px 18px 22px;border-left:4px solid #e99400}
+  .hero h1{font-size:26px}
+  .hero-sub{font-size:14px}
+  .stat-band .wrap{grid-template-columns:1fr 1fr;padding:0 16px}
+  .stat-band div{border-right:0;border-bottom:1px solid rgba(255,255,255,.12);padding:16px 8px}
+  .stat-band b{font-size:17px}
+  .stat-band b span{font-size:11px}
+  .stat-band span{font-size:11.5px}
+  .sec-head{padding:10px 12px}
+  .sec-head h2{font-size:18px}
+  .cat-card p{min-height:0}
+}
