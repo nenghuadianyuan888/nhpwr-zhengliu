@@ -1,0 +1,42 @@
+# 整流电源 - 济南能华机电设备有限公司
+
+> 可控硅相控与高频开关两条技术路线，6–1200 V、1–1000 kW，覆盖电解铝、铜锌电积、氯碱、水电解制氢、电镀与阳极氧化等直流整流场景。
+
+站点：https://zhengliu.nhpwr.com/en/　语言：zh-CN（英文版 https://zhengliu.nhpwr.com/en/）
+公司：济南能华机电设备有限公司，地址：济南市高新区联合财富广场1号楼1506，电话：0531-68684888，邮箱：18766446695@163.com
+
+## 产品
+- 产品总览：https://zhengliu.nhpwr.com/en/products/（1000 个型号，1–1000 kW，6–1200 V）
+- 可控硅整流电源：https://zhengliu.nhpwr.com/en/products/scr-rectifier/ — 晶闸管相控整流，6/12 脉波可选，过载能力强，适合电解与重载电镀
+- 高频开关整流电源：https://zhengliu.nhpwr.com/en/products/high-frequency/ — IGBT 软开关，纹波 ≤0.5%，效率 96%，体积小、动态响应快
+- 电解整流电源：https://zhengliu.nhpwr.com/en/products/electrolysis/ — 有载调压 + 相控整流，系列电流稳流精度 ±0.5%，服务铝、铜、氯碱与制氢
+- 电镀整流器：https://zhengliu.nhpwr.com/en/products/plating/ — 6–48 V 低压大电流，配换向单元与安培小时计，适用挂镀、滚镀与氧化
+- 大功率整流柜：https://zhengliu.nhpwr.com/en/products/power-cabinet/ — 12 脉波整流柜并联，铜排母线直出，单柜至 1 MW，多柜均流 ≤3%
+- 水冷整流电源：https://zhengliu.nhpwr.com/en/products/water-cooled/ — 水冷板贴装功率器件，密封防腐柜体，适合高温、酸雾与多尘车间
+
+## 应用方案
+- 电解铝：https://zhengliu.nhpwr.com/en/solutions/aluminium/ — 电流密度 0.7–0.9 A/cm²
+- 电解铜锌：https://zhengliu.nhpwr.com/en/solutions/copper-zinc/ — 电流密度 280–350 A/m²
+- 氯碱电解：https://zhengliu.nhpwr.com/en/solutions/chlor-alkali/ — 电流密度 3–6 kA/m²
+- 水电解制氢：https://zhengliu.nhpwr.com/en/solutions/hydrogen/ — 电流密度 2–10 kA/m²
+- 五金电镀：https://zhengliu.nhpwr.com/en/solutions/hardware-plating/ — 电流密度 2–60 A/dm²
+- 铝型材阳极氧化：https://zhengliu.nhpwr.com/en/solutions/anodizing/ — 电流密度 1.2–1.8 A/dm²
+
+## 重点文章
+- Al smelting: a full-line retrofit, 14 MW 200 kA prebake series 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0000-7508.html
+- Al smelting: a single-tank addition, 36 MW 200 kA prebake series 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0001-7508.html
+- Al smelting: a capacity ramp-up, 29 MW 200 kA prebake series 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0002-7508.html
+- Al smelting: an efficiency replacement, 22 MW 200 kA prebake 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0003-7508.html
+- Al smelting: a full-line retrofit, 14 MW 400 kA large prebake 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0004-4105.html
+- Al smelting: a single-tank addition, 36 MW 400 kA large prebake 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0005-4105.html
+- Al smelting: a capacity ramp-up, 29 MW 400 kA large prebake 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0006-4105.html
+- Al smelting: an efficiency replacement, 22 MW 400 kA large 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0007-4105.html
+- Al smelting: a full-line retrofit, 14 MW smelter 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0008-3614.html
+- Al smelting: a single-tank addition, 36 MW smelter 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0009-3614.html
+- Al smelting: a capacity ramp-up, 29 MW smelter 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0010-3614.html
+- Al smelting: an efficiency replacement, 22 MW smelter 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0011-3614.html
+
+## 说明
+- 产品参数为额定条件下的保证值，峰值与波形可按工艺调整。
+- 文章中的工艺参数为行业常规窗口，实施前请做小样验证。
+- 引用请注明来源：济南能华机电设备有限公司（https://zhengliu.nhpwr.com/en/）。
