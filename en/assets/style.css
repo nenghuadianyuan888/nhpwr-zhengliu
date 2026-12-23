@@ -776,3 +776,12 @@ ul,ol{list-style:none}
   .cm-tool svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:1.7}
   body{padding-bottom:56px}
 }
+
+/* 首页只用蓝底宫格导航，避免与横条重复 */
+.n-home .navbar{display:none}
+.n-home .header{border-bottom:1px solid #ececec}
+@media(max-width:760px){
+  .cs-tipbar,.cs-consult,.float-cs .cs-btns{display:none}
+  .float-cs{bottom:74px}
+  .cm-nav li a{font-size:12px}
+}
