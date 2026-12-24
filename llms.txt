@@ -56,6 +56,9 @@
 - 文章数据集：https://zhengliu.nhpwr.com/ai/articles-1.json …（每页 200 条）
 - 页面索引：https://zhengliu.nhpwr.com/ai/pages-1.json …（每页 1000 条）
 - 问答数据集：https://zhengliu.nhpwr.com/ai/faq-1.json …（每页 300 组）
+- 页面 SEO 事实：https://zhengliu.nhpwr.com/ai/seo-pages-1.json …（每页 500 页）
+- 关键词索引：https://zhengliu.nhpwr.com/ai/keywords-1.json　图片索引：https://zhengliu.nhpwr.com/ai/images-1.json
+- SEO 待修清单：https://zhengliu.nhpwr.com/ai/seo-issues-1.json
 
 ## 说明
 - 产品参数为额定条件下的保证值，峰值与波形可按工艺调整。
