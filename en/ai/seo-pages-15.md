@@ -279,15 +279,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：948；图片：3
 
-## /news/process/process-cu-6011-6917.html
-- title（52）：15 V 2,000 A electrolysis rectifier for electrolysis
-- description（113）：15 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 2,000 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6011-6917.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
 ## /news/process/process-anodizing-3802-1568.html
 - title（54）：8000 A 24 V IGBT water-cooled for profile anodising #3
 - description（144）：aluminium profile anodising: 8000 A 24 V IGBT water-cooled for profile anodising #3. 3,100 A at 18 V DC (75 kW cabinet), sized at 1.2–1.8 A/dm².
@@ -1260,15 +1251,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：969；图片：3
 
-## /news/process/process-cu-6136-1295.html
-- title（52）：72 V 3,000 A electrolysis rectifier for electrolysis
-- description（113）：72 V 3,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 3,000 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6136-1295.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
 ## /news/process/process-battery-5374-1403.html
 - title（46）：12 V 200 A modular rectifier for machine tools
 - description（107）：12 V 200 A modular rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
@@ -1719,15 +1701,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：858；图片：3
 
-## /news/process/process-cu-6269-1835.html
-- title（52）：48 V 1,000 A electrolysis rectifier for electrolysis
-- description（113）：48 V 1,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 1,000 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6269-1835.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
 ## /news/process/process-ec-5931-5838.html
 - title（52）：220 V 30 A pulsed rectifier for wastewater treatment
 - description（113）：220 V 30 A pulsed rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -1826,6 +1799,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：945；图片：3
+
+## /news/process/process-cu-6764-3507.html
+- title（57）：12 V 30 A electrolysis rectifier - Rectifier Power Supply
+- description（93）：12 V 30 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 30 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6764-3507.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
 
 ## /news/process/process-battery-2480-2195.html
 - title（51）：20 A 1000 V SCR phase-control for laser supplies #3
@@ -2042,6 +2024,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：980；图片：3
+
+## /news/process/process-cu-6269-6135.html
+- title（60）：48 V 1,000 A electrolysis rectifier - Rectifier Power Supply
+- description（96）：48 V 1,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 1,000 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6269-6135.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
 
 ## /news/process/process-pcb-1982-9485.html
 - title（60）：800 A 18 V SCR phase-control for PCB plating: process window
@@ -2447,15 +2438,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：949；图片：3
-
-## /news/process/process-cu-6185-3719.html
-- title（50）：12 V 800 A electrolysis rectifier for electrolysis
-- description（111）：12 V 800 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 800 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6185-3719.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
 
 ## /news/process/process-battery-3667-4290.html
 - title（52）：200 A 12 V SCR phase-control for battery charging #2
@@ -3060,6 +3042,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：991；图片：3
 
+## /news/process/process-cu-6011-3112.html
+- title（60）：15 V 2,000 A electrolysis rectifier - Rectifier Power Supply
+- description（96）：15 V 2,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 2,000 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6011-3112.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
 ## /news/process/process-battery-3986-109.html
 - title（54）：24 V 30 A high-frequency rectifier for electrodialysis
 - description（115）：24 V 30 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
@@ -3393,6 +3384,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：975；图片：3
 
+## /news/process/process-cu-6185-391.html
+- title（58）：12 V 800 A electrolysis rectifier - Rectifier Power Supply
+- description（94）：12 V 800 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 800 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6185-391.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
 ## /news/process/process-battery-5695-6832.html
 - title（46）：110 V 150 A stabilised rectifier for DC panels
 - description（107）：110 V 150 A stabilised rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
@@ -3554,6 +3554,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：846；图片：3
+
+## /news/process/process-cu-5960-7963.html
+- title（57）：6 V 500 A electrolysis rectifier - Rectifier Power Supply
+- description（93）：6 V 500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 500 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-5960-7963.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
 
 ## /news/process/process-battery-4374-7870.html
 - title（57）：24 V 3,000 A high-power rectifier for rare earth smelting
@@ -4138,7 +4147,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1578；图片：3
+- 词数：1570；图片：3
 
 ## /news/process/process-foil-4841-9.html
 - title（62）：24 V 1,500 A water-cooled rectifier for copper foil production
@@ -4148,15 +4157,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：867；图片：3
-
-## /news/process/process-cu-6764-6600.html
-- title（49）：12 V 30 A electrolysis rectifier for electrolysis
-- description（110）：12 V 30 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 30 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6764-6600.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
 
 ## /news/process/process-battery-6595-2520.html
 - title（51）：600 V 80 A high-voltage rectifier for cable testing
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/process/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1491；图片：3
+- 词数：1487；图片：3
 
 ## /news/process/process-battery-2564-4726.html
 - title（55）：300 A 300 V SCR phase-control for machine excitation #5

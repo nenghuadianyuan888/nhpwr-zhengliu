@@ -126,15 +126,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：916；图片：3
 
-## /news/guide/guide-cu-6083-1937.html
-- title（52）：48 V 1,500 A electrolysis rectifier for electrolysis
-- description（113）：48 V 1,500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 1,500 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6083-1937.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
-
 ## /news/guide/guide-battery-2809-4279.html
 - title（53）：100 A 600 V modular for burn-in testing: sizing notes
 - description（136）：burn-in testing: 100 A 600 V modular for burn-in testing: sizing notes. 340 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
@@ -466,7 +457,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1596；图片：3
+- 词数：1592；图片：3
 
 ## /news/guide/guide-h2-4955-2217.html
 - title（60）：110 V 3,000 A water-cooled rectifier for hydrogen production
@@ -1888,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1510；图片：3
+- 词数：1502；图片：3
 
 ## /news/guide/guide-alu-1490-6162.html
 - title（51）：Al smelting rectifier: control interface (retrofit)
@@ -2331,6 +2322,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：929；图片：3
 
+## /news/guide/guide-cu-6838-6799.html
+- title（58）：48 V 500 A electrolysis rectifier - Rectifier Power Supply
+- description（94）：48 V 500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6838-6799.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：850；图片：3
+
 ## /news/guide/guide-battery-4968-4661.html
 - title（53）：12 V 100 A air-cooled rectifier for battery formation
 - description（114）：12 V 100 A air-cooled rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
@@ -2655,6 +2655,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：1099；图片：3
 
+## /news/case/case-cu-6324-5294.html
+- title（60）：72 V 1,500 A electrolysis rectifier - Rectifier Power Supply
+- description（96）：72 V 1,500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,500 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6324-5294.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
 ## /news/case/case-battery-4108-8090.html
 - title（54）：110 V 200 A high-frequency rectifier for photovoltaics
 - description（115）：110 V 200 A high-frequency rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
@@ -2798,6 +2807,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：863；图片：3
+
+## /news/case/case-cu-6789-6057.html
+- title（58）：24 V 100 A electrolysis rectifier - Rectifier Power Supply
+- description（94）：24 V 100 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 100 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6789-6057.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
 
 ## /news/case/case-battery-6541-9998.html
 - title（49）：220 V 200 A battery charger for battery formation
@@ -3915,14 +3933,14 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：873；图片：3
 
-## /news/case/case-cu-6163-1361.html
-- title（52）：6 V 800 A electrolysis rectifier for electrolysis #2
-- description（113）：6 V 800 A electrolysis rectifier for electrolysis #2: process window, cable and busbar sizing, acceptance checks.
-- h1：6 V 800 A electrolysis rectifier for electrolysis #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6163-1361.html
+## /news/case/case-cu-5990-4495.html
+- title（60）：12 V 2,000 A electrolysis rectifier - Rectifier Power Supply
+- description（96）：12 V 2,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 2,000 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-5990-4495.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
+- 词数：858；图片：3
 
 ## /news/case/case-battery-5036-9146.html
 - title（49）：48 V 300 A air-cooled rectifier for cable testing
@@ -4147,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-11.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1546；图片：3
+- 词数：1538；图片：3
 
 ## /news/case/case-battery-0942-964.html
 - title（58）：battery formation: lithium module 12-pulse (energy saving)
@@ -4481,24 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：863；图片：3
-
-## /news/case/case-battery-5861-3611.html
-- title（48）：60 V 30 A pulsed rectifier for induction heating
-- description（109）：60 V 30 A pulsed rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 30 A pulsed rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5861-3611.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：869；图片：3
-
-## /news/case/case-plating-0049-6178.html
-- title（59）：plating: sanitaryware nickel-chrome, 90 kW new tank 6-pulse
-- description（149）：hardware electroplating a single-tank addition — sanitaryware nickel-chrome: 7,500 A at 12 V (100 kW single cabinet) for a 1873 dm² load at 4.0, with
-- h1：plating: sanitaryware nickel-chrome, 90 kW new tank 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0049-6178.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1076；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

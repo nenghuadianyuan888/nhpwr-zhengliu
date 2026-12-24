@@ -1690,7 +1690,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-27.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1542；图片：3
+- 词数：1534；图片：3
 
 ## /news/page-110.html
 - title（42）：Technical notes - page 110 - Nenghua Power
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1511；图片：3
+- 词数：1503；图片：3
 
 ## /news/page-5.html
 - title（40）：Technical notes - page 5 - Nenghua Power
@@ -1762,7 +1762,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1524；图片：3
+- 词数：1520；图片：3
 
 ## /news/page-4.html
 - title（40）：Technical notes - page 4 - Nenghua Power
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1534；图片：3
+- 词数：1522；图片：3
 
 ## /news/page-132.html
 - title（42）：Technical notes - page 132 - Nenghua Power
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-20.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1550；图片：3
+- 词数：1538；图片：3
 
 ## /news/page-48.html
 - title（41）：Technical notes - page 48 - Nenghua Power
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-26.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1555；图片：3
+- 词数：1543；图片：3
 
 ## /news/page-169.html
 - title（42）：Technical notes - page 169 - Nenghua Power
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-31.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1498；图片：3
+- 词数：1490；图片：3
 
 ## /news/page-107.html
 - title（42）：Technical notes - page 107 - Nenghua Power
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1559；图片：3
+- 词数：1551；图片：3
 
 ## /news/page-77.html
 - title（41）：Technical notes - page 77 - Nenghua Power
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1539；图片：3
+- 词数：1527；图片：3
 
 ## /news/page-149.html
 - title（42）：Technical notes - page 149 - Nenghua Power
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-32.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1522；图片：3
+- 词数：1506；图片：3
 
 ## /news/page-65.html
 - title（41）：Technical notes - page 65 - Nenghua Power
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1570；图片：3
+- 词数：1554；图片：3
 
 ## /news/page-171.html
 - title（42）：Technical notes - page 171 - Nenghua Power
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1585；图片：3
+- 词数：1577；图片：3
 
 ## /news/page-167.html
 - title（42）：Technical notes - page 167 - Nenghua Power
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-29.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1546；图片：3
+- 词数：1534；图片：3
 
 ## /news/page-141.html
 - title（42）：Technical notes - page 141 - Nenghua Power
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-24.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1584；图片：3
+- 词数：1576；图片：3
 
 ## /news/page-152.html
 - title（42）：Technical notes - page 152 - Nenghua Power
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1576；图片：3
+- 词数：1568；图片：3
 
 ## /news/page-166.html
 - title（42）：Technical notes - page 166 - Nenghua Power
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-21.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1545；图片：3
+- 词数：1537；图片：3
 
 ## /news/page-115.html
 - title（42）：Technical notes - page 115 - Nenghua Power
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-33.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1533；图片：3
+- 词数：1521；图片：3
 
 ## /news/page-7.html
 - title（40）：Technical notes - page 7 - Nenghua Power
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1528；图片：3
+- 词数：1520；图片：3
 
 ## /news/page-35.html
 - title（41）：Technical notes - page 35 - Nenghua Power
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1544；图片：3
+- 词数：1540；图片：3
 
 ## /news/
 - title（31）：Technical notes - Nenghua Power
@@ -3085,7 +3085,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1546；图片：3
+- 词数：1534；图片：3
 
 ## /news/page-138.html
 - title（42）：Technical notes - page 138 - Nenghua Power

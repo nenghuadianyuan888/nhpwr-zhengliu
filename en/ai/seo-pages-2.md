@@ -2178,6 +2178,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：850；图片：3
 
+## /news/buying/buying-cu-6914-4982.html
+- title（58）：220 V 30 A electrolysis rectifier - Rectifier Power Supply
+- description（94）：220 V 30 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6914-4982.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
 ## /news/buying/buying-ec-6635-2877.html
 - title（58）：800 V 80 A high-voltage rectifier for wastewater treatment
 - description（119）：800 V 80 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -2411,6 +2420,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：846；图片：3
+
+## /news/buying/buying-cu-6275-9904.html
+- title（38）：48 V 1,500 A electrolysis rectifier #2
+- description（99）：48 V 1,500 A electrolysis rectifier #2: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 1,500 A electrolysis rectifier #2
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6275-9904.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：852；图片：3
 
 ## /news/buying/buying-battery-4596-9822.html
 - title（48）：24 V 150 A smart rectifier for charging stations
@@ -3042,15 +3060,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：842；图片：3
 
-## /news/buying/buying-cu-6205-8323.html
-- title（52）：15 V 1,000 A electrolysis rectifier for electrolysis
-- description（113）：15 V 1,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 1,000 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6205-8323.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
 ## /news/buying/page-17.html
 - title（39）：Buying Guides - page 17 - Nenghua Power
 - description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 17, newest first. 1119 articles with parameter tables, worked examples and acce
@@ -3355,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1437；图片：3
+- 词数：1433；图片：3
 
 ## /news/buying/buying-ec-6933-4217.html
 - title（49）：220 V 500 A DC rectifier for wastewater treatment
@@ -3761,15 +3770,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：865；图片：3
-
-## /news/buying/buying-cu-6281-6259.html
-- title（50）：60 V 500 A electrolysis rectifier for electrolysis
-- description（111）：60 V 500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 500 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6281-6259.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
 
 ## /news/buying/buying-battery-4197-5006.html
 - title（49）：24 V 50 A thyristor rectifier for electrodialysis

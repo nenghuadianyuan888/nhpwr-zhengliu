@@ -1,14 +1,5 @@
 # Rectifier Power Supply — seo-pages (8/36)
 
-## /news/guide/guide-foil-3738-7546.html
-- title（60）：20000 A 15 V SCR phase-control for copper foil: sizing notes
-- description（128）：copper foil electrodeposition: 20000 A 15 V SCR phase-control for copper foil: sizing notes. 15,400 A at 6 V DC (100 kW cabinet)
-- h1：20000 A 15 V SCR phase-control for copper foil: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3738-7546.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
 ## /news/guide/guide-battery-4213-7086.html
 - title（51）：36 V 30 A thyristor rectifier for induction heating
 - description（112）：36 V 30 A thyristor rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
@@ -205,7 +196,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1555；图片：3
+- 词数：1551；图片：3
 
 ## /news/guide/guide-pcb-1974-2672.html
 - title（44）：800 A 18 V IGBT water-cooled for PCB plating
@@ -1105,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1553；图片：3
+- 词数：1549；图片：3
 
 ## /news/guide/guide-h2-2946-459.html
 - title（57）：3000 A 100 V IGBT water-cooled for hydrogen: sizing notes
@@ -1628,6 +1619,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1741；图片：3
+
+## /news/guide/guide-cu-6935-3121.html
+- title（59）：220 V 500 A electrolysis rectifier - Rectifier Power Supply
+- description（95）：220 V 500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 500 A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6935-3121.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：850；图片：3
 
 ## /news/guide/guide-plating-4263-7730.html
 - title（49）：60 V 150 A thyristor rectifier for electroplating

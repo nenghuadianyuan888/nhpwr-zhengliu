@@ -801,9 +801,9 @@
 - Summary: 380 V 500 A pulsed rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
 ## 6 V 500 A electrolysis rectifier (64,000 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-5960-7916.html
+- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-5960-7963.html
 - Section: Process & Standards　Date: 2026-08-28
-- Summary: 6 V 500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 6 V 500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 6 V 500 A electrolysis rectifier for rare (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-5961-9372.html
@@ -811,9 +811,9 @@
 - Summary: 6 V 500 A electrolysis rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
 
 ## 6 V 800 A electrolysis rectifier (69,600 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5962-1361.html
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5962-9117.html
 - Section: Buying Guides　Date: 2026-08-29
-- Summary: 6 V 800 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 6 V 800 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 6 V 800 A electrolysis rectifier for aluminium (270 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5963-3578.html
@@ -831,9 +831,9 @@
 - Summary: 6 V 2,000 A electrolysis rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
 ## 6 V 2,000 A electrolysis rectifier (16,800 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-5966-1794.html
+- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-5966-2887.html
 - Section: Process & Standards　Date: 2026-08-29
-- Summary: 6 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 6 V 2,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 6 V 2,000 A electrolysis rectifier for graphitisation (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5967-321.html
@@ -951,9 +951,9 @@
 - Summary: 12V 2,000A electrolysis rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
 ## 12 V 2,000 A electrolysis rectifier (20,000 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5990-4455.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5990-4495.html
 - Section: Application Cases　Date: 2026-09-01
-- Summary: 12 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 12 V 2,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 12 V 2,000 A electrolysis rectifier (37,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5991-4455.html
@@ -986,9 +986,9 @@
 - Summary: 12V 5,000A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 15 V 500 A electrolysis rectifier (39,600 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5997-3496.html
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5997-4062.html
 - Section: Buying Guides　Date: 2026-09-02
-- Summary: 15 V 500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 15 V 500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 15 V 800 A electrolysis rectifier for metal (8,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5998-6253.html
@@ -996,9 +996,9 @@
 - Summary: 15 V 800 A electrolysis rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
 ## 15 V 800 A electrolysis rectifier (45,200 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5999-2611.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5999-6546.html
 - Section: Application Cases　Date: 2026-09-02
-- Summary: 15 V 800 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 15 V 800 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

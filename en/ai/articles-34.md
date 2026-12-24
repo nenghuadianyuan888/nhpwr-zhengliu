@@ -821,9 +821,9 @@
 - Summary: 12 V 30 A DC rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
 ## 12 V 30 A electrolysis rectifier (75,200 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-6764-6600.html
+- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-6764-3507.html
 - Section: Process & Standards　Date: 2026-12-01
-- Summary: 12 V 30 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 12 V 30 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 12 V 30 A DC rectifier for rail transit (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6765-5252.html
@@ -841,9 +841,9 @@
 - Summary: 12 V 50 A DC rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
 ## 12 V 50 A electrolysis rectifier (22,400 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6768-6897.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6768-3017.html
 - Section: Application Cases　Date: 2026-12-02
-- Summary: 12 V 50 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 12 V 50 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 12 V 100 A battery charger for charging stations #2 (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6769-7637.html
@@ -866,9 +866,9 @@
 - Summary: 12 V 150 A DC rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
 ## 12 V 150 A electrolysis rectifier (36,400 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6773-4661.html
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6773-5224.html
 - Section: Buying Guides　Date: 2026-12-02
-- Summary: 12 V 150 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 12 V 150 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 12 V 150 A DC rectifier for rail transit (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-6774-7008.html
@@ -946,9 +946,9 @@
 - Summary: 24 V 100 A DC rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
 ## 24 V 100 A electrolysis rectifier (17,200 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6789-5574.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6789-6057.html
 - Section: Application Cases　Date: 2026-12-04
-- Summary: 24 V 100 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 24 V 100 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 24 V 150 A DC rectifier for laboratory (14,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6790-3085.html
@@ -961,9 +961,9 @@
 - Summary: 24 V 150 A DC rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
 ## 24 V 150 A electrolysis rectifier (25,600 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6792-7899.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6792-5525.html
 - Section: Application Cases　Date: 2026-12-04
-- Summary: 24 V 150 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- Summary: 24 V 150 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
 
 ## 24 V 200 A battery charger for charging stations (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6793-1666.html
