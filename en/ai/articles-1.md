@@ -50,12 +50,12 @@
 - Section: Application Cases　Date: 2026-12-13
 - Summary: aluminium smelting a single-tank addition — smelter capacity-replacement projects: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with process window, settings 
 
-## Al smelting: smelter capacity-replacement (14)
+## Al smelting: smelter capacity-replacement (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0010-3614.html
 - Section: Application Cases　Date: 2026-12-12
 - Summary: aluminium smelting a capacity ramp-up — smelter capacity-replacement projects: 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process window, settings and 
 
-## Al smelting: smelter capacity-replacement (15)
+## Al smelting: smelter capacity-replacement (24,000 A / 900 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0011-3614.html
 - Section: Application Cases　Date: 2026-12-11
 - Summary: aluminium smelting an efficiency replacement — smelter capacity-replacement projects: 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with process window, settin
@@ -90,7 +90,7 @@
 - Section: Application Cases　Date: 2026-12-03
 - Summary: copper and zinc electrowinning a single-tank addition — zinc electrowinning plant: 50,100 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 159 m² load at 315.0, with process window, setti
 
-## Cu/Zn electrowinning: zinc electrowinning (4)
+## Cu/Zn electrowinning: zinc electrowinning (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0018-3949.html
 - Section: Application Cases　Date: 2026-12-01
 - Summary: copper and zinc electrowinning a capacity ramp-up — zinc electrowinning plant: 52,300 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 166 m² load at 315.0, with process window, settings 
@@ -110,12 +110,12 @@
 - Section: Application Cases　Date: 2026-11-27
 - Summary: copper and zinc electrowinning a single-tank addition — precious-metal electrorefining: 58,900 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 187 m² load at 315.0, with process window, 
 
-## Cu/Zn electrowinning: precious-metal (9)
+## Cu/Zn electrowinning: precious-metal (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0022-3697.html
 - Section: Application Cases　Date: 2026-11-26
 - Summary: copper and zinc electrowinning a capacity ramp-up — precious-metal electrorefining: 61,100 A at 200 V (1000 kW × 13 cabinets (13,000 kW in total)) for a 194 m² load at 315.0, with process window, sett
 
-## Cu/Zn electrowinning: precious-metal (10)
+## Cu/Zn electrowinning: precious-metal (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0023-3697.html
 - Section: Application Cases　Date: 2026-11-24
 - Summary: copper and zinc electrowinning an efficiency replacement — precious-metal electrorefining: 12,900 A at 200 V (1000 kW × 3 cabinets (3,000 kW in total)) for a 41 m² load at 315.0, with process window, 
@@ -140,7 +140,7 @@
 - Section: Application Cases　Date: 2026-11-19
 - Summary: chlor-alkali electrolysis an efficiency replacement — membrane caustic plant: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and acc
 
-## chlor-alkali: chlor-alkali debottlenecking (9,000 A / 400 V)
+## chlor-alkali: chlor-alkali debottlenecking (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0028-6856.html
 - Section: Application Cases　Date: 2026-11-18
 - Summary: chlor-alkali electrolysis a full-line retrofit — chlor-alkali debottlenecking: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acc
@@ -150,17 +150,17 @@
 - Section: Application Cases　Date: 2026-11-16
 - Summary: chlor-alkali electrolysis a single-tank addition — chlor-alkali debottlenecking: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and 
 
-## chlor-alkali: chlor-alkali debottlenecking (2)
+## chlor-alkali: chlor-alkali debottlenecking (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0030-6856.html
 - Section: Application Cases　Date: 2026-11-15
 - Summary: chlor-alkali electrolysis a capacity ramp-up — chlor-alkali debottlenecking: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and accep
 
-## chlor-alkali: chlor-alkali debottlenecking (3)
+## chlor-alkali: chlor-alkali debottlenecking (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0031-6856.html
 - Section: Application Cases　Date: 2026-11-14
 - Summary: chlor-alkali electrolysis an efficiency replacement — chlor-alkali debottlenecking: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings a
 
-## chlor-alkali: by-product hydrogen recovery (9,000 A / 400 V)
+## chlor-alkali: by-product hydrogen recovery (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0032-5464.html
 - Section: Application Cases　Date: 2026-11-12
 - Summary: chlor-alkali electrolysis a full-line retrofit — by-product hydrogen recovery: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acc
@@ -170,12 +170,12 @@
 - Section: Application Cases　Date: 2026-11-11
 - Summary: chlor-alkali electrolysis a single-tank addition — by-product hydrogen recovery: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and 
 
-## chlor-alkali: by-product hydrogen recovery (2)
+## chlor-alkali: by-product hydrogen recovery (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0034-5464.html
 - Section: Application Cases　Date: 2026-11-10
 - Summary: chlor-alkali electrolysis a capacity ramp-up — by-product hydrogen recovery: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and accep
 
-## chlor-alkali: by-product hydrogen recovery (3)
+## chlor-alkali: by-product hydrogen recovery (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0035-5464.html
 - Section: Application Cases　Date: 2026-11-08
 - Summary: chlor-alkali electrolysis an efficiency replacement — by-product hydrogen recovery: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings a
@@ -200,42 +200,42 @@
 - Section: Application Cases　Date: 2026-11-03
 - Summary: water electrolysis for hydrogen an efficiency replacement — green hydrogen demonstration: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, sett
 
-## H2 electrolysis: on-site hydrogen at (16)
+## H2 electrolysis: on-site hydrogen (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0040-3862.html
 - Section: Application Cases　Date: 2026-11-01
 - Summary: water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window,
 
-## H2 electrolysis: on-site hydrogen at (17)
+## H2 electrolysis: on-site hydrogen (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0041-3862.html
 - Section: Application Cases　Date: 2026-10-31
 - Summary: water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process wind
 
-## H2 electrolysis: on-site hydrogen at (18)
+## H2 electrolysis: on-site hydrogen (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0042-3862.html
 - Section: Application Cases　Date: 2026-10-30
 - Summary: water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, s
 
-## H2 electrolysis: on-site hydrogen at (19)
+## H2 electrolysis: on-site hydrogen (5)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0043-3862.html
 - Section: Application Cases　Date: 2026-10-28
 - Summary: water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process w
 
-## H2 electrolysis: industrial by-product (16)
+## H2 electrolysis: industrial by-product (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0044-6816.html
 - Section: Application Cases　Date: 2026-10-27
 - Summary: water electrolysis for hydrogen a full-line retrofit — industrial by-product hydrogen upgrading: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window
 
-## H2 electrolysis: industrial by-product (17)
+## H2 electrolysis: industrial by-product (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0045-6816.html
 - Section: Application Cases　Date: 2026-10-26
 - Summary: water electrolysis for hydrogen a single-tank addition — industrial by-product hydrogen upgrading: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process win
 
-## H2 electrolysis: industrial by-product (18)
+## H2 electrolysis: industrial by-product (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0046-6816.html
 - Section: Application Cases　Date: 2026-10-24
 - Summary: water electrolysis for hydrogen a capacity ramp-up — industrial by-product hydrogen upgrading: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, 
 
-## H2 electrolysis: industrial by-product (19)
+## H2 electrolysis: industrial by-product (5)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0047-6816.html
 - Section: Application Cases　Date: 2026-10-23
 - Summary: water electrolysis for hydrogen an efficiency replacement — industrial by-product hydrogen upgrading: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process 
@@ -600,92 +600,92 @@
 - Section: Application Cases　Date: 2026-07-18
 - Summary: copper foil electrodeposition an efficiency replacement — carrier and blackened foil: 20,100 A at 6 V (150 kW single cabinet) for a 503 dm² load at 40.0, with process window, settings and acceptance c
 
-## Al smelting: 200 kA prebake series, 14 MW retrofit (retrofit)
+## Al smelting: 200 kA prebake series, 14 MW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0120-5446.html
 - Section: Application Cases　Date: 2026-07-16
 - Summary: aluminium smelting a full-line retrofit — 200 kA prebake series (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with process window,
 
-## Al smelting: 200 kA prebake series, 36 MW new tank (retrofit)
+## Al smelting: 200 kA prebake series, 36 MW 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0121-5446.html
 - Section: Application Cases　Date: 2026-07-15
 - Summary: aluminium smelting a single-tank addition — 200 kA prebake series (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with process windo
 
-## Al smelting: 200 kA prebake series, 29 MW ramp-up (retrofit)
+## Al smelting: 200 kA prebake series, 29 MW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0122-5446.html
 - Section: Application Cases　Date: 2026-07-14
 - Summary: aluminium smelting a capacity ramp-up — 200 kA prebake series (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process window, s
 
-## Al smelting: 200 kA prebake series, 22 MW (retrofit)
+## Al smelting: 200 kA prebake series, 22 MW 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0123-5446.html
 - Section: Application Cases　Date: 2026-07-12
 - Summary: aluminium smelting an efficiency replacement — 200 kA prebake series (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with process wi
 
-## Al smelting: 400 kA large prebake cells, 14 MW (retrofit)
+## Al smelting: 400 kA large prebake cells, 14 (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0124-733.html
 - Section: Application Cases　Date: 2026-07-11
 - Summary: aluminium smelting a full-line retrofit — 400 kA large prebake cells (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with process wi
 
-## Al smelting: 400 kA large prebake cells, 36 MW new (retrofit)
+## Al smelting: 400 kA large prebake cells, 36 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0125-733.html
 - Section: Application Cases　Date: 2026-07-10
 - Summary: aluminium smelting a single-tank addition — 400 kA large prebake cells (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with process 
 
-## Al smelting: 400 kA large prebake cells, 29 MW (retrofit)
+## Al smelting: 400 kA large prebake cells, 29 (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0126-733.html
 - Section: Application Cases　Date: 2026-07-08
 - Summary: aluminium smelting a capacity ramp-up — 400 kA large prebake cells (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process wind
 
-## Al smelting: 400 kA large prebake cells, 22 MW (retrofit)
+## Al smelting: 400 kA large prebake cells, 22 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0127-733.html
 - Section: Application Cases　Date: 2026-07-07
 - Summary: aluminium smelting an efficiency replacement — 400 kA large prebake cells (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with proce
 
-## Al smelting: smelter capacity-replacement (16)
+## Al smelting: smelter capacity-replacement (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0128-2604.html
 - Section: Application Cases　Date: 2026-07-06
 - Summary: aluminium smelting a full-line retrofit — smelter capacity-replacement projects (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with
 
-## Al smelting: smelter capacity-replacement (17)
+## Al smelting: smelter capacity-replacement (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0129-2604.html
 - Section: Application Cases　Date: 2026-07-04
 - Summary: aluminium smelting a single-tank addition — smelter capacity-replacement projects (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, wi
 
-## Al smelting: smelter capacity-replacement (18)
+## Al smelting: smelter capacity-replacement (5)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0130-2604.html
 - Section: Application Cases　Date: 2026-07-03
 - Summary: aluminium smelting a capacity ramp-up — smelter capacity-replacement projects (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with p
 
-## Al smelting: smelter capacity-replacement (19)
+## Al smelting: smelter capacity-replacement (6)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0131-2604.html
 - Section: Application Cases　Date: 2026-07-02
 - Summary: aluminium smelting an efficiency replacement — smelter capacity-replacement projects (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8,
 
-## Cu/Zn electrowinning: copper tankhouse, 10 MW (retrofit)
+## Cu/Zn electrowinning: copper tankhouse, 10 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0132-368.html
 - Section: Application Cases　Date: 2026-06-30
 - Summary: copper and zinc electrowinning a full-line retrofit — copper tankhouse (legacy rectifier retrofit): 51,700 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 164 m² load at 315.0, with proc
 
-## Cu/Zn electrowinning: copper tankhouse, 11 MW new (retrofit)
+## Cu/Zn electrowinning: copper tankhouse, 11 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0133-368.html
 - Section: Application Cases　Date: 2026-06-29
 - Summary: copper and zinc electrowinning a single-tank addition — copper tankhouse (legacy rectifier retrofit): 53,900 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 171 m² load at 315.0, with pr
 
-## Cu/Zn electrowinning: copper tankhouse, 11 MW (retrofit)
+## Cu/Zn electrowinning: copper tankhouse, 11 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0134-368.html
 - Section: Application Cases　Date: 2026-06-28
 - Summary: copper and zinc electrowinning a capacity ramp-up — copper tankhouse (legacy rectifier retrofit): 56,100 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 178 m² load at 315.0, with proces
 
-## Cu/Zn electrowinning: copper tankhouse, 12 MW (retrofit)
+## Cu/Zn electrowinning: copper tankhouse, 12 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0135-368.html
 - Section: Application Cases　Date: 2026-06-26
 - Summary: copper and zinc electrowinning an efficiency replacement — copper tankhouse (legacy rectifier retrofit): 58,300 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 185 m² load at 315.0, with
 
-## Cu/Zn electrowinning: zinc electrowinning plant, 12 (retrofit)
+## Cu/Zn electrowinning: zinc electrowinning (60,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0136-3729.html
 - Section: Application Cases　Date: 2026-06-25
 - Summary: copper and zinc electrowinning a full-line retrofit — zinc electrowinning plant (legacy rectifier retrofit): 60,500 A at 200 V (1000 kW × 13 cabinets (13,000 kW in total)) for a 192 m² load at 315.0, 
 
-## Cu/Zn electrowinning: zinc electrowinning plant, 13 (retrofit)
+## Cu/Zn electrowinning: zinc electrowinning (62,700 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0137-3729.html
 - Section: Application Cases　Date: 2026-06-24
 - Summary: copper and zinc electrowinning a single-tank addition — zinc electrowinning plant (legacy rectifier retrofit): 62,700 A at 200 V (1000 kW × 13 cabinets (13,000 kW in total)) for a 199 m² load at 315.0
@@ -710,252 +710,252 @@
 - Section: Application Cases　Date: 2026-06-18
 - Summary: copper and zinc electrowinning a single-tank addition — precious-metal electrorefining (legacy rectifier retrofit): 21,100 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 67 m² load at 315
 
-## Cu/Zn electrowinning: precious-metal (11)
+## Cu/Zn electrowinning: precious-metal (23,300 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0142-6670.html
 - Section: Application Cases　Date: 2026-06-17
 - Summary: copper and zinc electrowinning a capacity ramp-up — precious-metal electrorefining (legacy rectifier retrofit): 23,300 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 74 m² load at 315.0, 
 
-## Cu/Zn electrowinning: precious-metal (12)
+## Cu/Zn electrowinning: precious-metal (25,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-0143-6670.html
 - Section: Application Cases　Date: 2026-06-15
 - Summary: copper and zinc electrowinning an efficiency replacement — precious-metal electrorefining (legacy rectifier retrofit): 25,500 A at 200 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 81 m² load at 
 
-## chlor-alkali: membrane caustic plant, 4 MW retrofit (retrofit)
+## chlor-alkali: membrane caustic plant, 4 MW (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0144-763.html
 - Section: Application Cases　Date: 2026-06-14
 - Summary: chlor-alkali electrolysis a full-line retrofit — membrane caustic plant (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process wi
 
-## chlor-alkali: membrane caustic plant, 5 MW new tank (retrofit)
+## chlor-alkali: membrane caustic plant, 5 MW (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0145-763.html
 - Section: Application Cases　Date: 2026-06-13
 - Summary: chlor-alkali electrolysis a single-tank addition — membrane caustic plant (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process
 
-## chlor-alkali: membrane caustic plant, 4 MW ramp-up (retrofit)
+## chlor-alkali: membrane caustic plant, 4 MW (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0146-763.html
 - Section: Application Cases　Date: 2026-06-11
 - Summary: chlor-alkali electrolysis a capacity ramp-up — membrane caustic plant (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process wind
 
-## chlor-alkali: membrane caustic plant, 5 MW (retrofit)
+## chlor-alkali: membrane caustic plant, 5 MW (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0147-763.html
 - Section: Application Cases　Date: 2026-06-10
 - Summary: chlor-alkali electrolysis an efficiency replacement — membrane caustic plant (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with proc
 
-## chlor-alkali: chlor-alkali debottlenecking (4)
+## chlor-alkali: chlor-alkali debottlenecking (5)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0148-7010.html
 - Section: Application Cases　Date: 2026-06-09
 - Summary: chlor-alkali electrolysis a full-line retrofit — chlor-alkali debottlenecking (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with proc
 
-## chlor-alkali: chlor-alkali debottlenecking, 5 MW (retrofit)
+## chlor-alkali: chlor-alkali debottlenecking (6)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0149-7010.html
 - Section: Application Cases　Date: 2026-06-07
 - Summary: chlor-alkali electrolysis a single-tank addition — chlor-alkali debottlenecking (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with p
 
-## chlor-alkali: chlor-alkali debottlenecking (5)
+## chlor-alkali: chlor-alkali debottlenecking (7)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0150-7010.html
 - Section: Application Cases　Date: 2026-06-06
 - Summary: chlor-alkali electrolysis a capacity ramp-up — chlor-alkali debottlenecking (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with proces
 
-## chlor-alkali: chlor-alkali debottlenecking (6)
+## chlor-alkali: chlor-alkali debottlenecking (8)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0151-7010.html
 - Section: Application Cases　Date: 2026-06-05
 - Summary: chlor-alkali electrolysis an efficiency replacement — chlor-alkali debottlenecking (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, wit
 
-## chlor-alkali: by-product hydrogen recovery (4)
+## chlor-alkali: by-product hydrogen recovery (5)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0152-5221.html
 - Section: Application Cases　Date: 2026-06-03
 - Summary: chlor-alkali electrolysis a full-line retrofit — by-product hydrogen recovery (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with proc
 
-## chlor-alkali: by-product hydrogen recovery, 5 MW (retrofit)
+## chlor-alkali: by-product hydrogen recovery (6)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0153-5221.html
 - Section: Application Cases　Date: 2026-06-02
 - Summary: chlor-alkali electrolysis a single-tank addition — by-product hydrogen recovery (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with p
 
-## chlor-alkali: by-product hydrogen recovery (5)
+## chlor-alkali: by-product hydrogen recovery (7)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0154-5221.html
 - Section: Application Cases　Date: 2026-06-01
 - Summary: chlor-alkali electrolysis a capacity ramp-up — by-product hydrogen recovery (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with proces
 
-## chlor-alkali: by-product hydrogen recovery (6)
+## chlor-alkali: by-product hydrogen recovery (8)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-0155-5221.html
 - Section: Application Cases　Date: 2026-05-30
 - Summary: chlor-alkali electrolysis an efficiency replacement — by-product hydrogen recovery (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, wit
 
-## H2 electrolysis: green hydrogen (6)
+## H2 electrolysis: green hydrogen 12-pulse (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0156-6278.html
 - Section: Application Cases　Date: 2026-05-29
 - Summary: water electrolysis for hydrogen a full-line retrofit — green hydrogen demonstration (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, wit
 
-## H2 electrolysis: green hydrogen (7)
+## H2 electrolysis: green hydrogen 6-pulse (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0157-6278.html
 - Section: Application Cases　Date: 2026-05-28
 - Summary: water electrolysis for hydrogen a single-tank addition — green hydrogen demonstration (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, 
 
-## H2 electrolysis: green hydrogen (8)
+## H2 electrolysis: green hydrogen 12-pulse (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0158-6278.html
 - Section: Application Cases　Date: 2026-05-26
 - Summary: water electrolysis for hydrogen a capacity ramp-up — green hydrogen demonstration (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with 
 
-## H2 electrolysis: green hydrogen (9)
+## H2 electrolysis: green hydrogen 6-pulse (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0159-6278.html
 - Section: Application Cases　Date: 2026-05-25
 - Summary: water electrolysis for hydrogen an efficiency replacement — green hydrogen demonstration (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.
 
-## H2 electrolysis: on-site hydrogen at (20)
+## H2 electrolysis: on-site hydrogen (6)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0160-5369.html
 - Section: Application Cases　Date: 2026-05-23
 - Summary: water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load 
 
-## H2 electrolysis: on-site hydrogen at (21)
+## H2 electrolysis: on-site hydrogen (7)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0161-5369.html
 - Section: Application Cases　Date: 2026-05-22
 - Summary: water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² lo
 
-## H2 electrolysis: on-site hydrogen at (22)
+## H2 electrolysis: on-site hydrogen (8)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0162-5369.html
 - Section: Application Cases　Date: 2026-05-21
 - Summary: water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at
 
-## H2 electrolysis: on-site hydrogen at (23)
+## H2 electrolysis: on-site hydrogen (9)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0163-5369.html
 - Section: Application Cases　Date: 2026-05-19
 - Summary: water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m²
 
-## H2 electrolysis: industrial by-product (20)
+## H2 electrolysis: industrial by-product (6)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0164-8021.html
 - Section: Application Cases　Date: 2026-05-18
 - Summary: water electrolysis for hydrogen a full-line retrofit — industrial by-product hydrogen upgrading (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load
 
-## H2 electrolysis: industrial by-product (21)
+## H2 electrolysis: industrial by-product (7)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0165-8021.html
 - Section: Application Cases　Date: 2026-05-17
 - Summary: water electrolysis for hydrogen a single-tank addition — industrial by-product hydrogen upgrading (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² l
 
-## H2 electrolysis: industrial by-product (22)
+## H2 electrolysis: industrial by-product (8)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0166-8021.html
 - Section: Application Cases　Date: 2026-05-15
 - Summary: water electrolysis for hydrogen a capacity ramp-up — industrial by-product hydrogen upgrading (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load a
 
-## H2 electrolysis: industrial by-product (23)
+## H2 electrolysis: industrial by-product (9)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0167-8021.html
 - Section: Application Cases　Date: 2026-05-14
 - Summary: water electrolysis for hydrogen an efficiency replacement — industrial by-product hydrogen upgrading (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m
 
-## plating: sanitaryware nickel-chrome, 19 kW retrofit (retrofit)
+## plating: sanitaryware nickel-chrome, 19 kW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0168-9445.html
 - Section: Application Cases　Date: 2026-05-13
 - Summary: hardware electroplating a full-line retrofit — sanitaryware nickel-chrome (legacy rectifier retrofit): 1,600 A at 12 V (20 kW single cabinet) for a 396 dm² load at 4.0, with process window, settings a
 
-## plating: sanitaryware nickel-chrome, 20 kW new tank (retrofit)
+## plating: sanitaryware nickel-chrome, 20 kW 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0169-9445.html
 - Section: Application Cases　Date: 2026-05-11
 - Summary: hardware electroplating a single-tank addition — sanitaryware nickel-chrome (legacy rectifier retrofit): 1,700 A at 12 V (20 kW single cabinet) for a 433 dm² load at 4.0, with process window, settings
 
-## plating: sanitaryware nickel-chrome, 23 kW ramp-up (retrofit)
+## plating: sanitaryware nickel-chrome, 23 kW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0170-9445.html
 - Section: Application Cases　Date: 2026-05-10
 - Summary: hardware electroplating a capacity ramp-up — sanitaryware nickel-chrome (legacy rectifier retrofit): 1,900 A at 12 V (30 kW single cabinet) for a 470 dm² load at 4.0, with process window, settings and
 
-## plating: sanitaryware nickel-chrome, 24 kW (retrofit)
+## plating: sanitaryware nickel-chrome, 24 kW 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0171-9445.html
 - Section: Application Cases　Date: 2026-05-09
 - Summary: hardware electroplating an efficiency replacement — sanitaryware nickel-chrome (legacy rectifier retrofit): 2,000 A at 12 V (30 kW single cabinet) for a 507 dm² load at 4.0, with process window, setti
 
-## plating: hydraulic rod hard chrome, 26 kW retrofit (retrofit)
+## plating: hydraulic rod hard chrome, 26 kW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0172-9818.html
 - Section: Application Cases　Date: 2026-05-07
 - Summary: hardware electroplating a full-line retrofit — hydraulic rod hard chrome (legacy rectifier retrofit): 2,200 A at 12 V (30 kW single cabinet) for a 544 dm² load at 4.0, with process window, settings an
 
-## plating: hydraulic rod hard chrome, 28 kW new tank (retrofit)
+## plating: hydraulic rod hard chrome, 28 kW 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0173-9818.html
 - Section: Application Cases　Date: 2026-05-06
 - Summary: hardware electroplating a single-tank addition — hydraulic rod hard chrome (legacy rectifier retrofit): 2,300 A at 12 V (30 kW single cabinet) for a 581 dm² load at 4.0, with process window, settings 
 
-## plating: hydraulic rod hard chrome, 30 kW ramp-up (retrofit)
+## plating: hydraulic rod hard chrome, 30 kW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0174-9818.html
 - Section: Application Cases　Date: 2026-05-05
 - Summary: hardware electroplating a capacity ramp-up — hydraulic rod hard chrome (legacy rectifier retrofit): 2,500 A at 12 V (30 kW single cabinet) for a 618 dm² load at 4.0, with process window, settings and 
 
-## plating: hydraulic rod hard chrome, 31 kW (retrofit)
+## plating: hydraulic rod hard chrome, 31 kW 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0175-9818.html
 - Section: Application Cases　Date: 2026-05-03
 - Summary: hardware electroplating an efficiency replacement — hydraulic rod hard chrome (legacy rectifier retrofit): 2,600 A at 12 V (30 kW single cabinet) for a 655 dm² load at 4.0, with process window, settin
 
-## plating: fastener barrel plating, 34 kW retrofit (retrofit)
+## plating: fastener barrel plating, 34 kW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0176-1459.html
 - Section: Application Cases　Date: 2026-05-02
 - Summary: hardware electroplating a full-line retrofit — fastener barrel plating (legacy rectifier retrofit): 2,800 A at 12 V (30 kW single cabinet) for a 692 dm² load at 4.0, with process window, settings and 
 
-## plating: fastener barrel plating, 35 kW new tank (retrofit)
+## plating: fastener barrel plating, 35 kW new 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0177-1459.html
 - Section: Application Cases　Date: 2026-05-01
 - Summary: hardware electroplating a single-tank addition — fastener barrel plating (legacy rectifier retrofit): 2,900 A at 12 V (50 kW single cabinet) for a 729 dm² load at 4.0, with process window, settings an
 
-## plating: fastener barrel plating, 37 kW ramp-up (retrofit)
+## plating: fastener barrel plating, 37 kW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0178-1459.html
 - Section: Application Cases　Date: 2026-04-29
 - Summary: hardware electroplating a capacity ramp-up — fastener barrel plating (legacy rectifier retrofit): 3,100 A at 12 V (50 kW single cabinet) for a 766 dm² load at 4.0, with process window, settings and ac
 
-## plating: fastener barrel plating, 38 kW efficiency (retrofit)
+## plating: fastener barrel plating, 38 kW 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-0179-1459.html
 - Section: Application Cases　Date: 2026-04-28
 - Summary: hardware electroplating an efficiency replacement — fastener barrel plating (legacy rectifier retrofit): 3,200 A at 12 V (50 kW single cabinet) for a 803 dm² load at 4.0, with process window, settings
 
-## PCB plating: through-hole panel plating, 29 kW (retrofit)
+## PCB plating: through-hole panel plating, 29 (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0180-1205.html
 - Section: Application Cases　Date: 2026-04-26
 - Summary: PCB copper plating a full-line retrofit — through-hole panel plating (legacy rectifier retrofit): 1,600 A at 18 V (30 kW single cabinet) for a 460 dm² load at 3.5, with process window, settings and ac
 
-## PCB plating: through-hole panel plating, 31 kW new (retrofit)
+## PCB plating: through-hole panel plating, 31 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0181-1205.html
 - Section: Application Cases　Date: 2026-04-25
 - Summary: PCB copper plating a single-tank addition — through-hole panel plating (legacy rectifier retrofit): 1,700 A at 18 V (30 kW single cabinet) for a 497 dm² load at 3.5, with process window, settings and 
 
-## PCB plating: through-hole panel plating, 34 kW (retrofit)
+## PCB plating: through-hole panel plating, 34 (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0182-1205.html
 - Section: Application Cases　Date: 2026-04-24
 - Summary: PCB copper plating a capacity ramp-up — through-hole panel plating (legacy rectifier retrofit): 1,900 A at 18 V (30 kW single cabinet) for a 534 dm² load at 3.5, with process window, settings and acce
 
-## PCB plating: through-hole panel plating, 36 kW (retrofit)
+## PCB plating: through-hole panel plating, 36 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0183-1205.html
 - Section: Application Cases　Date: 2026-04-22
 - Summary: PCB copper plating an efficiency replacement — through-hole panel plating (legacy rectifier retrofit): 2,000 A at 18 V (50 kW single cabinet) for a 571 dm² load at 3.5, with process window, settings a
 
-## PCB plating: HDI blind-via fill, 38 kW retrofit (retrofit)
+## PCB plating: HDI blind-via fill, 38 kW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0184-5908.html
 - Section: Application Cases　Date: 2026-04-21
 - Summary: PCB copper plating a full-line retrofit — HDI blind-via fill (legacy rectifier retrofit): 2,100 A at 18 V (50 kW single cabinet) for a 608 dm² load at 3.5, with process window, settings and acceptance
 
-## PCB plating: HDI blind-via fill, 41 kW new tank (retrofit)
+## PCB plating: HDI blind-via fill, 41 kW new 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0185-5908.html
 - Section: Application Cases　Date: 2026-04-20
 - Summary: PCB copper plating a single-tank addition — HDI blind-via fill (legacy rectifier retrofit): 2,300 A at 18 V (50 kW single cabinet) for a 645 dm² load at 3.5, with process window, settings and acceptan
 
-## PCB plating: HDI blind-via fill, 43 kW ramp-up (retrofit)
+## PCB plating: HDI blind-via fill, 43 kW 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0186-5908.html
 - Section: Application Cases　Date: 2026-04-18
 - Summary: PCB copper plating a capacity ramp-up — HDI blind-via fill (legacy rectifier retrofit): 2,400 A at 18 V (50 kW single cabinet) for a 682 dm² load at 3.5, with process window, settings and acceptance c
 
-## PCB plating: HDI blind-via fill, 45 kW efficiency (retrofit)
+## PCB plating: HDI blind-via fill, 45 kW 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0187-5908.html
 - Section: Application Cases　Date: 2026-04-17
 - Summary: PCB copper plating an efficiency replacement — HDI blind-via fill (legacy rectifier retrofit): 2,500 A at 18 V (50 kW single cabinet) for a 719 dm² load at 3.5, with process window, settings and accep
 
-## PCB plating: flexible circuit reel-to-reel, 47 kW (retrofit)
+## PCB plating: flexible circuit reel-to-reel (2,600 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0188-8013.html
 - Section: Application Cases　Date: 2026-04-16
 - Summary: PCB copper plating a full-line retrofit — flexible circuit reel-to-reel (legacy rectifier retrofit): 2,600 A at 18 V (50 kW single cabinet) for a 756 dm² load at 3.5, with process window, settings and
 
-## PCB plating: flexible circuit reel-to-reel, 50 kW (retrofit)
+## PCB plating: flexible circuit reel-to-reel (2,800 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0189-8013.html
 - Section: Application Cases　Date: 2026-04-14
 - Summary: PCB copper plating a single-tank addition — flexible circuit reel-to-reel (legacy rectifier retrofit): 2,800 A at 18 V (50 kW single cabinet) for a 793 dm² load at 3.5, with process window, settings a
 
-## PCB plating: flexible circuit reel-to-reel, 52 kW (retrofit)
+## PCB plating: flexible circuit reel-to-reel (2,900 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0190-8013.html
 - Section: Application Cases　Date: 2026-04-13
 - Summary: PCB copper plating a capacity ramp-up — flexible circuit reel-to-reel (legacy rectifier retrofit): 2,900 A at 18 V (50 kW single cabinet) for a 830 dm² load at 3.5, with process window, settings and a
 
-## PCB plating: flexible circuit reel-to-reel, 54 kW (retrofit)
+## PCB plating: flexible circuit reel-to-reel (3,000 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-0191-8013.html
 - Section: Application Cases　Date: 2026-04-12
 - Summary: PCB copper plating an efficiency replacement — flexible circuit reel-to-reel (legacy rectifier retrofit): 3,000 A at 18 V (50 kW single cabinet) for a 867 dm² load at 3.5, with process window, setting
@@ -980,22 +980,22 @@
 - Section: Application Cases　Date: 2026-04-06
 - Summary: aluminium anodising an efficiency replacement — architectural profile anodising (legacy rectifier retrofit): 3,500 A at 18 V (75 kW single cabinet) for a 2365 dm² load at 1.5, with process window, set
 
-## anodising: hard anodising, 65 kW retrofit (retrofit)
+## anodising: hard anodising, 65 kW retrofit 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0196-1811.html
 - Section: Application Cases　Date: 2026-04-05
 - Summary: aluminium anodising a full-line retrofit — hard anodising (legacy rectifier retrofit): 3,600 A at 18 V (75 kW single cabinet) for a 2402 dm² load at 1.5, with process window, settings and acceptance c
 
-## anodising: hard anodising, 67 kW new tank (retrofit)
+## anodising: hard anodising, 67 kW new tank 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0197-1811.html
 - Section: Application Cases　Date: 2026-04-04
 - Summary: aluminium anodising a single-tank addition — hard anodising (legacy rectifier retrofit): 3,700 A at 18 V (75 kW single cabinet) for a 2439 dm² load at 1.5, with process window, settings and acceptance
 
-## anodising: hard anodising, 67 kW ramp-up (retrofit)
+## anodising: hard anodising, 67 kW ramp-up 12-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0198-1811.html
 - Section: Application Cases　Date: 2026-04-02
 - Summary: aluminium anodising a capacity ramp-up — hard anodising (legacy rectifier retrofit): 3,700 A at 18 V (75 kW single cabinet) for a 2476 dm² load at 1.5, with process window, settings and acceptance cri
 
-## anodising: hard anodising, 2 kW efficiency swap (retrofit)
+## anodising: hard anodising, 2 kW efficiency 6-pulse (retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0199-1811.html
 - Section: Application Cases　Date: 2026-04-01
 - Summary: aluminium anodising an efficiency replacement — hard anodising (legacy rectifier retrofit): 94 A at 18 V (5 kW single cabinet) for a 63 dm² load at 1.5, with process window, settings and acceptance cr

@@ -40,7 +40,7 @@
 - Section: Application Cases　Date: 2024-12-22
 - Summary: battery pack testing: 500 A 100 V modular for battery pack testing: retrofit notes. 110 A at 300 V DC (30 kW cabinet), sized at 0.5–2 C charge and discharge.
 
-## 500 A 100 V high-frequency switching for (100 A / 300 V)
+## 500 A 100 V high-frequency switching (100 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2608-1156.html
 - Section: Selection Guides　Date: 2024-12-22
 - Summary: battery pack testing: 500 A 100 V high-frequency switching for battery pack testing. 120 A at 300 V DC (50 kW cabinet), sized at 0.5–2 C charge and discharge.
@@ -150,7 +150,7 @@
 - Section: Selection Guides　Date: 2025-01-02
 - Summary: battery pack testing: 50 A 600 V modular for battery pack testing: sizing notes. 400 A at 300 V DC (150 kW cabinet), sized at 0.5–2 C charge and discharge.
 
-## 50 A 600 V high-frequency switching for (390 A / 300 V)
+## 50 A 600 V high-frequency switching (390 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2630-2882.html
 - Section: Selection Guides　Date: 2025-01-03
 - Summary: battery pack testing: 50 A 600 V high-frequency switching for battery pack testing. 110 A at 300 V DC (30 kW cabinet), sized at 0.5–2 C charge and discharge.
@@ -430,7 +430,7 @@
 - Section: Selection Guides　Date: 2025-02-02
 - Summary: battery formation: 100 A 5 V SCR phase-control for battery formation. 220 A at 300 V DC (75 kW cabinet), sized at 0.05–0.2 C.
 
-## 400 A 250 V high-frequency switching for (220 A / 300 V)
+## 400 A 250 V high-frequency switching (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2686-7666.html
 - Section: Selection Guides　Date: 2025-02-02
 - Summary: electrophoretic coating: 400 A 250 V high-frequency switching for electrophoretic coating. 240 A at 300 V DC (75 kW cabinet)
@@ -455,7 +455,7 @@
 - Section: Selection Guides　Date: 2025-02-04
 - Summary: electrophoretic coating: 400 A 250 V SCR phase-control for e-coat lines: sizing notes. 290 A at 300 V DC (100 kW cabinet)
 
-## 400 A 250 V high-frequency switching for (280 A / 300 V)
+## 400 A 250 V high-frequency switching (280 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2691-7666.html
 - Section: Application Cases　Date: 2025-02-05
 - Summary: electrophoretic coating: 400 A 250 V high-frequency switching for e-coat lines. 300 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -470,7 +470,7 @@
 - Section: Process & Standards　Date: 2025-02-06
 - Summary: electrophoretic coating: 400 A 250 V pulse for electrophoretic coating: process window. 330 A at 300 V DC (100 kW cabinet)
 
-## 400 A 250 V high-frequency switching for (320 A / 300 V)
+## 400 A 250 V high-frequency switching (320 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2694-7666.html
 - Section: Selection Guides　Date: 2025-02-06
 - Summary: electrophoretic coating: 400 A 250 V high-frequency switching for e-coat lines #2. 340 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -490,7 +490,7 @@
 - Section: Application Cases　Date: 2025-02-08
 - Summary: electrophoretic coating: 400 A 250 V IGBT water-cooled for e-coat lines: retrofit notes. 380 A at 300 V DC (150 kW cabinet)
 
-## 400 A 250 V SCR phase-control for (370 A / 300 V)
+## 400 A 250 V SCR phase-control (370 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2698-4792.html
 - Section: Selection Guides　Date: 2025-02-09
 - Summary: electrophoretic coating: 400 A 250 V SCR phase-control for electrophoretic coating. 390 A at 300 V DC (150 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -505,7 +505,7 @@
 - Section: Fault & Maintenance　Date: 2025-02-10
 - Summary: electrophoretic coating: 400 A 250 V SCR phase-control for e-coat lines: fault checklist. 120 A at 300 V DC (50 kW cabinet)
 
-## 400 A 250 V high-frequency switching for (110 A / 300 V)
+## 400 A 250 V high-frequency switching (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2701-7666.html
 - Section: Selection Guides　Date: 2025-02-10
 - Summary: electrophoretic coating: 400 A 250 V high-frequency switching for e-coat lines #3. 130 A at 300 V DC (50 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -520,7 +520,7 @@
 - Section: Selection Guides　Date: 2025-02-11
 - Summary: electrophoretic coating: 400 A 250 V SCR phase-control for e-coat lines. 160 A at 300 V DC (50 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 400 A 250 V IGBT water-cooled for (150 A / 300 V)
+## 400 A 250 V IGBT water-cooled (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2704-5514.html
 - Section: Selection Guides　Date: 2025-02-12
 - Summary: electrophoretic coating: 400 A 250 V IGBT water-cooled for electrophoretic coating. 170 A at 300 V DC (50 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -530,7 +530,7 @@
 - Section: Selection Guides　Date: 2025-02-12
 - Summary: electrophoretic coating: 400 A 250 V IGBT water-cooled for e-coat lines. 180 A at 300 V DC (50 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 300 A 300 V high-frequency switching for (180 A / 300 V)
+## 300 A 300 V high-frequency switching (180 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2706-7197.html
 - Section: Application Cases　Date: 2025-02-13
 - Summary: electrophoretic coating: 300 A 300 V high-frequency switching for electrophoretic coating. 200 A at 300 V DC (75 kW cabinet)
@@ -560,22 +560,22 @@
 - Section: Selection Guides　Date: 2025-02-16
 - Summary: electrophoretic coating: 300 A 300 V SCR phase-control for e-coat lines: sizing notes. 260 A at 300 V DC (100 kW cabinet)
 
-## 300 A 300 V SCR phase-control for (260 A / 300 V)
+## 300 A 300 V SCR phase-control (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2712-7282.html
 - Section: Selection Guides　Date: 2025-02-16
 - Summary: electrophoretic coating: 300 A 300 V SCR phase-control for electrophoretic coating. 280 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 300 A 300 V high-frequency switching for (270 A / 300 V)
+## 300 A 300 V high-frequency switching (270 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-2713-7197.html
 - Section: Process & Standards　Date: 2025-02-17
 - Summary: electrophoretic coating: 300 A 300 V high-frequency switching for e-coat lines. 290 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 300 A 300 V high-frequency switching for (280 A / 300 V)
+## 300 A 300 V high-frequency switching (280 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2714-7197.html
 - Section: Technical Q&A　Date: 2025-02-17
 - Summary: electrophoretic coating: 300 A 300 V high-frequency switching for e-coat lines #2. 300 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 300 A 300 V high-frequency switching for (300 A / 300 V)
+## 300 A 300 V high-frequency switching (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2715-7197.html
 - Section: Selection Guides　Date: 2025-02-18
 - Summary: electrophoretic coating: 300 A 300 V high-frequency switching for e-coat lines #3. 320 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -590,7 +590,7 @@
 - Section: Application Cases　Date: 2025-02-19
 - Summary: electrophoretic coating: 300 A 300 V pulse for e-coat lines: retrofit notes. 340 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 300 A 300 V IGBT water-cooled for (330 A / 300 V)
+## 300 A 300 V IGBT water-cooled (330 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2718-9276.html
 - Section: Selection Guides　Date: 2025-02-19
 - Summary: electrophoretic coating: 300 A 300 V IGBT water-cooled for electrophoretic coating. 350 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -635,12 +635,12 @@
 - Section: Process & Standards　Date: 2025-02-24
 - Summary: electrophoretic coating: 300 A 300 V SCR phase-control for e-coat lines: process window. 160 A at 300 V DC (50 kW cabinet)
 
-## 300 A 300 V pulse for e-coat lines: rating and (150 A / 300 V)
+## 300 A 300 V pulse for e-coat lines: rating (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2727-2364.html
 - Section: Selection Guides　Date: 2025-02-24
 - Summary: electrophoretic coating: 300 A 300 V pulse for e-coat lines: rating and reserve. 170 A at 300 V DC (50 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 300 A 300 V pulse for e-coat lines: how to (160 A / 300 V)
+## 300 A 300 V pulse for e-coat lines: how (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2728-7463.html
 - Section: Selection Guides　Date: 2025-02-25
 - Summary: electrophoretic coating: 300 A 300 V pulse for e-coat lines: how to choose the rating. 180 A at 300 V DC (50 kW cabinet)
@@ -670,12 +670,12 @@
 - Section: Application Cases　Date: 2025-02-27
 - Summary: electrophoretic coating: 200 A 400 V IGBT water-cooled for e-coat lines: retrofit notes. 250 A at 300 V DC (75 kW cabinet)
 
-## 200 A 400 V high-frequency switching for (240 A / 300 V)
+## 200 A 400 V high-frequency switching (240 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2734-4764.html
 - Section: Application Cases　Date: 2025-02-28
 - Summary: electrophoretic coating: 200 A 400 V high-frequency switching for electrophoretic coating. 260 A at 300 V DC (100 kW cabinet)
 
-## 200 A 400 V high-frequency switching for (260 A / 300 V)
+## 200 A 400 V high-frequency switching (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2735-4764.html
 - Section: Technical Q&A　Date: 2025-03-01
 - Summary: electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines. 280 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -685,17 +685,17 @@
 - Section: Technical Q&A　Date: 2025-03-01
 - Summary: electrophoretic coating: 200 A 400 V SCR phase-control for e-coat lines: common questions. 290 A at 300 V DC (100 kW cabinet)
 
-## 200 A 400 V high-frequency switching for (280 A / 300 V)
+## 200 A 400 V high-frequency switching (280 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2737-4764.html
 - Section: Application Cases　Date: 2025-03-02
 - Summary: electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines #2. 300 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 200 A 400 V SCR phase-control for (290 A / 300 V)
+## 200 A 400 V SCR phase-control (290 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2738-5845.html
 - Section: Application Cases　Date: 2025-03-02
 - Summary: electrophoretic coating: 200 A 400 V SCR phase-control for electrophoretic coating. 310 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 200 A 400 V high-frequency switching for (310 A / 300 V)
+## 200 A 400 V high-frequency switching (310 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2739-4764.html
 - Section: Selection Guides　Date: 2025-03-03
 - Summary: electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines #3. 330 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -705,7 +705,7 @@
 - Section: Selection Guides　Date: 2025-03-03
 - Summary: electrophoretic coating: 200 A 400 V pulse for e-coat lines: sizing notes. 340 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 200 A 400 V high-frequency switching for (330 A / 300 V)
+## 200 A 400 V high-frequency switching (330 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-2741-4764.html
 - Section: Process & Standards　Date: 2025-03-04
 - Summary: electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines #4. 350 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -720,17 +720,17 @@
 - Section: Process & Standards　Date: 2025-03-05
 - Summary: electrophoretic coating: 200 A 400 V SCR phase-control for e-coat lines: process window. 380 A at 300 V DC (150 kW cabinet)
 
-## 200 A 400 V IGBT water-cooled for (370 A / 300 V)
+## 200 A 400 V IGBT water-cooled (370 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2744-327.html
 - Section: Selection Guides　Date: 2025-03-05
 - Summary: electrophoretic coating: 200 A 400 V IGBT water-cooled for electrophoretic coating. 390 A at 300 V DC (150 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 200 A 400 V high-frequency switching for (380 A / 300 V)
+## 200 A 400 V high-frequency switching (380 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2745-4764.html
 - Section: Selection Guides　Date: 2025-03-06
 - Summary: electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines #5. 100 A at 300 V DC (30 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
 
-## 200 A 400 V high-frequency switching for (400 A / 300 V)
+## 200 A 400 V high-frequency switching (400 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2746-4764.html
 - Section: Selection Guides　Date: 2025-03-06
 - Summary: electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines #6. 120 A at 300 V DC (50 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -755,7 +755,7 @@
 - Section: Application Cases　Date: 2025-03-09
 - Summary: electrophoretic coating: 200 A 400 V pulse for electrophoretic coating: retrofit notes. 170 A at 300 V DC (50 kW cabinet)
 
-## 200 A 400 V high-frequency switching for (160 A / 300 V)
+## 200 A 400 V high-frequency switching (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2751-4764.html
 - Section: Fault & Maintenance　Date: 2025-03-09
 - Summary: electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines #7. 180 A at 300 V DC (50 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
@@ -785,17 +785,17 @@
 - Section: Selection Guides　Date: 2025-03-12
 - Summary: electrodialysis: 100 A 200 V modular for electrodialysis: sizing notes. 250 A at 300 V DC (75 kW cabinet), sized at 100–800 A stack.
 
-## 100 A 200 V high-frequency switching for (240 A / 300 V)
+## 100 A 200 V high-frequency switching (240 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2757-8721.html
 - Section: Selection Guides　Date: 2025-03-12
 - Summary: electrodialysis: 100 A 200 V high-frequency switching for electrodialysis. 260 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
 
-## 100 A 200 V pulse for electrodialysis: how to (250 A / 300 V)
+## 100 A 200 V pulse for electrodialysis: how (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2758-9561.html
 - Section: Selection Guides　Date: 2025-03-13
 - Summary: electrodialysis: 100 A 200 V pulse for electrodialysis: how to choose the rating. 270 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
 
-## 100 A 200 V high-frequency switching for (270 A / 300 V)
+## 100 A 200 V high-frequency switching (270 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2759-8721.html
 - Section: Selection Guides　Date: 2025-03-13
 - Summary: electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #2. 290 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
@@ -810,7 +810,7 @@
 - Section: Application Cases　Date: 2025-03-15
 - Summary: electrodialysis: 100 A 200 V pulse for electrodialysis: retrofit notes. 310 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
 
-## 100 A 200 V high-frequency switching for (310 A / 300 V)
+## 100 A 200 V high-frequency switching (310 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2762-8721.html
 - Section: Technical Q&A　Date: 2025-03-15
 - Summary: electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #3. 330 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
@@ -825,7 +825,7 @@
 - Section: Fault & Maintenance　Date: 2025-03-16
 - Summary: electrodialysis: 100 A 200 V modular for electrodialysis: fault checklist. 350 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
 
-## 100 A 200 V high-frequency switching for (340 A / 300 V)
+## 100 A 200 V high-frequency switching (340 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2765-8721.html
 - Section: Selection Guides　Date: 2025-03-17
 - Summary: electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #4. 360 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
@@ -835,7 +835,7 @@
 - Section: Application Cases　Date: 2025-03-17
 - Summary: electrodialysis: 100 A 200 V pulse for electrodialysis: line upgrade experience. 380 A at 300 V DC (150 kW cabinet), sized at 100–800 A stack.
 
-## 100 A 200 V high-frequency switching for (370 A / 300 V)
+## 100 A 200 V high-frequency switching (370 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2767-8721.html
 - Section: Application Cases　Date: 2025-03-18
 - Summary: electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #5. 390 A at 300 V DC (150 kW cabinet), sized at 100–800 A stack.
@@ -845,12 +845,12 @@
 - Section: Selection Guides　Date: 2025-03-18
 - Summary: electrodialysis: 100 A 200 V pulse for electrodialysis. 100 A at 300 V DC (30 kW cabinet), sized at 100–800 A stack.
 
-## 100 A 200 V high-frequency switching for (400 A / 300 V)
+## 100 A 200 V high-frequency switching (400 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2769-8721.html
 - Section: Application Cases　Date: 2025-03-19
 - Summary: electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #6. 120 A at 300 V DC (50 kW cabinet), sized at 100–800 A stack.
 
-## 100 A 200 V high-frequency switching for (110 A / 300 V)
+## 100 A 200 V high-frequency switching (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2770-8721.html
 - Section: Selection Guides　Date: 2025-03-19
 - Summary: electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #7. 130 A at 300 V DC (50 kW cabinet), sized at 100–800 A stack.
@@ -865,7 +865,7 @@
 - Section: Selection Guides　Date: 2025-03-20
 - Summary: electrodialysis: 80 A 250 V modular for electrodialysis: rating and reserve. 160 A at 300 V DC (50 kW cabinet), sized at 100–800 A stack.
 
-## 80 A 250 V modular for electrodialysis: how to (150 A / 300 V)
+## 80 A 250 V modular for electrodialysis: how (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2773-6210.html
 - Section: Selection Guides　Date: 2025-03-21
 - Summary: electrodialysis: 80 A 250 V modular for electrodialysis: how to choose the rating. 170 A at 300 V DC (50 kW cabinet), sized at 100–800 A stack.
@@ -895,17 +895,17 @@
 - Section: Fault & Maintenance　Date: 2025-03-24
 - Summary: electrodialysis: 80 A 250 V modular for electrodialysis: maintenance intervals. 230 A at 300 V DC (75 kW cabinet), sized at 100–800 A stack.
 
-## 80 A 250 V high-frequency switching for (230 A / 300 V)
+## 80 A 250 V high-frequency switching (230 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2779-7640.html
 - Section: Selection Guides　Date: 2025-03-24
 - Summary: electrodialysis: 80 A 250 V high-frequency switching for electrodialysis. 250 A at 300 V DC (75 kW cabinet), sized at 100–800 A stack.
 
-## 80 A 250 V high-frequency switching for (240 A / 300 V)
+## 80 A 250 V high-frequency switching (240 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2780-7640.html
 - Section: Selection Guides　Date: 2025-03-25
 - Summary: electrodialysis: 80 A 250 V high-frequency switching for electrodialysis #2. 260 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
 
-## 80 A 250 V high-frequency switching for (250 A / 300 V)
+## 80 A 250 V high-frequency switching (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2781-7640.html
 - Section: Application Cases　Date: 2025-03-25
 - Summary: electrodialysis: 80 A 250 V high-frequency switching for electrodialysis #3. 270 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
@@ -925,7 +925,7 @@
 - Section: Selection Guides　Date: 2025-03-27
 - Summary: electrodialysis: 80 A 250 V pulse for electrodialysis: rating and reserve. 310 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
 
-## 80 A 250 V pulse for electrodialysis: how to (300 A / 300 V)
+## 80 A 250 V pulse for electrodialysis: how (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2785-8546.html
 - Section: Selection Guides　Date: 2025-03-27
 - Summary: electrodialysis: 80 A 250 V pulse for electrodialysis: how to choose the rating. 320 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
@@ -970,7 +970,7 @@
 - Section: Fault & Maintenance　Date: 2025-04-01
 - Summary: burn-in testing: 200 A 300 V SCR phase-control for burn-in test: fault checklist. 130 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
 
-## 200 A 300 V high-frequency switching for (2)
+## 200 A 300 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2794-5293.html
 - Section: Technical Q&A　Date: 2025-04-01
 - Summary: burn-in testing: 200 A 300 V high-frequency switching for burn-in testing. 140 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
@@ -980,7 +980,7 @@
 - Section: Selection Guides　Date: 2025-04-02
 - Summary: burn-in testing: 200 A 300 V modular for burn-in testing: sizing notes. 160 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
 
-## 200 A 300 V high-frequency switching for (150 A / 300 V)
+## 200 A 300 V high-frequency switching (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2796-5293.html
 - Section: Application Cases　Date: 2025-04-02
 - Summary: burn-in testing: 200 A 300 V high-frequency switching for burn-in test. 170 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
@@ -995,7 +995,7 @@
 - Section: Fault & Maintenance　Date: 2025-04-03
 - Summary: burn-in testing: 200 A 300 V SCR phase-control for burn-in testing. 190 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.
 
-## 200 A 300 V high-frequency switching for (190 A / 300 V)
+## 200 A 300 V high-frequency switching (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-2799-5293.html
 - Section: Process & Standards　Date: 2025-04-04
 - Summary: burn-in testing: 200 A 300 V high-frequency switching for burn-in test #2. 210 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.

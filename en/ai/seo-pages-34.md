@@ -7,7 +7,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt24-600-4.html
 - title（51）：NH-PLT24-600-4 24 V 600 A metal stripping rectifier
@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt6-20000-9.html
 - title（54）：NH-PLT6-20000-9 6 V 20000 A hardware plating rectifier
@@ -25,7 +25,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-20000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-3.html
 - title（57）：NH-PLT15-3000-3 45 kW 15 V / 3000 A Plating &amp; Surface
@@ -34,7 +34,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-8.html
 - title（54）：NH-PLT12-1000-8 12 V 1000 A hardware plating rectifier
@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/plating-finishing/nh-plt8-300-4.html
 - title（64）：NH-PLT8-300-4 2.4 kW 8 V / 300 A Plating &amp; Surface Finishing
@@ -52,7 +52,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
+- 词数：1241；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-18.html
 - title（51）：NH-PLT250-400-18 250 V 400 A e-coat lines rectifier
@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-84.html
 - title（54）：NH-PLT12-1000-84 12 V 1000 A metal stripping rectifier
@@ -70,7 +70,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-84.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt18-10000-3.html
 - title（56）：NH-PLT18-10000-3 18 V 10000 A hardware plating rectifier
@@ -79,7 +79,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
+- 词数：1231；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-38.html
 - title（50）：NH-PLT12-5000-38 12 V 5000 A hard chrome rectifier
@@ -88,7 +88,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-25.html
 - title（48）：NH-PLT6-1000-25 6 V 1000 A PCB plating rectifier
@@ -97,7 +97,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-17.html
 - title（55）：NH-PLT24-1500-17 24 V 1500 A hardware plating rectifier
@@ -106,7 +106,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-13.html
 - title（55）：NH-PLT12-1000-13 12 V 1000 A hardware plating rectifier
@@ -115,7 +115,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-27.html
 - title（50）：NH-PLT15-3000-27 15 V 3000 A hard chrome rectifier
@@ -124,7 +124,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1229；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-28.html
 - title（48）：NH-PLT12-500-28 12 V 500 A PCB plating rectifier
@@ -133,7 +133,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/plating-finishing/nh-plt18-500-5.html
 - title（64）：NH-PLT18-500-5 9 kW 18 V / 500 A Plating &amp; Surface Finishing
@@ -142,7 +142,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
+- 词数：1231；图片：6
 
 ## /products/plating-finishing/nh-plt8-1500-3.html
 - title（65）：NH-PLT8-1500-3 12 kW 8 V / 1500 A Plating &amp; Surface Finishing
@@ -151,7 +151,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt72-1000ma.html
 - title（66）：NH-PLT72-1000mA 0.07 kW 72 V / 1 A Plating &amp; Surface Finishing
@@ -160,7 +160,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt72-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-29.html
 - title（55）：NH-PLT18-3000-29 18 V 3000 A hardware plating rectifier
@@ -169,7 +169,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-79.html
 - title（54）：NH-PLT12-1000-79 12 V 1000 A metal stripping rectifier
@@ -178,7 +178,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-79.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-4.html
 - title（54）：NH-PLT100-1000-4 100 V 1000 A hard anodising rectifier
@@ -187,7 +187,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1229；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-35.html
 - title（55）：NH-PLT12-1500-35 12 V 1500 A plastics plating rectifier
@@ -196,7 +196,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-24.html
 - title（59）：NH-PLT24-2000-24 24 V 2000 A small-part anodising rectifier
@@ -205,7 +205,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-39.html
 - title（55）：NH-PLT12-1000-39 12 V 1000 A hardware plating rectifier
@@ -214,7 +214,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-39.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-17.html
 - title（56）：NH-PLT24-8000-17 24 V 8000 A profile anodising rectifier
@@ -223,7 +223,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt36-1500-4.html
 - title（54）：NH-PLT36-1500-4 36 V 1500 A hardware plating rectifier
@@ -232,7 +232,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-17.html
 - title（53）：NH-PLT6-5000-17 6 V 5000 A hardware plating rectifier
@@ -241,7 +241,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt6-2000-2.html
 - title（65）：NH-PLT6-2000-2 12 kW 6 V / 2000 A Plating &amp; Surface Finishing
@@ -250,7 +250,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/plating-finishing/nh-plt15-5000.html
 - title（65）：NH-PLT15-5000 75 kW 15 V / 5000 A Plating &amp; Surface Finishing
@@ -259,7 +259,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-27.html
 - title（51）：NH-PLT250-400-27 250 V 400 A e-coat lines rectifier
@@ -268,7 +268,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt12-200.html
 - title（48）：NH-PLT12-200 12 V 200 A diamond wheels rectifier
@@ -277,7 +277,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-8.html
 - title（49）：NH-PLT15-3000-8 15 V 3000 A hard chrome rectifier
@@ -286,7 +286,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-7.html
 - title（52）：NH-PLT80-1500-7 80 V 1500 A hard anodising rectifier
@@ -295,7 +295,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-4.html
 - title（58）：NH-PLT24-2000-4 24 V 2000 A small-part anodising rectifier
@@ -304,7 +304,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt48-20000-5.html
 - title（60）：NH-PLT48-20000-5 960 kW 48 V / 20000 A Plating &amp; Surface
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-19.html
 - title（55）：NH-PLT18-2000-19 18 V 2000 A plastics plating rectifier
@@ -322,7 +322,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-25.html
 - title（59）：NH-PLT24-2000-25 24 V 2000 A small-part anodising rectifier
@@ -331,7 +331,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-33.html
 - title（51）：NH-PLT300-300-33 300 V 300 A e-coat lines rectifier
@@ -340,7 +340,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-34.html
 - title（51）：NH-PLT15-500-34 15 V 500 A electroforming rectifier
@@ -349,7 +349,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1198；图片：6
+- 词数：1201；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-9.html
 - title（57）：NH-PLT500-100-9 500 V 100 A micro-arc oxidation rectifier
@@ -358,7 +358,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-14.html
 - title（48）：NH-PLT12-500-14 12 V 500 A PCB plating rectifier
@@ -367,7 +367,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt8-300.html
 - title（62）：NH-PLT8-300 2.4 kW 8 V / 300 A Plating &amp; Surface Finishing
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1228；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-17.html
 - title（55）：NH-PLT15-2000-17 15 V 2000 A hardware plating rectifier
@@ -385,7 +385,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-28.html
 - title（53）：NH-PLT12-800-28 12 V 800 A plastics plating rectifier
@@ -394,7 +394,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt36-1000-5.html
 - title（54）：NH-PLT36-1000-5 36 V 1000 A hardware plating rectifier
@@ -403,7 +403,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1197；图片：6
+- 词数：1200；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-2.html
 - title（60）：NH-PLT24-25000-2 600 kW 24 V / 25000 A Plating &amp; Surface
@@ -412,7 +412,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-58.html
 - title（50）：NH-PLT18-2000-58 18 V 2000 A hard chrome rectifier
@@ -421,7 +421,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-58.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-51.html
 - title（53）：NH-PLT12-500-51 12 V 500 A hardware plating rectifier
@@ -430,7 +430,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-51.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt6-15000-9.html
 - title（54）：NH-PLT6-15000-9 6 V 15000 A hardware plating rectifier
@@ -439,7 +439,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-15000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-38.html
 - title（50）：NH-PLT15-3000-38 15 V 3000 A hard chrome rectifier
@@ -448,7 +448,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-18.html
 - title（58）：NH-PLT500-100-18 500 V 100 A micro-arc oxidation rectifier
@@ -457,7 +457,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt6-30000.html
 - title（66）：NH-PLT6-30000 180 kW 6 V / 30000 A Plating &amp; Surface Finishing
@@ -466,7 +466,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
+- 词数：1231；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-29.html
 - title（58）：NH-PLT12-1500-29 12 V 1500 A zinc-nickel plating rectifier
@@ -475,7 +475,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt6-15000-4.html
 - title（57）：NH-PLT6-15000-4 90 kW 6 V / 15000 A Plating &amp; Surface
@@ -484,7 +484,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-31.html
 - title（50）：NH-PLT12-5000-31 12 V 5000 A hard chrome rectifier
@@ -493,7 +493,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-48.html
 - title（53）：NH-PLT18-800-48 18 V 800 A hardware plating rectifier
@@ -502,7 +502,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-48.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-20.html
 - title（50）：NH-PLT15-3000-20 15 V 3000 A hard chrome rectifier
@@ -511,7 +511,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-40.html
 - title（49）：NH-PLT12-300-40 12 V 300 A e-coat lines rectifier
@@ -520,7 +520,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-8.html
 - title（52）：NH-PLT6-5000-8 6 V 5000 A hardware plating rectifier
@@ -529,7 +529,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-12.html
 - title（55）：NH-PLT24-1500-12 24 V 1500 A hardware plating rectifier
@@ -538,7 +538,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000-23.html
 - title（58）：NH-PLT22-10000-23 22 V 10000 A profile anodising rectifier
@@ -547,7 +547,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1228；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-2.html
 - title（50）：NH-PLT15-150-2 15 V 150 A diamond wheels rectifier
@@ -556,7 +556,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/plating-finishing/nh-plt500-0p5a.html
 - title（51）：NH-PLT500-0.5A 500 V 0.5 A powder coating rectifier
@@ -565,7 +565,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-24.html
 - title（55）：NH-PLT15-2000-24 15 V 2000 A hardware plating rectifier
@@ -574,7 +574,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-28.html
 - title（55）：NH-PLT12-1000-28 12 V 1000 A hardware plating rectifier
@@ -583,7 +583,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-12.html
 - title（55）：NH-PLT15-1200-12 15 V 1200 A plastics plating rectifier
@@ -592,7 +592,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt12-30000-2.html
 - title（60）：NH-PLT12-30000-2 360 kW 12 V / 30000 A Plating &amp; Surface
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-30000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/plating-finishing/nh-plt60-2000-12.html
 - title（53）：NH-PLT60-2000-12 60 V 2000 A hard anodising rectifier
@@ -610,7 +610,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-30.html
 - title（56）：NH-PLT750-30-30 750 V 30 A micro-arc oxidation rectifier
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-18.html
 - title（55）：NH-PLT100-1000-18 100 V 1000 A hard anodising rectifier
@@ -628,7 +628,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1229；图片：6
 
 ## /products/plating-finishing/nh-plt8-300-5.html
 - title（50）：NH-PLT8-300-5 8 V 300 A hardware plating rectifier
@@ -637,7 +637,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/page-10.html
 - title（65）：Plating &amp; Surface Finishing Rectifiers — p.10 | Nenghua Power
@@ -655,7 +655,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-38.html
 - title（50）：NH-PLT18-2000-38 18 V 2000 A hard chrome rectifier
@@ -664,7 +664,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-7.html
 - title（50）：NH-PLT400-200-7 400 V 200 A e-coat lines rectifier
@@ -673,7 +673,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt18-5000-2.html
 - title（57）：NH-PLT18-5000-2 90 kW 18 V / 5000 A Plating &amp; Surface
@@ -682,7 +682,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-13.html
 - title（56）：NH-PLT24-8000-13 24 V 8000 A profile anodising rectifier
@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt6-3000-8.html
 - title（47）：NH-PLT6-3000-8 6 V 3000 A hard chrome rectifier
@@ -700,7 +700,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-31.html
 - title（53）：NH-PLT12-800-31 12 V 800 A plastics plating rectifier
@@ -709,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-32.html
 - title（56）：NH-PLT750-30-32 750 V 30 A micro-arc oxidation rectifier
@@ -718,7 +718,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-45.html
 - title（53）：NH-PLT12-800-45 12 V 800 A plastics plating rectifier
@@ -727,7 +727,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-45.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-25.html
 - title（55）：NH-PLT15-2000-25 15 V 2000 A hardware plating rectifier
@@ -736,7 +736,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-14.html
 - title（51）：NH-PLT400-200-14 400 V 200 A e-coat lines rectifier
@@ -745,7 +745,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt18-5000-5.html
 - title（57）：NH-PLT18-5000-5 90 kW 18 V / 5000 A Plating &amp; Surface
@@ -754,7 +754,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/plating-finishing/nh-plt80-2000.html
 - title（52）：NH-PLT80-2000 80 V 2000 A electro-cleaning rectifier
@@ -763,7 +763,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-37.html
 - title（48）：NH-PLT18-800-37 18 V 800 A PCB plating rectifier
@@ -772,7 +772,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-3.html
 - title（52）：NH-PLT80-1500-3 80 V 1500 A hard anodising rectifier
@@ -781,7 +781,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-43.html
 - title（55）：NH-PLT24-2000-43 24 V 2000 A colour anodising rectifier
@@ -790,7 +790,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-43.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-29.html
 - title（56）：NH-PLT24-5000-29 24 V 5000 A profile anodising rectifier
@@ -799,7 +799,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-5.html
 - title（55）：NH-PLT24-5000-5 24 V 5000 A profile anodising rectifier
@@ -808,7 +808,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt12-30000-3.html
 - title（60）：NH-PLT12-30000-3 360 kW 12 V / 30000 A Plating &amp; Surface
@@ -817,7 +817,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-30000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/page-22.html
 - title（65）：Plating &amp; Surface Finishing Rectifiers — p.22 | Nenghua Power
@@ -835,7 +835,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-23.html
 - title（51）：NH-PLT250-400-23 250 V 400 A e-coat lines rectifier
@@ -844,7 +844,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt8-300-6.html
 - title（51）：NH-PLT8-300-6 8 V 300 A profile anodising rectifier
@@ -853,7 +853,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-300-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/plating-finishing/nh-plt8-25000-3.html
 - title（54）：NH-PLT8-25000-3 8 V 25000 A hardware plating rectifier
@@ -862,7 +862,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-14.html
 - title（58）：NH-PLT12-1500-14 12 V 1500 A zinc-nickel plating rectifier
@@ -871,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-33.html
 - title（51）：NH-PLT250-400-33 250 V 400 A e-coat lines rectifier
@@ -880,7 +880,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-4.html
 - title（55）：NH-PLT24-5000-4 24 V 5000 A profile anodising rectifier
@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt24-30000.html
 - title（58）：NH-PLT24-30000 720 kW 24 V / 30000 A Plating &amp; Surface
@@ -898,7 +898,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1229；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-46.html
 - title（55）：NH-PLT12-5000-46 12 V 5000 A electro-cleaning rectifier
@@ -907,7 +907,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-46.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt48-1000-3.html
 - title（57）：NH-PLT48-1000-3 48 kW 48 V / 1000 A Plating &amp; Surface
@@ -916,7 +916,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-13.html
 - title（51）：NH-PLT15-500-13 15 V 500 A electroforming rectifier
@@ -925,7 +925,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1198；图片：6
+- 词数：1201；图片：6
 
 ## /products/plating-finishing/nh-plt15-150.html
 - title（48）：NH-PLT15-150 15 V 150 A diamond wheels rectifier
@@ -934,7 +934,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 ## /products/plating-finishing/nh-plt18-500-6.html
 - title（52）：NH-PLT18-500-6 18 V 500 A hardware plating rectifier
@@ -943,7 +943,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-3.html
 - title（55）：NH-PLT24-5000-3 24 V 5000 A profile anodising rectifier
@@ -952,7 +952,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-35.html
 - title（51）：NH-PLT12-300-35 12 V 300 A electroforming rectifier
@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/plating-finishing/nh-plt48-1000-2.html
 - title（57）：NH-PLT48-1000-2 48 kW 48 V / 1000 A Plating &amp; Surface
@@ -970,7 +970,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-41.html
 - title（50）：NH-PLT15-3000-41 15 V 3000 A hard chrome rectifier
@@ -979,7 +979,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-41.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-22.html
 - title（55）：NH-PLT100-1000-22 100 V 1000 A hard anodising rectifier
@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-69.html
 - title（53）：NH-PLT12-500-69 12 V 500 A hardware plating rectifier
@@ -997,7 +997,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-69.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt60-3000ma.html
 - title（66）：NH-PLT60-3000mA 0.18 kW 60 V / 3 A Plating &amp; Surface Finishing
@@ -1006,7 +1006,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-14.html
 - title（55）：NH-PLT100-1000-14 100 V 1000 A hard anodising rectifier
@@ -1015,7 +1015,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-28.html
 - title（51）：NH-PLT12-200-28 12 V 200 A diamond wheels rectifier
@@ -1024,7 +1024,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-2.html
 - title（57）：NH-PLT15-3000-2 45 kW 15 V / 3000 A Plating &amp; Surface
@@ -1033,7 +1033,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-9.html
 - title（54）：NH-PLT15-1200-9 15 V 1200 A plastics plating rectifier
@@ -1042,7 +1042,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-33.html
 - title（58）：NH-PLT15-1000-33 15 V 1000 A zinc-nickel plating rectifier
@@ -1051,7 +1051,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-11.html
 - title（58）：NH-PLT15-1000-11 15 V 1000 A zinc-nickel plating rectifier
@@ -1060,7 +1060,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-13.html
 - title（51）：NH-PLT12-300-13 12 V 300 A electroforming rectifier
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-53.html
 - title（54）：NH-PLT12-1000-53 12 V 1000 A metal stripping rectifier
@@ -1078,7 +1078,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-53.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-35.html
 - title（48）：NH-PLT12-500-35 12 V 500 A PCB plating rectifier
@@ -1087,7 +1087,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-8.html
 - title（57）：NH-PLT15-1000-8 15 V 1000 A zinc-nickel plating rectifier
@@ -1096,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt12-15000-4.html
 - title（56）：NH-PLT12-15000-4 12 V 15000 A electro-cleaning rectifier
@@ -1105,7 +1105,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-20.html
 - title（58）：NH-PLT15-1000-20 15 V 1000 A zinc-nickel plating rectifier
@@ -1114,7 +1114,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-33.html
 - title（48）：NH-PLT18-800-33 18 V 800 A PCB plating rectifier
@@ -1123,7 +1123,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-31.html
 - title（55）：NH-PLT15-1200-31 15 V 1200 A plastics plating rectifier
@@ -1132,7 +1132,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-5.html
 - title（54）：NH-PLT24-1500-5 24 V 1500 A hardware plating rectifier
@@ -1141,7 +1141,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt6-25000-3.html
 - title（58）：NH-PLT6-25000-3 150 kW 6 V / 25000 A Plating &amp; Surface
@@ -1150,7 +1150,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-63.html
 - title（53）：NH-PLT12-500-63 12 V 500 A hardware plating rectifier
@@ -1159,7 +1159,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-63.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-8.html
 - title（54）：NH-PLT15-1200-8 15 V 1200 A plastics plating rectifier
@@ -1168,7 +1168,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt24-600-3.html
 - title（51）：NH-PLT24-600-3 24 V 600 A metal stripping rectifier
@@ -1177,7 +1177,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-7.html
 - title（49）：NH-PLT12-5000-7 12 V 5000 A hard chrome rectifier
@@ -1186,7 +1186,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-41.html
 - title（48）：NH-PLT12-500-41 12 V 500 A PCB plating rectifier
@@ -1195,7 +1195,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-41.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-19.html
 - title（59）：NH-PLT30-1000-19 30 V 1000 A small-part anodising rectifier
@@ -1204,7 +1204,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt12-3000-6.html
 - title（54）：NH-PLT12-3000-6 12 V 3000 A hardware plating rectifier
@@ -1213,7 +1213,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-19.html
 - title（51）：NH-PLT15-150-19 15 V 150 A diamond wheels rectifier
@@ -1222,7 +1222,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-11.html
 - title（56）：NH-PLT24-5000-11 24 V 5000 A profile anodising rectifier
@@ -1231,7 +1231,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-10.html
 - title（51）：NH-PLT250-400-10 250 V 400 A e-coat lines rectifier
@@ -1240,7 +1240,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-17.html
 - title（51）：NH-PLT400-200-17 400 V 200 A e-coat lines rectifier
@@ -1249,7 +1249,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-2.html
 - title（57）：NH-PLT18-3000-2 54 kW 18 V / 3000 A Plating &amp; Surface
@@ -1258,7 +1258,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt18-1500-12.html
 - title（55）：NH-PLT18-1500-12 18 V 1500 A hardware plating rectifier
@@ -1267,7 +1267,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1500-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-32.html
 - title（55）：NH-PLT12-1000-32 12 V 1000 A hardware plating rectifier
@@ -1276,7 +1276,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-8.html
 - title（54）：NH-PLT24-1500-8 24 V 1500 A hardware plating rectifier
@@ -1285,7 +1285,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-25.html
 - title（56）：NH-PLT20-6000-25 20 V 6000 A profile anodising rectifier
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt24-300-3.html
 - title（50）：NH-PLT24-300-3 24 V 300 A hard anodising rectifier
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-7.html
 - title（56）：NH-PLT24-25000-7 24 V 25000 A hardware plating rectifier
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt48-800-5.html
 - title（57）：NH-PLT48-800-5 38.4 kW 48 V / 800 A Plating &amp; Surface
@@ -1321,7 +1321,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-40.html
 - title（53）：NH-PLT15-500-40 15 V 500 A hardware plating rectifier
@@ -1330,7 +1330,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-25.html
 - title（53）：NH-PLT12-800-25 12 V 800 A plastics plating rectifier
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-20.html
 - title（53）：NH-PLT6-5000-20 6 V 5000 A hardware plating rectifier
@@ -1348,7 +1348,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt36-8000.html
 - title（66）：NH-PLT36-8000 288 kW 36 V / 8000 A Plating &amp; Surface Finishing
@@ -1357,7 +1357,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
+- 词数：1241；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-23.html
 - title（50）：NH-PLT12-5000-23 12 V 5000 A hard chrome rectifier
@@ -1366,7 +1366,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-21.html
 - title（59）：NH-PLT24-2000-21 24 V 2000 A small-part anodising rectifier
@@ -1375,7 +1375,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-21.html
 - title（55）：NH-PLT18-2000-21 18 V 2000 A plastics plating rectifier
@@ -1384,7 +1384,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-4.html
 - title（58）：NH-PLT24-8000-4 192 kW 24 V / 8000 A Plating &amp; Surface
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-10.html
 - title（56）：NH-PLT24-8000-10 24 V 8000 A profile anodising rectifier
@@ -1402,7 +1402,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-26.html
 - title（58）：NH-PLT15-1000-26 15 V 1000 A zinc-nickel plating rectifier
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-54.html
 - title（50）：NH-PLT18-2000-54 18 V 2000 A hard chrome rectifier
@@ -1420,7 +1420,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-54.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-6.html
 - title（54）：NH-PLT15-2000-6 15 V 2000 A hardware plating rectifier
@@ -1429,7 +1429,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt600-50-11.html
 - title（56）：NH-PLT600-50-11 600 V 50 A micro-arc oxidation rectifier
@@ -1438,7 +1438,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-50-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt12-3000-7.html
 - title（55）：NH-PLT12-3000-7 12 V 3000 A profile anodising rectifier
@@ -1447,7 +1447,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-31.html
 - title（51）：NH-PLT250-400-31 250 V 400 A e-coat lines rectifier
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-9.html
 - title（57）：NH-PLT24-25000-9 24 V 25000 A profile anodising rectifier
@@ -1465,7 +1465,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-60.html
 - title（53）：NH-PLT12-500-60 12 V 500 A hardware plating rectifier
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-60.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-16.html
 - title（55）：NH-PLT12-1000-16 12 V 1000 A hardware plating rectifier
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
+- 词数：1232；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-33.html
 - title（50）：NH-PLT15-3000-33 15 V 3000 A hard chrome rectifier
@@ -1492,7 +1492,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt12-20000-5.html
 - title（56）：NH-PLT12-20000-5 12 V 20000 A hardware plating rectifier
@@ -1501,7 +1501,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt6-300-3.html
 - title（50）：NH-PLT6-300-3 6 V 300 A hardware plating rectifier
@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1202；图片：6
+- 词数：1205；图片：6
 
 ## /products/plating-finishing/nh-plt6-1500-3.html
 - title（64）：NH-PLT6-1500-3 9 kW 6 V / 1500 A Plating &amp; Surface Finishing
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/plating-finishing/nh-plt20-3000-6.html
 - title（54）：NH-PLT20-3000-6 20 V 3000 A colour anodising rectifier
@@ -1528,7 +1528,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-31.html
 - title（55）：NH-PLT18-3000-31 18 V 3000 A hardware plating rectifier
@@ -1537,7 +1537,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-35.html
 - title（55）：NH-PLT24-1500-35 24 V 1500 A hardware plating rectifier
@@ -1546,7 +1546,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt48-20000-4.html
 - title（60）：NH-PLT48-20000-4 960 kW 48 V / 20000 A Plating &amp; Surface
@@ -1555,7 +1555,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt36-300-8.html
 - title（50）：NH-PLT36-300-8 36 V 300 A hard anodising rectifier
@@ -1564,7 +1564,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-300-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-10.html
 - title（53）：NH-PLT12-800-10 12 V 800 A plastics plating rectifier
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-2.html
 - title（66）：NH-PLT12-300-2 3.6 kW 12 V / 300 A Plating &amp; Surface Finishing
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-6.html
 - title（50）：NH-PLT15-150-6 15 V 150 A diamond wheels rectifier
@@ -1591,7 +1591,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-9.html
 - title（49）：NH-PLT12-5000-9 12 V 5000 A hard chrome rectifier
@@ -1600,7 +1600,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt48-20000-7.html
 - title（60）：NH-PLT48-20000-7 960 kW 48 V / 20000 A Plating &amp; Surface
@@ -1609,7 +1609,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-20000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-42.html
 - title（48）：NH-PLT12-500-42 12 V 500 A PCB plating rectifier
@@ -1618,7 +1618,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1202；图片：6
+- 词数：1205；图片：6
 
 ## /products/plating-finishing/nh-plt80-2000-2.html
 - title（54）：NH-PLT80-2000-2 80 V 2000 A electro-cleaning rectifier
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-32.html
 - title（51）：NH-PLT15-500-32 15 V 500 A electroforming rectifier
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-3.html
 - title（57）：NH-PLT15-1000-3 15 kW 15 V / 1000 A Plating &amp; Surface
@@ -1645,7 +1645,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-6.html
 - title（50）：NH-PLT15-500-6 15 V 500 A electroforming rectifier
@@ -1654,7 +1654,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt15-5000-7.html
 - title（54）：NH-PLT15-5000-7 15 V 5000 A hardware plating rectifier
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-2.html
 - title（50）：NH-PLT300-300-2 300 V 300 A e-coat lines rectifier
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-15.html
 - title（58）：NH-PLT500-100-15 500 V 100 A micro-arc oxidation rectifier
@@ -1681,7 +1681,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/plating-finishing/nh-plt6-8000-5.html
 - title（52）：NH-PLT6-8000-5 6 V 8000 A hardware plating rectifier
@@ -1690,7 +1690,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-15.html
 - title（55）：NH-PLT24-1500-15 24 V 1500 A hardware plating rectifier
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1219；图片：6
+- 词数：1222；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-9.html
 - title（54）：NH-PLT15-2000-9 15 V 2000 A hardware plating rectifier
@@ -1708,7 +1708,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-11.html
 - title（57）：NH-PLT24-25000-11 24 V 25000 A plastics plating rectifier
@@ -1717,7 +1717,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-42.html
 - title（56）：NH-PLT15-3000-42 15 V 3000 A profile anodising rectifier
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-4.html
 - title（50）：NH-PLT12-200-4 12 V 200 A diamond wheels rectifier
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt60-10000.html
 - title（54）：NH-PLT60-10000 60 V 10000 A electro-cleaning rectifier
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt36-2000-7.html
 - title（54）：NH-PLT36-2000-7 36 V 2000 A plastics plating rectifier
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-28.html
 - title（51）：NH-PLT250-400-28 250 V 400 A e-coat lines rectifier
@@ -1762,7 +1762,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt6-10000-3.html
 - title（57）：NH-PLT6-10000-3 60 kW 6 V / 10000 A Plating &amp; Surface
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/plating-finishing/nh-plt6-15000-10.html
 - title（56）：NH-PLT6-15000-10 6 V 15000 A profile anodising rectifier
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-15000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-3.html
 - title（54）：NH-PLT18-2000-3 18 V 2000 A plastics plating rectifier
@@ -1789,7 +1789,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-2.html
 - title（58）：NH-PLT24-2000-2 24 V 2000 A small-part anodising rectifier
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-22.html
 - title（51）：NH-PLT12-300-22 12 V 300 A electroforming rectifier
@@ -1807,7 +1807,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1198；图片：6
+- 词数：1201；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-24.html
 - title（55）：NH-PLT18-2000-24 18 V 2000 A plastics plating rectifier
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-13.html
 - title（55）：NH-PLT100-1000-13 100 V 1000 A hard anodising rectifier
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
+- 词数：1231；图片：6
 
 ## /products/plating-finishing/nh-plt48-800-2.html
 - title（57）：NH-PLT48-800-2 38.4 kW 48 V / 800 A Plating &amp; Surface
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt12-8000-6.html
 - title（54）：NH-PLT12-8000-6 12 V 8000 A hardware plating rectifier
@@ -1843,7 +1843,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt18-1500-9.html
 - title（54）：NH-PLT18-1500-9 18 V 1500 A plastics plating rectifier
@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-2.html
 - title（55）：NH-PLT20-6000-2 20 V 6000 A profile anodising rectifier
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1219；图片：6
+- 词数：1222；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-7.html
 - title（49）：NH-PLT15-3000-7 15 V 3000 A hard chrome rectifier
@@ -1870,7 +1870,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-31.html
 - title（56）：NH-PLT20-6000-31 20 V 6000 A profile anodising rectifier
@@ -1879,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-18.html
 - title（56）：NH-PLT24-8000-18 24 V 8000 A profile anodising rectifier
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-34.html
 - title（50）：NH-PLT15-3000-34 15 V 3000 A hard chrome rectifier
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000-29.html
 - title（58）：NH-PLT22-10000-29 22 V 10000 A profile anodising rectifier
@@ -1906,7 +1906,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1219；图片：6
+- 词数：1222；图片：6
 
 ## /products/plating-finishing/nh-plt15-800-5.html
 - title（52）：NH-PLT15-800-5 15 V 800 A plastics plating rectifier
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/plating-finishing/nh-plt800-50.html
 - title（63）：NH-PLT800-50 40 kW 800 V / 50 A Plating &amp; Surface Finishing
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt800-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-37.html
 - title（55）：NH-PLT24-1500-37 24 V 1500 A hardware plating rectifier
@@ -1933,7 +1933,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-7.html
 - title（50）：NH-PLT300-300-7 300 V 300 A e-coat lines rectifier
@@ -1942,7 +1942,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt48-3000-6.html
 - title（54）：NH-PLT48-3000-6 48 V 3000 A hardware plating rectifier
@@ -1951,7 +1951,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt72-2000ma.html
 - title（66）：NH-PLT72-2000mA 0.14 kW 72 V / 2 A Plating &amp; Surface Finishing
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt72-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
+- 词数：1232；图片：6
 
 ## /products/plating-finishing/nh-plt8-3000-12.html
 - title（54）：NH-PLT8-3000-12 8 V 3000 A profile anodising rectifier
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-3000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-61.html
 - title（53）：NH-PLT12-500-61 12 V 500 A hardware plating rectifier
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-61.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt72-20.html
 - title（63）：NH-PLT72-20 1.44 kW 72 V / 20 A Plating &amp; Surface Finishing
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt72-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-3.html
 - title（60）：NH-PLT24-25000-3 600 kW 24 V / 25000 A Plating &amp; Surface
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/plating-finishing/nh-plt24-3000-3.html
 - title（57）：NH-PLT24-3000-3 72 kW 24 V / 3000 A Plating &amp; Surface
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-56.html
 - title（54）：NH-PLT12-1000-56 12 V 1000 A metal stripping rectifier
@@ -2014,7 +2014,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-56.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-18.html
 - title（56）：NH-PLT750-30-18 750 V 30 A micro-arc oxidation rectifier
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-32.html
 - title（48）：NH-PLT12-500-32 12 V 500 A PCB plating rectifier
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-25.html
 - title（51）：NH-PLT12-200-25 12 V 200 A diamond wheels rectifier
@@ -2041,7 +2041,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt24-500-3.html
 - title（65）：NH-PLT24-500-3 12 kW 24 V / 500 A Plating &amp; Surface Finishing
@@ -2050,7 +2050,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt48-20000-8.html
 - title（60）：NH-PLT48-20000-8 960 kW 48 V / 20000 A Plating &amp; Surface
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/plating-finishing/nh-plt500-50.html
 - title（63）：NH-PLT500-50 25 kW 500 V / 50 A Plating &amp; Surface Finishing
@@ -2068,7 +2068,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/plating-finishing/nh-plt12-20000.html
 - title（58）：NH-PLT12-20000 240 kW 12 V / 20000 A Plating &amp; Surface
@@ -2077,7 +2077,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-34.html
 - title（53）：NH-PLT12-800-34 12 V 800 A plastics plating rectifier
@@ -2086,7 +2086,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-15.html
 - title（53）：NH-PLT12-800-15 12 V 800 A plastics plating rectifier
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-29.html
 - title（56）：NH-PLT750-30-29 750 V 30 A micro-arc oxidation rectifier
@@ -2104,7 +2104,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-15.html
 - title（50）：NH-PLT15-3000-15 15 V 3000 A hard chrome rectifier
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt6-300-2.html
 - title（64）：NH-PLT6-300-2 1.8 kW 6 V / 300 A Plating &amp; Surface Finishing
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-38.html
 - title（51）：NH-PLT12-300-38 12 V 300 A electroforming rectifier
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-9.html
 - title（55）：NH-PLT24-5000-9 24 V 5000 A profile anodising rectifier
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/plating-finishing/nh-plt24-30000-3.html
 - title（60）：NH-PLT24-30000-3 720 kW 24 V / 30000 A Plating &amp; Surface
@@ -2149,7 +2149,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-30000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-26.html
 - title（55）：NH-PLT15-1200-26 15 V 1200 A plastics plating rectifier
@@ -2158,7 +2158,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt36-300-2.html
 - title（57）：NH-PLT36-300-2 10.8 kW 36 V / 300 A Plating &amp; Surface
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-2.html
 - title（52）：NH-PLT80-1500-2 80 V 1500 A hard anodising rectifier
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt20-3000-2.html
 - title（54）：NH-PLT20-3000-2 20 V 3000 A colour anodising rectifier
@@ -2185,7 +2185,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt18-20000.html
 - title（58）：NH-PLT18-20000 360 kW 18 V / 20000 A Plating &amp; Surface
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt24-3000-8.html
 - title（54）：NH-PLT24-3000-8 24 V 3000 A hardware plating rectifier
@@ -2203,7 +2203,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt60-2000-26.html
 - title（53）：NH-PLT60-2000-26 60 V 2000 A hard anodising rectifier
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt60-2000-3.html
 - title（52）：NH-PLT60-2000-3 60 V 2000 A hard anodising rectifier
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1219；图片：6
+- 词数：1222；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-6.html
 - title（57）：NH-PLT12-1500-6 12 V 1500 A zinc-nickel plating rectifier
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-81.html
 - title（54）：NH-PLT12-1000-81 12 V 1000 A metal stripping rectifier
@@ -2239,7 +2239,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-81.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-22.html
 - title（53）：NH-PLT6-5000-22 6 V 5000 A hardware plating rectifier
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-16.html
 - title（51）：NH-PLT300-300-16 300 V 300 A e-coat lines rectifier
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/plating-finishing/nh-plt80-100-2.html
 - title（64）：NH-PLT80-100-2 8 kW 80 V / 100 A Plating &amp; Surface Finishing
@@ -2266,7 +2266,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/nh-plt20-3000-24.html
 - title（55）：NH-PLT20-3000-24 20 V 3000 A colour anodising rectifier
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt60-100-2.html
 - title（50）：NH-PLT60-100-2 60 V 100 A powder coating rectifier
@@ -2284,7 +2284,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1202；图片：6
+- 词数：1205；图片：6
 
 ## /products/plating-finishing/nh-plt36-800-2.html
 - title（57）：NH-PLT36-800-2 28.8 kW 36 V / 800 A Plating &amp; Surface
@@ -2293,7 +2293,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-3.html
 - title（55）：NH-PLT750-30-3 750 V 30 A micro-arc oxidation rectifier
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt24-600-12.html
 - title（52）：NH-PLT24-600-12 24 V 600 A metal stripping rectifier
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt8-10000.html
 - title（65）：NH-PLT8-10000 80 kW 8 V / 10000 A Plating &amp; Surface Finishing
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/plating-finishing/nh-plt24-800-3.html
 - title（53）：NH-PLT24-800-3 24 V 800 A profile anodising rectifier
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-800-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt6-800-6.html
 - title（64）：NH-PLT6-800-6 4.8 kW 6 V / 800 A Plating &amp; Surface Finishing
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-800-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt6-3000-5.html
 - title（47）：NH-PLT6-3000-5 6 V 3000 A hard chrome rectifier
@@ -2347,7 +2347,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-13.html
 - title（58）：NH-PLT500-100-13 500 V 100 A micro-arc oxidation rectifier
@@ -2356,7 +2356,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt150-500ma-2.html
 - title（61）：NH-PLT150-500mA-2 0.07 kW 150 V / 0.5 A Plating &amp; Surface
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt150-500ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-20.html
 - title（51）：NH-PLT12-300-20 12 V 300 A electroforming rectifier
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt80-20000.html
 - title（54）：NH-PLT80-20000 80 V 20000 A electro-cleaning rectifier
@@ -2383,7 +2383,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-10.html
 - title（59）：NH-PLT30-1000-10 30 V 1000 A small-part anodising rectifier
@@ -2392,7 +2392,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt15-500.html
 - title（64）：NH-PLT15-500 7.5 kW 15 V / 500 A Plating &amp; Surface Finishing
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-42.html
 - title（53）：NH-PLT6-1000-42 6 V 1000 A hardware plating rectifier
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-13.html
 - title（50）：NH-PLT15-3000-13 15 V 3000 A hard chrome rectifier
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt8-15000-5.html
 - title（54）：NH-PLT8-15000-5 8 V 15000 A plastics plating rectifier
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt800-2a.html
 - title（47）：NH-PLT800-2A 800 V 2 A powder coating rectifier
@@ -2437,7 +2437,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt800-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-69.html
 - title（54）：NH-PLT12-1000-69 12 V 1000 A metal stripping rectifier
@@ -2446,7 +2446,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-69.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-34.html
 - title（51）：NH-PLT12-300-34 12 V 300 A electroforming rectifier
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/plating-finishing/nh-plt48-8000-3.html
 - title（58）：NH-PLT48-8000-3 384 kW 48 V / 8000 A Plating &amp; Surface
@@ -2464,7 +2464,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-19.html
 - title（55）：NH-PLT12-1000-19 12 V 1000 A hardware plating rectifier
@@ -2473,7 +2473,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt15-800-7.html
 - title（52）：NH-PLT15-800-7 15 V 800 A hardware plating rectifier
@@ -2482,7 +2482,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-800-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1196；图片：6
+- 词数：1199；图片：6
 
 ## /products/plating-finishing/nh-plt8-5000-6.html
 - title（50）：NH-PLT8-5000-6 8 V 5000 A hard anodising rectifier
@@ -2491,7 +2491,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-5000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt48-25000-2.html
 - title（56）：NH-PLT48-25000-2 48 V 25000 A hardware plating rectifier
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-7.html
 - title（57）：NH-PLT12-1500-7 12 V 1500 A zinc-nickel plating rectifier
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-13.html
 - title（53）：NH-PLT6-5000-13 6 V 5000 A hardware plating rectifier
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt6-1500-7.html
 - title（48）：NH-PLT6-1500-7 6 V 1500 A e-coat lines rectifier
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-13.html
 - title（56）：NH-PLT20-6000-13 20 V 6000 A profile anodising rectifier
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt15-5000-2.html
 - title（57）：NH-PLT15-5000-2 75 kW 15 V / 5000 A Plating &amp; Surface
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt6-1500-8.html
 - title（48）：NH-PLT6-1500-8 6 V 1500 A e-coat lines rectifier
@@ -2554,7 +2554,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/plating-finishing/nh-plt18-500-3.html
 - title（64）：NH-PLT18-500-3 9 kW 18 V / 500 A Plating &amp; Surface Finishing
@@ -2563,7 +2563,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-18.html
 - title（56）：NH-PLT20-6000-18 20 V 6000 A profile anodising rectifier
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt15-1500.html
 - title（57）：NH-PLT15-1500 22.5 kW 15 V / 1500 A Plating &amp; Surface
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-88.html
 - title（56）：NH-PLT12-1000-88 12 V 1000 A profile anodising rectifier
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-88.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-48.html
 - title（53）：NH-PLT12-500-48 12 V 500 A hardware plating rectifier
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-48.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt36-25000-2.html
 - title（60）：NH-PLT36-25000-2 900 kW 36 V / 25000 A Plating &amp; Surface
@@ -2608,7 +2608,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-29.html
 - title（48）：NH-PLT12-500-29 12 V 500 A PCB plating rectifier
@@ -2617,7 +2617,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt6-800-8.html
 - title（48）：NH-PLT6-800-8 6 V 800 A hard anodising rectifier
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-800-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-6.html
 - title（60）：NH-PLT24-25000-6 600 kW 24 V / 25000 A Plating &amp; Surface
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/plating-finishing/nh-plt18-500-4.html
 - title（64）：NH-PLT18-500-4 9 kW 18 V / 500 A Plating &amp; Surface Finishing
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-30.html
 - title（56）：NH-PLT24-5000-30 24 V 5000 A profile anodising rectifier
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-22.html
 - title（55）：NH-PLT18-3000-22 18 V 3000 A hardware plating rectifier
@@ -2662,7 +2662,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-12.html
 - title（58）：NH-PLT500-100-12 500 V 100 A micro-arc oxidation rectifier
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt6-1500-9.html
 - title（53）：NH-PLT6-1500-9 6 V 1500 A profile anodising rectifier
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt12-30000.html
 - title（58）：NH-PLT12-30000 360 kW 12 V / 30000 A Plating &amp; Surface
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-9.html
 - title（58）：NH-PLT30-1000-9 30 V 1000 A small-part anodising rectifier
@@ -2698,7 +2698,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt36-8000-4.html
 - title（54）：NH-PLT36-8000-4 36 V 8000 A hardware plating rectifier
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/plating-finishing/nh-plt18-1500-11.html
 - title（55）：NH-PLT18-1500-11 18 V 1500 A hardware plating rectifier
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-7.html
 - title（55）：NH-PLT750-30-7 750 V 30 A micro-arc oxidation rectifier
@@ -2725,7 +2725,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt36-10000-7.html
 - title（56）：NH-PLT36-10000-7 36 V 10000 A plastics plating rectifier
@@ -2734,7 +2734,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-10000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000.html
 - title（52）：NH-PLT100-1000 100 V 1000 A hard anodising rectifier
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt18-20000-8.html
 - title（56）：NH-PLT18-20000-8 18 V 20000 A hardware plating rectifier
@@ -2752,7 +2752,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-4.html
 - title（50）：NH-PLT15-150-4 15 V 150 A diamond wheels rectifier
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt15-10-2.html
 - title（65）：NH-PLT15-10-2 0.15 kW 15 V / 10 A Plating &amp; Surface Finishing
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
+- 词数：1232；图片：6
 
 ## /products/plating-finishing/nh-plt48-3000.html
 - title（66）：NH-PLT48-3000 144 kW 48 V / 3000 A Plating &amp; Surface Finishing
@@ -2779,7 +2779,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/plating-finishing/nh-plt48-1500-3.html
 - title（54）：NH-PLT48-1500-3 48 V 1500 A hardware plating rectifier
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-11.html
 - title（58）：NH-PLT12-1500-11 12 V 1500 A zinc-nickel plating rectifier
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-19.html
 - title（53）：NH-PLT12-800-19 12 V 800 A plastics plating rectifier
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-35.html
 - title（50）：NH-PLT12-5000-35 12 V 5000 A hard chrome rectifier
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-72.html
 - title（54）：NH-PLT12-1000-72 12 V 1000 A metal stripping rectifier
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-72.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt24-600-20.html
 - title（52）：NH-PLT24-600-20 24 V 600 A metal stripping rectifier
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-4.html
 - title（52）：NH-PLT80-1500-4 80 V 1500 A hard anodising rectifier
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-6.html
 - title（55）：NH-PLT20-6000-6 20 V 6000 A profile anodising rectifier
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/page-18.html
 - title（65）：Plating &amp; Surface Finishing Rectifiers — p.18 | Nenghua Power
@@ -2869,7 +2869,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-15.html
 - title（51）：NH-PLT300-300-15 300 V 300 A e-coat lines rectifier
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt600-200.html
 - title（66）：NH-PLT600-200 120 kW 600 V / 200 A Plating &amp; Surface Finishing
@@ -2887,7 +2887,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/plating-finishing/nh-plt6-8000-6.html
 - title（52）：NH-PLT6-8000-6 6 V 8000 A plastics plating rectifier
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-23.html
 - title（51）：NH-PLT12-200-23 12 V 200 A diamond wheels rectifier
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt6-20000-5.html
 - title（58）：NH-PLT6-20000-5 120 kW 6 V / 20000 A Plating &amp; Surface
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt600-3000ma-2.html
 - title（59）：NH-PLT600-3000mA-2 1.8 kW 600 V / 3 A Plating &amp; Surface
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-22.html
 - title（56）：NH-PLT750-30-22 750 V 30 A micro-arc oxidation rectifier
@@ -2932,7 +2932,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-19.html
 - title（48）：NH-PLT12-500-19 12 V 500 A PCB plating rectifier
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-39.html
 - title（50）：NH-PLT18-2000-39 18 V 2000 A hard chrome rectifier
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-39.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt60-10-3.html
 - title（48）：NH-PLT60-10-3 60 V 10 A powder coating rectifier
@@ -2959,7 +2959,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-10.html
 - title（55）：NH-PLT18-3000-10 18 V 3000 A hardware plating rectifier
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-7.html
 - title（47）：NH-PLT18-800-7 18 V 800 A PCB plating rectifier
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-8.html
 - title（55）：NH-PLT24-5000-8 24 V 5000 A profile anodising rectifier
@@ -2986,7 +2986,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt24-1000.html
 - title（65）：NH-PLT24-1000 24 kW 24 V / 1000 A Plating &amp; Surface Finishing
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/plating-finishing/nh-plt24-300-2.html
 - title（66）：NH-PLT24-300-2 7.2 kW 24 V / 300 A Plating &amp; Surface Finishing
@@ -3004,7 +3004,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-11.html
 - title（51）：NH-PLT15-150-11 15 V 150 A diamond wheels rectifier
@@ -3013,7 +3013,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-23.html
 - title（53）：NH-PLT80-1500-23 80 V 1500 A hard anodising rectifier
@@ -3022,7 +3022,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-14.html
 - title（59）：NH-PLT24-2000-14 24 V 2000 A small-part anodising rectifier
@@ -3031,7 +3031,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt12-3000-9.html
 - title（54）：NH-PLT12-3000-9 12 V 3000 A hardware plating rectifier
@@ -3040,7 +3040,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-20.html
 - title（59）：NH-PLT30-1000-20 30 V 1000 A small-part anodising rectifier
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt600-50-6.html
 - title（55）：NH-PLT600-50-6 600 V 50 A micro-arc oxidation rectifier
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-50-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt24-3000.html
 - title（65）：NH-PLT24-3000 72 kW 24 V / 3000 A Plating &amp; Surface Finishing
@@ -3067,7 +3067,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-9.html
 - title（54）：NH-PLT12-1000-9 12 V 1000 A hardware plating rectifier
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-21.html
 - title（56）：NH-PLT20-6000-21 20 V 6000 A profile anodising rectifier
@@ -3085,7 +3085,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-31.html
 - title（48）：NH-PLT6-1000-31 6 V 1000 A PCB plating rectifier
@@ -3094,7 +3094,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-31.html
 - title（58）：NH-PLT15-1000-31 15 V 1000 A zinc-nickel plating rectifier
@@ -3103,7 +3103,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt6-800-11.html
 - title（51）：NH-PLT6-800-11 6 V 800 A hardware plating rectifier
@@ -3112,7 +3112,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-800-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt24-10-4.html
 - title（65）：NH-PLT24-10-4 0.24 kW 24 V / 10 A Plating &amp; Surface Finishing
@@ -3121,7 +3121,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-10-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-48.html
 - title（55）：NH-PLT24-2000-48 24 V 2000 A colour anodising rectifier
@@ -3130,7 +3130,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-48.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-27.html
 - title（56）：NH-PLT24-8000-27 24 V 8000 A profile anodising rectifier
@@ -3139,7 +3139,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt12-3000-5.html
 - title（57）：NH-PLT12-3000-5 36 kW 12 V / 3000 A Plating &amp; Surface
@@ -3148,7 +3148,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt200-500ma.html
 - title（58）：NH-PLT200-500mA 0.1 kW 200 V / 0.5 A Plating &amp; Surface
@@ -3157,7 +3157,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt200-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-22.html
 - title（56）：NH-PLT24-8000-22 24 V 8000 A profile anodising rectifier
@@ -3166,7 +3166,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-2.html
 - title（58）：NH-PLT30-1000-2 30 V 1000 A small-part anodising rectifier
@@ -3175,7 +3175,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt300-3000ma-2.html
 - title（59）：NH-PLT300-3000mA-2 0.9 kW 300 V / 3 A Plating &amp; Surface
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-33.html
 - title（55）：NH-PLT18-3000-33 18 V 3000 A plastics plating rectifier
@@ -3193,7 +3193,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-66.html
 - title（53）：NH-PLT12-500-66 12 V 500 A hardware plating rectifier
@@ -3202,7 +3202,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-66.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt15-300-3.html
 - title（66）：NH-PLT15-300-3 4.5 kW 15 V / 300 A Plating &amp; Surface Finishing
@@ -3211,7 +3211,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/plating-finishing/nh-plt150-3000ma.html
 - title（58）：NH-PLT150-3000mA 0.45 kW 150 V / 3 A Plating &amp; Surface
@@ -3220,7 +3220,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt150-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-12.html
 - title（58）：NH-PLT15-1000-12 15 V 1000 A zinc-nickel plating rectifier
@@ -3229,7 +3229,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-43.html
 - title（55）：NH-PLT12-1000-43 12 V 1000 A hardware plating rectifier
@@ -3238,7 +3238,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-43.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt18-5000-6.html
 - title（49）：NH-PLT18-5000-6 18 V 5000 A hard chrome rectifier
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-5000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-31.html
 - title（55）：NH-PLT24-2000-31 24 V 2000 A colour anodising rectifier
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-50.html
 - title（50）：NH-PLT18-2000-50 18 V 2000 A hard chrome rectifier
@@ -3265,7 +3265,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt600-50-7.html
 - title（55）：NH-PLT600-50-7 600 V 50 A micro-arc oxidation rectifier
@@ -3274,7 +3274,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-50-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-7.html
 - title（55）：NH-PLT20-6000-7 20 V 6000 A profile anodising rectifier
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-36.html
 - title（50）：NH-PLT15-3000-36 15 V 3000 A hard chrome rectifier
@@ -3292,7 +3292,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-34.html
 - title（51）：NH-PLT24-8000-34 24 V 8000 A e-coat lines rectifier
@@ -3301,7 +3301,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt8-2000-3.html
 - title（53）：NH-PLT8-2000-3 8 V 2000 A profile anodising rectifier
@@ -3310,7 +3310,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/plating-finishing/nh-plt6-20000-8.html
 - title（54）：NH-PLT6-20000-8 6 V 20000 A hardware plating rectifier
@@ -3319,7 +3319,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/plating-finishing/nh-plt100-5a.html
 - title（47）：NH-PLT100-5A 100 V 5 A powder coating rectifier
@@ -3328,7 +3328,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-30.html
 - title（56）：NH-PLT24-8000-30 24 V 8000 A profile anodising rectifier
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-31.html
 - title（55）：NH-PLT15-2000-31 15 V 2000 A hardware plating rectifier
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-25.html
 - title（50）：NH-PLT12-5000-25 12 V 5000 A hard chrome rectifier
@@ -3355,7 +3355,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-9.html
 - title（55）：NH-PLT20-6000-9 20 V 6000 A profile anodising rectifier
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-7.html
 - title（58）：NH-PLT30-1000-7 30 V 1000 A small-part anodising rectifier
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-14.html
 - title（58）：NH-PLT15-1000-14 15 V 1000 A zinc-nickel plating rectifier
@@ -3382,7 +3382,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt24-15000-4.html
 - title（60）：NH-PLT24-15000-4 360 kW 24 V / 15000 A Plating &amp; Surface
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-14.html
 - title（55）：NH-PLT18-2000-14 18 V 2000 A plastics plating rectifier
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-54.html
 - title（54）：NH-PLT12-1000-54 12 V 1000 A metal stripping rectifier
@@ -3409,7 +3409,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-54.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-49.html
 - title（53）：NH-PLT18-800-49 18 V 800 A hardware plating rectifier
@@ -3418,7 +3418,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-49.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-36.html
 - title（55）：NH-PLT24-1500-36 24 V 1500 A hardware plating rectifier
@@ -3427,7 +3427,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt8-10000-2.html
 - title（57）：NH-PLT8-10000-2 80 kW 8 V / 10000 A Plating &amp; Surface
@@ -3436,7 +3436,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-25.html
 - title（48）：NH-PLT12-500-25 12 V 500 A PCB plating rectifier
@@ -3445,7 +3445,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt300-3a-2.html
 - title（49）：NH-PLT300-3A-2 300 V 3 A powder coating rectifier
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-3a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1194；图片：6
+- 词数：1197；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-10.html
 - title（57）：NH-PLT24-25000-10 24 V 25000 A hardware plating rectifier
@@ -3463,7 +3463,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-14.html
 - title（50）：NH-PLT12-5000-14 12 V 5000 A hard chrome rectifier
@@ -3472,7 +3472,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-36.html
 - title（50）：NH-PLT18-2000-36 18 V 2000 A hard chrome rectifier
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
+- 词数：1231；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500.html
 - title（65）：NH-PLT24-1500 36 kW 24 V / 1500 A Plating &amp; Surface Finishing
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/plating-finishing/nh-plt6-25000-4.html
 - title（58）：NH-PLT6-25000-4 150 kW 6 V / 25000 A Plating &amp; Surface
@@ -3499,7 +3499,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-25000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-18.html
 - title（53）：NH-PLT80-1500-18 80 V 1500 A hard anodising rectifier
@@ -3508,7 +3508,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-11.html
 - title（48）：NH-PLT12-500-11 12 V 500 A PCB plating rectifier
@@ -3517,7 +3517,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt18-5000-7.html
 - title（54）：NH-PLT18-5000-7 18 V 5000 A plastics plating rectifier
@@ -3526,7 +3526,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/plating-finishing/nh-plt12-20000-3.html
 - title（52）：NH-PLT12-20000-3 12 V 20000 A e-coat lines rectifier
@@ -3535,7 +3535,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-14.html
 - title（56）：NH-PLT750-30-14 750 V 30 A micro-arc oxidation rectifier
@@ -3544,7 +3544,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-40.html
 - title（53）：NH-PLT12-800-40 12 V 800 A plastics plating rectifier
@@ -3553,7 +3553,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 ## /products/plating-finishing/nh-plt8-1500-2.html
 - title（65）：NH-PLT8-1500-2 12 kW 8 V / 1500 A Plating &amp; Surface Finishing
@@ -3562,7 +3562,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-1500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/plating-finishing/nh-plt18-20000-4.html
 - title（60）：NH-PLT18-20000-4 360 kW 18 V / 20000 A Plating &amp; Surface
@@ -3571,7 +3571,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-33.html
 - title（51）：NH-PLT15-500-33 15 V 500 A electroforming rectifier
@@ -3580,7 +3580,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/plating-finishing/nh-plt18-1000-3.html
 - title（57）：NH-PLT18-1000-3 18 kW 18 V / 1000 A Plating &amp; Surface
@@ -3589,7 +3589,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-14.html
 - title（55）：NH-PLT18-3000-14 18 V 3000 A hardware plating rectifier
@@ -3598,7 +3598,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-47.html
 - title（50）：NH-PLT18-2000-47 18 V 2000 A hard chrome rectifier
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-47.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/page-23.html
 - title（65）：Plating &amp; Surface Finishing Rectifiers — p.23 | Nenghua Power
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-37.html
 - title（51）：NH-PLT15-500-37 15 V 500 A electroforming rectifier
@@ -3634,7 +3634,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-67.html
 - title（54）：NH-PLT12-1000-67 12 V 1000 A metal stripping rectifier
@@ -3643,7 +3643,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-67.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-7.html
 - title（58）：NH-PLT24-2000-7 24 V 2000 A small-part anodising rectifier
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-19.html
 - title（51）：NH-PLT250-400-19 250 V 400 A e-coat lines rectifier
@@ -3661,7 +3661,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1229；图片：6
 
 ## /products/plating-finishing/nh-plt18-25000-3.html
 - title（52）：NH-PLT18-25000-3 18 V 25000 A e-coat lines rectifier
@@ -3670,7 +3670,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt8-8000-5.html
 - title（48）：NH-PLT8-8000-5 8 V 8000 A e-coat lines rectifier
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-33.html
 - title（55）：NH-PLT12-1000-33 12 V 1000 A hardware plating rectifier
@@ -3688,7 +3688,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-31.html
 - title（51）：NH-PLT12-200-31 12 V 200 A diamond wheels rectifier
@@ -3697,7 +3697,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-44.html
 - title（48）：NH-PLT18-800-44 18 V 800 A PCB plating rectifier
@@ -3706,7 +3706,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-44.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-35.html
 - title（51）：NH-PLT300-300-35 300 V 300 A e-coat lines rectifier
@@ -3715,7 +3715,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-34.html
 - title（51）：NH-PLT300-300-34 300 V 300 A e-coat lines rectifier
@@ -3724,7 +3724,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-32.html
 - title（58）：NH-PLT15-1000-32 15 V 1000 A zinc-nickel plating rectifier
@@ -3733,7 +3733,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-21.html
 - title（58）：NH-PLT15-1000-21 15 V 1000 A zinc-nickel plating rectifier
@@ -3742,7 +3742,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt18-25000-2.html
 - title（60）：NH-PLT18-25000-2 450 kW 18 V / 25000 A Plating &amp; Surface
@@ -3751,7 +3751,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-42.html
 - title（50）：NH-PLT12-5000-42 12 V 5000 A hard chrome rectifier
@@ -3760,7 +3760,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt24-3000-6.html
 - title（54）：NH-PLT24-3000-6 24 V 3000 A hardware plating rectifier
@@ -3769,7 +3769,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-15.html
 - title（55）：NH-PLT100-1000-15 100 V 1000 A hard anodising rectifier
@@ -3778,7 +3778,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-10.html
 - title（59）：NH-PLT24-2000-10 24 V 2000 A small-part anodising rectifier
@@ -3787,7 +3787,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
+- 词数：1232；图片：6
 
 ## /products/plating-finishing/nh-plt8-500-4.html
 - title（48）：NH-PLT8-500-4 8 V 500 A hard anodising rectifier
@@ -3796,7 +3796,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt36-1500-3.html
 - title（57）：NH-PLT36-1500-3 54 kW 36 V / 1500 A Plating &amp; Surface
@@ -3805,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-36.html
 - title（55）：NH-PLT24-8000-36 24 V 8000 A hardware plating rectifier
@@ -3814,7 +3814,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-50.html
 - title（56）：NH-PLT24-2000-50 24 V 2000 A profile anodising rectifier
@@ -3823,7 +3823,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-30.html
 - title（48）：NH-PLT6-1000-30 6 V 1000 A PCB plating rectifier
@@ -3832,7 +3832,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/plating-finishing/nh-plt24-500-4.html
 - title（65）：NH-PLT24-500-4 12 kW 24 V / 500 A Plating &amp; Surface Finishing
@@ -3841,7 +3841,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/plating-finishing/nh-plt36-5000-2.html
 - title（58）：NH-PLT36-5000-2 180 kW 36 V / 5000 A Plating &amp; Surface
@@ -3850,7 +3850,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-3.html
 - title（49）：NH-PLT12-5000-3 12 V 5000 A hard chrome rectifier
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-51.html
 - title（53）：NH-PLT18-800-51 18 V 800 A hardware plating rectifier
@@ -3868,7 +3868,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-51.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-51.html
 - title（50）：NH-PLT18-2000-51 18 V 2000 A hard chrome rectifier
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-51.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-13.html
 - title（55）：NH-PLT24-1500-13 24 V 1500 A hardware plating rectifier
@@ -3886,7 +3886,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt36-10000-2.html
 - title（60）：NH-PLT36-10000-2 360 kW 36 V / 10000 A Plating &amp; Surface
@@ -3895,7 +3895,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt80-3000.html
 - title（52）：NH-PLT80-3000 80 V 3000 A electro-cleaning rectifier
@@ -3904,7 +3904,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt60-2000-4.html
 - title（52）：NH-PLT60-2000-4 60 V 2000 A hard anodising rectifier
@@ -3913,7 +3913,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-50.html
 - title（53）：NH-PLT18-800-50 18 V 800 A hardware plating rectifier
@@ -3922,7 +3922,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-20.html
 - title（51）：NH-PLT400-200-20 400 V 200 A e-coat lines rectifier
@@ -3931,7 +3931,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000-11.html
 - title（58）：NH-PLT22-10000-11 22 V 10000 A profile anodising rectifier
@@ -3940,7 +3940,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-4.html
 - title（66）：NH-PLT15-500-4 7.5 kW 15 V / 500 A Plating &amp; Surface Finishing
@@ -3949,7 +3949,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-10.html
 - title（53）：NH-PLT80-1500-10 80 V 1500 A hard anodising rectifier
@@ -3958,7 +3958,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-34.html
 - title（58）：NH-PLT15-1000-34 15 V 1000 A zinc-nickel plating rectifier
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-32.html
 - title（53）：NH-PLT24-8000-32 24 V 8000 A hard anodising rectifier
@@ -3976,7 +3976,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-23.html
 - title（56）：NH-PLT24-5000-23 24 V 5000 A profile anodising rectifier
@@ -3985,7 +3985,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt6-25000-5.html
 - title（54）：NH-PLT6-25000-5 6 V 25000 A hardware plating rectifier
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-25000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt15-25000-2.html
 - title（52）：NH-PLT15-25000-2 15 V 25000 A e-coat lines rectifier
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-21.html
 - title（59）：NH-PLT30-1000-21 30 V 1000 A small-part anodising rectifier
@@ -4012,7 +4012,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1230；图片：6
 
 ## /products/plating-finishing/nh-plt48-25000.html
 - title（59）：NH-PLT48-25000 1200 kW 48 V / 25000 A Plating &amp; Surface
@@ -4021,7 +4021,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-25000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-17.html
 - title（58）：NH-PLT15-1000-17 15 V 1000 A zinc-nickel plating rectifier
@@ -4030,7 +4030,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-26.html
 - title（48）：NH-PLT18-800-26 18 V 800 A PCB plating rectifier
@@ -4039,7 +4039,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-22.html
 - title（58）：NH-PLT12-1500-22 12 V 1500 A zinc-nickel plating rectifier
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-17.html
 - title（53）：NH-PLT12-800-17 12 V 800 A plastics plating rectifier
@@ -4057,7 +4057,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-65.html
 - title（54）：NH-PLT12-1000-65 12 V 1000 A metal stripping rectifier
@@ -4066,7 +4066,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-65.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1219；图片：6
+- 词数：1222；图片：6
 
 ## /products/plating-finishing/nh-plt24-10.html
 - title（63）：NH-PLT24-10 0.24 kW 24 V / 10 A Plating &amp; Surface Finishing
@@ -4075,7 +4075,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-47.html
 - title（55）：NH-PLT24-2000-47 24 V 2000 A colour anodising rectifier
@@ -4084,7 +4084,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-47.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-26.html
 - title（51）：NH-PLT300-300-26 300 V 300 A e-coat lines rectifier
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-13.html
 - title（58）：NH-PLT12-1500-13 12 V 1500 A zinc-nickel plating rectifier
@@ -4102,7 +4102,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt80-20-2.html
 - title（48）：NH-PLT80-20-2 80 V 20 A powder coating rectifier
@@ -4111,7 +4111,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-20-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-10.html
 - title（58）：NH-PLT12-1500-10 12 V 1500 A zinc-nickel plating rectifier
@@ -4120,7 +4120,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt36-30000-4.html
 - title（56）：NH-PLT36-30000-4 36 V 30000 A hardware plating rectifier
@@ -4129,7 +4129,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-30000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt48-8000-5.html
 - title（49）：NH-PLT48-8000-5 48 V 8000 A hard chrome rectifier
@@ -4138,7 +4138,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-2.html
 - title（57）：NH-PLT12-1000-2 12 kW 12 V / 1000 A Plating &amp; Surface
@@ -4147,7 +4147,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/plating-finishing/nh-plt24-500-6.html
 - title（65）：NH-PLT24-500-6 12 kW 24 V / 500 A Plating &amp; Surface Finishing
@@ -4156,7 +4156,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/plating-finishing/nh-plt8-1000.html
 - title（62）：NH-PLT8-1000 8 kW 8 V / 1000 A Plating &amp; Surface Finishing
@@ -4165,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-16.html
 - title（55）：NH-PLT24-1500-16 24 V 1500 A hardware plating rectifier
@@ -4174,7 +4174,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt24-800-4.html
 - title（48）：NH-PLT24-800-4 24 V 800 A e-coat lines rectifier
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/plating-finishing/nh-plt120-2000ma.html
 - title（58）：NH-PLT120-2000mA 0.24 kW 120 V / 2 A Plating &amp; Surface
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt120-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1239；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-21.html
 - title（56）：NH-PLT750-30-21 750 V 30 A micro-arc oxidation rectifier
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-44.html
 - title（55）：NH-PLT15-3000-44 15 V 3000 A hardware plating rectifier
@@ -4210,7 +4210,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-44.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-64.html
 - title（54）：NH-PLT12-1000-64 12 V 1000 A metal stripping rectifier
@@ -4219,7 +4219,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-64.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000-4.html
 - title（57）：NH-PLT22-10000-4 22 V 10000 A profile anodising rectifier
@@ -4228,7 +4228,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-17.html
 - title（56）：NH-PLT750-30-17 750 V 30 A micro-arc oxidation rectifier
@@ -4237,7 +4237,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/plating-finishing/nh-plt48-3000-3.html
 - title（58）：NH-PLT48-3000-3 144 kW 48 V / 3000 A Plating &amp; Surface
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-37.html
 - title（48）：NH-PLT6-1000-37 6 V 1000 A PCB plating rectifier
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-4.html
 - title（57）：NH-PLT500-100-4 500 V 100 A micro-arc oxidation rectifier
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 ## /products/plating-finishing/nh-plt15-20000-2.html
 - title（60）：NH-PLT15-20000-2 300 kW 15 V / 20000 A Plating &amp; Surface
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
+- 词数：1232；图片：6
 
 ## /products/plating-finishing/nh-plt8-2000.html
 - title（63）：NH-PLT8-2000 16 kW 8 V / 2000 A Plating &amp; Surface Finishing
@@ -4282,7 +4282,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/plating-finishing/nh-plt12-2000-4.html
 - title（54）：NH-PLT12-2000-4 12 V 2000 A hardware plating rectifier
@@ -4291,7 +4291,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/plating-finishing/nh-plt15-10000-9.html
 - title（57）：NH-PLT15-10000-9 15 V 10000 A profile anodising rectifier
@@ -4300,7 +4300,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-10000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000.html
 - title（55）：NH-PLT22-10000 22 V 10000 A profile anodising rectifier
@@ -4309,7 +4309,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1219；图片：6
+- 词数：1222；图片：6
 
 ## /products/plating-finishing/nh-plt6-20000-3.html
 - title（58）：NH-PLT6-20000-3 120 kW 6 V / 20000 A Plating &amp; Surface
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
+- 词数：1232；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-2.html
 - title（54）：NH-PLT18-2000-2 18 V 2000 A plastics plating rectifier
@@ -4327,7 +4327,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-5.html
 - title（50）：NH-PLT12-300-5 12 V 300 A electroforming rectifier
@@ -4336,7 +4336,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1196；图片：6
+- 词数：1199；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-12.html
 - title（56）：NH-PLT750-30-12 750 V 30 A micro-arc oxidation rectifier
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/plating-finishing/nh-plt12-8000-2.html
 - title（57）：NH-PLT12-8000-2 96 kW 12 V / 8000 A Plating &amp; Surface
@@ -4354,7 +4354,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/plating-finishing/nh-plt6-800-10.html
 - title（51）：NH-PLT6-800-10 6 V 800 A hardware plating rectifier
@@ -4363,7 +4363,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-800-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-12.html
 - title（56）：NH-PLT20-6000-12 20 V 6000 A profile anodising rectifier
@@ -4372,7 +4372,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1229；图片：6
 
 ## /products/plating-finishing/nh-plt8-800-8.html
 - title（50）：NH-PLT8-800-8 8 V 800 A hardware plating rectifier
@@ -4381,7 +4381,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-800-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt12-10000-3.html
 - title（56）：NH-PLT12-10000-3 12 V 10000 A hardware plating rectifier
@@ -4390,7 +4390,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/plating-finishing/nh-plt36-800-3.html
 - title（53）：NH-PLT36-800-3 36 V 800 A profile anodising rectifier
@@ -4399,7 +4399,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-800-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-6.html
 - title（49）：NH-PLT15-3000-6 15 V 3000 A hard chrome rectifier
@@ -4408,7 +4408,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-5.html
 - title（50）：NH-PLT12-200-5 12 V 200 A diamond wheels rectifier
@@ -4417,7 +4417,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-12.html
 - title（50）：NH-PLT15-3000-12 15 V 3000 A hard chrome rectifier
@@ -4426,7 +4426,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-34.html
 - title（50）：NH-PLT12-5000-34 12 V 5000 A hard chrome rectifier
@@ -4435,7 +4435,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-37.html
 - title（55）：NH-PLT15-2000-37 15 V 2000 A hardware plating rectifier
@@ -4444,7 +4444,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000.html
 - title（65）：NH-PLT15-3000 45 kW 15 V / 3000 A Plating &amp; Surface Finishing
@@ -4453,7 +4453,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-41.html
 - title（48）：NH-PLT18-800-41 18 V 800 A PCB plating rectifier
@@ -4462,7 +4462,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-41.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-36.html
 - title（55）：NH-PLT24-2000-36 24 V 2000 A colour anodising rectifier
@@ -4471,7 +4471,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-26.html
 - title（51）：NH-PLT12-300-26 12 V 300 A electroforming rectifier
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-18.html
 - title（51）：NH-PLT400-200-18 400 V 200 A e-coat lines rectifier
@@ -4489,7 +4489,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-36.html
 - title（48）：NH-PLT12-500-36 12 V 500 A PCB plating rectifier
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

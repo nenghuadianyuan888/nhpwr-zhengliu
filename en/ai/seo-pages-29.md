@@ -7,7 +7,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
+- 词数：1267；图片：6
 
 ## /products/water-treatment/nh-wtr200-3000-2.html
 - title（51）：NH-WTR200-3000-2 200 V 3000 A ozone cells rectifier
@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/water-treatment/nh-wtr15-1500-29.html
 - title（51）：NH-WTR15-1500-29 15 V 1500 A hypochlorite rectifier
@@ -25,7 +25,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/water-treatment/nh-wtr48-200-2.html
 - title（60）：NH-WTR48-200-2 9.6 kW 48 V / 200 A Water Treatment &amp; ESP
@@ -34,7 +34,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
+- 词数：1267；图片：6
 
 ## /products/water-treatment/nh-wtr200-100-14.html
 - title（54）：NH-WTR200-100-14 200 V 100 A electrodialysis rectifier
@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/water-treatment/nh-wtr300-10.html
 - title（56）：NH-WTR300-10 3 kW 300 V / 10 A Water Treatment &amp; ESP
@@ -52,7 +52,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1263；图片：6
+- 词数：1266；图片：6
 
 ## /products/water-treatment/nh-wtr12-1000-8.html
 - title（55）：NH-WTR12-1000-8 12 V 1000 A electro-oxidation rectifier
@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/water-treatment/nh-wtr48-200-32.html
 - title（50）：NH-WTR48-200-32 48 V 200 A cooling water rectifier
@@ -70,7 +70,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/water-treatment/nh-wtr24-800-27.html
 - title（54）：NH-WTR24-800-27 24 V 800 A electro-oxidation rectifier
@@ -79,7 +79,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/water-treatment/nh-wtr24-800-5.html
 - title（53）：NH-WTR24-800-5 24 V 800 A electro-oxidation rectifier
@@ -88,7 +88,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/water-treatment/nh-wtr36-200-4.html
 - title（49）：NH-WTR36-200-4 36 V 200 A cooling water rectifier
@@ -97,7 +97,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/water-treatment/nh-wtr48-1000-3.html
 - title（61）：NH-WTR48-1000-3 48 kW 48 V / 1000 A Water Treatment &amp; ESP
@@ -106,7 +106,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1278；图片：6
+- 词数：1281；图片：6
 
 ## /products/water-treatment/nh-wtr48-200-7.html
 - title（54）：NH-WTR48-200-7 48 V 200 A electrocoagulation rectifier
@@ -115,7 +115,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/water-treatment/nh-wtr80-100.html
 - title（56）：NH-WTR80-100 8 kW 80 V / 100 A Water Treatment &amp; ESP
@@ -124,7 +124,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
+- 词数：1267；图片：6
 
 ## /products/water-treatment/nh-wtr250-80-12.html
 - title（52）：NH-WTR250-80-12 250 V 80 A electrodialysis rectifier
@@ -133,7 +133,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/water-treatment/nh-wtr24-500-21.html
 - title（55）：NH-WTR24-500-21 24 V 500 A electrocoagulation rectifier
@@ -142,7 +142,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/water-treatment/nh-wtr72-5a-3.html
 - title（36）：NH-WTR72-5A-3 72 V 5 A ESP rectifier
@@ -151,7 +151,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-5a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/water-treatment/nh-wtr80-200-6.html
 - title（49）：NH-WTR80-200-6 80 V 200 A cooling water rectifier
@@ -160,7 +160,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-200-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/water-treatment/nh-wtr200-2000-7.html
 - title（53）：NH-WTR200-2000-7 200 V 2000 A cooling water rectifier
@@ -169,7 +169,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/water-treatment/nh-wtr80-2000ma.html
 - title（60）：NH-WTR80-2000mA 0.16 kW 80 V / 2 A Water Treatment &amp; ESP
@@ -178,7 +178,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
+- 词数：1270；图片：6
 
 ## /products/water-treatment/nh-wtr48-200-19.html
 - title（55）：NH-WTR48-200-19 48 V 200 A electrocoagulation rectifier
@@ -187,7 +187,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/water-treatment/nh-wtr60-1500-4.html
 - title（61）：NH-WTR60-1500-4 90 kW 60 V / 1500 A Water Treatment &amp; ESP
@@ -196,7 +196,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1266；图片：6
+- 词数：1269；图片：6
 
 ## /products/water-treatment/nh-wtr36-300-13.html
 - title（55）：NH-WTR36-300-13 36 V 300 A electrocoagulation rectifier
@@ -205,7 +205,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/water-treatment/nh-wtr36-800-2.html
 - title（61）：NH-WTR36-800-2 28.8 kW 36 V / 800 A Water Treatment &amp; ESP
@@ -214,7 +214,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
+- 词数：1264；图片：6
 
 ## /products/water-treatment/nh-wtr150-5a.html
 - title（36）：NH-WTR150-5A 150 V 5 A ESP rectifier
@@ -223,7 +223,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/water-treatment/nh-wtr12-2000-17.html
 - title（51）：NH-WTR12-2000-17 12 V 2000 A hypochlorite rectifier
@@ -232,7 +232,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/water-treatment/nh-wtr80-200-4.html
 - title（43）：NH-WTR80-200-4 80 V 200 A wet ESP rectifier
@@ -241,7 +241,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
+- 词数：1232；图片：6
 
 ## /products/water-treatment/nh-wtr36-2000.html
 - title（59）：NH-WTR36-2000 72 kW 36 V / 2000 A Water Treatment &amp; ESP
@@ -250,7 +250,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
+- 词数：1261；图片：6
 
 ## /products/water-treatment/nh-wtr80-100-2.html
 - title（58）：NH-WTR80-100-2 8 kW 80 V / 100 A Water Treatment &amp; ESP
@@ -259,7 +259,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
+- 词数：1275；图片：6
 
 ## /products/water-treatment/nh-wtr100-2000ma.html
 - title（61）：NH-WTR100-2000mA 0.2 kW 100 V / 2 A Water Treatment &amp; ESP
@@ -268,7 +268,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1273；图片：6
+- 词数：1276；图片：6
 
 ## /products/water-treatment/nh-wtr600-200.html
 - title（60）：NH-WTR600-200 120 kW 600 V / 200 A Water Treatment &amp; ESP
@@ -277,7 +277,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1277；图片：6
+- 词数：1280；图片：6
 
 ## /products/water-treatment/nh-wtr200-200-2.html
 - title（61）：NH-WTR200-200-2 40 kW 200 V / 200 A Water Treatment &amp; ESP
@@ -286,7 +286,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
+- 词数：1270；图片：6
 
 ## /products/water-treatment/page-3.html
 - title（58）：Water Treatment &amp; ESP Rectifiers — p.3 | Nenghua Power
@@ -304,7 +304,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1271；图片：6
+- 词数：1274；图片：6
 
 ## /products/water-treatment/nh-wtr200-2000-3.html
 - title（64）：NH-WTR200-2000-3 400 kW 200 V / 2000 A Water Treatment &amp; ESP
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
+- 词数：1270；图片：6
 
 ## /products/water-treatment/nh-wtr72-200-2.html
 - title（39）：NH-WTR72-200-2 72 V 200 A ESP rectifier
@@ -322,7 +322,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/water-treatment/nh-wtr72-5000ma-2.html
 - title（62）：NH-WTR72-5000mA-2 0.36 kW 72 V / 5 A Water Treatment &amp; ESP
@@ -331,7 +331,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-5000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
+- 词数：1268；图片：6
 
 ## /products/water-treatment/nh-wtr36-300-14.html
 - title（55）：NH-WTR36-300-14 36 V 300 A electrocoagulation rectifier
@@ -340,7 +340,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/water-treatment/nh-wtr15-1500-24.html
 - title（51）：NH-WTR15-1500-24 15 V 1500 A hypochlorite rectifier
@@ -349,7 +349,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/water-treatment/nh-wtr300-20-2.html
 - title（39）：NH-WTR300-20-2 300 V 20 A ESP rectifier
@@ -358,7 +358,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-20-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/water-treatment/
 - title（52）：Water Treatment &amp; ESP Rectifiers - Nenghua Power
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/water-treatment/nh-wtr200-1500-5.html
 - title（53）：NH-WTR200-1500-5 200 V 1500 A cooling water rectifier
@@ -385,7 +385,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-1500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/water-treatment/nh-wtr36-10000.html
 - title（49）：NH-WTR36-10000 36 V 10000 A ozone cells rectifier
@@ -394,7 +394,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/water-treatment/nh-wtr150-10.html
 - title（58）：NH-WTR150-10 1.5 kW 150 V / 10 A Water Treatment &amp; ESP
@@ -403,7 +403,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
+- 词数：1268；图片：6
 
 ## /products/water-treatment/nh-wtr250-80-14.html
 - title（52）：NH-WTR250-80-14 250 V 80 A electrodialysis rectifier
@@ -412,7 +412,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/water-treatment/nh-wtr150-2000-8.html
 - title（52）：NH-WTR150-2000-8 150 V 2000 A hypochlorite rectifier
@@ -421,7 +421,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/water-treatment/nh-wtr60-100-4.html
 - title（58）：NH-WTR60-100-4 6 kW 60 V / 100 A Water Treatment &amp; ESP
@@ -430,7 +430,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/water-treatment/nh-wtr24-800-6.html
 - title（53）：NH-WTR24-800-6 24 V 800 A electro-oxidation rectifier
@@ -439,7 +439,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/water-treatment/nh-wtr200-100-3.html
 - title（61）：NH-WTR200-100-3 20 kW 200 V / 100 A Water Treatment &amp; ESP
@@ -448,7 +448,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1277；图片：6
+- 词数：1280；图片：6
 
 ## /products/water-treatment/nh-wtr200-500.html
 - title（54）：NH-WTR200-500 200 V 500 A electrocoagulation rectifier
@@ -457,7 +457,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/water-treatment/nh-wtr24-800-22.html
 - title（54）：NH-WTR24-800-22 24 V 800 A electro-oxidation rectifier
@@ -466,7 +466,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/water-treatment/nh-wtr80-200.html
 - title（57）：NH-WTR80-200 16 kW 80 V / 200 A Water Treatment &amp; ESP
@@ -475,7 +475,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
+- 词数：1261；图片：6
 
 ## /products/water-treatment/nh-wtr24-2000-11.html
 - title（51）：NH-WTR24-2000-11 24 V 2000 A desalination rectifier
@@ -484,7 +484,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1239；图片：6
 
 ## /products/water-treatment/nh-wtr24-800-26.html
 - title（54）：NH-WTR24-800-26 24 V 800 A electro-oxidation rectifier
@@ -493,7 +493,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/water-treatment/nh-wtr200-100-23.html
 - title（54）：NH-WTR200-100-23 200 V 100 A electrodialysis rectifier
@@ -502,7 +502,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/water-treatment/nh-wtr60-1000ma.html
 - title（60）：NH-WTR60-1000mA 0.06 kW 60 V / 1 A Water Treatment &amp; ESP
@@ -511,7 +511,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1273；图片：6
+- 词数：1276；图片：6
 
 ## /products/water-treatment/nh-wtr24-800-8.html
 - title（53）：NH-WTR24-800-8 24 V 800 A electro-oxidation rectifier
@@ -520,7 +520,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/water-treatment/nh-wtr12-10000.html
 - title（49）：NH-WTR12-10000 12 V 10000 A ozone cells rectifier
@@ -529,7 +529,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/water-treatment/nh-wtr80-800-2.html
 - title（51）：NH-WTR80-800-2 80 V 800 A electrodialysis rectifier
@@ -538,7 +538,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/water-treatment/nh-wtr120-200.html
 - title（59）：NH-WTR120-200 24 kW 120 V / 200 A Water Treatment &amp; ESP
@@ -547,7 +547,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr120-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
+- 词数：1277；图片：6
 
 ## /products/water-treatment/nh-wtr200-100-24.html
 - title（54）：NH-WTR200-100-24 200 V 100 A electrodialysis rectifier
@@ -556,7 +556,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/water-treatment/nh-wtr36-300-24.html
 - title（55）：NH-WTR36-300-24 36 V 300 A electrocoagulation rectifier
@@ -565,7 +565,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/water-treatment/nh-wtr24-1500-9.html
 - title（53）：NH-WTR24-1500-9 24 V 1500 A electrodialysis rectifier
@@ -574,7 +574,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-1500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/high-frequency/nh-hfr0001-340.html
 - title（58）：NH-HFR0001-340 1kW/340V High-Frequency Switching Rectifier
@@ -583,7 +583,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-340.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0002-14.html
 - title（56）：NH-HFR0002-14 2kW/14V High-Frequency Switching Rectifier
@@ -592,7 +592,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-218.html
 - title（58）：NH-HFR0001-218 1kW/218V High-Frequency Switching Rectifier
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-218.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-160.html
 - title（58）：NH-HFR0001-160 1kW/160V High-Frequency Switching Rectifier
@@ -610,7 +610,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-160.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-74.html
 - title（56）：NH-HFR0001-74 1kW/74V High-Frequency Switching Rectifier
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-74.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-206.html
 - title（58）：NH-HFR0001-206 1kW/206V High-Frequency Switching Rectifier
@@ -628,7 +628,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-206.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0002-12.html
 - title（56）：NH-HFR0002-12 2kW/12V High-Frequency Switching Rectifier
@@ -637,7 +637,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1548；图片：6
+- 词数：1551；图片：6
 
 ## /products/high-frequency/nh-hfr0001-134.html
 - title（58）：NH-HFR0001-134 1kW/134V High-Frequency Switching Rectifier
@@ -646,7 +646,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-134.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0002-38.html
 - title（56）：NH-HFR0002-38 2kW/38V High-Frequency Switching Rectifier
@@ -655,7 +655,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-36.html
 - title（56）：NH-HFR0001-36 1kW/36V High-Frequency Switching Rectifier
@@ -664,7 +664,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-240.html
 - title（58）：NH-HFR0001-240 1kW/240V High-Frequency Switching Rectifier
@@ -673,7 +673,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-240.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-162.html
 - title（58）：NH-HFR0001-162 1kW/162V High-Frequency Switching Rectifier
@@ -682,7 +682,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-162.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0002-36.html
 - title（56）：NH-HFR0002-36 2kW/36V High-Frequency Switching Rectifier
@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-196.html
 - title（58）：NH-HFR0001-196 1kW/196V High-Frequency Switching Rectifier
@@ -700,7 +700,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-196.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-188.html
 - title（58）：NH-HFR0001-188 1kW/188V High-Frequency Switching Rectifier
@@ -709,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-188.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-100.html
 - title（58）：NH-HFR0001-100 1kW/100V High-Frequency Switching Rectifier
@@ -718,7 +718,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-310.html
 - title（58）：NH-HFR0001-310 1kW/310V High-Frequency Switching Rectifier
@@ -727,7 +727,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-310.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-315.html
 - title（58）：NH-HFR0001-315 1kW/315V High-Frequency Switching Rectifier
@@ -736,7 +736,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-315.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-62.html
 - title（56）：NH-HFR0001-62 1kW/62V High-Frequency Switching Rectifier
@@ -745,7 +745,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-62.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-132.html
 - title（58）：NH-HFR0001-132 1kW/132V High-Frequency Switching Rectifier
@@ -754,7 +754,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-132.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-226.html
 - title（58）：NH-HFR0001-226 1kW/226V High-Frequency Switching Rectifier
@@ -763,7 +763,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-226.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-146.html
 - title（58）：NH-HFR0001-146 1kW/146V High-Frequency Switching Rectifier
@@ -772,7 +772,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-146.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-106.html
 - title（58）：NH-HFR0001-106 1kW/106V High-Frequency Switching Rectifier
@@ -781,7 +781,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-106.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1548；图片：6
+- 词数：1551；图片：6
 
 ## /products/high-frequency/nh-hfr0001-295.html
 - title（58）：NH-HFR0001-295 1kW/295V High-Frequency Switching Rectifier
@@ -790,7 +790,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-295.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-82.html
 - title（56）：NH-HFR0001-82 1kW/82V High-Frequency Switching Rectifier
@@ -799,7 +799,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-82.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-98.html
 - title（56）：NH-HFR0001-98 1kW/98V High-Frequency Switching Rectifier
@@ -808,7 +808,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-98.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-212.html
 - title（58）：NH-HFR0001-212 1kW/212V High-Frequency Switching Rectifier
@@ -817,7 +817,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-212.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-270.html
 - title（58）：NH-HFR0001-270 1kW/270V High-Frequency Switching Rectifier
@@ -826,7 +826,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-270.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0002-42.html
 - title（56）：NH-HFR0002-42 2kW/42V High-Frequency Switching Rectifier
@@ -835,7 +835,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1561；图片：6
+- 词数：1564；图片：6
 
 ## /products/high-frequency/nh-hfr0001-20.html
 - title（56）：NH-HFR0001-20 1kW/20V High-Frequency Switching Rectifier
@@ -844,7 +844,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/page-4.html
 - title（57）：High-Frequency Switching Rectifiers — p.4 | Nenghua Power
@@ -862,7 +862,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-44.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-96.html
 - title（56）：NH-HFR0001-96 1kW/96V High-Frequency Switching Rectifier
@@ -871,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-96.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-174.html
 - title（58）：NH-HFR0001-174 1kW/174V High-Frequency Switching Rectifier
@@ -880,7 +880,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-174.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-108.html
 - title（58）：NH-HFR0001-108 1kW/108V High-Frequency Switching Rectifier
@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-108.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-80.html
 - title（56）：NH-HFR0001-80 1kW/80V High-Frequency Switching Rectifier
@@ -898,7 +898,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-80.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-120.html
 - title（58）：NH-HFR0001-120 1kW/120V High-Frequency Switching Rectifier
@@ -907,7 +907,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-120.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-70.html
 - title（56）：NH-HFR0001-70 1kW/70V High-Frequency Switching Rectifier
@@ -916,7 +916,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-70.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-182.html
 - title（58）：NH-HFR0001-182 1kW/182V High-Frequency Switching Rectifier
@@ -925,7 +925,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-182.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-232.html
 - title（58）：NH-HFR0001-232 1kW/232V High-Frequency Switching Rectifier
@@ -934,7 +934,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-232.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0002-24.html
 - title（56）：NH-HFR0002-24 2kW/24V High-Frequency Switching Rectifier
@@ -943,7 +943,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-360.html
 - title（58）：NH-HFR0001-360 1kW/360V High-Frequency Switching Rectifier
@@ -952,7 +952,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-360.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-114.html
 - title（58）：NH-HFR0001-114 1kW/114V High-Frequency Switching Rectifier
@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-114.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1561；图片：6
+- 词数：1564；图片：6
 
 ## /products/high-frequency/nh-hfr0001-102.html
 - title（58）：NH-HFR0001-102 1kW/102V High-Frequency Switching Rectifier
@@ -970,7 +970,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-102.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-184.html
 - title（58）：NH-HFR0001-184 1kW/184V High-Frequency Switching Rectifier
@@ -979,7 +979,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-184.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-275.html
 - title（58）：NH-HFR0001-275 1kW/275V High-Frequency Switching Rectifier
@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-275.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-202.html
 - title（58）：NH-HFR0001-202 1kW/202V High-Frequency Switching Rectifier
@@ -997,7 +997,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-202.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/high-frequency/nh-hfr0001-365.html
 - title（58）：NH-HFR0001-365 1kW/365V High-Frequency Switching Rectifier
@@ -1006,7 +1006,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-365.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-92.html
 - title（56）：NH-HFR0001-92 1kW/92V High-Frequency Switching Rectifier
@@ -1015,7 +1015,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-92.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-176.html
 - title（58）：NH-HFR0001-176 1kW/176V High-Frequency Switching Rectifier
@@ -1024,7 +1024,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-176.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-30.html
 - title（56）：NH-HFR0001-30 1kW/30V High-Frequency Switching Rectifier
@@ -1033,7 +1033,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-198.html
 - title（58）：NH-HFR0001-198 1kW/198V High-Frequency Switching Rectifier
@@ -1042,7 +1042,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-198.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0002-28.html
 - title（56）：NH-HFR0002-28 2kW/28V High-Frequency Switching Rectifier
@@ -1051,7 +1051,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-320.html
 - title（58）：NH-HFR0001-320 1kW/320V High-Frequency Switching Rectifier
@@ -1060,7 +1060,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-320.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-78.html
 - title（56）：NH-HFR0001-78 1kW/78V High-Frequency Switching Rectifier
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-78.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-56.html
 - title（56）：NH-HFR0001-56 1kW/56V High-Frequency Switching Rectifier
@@ -1078,7 +1078,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-56.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-325.html
 - title（58）：NH-HFR0001-325 1kW/325V High-Frequency Switching Rectifier
@@ -1087,7 +1087,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-325.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-48.html
 - title（56）：NH-HFR0001-48 1kW/48V High-Frequency Switching Rectifier
@@ -1096,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-48.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-370.html
 - title（58）：NH-HFR0001-370 1kW/370V High-Frequency Switching Rectifier
@@ -1105,7 +1105,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-370.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-345.html
 - title（58）：NH-HFR0001-345 1kW/345V High-Frequency Switching Rectifier
@@ -1114,7 +1114,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-345.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0002-46.html
 - title（56）：NH-HFR0002-46 2kW/46V High-Frequency Switching Rectifier
@@ -1123,7 +1123,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-46.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1561；图片：6
+- 词数：1564；图片：6
 
 ## /products/high-frequency/nh-hfr0002-48.html
 - title（56）：NH-HFR0002-48 2kW/48V High-Frequency Switching Rectifier
@@ -1132,7 +1132,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-48.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-26.html
 - title（56）：NH-HFR0001-26 1kW/26V High-Frequency Switching Rectifier
@@ -1141,7 +1141,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-104.html
 - title（58）：NH-HFR0001-104 1kW/104V High-Frequency Switching Rectifier
@@ -1150,7 +1150,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-104.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-128.html
 - title（58）：NH-HFR0001-128 1kW/128V High-Frequency Switching Rectifier
@@ -1159,7 +1159,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-128.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-238.html
 - title（58）：NH-HFR0001-238 1kW/238V High-Frequency Switching Rectifier
@@ -1168,7 +1168,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-238.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1560；图片：6
+- 词数：1563；图片：6
 
 ## /products/high-frequency/nh-hfr0001-380.html
 - title（58）：NH-HFR0001-380 1kW/380V High-Frequency Switching Rectifier
@@ -1177,7 +1177,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-380.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-210.html
 - title（58）：NH-HFR0001-210 1kW/210V High-Frequency Switching Rectifier
@@ -1186,7 +1186,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-210.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-224.html
 - title（58）：NH-HFR0001-224 1kW/224V High-Frequency Switching Rectifier
@@ -1195,7 +1195,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-224.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-154.html
 - title（58）：NH-HFR0001-154 1kW/154V High-Frequency Switching Rectifier
@@ -1204,7 +1204,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-154.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-168.html
 - title（58）：NH-HFR0001-168 1kW/168V High-Frequency Switching Rectifier
@@ -1213,7 +1213,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-168.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-222.html
 - title（58）：NH-HFR0001-222 1kW/222V High-Frequency Switching Rectifier
@@ -1222,7 +1222,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-222.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-88.html
 - title（56）：NH-HFR0001-88 1kW/88V High-Frequency Switching Rectifier
@@ -1231,7 +1231,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-88.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0002-26.html
 - title（56）：NH-HFR0002-26 2kW/26V High-Frequency Switching Rectifier
@@ -1240,7 +1240,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1557；图片：6
+- 词数：1560；图片：6
 
 ## /products/high-frequency/nh-hfr0001-208.html
 - title（58）：NH-HFR0001-208 1kW/208V High-Frequency Switching Rectifier
@@ -1249,7 +1249,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-208.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-148.html
 - title（58）：NH-HFR0001-148 1kW/148V High-Frequency Switching Rectifier
@@ -1258,7 +1258,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-148.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-330.html
 - title（58）：NH-HFR0001-330 1kW/330V High-Frequency Switching Rectifier
@@ -1267,7 +1267,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-330.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-172.html
 - title（58）：NH-HFR0001-172 1kW/172V High-Frequency Switching Rectifier
@@ -1276,7 +1276,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-172.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-285.html
 - title（58）：NH-HFR0001-285 1kW/285V High-Frequency Switching Rectifier
@@ -1285,7 +1285,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-285.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-58.html
 - title（56）：NH-HFR0001-58 1kW/58V High-Frequency Switching Rectifier
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-58.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-355.html
 - title（58）：NH-HFR0001-355 1kW/355V High-Frequency Switching Rectifier
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-355.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-16.html
 - title（56）：NH-HFR0001-16 1kW/16V High-Frequency Switching Rectifier
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-194.html
 - title（58）：NH-HFR0001-194 1kW/194V High-Frequency Switching Rectifier
@@ -1321,7 +1321,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-194.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-234.html
 - title（58）：NH-HFR0001-234 1kW/234V High-Frequency Switching Rectifier
@@ -1330,7 +1330,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-234.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0002-50.html
 - title（56）：NH-HFR0002-50 2kW/50V High-Frequency Switching Rectifier
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-190.html
 - title（58）：NH-HFR0001-190 1kW/190V High-Frequency Switching Rectifier
@@ -1348,7 +1348,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-190.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-24.html
 - title（56）：NH-HFR0001-24 1kW/24V High-Frequency Switching Rectifier
@@ -1357,7 +1357,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-64.html
 - title（56）：NH-HFR0001-64 1kW/64V High-Frequency Switching Rectifier
@@ -1366,7 +1366,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-64.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-42.html
 - title（56）：NH-HFR0001-42 1kW/42V High-Frequency Switching Rectifier
@@ -1375,7 +1375,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-305.html
 - title（58）：NH-HFR0001-305 1kW/305V High-Frequency Switching Rectifier
@@ -1384,7 +1384,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-305.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-86.html
 - title（56）：NH-HFR0001-86 1kW/86V High-Frequency Switching Rectifier
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-86.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-300.html
 - title（58）：NH-HFR0001-300 1kW/300V High-Frequency Switching Rectifier
@@ -1402,7 +1402,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1560；图片：6
+- 词数：1563；图片：6
 
 ## /products/high-frequency/nh-hfr0001-66.html
 - title（56）：NH-HFR0001-66 1kW/66V High-Frequency Switching Rectifier
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-66.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-158.html
 - title（58）：NH-HFR0001-158 1kW/158V High-Frequency Switching Rectifier
@@ -1420,7 +1420,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-158.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-28.html
 - title（56）：NH-HFR0001-28 1kW/28V High-Frequency Switching Rectifier
@@ -1429,7 +1429,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0002-34.html
 - title（56）：NH-HFR0002-34 2kW/34V High-Frequency Switching Rectifier
@@ -1438,7 +1438,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-164.html
 - title（58）：NH-HFR0001-164 1kW/164V High-Frequency Switching Rectifier
@@ -1447,7 +1447,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-164.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-12.html
 - title（56）：NH-HFR0001-12 1kW/12V High-Frequency Switching Rectifier
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1561；图片：6
+- 词数：1564；图片：6
 
 ## /products/high-frequency/nh-hfr0001-216.html
 - title（58）：NH-HFR0001-216 1kW/216V High-Frequency Switching Rectifier
@@ -1465,7 +1465,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-216.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0002-18.html
 - title（56）：NH-HFR0002-18 2kW/18V High-Frequency Switching Rectifier
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1548；图片：6
+- 词数：1551；图片：6
 
 ## /products/high-frequency/nh-hfr0001-38.html
 - title（56）：NH-HFR0001-38 1kW/38V High-Frequency Switching Rectifier
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1561；图片：6
+- 词数：1564；图片：6
 
 ## /products/high-frequency/nh-hfr0002-16.html
 - title（56）：NH-HFR0002-16 2kW/16V High-Frequency Switching Rectifier
@@ -1492,7 +1492,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-230.html
 - title（58）：NH-HFR0001-230 1kW/230V High-Frequency Switching Rectifier
@@ -1501,7 +1501,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-230.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-156.html
 - title（58）：NH-HFR0001-156 1kW/156V High-Frequency Switching Rectifier
@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-156.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-170.html
 - title（58）：NH-HFR0001-170 1kW/170V High-Frequency Switching Rectifier
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-170.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-46.html
 - title（56）：NH-HFR0001-46 1kW/46V High-Frequency Switching Rectifier
@@ -1528,7 +1528,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-46.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1557；图片：6
+- 词数：1560；图片：6
 
 ## /products/high-frequency/nh-hfr0001-166.html
 - title（58）：NH-HFR0001-166 1kW/166V High-Frequency Switching Rectifier
@@ -1537,7 +1537,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-166.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/high-frequency/nh-hfr0001-50.html
 - title（56）：NH-HFR0001-50 1kW/50V High-Frequency Switching Rectifier
@@ -1546,7 +1546,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-390.html
 - title（58）：NH-HFR0001-390 1kW/390V High-Frequency Switching Rectifier
@@ -1555,7 +1555,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-390.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1560；图片：6
+- 词数：1563；图片：6
 
 ## /products/high-frequency/nh-hfr0001-126.html
 - title（58）：NH-HFR0001-126 1kW/126V High-Frequency Switching Rectifier
@@ -1564,7 +1564,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-126.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-118.html
 - title（58）：NH-HFR0001-118 1kW/118V High-Frequency Switching Rectifier
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-118.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0002-22.html
 - title（56）：NH-HFR0002-22 2kW/22V High-Frequency Switching Rectifier
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-265.html
 - title（58）：NH-HFR0001-265 1kW/265V High-Frequency Switching Rectifier
@@ -1591,7 +1591,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-265.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-90.html
 - title（56）：NH-HFR0001-90 1kW/90V High-Frequency Switching Rectifier
@@ -1600,7 +1600,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-90.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-44.html
 - title（56）：NH-HFR0001-44 1kW/44V High-Frequency Switching Rectifier
@@ -1609,7 +1609,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-44.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1548；图片：6
+- 词数：1551；图片：6
 
 ## /products/high-frequency/nh-hfr0001-68.html
 - title（56）：NH-HFR0001-68 1kW/68V High-Frequency Switching Rectifier
@@ -1618,7 +1618,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-68.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-136.html
 - title（58）：NH-HFR0001-136 1kW/136V High-Frequency Switching Rectifier
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-136.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-192.html
 - title（58）：NH-HFR0001-192 1kW/192V High-Frequency Switching Rectifier
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-192.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-122.html
 - title（58）：NH-HFR0001-122 1kW/122V High-Frequency Switching Rectifier
@@ -1645,7 +1645,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-122.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1557；图片：6
+- 词数：1560；图片：6
 
 ## /products/high-frequency/nh-hfr0001-250.html
 - title（58）：NH-HFR0001-250 1kW/250V High-Frequency Switching Rectifier
@@ -1654,7 +1654,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-250.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-220.html
 - title（58）：NH-HFR0001-220 1kW/220V High-Frequency Switching Rectifier
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-220.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-40.html
 - title（56）：NH-HFR0001-40 1kW/40V High-Frequency Switching Rectifier
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-112.html
 - title（58）：NH-HFR0001-112 1kW/112V High-Frequency Switching Rectifier
@@ -1681,7 +1681,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-112.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-236.html
 - title（58）：NH-HFR0001-236 1kW/236V High-Frequency Switching Rectifier
@@ -1690,7 +1690,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-236.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-255.html
 - title（58）：NH-HFR0001-255 1kW/255V High-Frequency Switching Rectifier
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-255.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-130.html
 - title（58）：NH-HFR0001-130 1kW/130V High-Frequency Switching Rectifier
@@ -1708,7 +1708,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-130.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-14.html
 - title（56）：NH-HFR0001-14 1kW/14V High-Frequency Switching Rectifier
@@ -1717,7 +1717,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-214.html
 - title（58）：NH-HFR0001-214 1kW/214V High-Frequency Switching Rectifier
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-214.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-116.html
 - title（58）：NH-HFR0001-116 1kW/116V High-Frequency Switching Rectifier
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-116.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1548；图片：6
+- 词数：1551；图片：6
 
 ## /products/high-frequency/nh-hfr0001-84.html
 - title（56）：NH-HFR0001-84 1kW/84V High-Frequency Switching Rectifier
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-84.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-72.html
 - title（56）：NH-HFR0001-72 1kW/72V High-Frequency Switching Rectifier
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-72.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/page-2.html
 - title（57）：High-Frequency Switching Rectifiers — p.2 | Nenghua Power
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-152.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-18.html
 - title（56）：NH-HFR0001-18 1kW/18V High-Frequency Switching Rectifier
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-76.html
 - title（56）：NH-HFR0001-76 1kW/76V High-Frequency Switching Rectifier
@@ -1789,7 +1789,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-76.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-144.html
 - title（58）：NH-HFR0001-144 1kW/144V High-Frequency Switching Rectifier
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-144.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-375.html
 - title（58）：NH-HFR0001-375 1kW/375V High-Frequency Switching Rectifier
@@ -1807,7 +1807,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-375.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-245.html
 - title（58）：NH-HFR0001-245 1kW/245V High-Frequency Switching Rectifier
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-245.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/high-frequency/nh-hfr0001-22.html
 - title（56）：NH-HFR0001-22 1kW/22V High-Frequency Switching Rectifier
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-34.html
 - title（56）：NH-HFR0001-34 1kW/34V High-Frequency Switching Rectifier
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-138.html
 - title（58）：NH-HFR0001-138 1kW/138V High-Frequency Switching Rectifier
@@ -1843,7 +1843,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-138.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0002-30.html
 - title（56）：NH-HFR0002-30 2kW/30V High-Frequency Switching Rectifier
@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0002-40.html
 - title（56）：NH-HFR0002-40 2kW/40V High-Frequency Switching Rectifier
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1557；图片：6
+- 词数：1560；图片：6
 
 ## /products/high-frequency/nh-hfr0001-150.html
 - title（58）：NH-HFR0001-150 1kW/150V High-Frequency Switching Rectifier
@@ -1870,7 +1870,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-150.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-350.html
 - title（58）：NH-HFR0001-350 1kW/350V High-Frequency Switching Rectifier
@@ -1879,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-110.html
 - title（58）：NH-HFR0001-110 1kW/110V High-Frequency Switching Rectifier
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-52.html
 - title（56）：NH-HFR0001-52 1kW/52V High-Frequency Switching Rectifier
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-52.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-140.html
 - title（58）：NH-HFR0001-140 1kW/140V High-Frequency Switching Rectifier
@@ -1906,7 +1906,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-140.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-124.html
 - title（58）：NH-HFR0001-124 1kW/124V High-Frequency Switching Rectifier
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-124.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-260.html
 - title（58）：NH-HFR0001-260 1kW/260V High-Frequency Switching Rectifier
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-260.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1560；图片：6
+- 词数：1563；图片：6
 
 ## /products/high-frequency/nh-hfr0001-395.html
 - title（58）：NH-HFR0001-395 1kW/395V High-Frequency Switching Rectifier
@@ -1933,7 +1933,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-395.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-178.html
 - title（58）：NH-HFR0001-178 1kW/178V High-Frequency Switching Rectifier
@@ -1942,7 +1942,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-178.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1538；图片：6
+- 词数：1541；图片：6
 
 ## /products/high-frequency/nh-hfr0001-60.html
 - title（56）：NH-HFR0001-60 1kW/60V High-Frequency Switching Rectifier
@@ -1951,7 +1951,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-60.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1561；图片：6
+- 词数：1564；图片：6
 
 ## /products/high-frequency/nh-hfr0001-94.html
 - title（56）：NH-HFR0001-94 1kW/94V High-Frequency Switching Rectifier
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-94.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/high-frequency/nh-hfr0001-54.html
 - title（56）：NH-HFR0001-54 1kW/54V High-Frequency Switching Rectifier
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-54.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-180.html
 - title（58）：NH-HFR0001-180 1kW/180V High-Frequency Switching Rectifier
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-180.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/high-frequency/nh-hfr0001-142.html
 - title（58）：NH-HFR0001-142 1kW/142V High-Frequency Switching Rectifier
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-142.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-335.html
 - title（58）：NH-HFR0001-335 1kW/335V High-Frequency Switching Rectifier
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-335.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1551；图片：6
+- 词数：1554；图片：6
 
 ## /products/high-frequency/nh-hfr0001-385.html
 - title（58）：NH-HFR0001-385 1kW/385V High-Frequency Switching Rectifier
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-385.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0001-200.html
 - title（58）：NH-HFR0001-200 1kW/200V High-Frequency Switching Rectifier
@@ -2014,7 +2014,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1550；图片：6
+- 词数：1553；图片：6
 
 ## /products/high-frequency/nh-hfr0001-204.html
 - title（58）：NH-HFR0001-204 1kW/204V High-Frequency Switching Rectifier
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-204.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0002-32.html
 - title（56）：NH-HFR0002-32 2kW/32V High-Frequency Switching Rectifier
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/page-3.html
 - title（57）：High-Frequency Switching Rectifiers — p.3 | Nenghua Power
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-186.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-228.html
 - title（58）：NH-HFR0001-228 1kW/228V High-Frequency Switching Rectifier
@@ -2068,7 +2068,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-228.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1560；图片：6
+- 词数：1563；图片：6
 
 ## /products/high-frequency/nh-hfr0001-32.html
 - title（56）：NH-HFR0001-32 1kW/32V High-Frequency Switching Rectifier
@@ -2077,7 +2077,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1541；图片：6
+- 词数：1544；图片：6
 
 ## /products/high-frequency/nh-hfr0002-20.html
 - title（56）：NH-HFR0002-20 2kW/20V High-Frequency Switching Rectifier
@@ -2086,7 +2086,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0001-280.html
 - title（58）：NH-HFR0001-280 1kW/280V High-Frequency Switching Rectifier
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-280.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1547；图片：6
+- 词数：1550；图片：6
 
 ## /products/high-frequency/nh-hfr0002-52.html
 - title（56）：NH-HFR0002-52 2kW/52V High-Frequency Switching Rectifier
@@ -2104,7 +2104,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0002-52.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1554；图片：6
+- 词数：1557；图片：6
 
 ## /products/high-frequency/nh-hfr0001-290.html
 - title（58）：NH-HFR0001-290 1kW/290V High-Frequency Switching Rectifier
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/high-frequency/nh-hfr0001-290.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1544；图片：6
+- 词数：1547；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-500-4.html
 - title（54）：NH-VAC1500-500-4 1500 V 500 A plasma cutting rectifier
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-13.html
 - title（51）：NH-VAC800-20-13 800 V 20 A vacuum coating rectifier
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-1000ma.html
 - title（63）：NH-VAC1500-1000mA 1.5 kW 1500 V / 1 A Vacuum Coating &amp; Beam
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-9.html
 - title（51）：NH-VAC24-200-9 24 V 200 A xenon UV curing rectifier
@@ -2149,7 +2149,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac100-50-5.html
 - title（50）：NH-VAC100-50-5 100 V 50 A plasma cutting rectifier
@@ -2158,7 +2158,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac50-2000.html
 - title（46）：NH-VAC50-2000 50 V 2000 A EB melting rectifier
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-4.html
 - title（51）：NH-VAC24-200-4 24 V 200 A xenon UV curing rectifier
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1260；图片：6
 
 ## /products/vacuum-coating/nh-vac80-20.html
 - title（46）：NH-VAC80-20 80 V 20 A plasma cutting rectifier
@@ -2185,7 +2185,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-9.html
 - title（51）：NH-VAC30-150-9 30 V 150 A xenon UV curing rectifier
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/page-13.html
 - title（59）：Vacuum Coating &amp; Beam Rectifiers — p.13 | Nenghua Power
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-1000ma-2.html
 - title（63）：NH-VAC5000-1000mA-2 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
+- 词数：1275；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-0p02a.html
 - title（52）：NH-VAC1000-0.02A 1000 V 0.02 A X-ray tubes rectifier
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-23.html
 - title（51）：NH-VAC48-200-23 48 V 200 A laser supplies rectifier
@@ -2239,7 +2239,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-50-5.html
 - title（52）：NH-VAC1000-50-5 1000 V 50 A plasma systems rectifier
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/vacuum-coating/nh-vac10000-50ma-2.html
 - title（57）：NH-VAC10000-50mA-2 0.5 kW 10000 V / 0.05 A Vacuum Coating
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-50ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1276；图片：6
+- 词数：1279；图片：6
 
 ## /products/vacuum-coating/nh-vac600-30-14.html
 - title（51）：NH-VAC600-30-14 600 V 30 A vacuum coating rectifier
@@ -2266,7 +2266,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-100ma-2.html
 - title（56）：NH-VAC1500-100mA-2 0.15 kW 1500 V / 0.1 A Vacuum Coating
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-100ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1277；图片：6
+- 词数：1280；图片：6
 
 ## /products/vacuum-coating/nh-vac10000-20ma.html
 - title（66）：NH-VAC10000-20mA 0.2 kW 10000 V / 0.02 A Vacuum Coating &amp; Beam
@@ -2284,7 +2284,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/nh-vac80-100-2.html
 - title（58）：NH-VAC80-100-2 8 kW 80 V / 100 A Vacuum Coating &amp; Beam
@@ -2293,7 +2293,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1276；图片：6
+- 词数：1279；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-3000ma-3.html
 - title（65）：NH-VAC1500-3000mA-3 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3000ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1271；图片：6
+- 词数：1274；图片：6
 
 ## /products/vacuum-coating/nh-vac800-25-16.html
 - title（57）：NH-VAC800-25-16 800 V 25 A magnetron sputtering rectifier
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac600-40-15.html
 - title（57）：NH-VAC600-40-15 600 V 40 A magnetron sputtering rectifier
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-6.html
 - title（50）：NH-VAC800-20-6 800 V 20 A vacuum coating rectifier
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
+- 词数：1270；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20-11.html
 - title（53）：NH-VAC1000-20-11 1000 V 20 A laser supplies rectifier
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20-21.html
 - title（53）：NH-VAC1000-20-21 1000 V 20 A laser supplies rectifier
@@ -2347,7 +2347,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac100-50.html
 - title（56）：NH-VAC100-50 5 kW 100 V / 50 A Vacuum Coating &amp; Beam
@@ -2356,7 +2356,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
+- 词数：1270；图片：6
 
 ## /products/vacuum-coating/nh-vac800-50-5.html
 - title（47）：NH-VAC800-50-5 800 V 50 A ion plating rectifier
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-500ma.html
 - title（64）：NH-VAC1000-500mA 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1273；图片：6
+- 词数：1276；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20-22.html
 - title（53）：NH-VAC1000-20-22 1000 V 20 A laser supplies rectifier
@@ -2383,7 +2383,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac50-500.html
 - title（44）：NH-VAC50-500 50 V 500 A EB melting rectifier
@@ -2392,7 +2392,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-50-13.html
 - title（53）：NH-VAC1000-50-13 1000 V 50 A plasma systems rectifier
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-300-4.html
 - title（54）：NH-VAC1000-300-4 1000 V 300 A vacuum coating rectifier
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/nh-vac200-800-2.html
 - title（58）：NH-VAC200-800-2 200 V 800 A magnetron sputtering rectifier
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-5.html
 - title（50）：NH-VAC48-200-5 48 V 200 A laser supplies rectifier
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac100-50-2.html
 - title（56）：NH-VAC100-50-2 100 V 50 A magnetron sputtering rectifier
@@ -2437,7 +2437,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac80-100-4.html
 - title（50）：NH-VAC80-100-4 80 V 100 A vacuum coating rectifier
@@ -2446,7 +2446,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/vacuum-coating/nh-vac80000-200ma-2.html
 - title（56）：NH-VAC80000-200mA-2 16 kW 80000 V / 0.2 A Vacuum Coating
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-200ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1279；图片：6
+- 词数：1282；图片：6
 
 ## /products/vacuum-coating/nh-vac600-40-17.html
 - title（57）：NH-VAC600-40-17 600 V 40 A magnetron sputtering rectifier
@@ -2464,7 +2464,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-100ma.html
 - title（64）：NH-VAC5000-100mA 0.5 kW 5000 V / 0.1 A Vacuum Coating &amp; Beam
@@ -2473,7 +2473,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/nh-vac72-20.html
 - title（40）：NH-VAC72-20 72 V 20 A E-chucks rectifier
@@ -2482,7 +2482,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac72-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1239；图片：6
 
 ## /products/vacuum-coating/nh-vac10000-2000ma.html
 - title（64）：NH-VAC10000-2000mA 20 kW 10000 V / 2 A Vacuum Coating &amp; Beam
@@ -2491,7 +2491,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1278；图片：6
+- 词数：1281；图片：6
 
 ## /products/vacuum-coating/nh-vac100000-200ma-2.html
 - title（58）：NH-VAC100000-200mA-2 20 kW 100000 V / 0.2 A Vacuum Coating
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-200ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1266；图片：6
+- 词数：1269；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-10-20.html
 - title（50）：NH-VAC1000-10-20 1000 V 10 A X-ray tubes rectifier
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac800-80-4.html
 - title（50）：NH-VAC800-80-4 800 V 80 A plasma systems rectifier
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-0p2a-2.html
 - title（54）：NH-VAC1500-0.2A-2 1500 V 0.2 A electron guns rectifier
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-0p2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1252；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-200ma-3.html
 - title（66）：NH-VAC1000-200mA-3 0.2 kW 1000 V / 0.2 A Vacuum Coating &amp; Beam
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
+- 词数：1261；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-14.html
 - title（52）：NH-VAC24-200-14 24 V 200 A xenon UV curing rectifier
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-800.html
 - title（53）：NH-VAC1000-800 1000 V 800 A plasma spraying rectifier
@@ -2554,7 +2554,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/vacuum-coating/nh-vac150000-100ma.html
 - title（56）：NH-VAC150000-100mA 15 kW 150000 V / 0.1 A Vacuum Coating
@@ -2563,7 +2563,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1266；图片：6
+- 词数：1269；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-7.html
 - title（51）：NH-VAC24-200-7 24 V 200 A xenon UV curing rectifier
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1260；图片：6
 
 ## /products/vacuum-coating/nh-vac80-200-2.html
 - title（59）：NH-VAC80-200-2 16 kW 80 V / 200 A Vacuum Coating &amp; Beam
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1283；图片：6
+- 词数：1286；图片：6
 
 ## /products/vacuum-coating/nh-vac400-500-6.html
 - title（58）：NH-VAC400-500-6 400 V 500 A magnetron sputtering rectifier
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/vacuum-coating/nh-vac800-25.html
 - title（54）：NH-VAC800-25 800 V 25 A magnetron sputtering rectifier
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-10.html
 - title（59）：NH-VAC5000-10 50 kW 5000 V / 10 A Vacuum Coating &amp; Beam
@@ -2608,7 +2608,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/nh-vac150000-20ma-2.html
 - title（57）：NH-VAC150000-20mA-2 3 kW 150000 V / 0.02 A Vacuum Coating
@@ -2617,7 +2617,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-20ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1266；图片：6
+- 词数：1269；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-15.html
 - title（52）：NH-VAC30-150-15 30 V 150 A xenon UV curing rectifier
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-0p1a.html
 - title（50）：NH-VAC1500-0.1A 1500 V 0.1 A X-ray tubes rectifier
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/vacuum-coating/nh-vac600-30-13.html
 - title（51）：NH-VAC600-30-13 600 V 30 A vacuum coating rectifier
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac100-300-3.html
 - title（61）：NH-VAC100-300-3 30 kW 100 V / 300 A Vacuum Coating &amp; Beam
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1282；图片：6
+- 词数：1285；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-22.html
 - title（51）：NH-VAC48-200-22 48 V 200 A laser supplies rectifier
@@ -2662,7 +2662,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac800-25-4.html
 - title（56）：NH-VAC800-25-4 800 V 25 A magnetron sputtering rectifier
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/vacuum-coating/nh-vac30000-0p5a.html
 - title（52）：NH-VAC30000-0.5A 30000 V 0.5 A X-ray tubes rectifier
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/vacuum-coating/nh-vac20000-5000ma-2.html
 - title（56）：NH-VAC20000-5000mA-2 100 kW 20000 V / 5 A Vacuum Coating
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-5000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
+- 词数：1275；图片：6
 
 ## /products/vacuum-coating/nh-vac3000-0p02a.html
 - title（55）：NH-VAC3000-0.02A 3000 V 0.02 A laser supplies rectifier
@@ -2698,7 +2698,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/vacuum-coating/nh-vac800-100-8.html
 - title（49）：NH-VAC800-100-8 800 V 100 A ion plating rectifier
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-100-3.html
 - title（51）：NH-VAC1000-100-3 1000 V 100 A ion plating rectifier
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/vacuum-coating/nh-vac100-20-5.html
 - title（56）：NH-VAC100-20-5 100 V 20 A magnetron sputtering rectifier
@@ -2725,7 +2725,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-20-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1252；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-300-6.html
 - title（54）：NH-VAC1000-300-6 1000 V 300 A vacuum coating rectifier
@@ -2734,7 +2734,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/nh-vac400-800-4.html
 - title（58）：NH-VAC400-800-4 400 V 800 A magnetron sputtering rectifier
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/page-11.html
 - title（59）：Vacuum Coating &amp; Beam Rectifiers — p.11 | Nenghua Power
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac80-500-3.html
 - title（51）：NH-VAC80-500-3 80 V 500 A plasma spraying rectifier
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-500ma-2.html
 - title（66）：NH-VAC5000-500mA-2 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -2779,7 +2779,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-500ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac800-25-18.html
 - title（57）：NH-VAC800-25-18 800 V 25 A magnetron sputtering rectifier
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-5000ma.html
 - title（62）：NH-VAC5000-5000mA 25 kW 5000 V / 5 A Vacuum Coating &amp; Beam
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-5000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1282；图片：6
+- 词数：1285；图片：6
 
 ## /products/vacuum-coating/nh-vac800-25-10.html
 - title（57）：NH-VAC800-25-10 800 V 25 A magnetron sputtering rectifier
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-17.html
 - title（52）：NH-VAC24-200-17 24 V 200 A xenon UV curing rectifier
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac150-0p5a.html
 - title（45）：NH-VAC150-0.5A 150 V 0.5 A E-chucks rectifier
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1239；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-21.html
 - title（52）：NH-VAC24-200-21 24 V 200 A xenon UV curing rectifier
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac200-100-3.html
 - title（48）：NH-VAC200-100-3 200 V 100 A EB melting rectifier
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-10-8.html
 - title（51）：NH-VAC1500-10-8 1500 V 10 A electron guns rectifier
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac400-1000-2.html
 - title（50）：NH-VAC400-1000-2 400 V 1000 A EB melting rectifier
@@ -2860,7 +2860,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/vacuum-coating/nh-vac600-50.html
 - title（42）：NH-VAC600-50 600 V 50 A E-chucks rectifier
@@ -2869,7 +2869,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac200-20-3.html
 - title（47）：NH-VAC200-20-3 200 V 20 A ion plating rectifier
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-20-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-22.html
 - title（48）：NH-VAC800-20-22 800 V 20 A ion plating rectifier
@@ -2887,7 +2887,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-200-10.html
 - title（51）：NH-VAC1000-200-10 1000 V 200 A EB melting rectifier
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac10000-0p05a.html
 - title（54）：NH-VAC10000-0.05A 10000 V 0.05 A X-ray tubes rectifier
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-0p05a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac800-300-2.html
 - title（58）：NH-VAC800-300-2 800 V 300 A magnetron sputtering rectifier
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20ma-4.html
 - title（56）：NH-VAC1000-20mA-4 0.02 kW 1000 V / 0.02 A Vacuum Coating
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20ma-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
+- 词数：1272；图片：6
 
 ## /products/vacuum-coating/page-17.html
 - title（59）：Vacuum Coating &amp; Beam Rectifiers — p.17 | Nenghua Power
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-10-4.html
 - title（61）：NH-VAC2000-10-4 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
+- 词数：1272；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-0p5a.html
 - title（52）：NH-VAC1000-0.5A 1000 V 0.5 A electron guns rectifier
@@ -2959,7 +2959,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1252；图片：6
 
 ## /products/vacuum-coating/nh-vac800-25-5.html
 - title（56）：NH-VAC800-25-5 800 V 25 A magnetron sputtering rectifier
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac800-25-26.html
 - title（57）：NH-VAC800-25-26 800 V 25 A magnetron sputtering rectifier
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20-2.html
 - title（52）：NH-VAC1000-20-2 1000 V 20 A laser supplies rectifier
@@ -2986,7 +2986,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-20ma.html
 - title（65）：NH-VAC1500-20mA 0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1277；图片：6
+- 词数：1280；图片：6
 
 ## /products/vacuum-coating/nh-vac80-100-6.html
 - title（50）：NH-VAC80-100-6 80 V 100 A vacuum coating rectifier
@@ -3004,7 +3004,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-21.html
 - title（51）：NH-VAC48-200-21 48 V 200 A laser supplies rectifier
@@ -3013,7 +3013,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/vacuum-coating/nh-vac600-30-7.html
 - title（50）：NH-VAC600-30-7 600 V 30 A vacuum coating rectifier
@@ -3022,7 +3022,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac30000-200ma.html
 - title（64）：NH-VAC30000-200mA 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam
@@ -3031,7 +3031,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
+- 词数：1277；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-50-4.html
 - title（52）：NH-VAC1000-50-4 1000 V 50 A plasma systems rectifier
@@ -3040,7 +3040,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-5a.html
 - title（49）：NH-VAC5000-5A 5000 V 5 A laser supplies rectifier
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-3000ma-2.html
 - title（63）：NH-VAC1000-3000mA-2 3 kW 1000 V / 3 A Vacuum Coating &amp; Beam
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac80000-0p2a.html
 - title（54）：NH-VAC80000-0.2A 80000 V 0.2 A electron guns rectifier
@@ -3067,7 +3067,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac400-100-4.html
 - title（49）：NH-VAC400-100-4 400 V 100 A ion plating rectifier
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-10-2.html
 - title（61）：NH-VAC1500-10-2 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam
@@ -3085,7 +3085,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-500ma.html
 - title（64）：NH-VAC5000-500mA 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -3094,7 +3094,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-11.html
 - title（51）：NH-VAC48-200-11 48 V 200 A laser supplies rectifier
@@ -3103,7 +3103,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-25.html
 - title（51）：NH-VAC48-200-25 48 V 200 A laser supplies rectifier
@@ -3112,7 +3112,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20ma-2.html
 - title（56）：NH-VAC1000-20mA-2 0.02 kW 1000 V / 0.02 A Vacuum Coating
@@ -3121,7 +3121,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
+- 词数：1272；图片：6
 
 ## /products/vacuum-coating/nh-vac800-100.html
 - title（59）：NH-VAC800-100 80 kW 800 V / 100 A Vacuum Coating &amp; Beam
@@ -3130,7 +3130,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1278；图片：6
+- 词数：1281；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-18.html
 - title（51）：NH-VAC800-20-18 800 V 20 A vacuum coating rectifier
@@ -3139,7 +3139,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/vacuum-coating/nh-vac3000-50ma.html
 - title（65）：NH-VAC3000-50mA 0.15 kW 3000 V / 0.05 A Vacuum Coating &amp; Beam
@@ -3148,7 +3148,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-50ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/page-5.html
 - title（58）：Vacuum Coating &amp; Beam Rectifiers — p.5 | Nenghua Power
@@ -3166,7 +3166,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p01a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/vacuum-coating/nh-vac150000-0p5a.html
 - title（57）：NH-VAC150000-0.5A 150000 V 0.5 A laser supplies rectifier
@@ -3175,7 +3175,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20-20.html
 - title（53）：NH-VAC1000-20-20 1000 V 20 A laser supplies rectifier
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/page-4.html
 - title（58）：Vacuum Coating &amp; Beam Rectifiers — p.4 | Nenghua Power
@@ -3202,7 +3202,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1271；图片：6
+- 词数：1274；图片：6
 
 ## /products/vacuum-coating/nh-vac100-300-5.html
 - title（53）：NH-VAC100-300-5 100 V 300 A plasma spraying rectifier
@@ -3211,7 +3211,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac800-80-6.html
 - title（50）：NH-VAC800-80-6 800 V 80 A plasma systems rectifier
@@ -3220,7 +3220,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac80-200-3.html
 - title（47）：NH-VAC80-200-3 80 V 200 A ion plating rectifier
@@ -3229,7 +3229,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/vacuum-coating/nh-vac50000-10ma.html
 - title（66）：NH-VAC50000-10mA 0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam
@@ -3238,7 +3238,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1278；图片：6
+- 词数：1281；图片：6
 
 ## /products/vacuum-coating/nh-vac150000-0p5a-3.html
 - title（59）：NH-VAC150000-0.5A-3 150000 V 0.5 A laser supplies rectifier
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p5a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/vacuum-coating/nh-vac600-40-24.html
 - title（57）：NH-VAC600-40-24 600 V 40 A magnetron sputtering rectifier
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac800-80-20.html
 - title（51）：NH-VAC800-80-20 800 V 80 A plasma systems rectifier
@@ -3265,7 +3265,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/nh-vac600-30-2.html
 - title（50）：NH-VAC600-30-2 600 V 30 A vacuum coating rectifier
@@ -3274,7 +3274,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac80000-0p01a-2.html
 - title（59）：NH-VAC80000-0.01A-2 80000 V 0.01 A laser supplies rectifier
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p01a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/vacuum-coating/nh-vac800-50-3.html
 - title（59）：NH-VAC800-50-3 40 kW 800 V / 50 A Vacuum Coating &amp; Beam
@@ -3292,7 +3292,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
+- 词数：1275；图片：6
 
 ## /products/vacuum-coating/nh-vac30000-500ma.html
 - title（65）：NH-VAC30000-500mA 15 kW 30000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -3301,7 +3301,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-800-2.html
 - title（55）：NH-VAC1000-800-2 1000 V 800 A plasma spraying rectifier
@@ -3310,7 +3310,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-5000ma-2.html
 - title（63）：NH-VAC1000-5000mA-2 5 kW 1000 V / 5 A Vacuum Coating &amp; Beam
@@ -3319,7 +3319,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-5000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1279；图片：6
+- 词数：1282；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-0p5a-2.html
 - title（52）：NH-VAC1000-0.5A-2 1000 V 0.5 A X-ray tubes rectifier
@@ -3328,7 +3328,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p5a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/vacuum-coating/nh-vac800-80-17.html
 - title（51）：NH-VAC800-80-17 800 V 80 A plasma systems rectifier
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/vacuum-coating/nh-vac400-500-2.html
 - title（62）：NH-VAC400-500-2 200 kW 400 V / 500 A Vacuum Coating &amp; Beam
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1281；图片：6
+- 词数：1284；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-13.html
 - title（52）：NH-VAC24-200-13 24 V 200 A xenon UV curing rectifier
@@ -3355,7 +3355,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac800-0p5a.html
 - title（45）：NH-VAC800-0.5A 800 V 0.5 A E-chucks rectifier
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac10000-1000ma-2.html
 - title（66）：NH-VAC10000-1000mA-2 10 kW 10000 V / 1 A Vacuum Coating &amp; Beam
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1282；图片：6
+- 词数：1285；图片：6
 
 ## /products/vacuum-coating/nh-vac100-200-2.html
 - title（48）：NH-VAC100-200-2 100 V 200 A EB melting rectifier
@@ -3382,7 +3382,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac80000-50ma-2.html
 - title（66）：NH-VAC80000-50mA-2 4 kW 80000 V / 0.05 A Vacuum Coating &amp; Beam
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-50ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1270；图片：6
+- 词数：1273；图片：6
 
 ## /products/vacuum-coating/nh-vac200000-10ma-5.html
 - title（57）：NH-VAC200000-10mA-5 2 kW 200000 V / 0.01 A Vacuum Coating
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-10ma-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1266；图片：6
+- 词数：1269；图片：6
 
 ## /products/vacuum-coating/nh-vac50000-50ma-3.html
 - title（57）：NH-VAC50000-50mA-3 2.5 kW 50000 V / 0.05 A Vacuum Coating
@@ -3409,7 +3409,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-50ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1260；图片：6
+- 词数：1263；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-3.html
 - title（51）：NH-VAC24-200-3 24 V 200 A xenon UV curing rectifier
@@ -3418,7 +3418,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1277；图片：6
+- 词数：1280；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-2.html
 - title（51）：NH-VAC30-150-2 30 V 150 A xenon UV curing rectifier
@@ -3427,7 +3427,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac10000-500ma.html
 - title（64）：NH-VAC10000-500mA 5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -3436,7 +3436,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
+- 词数：1277；图片：6
 
 ## /products/vacuum-coating/nh-vac600-40-26.html
 - title（57）：NH-VAC600-40-26 600 V 40 A magnetron sputtering rectifier
@@ -3445,7 +3445,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-0p02a.html
 - title（52）：NH-VAC1500-0.02A 1500 V 0.02 A X-ray tubes rectifier
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac3000-5000ma.html
 - title（62）：NH-VAC3000-5000mA 15 kW 3000 V / 5 A Vacuum Coating &amp; Beam
@@ -3463,7 +3463,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-5000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1287；图片：6
+- 词数：1290；图片：6
 
 ## /products/vacuum-coating/nh-vac50000-500ma.html
 - title（65）：NH-VAC50000-500mA 25 kW 50000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -3472,7 +3472,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1271；图片：6
+- 词数：1274；图片：6
 
 ## /products/vacuum-coating/nh-vac200000-50ma.html
 - title（56）：NH-VAC200000-50mA 10 kW 200000 V / 0.05 A Vacuum Coating
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-50ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac800-80-13.html
 - title（51）：NH-VAC800-80-13 800 V 80 A plasma systems rectifier
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/nh-vac80000-0p02a-2.html
 - title（58）：NH-VAC80000-0.02A-2 80000 V 0.02 A electron guns rectifier
@@ -3499,7 +3499,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac80-300-3.html
 - title（50）：NH-VAC80-300-3 80 V 300 A plasma cutting rectifier
@@ -3508,7 +3508,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1252；图片：6
 
 ## /products/vacuum-coating/nh-vac600-800.html
 - title（50）：NH-VAC600-800 600 V 800 A vacuum coating rectifier
@@ -3517,7 +3517,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
+- 词数：1259；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-1000-2.html
 - title（52）：NH-VAC1000-1000-2 1000 V 1000 A EB melting rectifier
@@ -3526,7 +3526,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-23.html
 - title（52）：NH-VAC800-20-23 800 V 20 A plasma spraying rectifier
@@ -3535,7 +3535,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-3.html
 - title（50）：NH-VAC48-200-3 48 V 200 A laser supplies rectifier
@@ -3544,7 +3544,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-7.html
 - title（50）：NH-VAC48-200-7 48 V 200 A laser supplies rectifier
@@ -3553,7 +3553,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20-6.html
 - title（52）：NH-VAC1000-20-6 1000 V 20 A laser supplies rectifier
@@ -3562,7 +3562,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-22.html
 - title（52）：NH-VAC30-150-22 30 V 150 A xenon UV curing rectifier
@@ -3571,7 +3571,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-18.html
 - title（52）：NH-VAC24-200-18 24 V 200 A xenon UV curing rectifier
@@ -3580,7 +3580,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac150-3a.html
 - title（41）：NH-VAC150-3A 150 V 3 A E-chucks rectifier
@@ -3589,7 +3589,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150-3a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-16.html
 - title（51）：NH-VAC800-20-16 800 V 20 A vacuum coating rectifier
@@ -3598,7 +3598,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac100000-50ma-2.html
 - title（57）：NH-VAC100000-50mA-2 5 kW 100000 V / 0.05 A Vacuum Coating
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-50ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac200-5a.html
 - title（41）：NH-VAC200-5A 200 V 5 A E-chucks rectifier
@@ -3616,7 +3616,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac150000-1000ma-2.html
 - title（58）：NH-VAC150000-1000mA-2 150 kW 150000 V / 1 A Vacuum Coating
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1270；图片：6
+- 词数：1273；图片：6
 
 ## /products/vacuum-coating/nh-vac800-25-11.html
 - title（57）：NH-VAC800-25-11 800 V 25 A magnetron sputtering rectifier
@@ -3634,7 +3634,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
+- 词数：1259；图片：6
 
 ## /products/vacuum-coating/nh-vac100000-10ma.html
 - title（66）：NH-VAC100000-10mA 1 kW 100000 V / 0.01 A Vacuum Coating &amp; Beam
@@ -3643,7 +3643,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-10ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
+- 词数：1272；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-50-10.html
 - title（53）：NH-VAC1000-50-10 1000 V 50 A plasma systems rectifier
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-2000.html
 - title（50）：NH-VAC1000-2000 1000 V 2000 A EB melting rectifier
@@ -3661,7 +3661,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/vacuum-coating/nh-vac600-3a.html
 - title（41）：NH-VAC600-3A 600 V 3 A E-chucks rectifier
@@ -3670,7 +3670,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-3a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
+- 词数：1231；图片：6
 
 ## /products/vacuum-coating/nh-vac600-100.html
 - title（59）：NH-VAC600-100 60 kW 600 V / 100 A Vacuum Coating &amp; Beam
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
+- 词数：1272；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-100ma.html
 - title（64）：NH-VAC2000-100mA 0.2 kW 2000 V / 0.1 A Vacuum Coating &amp; Beam
@@ -3688,7 +3688,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
+- 词数：1272；图片：6
 
 ## /products/vacuum-coating/nh-vac300-100.html
 - title（44）：NH-VAC300-100 300 V 100 A E-chucks rectifier
@@ -3697,7 +3697,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac300-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1252；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-10.html
 - title（59）：NH-VAC2000-10 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
@@ -3706,7 +3706,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
+- 词数：1272；图片：6
 
 ## /products/vacuum-coating/nh-vac800-80-11.html
 - title（51）：NH-VAC800-80-11 800 V 80 A plasma systems rectifier
@@ -3715,7 +3715,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-2a.html
 - title（46）：NH-VAC5000-2A 5000 V 2 A X-ray tubes rectifier
@@ -3724,7 +3724,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-10-5.html
 - title（61）：NH-VAC2000-10-5 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
@@ -3733,7 +3733,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1282；图片：6
+- 词数：1285；图片：6
 
 ## /products/vacuum-coating/nh-vac24-200-2.html
 - title（51）：NH-VAC24-200-2 24 V 200 A xenon UV curing rectifier
@@ -3742,7 +3742,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
+- 词数：1261；图片：6
 
 ## /products/vacuum-coating/nh-vac600-30-6.html
 - title（50）：NH-VAC600-30-6 600 V 30 A vacuum coating rectifier
@@ -3751,7 +3751,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-13.html
 - title（51）：NH-VAC48-200-13 48 V 200 A laser supplies rectifier
@@ -3760,7 +3760,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac600-40-27.html
 - title（57）：NH-VAC600-40-27 600 V 40 A magnetron sputtering rectifier
@@ -3769,7 +3769,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-500ma-3.html
 - title（66）：NH-VAC5000-500mA-3 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -3778,7 +3778,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-500ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-3000ma-2.html
 - title（65）：NH-VAC1500-3000mA-2 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam
@@ -3787,7 +3787,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
+- 词数：1267；图片：6
 
 ## /products/vacuum-coating/nh-vac100000-10ma-2.html
 - title（57）：NH-VAC100000-10mA-2 1 kW 100000 V / 0.01 A Vacuum Coating
@@ -3796,7 +3796,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-10ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1263；图片：6
+- 词数：1266；图片：6
 
 ## /products/vacuum-coating/nh-vac800-800.html
 - title（60）：NH-VAC800-800 640 kW 800 V / 800 A Vacuum Coating &amp; Beam
@@ -3805,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1280；图片：6
+- 词数：1283；图片：6
 
 ## /products/vacuum-coating/nh-vac600-30-21.html
 - title（51）：NH-VAC600-30-21 600 V 30 A vacuum coating rectifier
@@ -3814,7 +3814,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/vacuum-coating/nh-vac800-80-25.html
 - title（51）：NH-VAC800-80-25 800 V 80 A plasma systems rectifier
@@ -3823,7 +3823,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac20000-1a.html
 - title（50）：NH-VAC20000-1A 20000 V 1 A electron guns rectifier
@@ -3832,7 +3832,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/vacuum-coating/nh-vac800-100-2.html
 - title（61）：NH-VAC800-100-2 80 kW 800 V / 100 A Vacuum Coating &amp; Beam
@@ -3841,7 +3841,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1271；图片：6
+- 词数：1274；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-4.html
 - title（50）：NH-VAC800-20-4 800 V 20 A vacuum coating rectifier
@@ -3850,7 +3850,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/nh-vac80-2000.html
 - title（46）：NH-VAC80-2000 80 V 2000 A EB melting rectifier
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1260；图片：6
+- 词数：1263；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-50-22.html
 - title（53）：NH-VAC1000-50-22 1000 V 50 A plasma cutting rectifier
@@ -3868,7 +3868,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-50ma-3.html
 - title（66）：NH-VAC2000-50mA-3 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-50ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
+- 词数：1272；图片：6
 
 ## /products/vacuum-coating/nh-vac80-800.html
 - title（57）：NH-VAC80-800 64 kW 80 V / 800 A Vacuum Coating &amp; Beam
@@ -3886,7 +3886,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
+- 词数：1275；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-0p02a.html
 - title（55）：NH-VAC5000-0.02A 5000 V 0.02 A laser supplies rectifier
@@ -3895,7 +3895,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-10-7.html
 - title（51）：NH-VAC1500-10-7 1500 V 10 A electron guns rectifier
@@ -3904,7 +3904,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac400-500.html
 - title（60）：NH-VAC400-500 200 kW 400 V / 500 A Vacuum Coating &amp; Beam
@@ -3913,7 +3913,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1281；图片：6
+- 词数：1284；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-300-2.html
 - title（64）：NH-VAC1000-300-2 300 kW 1000 V / 300 A Vacuum Coating &amp; Beam
@@ -3922,7 +3922,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1271；图片：6
+- 词数：1274；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-10-5.html
 - title（52）：NH-VAC1000-10-5 1000 V 10 A vacuum coating rectifier
@@ -3931,7 +3931,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-17.html
 - title（51）：NH-VAC48-200-17 48 V 200 A laser supplies rectifier
@@ -3940,7 +3940,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
+- 词数：1267；图片：6
 
 ## /products/vacuum-coating/nh-vac150000-50ma.html
 - title（57）：NH-VAC150000-50mA 7.5 kW 150000 V / 0.05 A Vacuum Coating
@@ -3949,7 +3949,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-50ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
+- 词数：1277；图片：6
 
 ## /products/vacuum-coating/nh-vac3000-200ma.html
 - title（64）：NH-VAC3000-200mA 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam
@@ -3958,7 +3958,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
+- 词数：1268；图片：6
 
 ## /products/vacuum-coating/nh-vac600-30-15.html
 - title（51）：NH-VAC600-30-15 600 V 30 A vacuum coating rectifier
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-500ma-2.html
 - title（66）：NH-VAC1000-500mA-2 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -3976,7 +3976,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
+- 词数：1268；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-10.html
 - title（51）：NH-VAC48-200-10 48 V 200 A laser supplies rectifier
@@ -3985,7 +3985,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/vacuum-coating/nh-vac30000-5a-2.html
 - title（52）：NH-VAC30000-5A-2 30000 V 5 A electron guns rectifier
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac10000-10-2.html
 - title（64）：NH-VAC10000-10-2 100 kW 10000 V / 10 A Vacuum Coating &amp; Beam
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1273；图片：6
+- 词数：1276；图片：6
 
 ## /products/vacuum-coating/nh-vac400-300-3.html
 - title（52）：NH-VAC400-300-3 400 V 300 A plasma cutting rectifier
@@ -4012,7 +4012,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
+- 词数：1259；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-20.html
 - title（51）：NH-VAC800-20-20 800 V 20 A vacuum coating rectifier
@@ -4021,7 +4021,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-50.html
 - title（50）：NH-VAC1000-50 1000 V 50 A plasma systems rectifier
@@ -4030,7 +4030,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac800-80-10.html
 - title（51）：NH-VAC800-80-10 800 V 80 A plasma systems rectifier
@@ -4039,7 +4039,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-500ma-6.html
 - title（66）：NH-VAC1000-500mA-6 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
+- 词数：1277；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-1000ma-4.html
 - title（63）：NH-VAC5000-1000mA-4 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
@@ -4057,7 +4057,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
+- 词数：1265；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-10-6.html
 - title（52）：NH-VAC1000-10-6 1000 V 10 A vacuum coating rectifier
@@ -4066,7 +4066,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-21.html
 - title（51）：NH-VAC800-20-21 800 V 20 A vacuum coating rectifier
@@ -4075,7 +4075,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1252；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-20-6.html
 - title（58）：NH-VAC1500-20-6 1500 V 20 A magnetron sputtering rectifier
@@ -4084,7 +4084,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
+- 词数：1259；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-100ma.html
 - title（64）：NH-VAC1000-100mA 0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-5.html
 - title（51）：NH-VAC30-150-5 30 V 150 A xenon UV curing rectifier
@@ -4102,7 +4102,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac100000-0p05a.html
 - title（58）：NH-VAC100000-0.05A 100000 V 0.05 A electron guns rectifier
@@ -4111,7 +4111,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p05a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1239；图片：6
 
 ## /products/vacuum-coating/nh-vac600-2000.html
 - title（48）：NH-VAC600-2000 600 V 2000 A EB melting rectifier
@@ -4120,7 +4120,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1260；图片：6
 
 ## /products/vacuum-coating/nh-vac400-300-7.html
 - title（49）：NH-VAC400-300-7 400 V 300 A ion plating rectifier
@@ -4129,7 +4129,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac72-100.html
 - title（42）：NH-VAC72-100 72 V 100 A E-chucks rectifier
@@ -4138,7 +4138,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac72-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
+- 词数：1241；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-0p2a.html
 - title（50）：NH-VAC1500-0.2A 1500 V 0.2 A X-ray tubes rectifier
@@ -4147,7 +4147,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-0p02a-2.html
 - title（56）：NH-VAC2000-0.02A-2 2000 V 0.02 A electron guns rectifier
@@ -4156,7 +4156,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1239；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-13.html
 - title（52）：NH-VAC30-150-13 30 V 150 A xenon UV curing rectifier
@@ -4165,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/vacuum-coating/nh-vac150000-500ma-2.html
 - title（58）：NH-VAC150000-500mA-2 75 kW 150000 V / 0.5 A Vacuum Coating
@@ -4174,7 +4174,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1278；图片：6
+- 词数：1281；图片：6
 
 ## /products/vacuum-coating/nh-vac600-2000-2.html
 - title（50）：NH-VAC600-2000-2 600 V 2000 A EB melting rectifier
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/vacuum-coating/nh-vac5000-100ma-2.html
 - title（66）：NH-VAC5000-100mA-2 0.5 kW 5000 V / 0.1 A Vacuum Coating &amp; Beam
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-100ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac50000-50ma-4.html
 - title（57）：NH-VAC50000-50mA-4 2.5 kW 50000 V / 0.05 A Vacuum Coating
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-50ma-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
+- 词数：1275；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-10-13.html
 - title（53）：NH-VAC1000-10-13 1000 V 10 A vacuum coating rectifier
@@ -4210,7 +4210,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac600-20.html
 - title（57）：NH-VAC600-20 12 kW 600 V / 20 A Vacuum Coating &amp; Beam
@@ -4219,7 +4219,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-3a.html
 - title（48）：NH-VAC1000-3A 1000 V 3 A electron guns rectifier
@@ -4228,7 +4228,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-3a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac20000-3000ma.html
 - title（64）：NH-VAC20000-3000mA 60 kW 20000 V / 3 A Vacuum Coating &amp; Beam
@@ -4237,7 +4237,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1279；图片：6
+- 词数：1282；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-1000ma-2.html
 - title（65）：NH-VAC1500-1000mA-2 1.5 kW 1500 V / 1 A Vacuum Coating &amp; Beam
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-1000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1276；图片：6
+- 词数：1279；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-500-3.html
 - title（64）：NH-VAC1000-500-3 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1280；图片：6
+- 词数：1283；图片：6
 
 ## /products/vacuum-coating/nh-vac80-300-5.html
 - title（50）：NH-VAC80-300-5 80 V 300 A vacuum coating rectifier
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/vacuum-coating/nh-vac500-20.html
 - title（42）：NH-VAC500-20 500 V 20 A E-chucks rectifier
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac500-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-50-6.html
 - title（52）：NH-VAC1000-50-6 1000 V 50 A plasma systems rectifier
@@ -4282,7 +4282,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-0p01a.html
 - title（52）：NH-VAC2000-0.01A 2000 V 0.01 A X-ray tubes rectifier
@@ -4291,7 +4291,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p01a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/vacuum-coating/nh-vac150000-10ma.html
 - title（57）：NH-VAC150000-10mA 1.5 kW 150000 V / 0.01 A Vacuum Coating
@@ -4300,7 +4300,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-10ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
+- 词数：1268；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-0p2a.html
 - title（52）：NH-VAC1000-0.2A 1000 V 0.2 A electron guns rectifier
@@ -4309,7 +4309,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac80-300.html
 - title（57）：NH-VAC80-300 24 kW 80 V / 300 A Vacuum Coating &amp; Beam
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1278；图片：6
+- 词数：1281；图片：6
 
 ## /products/vacuum-coating/nh-vac80000-20ma-2.html
 - title（57）：NH-VAC80000-20mA-2 1.6 kW 80000 V / 0.02 A Vacuum Coating
@@ -4327,7 +4327,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-20ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1263；图片：6
+- 词数：1266；图片：6
 
 ## /products/vacuum-coating/nh-vac100-1000.html
 - title（48）：NH-VAC100-1000 100 V 1000 A EB melting rectifier
@@ -4336,7 +4336,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-5000ma-3.html
 - title（64）：NH-VAC2000-5000mA-3 10 kW 2000 V / 5 A Vacuum Coating &amp; Beam
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-5000ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1271；图片：6
+- 词数：1274；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-20ma.html
 - title（65）：NH-VAC2000-20mA 0.04 kW 2000 V / 0.02 A Vacuum Coating &amp; Beam
@@ -4354,7 +4354,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
+- 词数：1277；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-100-2.html
 - title（64）：NH-VAC1500-100-2 150 kW 1500 V / 100 A Vacuum Coating &amp; Beam
@@ -4363,7 +4363,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1284；图片：6
+- 词数：1287；图片：6
 
 ## /products/vacuum-coating/nh-vac1500-200-4.html
 - title（54）：NH-VAC1500-200-4 1500 V 200 A vacuum coating rectifier
@@ -4372,7 +4372,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/vacuum-coating/nh-vac2000-50ma-4.html
 - title（66）：NH-VAC2000-50mA-4 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam
@@ -4381,7 +4381,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-50ma-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
+- 词数：1277；图片：6
 
 ## /products/vacuum-coating/nh-vac600-30-24.html
 - title（51）：NH-VAC600-30-24 600 V 30 A vacuum coating rectifier
@@ -4390,7 +4390,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-50-11.html
 - title（53）：NH-VAC1000-50-11 1000 V 50 A plasma systems rectifier
@@ -4399,7 +4399,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1249；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-300-3.html
 - title（64）：NH-VAC1000-300-3 300 kW 1000 V / 300 A Vacuum Coating &amp; Beam
@@ -4408,7 +4408,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1279；图片：6
+- 词数：1282；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-3.html
 - title（51）：NH-VAC30-150-3 30 V 150 A xenon UV curing rectifier
@@ -4417,7 +4417,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/vacuum-coating/nh-vac800-50-4.html
 - title（59）：NH-VAC800-50-4 40 kW 800 V / 50 A Vacuum Coating &amp; Beam
@@ -4426,7 +4426,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
+- 词数：1271；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-23.html
 - title（52）：NH-VAC30-150-23 30 V 150 A xenon UV curing rectifier
@@ -4435,7 +4435,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac500-5a.html
 - title（41）：NH-VAC500-5A 500 V 5 A E-chucks rectifier
@@ -4444,7 +4444,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac500-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-20-3.html
 - title（52）：NH-VAC1000-20-3 1000 V 20 A laser supplies rectifier
@@ -4453,7 +4453,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/vacuum-coating/nh-vac800-20-19.html
 - title（51）：NH-VAC800-20-19 800 V 20 A vacuum coating rectifier
@@ -4462,7 +4462,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/vacuum-coating/nh-vac1000-10-15.html
 - title（53）：NH-VAC1000-10-15 1000 V 10 A vacuum coating rectifier
@@ -4471,7 +4471,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/vacuum-coating/nh-vac800-50.html
 - title（57）：NH-VAC800-50 40 kW 800 V / 50 A Vacuum Coating &amp; Beam
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
+- 词数：1278；图片：6
 
 ## /products/vacuum-coating/nh-vac48-200-16.html
 - title（51）：NH-VAC48-200-16 48 V 200 A laser supplies rectifier
@@ -4489,7 +4489,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/vacuum-coating/nh-vac30-150-10.html
 - title（52）：NH-VAC30-150-10 30 V 150 A xenon UV curing rectifier
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

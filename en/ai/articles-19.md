@@ -115,12 +115,12 @@
 - Section: Selection Guides　Date: 2026-06-21
 - Summary: plasma applications: 80 A 800 V high-frequency switching for plasma systems #5. 110 A at 300 V DC (30 kW cabinet), sized at 1–20 A discharge.
 
-## 80 A 800 V modular for plasma systems: how to (400 A / 300 V)
+## 80 A 800 V modular for plasma systems: how (400 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3623-8359.html
 - Section: Selection Guides　Date: 2026-06-22
 - Summary: plasma applications: 80 A 800 V modular for plasma systems: how to choose the rating. 120 A at 300 V DC (50 kW cabinet), sized at 1–20 A discharge.
 
-## 50 A 1000 V high-frequency switching for (110 A / 300 V)
+## 50 A 1000 V high-frequency switching (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3624-528.html
 - Section: Selection Guides　Date: 2026-06-23
 - Summary: plasma applications: 50 A 1000 V high-frequency switching for plasma applications. 130 A at 300 V DC (50 kW cabinet), sized at 1–20 A discharge.
@@ -145,7 +145,7 @@
 - Section: Application Cases　Date: 2026-06-25
 - Summary: plasma applications: 50 A 1000 V modular for plasma applications: retrofit notes. 180 A at 300 V DC (50 kW cabinet), sized at 1–20 A discharge.
 
-## 50 A 1000 V high-frequency switching for (180 A / 300 V)
+## 50 A 1000 V high-frequency switching (180 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3629-528.html
 - Section: Application Cases　Date: 2026-06-25
 - Summary: plasma applications: 50 A 1000 V high-frequency switching for plasma systems. 200 A at 300 V DC (75 kW cabinet), sized at 1–20 A discharge.
@@ -175,12 +175,12 @@
 - Section: Process & Standards　Date: 2026-06-28
 - Summary: plasma applications: 50 A 1000 V modular for plasma applications: process window. 260 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
 
-## 50 A 1000 V high-frequency switching for (2)
+## 50 A 1000 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3635-528.html
 - Section: Selection Guides　Date: 2026-06-28
 - Summary: plasma applications: 50 A 1000 V high-frequency switching for plasma systems #2. 280 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
 
-## 50 A 1000 V high-frequency switching for (270 A / 300 V)
+## 50 A 1000 V high-frequency switching (270 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3636-528.html
 - Section: Technical Q&A　Date: 2026-06-29
 - Summary: plasma applications: 50 A 1000 V high-frequency switching for plasma systems #3. 290 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
@@ -200,7 +200,7 @@
 - Section: Fault & Maintenance　Date: 2026-07-01
 - Summary: plasma applications: 50 A 1000 V modular for plasma systems: fault checklist. 330 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
 
-## 100 A 48 V high-frequency switching for (320 A / 300 V)
+## 100 A 48 V high-frequency switching (320 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3640-7107.html
 - Section: Technical Q&A　Date: 2026-07-01
 - Summary: battery charging: 100 A 48 V high-frequency switching for battery charging. 340 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
@@ -215,7 +215,7 @@
 - Section: Process & Standards　Date: 2026-07-02
 - Summary: battery charging: 100 A 48 V SCR phase-control for battery charging. 370 A at 300 V DC (150 kW cabinet), sized at 0.1–0.3 C.
 
-## 100 A 48 V high-frequency switching for (360 A / 300 V)
+## 100 A 48 V high-frequency switching (360 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3643-7107.html
 - Section: Selection Guides　Date: 2026-07-03
 - Summary: battery charging: 100 A 48 V high-frequency switching for battery charging #2. 380 A at 300 V DC (150 kW cabinet), sized at 0.1–0.3 C.
@@ -240,7 +240,7 @@
 - Section: Application Cases　Date: 2026-07-05
 - Summary: battery charging: 100 A 48 V modular for battery charging: retrofit notes. 130 A at 300 V DC (50 kW cabinet), sized at 0.1–0.3 C.
 
-## 100 A 48 V high-frequency switching for (120 A / 300 V)
+## 100 A 48 V high-frequency switching (120 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3648-7107.html
 - Section: Selection Guides　Date: 2026-07-05
 - Summary: battery charging: 100 A 48 V high-frequency switching for battery charging #3. 140 A at 300 V DC (50 kW cabinet), sized at 0.1–0.3 C.
@@ -265,7 +265,7 @@
 - Section: Process & Standards　Date: 2026-07-08
 - Summary: battery charging: 100 A 48 V SCR phase-control for battery charging #6. 200 A at 300 V DC (75 kW cabinet), sized at 0.1–0.3 C.
 
-## 100 A 48 V high-frequency switching for (190 A / 300 V)
+## 100 A 48 V high-frequency switching (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3653-7107.html
 - Section: Selection Guides　Date: 2026-07-08
 - Summary: battery charging: 100 A 48 V high-frequency switching for battery charging #4. 210 A at 300 V DC (75 kW cabinet), sized at 0.1–0.3 C.
@@ -275,12 +275,12 @@
 - Section: Selection Guides　Date: 2026-07-09
 - Summary: battery charging: 100 A 48 V SCR phase-control for battery charging #7. 220 A at 300 V DC (75 kW cabinet), sized at 0.1–0.3 C.
 
-## 100 A 48 V high-frequency switching for (220 A / 300 V)
+## 100 A 48 V high-frequency switching (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3655-7107.html
 - Section: Application Cases　Date: 2026-07-09
 - Summary: battery charging: 100 A 48 V high-frequency switching for battery charging #5. 240 A at 300 V DC (75 kW cabinet), sized at 0.1–0.3 C.
 
-## 100 A 48 V high-frequency switching for (230 A / 300 V)
+## 100 A 48 V high-frequency switching (230 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3656-7107.html
 - Section: Selection Guides　Date: 2026-07-10
 - Summary: battery charging: 100 A 48 V high-frequency switching for battery charging #6. 250 A at 300 V DC (75 kW cabinet), sized at 0.1–0.3 C.
@@ -310,12 +310,12 @@
 - Section: Selection Guides　Date: 2026-07-12
 - Summary: battery charging: 100 A 48 V SCR phase-control for battery charging #12. 310 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
 
-## 100 A 48 V high-frequency switching for (310 A / 300 V)
+## 100 A 48 V high-frequency switching (310 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3662-7107.html
 - Section: Fault & Maintenance　Date: 2026-07-13
 - Summary: battery charging: 100 A 48 V high-frequency switching for battery charging #7. 330 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
 
-## 200 A 12 V high-frequency switching for (320 A / 300 V)
+## 200 A 12 V high-frequency switching (320 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3663-8673.html
 - Section: Selection Guides　Date: 2026-07-14
 - Summary: battery charging: 200 A 12 V high-frequency switching for battery charging. 340 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
@@ -355,12 +355,12 @@
 - Section: Fault & Maintenance　Date: 2026-07-17
 - Summary: battery charging: 200 A 12 V modular for battery charging: fault checklist. 130 A at 300 V DC (50 kW cabinet), sized at 0.1–0.3 C.
 
-## 200 A 12 V high-frequency switching for (120 A / 300 V)
+## 200 A 12 V high-frequency switching (120 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3671-8673.html
 - Section: Selection Guides　Date: 2026-07-18
 - Summary: battery charging: 200 A 12 V high-frequency switching for battery charging #2. 140 A at 300 V DC (50 kW cabinet), sized at 0.1–0.3 C.
 
-## 200 A 12 V high-frequency switching for (140 A / 300 V)
+## 200 A 12 V high-frequency switching (140 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3672-8673.html
 - Section: Selection Guides　Date: 2026-07-18
 - Summary: battery charging: 200 A 12 V high-frequency switching for battery charging #3. 160 A at 300 V DC (50 kW cabinet), sized at 0.1–0.3 C.
@@ -380,7 +380,7 @@
 - Section: Process & Standards　Date: 2026-07-20
 - Summary: battery charging: 200 A 12 V modular for battery charging: process window. 200 A at 300 V DC (75 kW cabinet), sized at 0.1–0.3 C.
 
-## 200 A 12 V high-frequency switching for (190 A / 300 V)
+## 200 A 12 V high-frequency switching (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3676-8673.html
 - Section: Selection Guides　Date: 2026-07-21
 - Summary: battery charging: 200 A 12 V high-frequency switching for battery charging #4. 210 A at 300 V DC (75 kW cabinet), sized at 0.1–0.3 C.
@@ -445,7 +445,7 @@
 - Section: Selection Guides　Date: 2026-07-27
 - Summary: battery charging: 500 A 2 V high-frequency switching for battery charging #5. 360 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
 
-## 500 A 2 V modular for battery charging: how to (360 A / 300 V)
+## 500 A 2 V modular for battery charging: how (360 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3689-6023.html
 - Section: Selection Guides　Date: 2026-07-28
 - Summary: battery charging: 500 A 2 V modular for battery charging: how to choose the rating. 380 A at 300 V DC (150 kW cabinet), sized at 0.1–0.3 C.
@@ -525,7 +525,7 @@
 - Section: Application Cases　Date: 2026-08-05
 - Summary: diamond wheel plating: 200 A 12 V SCR phase-control for diamond wheels #2. 5,700 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm².
 
-## 200 A 12 V high-frequency switching for (3,800 A / 12 V)
+## 200 A 12 V high-frequency switching (3,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3705-8673.html
 - Section: Selection Guides　Date: 2026-08-05
 - Summary: diamond wheel plating: 200 A 12 V high-frequency switching for diamond wheel plating. 5,800 A at 12 V DC (75 kW cabinet)
@@ -565,7 +565,7 @@
 - Section: Fault & Maintenance　Date: 2026-08-09
 - Summary: diamond wheel plating: 200 A 12 V pulse for diamond wheels: fault checklist. 410 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm².
 
-## 200 A 12 V high-frequency switching for (4,400 A / 12 V)
+## 200 A 12 V high-frequency switching (4,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3713-8673.html
 - Section: Selection Guides　Date: 2026-08-09
 - Summary: diamond wheel plating: 200 A 12 V high-frequency switching for diamond wheels. 480 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm².
@@ -580,12 +580,12 @@
 - Section: Selection Guides　Date: 2026-08-11
 - Summary: diamond wheel plating: 150 A 15 V pulse for diamond wheel plating: sizing notes. 630 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm².
 
-## 150 A 15 V high-frequency switching for (4,600 A / 12 V)
+## 150 A 15 V high-frequency switching (4,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3716-3987.html
 - Section: Fault & Maintenance　Date: 2026-08-11
 - Summary: diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheel plating. 700 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm².
 
-## 150 A 15 V high-frequency switching for (4,700 A / 12 V)
+## 150 A 15 V high-frequency switching (4,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3717-3987.html
 - Section: Technical Q&A　Date: 2026-08-12
 - Summary: diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels. 780 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm².
@@ -595,7 +595,7 @@
 - Section: Application Cases　Date: 2026-08-12
 - Summary: diamond wheel plating: 150 A 15 V IGBT water-cooled for diamond wheels: retrofit notes. 850 A at 12 V DC (10 kW cabinet)
 
-## 150 A 15 V high-frequency switching for (4,800 A / 12 V)
+## 150 A 15 V high-frequency switching (4,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3719-3987.html
 - Section: Selection Guides　Date: 2026-08-13
 - Summary: diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels #2. 930 A at 12 V DC (15 kW cabinet), sized at 1–3 A/dm².
@@ -610,7 +610,7 @@
 - Section: Application Cases　Date: 2026-08-14
 - Summary: diamond wheel plating: 150 A 15 V pulse for diamond wheel plating: retrofit notes. 1,100 A at 12 V DC (15 kW cabinet), sized at 1–3 A/dm².
 
-## 150 A 15 V high-frequency switching for (5,100 A / 12 V)
+## 150 A 15 V high-frequency switching (5,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3722-3987.html
 - Section: Selection Guides　Date: 2026-08-14
 - Summary: diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels #3. 1,100 A at 12 V DC (15 kW cabinet), sized at 1–3 A/dm².
@@ -625,7 +625,7 @@
 - Section: Selection Guides　Date: 2026-08-15
 - Summary: diamond wheel plating: 150 A 15 V pulse for diamond wheels: sizing notes. 1,300 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm².
 
-## 150 A 15 V high-frequency switching for (5,300 A / 12 V)
+## 150 A 15 V high-frequency switching (5,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-3725-3987.html
 - Section: Process & Standards　Date: 2026-08-16
 - Summary: diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels #4. 1,400 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm².
@@ -635,7 +635,7 @@
 - Section: Process & Standards　Date: 2026-08-16
 - Summary: diamond wheel plating: 150 A 15 V IGBT water-cooled for diamond wheels: process window. 1,400 A at 12 V DC (20 kW cabinet)
 
-## 150 A 15 V high-frequency switching for (5,400 A / 12 V)
+## 150 A 15 V high-frequency switching (5,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3727-3987.html
 - Section: Application Cases　Date: 2026-08-17
 - Summary: diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels #5. 1,500 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm².
@@ -655,12 +655,12 @@
 - Section: Process & Standards　Date: 2026-08-19
 - Summary: diamond wheel plating: 150 A 15 V pulse for diamond wheel plating: process window. 1,700 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm².
 
-## 150 A 15 V high-frequency switching for (5,700 A / 12 V)
+## 150 A 15 V high-frequency switching (5,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3731-3987.html
 - Section: Selection Guides　Date: 2026-08-19
 - Summary: diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels #6. 1,800 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm².
 
-## 150 A 15 V high-frequency switching for (5,800 A / 12 V)
+## 150 A 15 V high-frequency switching (5,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3732-3987.html
 - Section: Selection Guides　Date: 2026-08-20
 - Summary: diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels #7. 1,900 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm².
@@ -670,7 +670,7 @@
 - Section: Selection Guides　Date: 2026-08-20
 - Summary: diamond wheel plating: 150 A 15 V IGBT water-cooled for diamond wheels: sizing notes. 2,000 A at 12 V DC (30 kW cabinet)
 
-## 150 A 15 V pulse for diamond wheels: how to (6,000 A / 12 V)
+## 150 A 15 V pulse for diamond wheels: how (6,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3734-9631.html
 - Section: Selection Guides　Date: 2026-08-21
 - Summary: diamond wheel plating: 150 A 15 V pulse for diamond wheels: how to choose the rating. 2,000 A at 12 V DC (30 kW cabinet)
@@ -885,12 +885,12 @@
 - Section: Application Cases　Date: 2026-09-12
 - Summary: copper foil electrodeposition: 10000 A 18 V SCR phase-control for copper foil #3. 11,700 A at 6 V DC (75 kW cabinet), sized at 30–50 A/dm².
 
-## 10000 A 22 V high-frequency switching for (220 A / 18 V)
+## 10000 A 22 V high-frequency switching (220 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3777-3672.html
 - Section: Selection Guides　Date: 2026-09-13
 - Summary: aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising. 1,700 A at 18 V DC (30 kW cabinet)
 
-## 10000 A 22 V high-frequency switching for (280 A / 18 V)
+## 10000 A 22 V high-frequency switching (280 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3778-3672.html
 - Section: Selection Guides　Date: 2026-09-13
 - Summary: aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #2. 1,700 A at 18 V DC (30 kW cabinet)
@@ -905,7 +905,7 @@
 - Section: Selection Guides　Date: 2026-09-15
 - Summary: aluminium profile anodising: 10000 A 22 V SCR phase-control for profile anodising. 1,900 A at 18 V DC (30 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 10000 A 22 V high-frequency switching for (440 A / 18 V)
+## 10000 A 22 V high-frequency switching (440 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3781-3672.html
 - Section: Selection Guides　Date: 2026-09-15
 - Summary: aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #3. 1,900 A at 18 V DC (30 kW cabinet)
@@ -920,7 +920,7 @@
 - Section: Selection Guides　Date: 2026-09-16
 - Summary: aluminium profile anodising: 10000 A 22 V SCR phase-control for profile anodising #2. 2,000 A at 18 V DC (50 kW cabinet)
 
-## 10000 A 22 V high-frequency switching for (610 A / 18 V)
+## 10000 A 22 V high-frequency switching (610 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3784-3672.html
 - Section: Selection Guides　Date: 2026-09-17
 - Summary: aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #4. 2,100 A at 18 V DC (50 kW cabinet)
@@ -935,12 +935,12 @@
 - Section: Fault & Maintenance　Date: 2026-09-18
 - Summary: aluminium profile anodising: 10000 A 22 V SCR phase-control for profile anodising #3. 2,200 A at 18 V DC (50 kW cabinet)
 
-## 10000 A 22 V high-frequency switching for (780 A / 18 V)
+## 10000 A 22 V high-frequency switching (780 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-3787-3672.html
 - Section: Process & Standards　Date: 2026-09-18
 - Summary: aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #5. 2,200 A at 18 V DC (50 kW cabinet)
 
-## 10000 A 22 V high-frequency switching for (830 A / 18 V)
+## 10000 A 22 V high-frequency switching (830 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3788-3672.html
 - Section: Application Cases　Date: 2026-09-19
 - Summary: aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #6. 2,300 A at 18 V DC (50 kW cabinet)
@@ -950,7 +950,7 @@
 - Section: Selection Guides　Date: 2026-09-19
 - Summary: aluminium profile anodising: 10000 A 22 V IGBT water-cooled for profile anodising #2. 2,400 A at 18 V DC (50 kW cabinet)
 
-## 10000 A 22 V high-frequency switching for (940 A / 18 V)
+## 10000 A 22 V high-frequency switching (940 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3790-3672.html
 - Section: Application Cases　Date: 2026-09-20
 - Summary: aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #7. 2,400 A at 18 V DC (50 kW cabinet)
@@ -960,7 +960,7 @@
 - Section: Selection Guides　Date: 2026-09-20
 - Summary: aluminium profile anodising: 10000 A 22 V IGBT water-cooled for profile anodising #3. 2,500 A at 18 V DC (50 kW cabinet)
 
-## 10000 A 22 V high-frequency switching for (1,100 A / 18 V)
+## 10000 A 22 V high-frequency switching (1,100 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3792-3672.html
 - Section: Fault & Maintenance　Date: 2026-09-21
 - Summary: aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #8. 2,500 A at 18 V DC (50 kW cabinet)
@@ -980,7 +980,7 @@
 - Section: Selection Guides　Date: 2026-09-23
 - Summary: aluminium profile anodising: 8000 A 24 V IGBT water-cooled for aluminium profile anodising. 2,700 A at 18 V DC (50 kW cabinet)
 
-## 8000 A 24 V high-frequency switching for (1,300 A / 18 V)
+## 8000 A 24 V high-frequency switching (1,300 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3796-7306.html
 - Section: Application Cases　Date: 2026-09-23
 - Summary: aluminium profile anodising: 8000 A 24 V high-frequency switching for profile anodising. 2,700 A at 18 V DC (50 kW cabinet)
@@ -990,7 +990,7 @@
 - Section: Selection Guides　Date: 2026-09-24
 - Summary: aluminium profile anodising: 8000 A 24 V IGBT water-cooled for profile anodising. 2,800 A at 18 V DC (50 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 8000 A 24 V high-frequency switching for (1,400 A / 18 V)
+## 8000 A 24 V high-frequency switching (1,400 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3798-7306.html
 - Section: Selection Guides　Date: 2026-09-24
 - Summary: aluminium profile anodising: 8000 A 24 V high-frequency switching for profile anodising #2. 2,900 A at 18 V DC (50 kW cabinet)

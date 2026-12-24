@@ -5,7 +5,7 @@
 - Section: Selection Guides　Date: 2023-04-15
 - Summary: aluminium smelting — overload capability: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with process window, settings and acceptance criteria.
 
-## Cu/Zn electrowinning: rectifier versus (52,600 A / 200 V)
+## Cu/Zn electrowinning: rectifier (52,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1001-8624.html
 - Section: Technical Q&A　Date: 2023-04-14
 - Summary: copper and zinc electrowinning — rectifier versus switching supply: 52,600 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 167 m² load at 315.0, with process window, settings and accepta
@@ -15,7 +15,7 @@
 - Section: Fault & Maintenance　Date: 2023-04-13
 - Summary: aluminium smelting — fan noise and dust build-up: 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process window, settings and acceptance criteria.
 
-## Cu/Zn electrowinning: bath temperature and (57,000 A / 200 V)
+## Cu/Zn electrowinning: bath temperature (57,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-1003-8555.html
 - Section: Process & Standards　Date: 2023-04-11
 - Summary: copper and zinc electrowinning — bath temperature and current efficiency: 57,000 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 181 m² load at 315.0, with process window, settings and a
@@ -30,7 +30,7 @@
 - Section: Selection Guides　Date: 2023-04-09
 - Summary: aluminium smelting — efficiency and power factor: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with process window, settings and acceptance criteria.
 
-## Cu/Zn electrowinning: 6-pulse versus (13,200 A / 200 V)
+## Cu/Zn electrowinning: 6-pulse (13,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1006-7976.html
 - Section: Technical Q&A　Date: 2023-04-07
 - Summary: copper and zinc electrowinning — 6-pulse versus 12-pulse: 13,200 A at 200 V (1000 kW × 3 cabinets (3,000 kW in total)) for a 42 m² load at 315.0, with process window, settings and acceptance criteria.
@@ -40,12 +40,12 @@
 - Section: Fault & Maintenance　Date: 2023-04-06
 - Summary: copper and zinc electrowinning — output current will not rise: 15,400 A at 200 V (800 kW × 4 cabinets (3,200 kW in total)) for a 49 m² load at 315.0, with process window, settings and acceptance crite
 
-## Cu/Zn electrowinning: rectifier margin and (17,600 A / 200 V)
+## Cu/Zn electrowinning: rectifier margin (17,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-1008-8649.html
 - Section: Process & Standards　Date: 2023-04-05
 - Summary: copper and zinc electrowinning — rectifier margin and grid harmonics: 17,600 A at 200 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 56 m² load at 315.0, with process window, settings and acceptan
 
-## H2 electrolysis rectifier: technical (2)
+## H2 electrolysis rectifier: technical (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1009-4193.html
 - Section: Buying Guides　Date: 2023-04-03
 - Summary: water electrolysis for hydrogen — technical agreement essentials: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and acceptance crit
@@ -60,17 +60,17 @@
 - Section: Technical Q&A　Date: 2023-04-01
 - Summary: copper and zinc electrowinning — ripple target: 24,300 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 77 m² load at 315.0, with process window, settings and acceptance criteria.
 
-## Cu/Zn electrowinning: low DC voltage with (26,500 A / 200 V)
+## Cu/Zn electrowinning: low DC voltage (26,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1012-7257.html
 - Section: Fault & Maintenance　Date: 2023-03-30
 - Summary: copper and zinc electrowinning — low DC voltage with rising ripple: 26,500 A at 200 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 84 m² load at 315.0, with process window, settings and acceptance
 
-## chlor-alkali: current density and (13,500 A / 400 V)
+## chlor-alkali: current density (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-1013-2457.html
 - Section: Process & Standards　Date: 2023-03-29
 - Summary: chlor-alkali electrolysis — current density and throughput: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and acceptance criteria.
 
-## H2 electrolysis rectifier: acceptance and (2)
+## H2 electrolysis rectifier: acceptance (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1014-7012.html
 - Section: Buying Guides　Date: 2023-03-28
 - Summary: water electrolysis for hydrogen — acceptance and burn-in testing: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings and acceptance crite
@@ -80,12 +80,12 @@
 - Section: Selection Guides　Date: 2023-03-26
 - Summary: copper and zinc electrowinning — output voltage: 33,100 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) for a 105 m² load at 315.0, with process window, settings and acceptance criteria.
 
-## Cu/Zn electrowinning: water cooling versus (35,300 A / 200 V)
+## Cu/Zn electrowinning: water cooling (35,300 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1016-6815.html
 - Section: Technical Q&A　Date: 2023-03-25
 - Summary: copper and zinc electrowinning — water cooling versus air cooling: 35,300 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for a 112 m² load at 315.0, with process window, settings and acceptance
 
-## Cu/Zn electrowinning: thyristor failure and (37,500 A / 200 V)
+## Cu/Zn electrowinning: thyristor failure (37,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1017-3242.html
 - Section: Fault & Maintenance　Date: 2023-03-24
 - Summary: copper and zinc electrowinning — thyristor failure and blown fuses: 37,500 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for a 119 m² load at 315.0, with process window, settings and acceptanc
@@ -95,7 +95,7 @@
 - Section: Process & Standards　Date: 2023-03-22
 - Summary: chlor-alkali electrolysis — cell voltage breakdown: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acceptance criteria.
 
-## H2 electrolysis rectifier: spares and (2)
+## H2 electrolysis rectifier: spares (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1019-3881.html
 - Section: Buying Guides　Date: 2023-03-21
 - Summary: water electrolysis for hydrogen — spares and service response: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and acceptance criteri
@@ -140,7 +140,7 @@
 - Section: Fault & Maintenance　Date: 2023-03-10
 - Summary: copper and zinc electrowinning — poor current sharing between parallel cabinets: 59,500 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 189 m² load at 315.0, with process window, setting
 
-## chlor-alkali: bath temperature and current (2)
+## chlor-alkali: bath temperature and current (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-1028-8555.html
 - Section: Process & Standards　Date: 2023-03-09
 - Summary: chlor-alkali electrolysis — bath temperature and current efficiency: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acceptance cr
@@ -185,12 +185,12 @@
 - Section: Technical Q&A　Date: 2023-02-26
 - Summary: copper and zinc electrowinning — how to accept current stability: 29,000 A at 200 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 92 m² load at 315.0, with process window, settings and acceptance c
 
-## Cu/Zn electrowinning: reversing faults and (31,200 A / 200 V)
+## Cu/Zn electrowinning: reversing faults (31,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1037-340.html
 - Section: Fault & Maintenance　Date: 2023-02-25
 - Summary: copper and zinc electrowinning — reversing faults and shoot-through alarms: 31,200 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) for a 99 m² load at 315.0, with process window, settings and ac
 
-## H2 electrolysis: current density and (6,000 A / 300 V)
+## H2 electrolysis: current density (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-h2-1038-2457.html
 - Section: Process & Standards　Date: 2023-02-23
 - Summary: water electrolysis for hydrogen — current density and throughput: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings and acceptance crite
@@ -210,7 +210,7 @@
 - Section: Technical Q&A　Date: 2023-02-19
 - Summary: chlor-alkali electrolysis — rectifier versus switching supply: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and acceptance criteri
 
-## Cu/Zn electrowinning: low power factor and (42,200 A / 200 V)
+## Cu/Zn electrowinning: low power factor (42,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1042-6674.html
 - Section: Fault & Maintenance　Date: 2023-02-18
 - Summary: copper and zinc electrowinning — low power factor and harmonic limits: 42,200 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 134 m² load at 315.0, with process window, settings and accept
@@ -265,7 +265,7 @@
 - Section: Fault & Maintenance　Date: 2023-02-04
 - Summary: chlor-alkali electrolysis — output current will not rise: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acceptance criteria.
 
-## H2 electrolysis: bath temperature and (2)
+## H2 electrolysis: bath temperature (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-h2-1053-8555.html
 - Section: Process & Standards　Date: 2023-02-03
 - Summary: water electrolysis for hydrogen — bath temperature and current efficiency: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and accept
@@ -335,7 +335,7 @@
 - Section: Technical Q&A　Date: 2023-01-16
 - Summary: chlor-alkali electrolysis — capacity margin over load current: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acceptance criteria
 
-## chlor-alkali: cabinet over-temperature or (3)
+## chlor-alkali: cabinet over-temperature (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1067-105.html
 - Section: Fault & Maintenance　Date: 2023-01-15
 - Summary: chlor-alkali electrolysis — cabinet over-temperature or high water temperature: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and a
@@ -350,7 +350,7 @@
 - Section: Buying Guides　Date: 2023-01-12
 - Summary: electrochemical water treatment — technical agreement essentials: 1,300 A at 60 V (100 kW single cabinet) for a 653 dm² load at 20.0, with process window, settings and acceptance criteria.
 
-## chlor-alkali rectifier: pulse number and (9,000 A / 400 V)
+## chlor-alkali rectifier: pulse number (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1070-9447.html
 - Section: Selection Guides　Date: 2023-01-11
 - Summary: chlor-alkali electrolysis — pulse number and ripple: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acceptance criteria.
@@ -360,7 +360,7 @@
 - Section: Technical Q&A　Date: 2023-01-10
 - Summary: chlor-alkali electrolysis — sharing one rectifier between tanks: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and acceptance crite
 
-## chlor-alkali: poor current sharing between (2)
+## chlor-alkali: poor current sharing between (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1072-1368.html
 - Section: Fault & Maintenance　Date: 2023-01-08
 - Summary: chlor-alkali electrolysis — poor current sharing between parallel cabinets: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and accept
@@ -370,7 +370,7 @@
 - Section: Process & Standards　Date: 2023-01-07
 - Summary: hardware electroplating — electrode spacing and plate layout: 6,200 A at 12 V (75 kW single cabinet) for a 1541 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## electrocoagulation rectifier: acceptance and (1,700 A / 60 V)
+## electrocoagulation rectifier: acceptance (1,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1074-7012.html
 - Section: Buying Guides　Date: 2023-01-06
 - Summary: electrochemical water treatment — acceptance and burn-in testing: 1,700 A at 60 V (100 kW single cabinet) for a 838 dm² load at 20.0, with process window, settings and acceptance criteria.
@@ -385,7 +385,7 @@
 - Section: Technical Q&A　Date: 2023-01-03
 - Summary: chlor-alkali electrolysis — how to accept current stability: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acceptance criteria.
 
-## chlor-alkali: current display disagrees (2)
+## chlor-alkali: current display disagrees (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1077-9016.html
 - Section: Fault & Maintenance　Date: 2023-01-02
 - Summary: chlor-alkali electrolysis — current display disagrees with measurement: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and acceptanc
@@ -395,7 +395,7 @@
 - Section: Process & Standards　Date: 2022-12-31
 - Summary: hardware electroplating — bath temperature and current efficiency: 6,900 A at 12 V (100 kW single cabinet) for a 1726 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## electrocoagulation rectifier: spares and (2,000 A / 60 V)
+## electrocoagulation rectifier: spares (2,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1079-3881.html
 - Section: Buying Guides　Date: 2022-12-30
 - Summary: electrochemical water treatment — spares and service response: 2,000 A at 60 V (150 kW single cabinet) for a 1023 dm² load at 20.0, with process window, settings and acceptance criteria.
@@ -410,7 +410,7 @@
 - Section: Technical Q&A　Date: 2022-12-27
 - Summary: water electrolysis for hydrogen — rectifier versus switching supply: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and acceptance c
 
-## chlor-alkali: reversing faults and (2)
+## chlor-alkali: reversing faults (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1082-340.html
 - Section: Fault & Maintenance　Date: 2022-12-26
 - Summary: chlor-alkali electrolysis — reversing faults and shoot-through alarms: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings and acceptance 
@@ -420,7 +420,7 @@
 - Section: Process & Standards　Date: 2022-12-24
 - Summary: hardware electroplating — rectifier margin and grid harmonics: 7,600 A at 12 V (100 kW single cabinet) for a 1911 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## battery formation rectifier: technical (2)
+## battery formation rectifier: technical (390 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1084-4193.html
 - Section: Buying Guides　Date: 2022-12-23
 - Summary: battery formation and cycling — technical agreement essentials: 390 A at 300 V (150 kW single cabinet) for a 52 通道 load at 0.1, with process window, settings and acceptance criteria.
@@ -445,7 +445,7 @@
 - Section: Process & Standards　Date: 2022-12-18
 - Summary: PCB copper plating — current density and throughput: 4,500 A at 18 V (100 kW single cabinet) for a 1296 dm² load at 3.5, with process window, settings and acceptance criteria.
 
-## battery formation rectifier: acceptance and (2)
+## battery formation rectifier: acceptance (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1089-7012.html
 - Section: Buying Guides　Date: 2022-12-16
 - Summary: battery formation and cycling — acceptance and burn-in testing: 160 A at 300 V (50 kW single cabinet) for a 87 通道 load at 0.1, with process window, settings and acceptance criteria.
@@ -470,7 +470,7 @@
 - Section: Process & Standards　Date: 2022-12-11
 - Summary: PCB copper plating — cell voltage breakdown: 5,200 A at 18 V (100 kW single cabinet) for a 1481 dm² load at 3.5, with process window, settings and acceptance criteria.
 
-## battery formation rectifier: spares and (2)
+## battery formation rectifier: spares (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1094-3881.html
 - Section: Buying Guides　Date: 2022-12-10
 - Summary: battery formation and cycling — spares and service response: 220 A at 300 V (75 kW single cabinet) for a 50 通道 load at 0.1, with process window, settings and acceptance criteria.
@@ -525,7 +525,7 @@
 - Section: Buying Guides　Date: 2022-11-26
 - Summary: copper foil electrodeposition — acceptance and burn-in testing: 17,900 A at 6 V (100 kW single cabinet) for a 448 dm² load at 40.0, with process window, settings and acceptance criteria.
 
-## chlor-alkali rectifier: efficiency and (13,500 A / 400 V)
+## chlor-alkali rectifier: efficiency (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1105-9070.html
 - Section: Selection Guides　Date: 2022-11-25
 - Summary: chlor-alkali electrolysis — efficiency and power factor: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settings and acceptance criteria.
@@ -535,7 +535,7 @@
 - Section: Technical Q&A　Date: 2022-11-23
 - Summary: water electrolysis for hydrogen — capacity margin over load current: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings and acceptance cr
 
-## H2 electrolysis: thyristor failure and (12,000 A / 300 V)
+## H2 electrolysis: thyristor failure (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1107-3242.html
 - Section: Fault & Maintenance　Date: 2022-11-22
 - Summary: water electrolysis for hydrogen — thyristor failure and blown fuses: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and acceptance c
@@ -560,7 +560,7 @@
 - Section: Technical Q&A　Date: 2022-11-17
 - Summary: water electrolysis for hydrogen — sharing one rectifier between tanks: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and acceptance
 
-## H2 electrolysis: cabinet over-temperature or (3)
+## H2 electrolysis: cabinet over-temperature (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1112-105.html
 - Section: Fault & Maintenance　Date: 2022-11-15
 - Summary: water electrolysis for hydrogen — cabinet over-temperature or high water temperature: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings 
@@ -585,7 +585,7 @@
 - Section: Technical Q&A　Date: 2022-11-10
 - Summary: water electrolysis for hydrogen — how to accept current stability: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings and acceptance crit
 
-## H2 electrolysis: poor current sharing (2)
+## H2 electrolysis: poor current sharing (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1117-1368.html
 - Section: Fault & Maintenance　Date: 2022-11-09
 - Summary: water electrolysis for hydrogen — poor current sharing between parallel cabinets: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and
@@ -595,12 +595,12 @@
 - Section: Process & Standards　Date: 2022-11-07
 - Summary: aluminium anodising — cell voltage breakdown: 3,300 A at 18 V (75 kW single cabinet) for a 2216 dm² load at 1.5, with process window, settings and acceptance criteria.
 
-## Al smelting rectifier: acceptance and (24,000 A / 900 V)
+## Al smelting rectifier: acceptance (24,000 A / 900 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-alu-1119-141.html
 - Section: Buying Guides　Date: 2022-11-06
 - Summary: aluminium smelting — acceptance and burn-in testing (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with process window, settings an
 
-## H2 electrolysis rectifier: pulse number and (6,000 A / 300 V)
+## H2 electrolysis rectifier: pulse number (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1120-9447.html
 - Section: Selection Guides　Date: 2022-11-04
 - Summary: water electrolysis for hydrogen — pulse number and ripple: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings and acceptance criteria.
@@ -610,7 +610,7 @@
 - Section: Technical Q&A　Date: 2022-11-03
 - Summary: hardware electroplating — rectifier versus switching supply: 1,500 A at 12 V (20 kW single cabinet) for a 377 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## H2 electrolysis: current display disagrees (2)
+## H2 electrolysis: current display disagrees (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1122-9016.html
 - Section: Fault & Maintenance　Date: 2022-11-02
 - Summary: water electrolysis for hydrogen — current display disagrees with measurement: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings and acce
@@ -620,7 +620,7 @@
 - Section: Process & Standards　Date: 2022-10-31
 - Summary: aluminium anodising — electrode spacing and plate layout: 3,600 A at 18 V (75 kW single cabinet) for a 2401 dm² load at 1.5, with process window, settings and acceptance criteria.
 
-## Al smelting rectifier: spares and service response (retrofit)
+## Al smelting rectifier: spares and service (16,000 A / 900 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-alu-1124-6490.html
 - Section: Buying Guides　Date: 2022-10-30
 - Summary: aluminium smelting — spares and service response (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with process window, settings and a
@@ -635,7 +635,7 @@
 - Section: Technical Q&A　Date: 2022-10-27
 - Summary: hardware electroplating — 6-pulse versus 12-pulse: 2,200 A at 12 V (30 kW single cabinet) for a 562 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## H2 electrolysis: reversing faults and (2)
+## H2 electrolysis: reversing faults (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1127-340.html
 - Section: Fault & Maintenance　Date: 2022-10-26
 - Summary: water electrolysis for hydrogen — reversing faults and shoot-through alarms: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and acce
@@ -660,7 +660,7 @@
 - Section: Technical Q&A　Date: 2022-10-21
 - Summary: hardware electroplating — ripple target: 3,000 A at 12 V (50 kW single cabinet) for a 747 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## H2 electrolysis: low power factor and (2)
+## H2 electrolysis: low power factor (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1132-6674.html
 - Section: Fault & Maintenance　Date: 2022-10-19
 - Summary: water electrolysis for hydrogen — low power factor and harmonic limits: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings and acceptance
@@ -690,12 +690,12 @@
 - Section: Fault & Maintenance　Date: 2022-10-13
 - Summary: water electrolysis for hydrogen — fan noise and dust build-up: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and acceptance criteri
 
-## electrocoagulation: current density and (6,400 A / 60 V)
+## electrocoagulation: current density (6,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-1138-2457.html
 - Section: Process & Standards　Date: 2022-10-11
 - Summary: electrochemical water treatment — current density and throughput: 6,400 A at 60 V (500 kW single cabinet) for a 3206 dm² load at 20.0, with process window, settings and acceptance criteria.
 
-## Cu/Zn electrowinning rectifier: spares and (54,500 A / 200 V)
+## Cu/Zn electrowinning rectifier: spares (54,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1139-6490.html
 - Section: Buying Guides　Date: 2022-10-10
 - Summary: copper and zinc electrowinning — spares and service response (legacy rectifier retrofit): 54,500 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 173 m² load at 315.0, with process window
@@ -720,7 +720,7 @@
 - Section: Process & Standards　Date: 2022-10-04
 - Summary: electrochemical water treatment — cell voltage breakdown: 6,800 A at 60 V (500 kW single cabinet) for a 3391 dm² load at 20.0, with process window, settings and acceptance criteria.
 
-## chlor-alkali rectifier: technical agreement (3)
+## chlor-alkali rectifier: technical agreement (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1144-6898.html
 - Section: Buying Guides　Date: 2022-10-03
 - Summary: chlor-alkali electrolysis — technical agreement essentials (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, setting
@@ -740,12 +740,12 @@
 - Section: Fault & Maintenance　Date: 2022-09-29
 - Summary: hardware electroplating — low DC voltage with rising ripple: 5,400 A at 12 V (75 kW single cabinet) for a 1339 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## electrocoagulation: electrode spacing and (7,200 A / 60 V)
+## electrocoagulation: electrode spacing (7,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-1148-9572.html
 - Section: Process & Standards　Date: 2022-09-28
 - Summary: electrochemical water treatment — electrode spacing and plate layout: 7,200 A at 60 V (500 kW single cabinet) for a 3576 dm² load at 20.0, with process window, settings and acceptance criteria.
 
-## chlor-alkali rectifier: acceptance and (3)
+## chlor-alkali rectifier: acceptance (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1149-141.html
 - Section: Buying Guides　Date: 2022-09-26
 - Summary: chlor-alkali electrolysis — acceptance and burn-in testing (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, settin
@@ -765,17 +765,17 @@
 - Section: Fault & Maintenance　Date: 2022-09-22
 - Summary: hardware electroplating — thyristor failure and blown fuses: 6,100 A at 12 V (75 kW single cabinet) for a 1524 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## electrocoagulation: bath temperature and (7,500 A / 60 V)
+## electrocoagulation: bath temperature (7,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-1153-8555.html
 - Section: Process & Standards　Date: 2022-09-21
 - Summary: electrochemical water treatment — bath temperature and current efficiency: 7,500 A at 60 V (500 kW single cabinet) for a 3761 dm² load at 20.0, with process window, settings and acceptance criteria.
 
-## chlor-alkali rectifier: spares and service response (retrofit)
+## chlor-alkali rectifier: spares and service (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1154-6490.html
 - Section: Buying Guides　Date: 2022-09-20
 - Summary: chlor-alkali electrolysis — spares and service response (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings a
 
-## H2 electrolysis rectifier: efficiency and (12,000 A / 300 V)
+## H2 electrolysis rectifier: efficiency (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1155-9070.html
 - Section: Selection Guides　Date: 2022-09-18
 - Summary: water electrolysis for hydrogen — efficiency and power factor: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings and acceptance criteri
@@ -795,7 +795,7 @@
 - Section: Process & Standards　Date: 2022-09-14
 - Summary: electrochemical water treatment — rectifier margin and grid harmonics: 7,900 A at 60 V (500 kW single cabinet) for a 3946 dm² load at 20.0, with process window, settings and acceptance criteria.
 
-## H2 electrolysis rectifier: technical (3)
+## H2 electrolysis rectifier: technical (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1159-6898.html
 - Section: Buying Guides　Date: 2022-09-13
 - Summary: water electrolysis for hydrogen — technical agreement essentials (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, 
@@ -815,12 +815,12 @@
 - Section: Fault & Maintenance　Date: 2022-09-09
 - Summary: hardware electroplating — poor current sharing between parallel cabinets: 7,600 A at 12 V (100 kW single cabinet) for a 1894 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## battery formation: current density and (220 A / 300 V)
+## battery formation: current density (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-1163-2457.html
 - Section: Process & Standards　Date: 2022-09-07
 - Summary: battery formation and cycling — current density and throughput: 220 A at 300 V (75 kW single cabinet) for a 29 通道 load at 0.1, with process window, settings and acceptance criteria.
 
-## H2 electrolysis rectifier: acceptance and (3)
+## H2 electrolysis rectifier: acceptance (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1164-141.html
 - Section: Buying Guides　Date: 2022-09-06
 - Summary: water electrolysis for hydrogen — acceptance and burn-in testing (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, s
@@ -835,7 +835,7 @@
 - Section: Technical Q&A　Date: 2022-09-03
 - Summary: PCB copper plating — 6-pulse versus 12-pulse: 3,700 A at 18 V (75 kW single cabinet) for a 1062 dm² load at 3.5, with process window, settings and acceptance criteria.
 
-## plating: current display disagrees with (8,300 A / 12 V)
+## plating: current display disagrees (8,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1167-9016.html
 - Section: Fault & Maintenance　Date: 2022-09-02
 - Summary: hardware electroplating — current display disagrees with measurement: 8,300 A at 12 V (100 kW single cabinet) for a 2079 dm² load at 4.0, with process window, settings and acceptance criteria.
@@ -845,7 +845,7 @@
 - Section: Process & Standards　Date: 2022-09-01
 - Summary: battery formation and cycling — cell voltage breakdown: 280 A at 300 V (100 kW single cabinet) for a 64 通道 load at 0.1, with process window, settings and acceptance criteria.
 
-## H2 electrolysis rectifier: spares and (3)
+## H2 electrolysis rectifier: spares (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1169-6490.html
 - Section: Buying Guides　Date: 2022-08-30
 - Summary: water electrolysis for hydrogen — spares and service response (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, set
@@ -870,7 +870,7 @@
 - Section: Process & Standards　Date: 2022-08-25
 - Summary: battery formation and cycling — electrode spacing and plate layout: 350 A at 300 V (100 kW single cabinet) for a 27 通道 load at 0.1, with process window, settings and acceptance criteria.
 
-## plating rectifier: technical agreement essentials (retrofit)
+## plating rectifier: technical agreement (9,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1174-6898.html
 - Section: Buying Guides　Date: 2022-08-24
 - Summary: hardware electroplating — technical agreement essentials (legacy rectifier retrofit): 9,400 A at 12 V (150 kW single cabinet) for a 2338 dm² load at 4.0, with process window, settings and acceptance c
@@ -890,12 +890,12 @@
 - Section: Fault & Maintenance　Date: 2022-08-20
 - Summary: hardware electroplating — low power factor and harmonic limits: 9,800 A at 12 V (150 kW single cabinet) for a 2449 dm² load at 4.0, with process window, settings and acceptance criteria.
 
-## battery formation: bath temperature and (110 A / 300 V)
+## battery formation: bath temperature (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-1178-8555.html
 - Section: Process & Standards　Date: 2022-08-18
 - Summary: battery formation and cycling — bath temperature and current efficiency: 110 A at 300 V (30 kW single cabinet) for a 62 通道 load at 0.1, with process window, settings and acceptance criteria.
 
-## plating rectifier: acceptance and burn-in testing (retrofit)
+## plating rectifier: acceptance and burn-in (10,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1179-141.html
 - Section: Buying Guides　Date: 2022-08-17
 - Summary: hardware electroplating — acceptance and burn-in testing (legacy rectifier retrofit): 10,100 A at 12 V (150 kW single cabinet) for a 2523 dm² load at 4.0, with process window, settings and acceptance 
@@ -920,7 +920,7 @@
 - Section: Process & Standards　Date: 2022-08-11
 - Summary: battery formation and cycling — rectifier margin and grid harmonics: 180 A at 300 V (50 kW single cabinet) for a 25 通道 load at 0.1, with process window, settings and acceptance criteria.
 
-## plating rectifier: spares and service response (retrofit)
+## plating rectifier: spares and service (10,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1184-6490.html
 - Section: Buying Guides　Date: 2022-08-10
 - Summary: hardware electroplating — spares and service response (legacy rectifier retrofit): 10,800 A at 12 V (150 kW single cabinet) for a 2708 dm² load at 4.0, with process window, settings and acceptance cri
@@ -995,7 +995,7 @@
 - Section: Process & Standards　Date: 2022-07-22
 - Summary: copper foil electrodeposition — electrode spacing and plate layout: 17,000 A at 6 V (100 kW single cabinet) for a 426 dm² load at 40.0, with process window, settings and acceptance criteria.
 
-## PCB plating rectifier: spares and service response (retrofit)
+## PCB plating rectifier: spares and service (2,500 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1199-6490.html
 - Section: Buying Guides　Date: 2022-07-21
 - Summary: PCB copper plating — spares and service response (legacy rectifier retrofit): 2,500 A at 18 V (50 kW single cabinet) for a 723 dm² load at 3.5, with process window, settings and acceptance criteria.

@@ -5,7 +5,7 @@
 - Section: Selection Guides　Date: 2024-05-16
 - Summary: plating on plastics: 1200 A 15 V SCR phase-control for plastics plating: sizing notes. 240 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 1200 A 15 V IGBT water-cooled for plating on (4,200 A / 12 V)
+## 1200 A 15 V IGBT water-cooled for plating (4,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2201-537.html
 - Section: Selection Guides　Date: 2024-05-17
 - Summary: plating on plastics: 1200 A 15 V IGBT water-cooled for plating on plastics. 310 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
@@ -25,12 +25,12 @@
 - Section: Selection Guides　Date: 2024-05-18
 - Summary: plating on plastics: 1200 A 15 V IGBT water-cooled for plastics plating #3. 540 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 1200 A 15 V high-frequency switching for (4,500 A / 12 V)
+## 1200 A 15 V high-frequency switching (4,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2205-2415.html
 - Section: Selection Guides　Date: 2024-05-19
 - Summary: plating on plastics: 1200 A 15 V high-frequency switching for plastics plating. 610 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 1200 A 15 V SCR phase-control for plating on (4,600 A / 12 V)
+## 1200 A 15 V SCR phase-control for plating (4,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2206-3297.html
 - Section: Selection Guides　Date: 2024-05-20
 - Summary: plating on plastics: 1200 A 15 V SCR phase-control for plating on plastics. 680 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
@@ -60,7 +60,7 @@
 - Section: Selection Guides　Date: 2024-05-22
 - Summary: plating on plastics: 1200 A 15 V IGBT water-cooled for plastics plating #6. 1,100 A at 12 V DC (15 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 1200 A 15 V high-frequency switching for (5,000 A / 12 V)
+## 1200 A 15 V high-frequency switching (5,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2212-2415.html
 - Section: Application Cases　Date: 2024-05-23
 - Summary: plating on plastics: 1200 A 15 V high-frequency switching for plastics plating #2. 1,100 A at 12 V DC (15 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
@@ -100,7 +100,7 @@
 - Section: Selection Guides　Date: 2024-05-27
 - Summary: plating on plastics: 800 A 12 V pulse for plating on plastics: sizing notes. 1,600 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 800 A 12 V SCR phase-control for plating on (5,600 A / 12 V)
+## 800 A 12 V SCR phase-control for plating (5,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2220-7020.html
 - Section: Application Cases　Date: 2024-05-27
 - Summary: plating on plastics: 800 A 12 V SCR phase-control for plating on plastics. 1,700 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
@@ -135,17 +135,17 @@
 - Section: Selection Guides　Date: 2024-05-30
 - Summary: plating on plastics: 800 A 12 V pulse for plastics plating: rating and reserve. 2,200 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 800 A 12 V pulse for plastics plating: how to (280 A / 12 V)
+## 800 A 12 V pulse for plastics plating: how (280 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2227-9289.html
 - Section: Selection Guides　Date: 2024-05-31
 - Summary: plating on plastics: 800 A 12 V pulse for plastics plating: how to choose the rating. 2,200 A at 12 V DC (30 kW cabinet)
 
-## 800 A 12 V IGBT water-cooled for plating on (350 A / 12 V)
+## 800 A 12 V IGBT water-cooled for plating (350 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2228-9582.html
 - Section: Process & Standards　Date: 2024-05-31
 - Summary: plating on plastics: 800 A 12 V IGBT water-cooled for plating on plastics. 2,300 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 800 A 12 V high-frequency switching for (430 A / 12 V)
+## 800 A 12 V high-frequency switching (430 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2229-6701.html
 - Section: Process & Standards　Date: 2024-06-01
 - Summary: plating on plastics: 800 A 12 V high-frequency switching for plastics plating. 2,400 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
@@ -165,7 +165,7 @@
 - Section: Selection Guides　Date: 2024-06-03
 - Summary: plating on plastics: 800 A 12 V SCR phase-control for plastics plating #4. 2,600 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 800 A 12 V high-frequency switching for (720 A / 12 V)
+## 800 A 12 V high-frequency switching (720 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2233-6701.html
 - Section: Selection Guides　Date: 2024-06-03
 - Summary: plating on plastics: 800 A 12 V high-frequency switching for plastics plating #2. 2,700 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
@@ -175,7 +175,7 @@
 - Section: Selection Guides　Date: 2024-06-04
 - Summary: plating on plastics: 800 A 12 V IGBT water-cooled for plastics plating. 2,800 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 800 A 12 V high-frequency switching for (870 A / 12 V)
+## 800 A 12 V high-frequency switching (870 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2235-6701.html
 - Section: Technical Q&A　Date: 2024-06-04
 - Summary: plating on plastics: 800 A 12 V high-frequency switching for plastics plating #3. 2,800 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
@@ -195,7 +195,7 @@
 - Section: Application Cases　Date: 2024-06-06
 - Summary: plating on plastics: 800 A 12 V IGBT water-cooled for plastics plating #2. 3,100 A at 12 V DC (50 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
-## 100 A 30 V high-frequency switching for (2,900 A / 12 V)
+## 100 A 30 V high-frequency switching (2,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2239-9096.html
 - Section: Selection Guides　Date: 2024-06-06
 - Summary: laboratory electrolysis: 100 A 30 V high-frequency switching for laboratory electrolysis. 7,800 A at 12 V DC (100 kW cabinet)
@@ -265,7 +265,7 @@
 - Section: Fault & Maintenance　Date: 2024-06-13
 - Summary: laboratory electrolysis: 50 A 60 V SCR phase-control for laboratory electrolysis. 10,200 A at 12 V DC (150 kW cabinet), sized at 0.1–100 mA/cm².
 
-## 50 A 60 V high-frequency switching for (5,500 A / 12 V)
+## 50 A 60 V high-frequency switching (5,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2253-4571.html
 - Section: Technical Q&A　Date: 2024-06-14
 - Summary: laboratory electrolysis: 50 A 60 V high-frequency switching for laboratory electrolysis. 10,400 A at 12 V DC (150 kW cabinet)
@@ -345,7 +345,7 @@
 - Section: Process & Standards　Date: 2024-06-22
 - Summary: small-part anodising: 2000 A 24 V SCR phase-control for small-part anodising #3. 2,000 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
 
-## 2000 A 24 V high-frequency switching for (840 A / 18 V)
+## 2000 A 24 V high-frequency switching (840 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2269-9768.html
 - Section: Selection Guides　Date: 2024-06-22
 - Summary: small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising. 2,000 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
@@ -360,7 +360,7 @@
 - Section: Selection Guides　Date: 2024-06-24
 - Summary: small-part anodising: 2000 A 24 V SCR phase-control for small-part anodising #4. 2,100 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
 
-## 2000 A 24 V high-frequency switching for (4)
+## 2000 A 24 V high-frequency switching (4)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-2272-9768.html
 - Section: Fault & Maintenance　Date: 2024-06-24
 - Summary: small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #2. 2,200 A at 18 V DC (50 kW cabinet)
@@ -375,27 +375,27 @@
 - Section: Selection Guides　Date: 2024-06-25
 - Summary: small-part anodising: 2000 A 24 V SCR phase-control for small-part anodising #6. 2,200 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
 
-## 2000 A 24 V high-frequency switching for (5)
+## 2000 A 24 V high-frequency switching (5)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-2275-9768.html
 - Section: Process & Standards　Date: 2024-06-26
 - Summary: small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #3. 2,300 A at 18 V DC (50 kW cabinet)
 
-## 2000 A 24 V high-frequency switching for (6)
+## 2000 A 24 V high-frequency switching (6)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-2276-9768.html
 - Section: Application Cases　Date: 2024-06-26
 - Summary: small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #4. 2,300 A at 18 V DC (50 kW cabinet)
 
-## 2000 A 24 V high-frequency switching for (7)
+## 2000 A 24 V high-frequency switching (7)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2277-9768.html
 - Section: Selection Guides　Date: 2024-06-27
 - Summary: small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #5. 2,400 A at 18 V DC (50 kW cabinet)
 
-## 2000 A 24 V high-frequency switching for (8)
+## 2000 A 24 V high-frequency switching (8)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2278-9768.html
 - Section: Selection Guides　Date: 2024-06-27
 - Summary: small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #6. 2,400 A at 18 V DC (50 kW cabinet)
 
-## 2000 A 24 V high-frequency switching for (9)
+## 2000 A 24 V high-frequency switching (9)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-2279-9768.html
 - Section: Application Cases　Date: 2024-06-28
 - Summary: small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #7. 2,500 A at 18 V DC (50 kW cabinet)
@@ -425,7 +425,7 @@
 - Section: Selection Guides　Date: 2024-07-01
 - Summary: small-part anodising: 1000 A 30 V IGBT water-cooled for small-part anodising. 2,700 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
 
-## 1000 A 30 V high-frequency switching for (3)
+## 1000 A 30 V high-frequency switching (3)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2285-6255.html
 - Section: Selection Guides　Date: 2024-07-01
 - Summary: small-part anodising: 1000 A 30 V high-frequency switching for small-part anodising. 2,700 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
@@ -435,17 +435,17 @@
 - Section: Process & Standards　Date: 2024-07-02
 - Summary: small-part anodising: 1000 A 30 V SCR phase-control for small-part anodising #4. 2,800 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
 
-## 1000 A 30 V high-frequency switching for (4)
+## 1000 A 30 V high-frequency switching (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-2287-6255.html
 - Section: Application Cases　Date: 2024-07-02
 - Summary: small-part anodising: 1000 A 30 V high-frequency switching for small-part anodising #2. 2,800 A at 18 V DC (50 kW cabinet)
 
-## 1000 A 30 V high-frequency switching for (5)
+## 1000 A 30 V high-frequency switching (5)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-2288-6255.html
 - Section: Fault & Maintenance　Date: 2024-07-03
 - Summary: small-part anodising: 1000 A 30 V high-frequency switching for small-part anodising #3. 2,900 A at 18 V DC (50 kW cabinet)
 
-## 1000 A 30 V high-frequency switching for (6)
+## 1000 A 30 V high-frequency switching (6)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2289-6255.html
 - Section: Selection Guides　Date: 2024-07-03
 - Summary: small-part anodising: 1000 A 30 V high-frequency switching for small-part anodising #4. 2,900 A at 18 V DC (50 kW cabinet)
@@ -470,7 +470,7 @@
 - Section: Selection Guides　Date: 2024-07-05
 - Summary: small-part anodising: 1000 A 30 V IGBT water-cooled for small-part anodising #4. 140 A at 18 V DC (5 kW cabinet), sized at 1.0–1.5 A/dm².
 
-## 1000 A 30 V high-frequency switching for (7)
+## 1000 A 30 V high-frequency switching (7)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2294-6255.html
 - Section: Selection Guides　Date: 2024-07-06
 - Summary: small-part anodising: 1000 A 30 V high-frequency switching for small-part anodising #5. 190 A at 18 V DC (5 kW cabinet), sized at 1.0–1.5 A/dm².
@@ -485,7 +485,7 @@
 - Section: Selection Guides　Date: 2024-07-07
 - Summary: small-part anodising: 1000 A 30 V SCR phase-control for small-part anodising #7. 280 A at 18 V DC (5 kW cabinet), sized at 1.0–1.5 A/dm².
 
-## 1000 A 30 V high-frequency switching for (8)
+## 1000 A 30 V high-frequency switching (8)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-2297-6255.html
 - Section: Application Cases　Date: 2024-07-08
 - Summary: small-part anodising: 1000 A 30 V high-frequency switching for small-part anodising #6. 320 A at 18 V DC (5 kW cabinet), sized at 1.0–1.5 A/dm².
@@ -500,22 +500,22 @@
 - Section: Selection Guides　Date: 2024-07-09
 - Summary: micro-arc oxidation: 100 A 500 V IGBT water-cooled for micro-arc oxidation. 310 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
 
-## 100 A 500 V high-frequency switching for (300 A / 300 V)
+## 100 A 500 V high-frequency switching (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2300-9959.html
 - Section: Selection Guides　Date: 2024-07-09
 - Summary: micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation. 320 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
 
-## 100 A 500 V high-frequency switching for (2)
+## 100 A 500 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2301-9959.html
 - Section: Fault & Maintenance　Date: 2024-07-10
 - Summary: micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #2. 330 A at 300 V DC (100 kW cabinet)
 
-## 100 A 500 V high-frequency switching for (3)
+## 100 A 500 V high-frequency switching (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2302-9959.html
 - Section: Application Cases　Date: 2024-07-10
 - Summary: micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #3. 350 A at 300 V DC (100 kW cabinet)
 
-## 100 A 500 V high-frequency switching for (4)
+## 100 A 500 V high-frequency switching (4)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2303-9959.html
 - Section: Selection Guides　Date: 2024-07-11
 - Summary: micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #4. 360 A at 300 V DC (100 kW cabinet)
@@ -545,12 +545,12 @@
 - Section: Technical Q&A　Date: 2024-07-13
 - Summary: micro-arc oxidation: 100 A 500 V SCR phase-control for micro-arc oxidation #4. 120 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
 
-## 100 A 500 V high-frequency switching for (5)
+## 100 A 500 V high-frequency switching (5)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2309-9959.html
 - Section: Selection Guides　Date: 2024-07-14
 - Summary: micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #5. 140 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
 
-## 100 A 500 V high-frequency switching for (6)
+## 100 A 500 V high-frequency switching (6)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2310-9959.html
 - Section: Selection Guides　Date: 2024-07-15
 - Summary: micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #6. 150 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
@@ -560,7 +560,7 @@
 - Section: Selection Guides　Date: 2024-07-15
 - Summary: micro-arc oxidation: 100 A 500 V IGBT water-cooled for micro-arc oxidation #4. 160 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
 
-## 100 A 500 V high-frequency switching for (7)
+## 100 A 500 V high-frequency switching (7)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2312-9959.html
 - Section: Selection Guides　Date: 2024-07-16
 - Summary: micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #7. 180 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
@@ -570,7 +570,7 @@
 - Section: Technical Q&A　Date: 2024-07-16
 - Summary: micro-arc oxidation: 100 A 500 V IGBT water-cooled for micro-arc oxidation #5. 190 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
 
-## 50 A 600 V high-frequency switching for (180 A / 300 V)
+## 50 A 600 V high-frequency switching (180 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2314-2882.html
 - Section: Application Cases　Date: 2024-07-17
 - Summary: micro-arc oxidation: 50 A 600 V high-frequency switching for micro-arc oxidation. 200 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
@@ -585,7 +585,7 @@
 - Section: Selection Guides　Date: 2024-07-18
 - Summary: micro-arc oxidation: 50 A 600 V SCR phase-control for micro-arc oxidation. 230 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
 
-## 50 A 600 V high-frequency switching for (220 A / 300 V)
+## 50 A 600 V high-frequency switching (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2317-2882.html
 - Section: Selection Guides　Date: 2024-07-18
 - Summary: micro-arc oxidation: 50 A 600 V high-frequency switching for micro-arc oxidation #2. 240 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
@@ -595,7 +595,7 @@
 - Section: Selection Guides　Date: 2024-07-19
 - Summary: micro-arc oxidation: 50 A 600 V IGBT water-cooled for micro-arc oxidation #2. 250 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
 
-## 50 A 600 V high-frequency switching for (250 A / 300 V)
+## 50 A 600 V high-frequency switching (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2319-2882.html
 - Section: Technical Q&A　Date: 2024-07-19
 - Summary: micro-arc oxidation: 50 A 600 V high-frequency switching for micro-arc oxidation #3. 270 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
@@ -610,7 +610,7 @@
 - Section: Fault & Maintenance　Date: 2024-07-20
 - Summary: micro-arc oxidation: 50 A 600 V IGBT water-cooled for micro-arc oxidation #3. 290 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
 
-## 50 A 600 V high-frequency switching for (290 A / 300 V)
+## 50 A 600 V high-frequency switching (290 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2322-2882.html
 - Section: Selection Guides　Date: 2024-07-21
 - Summary: micro-arc oxidation: 50 A 600 V high-frequency switching for micro-arc oxidation #4. 310 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
@@ -620,7 +620,7 @@
 - Section: Process & Standards　Date: 2024-07-22
 - Summary: micro-arc oxidation: 50 A 600 V SCR phase-control for micro-arc oxidation #3. 320 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
 
-## 50 A 600 V high-frequency switching for (310 A / 300 V)
+## 50 A 600 V high-frequency switching (310 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-2324-2882.html
 - Section: Process & Standards　Date: 2024-07-22
 - Summary: micro-arc oxidation: 50 A 600 V high-frequency switching for micro-arc oxidation #5. 330 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
@@ -650,7 +650,7 @@
 - Section: Fault & Maintenance　Date: 2024-07-25
 - Summary: micro-arc oxidation: 30 A 750 V IGBT water-cooled for micro-arc oxidation. 400 A at 300 V DC (150 kW cabinet), sized at 5–15 A/dm².
 
-## 30 A 750 V high-frequency switching for (390 A / 300 V)
+## 30 A 750 V high-frequency switching (390 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2330-8074.html
 - Section: Application Cases　Date: 2024-07-25
 - Summary: micro-arc oxidation: 30 A 750 V high-frequency switching for micro-arc oxidation. 110 A at 300 V DC (30 kW cabinet), sized at 5–15 A/dm².
@@ -660,7 +660,7 @@
 - Section: Selection Guides　Date: 2024-07-26
 - Summary: micro-arc oxidation: 30 A 750 V IGBT water-cooled for micro-arc oxidation #2. 120 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
 
-## 30 A 750 V high-frequency switching for (120 A / 300 V)
+## 30 A 750 V high-frequency switching (120 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2332-8074.html
 - Section: Selection Guides　Date: 2024-07-26
 - Summary: micro-arc oxidation: 30 A 750 V high-frequency switching for micro-arc oxidation #2. 140 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
@@ -670,17 +670,17 @@
 - Section: Selection Guides　Date: 2024-07-27
 - Summary: micro-arc oxidation: 30 A 750 V SCR phase-control for micro-arc oxidation #2. 150 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
 
-## 30 A 750 V high-frequency switching for (140 A / 300 V)
+## 30 A 750 V high-frequency switching (140 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2334-8074.html
 - Section: Selection Guides　Date: 2024-07-27
 - Summary: micro-arc oxidation: 30 A 750 V high-frequency switching for micro-arc oxidation #3. 160 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
 
-## 30 A 750 V high-frequency switching for (160 A / 300 V)
+## 30 A 750 V high-frequency switching (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2335-8074.html
 - Section: Selection Guides　Date: 2024-07-28
 - Summary: micro-arc oxidation: 30 A 750 V high-frequency switching for micro-arc oxidation #4. 180 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
 
-## 30 A 750 V high-frequency switching for (170 A / 300 V)
+## 30 A 750 V high-frequency switching (170 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2336-8074.html
 - Section: Selection Guides　Date: 2024-07-29
 - Summary: micro-arc oxidation: 30 A 750 V high-frequency switching for micro-arc oxidation #5. 190 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
@@ -690,12 +690,12 @@
 - Section: Technical Q&A　Date: 2024-07-29
 - Summary: micro-arc oxidation: 30 A 750 V IGBT water-cooled for micro-arc oxidation #3. 200 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
 
-## 30 A 750 V high-frequency switching for (190 A / 300 V)
+## 30 A 750 V high-frequency switching (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2338-8074.html
 - Section: Application Cases　Date: 2024-07-30
 - Summary: micro-arc oxidation: 30 A 750 V high-frequency switching for micro-arc oxidation #6. 210 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
 
-## 30 A 750 V high-frequency switching for (210 A / 300 V)
+## 30 A 750 V high-frequency switching (210 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2339-8074.html
 - Section: Selection Guides　Date: 2024-07-30
 - Summary: micro-arc oxidation: 30 A 750 V high-frequency switching for micro-arc oxidation #7. 230 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
@@ -705,7 +705,7 @@
 - Section: Selection Guides　Date: 2024-07-31
 - Summary: micro-arc oxidation: 30 A 750 V SCR phase-control for micro-arc oxidation #3. 240 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
 
-## 2000 A 12 V high-frequency switching for (31,900 A / 12 V)
+## 2000 A 12 V high-frequency switching (31,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2341-3299.html
 - Section: Process & Standards　Date: 2024-07-31
 - Summary: sodium hypochlorite generation: 2000 A 12 V high-frequency switching for hypochlorite. 53,900 A at 12 V DC (800 kW cabinet)
@@ -730,7 +730,7 @@
 - Section: Selection Guides　Date: 2024-08-02
 - Summary: sodium hypochlorite generation: 2000 A 12 V modular for hypochlorite: sizing notes. 57,300 A at 12 V DC (800 kW cabinet)
 
-## 2000 A 12 V high-frequency switching for (36,000 A / 12 V)
+## 2000 A 12 V high-frequency switching (36,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2346-3299.html
 - Section: Application Cases　Date: 2024-08-03
 - Summary: sodium hypochlorite generation: 2000 A 12 V high-frequency switching for hypochlorite #2. 58,100 A at 12 V DC (800 kW cabinet)
@@ -745,7 +745,7 @@
 - Section: Process & Standards　Date: 2024-08-04
 - Summary: sodium hypochlorite generation: 2000 A 12 V pulse for hypochlorite: process window. 59,800 A at 12 V DC (800 kW cabinet)
 
-## 2000 A 12 V high-frequency switching for (38,500 A / 12 V)
+## 2000 A 12 V high-frequency switching (38,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2349-3299.html
 - Section: Selection Guides　Date: 2024-08-05
 - Summary: sodium hypochlorite generation: 2000 A 12 V high-frequency switching for hypochlorite #3. 60,600 A at 12 V DC (800 kW cabinet)
@@ -755,12 +755,12 @@
 - Section: Selection Guides　Date: 2024-08-05
 - Summary: sodium hypochlorite generation: 2000 A 12 V pulse for hypochlorite: rating and reserve. 61,400 A at 12 V DC (800 kW cabinet)
 
-## 2000 A 12 V high-frequency switching for (40,200 A / 12 V)
+## 2000 A 12 V high-frequency switching (40,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2351-3299.html
 - Section: Selection Guides　Date: 2024-08-06
 - Summary: sodium hypochlorite generation: 2000 A 12 V high-frequency switching for hypochlorite #4. 62,300 A at 12 V DC (800 kW cabinet)
 
-## 2000 A 12 V pulse for hypochlorite: how to (41,000 A / 12 V)
+## 2000 A 12 V pulse for hypochlorite: how (41,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2352-4513.html
 - Section: Selection Guides　Date: 2024-08-06
 - Summary: sodium hypochlorite generation: 2000 A 12 V pulse for hypochlorite: how to choose the rating. 63,100 A at 12 V DC (800 kW cabinet)
@@ -770,12 +770,12 @@
 - Section: Application Cases　Date: 2024-08-07
 - Summary: sodium hypochlorite generation: 2000 A 12 V modular for hypochlorite: line upgrade experience. 63,900 A at 12 V DC (800 kW cabinet)
 
-## 2000 A 12 V high-frequency switching for (42,700 A / 12 V)
+## 2000 A 12 V high-frequency switching (42,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2354-3299.html
 - Section: Technical Q&A　Date: 2024-08-07
 - Summary: sodium hypochlorite generation: 2000 A 12 V high-frequency switching for hypochlorite #5. 64,800 A at 12 V DC (800 kW cabinet)
 
-## 2000 A 12 V high-frequency switching for (43,500 A / 12 V)
+## 2000 A 12 V high-frequency switching (43,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2355-3299.html
 - Section: Selection Guides　Date: 2024-08-08
 - Summary: sodium hypochlorite generation: 2000 A 12 V high-frequency switching for hypochlorite #6. 65,600 A at 12 V DC (1000 kW cabinet)
@@ -800,7 +800,7 @@
 - Section: Selection Guides　Date: 2024-08-10
 - Summary: sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: sizing notes. 2,800 A at 12 V DC (30 kW cabinet), sized at 15–30 A/dm².
 
-## 1500 A 15 V high-frequency switching for (47,700 A / 12 V)
+## 1500 A 15 V high-frequency switching (47,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2360-3495.html
 - Section: Application Cases　Date: 2024-08-11
 - Summary: sodium hypochlorite generation: 1500 A 15 V high-frequency switching for hypochlorite. 3,600 A at 12 V DC (50 kW cabinet)
@@ -835,17 +835,17 @@
 - Section: Technical Q&A　Date: 2024-08-14
 - Summary: sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: common questions. 8,600 A at 12 V DC (100 kW cabinet)
 
-## 1500 A 15 V high-frequency switching for (53,500 A / 12 V)
+## 1500 A 15 V high-frequency switching (53,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2367-3495.html
 - Section: Application Cases　Date: 2024-08-14
 - Summary: sodium hypochlorite generation: 1500 A 15 V high-frequency switching for hypochlorite #2. 9,400 A at 12 V DC (150 kW cabinet)
 
-## 1500 A 15 V high-frequency switching for (54,400 A / 12 V)
+## 1500 A 15 V high-frequency switching (54,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2368-3495.html
 - Section: Selection Guides　Date: 2024-08-15
 - Summary: sodium hypochlorite generation: 1500 A 15 V high-frequency switching for hypochlorite #3. 10,300 A at 12 V DC (150 kW cabinet)
 
-## 1500 A 15 V pulse for hypochlorite: how to (55,200 A / 12 V)
+## 1500 A 15 V pulse for hypochlorite: how (55,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2369-1865.html
 - Section: Selection Guides　Date: 2024-08-15
 - Summary: sodium hypochlorite generation: 1500 A 15 V pulse for hypochlorite: how to choose the rating. 11,100 A at 12 V DC (150 kW cabinet)
@@ -855,7 +855,7 @@
 - Section: Application Cases　Date: 2024-08-16
 - Summary: sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: line upgrade experience. 11,900 A at 12 V DC (150 kW cabinet)
 
-## 1500 A 15 V modular for hypochlorite: how to (56,900 A / 12 V)
+## 1500 A 15 V modular for hypochlorite: how (56,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2371-1587.html
 - Section: Selection Guides　Date: 2024-08-16
 - Summary: sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: how to choose the rating. 12,800 A at 12 V DC (200 kW cabinet)
@@ -865,22 +865,22 @@
 - Section: Application Cases　Date: 2024-08-17
 - Summary: sodium hypochlorite generation: 1500 A 15 V pulse for hypochlorite: retrofit notes. 13,600 A at 12 V DC (200 kW cabinet)
 
-## 1500 A 15 V high-frequency switching for (58,500 A / 12 V)
+## 1500 A 15 V high-frequency switching (58,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2373-3495.html
 - Section: Application Cases　Date: 2024-08-18
 - Summary: sodium hypochlorite generation: 1500 A 15 V high-frequency switching for hypochlorite #4. 14,400 A at 12 V DC (200 kW cabinet)
 
-## 1500 A 15 V high-frequency switching for (59,400 A / 12 V)
+## 1500 A 15 V high-frequency switching (59,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2374-3495.html
 - Section: Selection Guides　Date: 2024-08-18
 - Summary: sodium hypochlorite generation: 1500 A 15 V high-frequency switching for hypochlorite #5. 15,300 A at 12 V DC (200 kW cabinet)
 
-## 1500 A 15 V high-frequency switching for (60,200 A / 12 V)
+## 1500 A 15 V high-frequency switching (60,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2375-3495.html
 - Section: Selection Guides　Date: 2024-08-19
 - Summary: sodium hypochlorite generation: 1500 A 15 V high-frequency switching for hypochlorite #6. 16,100 A at 12 V DC (200 kW cabinet)
 
-## 1500 A 15 V high-frequency switching for (61,000 A / 12 V)
+## 1500 A 15 V high-frequency switching (61,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2376-3495.html
 - Section: Process & Standards　Date: 2024-08-19
 - Summary: sodium hypochlorite generation: 1500 A 15 V high-frequency switching for hypochlorite #7. 16,900 A at 12 V DC (200 kW cabinet)

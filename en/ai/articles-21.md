@@ -1,6 +1,6 @@
 # Rectifier Power Supply — articles (21/35)
 
-## 36 V 20 A high-frequency rectifier for (1,600 A / 18 V)
+## 36 V 20 A high-frequency rectifier (1,600 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4000-1604.html
 - Section: Application Cases　Date: 2026-01-10
 - Summary: 36 V 20 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -55,7 +55,7 @@
 - Section: Application Cases　Date: 2026-01-11
 - Summary: 36 V 100 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 100 A high-frequency rectifier for (46,800 A / 200 V)
+## 36 V 100 A high-frequency rectifier (46,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4011-1098.html
 - Section: Application Cases　Date: 2026-01-11
 - Summary: 36 V 100 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -80,7 +80,7 @@
 - Section: Selection Guides　Date: 2026-01-11
 - Summary: 36 V 200 A high-frequency rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 200 A high-frequency rectifier for (60,800 A / 200 V)
+## 36 V 200 A high-frequency rectifier (60,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4016-1613.html
 - Section: Buying Guides　Date: 2026-01-12
 - Summary: 36 V 200 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -100,7 +100,7 @@
 - Section: Process & Standards　Date: 2026-01-12
 - Summary: 36 V 500 A high-frequency rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 500 A high-frequency rectifier for (160 A / 300 V)
+## 36 V 500 A high-frequency rectifier (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4020-6832.html
 - Section: Application Cases　Date: 2026-01-12
 - Summary: 36 V 500 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
@@ -120,12 +120,12 @@
 - Section: Application Cases　Date: 2026-01-12
 - Summary: 48 V 20 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 20 A high-frequency rectifier for (2,900 A / 18 V)
+## 48 V 20 A high-frequency rectifier (2,900 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-4024-9424.html
 - Section: Selection Guides　Date: 2026-01-13
 - Summary: 48 V 20 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 30 A high-frequency rectifier for (45,400 A / 60 V)
+## 48 V 30 A high-frequency rectifier (45,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4025-7247.html
 - Section: Buying Guides　Date: 2026-01-13
 - Summary: 48 V 30 A high-frequency rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -170,7 +170,7 @@
 - Section: Buying Guides　Date: 2026-01-14
 - Summary: 48 V 100 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 150 A high-frequency rectifier for (12,700 A / 12 V)
+## 48 V 150 A high-frequency rectifier (12,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4034-520.html
 - Section: Selection Guides　Date: 2026-01-14
 - Summary: 48 V 150 A high-frequency rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
@@ -180,7 +180,7 @@
 - Section: Selection Guides　Date: 2026-01-14
 - Summary: 48 V 200 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 200 A high-frequency rectifier for (52,800 A / 200 V)
+## 48 V 200 A high-frequency rectifier (52,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4036-5022.html
 - Section: Application Cases　Date: 2026-01-14
 - Summary: 48 V 200 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -200,7 +200,7 @@
 - Section: Buying Guides　Date: 2026-01-14
 - Summary: 48 V 300 A high-frequency rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 500 A high-frequency rectifier for (25,700 A / 12 V)
+## 48 V 500 A high-frequency rectifier (25,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4040-3914.html
 - Section: Buying Guides　Date: 2026-01-14
 - Summary: 48 V 500 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -210,7 +210,7 @@
 - Section: Buying Guides　Date: 2026-01-15
 - Summary: 48 V 500 A high-frequency rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 500 A high-frequency rectifier for (150 A / 300 V)
+## 48 V 500 A high-frequency rectifier (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4042-3914.html
 - Section: Buying Guides　Date: 2026-01-15
 - Summary: 48 V 500 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
@@ -230,22 +230,22 @@
 - Section: Application Cases　Date: 2026-01-15
 - Summary: 60 V 20 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 30 A high-frequency rectifier for (16,800 A / 200 V)
+## 60 V 30 A high-frequency rectifier (16,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4046-6661.html
 - Section: Selection Guides　Date: 2026-01-15
 - Summary: 60 V 30 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 30 A high-frequency rectifier for (85,400 A / 12 V)
+## 60 V 30 A high-frequency rectifier (85,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4047-6661.html
 - Section: Buying Guides　Date: 2026-01-15
 - Summary: 60 V 30 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 30 A high-frequency rectifier for (560 A / 18 V)
+## 60 V 30 A high-frequency rectifier (560 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-4048-3108.html
 - Section: Process & Standards　Date: 2026-01-15
 - Summary: 60 V 30 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 50 A high-frequency rectifier for (94,200 A / 60 V)
+## 60 V 50 A high-frequency rectifier (94,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4049-1114.html
 - Section: Selection Guides　Date: 2026-01-15
 - Summary: 60 V 50 A high-frequency rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -260,7 +260,7 @@
 - Section: Selection Guides　Date: 2026-01-16
 - Summary: 60 V 50 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 100 A high-frequency rectifier for (100,300 A / 60 V)
+## 60 V 100 A high-frequency rectifier (100,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4052-5281.html
 - Section: Buying Guides　Date: 2026-01-16
 - Summary: 60 V 100 A high-frequency rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -280,12 +280,12 @@
 - Section: Buying Guides　Date: 2026-01-16
 - Summary: 60 V 150 A high-frequency rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 200 A high-frequency rectifier for (5,900 A / 12 V)
+## 60 V 200 A high-frequency rectifier (5,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-4056-2257.html
 - Section: Process & Standards　Date: 2026-01-16
 - Summary: 60 V 200 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 200 A high-frequency rectifier for (1,100 A / 18 V)
+## 60 V 200 A high-frequency rectifier (1,100 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4057-2257.html
 - Section: Application Cases　Date: 2026-01-16
 - Summary: 60 V 200 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -300,22 +300,22 @@
 - Section: Application Cases　Date: 2026-01-17
 - Summary: 60 V 300 A high-frequency rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 300 A high-frequency rectifier for (56,000 A / 200 V)
+## 60 V 300 A high-frequency rectifier (56,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4060-6819.html
 - Section: Selection Guides　Date: 2026-01-17
 - Summary: 60 V 300 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 500 A high-frequency rectifier for (3,800 A / 12 V)
+## 60 V 500 A high-frequency rectifier (3,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4061-1200.html
 - Section: Buying Guides　Date: 2026-01-17
 - Summary: 60 V 500 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 500 A high-frequency rectifier for (110 A / 300 V)
+## 60 V 500 A high-frequency rectifier (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4062-1200.html
 - Section: Selection Guides　Date: 2026-01-17
 - Summary: 60 V 500 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 500 A high-frequency rectifier for (13,800 A / 12 V)
+## 60 V 500 A high-frequency rectifier (13,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4063-1200.html
 - Section: Application Cases　Date: 2026-01-17
 - Summary: 60 V 500 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -355,7 +355,7 @@
 - Section: Buying Guides　Date: 2026-01-18
 - Summary: 72 V 30 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 30 A high-frequency rectifier for (1,800 A / 18 V)
+## 72 V 30 A high-frequency rectifier (1,800 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-4071-7261.html
 - Section: Process & Standards　Date: 2026-01-18
 - Summary: 72 V 30 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -380,17 +380,17 @@
 - Section: Selection Guides　Date: 2026-01-19
 - Summary: 72 V 200 A high-frequency rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 200 A high-frequency rectifier for (9,400 A / 12 V)
+## 72 V 200 A high-frequency rectifier (9,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4076-2313.html
 - Section: Buying Guides　Date: 2026-01-19
 - Summary: 72 V 200 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 200 A high-frequency rectifier for (2,200 A / 18 V)
+## 72 V 200 A high-frequency rectifier (2,200 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4077-2313.html
 - Section: Application Cases　Date: 2026-01-19
 - Summary: 72 V 200 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 300 A high-frequency rectifier for (10,200 A / 12 V)
+## 72 V 300 A high-frequency rectifier (10,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4078-7311.html
 - Section: Application Cases　Date: 2026-01-19
 - Summary: 72 V 300 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -405,7 +405,7 @@
 - Section: Buying Guides　Date: 2026-01-19
 - Summary: 72 V 300 A high-frequency rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 300 A high-frequency rectifier for (50,800 A / 200 V)
+## 72 V 300 A high-frequency rectifier (50,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-4081-7311.html
 - Section: Process & Standards　Date: 2026-01-19
 - Summary: 72 V 300 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -415,7 +415,7 @@
 - Section: Buying Guides　Date: 2026-01-19
 - Summary: 72 V 300 A high-frequency rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 300 A high-frequency rectifier for (2,500 A / 18 V)
+## 72 V 300 A high-frequency rectifier (2,500 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4083-7311.html
 - Section: Application Cases　Date: 2026-01-19
 - Summary: 72 V 300 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -425,7 +425,7 @@
 - Section: Buying Guides　Date: 2026-01-20
 - Summary: 72 V 500 A high-frequency rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 500 A high-frequency rectifier for (38,600 A / 12 V)
+## 72 V 500 A high-frequency rectifier (38,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-4085-7321.html
 - Section: Process & Standards　Date: 2026-01-20
 - Summary: 72 V 500 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -440,7 +440,7 @@
 - Section: Buying Guides　Date: 2026-01-20
 - Summary: 110 V 20 A high-frequency rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 20 A high-frequency rectifier for (13,900 A / 12 V)
+## 110 V 20 A high-frequency rectifier (13,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4088-5791.html
 - Section: Application Cases　Date: 2026-01-20
 - Summary: 110 V 20 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -450,7 +450,7 @@
 - Section: Application Cases　Date: 2026-01-20
 - Summary: 110 V 20 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 20 A high-frequency rectifier for (76,000 A / 200 V)
+## 110 V 20 A high-frequency rectifier (76,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4090-5791.html
 - Section: Buying Guides　Date: 2026-01-20
 - Summary: 110 V 20 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -495,7 +495,7 @@
 - Section: Application Cases　Date: 2026-01-21
 - Summary: 110 V 50 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 100 A high-frequency rectifier for (9,800 A / 12 V)
+## 110 V 100 A high-frequency rectifier (9,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4099-6766.html
 - Section: Buying Guides　Date: 2026-01-21
 - Summary: 110 V 100 A high-frequency rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
@@ -505,7 +505,7 @@
 - Section: Buying Guides　Date: 2026-01-21
 - Summary: 110 V 100 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 100 A high-frequency rectifier for (310 A / 300 V)
+## 110 V 100 A high-frequency rectifier (310 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4101-6766.html
 - Section: Application Cases　Date: 2026-01-22
 - Summary: 110 V 100 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
@@ -515,7 +515,7 @@
 - Section: Application Cases　Date: 2026-01-22
 - Summary: 110 V 100 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 100 A high-frequency rectifier for (3,600 A / 18 V)
+## 110 V 100 A high-frequency rectifier (3,600 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-4103-6766.html
 - Section: Selection Guides　Date: 2026-01-22
 - Summary: 110 V 100 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -535,7 +535,7 @@
 - Section: Selection Guides　Date: 2026-01-22
 - Summary: 110 V 150 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 150 A high-frequency rectifier for (160 A / 18 V)
+## 110 V 150 A high-frequency rectifier (160 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-4107-9706.html
 - Section: Process & Standards　Date: 2026-01-22
 - Summary: 110 V 150 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -555,7 +555,7 @@
 - Section: Selection Guides　Date: 2026-01-23
 - Summary: 110 V 200 A high-frequency rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 200 A high-frequency rectifier for (70,800 A / 200 V)
+## 110 V 200 A high-frequency rectifier (70,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4111-8090.html
 - Section: Application Cases　Date: 2026-01-23
 - Summary: 110 V 200 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -565,12 +565,12 @@
 - Section: Application Cases　Date: 2026-01-23
 - Summary: 110 V 200 A high-frequency rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 300 A high-frequency rectifier for (12,700 A / 12 V)
+## 110 V 300 A high-frequency rectifier (12,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4113-5163.html
 - Section: Buying Guides　Date: 2026-01-23
 - Summary: 110 V 300 A high-frequency rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 300 A high-frequency rectifier for (23,600 A / 12 V)
+## 110 V 300 A high-frequency rectifier (23,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4114-5163.html
 - Section: Buying Guides　Date: 2026-01-23
 - Summary: 110 V 300 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -595,7 +595,7 @@
 - Section: Buying Guides　Date: 2026-01-24
 - Summary: 220 V 30 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 30 A high-frequency rectifier for (77,000 A / 12 V)
+## 220 V 30 A high-frequency rectifier (77,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4119-4771.html
 - Section: Buying Guides　Date: 2026-01-24
 - Summary: 220 V 30 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -605,7 +605,7 @@
 - Section: Application Cases　Date: 2026-01-24
 - Summary: 220 V 30 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 30 A high-frequency rectifier for (940 A / 18 V)
+## 220 V 30 A high-frequency rectifier (940 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4121-4771.html
 - Section: Buying Guides　Date: 2026-01-24
 - Summary: 220 V 30 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -620,7 +620,7 @@
 - Section: Application Cases　Date: 2026-01-24
 - Summary: 220 V 50 A high-frequency rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 50 A high-frequency rectifier for (32,300 A / 60 V)
+## 220 V 50 A high-frequency rectifier (32,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4124-6152.html
 - Section: Selection Guides　Date: 2026-01-24
 - Summary: 220 V 50 A high-frequency rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -655,7 +655,7 @@
 - Section: Application Cases　Date: 2026-01-25
 - Summary: 220 V 150 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 150 A high-frequency rectifier for (62,800 A / 200 V)
+## 220 V 150 A high-frequency rectifier (62,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4131-2557.html
 - Section: Application Cases　Date: 2026-01-25
 - Summary: 220 V 150 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -670,7 +670,7 @@
 - Section: Buying Guides　Date: 2026-01-25
 - Summary: 220 V 200 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 200 A high-frequency rectifier for (71,200 A / 200 V)
+## 220 V 200 A high-frequency rectifier (71,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4134-8552.html
 - Section: Buying Guides　Date: 2026-01-25
 - Summary: 220 V 200 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -690,7 +690,7 @@
 - Section: Selection Guides　Date: 2026-01-26
 - Summary: 220 V 500 A high-frequency rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 500 A high-frequency rectifier for (190 A / 300 V)
+## 220 V 500 A high-frequency rectifier (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-4138-710.html
 - Section: Process & Standards　Date: 2026-01-26
 - Summary: 220 V 500 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
@@ -700,7 +700,7 @@
 - Section: Buying Guides　Date: 2026-01-26
 - Summary: 380 V 20 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 20 A high-frequency rectifier for (2,000 A / 18 V)
+## 380 V 20 A high-frequency rectifier (2,000 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-4140-6236.html
 - Section: Selection Guides　Date: 2026-01-26
 - Summary: 380 V 20 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -710,7 +710,7 @@
 - Section: Selection Guides　Date: 2026-01-26
 - Summary: 380 V 30 A high-frequency rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 30 A high-frequency rectifier for (250 A / 300 V)
+## 380 V 30 A high-frequency rectifier (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4142-8464.html
 - Section: Application Cases　Date: 2026-01-26
 - Summary: 380 V 30 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
@@ -720,7 +720,7 @@
 - Section: Selection Guides　Date: 2026-01-27
 - Summary: 380 V 30 A high-frequency rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 30 A high-frequency rectifier for (35,200 A / 200 V)
+## 380 V 30 A high-frequency rectifier (35,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4144-8464.html
 - Section: Buying Guides　Date: 2026-01-27
 - Summary: 380 V 30 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -735,7 +735,7 @@
 - Section: Selection Guides　Date: 2026-01-27
 - Summary: 380 V 50 A high-frequency rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 50 A high-frequency rectifier for (18,900 A / 12 V)
+## 380 V 50 A high-frequency rectifier (18,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4147-2481.html
 - Section: Selection Guides　Date: 2026-01-27
 - Summary: 380 V 50 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -745,12 +745,12 @@
 - Section: Buying Guides　Date: 2026-01-27
 - Summary: 380 V 100 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 100 A high-frequency rectifier for (21,100 A / 12 V)
+## 380 V 100 A high-frequency rectifier (21,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4149-2388.html
 - Section: Buying Guides　Date: 2026-01-27
 - Summary: 380 V 100 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 150 A high-frequency rectifier for (4,000 A / 12 V)
+## 380 V 150 A high-frequency rectifier (4,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4150-6699.html
 - Section: Application Cases　Date: 2026-01-27
 - Summary: 380 V 150 A high-frequency rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
@@ -770,17 +770,17 @@
 - Section: Process & Standards　Date: 2026-01-28
 - Summary: 380 V 200 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 200 A high-frequency rectifier for (2,800 A / 18 V)
+## 380 V 200 A high-frequency rectifier (2,800 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4154-2209.html
 - Section: Application Cases　Date: 2026-01-28
 - Summary: 380 V 200 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 300 A high-frequency rectifier for (95,400 A / 60 V)
+## 380 V 300 A high-frequency rectifier (95,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4155-9678.html
 - Section: Buying Guides　Date: 2026-01-28
 - Summary: 380 V 300 A high-frequency rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 500 A high-frequency rectifier for (9,600 A / 12 V)
+## 380 V 500 A high-frequency rectifier (9,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4156-8574.html
 - Section: Buying Guides　Date: 2026-01-28
 - Summary: 380 V 500 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -790,7 +790,7 @@
 - Section: Buying Guides　Date: 2026-01-28
 - Summary: 380 V 500 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 500 A high-frequency rectifier for (31,300 A / 12 V)
+## 380 V 500 A high-frequency rectifier (31,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4158-8574.html
 - Section: Selection Guides　Date: 2026-01-28
 - Summary: 380 V 500 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -815,7 +815,7 @@
 - Section: Buying Guides　Date: 2026-01-29
 - Summary: 12 V 20 A thyristor rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 20 A thyristor rectifier for (24,400 A / 200 V)
+## 12 V 20 A thyristor rectifier (24,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-4163-17.html
 - Section: Process & Standards　Date: 2026-01-29
 - Summary: 12 V 20 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -850,12 +850,12 @@
 - Section: Selection Guides　Date: 2026-01-30
 - Summary: 12 V 50 A thyristor rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 100 A thyristor rectifier for (126,000 A / 60 V)
+## 12 V 100 A thyristor rectifier (126,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4170-4570.html
 - Section: Application Cases　Date: 2026-01-30
 - Summary: 12 V 100 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 100 A thyristor rectifier for (46,800 A / 200 V)
+## 12 V 100 A thyristor rectifier (46,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-4171-3271.html
 - Section: Process & Standards　Date: 2026-01-30
 - Summary: 12 V 100 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -870,7 +870,7 @@
 - Section: Application Cases　Date: 2026-01-30
 - Summary: 12 V 100 A thyristor rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 150 A thyristor rectifier for (16,300 A / 12 V)
+## 12 V 150 A thyristor rectifier (16,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4174-1955.html
 - Section: Buying Guides　Date: 2026-01-30
 - Summary: 12 V 150 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -880,7 +880,7 @@
 - Section: Selection Guides　Date: 2026-01-30
 - Summary: 12 V 150 A thyristor rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 150 A thyristor rectifier for (138,200 A / 60 V)
+## 12 V 150 A thyristor rectifier (138,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4176-7075.html
 - Section: Selection Guides　Date: 2026-01-30
 - Summary: 12 V 150 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -915,12 +915,12 @@
 - Section: Buying Guides　Date: 2026-01-31
 - Summary: 12 V 200 A thyristor rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 300 A thyristor rectifier for (19,700 A / 12 V)
+## 12 V 300 A thyristor rectifier (19,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4183-9480.html
 - Section: Buying Guides　Date: 2026-01-31
 - Summary: 12 V 300 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 300 A thyristor rectifier for (154,400 A / 60 V)
+## 12 V 300 A thyristor rectifier (154,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4184-6715.html
 - Section: Selection Guides　Date: 2026-01-31
 - Summary: 12 V 300 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -950,7 +950,7 @@
 - Section: Buying Guides　Date: 2026-02-01
 - Summary: 24 V 20 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 20 A thyristor rectifier for (67,400 A / 12 V)
+## 24 V 20 A thyristor rectifier (67,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4190-2047.html
 - Section: Application Cases　Date: 2026-02-01
 - Summary: 24 V 20 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.

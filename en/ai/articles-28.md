@@ -15,7 +15,7 @@
 - Section: Application Cases　Date: 2026-06-24
 - Summary: 24 V 300 A modular rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 300 A modular rectifier for (91,200 A / 12 V)
+## 24 V 300 A modular rectifier (91,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5403-7636.html
 - Section: Buying Guides　Date: 2026-06-24
 - Summary: 24 V 300 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -50,7 +50,7 @@
 - Section: Buying Guides　Date: 2026-06-25
 - Summary: 36 V 20 A modular rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 20 A modular rectifier for (9,500 A / 12 V)
+## 36 V 20 A modular rectifier (9,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5410-3425.html
 - Section: Application Cases　Date: 2026-06-25
 - Summary: 36 V 20 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -75,7 +75,7 @@
 - Section: Selection Guides　Date: 2026-06-25
 - Summary: 36 V 50 A modular rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 50 A modular rectifier for (74,000 A / 200 V)
+## 36 V 50 A modular rectifier (74,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5415-3410.html
 - Section: Selection Guides　Date: 2026-06-25
 - Summary: 36 V 50 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -85,7 +85,7 @@
 - Section: Buying Guides　Date: 2026-06-25
 - Summary: 36 V 50 A modular rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 100 A modular rectifier for (79,600 A / 200 V)
+## 36 V 100 A modular rectifier (79,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5417-6525.html
 - Section: Selection Guides　Date: 2026-06-25
 - Summary: 36 V 100 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -105,7 +105,7 @@
 - Section: Buying Guides　Date: 2026-06-26
 - Summary: 36 V 150 A modular rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 150 A modular rectifier for (26,800 A / 200 V)
+## 36 V 150 A modular rectifier (26,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5421-9178.html
 - Section: Selection Guides　Date: 2026-06-26
 - Summary: 36 V 150 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -155,7 +155,7 @@
 - Section: Application Cases　Date: 2026-06-27
 - Summary: 48 V 20 A modular rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 20 A modular rectifier for (33,200 A / 12 V)
+## 48 V 20 A modular rectifier (33,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5431-9069.html
 - Section: Application Cases　Date: 2026-06-27
 - Summary: 48 V 20 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -180,7 +180,7 @@
 - Section: Application Cases　Date: 2026-06-28
 - Summary: 48 V 50 A modular rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 50 A modular rectifier for (68,800 A / 200 V)
+## 48 V 50 A modular rectifier (68,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5436-25.html
 - Section: Application Cases　Date: 2026-06-28
 - Summary: 48 V 50 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -190,7 +190,7 @@
 - Section: Selection Guides　Date: 2026-06-28
 - Summary: 48 V 50 A modular rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 100 A modular rectifier for (41,100 A / 12 V)
+## 48 V 100 A modular rectifier (41,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5438-8741.html
 - Section: Selection Guides　Date: 2026-06-28
 - Summary: 48 V 100 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -235,7 +235,7 @@
 - Section: Buying Guides　Date: 2026-06-29
 - Summary: 48 V 200 A modular rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 300 A modular rectifier for (35,600 A / 200 V)
+## 48 V 300 A modular rectifier (35,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5447-4768.html
 - Section: Buying Guides　Date: 2026-06-29
 - Summary: 48 V 300 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -305,7 +305,7 @@
 - Section: Application Cases　Date: 2026-07-01
 - Summary: 60 V 100 A modular rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 100 A modular rectifier for (74,800 A / 200 V)
+## 60 V 100 A modular rectifier (74,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5461-6335.html
 - Section: Selection Guides　Date: 2026-07-01
 - Summary: 60 V 100 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -340,7 +340,7 @@
 - Section: Buying Guides　Date: 2026-07-01
 - Summary: 60 V 200 A modular rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 200 A modular rectifier for (74,900 A / 12 V)
+## 60 V 200 A modular rectifier (74,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5468-860.html
 - Section: Application Cases　Date: 2026-07-02
 - Summary: 60 V 200 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -350,12 +350,12 @@
 - Section: Selection Guides　Date: 2026-07-02
 - Summary: 60 V 200 A modular rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 300 A modular rectifier for (36,000 A / 200 V)
+## 60 V 300 A modular rectifier (36,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5470-6303.html
 - Section: Buying Guides　Date: 2026-07-02
 - Summary: 60 V 300 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 300 A modular rectifier for (78,300 A / 12 V)
+## 60 V 300 A modular rectifier (78,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5471-6303.html
 - Section: Application Cases　Date: 2026-07-02
 - Summary: 60 V 300 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -420,7 +420,7 @@
 - Section: Buying Guides　Date: 2026-07-03
 - Summary: 72 V 30 A modular rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 30 A modular rectifier for (3,300 A / 12 V)
+## 72 V 30 A modular rectifier (3,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5484-9687.html
 - Section: Selection Guides　Date: 2026-07-03
 - Summary: 72 V 30 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -495,7 +495,7 @@
 - Section: Selection Guides　Date: 2026-07-05
 - Summary: 72 V 300 A modular rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 300 A modular rectifier for (53,200 A / 200 V)
+## 72 V 300 A modular rectifier (53,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5499-4189.html
 - Section: Application Cases　Date: 2026-07-05
 - Summary: 72 V 300 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -515,7 +515,7 @@
 - Section: Buying Guides　Date: 2026-07-06
 - Summary: 72 V 500 A modular rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 500 A modular rectifier for (24,700 A / 12 V)
+## 72 V 500 A modular rectifier (24,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5503-3798.html
 - Section: Buying Guides　Date: 2026-07-06
 - Summary: 72 V 500 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -570,7 +570,7 @@
 - Section: Buying Guides　Date: 2026-07-07
 - Summary: 110 V 200 A modular rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 200 A modular rectifier for (31,200 A / 200 V)
+## 110 V 200 A modular rectifier (31,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5514-3407.html
 - Section: Buying Guides　Date: 2026-07-07
 - Summary: 110 V 200 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -600,7 +600,7 @@
 - Section: Buying Guides　Date: 2026-07-08
 - Summary: 220 V 30 A modular rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 30 A modular rectifier for (48,000 A / 200 V)
+## 220 V 30 A modular rectifier (48,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5520-7684.html
 - Section: Application Cases　Date: 2026-07-08
 - Summary: 220 V 30 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -630,7 +630,7 @@
 - Section: Process & Standards　Date: 2026-07-08
 - Summary: 220 V 150 A modular rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 150 A modular rectifier for (64,800 A / 200 V)
+## 220 V 150 A modular rectifier (64,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5526-1660.html
 - Section: Buying Guides　Date: 2026-07-08
 - Summary: 220 V 150 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -645,12 +645,12 @@
 - Section: Buying Guides　Date: 2026-07-09
 - Summary: 220 V 200 A modular rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 200 A modular rectifier for (73,200 A / 200 V)
+## 220 V 200 A modular rectifier (73,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5529-9086.html
 - Section: Selection Guides　Date: 2026-07-09
 - Summary: 220 V 200 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 200 A modular rectifier for (55,200 A / 12 V)
+## 220 V 200 A modular rectifier (55,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5530-9086.html
 - Section: Application Cases　Date: 2026-07-09
 - Summary: 220 V 200 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -670,7 +670,7 @@
 - Section: Application Cases　Date: 2026-07-09
 - Summary: 220 V 300 A modular rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 500 A modular rectifier for (59,700 A / 12 V)
+## 220 V 500 A modular rectifier (59,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5534-7034.html
 - Section: Buying Guides　Date: 2026-07-09
 - Summary: 220 V 500 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -715,7 +715,7 @@
 - Section: Application Cases　Date: 2026-07-10
 - Summary: 380 V 50 A modular rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 50 A modular rectifier for (69,900 A / 12 V)
+## 380 V 50 A modular rectifier (69,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5543-2422.html
 - Section: Application Cases　Date: 2026-07-10
 - Summary: 380 V 50 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -735,7 +735,7 @@
 - Section: Selection Guides　Date: 2026-07-11
 - Summary: 380 V 150 A modular rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 150 A modular rectifier for (139,600 A / 60 V)
+## 380 V 150 A modular rectifier (139,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5547-2390.html
 - Section: Buying Guides　Date: 2026-07-11
 - Summary: 380 V 150 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -745,7 +745,7 @@
 - Section: Application Cases　Date: 2026-07-11
 - Summary: 380 V 150 A modular rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 150 A high-power rectifier for (76,600 A / 12 V)
+## 380 V 150 A high-power rectifier (76,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-5549-4928.html
 - Section: Process & Standards　Date: 2026-07-11
 - Summary: 380 V 150 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -800,7 +800,7 @@
 - Section: Application Cases　Date: 2026-07-12
 - Summary: 380 V 500 A modular rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 20 A stabilised rectifier for (166,100 A / 60 V)
+## 12 V 20 A stabilised rectifier (166,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-5560-8423.html
 - Section: Application Cases　Date: 2026-07-12
 - Summary: 12 V 20 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -855,7 +855,7 @@
 - Section: Buying Guides　Date: 2026-07-14
 - Summary: 12 V 150 A stabilised rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 150 A stabilised rectifier for (11,800 A / 12 V)
+## 12 V 150 A stabilised rectifier (11,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5571-9560.html
 - Section: Buying Guides　Date: 2026-07-14
 - Summary: 12 V 150 A stabilised rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -870,7 +870,7 @@
 - Section: Process & Standards　Date: 2026-07-14
 - Summary: 12 V 200 A stabilised rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 200 A stabilised rectifier for (194,600 A / 60 V)
+## 12 V 200 A stabilised rectifier (194,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5574-2334.html
 - Section: Buying Guides　Date: 2026-07-14
 - Summary: 12 V 200 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -885,7 +885,7 @@
 - Section: Process & Standards　Date: 2026-07-14
 - Summary: 12 V 500 A stabilised rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 500 A stabilised rectifier for (6,200 A / 12 V)
+## 12 V 500 A stabilised rectifier (6,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5577-1931.html
 - Section: Buying Guides　Date: 2026-07-14
 - Summary: 12 V 500 A stabilised rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -935,7 +935,7 @@
 - Section: Buying Guides　Date: 2026-07-15
 - Summary: 24 V 50 A stabilised rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 100 A stabilised rectifier for (9,900 A / 12 V)
+## 24 V 100 A stabilised rectifier (9,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5587-1173.html
 - Section: Application Cases　Date: 2026-07-16
 - Summary: 24 V 100 A stabilised rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -960,7 +960,7 @@
 - Section: Process & Standards　Date: 2026-07-16
 - Summary: 24 V 150 A stabilised rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 200 A stabilised rectifier for (16,700 A / 60 V)
+## 24 V 200 A stabilised rectifier (16,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5592-8408.html
 - Section: Buying Guides　Date: 2026-07-16
 - Summary: 24 V 200 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -975,12 +975,12 @@
 - Section: Process & Standards　Date: 2026-07-16
 - Summary: 24 V 200 A stabilised rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 200 A stabilised rectifier for (66,000 A / 200 V)
+## 24 V 200 A stabilised rectifier (66,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5595-211.html
 - Section: Buying Guides　Date: 2026-07-16
 - Summary: 24 V 200 A stabilised rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 200 A stabilised rectifier for (40,000 A / 12 V)
+## 24 V 200 A stabilised rectifier (40,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5596-211.html
 - Section: Application Cases　Date: 2026-07-17
 - Summary: 24 V 200 A stabilised rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -990,12 +990,12 @@
 - Section: Application Cases　Date: 2026-07-17
 - Summary: 24 V 200 A stabilised rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 300 A stabilised rectifier for (14,000 A / 12 V)
+## 24 V 300 A stabilised rectifier (14,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5598-5200.html
 - Section: Selection Guides　Date: 2026-07-17
 - Summary: 24 V 300 A stabilised rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 300 A stabilised rectifier for (77,200 A / 200 V)
+## 24 V 300 A stabilised rectifier (77,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5599-4306.html
 - Section: Application Cases　Date: 2026-07-17
 - Summary: 24 V 300 A stabilised rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.

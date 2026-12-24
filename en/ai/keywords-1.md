@@ -6,13 +6,13 @@
 
 - plating（708）: https://zhengliu.nhpwr.com/en/news/case/case-plating-0048-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0049-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0050-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0051-6178.html
 
+- pulse（702）: https://zhengliu.nhpwr.com/en/news/case/case-h2-0156-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0157-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0158-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0159-6278.html
+
 - water-cooled（644）: https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1962-2672.html, https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1963-2672.html, https://zhengliu.nhpwr.com/en/news/process/process-pcb-1966-2672.html, https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1971-2672.html
 
 - high-frequency（642）: https://zhengliu.nhpwr.com/en/news/process/process-pcb-1964-7593.html, https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1968-7593.html, https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1969-7593.html, https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1970-7593.html
 
 - SCR（602）: https://zhengliu.nhpwr.com/en/news/case/case-pcb-1965-9485.html, https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1972-9485.html, https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1975-9485.html, https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1977-9485.html
-
-- pulse（502）: https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0966-7976.html, https://zhengliu.nhpwr.com/en/news/guide/guide-alu-0970-9447.html, https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1006-7976.html, https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1020-9447.html
 
 - modular（450）: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2245-3955.html, https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2248-1025.html, https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2257-7674.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-2258-7674.html
 

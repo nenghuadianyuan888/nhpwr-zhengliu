@@ -1,6 +1,6 @@
 # Rectifier Power Supply — articles (18/35)
 
-## 200 A 110 V high-frequency switching for (200 A / 300 V)
+## 200 A 110 V high-frequency switching (200 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3400-5311.html
 - Section: Selection Guides　Date: 2026-02-22
 - Summary: station DC panels: 200 A 110 V high-frequency switching for station DC panels #4. 220 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -10,7 +10,7 @@
 - Section: Selection Guides　Date: 2026-02-22
 - Summary: station DC panels: 200 A 110 V SCR phase-control for station DC panels #7. 230 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 110 V high-frequency switching for (230 A / 300 V)
+## 200 A 110 V high-frequency switching (230 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3402-5311.html
 - Section: Technical Q&A　Date: 2026-02-23
 - Summary: station DC panels: 200 A 110 V high-frequency switching for station DC panels #5. 250 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -25,7 +25,7 @@
 - Section: Selection Guides　Date: 2026-02-24
 - Summary: station DC panels: 100 A 220 V SCR phase-control for station DC panels. 270 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 100 A 220 V high-frequency switching for (260 A / 300 V)
+## 100 A 220 V high-frequency switching (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3405-200.html
 - Section: Selection Guides　Date: 2026-02-25
 - Summary: station DC panels: 100 A 220 V high-frequency switching for station DC panels. 280 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -95,7 +95,7 @@
 - Section: Process & Standards　Date: 2026-03-04
 - Summary: station DC panels: 100 A 220 V SCR phase-control for station DC panels #7. 150 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 100 A 220 V high-frequency switching for (150 A / 300 V)
+## 100 A 220 V high-frequency switching (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3419-200.html
 - Section: Application Cases　Date: 2026-03-04
 - Summary: station DC panels: 100 A 220 V high-frequency switching for station DC panels #2. 170 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -170,7 +170,7 @@
 - Section: Process & Standards　Date: 2026-03-12
 - Summary: vacuum coating: 30 A 600 V modular for vacuum coating: process window. 350 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
 
-## 30 A 600 V modular for vacuum coating: how to (340 A / 300 V)
+## 30 A 600 V modular for vacuum coating: how (340 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3434-7102.html
 - Section: Selection Guides　Date: 2026-03-12
 - Summary: vacuum coating: 30 A 600 V modular for vacuum coating: how to choose the rating. 360 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
@@ -240,7 +240,7 @@
 - Section: Application Cases　Date: 2026-03-19
 - Summary: vacuum coating: 20 A 800 V modular for vacuum coating: line upgrade experience. 230 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
 
-## 20 A 800 V pulse for vacuum coating: how to (220 A / 300 V)
+## 20 A 800 V pulse for vacuum coating: how (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3448-1410.html
 - Section: Selection Guides　Date: 2026-03-20
 - Summary: vacuum coating: 20 A 800 V pulse for vacuum coating: how to choose the rating. 240 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
@@ -260,7 +260,7 @@
 - Section: Selection Guides　Date: 2026-03-21
 - Summary: vacuum coating: 10 A 1000 V modular for vacuum coating: sizing notes. 280 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V high-frequency switching for (280 A / 300 V)
+## 10 A 1000 V high-frequency switching (280 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3452-1154.html
 - Section: Application Cases　Date: 2026-03-22
 - Summary: vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating. 300 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
@@ -270,12 +270,12 @@
 - Section: Selection Guides　Date: 2026-03-22
 - Summary: vacuum coating: 10 A 1000 V pulse for vacuum coating: sizing notes. 310 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V high-frequency switching for (300 A / 300 V)
+## 10 A 1000 V high-frequency switching (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3454-1154.html
 - Section: Selection Guides　Date: 2026-03-23
 - Summary: vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #2. 320 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V high-frequency switching for (320 A / 300 V)
+## 10 A 1000 V high-frequency switching (320 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-3455-1154.html
 - Section: Process & Standards　Date: 2026-03-23
 - Summary: vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #3. 340 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
@@ -285,7 +285,7 @@
 - Section: Selection Guides　Date: 2026-03-24
 - Summary: vacuum coating: 10 A 1000 V pulse for vacuum coating: rating and reserve. 350 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V high-frequency switching for (340 A / 300 V)
+## 10 A 1000 V high-frequency switching (340 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3457-1154.html
 - Section: Selection Guides　Date: 2026-03-25
 - Summary: vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #4. 360 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
@@ -300,17 +300,17 @@
 - Section: Application Cases　Date: 2026-03-26
 - Summary: vacuum coating: 10 A 1000 V pulse for vacuum coating: retrofit notes. 390 A at 300 V DC (150 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V high-frequency switching for (380 A / 300 V)
+## 10 A 1000 V high-frequency switching (380 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3460-1154.html
 - Section: Technical Q&A　Date: 2026-03-26
 - Summary: vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #5. 100 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V pulse for vacuum coating: how to (390 A / 300 V)
+## 10 A 1000 V pulse for vacuum coating: how (390 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3461-1029.html
 - Section: Selection Guides　Date: 2026-03-27
 - Summary: vacuum coating: 10 A 1000 V pulse for vacuum coating: how to choose the rating. 110 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V modular for vacuum coating: how to (110 A / 300 V)
+## 10 A 1000 V modular for vacuum coating: how (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3462-8026.html
 - Section: Selection Guides　Date: 2026-03-27
 - Summary: vacuum coating: 10 A 1000 V modular for vacuum coating: how to choose the rating. 130 A at 300 V DC (50 kW cabinet), sized at 10–200 A per target.
@@ -320,7 +320,7 @@
 - Section: Application Cases　Date: 2026-03-28
 - Summary: vacuum coating: 10 A 1000 V modular for vacuum coating: retrofit notes. 140 A at 300 V DC (50 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V high-frequency switching for (130 A / 300 V)
+## 10 A 1000 V high-frequency switching (130 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3464-1154.html
 - Section: Application Cases　Date: 2026-03-28
 - Summary: vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #6. 150 A at 300 V DC (50 kW cabinet), sized at 10–200 A per target.
@@ -335,7 +335,7 @@
 - Section: Fault & Maintenance　Date: 2026-03-29
 - Summary: vacuum coating: 10 A 1000 V pulse for vacuum coating: fault checklist. 180 A at 300 V DC (50 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V high-frequency switching for (170 A / 300 V)
+## 10 A 1000 V high-frequency switching (170 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3467-1154.html
 - Section: Selection Guides　Date: 2026-03-30
 - Summary: vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #7. 190 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
@@ -365,172 +365,172 @@
 - Section: Selection Guides　Date: 2026-04-02
 - Summary: vacuum coating: 10 A 1000 V modular for vacuum coating #2. 260 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
 
-## 10 A 1000 V high-frequency switching for (250 A / 300 V)
+## 10 A 1000 V high-frequency switching (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3473-1154.html
 - Section: Application Cases　Date: 2026-04-02
 - Summary: vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #8. 270 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
 
-## 25000 A 80 V IGBT water-cooled for (260 A / 300 V)
+## 25000 A 80 V IGBT water-cooled (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3474-3625.html
 - Section: Selection Guides　Date: 2026-04-03
 - Summary: graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitisation furnace. 280 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V IGBT water-cooled for (280 A / 300 V)
+## 25000 A 80 V IGBT water-cooled (280 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3475-3625.html
 - Section: Application Cases　Date: 2026-04-03
 - Summary: graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces. 300 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V SCR phase-control for (290 A / 300 V)
+## 25000 A 80 V SCR phase-control (290 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-3476-6072.html
 - Section: Process & Standards　Date: 2026-04-04
 - Summary: graphitisation furnace: 25000 A 80 V SCR phase-control for graphitisation furnace. 310 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V SCR phase-control for (300 A / 300 V)
+## 25000 A 80 V SCR phase-control (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3477-6072.html
 - Section: Selection Guides　Date: 2026-04-04
 - Summary: graphitisation furnace: 25000 A 80 V SCR phase-control for graphitising furnaces. 320 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V IGBT water-cooled for (310 A / 300 V)
+## 25000 A 80 V IGBT water-cooled (310 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3478-3625.html
 - Section: Selection Guides　Date: 2026-04-05
 - Summary: graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #2. 330 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V SCR phase-control for (330 A / 300 V)
+## 25000 A 80 V SCR phase-control (330 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-3479-6072.html
 - Section: Process & Standards　Date: 2026-04-05
 - Summary: graphitisation furnace: 25000 A 80 V SCR phase-control for graphitising furnaces #2. 350 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V IGBT water-cooled for (340 A / 300 V)
+## 25000 A 80 V IGBT water-cooled (340 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3480-3625.html
 - Section: Selection Guides　Date: 2026-04-06
 - Summary: graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #3. 360 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V IGBT water-cooled for (350 A / 300 V)
+## 25000 A 80 V IGBT water-cooled (350 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3481-3625.html
 - Section: Technical Q&A　Date: 2026-04-06
 - Summary: graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #4. 370 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V IGBT water-cooled for (370 A / 300 V)
+## 25000 A 80 V IGBT water-cooled (370 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3482-3625.html
 - Section: Selection Guides　Date: 2026-04-07
 - Summary: graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #5. 390 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V SCR phase-control for (380 A / 300 V)
+## 25000 A 80 V SCR phase-control (380 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3483-6072.html
 - Section: Selection Guides　Date: 2026-04-08
 - Summary: graphitisation furnace: 25000 A 80 V SCR phase-control for graphitising furnaces #3. 400 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V IGBT water-cooled for (390 A / 300 V)
+## 25000 A 80 V IGBT water-cooled (390 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3484-3625.html
 - Section: Selection Guides　Date: 2026-04-08
 - Summary: graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #6. 110 A at 300 V DC (30 kW cabinet), sized at 500–5,000 A heater.
 
-## 25000 A 80 V IGBT water-cooled for (100 A / 300 V)
+## 25000 A 80 V IGBT water-cooled (100 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3485-3625.html
 - Section: Selection Guides　Date: 2026-04-09
 - Summary: graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #7. 120 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V IGBT water-cooled for (120 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (120 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3486-2343.html
 - Section: Application Cases　Date: 2026-04-09
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitisation furnace. 140 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V IGBT water-cooled for (130 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (130 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3487-2343.html
 - Section: Selection Guides　Date: 2026-04-10
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces. 150 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V SCR phase-control for (140 A / 300 V)
+## 20000 A 100 V SCR phase-control (140 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3488-7538.html
 - Section: Selection Guides　Date: 2026-04-10
 - Summary: graphitisation furnace: 20000 A 100 V SCR phase-control for graphitisation furnace. 160 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V IGBT water-cooled for (160 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3489-2343.html
 - Section: Technical Q&A　Date: 2026-04-11
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #2. 180 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V IGBT water-cooled for (170 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (170 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-3490-2343.html
 - Section: Process & Standards　Date: 2026-04-11
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #3. 190 A at 300 V DC (75 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V IGBT water-cooled for (180 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (180 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3491-2343.html
 - Section: Fault & Maintenance　Date: 2026-04-12
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #4. 200 A at 300 V DC (75 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V IGBT water-cooled for (200 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (200 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3492-2343.html
 - Section: Application Cases　Date: 2026-04-12
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #5. 220 A at 300 V DC (75 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V SCR phase-control for (210 A / 300 V)
+## 20000 A 100 V SCR phase-control (210 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3493-7538.html
 - Section: Selection Guides　Date: 2026-04-13
 - Summary: graphitisation furnace: 20000 A 100 V SCR phase-control for graphitising furnaces. 230 A at 300 V DC (75 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V IGBT water-cooled for (220 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3494-2343.html
 - Section: Selection Guides　Date: 2026-04-13
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #6. 240 A at 300 V DC (75 kW cabinet), sized at 500–5,000 A heater.
 
-## 20000 A 100 V SCR phase-control for (240 A / 300 V)
+## 20000 A 100 V SCR phase-control (240 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3495-7538.html
 - Section: Selection Guides　Date: 2026-04-14
 - Summary: graphitisation furnace: 20000 A 100 V SCR phase-control for graphitising furnaces #2. 260 A at 300 V DC (100 kW cabinet)
 
-## 20000 A 100 V IGBT water-cooled for (250 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3496-2343.html
 - Section: Selection Guides　Date: 2026-04-15
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #7. 270 A at 300 V DC (100 kW cabinet)
 
-## 20000 A 100 V SCR phase-control for (260 A / 300 V)
+## 20000 A 100 V SCR phase-control (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3497-7538.html
 - Section: Application Cases　Date: 2026-04-15
 - Summary: graphitisation furnace: 20000 A 100 V SCR phase-control for graphitising furnaces #3. 280 A at 300 V DC (100 kW cabinet)
 
-## 20000 A 100 V IGBT water-cooled for (270 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (270 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3498-2343.html
 - Section: Selection Guides　Date: 2026-04-16
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #8. 290 A at 300 V DC (100 kW cabinet)
 
-## 20000 A 100 V IGBT water-cooled for (290 A / 300 V)
+## 20000 A 100 V IGBT water-cooled (290 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3499-2343.html
 - Section: Application Cases　Date: 2026-04-16
 - Summary: graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #9. 310 A at 300 V DC (100 kW cabinet)
 
-## 30000 A 60 V IGBT water-cooled for (300 A / 300 V)
+## 30000 A 60 V IGBT water-cooled (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3500-1198.html
 - Section: Selection Guides　Date: 2026-04-17
 - Summary: graphitisation furnace: 30000 A 60 V IGBT water-cooled for graphitisation furnace. 320 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 30000 A 60 V IGBT water-cooled for (310 A / 300 V)
+## 30000 A 60 V IGBT water-cooled (310 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3501-1198.html
 - Section: Selection Guides　Date: 2026-04-17
 - Summary: graphitisation furnace: 30000 A 60 V IGBT water-cooled for graphitising furnaces. 330 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 30000 A 60 V IGBT water-cooled for (330 A / 300 V)
+## 30000 A 60 V IGBT water-cooled (330 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3502-1198.html
 - Section: Selection Guides　Date: 2026-04-18
 - Summary: graphitisation furnace: 30000 A 60 V IGBT water-cooled for graphitising furnaces #2. 350 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 30000 A 60 V IGBT water-cooled for (340 A / 300 V)
+## 30000 A 60 V IGBT water-cooled (340 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3503-1198.html
 - Section: Selection Guides　Date: 2026-04-18
 - Summary: graphitisation furnace: 30000 A 60 V IGBT water-cooled for graphitising furnaces #3. 360 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
 
-## 30000 A 60 V SCR phase-control for (350 A / 300 V)
+## 30000 A 60 V SCR phase-control (350 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3504-295.html
 - Section: Fault & Maintenance　Date: 2026-04-19
 - Summary: graphitisation furnace: 30000 A 60 V SCR phase-control for graphitisation furnace. 370 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
 
-## 30000 A 60 V IGBT water-cooled for (360 A / 300 V)
+## 30000 A 60 V IGBT water-cooled (360 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3505-1198.html
 - Section: Selection Guides　Date: 2026-04-19
 - Summary: graphitisation furnace: 30000 A 60 V IGBT water-cooled for graphitising furnaces #4. 380 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
 
-## 30000 A 60 V SCR phase-control for (380 A / 300 V)
+## 30000 A 60 V SCR phase-control (380 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3506-295.html
 - Section: Selection Guides　Date: 2026-04-20
 - Summary: graphitisation furnace: 30000 A 60 V SCR phase-control for graphitising furnaces. 400 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
@@ -705,7 +705,7 @@
 - Section: Process & Standards　Date: 2026-05-08
 - Summary: hard anodising: 1000 A 100 V IGBT water-cooled for hard anodising #2. 11,100 A at 60 V DC (800 kW cabinet), sized at 2–3.5 A/dm².
 
-## 1000 A 100 V high-frequency switching for (6,800 A / 60 V)
+## 1000 A 100 V high-frequency switching (6,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3541-1773.html
 - Section: Selection Guides　Date: 2026-05-09
 - Summary: hard anodising: 1000 A 100 V high-frequency switching for hard anodising. 11,200 A at 60 V DC (800 kW cabinet), sized at 2–3.5 A/dm².
@@ -720,7 +720,7 @@
 - Section: Selection Guides　Date: 2026-05-10
 - Summary: hard anodising: 1000 A 100 V IGBT water-cooled for hard anodising #4. 480 A at 60 V DC (30 kW cabinet), sized at 2–3.5 A/dm².
 
-## 1000 A 100 V high-frequency switching for (7,100 A / 60 V)
+## 1000 A 100 V high-frequency switching (7,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3544-1773.html
 - Section: Fault & Maintenance　Date: 2026-05-10
 - Summary: hard anodising: 1000 A 100 V high-frequency switching for hard anodising #2. 580 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
@@ -730,7 +730,7 @@
 - Section: Technical Q&A　Date: 2026-05-11
 - Summary: hard anodising: 1000 A 100 V SCR phase-control for hard anodising. 690 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
 
-## 1000 A 100 V high-frequency switching for (7,300 A / 60 V)
+## 1000 A 100 V high-frequency switching (7,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3546-1773.html
 - Section: Selection Guides　Date: 2026-05-11
 - Summary: hard anodising: 1000 A 100 V high-frequency switching for hard anodising #3. 790 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
@@ -740,7 +740,7 @@
 - Section: Selection Guides　Date: 2026-05-12
 - Summary: hard anodising: 1000 A 100 V SCR phase-control for hard anodising #2. 890 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
 
-## 40 A 600 V high-frequency switching for (320 A / 300 V)
+## 40 A 600 V high-frequency switching (320 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3548-2046.html
 - Section: Selection Guides　Date: 2026-05-13
 - Summary: magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering. 340 A at 300 V DC (100 kW cabinet), sized at 5–100 A per target.
@@ -755,12 +755,12 @@
 - Section: Selection Guides　Date: 2026-05-14
 - Summary: magnetron sputtering: 40 A 600 V pulse for magnetron sputtering: rating and reserve. 370 A at 300 V DC (150 kW cabinet), sized at 5–100 A per target.
 
-## 40 A 600 V high-frequency switching for (2)
+## 40 A 600 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3551-2046.html
 - Section: Fault & Maintenance　Date: 2026-05-14
 - Summary: magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering #2. 380 A at 300 V DC (150 kW cabinet)
 
-## 40 A 600 V high-frequency switching for (3)
+## 40 A 600 V high-frequency switching (3)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3552-2046.html
 - Section: Application Cases　Date: 2026-05-15
 - Summary: magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering #3. 400 A at 300 V DC (150 kW cabinet)
@@ -770,12 +770,12 @@
 - Section: Selection Guides　Date: 2026-05-15
 - Summary: magnetron sputtering: 40 A 600 V modular for magnetron sputtering: sizing notes. 110 A at 300 V DC (30 kW cabinet), sized at 5–100 A per target.
 
-## 40 A 600 V high-frequency switching for (4)
+## 40 A 600 V high-frequency switching (4)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3554-2046.html
 - Section: Selection Guides　Date: 2026-05-16
 - Summary: magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering #4. 120 A at 300 V DC (50 kW cabinet)
 
-## 40 A 600 V high-frequency switching for (5)
+## 40 A 600 V high-frequency switching (5)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3555-2046.html
 - Section: Application Cases　Date: 2026-05-16
 - Summary: magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering #5. 140 A at 300 V DC (50 kW cabinet)
@@ -810,7 +810,7 @@
 - Section: Selection Guides　Date: 2026-05-20
 - Summary: magnetron sputtering: 40 A 600 V pulse for magnetron sputtering #3. 210 A at 300 V DC (75 kW cabinet), sized at 5–100 A per target.
 
-## 40 A 600 V high-frequency switching for (6)
+## 40 A 600 V high-frequency switching (6)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3562-2046.html
 - Section: Selection Guides　Date: 2026-05-20
 - Summary: magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering #6. 230 A at 300 V DC (75 kW cabinet)
@@ -825,7 +825,7 @@
 - Section: Technical Q&A　Date: 2026-05-21
 - Summary: magnetron sputtering: 40 A 600 V pulse for magnetron sputtering: common questions. 250 A at 300 V DC (75 kW cabinet), sized at 5–100 A per target.
 
-## 25 A 800 V high-frequency switching for (240 A / 300 V)
+## 25 A 800 V high-frequency switching (240 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3565-3453.html
 - Section: Selection Guides　Date: 2026-05-22
 - Summary: magnetron sputtering: 25 A 800 V high-frequency switching for magnetron sputtering. 260 A at 300 V DC (100 kW cabinet), sized at 5–100 A per target.
@@ -840,17 +840,17 @@
 - Section: Application Cases　Date: 2026-05-23
 - Summary: magnetron sputtering: 25 A 800 V pulse for magnetron sputtering: retrofit notes. 290 A at 300 V DC (100 kW cabinet), sized at 5–100 A per target.
 
-## 25 A 800 V high-frequency switching for (2)
+## 25 A 800 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3568-3453.html
 - Section: Selection Guides　Date: 2026-05-23
 - Summary: magnetron sputtering: 25 A 800 V high-frequency switching for magnetron sputtering #2. 300 A at 300 V DC (100 kW cabinet)
 
-## 25 A 800 V high-frequency switching for (3)
+## 25 A 800 V high-frequency switching (3)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3569-3453.html
 - Section: Selection Guides　Date: 2026-05-24
 - Summary: magnetron sputtering: 25 A 800 V high-frequency switching for magnetron sputtering #3. 320 A at 300 V DC (100 kW cabinet)
 
-## 25 A 800 V high-frequency switching for (4)
+## 25 A 800 V high-frequency switching (4)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3570-3453.html
 - Section: Selection Guides　Date: 2026-05-24
 - Summary: magnetron sputtering: 25 A 800 V high-frequency switching for magnetron sputtering #4. 330 A at 300 V DC (100 kW cabinet)
@@ -880,7 +880,7 @@
 - Section: Selection Guides　Date: 2026-05-27
 - Summary: magnetron sputtering: 25 A 800 V modular for magnetron sputtering: sizing notes. 400 A at 300 V DC (150 kW cabinet), sized at 5–100 A per target.
 
-## 25 A 800 V high-frequency switching for (5)
+## 25 A 800 V high-frequency switching (5)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3576-3453.html
 - Section: Fault & Maintenance　Date: 2026-05-28
 - Summary: magnetron sputtering: 25 A 800 V high-frequency switching for magnetron sputtering #5. 110 A at 300 V DC (30 kW cabinet)

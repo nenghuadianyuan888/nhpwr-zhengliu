@@ -140,7 +140,7 @@
 - Section: Buying Guides　Date: 2026-03-25
 - Summary: 36 V 300 A smart rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 300 A smart rectifier for (23,700 A / 12 V)
+## 36 V 300 A smart rectifier (23,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-4628-2038.html
 - Section: Process & Standards　Date: 2026-03-25
 - Summary: 36 V 300 A smart rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -555,7 +555,7 @@
 - Section: Process & Standards　Date: 2026-04-03
 - Summary: 220 V 20 A smart rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 20 A smart rectifier for (27,700 A / 12 V)
+## 220 V 20 A smart rectifier (27,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4711-197.html
 - Section: Buying Guides　Date: 2026-04-03
 - Summary: 220 V 20 A smart rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -615,7 +615,7 @@
 - Section: Application Cases　Date: 2026-04-05
 - Summary: 220 V 150 A smart rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 150 A smart rectifier for (56,400 A / 200 V)
+## 220 V 150 A smart rectifier (56,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4723-8283.html
 - Section: Buying Guides　Date: 2026-04-05
 - Summary: 220 V 150 A smart rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -630,7 +630,7 @@
 - Section: Application Cases　Date: 2026-04-05
 - Summary: 220 V 200 A smart rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 200 A smart rectifier for (64,800 A / 200 V)
+## 220 V 200 A smart rectifier (64,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4726-1456.html
 - Section: Buying Guides　Date: 2026-04-05
 - Summary: 220 V 200 A smart rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -655,7 +655,7 @@
 - Section: Selection Guides　Date: 2026-04-06
 - Summary: 220 V 300 A smart rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 300 A smart rectifier for (50,200 A / 12 V)
+## 220 V 300 A smart rectifier (50,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4731-7574.html
 - Section: Buying Guides　Date: 2026-04-06
 - Summary: 220 V 300 A smart rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -745,7 +745,7 @@
 - Section: Buying Guides　Date: 2026-04-08
 - Summary: 380 V 150 A smart rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 150 A smart rectifier for (70,500 A / 12 V)
+## 380 V 150 A smart rectifier (70,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-4749-5711.html
 - Section: Process & Standards　Date: 2026-04-08
 - Summary: 380 V 150 A smart rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -805,7 +805,7 @@
 - Section: Application Cases　Date: 2026-04-09
 - Summary: 6 V 500 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 500 A water-cooled rectifier for (13,500 A / 400 V)
+## 6 V 500 A water-cooled rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-4761-2740.html
 - Section: Application Cases　Date: 2026-04-09
 - Summary: 6 V 500 A water-cooled rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -820,22 +820,22 @@
 - Section: Application Cases　Date: 2026-04-10
 - Summary: 6 V 500 A water-cooled rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 500 A water-cooled rectifier for (22,100 A / 60 V)
+## 6 V 500 A water-cooled rectifier (22,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4764-3594.html
 - Section: Application Cases　Date: 2026-04-10
 - Summary: 6 V 500 A water-cooled rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 800 A water-cooled rectifier for (13,500 A / 400 V)
+## 6 V 800 A water-cooled rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-4765-3256.html
 - Section: Process & Standards　Date: 2026-04-10
 - Summary: 6 V 800 A water-cooled rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 800 A water-cooled rectifier for (260 A / 300 V)
+## 6 V 800 A water-cooled rectifier (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4766-6206.html
 - Section: Selection Guides　Date: 2026-04-10
 - Summary: 6 V 800 A water-cooled rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 800 A water-cooled rectifier for (90,900 A / 12 V)
+## 6 V 800 A water-cooled rectifier (90,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4767-6206.html
 - Section: Selection Guides　Date: 2026-04-10
 - Summary: 6 V 800 A water-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -850,12 +850,12 @@
 - Section: Application Cases　Date: 2026-04-10
 - Summary: 6 V 800 A water-cooled rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 800 A water-cooled rectifier for (27,800 A / 60 V)
+## 6 V 800 A water-cooled rectifier (27,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4770-1827.html
 - Section: Buying Guides　Date: 2026-04-10
 - Summary: 6 V 800 A water-cooled rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 1,000 A water-cooled rectifier for (320 A / 300 V)
+## 6 V 1,000 A water-cooled rectifier (320 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4771-6357.html
 - Section: Selection Guides　Date: 2026-04-10
 - Summary: 6 V 1,000 A water-cooled rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
@@ -875,7 +875,7 @@
 - Section: Selection Guides　Date: 2026-04-11
 - Summary: 6 V 1,000 A water-cooled rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 1,500 A water-cooled rectifier for (10,200 A / 12 V)
+## 6 V 1,500 A water-cooled rectifier (10,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4775-6387.html
 - Section: Buying Guides　Date: 2026-04-11
 - Summary: 6 V 1,500 A water-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -885,12 +885,12 @@
 - Section: Process & Standards　Date: 2026-04-11
 - Summary: 6 V 1,500 A water-cooled rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 3,000 A water-cooled rectifier for (371,000 A / 60 V)
+## 6 V 3,000 A water-cooled rectifier (371,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4777-5097.html
 - Section: Application Cases　Date: 2026-04-11
 - Summary: 6 V 3,000 A water-cooled rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 3,000 A water-cooled rectifier for (13,600 A / 12 V)
+## 6 V 3,000 A water-cooled rectifier (13,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-4778-5097.html
 - Section: Process & Standards　Date: 2026-04-11
 - Summary: 6 V 3,000 A water-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -900,7 +900,7 @@
 - Section: Application Cases　Date: 2026-04-11
 - Summary: 6 V 3,000 A water-cooled rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 6 V 3,000 A water-cooled rectifier for (760 A / 18 V)
+## 6 V 3,000 A water-cooled rectifier (760 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-4780-1042.html
 - Section: Process & Standards　Date: 2026-04-12
 - Summary: 6 V 3,000 A water-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -910,7 +910,7 @@
 - Section: Application Cases　Date: 2026-04-12
 - Summary: 6 V 5,000 A water-cooled rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 500 A water-cooled rectifier for (9,000 A / 400 V)
+## 12 V 500 A water-cooled rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-4782-9481.html
 - Section: Buying Guides　Date: 2026-04-12
 - Summary: 12 V 500 A water-cooled rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -930,12 +930,12 @@
 - Section: Application Cases　Date: 2026-04-12
 - Summary: 12 V 800 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 800 A water-cooled rectifier for (462,600 A / 60 V)
+## 12 V 800 A water-cooled rectifier (462,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4786-852.html
 - Section: Selection Guides　Date: 2026-04-12
 - Summary: 12 V 800 A water-cooled rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 800 A water-cooled rectifier for (230 A / 300 V)
+## 12 V 800 A water-cooled rectifier (230 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4787-852.html
 - Section: Buying Guides　Date: 2026-04-12
 - Summary: 12 V 800 A water-cooled rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
@@ -955,12 +955,12 @@
 - Section: Selection Guides　Date: 2026-04-13
 - Summary: 12 V 1,000 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 1,000 A water-cooled rectifier for (12,000 A / 300 V)
+## 12 V 1,000 A water-cooled rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-4791-7925.html
 - Section: Selection Guides　Date: 2026-04-13
 - Summary: 12 V 1,000 A water-cooled rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 1,000 A water-cooled rectifier for (300 A / 300 V)
+## 12 V 1,000 A water-cooled rectifier (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4792-7925.html
 - Section: Buying Guides　Date: 2026-04-13
 - Summary: 12 V 1,000 A water-cooled rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
@@ -970,12 +970,12 @@
 - Section: Buying Guides　Date: 2026-04-13
 - Summary: 12 V 1,000 A water-cooled rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 1,000 A water-cooled rectifier for (50,400 A / 60 V)
+## 12 V 1,000 A water-cooled rectifier (50,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4794-7925.html
 - Section: Buying Guides　Date: 2026-04-13
 - Summary: 12 V 1,000 A water-cooled rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 1,500 A water-cooled rectifier for (32,800 A / 12 V)
+## 12 V 1,500 A water-cooled rectifier (32,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4795-9672.html
 - Section: Buying Guides　Date: 2026-04-13
 - Summary: 12 V 1,500 A water-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -985,7 +985,7 @@
 - Section: Application Cases　Date: 2026-04-13
 - Summary: 12 V 1,500 A water-cooled rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 1,500 A water-cooled rectifier for (32,400 A / 6 V)
+## 12 V 1,500 A water-cooled rectifier (32,400 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-foil-4797-9672.html
 - Section: Application Cases　Date: 2026-04-14
 - Summary: 12 V 1,500 A water-cooled rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
@@ -995,7 +995,7 @@
 - Section: Application Cases　Date: 2026-04-14
 - Summary: 12 V 2,000 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 12V 2,000A water-cooled rectifier for (594,800 A / 60 V)
+## 12V 2,000A water-cooled rectifier (594,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4799-6489.html
 - Section: Selection Guides　Date: 2026-04-14
 - Summary: 12V 2,000A water-cooled rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.

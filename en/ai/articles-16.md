@@ -1,21 +1,21 @@
 # Rectifier Power Supply — articles (16/35)
 
-## 1000 A 24 V high-frequency switching for (62,700 A / 12 V)
+## 1000 A 24 V high-frequency switching (62,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-3000-4844.html
 - Section: Process & Standards　Date: 2025-07-21
 - Summary: electropolishing: 1000 A 24 V high-frequency switching for electropolishing #2. 8,800 A at 12 V DC (100 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V IGBT water-cooled for (63,700 A / 12 V)
+## 1000 A 24 V IGBT water-cooled (63,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3001-1174.html
 - Section: Selection Guides　Date: 2025-07-22
 - Summary: electropolishing: 1000 A 24 V IGBT water-cooled for electropolishing: sizing notes. 9,800 A at 12 V DC (150 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V IGBT water-cooled for (64,700 A / 12 V)
+## 1000 A 24 V IGBT water-cooled (64,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3002-1174.html
 - Section: Selection Guides　Date: 2025-07-22
 - Summary: electropolishing: 1000 A 24 V IGBT water-cooled for electropolishing #2. 10,800 A at 12 V DC (150 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V IGBT water-cooled for (65,800 A / 12 V)
+## 1000 A 24 V IGBT water-cooled (65,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3003-1174.html
 - Section: Fault & Maintenance　Date: 2025-07-23
 - Summary: electropolishing: 1000 A 24 V IGBT water-cooled for electropolishing #3. 11,900 A at 12 V DC (150 kW cabinet), sized at 15–40 A/dm².
@@ -25,12 +25,12 @@
 - Section: Selection Guides　Date: 2025-07-23
 - Summary: electropolishing: 1000 A 24 V pulse for electropolishing: sizing notes. 12,900 A at 12 V DC (200 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V high-frequency switching for (67,800 A / 12 V)
+## 1000 A 24 V high-frequency switching (67,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3005-4844.html
 - Section: Selection Guides　Date: 2025-07-24
 - Summary: electropolishing: 1000 A 24 V high-frequency switching for electropolishing #3. 13,900 A at 12 V DC (200 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V IGBT water-cooled for (68,800 A / 12 V)
+## 1000 A 24 V IGBT water-cooled (68,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3006-1174.html
 - Section: Selection Guides　Date: 2025-07-25
 - Summary: electropolishing: 1000 A 24 V IGBT water-cooled for electropolishing #4. 14,900 A at 12 V DC (200 kW cabinet), sized at 15–40 A/dm².
@@ -50,22 +50,22 @@
 - Section: Selection Guides　Date: 2025-07-26
 - Summary: electropolishing: 1000 A 24 V pulse for electropolishing: how to choose the rating. 18,000 A at 12 V DC (200 kW cabinet)
 
-## 1000 A 24 V IGBT water-cooled for (72,900 A / 12 V)
+## 1000 A 24 V IGBT water-cooled (72,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3010-1174.html
 - Section: Application Cases　Date: 2025-07-27
 - Summary: electropolishing: 1000 A 24 V IGBT water-cooled for electropolishing #5. 19,000 A at 12 V DC (300 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V SCR phase-control for (73,900 A / 12 V)
+## 1000 A 24 V SCR phase-control (73,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3011-6911.html
 - Section: Selection Guides　Date: 2025-07-27
 - Summary: electropolishing: 1000 A 24 V SCR phase-control for electropolishing: sizing notes. 20,000 A at 12 V DC (300 kW cabinet)
 
-## 1000 A 24 V SCR phase-control for (74,900 A / 12 V)
+## 1000 A 24 V SCR phase-control (74,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3012-6911.html
 - Section: Technical Q&A　Date: 2025-07-28
 - Summary: electropolishing: 1000 A 24 V SCR phase-control for electropolishing. 21,000 A at 12 V DC (300 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V SCR phase-control for (75,900 A / 12 V)
+## 1000 A 24 V SCR phase-control (75,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3013-6911.html
 - Section: Fault & Maintenance　Date: 2025-07-28
 - Summary: electropolishing: 1000 A 24 V SCR phase-control for electropolishing #2. 22,000 A at 12 V DC (300 kW cabinet), sized at 15–40 A/dm².
@@ -75,7 +75,7 @@
 - Section: Fault & Maintenance　Date: 2025-07-29
 - Summary: electrolytic colouring: 3000 A 20 V IGBT water-cooled for electrolytic colouring. 1,400 A at 18 V DC (30 kW cabinet), sized at 0.2–1.0 A/dm².
 
-## 3000 A 20 V high-frequency switching for (810 A / 18 V)
+## 3000 A 20 V high-frequency switching (810 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3015-1190.html
 - Section: Selection Guides　Date: 2025-07-29
 - Summary: electrolytic colouring: 3000 A 20 V high-frequency switching for electrolytic colouring. 1,400 A at 18 V DC (30 kW cabinet)
@@ -145,12 +145,12 @@
 - Section: Process & Standards　Date: 2025-08-05
 - Summary: electrolytic colouring: 3000 A 20 V IGBT water-cooled for colour anodising #3. 220 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
 
-## 3000 A 20 V high-frequency switching for (1,100 A / 18 V)
+## 3000 A 20 V high-frequency switching (1,100 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-3029-1190.html
 - Section: Process & Standards　Date: 2025-08-06
 - Summary: electrolytic colouring: 3000 A 20 V high-frequency switching for colour anodising #3. 240 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
 
-## 3000 A 20 V high-frequency switching for (2)
+## 3000 A 20 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3030-1190.html
 - Section: Selection Guides　Date: 2025-08-06
 - Summary: electrolytic colouring: 3000 A 20 V high-frequency switching for colour anodising #4. 260 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
@@ -165,7 +165,7 @@
 - Section: Technical Q&A　Date: 2025-08-08
 - Summary: electrolytic colouring: 3000 A 20 V IGBT water-cooled for colour anodising #4. 310 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
 
-## 2000 A 24 V SCR phase-control for (1,200 A / 18 V)
+## 2000 A 24 V SCR phase-control (1,200 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3033-6851.html
 - Section: Application Cases　Date: 2025-08-08
 - Summary: electrolytic colouring: 2000 A 24 V SCR phase-control for electrolytic colouring. 330 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
@@ -175,12 +175,12 @@
 - Section: Selection Guides　Date: 2025-08-09
 - Summary: electrolytic colouring: 2000 A 24 V IGBT water-cooled for colour anodising: sizing notes. 350 A at 18 V DC (5 kW cabinet)
 
-## 2000 A 24 V high-frequency switching for (10)
+## 2000 A 24 V high-frequency switching (10)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3035-9768.html
 - Section: Selection Guides　Date: 2025-08-09
 - Summary: electrolytic colouring: 2000 A 24 V high-frequency switching for electrolytic colouring. 380 A at 18 V DC (10 kW cabinet)
 
-## 2000 A 24 V IGBT water-cooled for (1,300 A / 18 V)
+## 2000 A 24 V IGBT water-cooled (1,300 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3036-2457.html
 - Section: Application Cases　Date: 2025-08-10
 - Summary: electrolytic colouring: 2000 A 24 V IGBT water-cooled for electrolytic colouring. 400 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
@@ -190,7 +190,7 @@
 - Section: Process & Standards　Date: 2025-08-10
 - Summary: electrolytic colouring: 2000 A 24 V SCR phase-control for colour anodising. 420 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
 
-## 2000 A 24 V high-frequency switching for (11)
+## 2000 A 24 V high-frequency switching (11)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-3038-9768.html
 - Section: Process & Standards　Date: 2025-08-11
 - Summary: electrolytic colouring: 2000 A 24 V high-frequency switching for colour anodising. 440 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
@@ -215,7 +215,7 @@
 - Section: Fault & Maintenance　Date: 2025-08-13
 - Summary: electrolytic colouring: 2000 A 24 V SCR phase-control for colour anodising #3. 530 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
 
-## 2000 A 24 V high-frequency switching for (1,400 A / 18 V)
+## 2000 A 24 V high-frequency switching (1,400 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3043-9768.html
 - Section: Technical Q&A　Date: 2025-08-13
 - Summary: electrolytic colouring: 2000 A 24 V high-frequency switching for colour anodising #2. 550 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
@@ -250,7 +250,7 @@
 - Section: Selection Guides　Date: 2025-08-17
 - Summary: electrolytic colouring: 2000 A 24 V high-frequency switching for colour anodising #3. 680 A at 18 V DC (15 kW cabinet), sized at 0.2–1.0 A/dm².
 
-## 600 A 24 V high-frequency switching for (7,700 A / 12 V)
+## 600 A 24 V high-frequency switching (7,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3050-158.html
 - Section: Selection Guides　Date: 2025-08-17
 - Summary: electrolytic stripping: 600 A 24 V high-frequency switching for electrolytic stripping. 14,100 A at 12 V DC (200 kW cabinet)
@@ -310,7 +310,7 @@
 - Section: Application Cases　Date: 2025-08-23
 - Summary: electrolytic stripping: 600 A 24 V IGBT water-cooled for metal stripping: retrofit notes. 16,800 A at 12 V DC (200 kW cabinet)
 
-## 600 A 24 V high-frequency switching for (10,600 A / 12 V)
+## 600 A 24 V high-frequency switching (10,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3062-158.html
 - Section: Selection Guides　Date: 2025-08-24
 - Summary: electrolytic stripping: 600 A 24 V high-frequency switching for metal stripping #2. 17,000 A at 12 V DC (200 kW cabinet)
@@ -360,12 +360,12 @@
 - Section: Selection Guides　Date: 2025-08-29
 - Summary: electrolytic stripping: 1000 A 12 V pulse for electrolytic stripping: sizing notes. 19,200 A at 12 V DC (300 kW cabinet)
 
-## 1000 A 12 V IGBT water-cooled for (13,000 A / 12 V)
+## 1000 A 12 V IGBT water-cooled (13,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-3072-9346.html
 - Section: Process & Standards　Date: 2025-08-29
 - Summary: electrolytic stripping: 1000 A 12 V IGBT water-cooled for electrolytic stripping. 19,400 A at 12 V DC (300 kW cabinet), sized at 3–10 A/dm².
 
-## 1000 A 12 V SCR phase-control for (13,300 A / 12 V)
+## 1000 A 12 V SCR phase-control (13,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3073-2517.html
 - Section: Technical Q&A　Date: 2025-08-30
 - Summary: electrolytic stripping: 1000 A 12 V SCR phase-control for electrolytic stripping. 530 A at 12 V DC (5 kW cabinet), sized at 3–10 A/dm².
@@ -385,7 +385,7 @@
 - Section: Fault & Maintenance　Date: 2025-08-31
 - Summary: electrolytic stripping: 1000 A 12 V pulse for electrolytic stripping: fault checklist. 1,200 A at 12 V DC (15 kW cabinet)
 
-## 1000 A 12 V high-frequency switching for (14,200 A / 12 V)
+## 1000 A 12 V high-frequency switching (14,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3077-3987.html
 - Section: Selection Guides　Date: 2025-09-01
 - Summary: electrolytic stripping: 1000 A 12 V high-frequency switching for electrolytic stripping. 1,500 A at 12 V DC (20 kW cabinet)
@@ -410,7 +410,7 @@
 - Section: Selection Guides　Date: 2025-09-03
 - Summary: electrolytic stripping: 1000 A 12 V IGBT water-cooled for metal stripping #2. 2,400 A at 12 V DC (30 kW cabinet), sized at 3–10 A/dm².
 
-## 1000 A 12 V high-frequency switching for (15,400 A / 12 V)
+## 1000 A 12 V high-frequency switching (15,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3082-3987.html
 - Section: Selection Guides　Date: 2025-09-03
 - Summary: electrolytic stripping: 1000 A 12 V high-frequency switching for metal stripping. 2,700 A at 12 V DC (30 kW cabinet), sized at 3–10 A/dm².
@@ -750,252 +750,252 @@
 - Section: Selection Guides　Date: 2025-10-10
 - Summary: zinc electrowinning: 12000 A 400 V IGBT water-cooled for zinc EW. 19,400 A at 200 V DC (1000 kW x 4 units), sized at 400–500 A/m².
 
-## 10000 A 280 V SCR phase-control for (68,000 A / 200 V)
+## 10000 A 280 V SCR phase-control (68,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-3150-3134.html
 - Section: Process & Standards　Date: 2025-10-10
 - Summary: manganese electrowinning: 10000 A 280 V SCR phase-control for manganese EW: process window. 20,000 A at 200 V DC (1000 kW x 4 units)
 
-## 10000 A 280 V SCR phase-control for (70,800 A / 200 V)
+## 10000 A 280 V SCR phase-control (70,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3151-3134.html
 - Section: Selection Guides　Date: 2025-10-11
 - Summary: manganese electrowinning: 10000 A 280 V SCR phase-control for manganese EW: sizing notes. 22,800 A at 200 V DC (1000 kW x 5 units)
 
-## 10000 A 280 V SCR phase-control for (73,600 A / 200 V)
+## 10000 A 280 V SCR phase-control (73,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3152-3134.html
 - Section: Selection Guides　Date: 2025-10-11
 - Summary: manganese electrowinning: 10000 A 280 V SCR phase-control for manganese electrowinning. 25,600 A at 200 V DC (1000 kW x 6 units)
 
-## 10000 A 280 V SCR phase-control for (76,400 A / 200 V)
+## 10000 A 280 V SCR phase-control (76,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3153-3134.html
 - Section: Application Cases　Date: 2025-10-12
 - Summary: manganese electrowinning: 10000 A 280 V SCR phase-control for manganese EW: retrofit notes. 28,400 A at 200 V DC (1000 kW x 6 units)
 
-## 10000 A 280 V IGBT water-cooled for (79,200 A / 200 V)
+## 10000 A 280 V IGBT water-cooled (79,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3154-7769.html
 - Section: Selection Guides　Date: 2025-10-12
 - Summary: manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese EW: sizing notes. 31,200 A at 200 V DC (1000 kW x 7 units)
 
-## 10000 A 280 V IGBT water-cooled for (18,000 A / 200 V)
+## 10000 A 280 V IGBT water-cooled (18,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-3155-7769.html
 - Section: Process & Standards　Date: 2025-10-13
 - Summary: manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese EW: process window. 34,000 A at 200 V DC (1000 kW x 7 units)
 
-## 10000 A 280 V IGBT water-cooled for (20,800 A / 200 V)
+## 10000 A 280 V IGBT water-cooled (20,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3156-7769.html
 - Section: Technical Q&A　Date: 2025-10-13
 - Summary: manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese electrowinning. 36,800 A at 200 V DC (1000 kW x 8 units)
 
-## 10000 A 280 V SCR phase-control for (23,600 A / 200 V)
+## 10000 A 280 V SCR phase-control (23,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3157-3134.html
 - Section: Selection Guides　Date: 2025-10-14
 - Summary: manganese electrowinning: 10000 A 280 V SCR phase-control for manganese EW. 39,600 A at 200 V DC (1000 kW x 8 units), sized at 350–450 A/m².
 
-## 10000 A 280 V IGBT water-cooled for (26,400 A / 200 V)
+## 10000 A 280 V IGBT water-cooled (26,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3158-7769.html
 - Section: Selection Guides　Date: 2025-10-14
 - Summary: manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese EW. 42,400 A at 200 V DC (1000 kW x 9 units), sized at 350–450 A/m².
 
-## 10000 A 280 V IGBT water-cooled for (29,200 A / 200 V)
+## 10000 A 280 V IGBT water-cooled (29,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3159-7769.html
 - Section: Application Cases　Date: 2025-10-15
 - Summary: manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese EW: retrofit notes. 45,200 A at 200 V DC (1000 kW x 10 units)
 
-## 10000 A 280 V SCR phase-control for (32,000 A / 200 V)
+## 10000 A 280 V SCR phase-control (32,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3160-3134.html
 - Section: Application Cases　Date: 2025-10-16
 - Summary: manganese electrowinning: 10000 A 280 V SCR phase-control for manganese EW #2. 48,000 A at 200 V DC (1000 kW x 10 units)
 
-## 10000 A 280 V IGBT water-cooled for (34,800 A / 200 V)
+## 10000 A 280 V IGBT water-cooled (34,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3161-7769.html
 - Section: Selection Guides　Date: 2025-10-16
 - Summary: manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese EW #2. 50,800 A at 200 V DC (1000 kW x 11 units)
 
-## 10000 A 280 V SCR phase-control for (37,600 A / 200 V)
+## 10000 A 280 V SCR phase-control (37,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3162-3134.html
 - Section: Selection Guides　Date: 2025-10-17
 - Summary: manganese electrowinning: 10000 A 280 V SCR phase-control for manganese EW #3. 53,600 A at 200 V DC (1000 kW x 11 units)
 
-## 8000 A 300 V IGBT water-cooled for (40,400 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (40,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-3163-9079.html
 - Section: Process & Standards　Date: 2025-10-17
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW: process window. 56,400 A at 200 V DC (1000 kW x 12 units)
 
-## 8000 A 300 V IGBT water-cooled for (43,200 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (43,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3164-9079.html
 - Section: Selection Guides　Date: 2025-10-18
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW: sizing notes. 59,200 A at 200 V DC (1000 kW x 12 units)
 
-## 8000 A 300 V IGBT water-cooled for (46,000 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (46,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3165-9079.html
 - Section: Fault & Maintenance　Date: 2025-10-18
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW: fault checklist. 62,000 A at 200 V DC (1000 kW x 13 units)
 
-## 8000 A 300 V IGBT water-cooled for (48,800 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (48,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3166-9079.html
 - Section: Selection Guides　Date: 2025-10-19
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese electrowinning. 64,800 A at 200 V DC (1000 kW x 13 units)
 
-## 8000 A 300 V SCR phase-control for (51,600 A / 200 V)
+## 8000 A 300 V SCR phase-control (51,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3167-3317.html
 - Section: Technical Q&A　Date: 2025-10-19
 - Summary: manganese electrowinning: 8000 A 300 V SCR phase-control for manganese electrowinning. 67,600 A at 200 V DC (1000 kW x 14 units)
 
-## 8000 A 300 V SCR phase-control for (54,400 A / 200 V)
+## 8000 A 300 V SCR phase-control (54,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3168-3317.html
 - Section: Selection Guides　Date: 2025-10-20
 - Summary: manganese electrowinning: 8000 A 300 V SCR phase-control for manganese EW: sizing notes. 70,400 A at 200 V DC (1000 kW x 15 units)
 
-## 8000 A 300 V IGBT water-cooled for (57,200 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (57,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3169-9079.html
 - Section: Application Cases　Date: 2025-10-20
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW: retrofit notes. 73,200 A at 200 V DC (1000 kW x 15 units)
 
-## 8000 A 300 V IGBT water-cooled for (60,000 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (60,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3170-9079.html
 - Section: Selection Guides　Date: 2025-10-21
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW. 76,000 A at 200 V DC (1000 kW x 16 units), sized at 350–450 A/m².
 
-## 8000 A 300 V IGBT water-cooled for (62,800 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (62,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3171-9079.html
 - Section: Technical Q&A　Date: 2025-10-21
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW #2. 78,800 A at 200 V DC (1000 kW x 16 units), sized at 350–450 A/m².
 
-## 8000 A 300 V IGBT water-cooled for (65,600 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (65,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3172-9079.html
 - Section: Selection Guides　Date: 2025-10-22
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW #3. 17,600 A at 200 V DC (1000 kW x 4 units), sized at 350–450 A/m².
 
-## 8000 A 300 V SCR phase-control for (68,400 A / 200 V)
+## 8000 A 300 V SCR phase-control (68,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3173-3317.html
 - Section: Application Cases　Date: 2025-10-23
 - Summary: manganese electrowinning: 8000 A 300 V SCR phase-control for manganese EW: retrofit notes. 20,400 A at 200 V DC (1000 kW x 5 units)
 
-## 8000 A 300 V IGBT water-cooled for (71,200 A / 200 V)
+## 8000 A 300 V IGBT water-cooled (71,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3174-9079.html
 - Section: Selection Guides　Date: 2025-10-23
 - Summary: manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW #4. 23,200 A at 200 V DC (1000 kW x 5 units), sized at 350–450 A/m².
 
-## 8000 A 300 V SCR phase-control for (74,000 A / 200 V)
+## 8000 A 300 V SCR phase-control (74,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3175-3317.html
 - Section: Selection Guides　Date: 2025-10-24
 - Summary: manganese electrowinning: 8000 A 300 V SCR phase-control for manganese EW. 26,000 A at 200 V DC (1000 kW x 6 units), sized at 350–450 A/m².
 
-## 8000 A 300 V SCR phase-control for (76,800 A / 200 V)
+## 8000 A 300 V SCR phase-control (76,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3176-3317.html
 - Section: Selection Guides　Date: 2025-10-24
 - Summary: manganese electrowinning: 8000 A 300 V SCR phase-control for manganese EW #2. 28,800 A at 200 V DC (1000 kW x 6 units), sized at 350–450 A/m².
 
-## 8000 A 300 V SCR phase-control for (79,600 A / 200 V)
+## 8000 A 300 V SCR phase-control (79,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3177-3317.html
 - Section: Selection Guides　Date: 2025-10-25
 - Summary: manganese electrowinning: 8000 A 300 V SCR phase-control for manganese EW #3. 31,600 A at 200 V DC (1000 kW x 7 units), sized at 350–450 A/m².
 
-## 8000 A 220 V SCR phase-control for (11,500 A / 200 V)
+## 8000 A 220 V SCR phase-control (11,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3178-110.html
 - Section: Application Cases　Date: 2025-10-25
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW. 21,500 A at 200 V DC (1000 kW x 5 units)
 
-## 8000 A 220 V IGBT water-cooled for (13,200 A / 200 V)
+## 8000 A 220 V IGBT water-cooled (13,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3179-9583.html
 - Section: Fault & Maintenance　Date: 2025-10-26
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V IGBT water-cooled for nickel-cobalt EW. 23,200 A at 200 V DC (1000 kW x 5 units)
 
-## 8000 A 220 V SCR phase-control for (15,000 A / 200 V)
+## 8000 A 220 V SCR phase-control (15,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3180-110.html
 - Section: Application Cases　Date: 2025-10-26
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW #2. 25,000 A at 200 V DC (1000 kW x 5 units)
 
-## 8000 A 220 V IGBT water-cooled for (16,800 A / 200 V)
+## 8000 A 220 V IGBT water-cooled (16,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3181-9583.html
 - Section: Selection Guides　Date: 2025-10-27
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V IGBT water-cooled for nickel-cobalt EW #2. 26,800 A at 200 V DC (1000 kW x 6 units)
 
-## 8000 A 220 V SCR phase-control for (18,500 A / 200 V)
+## 8000 A 220 V SCR phase-control (18,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3182-110.html
 - Section: Selection Guides　Date: 2025-10-27
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW #3. 28,500 A at 200 V DC (1000 kW x 6 units)
 
-## 8000 A 220 V IGBT water-cooled for (20,200 A / 200 V)
+## 8000 A 220 V IGBT water-cooled (20,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3183-9583.html
 - Section: Application Cases　Date: 2025-10-28
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V IGBT water-cooled for nickel-cobalt EW #3. 30,200 A at 200 V DC (1000 kW x 7 units)
 
-## 8000 A 220 V SCR phase-control for (22,000 A / 200 V)
+## 8000 A 220 V SCR phase-control (22,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3184-110.html
 - Section: Selection Guides　Date: 2025-10-28
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW #4. 32,000 A at 200 V DC (1000 kW x 7 units)
 
-## 8000 A 220 V IGBT water-cooled for (23,800 A / 200 V)
+## 8000 A 220 V IGBT water-cooled (23,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3185-9583.html
 - Section: Selection Guides　Date: 2025-10-29
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V IGBT water-cooled for nickel-cobalt EW #4. 33,800 A at 200 V DC (1000 kW x 7 units)
 
-## 8000 A 220 V IGBT water-cooled for (25,500 A / 200 V)
+## 8000 A 220 V IGBT water-cooled (25,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3186-9583.html
 - Section: Selection Guides　Date: 2025-10-30
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V IGBT water-cooled for nickel-cobalt EW #5. 35,500 A at 200 V DC (1000 kW x 8 units)
 
-## 8000 A 220 V SCR phase-control for (27,200 A / 200 V)
+## 8000 A 220 V SCR phase-control (27,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3187-110.html
 - Section: Selection Guides　Date: 2025-10-30
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW #5. 37,200 A at 200 V DC (1000 kW x 8 units)
 
-## 8000 A 220 V SCR phase-control for (29,000 A / 200 V)
+## 8000 A 220 V SCR phase-control (29,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-3188-110.html
 - Section: Process & Standards　Date: 2025-10-31
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW #6. 39,000 A at 200 V DC (1000 kW x 8 units)
 
-## 8000 A 220 V SCR phase-control for (30,800 A / 200 V)
+## 8000 A 220 V SCR phase-control (30,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3189-110.html
 - Section: Selection Guides　Date: 2025-10-31
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW #7. 40,800 A at 200 V DC (1000 kW x 9 units)
 
-## 8000 A 220 V SCR phase-control for (32,500 A / 200 V)
+## 8000 A 220 V SCR phase-control (32,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3190-110.html
 - Section: Selection Guides　Date: 2025-11-01
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW #8. 42,500 A at 200 V DC (1000 kW x 9 units)
 
-## 8000 A 220 V IGBT water-cooled for (34,200 A / 200 V)
+## 8000 A 220 V IGBT water-cooled (34,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3191-9583.html
 - Section: Fault & Maintenance　Date: 2025-11-01
 - Summary: nickel and cobalt electrowinning: 8000 A 220 V IGBT water-cooled for nickel-cobalt EW #6. 44,200 A at 200 V DC (1000 kW x 9 units)
 
-## 6000 A 250 V SCR phase-control for (36,000 A / 200 V)
+## 6000 A 250 V SCR phase-control (36,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3192-6823.html
 - Section: Selection Guides　Date: 2025-11-02
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW. 46,000 A at 200 V DC (1000 kW x 10 units)
 
-## 6000 A 250 V IGBT water-cooled for (37,800 A / 200 V)
+## 6000 A 250 V IGBT water-cooled (37,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3193-7432.html
 - Section: Selection Guides　Date: 2025-11-02
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V IGBT water-cooled for nickel-cobalt EW. 47,800 A at 200 V DC (1000 kW x 10 units)
 
-## 6000 A 250 V SCR phase-control for (39,500 A / 200 V)
+## 6000 A 250 V SCR phase-control (39,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3194-6823.html
 - Section: Selection Guides　Date: 2025-11-03
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #2. 49,500 A at 200 V DC (1000 kW x 10 units)
 
-## 6000 A 250 V IGBT water-cooled for (41,200 A / 200 V)
+## 6000 A 250 V IGBT water-cooled (41,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3195-7432.html
 - Section: Selection Guides　Date: 2025-11-03
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V IGBT water-cooled for nickel-cobalt EW #2. 11,200 A at 200 V DC (800 kW x 3 units)
 
-## 6000 A 250 V IGBT water-cooled for (43,000 A / 200 V)
+## 6000 A 250 V IGBT water-cooled (43,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3196-7432.html
 - Section: Fault & Maintenance　Date: 2025-11-04
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V IGBT water-cooled for nickel-cobalt EW #3. 13,000 A at 200 V DC (1000 kW x 3 units)
 
-## 6000 A 250 V SCR phase-control for (44,800 A / 200 V)
+## 6000 A 250 V SCR phase-control (44,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3197-6823.html
 - Section: Selection Guides　Date: 2025-11-04
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #3. 14,800 A at 200 V DC (1000 kW x 3 units)
 
-## 6000 A 250 V SCR phase-control for (46,500 A / 200 V)
+## 6000 A 250 V SCR phase-control (46,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3198-6823.html
 - Section: Selection Guides　Date: 2025-11-05
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #4. 16,500 A at 200 V DC (1000 kW x 4 units)
 
-## 6000 A 250 V SCR phase-control for (48,200 A / 200 V)
+## 6000 A 250 V SCR phase-control (48,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-3199-6823.html
 - Section: Process & Standards　Date: 2025-11-06
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #5. 18,200 A at 200 V DC (1000 kW x 4 units)

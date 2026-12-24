@@ -5,7 +5,7 @@
 - Section: Buying Guides　Date: 2026-05-31
 - Summary: 24 V 500 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 20 A three-phase rectifier for (14,100 A / 12 V)
+## 36 V 20 A three-phase rectifier (14,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5201-1213.html
 - Section: Buying Guides　Date: 2026-05-31
 - Summary: 36 V 20 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -40,7 +40,7 @@
 - Section: Application Cases　Date: 2026-06-01
 - Summary: 36 V 50 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 100 A three-phase rectifier for (16,700 A / 12 V)
+## 36 V 100 A three-phase rectifier (16,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5208-4622.html
 - Section: Selection Guides　Date: 2026-06-01
 - Summary: 36 V 100 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -70,7 +70,7 @@
 - Section: Application Cases　Date: 2026-06-01
 - Summary: 36 V 150 A three-phase rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 150 A three-phase rectifier for (2,800 A / 18 V)
+## 36 V 150 A three-phase rectifier (2,800 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-5214-6893.html
 - Section: Selection Guides　Date: 2026-06-02
 - Summary: 36 V 150 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -90,12 +90,12 @@
 - Section: Selection Guides　Date: 2026-06-02
 - Summary: 36 V 200 A three-phase rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 200 A three-phase rectifier for (3,000 A / 18 V)
+## 36 V 200 A three-phase rectifier (3,000 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-5218-1039.html
 - Section: Process & Standards　Date: 2026-06-02
 - Summary: 36 V 200 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 500 A three-phase rectifier for (37,200 A / 200 V)
+## 36 V 500 A three-phase rectifier (37,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5219-9017.html
 - Section: Buying Guides　Date: 2026-06-02
 - Summary: 36 V 500 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -110,12 +110,12 @@
 - Section: Selection Guides　Date: 2026-06-02
 - Summary: 48 V 20 A three-phase rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 20 A three-phase rectifier for (22,000 A / 12 V)
+## 48 V 20 A three-phase rectifier (22,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5222-3595.html
 - Section: Selection Guides　Date: 2026-06-03
 - Summary: 48 V 20 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 20 A three-phase rectifier for (123,800 A / 60 V)
+## 48 V 20 A three-phase rectifier (123,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5223-161.html
 - Section: Selection Guides　Date: 2026-06-03
 - Summary: 48 V 20 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -130,7 +130,7 @@
 - Section: Buying Guides　Date: 2026-06-03
 - Summary: 48 V 30 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 30 A three-phase rectifier for (129,900 A / 60 V)
+## 48 V 30 A three-phase rectifier (129,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-5226-1734.html
 - Section: Process & Standards　Date: 2026-06-03
 - Summary: 48 V 30 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -170,7 +170,7 @@
 - Section: Process & Standards　Date: 2026-06-04
 - Summary: 48 V 100 A three-phase rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 100 A three-phase rectifier for (79,200 A / 200 V)
+## 48 V 100 A three-phase rectifier (79,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5234-9627.html
 - Section: Buying Guides　Date: 2026-06-04
 - Summary: 48 V 100 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -180,7 +180,7 @@
 - Section: Buying Guides　Date: 2026-06-04
 - Summary: 48 V 150 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 150 A three-phase rectifier for (20,800 A / 200 V)
+## 48 V 150 A three-phase rectifier (20,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5236-5785.html
 - Section: Buying Guides　Date: 2026-06-04
 - Summary: 48 V 150 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -195,17 +195,17 @@
 - Section: Buying Guides　Date: 2026-06-04
 - Summary: 48 V 200 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 200 A three-phase rectifier for (29,200 A / 200 V)
+## 48 V 200 A three-phase rectifier (29,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5239-1366.html
 - Section: Selection Guides　Date: 2026-06-05
 - Summary: 48 V 200 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 200 A three-phase rectifier for (86,600 A / 12 V)
+## 48 V 200 A three-phase rectifier (86,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5240-1366.html
 - Section: Application Cases　Date: 2026-06-05
 - Summary: 48 V 200 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 300 A three-phase rectifier for (160,400 A / 60 V)
+## 48 V 300 A three-phase rectifier (160,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5241-2402.html
 - Section: Selection Guides　Date: 2026-06-05
 - Summary: 48 V 300 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -220,7 +220,7 @@
 - Section: Selection Guides　Date: 2026-06-05
 - Summary: 48 V 300 A three-phase rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 500 A three-phase rectifier for (30,200 A / 12 V)
+## 48 V 500 A three-phase rectifier (30,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5244-6137.html
 - Section: Buying Guides　Date: 2026-06-05
 - Summary: 48 V 500 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -250,12 +250,12 @@
 - Section: Buying Guides　Date: 2026-06-06
 - Summary: 60 V 20 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 30 A three-phase rectifier for (60,000 A / 200 V)
+## 60 V 30 A three-phase rectifier (60,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5250-5273.html
 - Section: Selection Guides　Date: 2026-06-06
 - Summary: 60 V 30 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 30 A three-phase rectifier for (9,400 A / 12 V)
+## 60 V 30 A three-phase rectifier (9,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5251-5273.html
 - Section: Application Cases　Date: 2026-06-06
 - Summary: 60 V 30 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -295,7 +295,7 @@
 - Section: Selection Guides　Date: 2026-06-07
 - Summary: 60 V 100 A three-phase rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 100 A three-phase rectifier for (21,200 A / 200 V)
+## 60 V 100 A three-phase rectifier (21,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5259-5818.html
 - Section: Application Cases　Date: 2026-06-07
 - Summary: 60 V 100 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -320,12 +320,12 @@
 - Section: Application Cases　Date: 2026-06-07
 - Summary: 60 V 150 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 150 A three-phase rectifier for (207,200 A / 60 V)
+## 60 V 150 A three-phase rectifier (207,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5264-7811.html
 - Section: Buying Guides　Date: 2026-06-07
 - Summary: 60 V 150 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 150 A three-phase rectifier for (25,200 A / 12 V)
+## 60 V 150 A three-phase rectifier (25,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5265-9406.html
 - Section: Application Cases　Date: 2026-06-08
 - Summary: 60 V 150 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -350,7 +350,7 @@
 - Section: Buying Guides　Date: 2026-06-08
 - Summary: 60 V 300 A three-phase rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 300 A three-phase rectifier for (30,800 A / 12 V)
+## 60 V 300 A three-phase rectifier (30,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5270-2332.html
 - Section: Buying Guides　Date: 2026-06-08
 - Summary: 60 V 300 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -360,7 +360,7 @@
 - Section: Buying Guides　Date: 2026-06-08
 - Summary: 60 V 300 A three-phase rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 500 A three-phase rectifier for (33,100 A / 12 V)
+## 60 V 500 A three-phase rectifier (33,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5272-8497.html
 - Section: Buying Guides　Date: 2026-06-08
 - Summary: 60 V 500 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -385,7 +385,7 @@
 - Section: Selection Guides　Date: 2026-06-09
 - Summary: 72 V 30 A three-phase rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 30 A three-phase rectifier for (19,200 A / 60 V)
+## 72 V 30 A three-phase rectifier (19,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-5277-635.html
 - Section: Application Cases　Date: 2026-06-09
 - Summary: 72 V 30 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -395,22 +395,22 @@
 - Section: Buying Guides　Date: 2026-06-09
 - Summary: 72 V 30 A three-phase rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 50 A three-phase rectifier for (77,200 A / 200 V)
+## 72 V 50 A three-phase rectifier (77,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5279-4564.html
 - Section: Application Cases　Date: 2026-06-09
 - Summary: 72 V 50 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 50 A three-phase rectifier for (42,100 A / 12 V)
+## 72 V 50 A three-phase rectifier (42,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5280-4564.html
 - Section: Selection Guides　Date: 2026-06-09
 - Summary: 72 V 50 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 100 A three-phase rectifier for (27,300 A / 60 V)
+## 72 V 100 A three-phase rectifier (27,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5281-1215.html
 - Section: Selection Guides　Date: 2026-06-09
 - Summary: 72 V 100 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 100 A three-phase rectifier for (44,300 A / 12 V)
+## 72 V 100 A three-phase rectifier (44,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5282-5637.html
 - Section: Buying Guides　Date: 2026-06-10
 - Summary: 72 V 100 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -430,22 +430,22 @@
 - Section: Application Cases　Date: 2026-06-10
 - Summary: 72 V 150 A three-phase rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 150 A three-phase rectifier for (32,800 A / 200 V)
+## 72 V 150 A three-phase rectifier (32,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-5286-2417.html
 - Section: Process & Standards　Date: 2026-06-10
 - Summary: 72 V 150 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 150 A three-phase rectifier for (50,000 A / 12 V)
+## 72 V 150 A three-phase rectifier (50,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5287-2417.html
 - Section: Buying Guides　Date: 2026-06-10
 - Summary: 72 V 150 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 200 A three-phase rectifier for (41,600 A / 60 V)
+## 72 V 200 A three-phase rectifier (41,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-5288-6965.html
 - Section: Application Cases　Date: 2026-06-10
 - Summary: 72 V 200 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 200 A three-phase rectifier for (41,200 A / 200 V)
+## 72 V 200 A three-phase rectifier (41,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5289-7382.html
 - Section: Selection Guides　Date: 2026-06-10
 - Summary: 72 V 200 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -520,7 +520,7 @@
 - Section: Application Cases　Date: 2026-06-12
 - Summary: 110 V 100 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 150 A three-phase rectifier for (19,200 A / 200 V)
+## 110 V 150 A three-phase rectifier (19,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5304-9814.html
 - Section: Application Cases　Date: 2026-06-12
 - Summary: 110 V 150 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -555,7 +555,7 @@
 - Section: Selection Guides　Date: 2026-06-13
 - Summary: 220 V 20 A three-phase rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 20 A three-phase rectifier for (88,400 A / 60 V)
+## 220 V 20 A three-phase rectifier (88,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-5311-9377.html
 - Section: Process & Standards　Date: 2026-06-13
 - Summary: 220 V 20 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -620,7 +620,7 @@
 - Section: Application Cases　Date: 2026-06-14
 - Summary: 220 V 100 A three-phase rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 100 A three-phase rectifier for (1,600 A / 18 V)
+## 220 V 100 A three-phase rectifier (1,600 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5324-711.html
 - Section: Application Cases　Date: 2026-06-15
 - Summary: 220 V 100 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -660,7 +660,7 @@
 - Section: Buying Guides　Date: 2026-06-15
 - Summary: 220 V 300 A three-phase rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 300 A three-phase rectifier for (33,600 A / 200 V)
+## 220 V 300 A three-phase rectifier (33,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5332-8640.html
 - Section: Buying Guides　Date: 2026-06-15
 - Summary: 220 V 300 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -680,7 +680,7 @@
 - Section: Process & Standards　Date: 2026-06-16
 - Summary: 220 V 500 A high-power rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 20 A three-phase rectifier for (15,600 A / 12 V)
+## 380 V 20 A three-phase rectifier (15,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5336-8954.html
 - Section: Buying Guides　Date: 2026-06-16
 - Summary: 380 V 20 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -700,12 +700,12 @@
 - Section: Buying Guides　Date: 2026-06-16
 - Summary: 380 V 30 A three-phase rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 30 A three-phase rectifier for (56,000 A / 200 V)
+## 380 V 30 A three-phase rectifier (56,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5340-9517.html
 - Section: Application Cases　Date: 2026-06-16
 - Summary: 380 V 30 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 30 A three-phase rectifier for (21,300 A / 12 V)
+## 380 V 30 A three-phase rectifier (21,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5341-9517.html
 - Section: Application Cases　Date: 2026-06-17
 - Summary: 380 V 30 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -725,7 +725,7 @@
 - Section: Application Cases　Date: 2026-06-17
 - Summary: 380 V 50 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 50 A three-phase rectifier for (8,500 A / 12 V)
+## 380 V 50 A three-phase rectifier (8,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5345-8114.html
 - Section: Application Cases　Date: 2026-06-17
 - Summary: 380 V 50 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -745,7 +745,7 @@
 - Section: Selection Guides　Date: 2026-06-17
 - Summary: 380 V 50 A three-phase rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 100 A three-phase rectifier for (10,000 A / 12 V)
+## 380 V 100 A three-phase rectifier (10,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5349-2859.html
 - Section: Buying Guides　Date: 2026-06-17
 - Summary: 380 V 100 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -755,7 +755,7 @@
 - Section: Application Cases　Date: 2026-06-18
 - Summary: 380 V 100 A three-phase rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 150 A three-phase rectifier for (10,800 A / 12 V)
+## 380 V 150 A three-phase rectifier (10,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5351-3010.html
 - Section: Application Cases　Date: 2026-06-18
 - Summary: 380 V 150 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -775,7 +775,7 @@
 - Section: Buying Guides　Date: 2026-06-18
 - Summary: 380 V 200 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 200 A three-phase rectifier for (34,000 A / 200 V)
+## 380 V 200 A three-phase rectifier (34,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5355-5256.html
 - Section: Application Cases　Date: 2026-06-18
 - Summary: 380 V 200 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -790,7 +790,7 @@
 - Section: Application Cases　Date: 2026-06-18
 - Summary: 380 V 300 A three-phase rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 300 A three-phase rectifier for (3,400 A / 18 V)
+## 380 V 300 A three-phase rectifier (3,400 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5358-2429.html
 - Section: Application Cases　Date: 2026-06-19
 - Summary: 380 V 300 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -845,7 +845,7 @@
 - Section: Application Cases　Date: 2026-06-20
 - Summary: 12 V 100 A modular rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 100 A modular rectifier for (73,200 A / 200 V)
+## 12 V 100 A modular rectifier (73,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5369-8308.html
 - Section: Selection Guides　Date: 2026-06-20
 - Summary: 12 V 100 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -900,12 +900,12 @@
 - Section: Selection Guides　Date: 2026-06-21
 - Summary: 12 V 300 A modular rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 300 A modular rectifier for (40,000 A / 200 V)
+## 12 V 300 A modular rectifier (40,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5380-3936.html
 - Section: Application Cases　Date: 2026-06-21
 - Summary: 12 V 300 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 300 A modular rectifier for (66,400 A / 12 V)
+## 12 V 300 A modular rectifier (66,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5381-3936.html
 - Section: Buying Guides　Date: 2026-06-21
 - Summary: 12 V 300 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -920,7 +920,7 @@
 - Section: Buying Guides　Date: 2026-06-21
 - Summary: 12 V 500 A modular rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 500 A modular rectifier for (69,800 A / 12 V)
+## 12 V 500 A modular rectifier (69,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5384-3353.html
 - Section: Selection Guides　Date: 2026-06-22
 - Summary: 12 V 500 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -935,12 +935,12 @@
 - Section: Application Cases　Date: 2026-06-22
 - Summary: 24 V 20 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 20 A modular rectifier for (59,600 A / 200 V)
+## 24 V 20 A modular rectifier (59,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5387-756.html
 - Section: Buying Guides　Date: 2026-06-22
 - Summary: 24 V 20 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 20 A modular rectifier for (74,300 A / 12 V)
+## 24 V 20 A modular rectifier (74,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5388-4876.html
 - Section: Application Cases　Date: 2026-06-22
 - Summary: 24 V 20 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -995,7 +995,7 @@
 - Section: Selection Guides　Date: 2026-06-23
 - Summary: 24 V 200 A modular rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 200 A modular rectifier for (86,700 A / 12 V)
+## 24 V 200 A modular rectifier (86,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5399-9568.html
 - Section: Selection Guides　Date: 2026-06-23
 - Summary: 24 V 200 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.

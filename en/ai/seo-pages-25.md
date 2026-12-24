@@ -7,7 +7,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1188；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met12-10000-5.html
 - title（52）：NH-MET12-10000-5 12 V 10000 A electrolysis rectifier
@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-10000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1196；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met15-15000-2.html
 - title（56）：NH-MET15-15000-2 15 V 15000 A electropolishing rectifier
@@ -25,7 +25,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met36-10000-7.html
 - title（47）：NH-MET36-10000-7 36 V 10000 A zinc EW rectifier
@@ -34,7 +34,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-10000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met400-12000-12.html
 - title（50）：NH-MET400-12000-12 400 V 12000 A zinc EW rectifier
@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met24-2000-6.html
 - title（52）：NH-MET24-2000-6 24 V 2000 A non-ferrous EW rectifier
@@ -52,7 +52,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met100-3000-5.html
 - title（52）：NH-MET100-3000-5 100 V 3000 A electrolysis rectifier
@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1196；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met80-5000-7.html
 - title（47）：NH-MET80-5000-7 80 V 5000 A copper EW rectifier
@@ -70,7 +70,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1191；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-18.html
 - title（57）：NH-MET220-8000-18 220 V 8000 A nickel-cobalt EW rectifier
@@ -79,7 +79,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-3.html
 - title（56）：NH-MET220-8000-3 220 V 8000 A nickel-cobalt EW rectifier
@@ -88,7 +88,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1193；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met12-10000-7.html
 - title（47）：NH-MET12-10000-7 12 V 10000 A zinc EW rectifier
@@ -97,7 +97,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-10000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-3.html
 - title（56）：NH-MET250-6000-3 250 V 6000 A nickel-cobalt EW rectifier
@@ -106,7 +106,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-3.html
 - title（48）：NH-MET200-10000-3 2000 kW 200 V / 10000 A Metals
@@ -115,7 +115,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-5.html
 - title（54）：NH-MET500-16000-5 500 V 16000 A chlor-alkali rectifier
@@ -124,7 +124,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/page-21.html
 - title（55）：Metals Electrowinning Rectifiers — p.21 | Nenghua Power
@@ -142,7 +142,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met80-500-7.html
 - title（45）：NH-MET80-500-7 80 V 500 A copper EW rectifier
@@ -151,7 +151,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-2.html
 - title（54）：NH-MET280-10000-2 280 V 10000 A manganese EW rectifier
@@ -160,7 +160,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-8.html
 - title（54）：NH-MET400-20000-8 400 V 20000 A chlor-alkali rectifier
@@ -169,7 +169,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1198；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met150-10000-8.html
 - title（53）：NH-MET150-10000-8 150 V 10000 A copper foil rectifier
@@ -178,7 +178,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-10000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met80-15000.html
 - title（59）：NH-MET80-15000 1200 kW 80 V / 15000 A Metals Electrowinning
@@ -187,7 +187,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500.html
 - title（52）：NH-MET12-500 6 kW 12 V / 500 A Metals Electrowinning
@@ -196,7 +196,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-14.html
 - title（55）：NH-MET30-2000-14 30 V 2000 A electropolishing rectifier
@@ -205,7 +205,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-4.html
 - title（48）：NH-MET150-15000-4 2250 kW 150 V / 15000 A Metals
@@ -214,7 +214,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met150-5000.html
 - title（58）：NH-MET150-5000 750 kW 150 V / 5000 A Metals Electrowinning
@@ -223,7 +223,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-19.html
 - title（55）：NH-MET30-2000-19 30 V 2000 A electropolishing rectifier
@@ -232,7 +232,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1185；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met12-20000-7.html
 - title（52）：NH-MET12-20000-7 12 V 20000 A electrolysis rectifier
@@ -241,7 +241,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-20000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met48-500-4.html
 - title（55）：NH-MET48-500-4 24 kW 48 V / 500 A Metals Electrowinning
@@ -250,7 +250,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-13.html
 - title（55）：NH-MET24-1000-13 24 V 1000 A electropolishing rectifier
@@ -259,7 +259,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met150-3000-5.html
 - title（60）：NH-MET150-3000-5 450 kW 150 V / 3000 A Metals Electrowinning
@@ -268,7 +268,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met30-10000-5.html
 - title（53）：NH-MET30-10000-5 30 V 10000 A rare-earth EW rectifier
@@ -277,7 +277,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-10000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-13.html
 - title（57）：NH-MET220-8000-13 220 V 8000 A nickel-cobalt EW rectifier
@@ -286,7 +286,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-30.html
 - title（55）：NH-MET20-3000-30 20 V 3000 A electropolishing rectifier
@@ -295,7 +295,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met60-2000-2.html
 - title（58）：NH-MET60-2000-2 120 kW 60 V / 2000 A Metals Electrowinning
@@ -304,7 +304,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/nh-met80-1000.html
 - title（55）：NH-MET80-1000 80 kW 80 V / 1000 A Metals Electrowinning
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-33.html
 - title（55）：NH-MET20-3000-33 20 V 3000 A electropolishing rectifier
@@ -322,7 +322,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1197；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met80-1000-4.html
 - title（57）：NH-MET80-1000-4 80 kW 80 V / 1000 A Metals Electrowinning
@@ -331,7 +331,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met200-3000-4.html
 - title（60）：NH-MET200-3000-4 600 kW 200 V / 3000 A Metals Electrowinning
@@ -340,7 +340,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met36-500-3.html
 - title（55）：NH-MET36-500-3 18 kW 36 V / 500 A Metals Electrowinning
@@ -349,7 +349,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met48-15000-7.html
 - title（52）：NH-MET48-15000-7 48 V 15000 A electrolysis rectifier
@@ -358,7 +358,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-15000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1196；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000.html
 - title（58）：NH-MET36-15000 540 kW 36 V / 15000 A Metals Electrowinning
@@ -367,7 +367,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-17.html
 - title（55）：NH-MET500-16000-17 500 V 16000 A chlor-alkali rectifier
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1189；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met100-500-6.html
 - title（57）：NH-MET100-500-6 50 kW 100 V / 500 A Metals Electrowinning
@@ -385,7 +385,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-11.html
 - title（53）：NH-MET48-3000-11 48 V 3000 A non-ferrous EW rectifier
@@ -394,7 +394,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-5.html
 - title（56）：NH-MET220-8000-5 220 V 8000 A nickel-cobalt EW rectifier
@@ -403,7 +403,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-14.html
 - title（50）：NH-MET350-15000-14 350 V 15000 A zinc EW rectifier
@@ -412,7 +412,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met80-15000-4.html
 - title（61）：NH-MET80-15000-4 1200 kW 80 V / 15000 A Metals Electrowinning
@@ -421,7 +421,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-12.html
 - title（57）：NH-MET250-6000-12 250 V 6000 A nickel-cobalt EW rectifier
@@ -430,7 +430,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met18-8000-4.html
 - title（54）：NH-MET18-8000-4 18 V 8000 A electropolishing rectifier
@@ -439,7 +439,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met36-500-9.html
 - title（50）：NH-MET36-500-9 36 V 500 A non-ferrous EW rectifier
@@ -448,7 +448,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1187；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-7.html
 - title（51）：NH-MET150-15000-7 150 V 15000 A copper EW rectifier
@@ -457,7 +457,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met80-8000-8.html
 - title（47）：NH-MET80-8000-8 80 V 8000 A copper EW rectifier
@@ -466,7 +466,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-8000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-16.html
 - title（55）：NH-MET400-20000-16 400 V 20000 A chlor-alkali rectifier
@@ -475,7 +475,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1194；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met24-2000-2.html
 - title（57）：NH-MET24-2000-2 48 kW 24 V / 2000 A Metals Electrowinning
@@ -484,7 +484,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/metal-electrolysis/page-16.html
 - title（55）：Metals Electrowinning Rectifiers — p.16 | Nenghua Power
@@ -502,7 +502,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/page-9.html
 - title（54）：Metals Electrowinning Rectifiers — p.9 | Nenghua Power
@@ -520,7 +520,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-8000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met100-2000-3.html
 - title（60）：NH-MET100-2000-3 200 kW 100 V / 2000 A Metals Electrowinning
@@ -529,7 +529,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met100-15000-3.html
 - title（48）：NH-MET100-15000-3 1500 kW 100 V / 15000 A Metals
@@ -538,7 +538,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-7.html
 - title（51）：NH-MET15-20000-7 15 V 20000 A copper foil rectifier
@@ -547,7 +547,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-22.html
 - title（52）：NH-MET12-15000-22 12 V 15000 A copper foil rectifier
@@ -556,7 +556,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-8.html
 - title（51）：NH-MET200-10000-8 200 V 10000 A copper EW rectifier
@@ -565,7 +565,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met60-10000-6.html
 - title（60）：NH-MET60-10000-6 600 kW 60 V / 10000 A Metals Electrowinning
@@ -574,7 +574,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met24-15000-2.html
 - title（60）：NH-MET24-15000-2 360 kW 24 V / 15000 A Metals Electrowinning
@@ -583,7 +583,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1206；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met150-500-3.html
 - title（45）：NH-MET150-500-3 150 V 500 A zinc EW rectifier
@@ -592,7 +592,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-14.html
 - title（52）：NH-MET150-15000-14 150 V 15000 A copper EW rectifier
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met12-10000-3.html
 - title（60）：NH-MET12-10000-3 120 kW 12 V / 10000 A Metals Electrowinning
@@ -610,7 +610,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-20.html
 - title（55）：NH-MET30-2000-20 30 V 2000 A electropolishing rectifier
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1183；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-8.html
 - title（54）：NH-MET24-1000-8 24 V 1000 A electropolishing rectifier
@@ -628,7 +628,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met48-5000-2.html
 - title（58）：NH-MET48-5000-2 240 kW 48 V / 5000 A Metals Electrowinning
@@ -637,7 +637,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/page-14.html
 - title（55）：Metals Electrowinning Rectifiers — p.14 | Nenghua Power
@@ -655,7 +655,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met20-5000-2.html
 - title（50）：NH-MET20-5000-2 20 V 5000 A foil etching rectifier
@@ -664,7 +664,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-11.html
 - title（55）：NH-MET24-1000-11 24 V 1000 A electropolishing rectifier
@@ -673,7 +673,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000-8.html
 - title（52）：NH-MET24-20000-8 24 V 20000 A manganese EW rectifier
@@ -682,7 +682,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met200-1000-5.html
 - title（52）：NH-MET200-1000-5 200 V 1000 A electrolysis rectifier
@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1189；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met18-1000-4.html
 - title（54）：NH-MET18-1000-4 18 V 1000 A electropolishing rectifier
@@ -700,7 +700,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000.html
 - title（59）：NH-MET200-5000 1000 kW 200 V / 5000 A Metals Electrowinning
@@ -709,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-7.html
 - title（55）：NH-MET150-8000-7 150 V 8000 A hydrometallurgy rectifier
@@ -718,7 +718,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met100-5000-11.html
 - title（48）：NH-MET100-5000-11 100 V 5000 A zinc EW rectifier
@@ -727,7 +727,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-5000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1193；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met60-8000-2.html
 - title（58）：NH-MET60-8000-2 480 kW 60 V / 8000 A Metals Electrowinning
@@ -736,7 +736,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-17.html
 - title（52）：NH-MET12-15000-17 12 V 15000 A copper foil rectifier
@@ -745,7 +745,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met200-15000-3.html
 - title（53）：NH-MET200-15000-3 200 V 15000 A copper foil rectifier
@@ -754,7 +754,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met48-1500-2.html
 - title（54）：NH-MET48-1500-2 48 V 1500 A electropolishing rectifier
@@ -763,7 +763,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-1500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1184；图片：6
+- 词数：1187；图片：6
 
 ## /products/metal-electrolysis/nh-met48-10-3.html
 - title（55）：NH-MET48-10-3 0.48 kW 48 V / 10 A Metals Electrowinning
@@ -772,7 +772,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met24-3000-7.html
 - title（50）：NH-MET24-3000-7 24 V 3000 A manganese EW rectifier
@@ -781,7 +781,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met200-500-6.html
 - title（47）：NH-MET200-500-6 200 V 500 A copper EW rectifier
@@ -790,7 +790,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1194；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met48-8000-4.html
 - title（54）：NH-MET48-8000-4 48 V 8000 A electropolishing rectifier
@@ -799,7 +799,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met80-15000-2.html
 - title（61）：NH-MET80-15000-2 1200 kW 80 V / 15000 A Metals Electrowinning
@@ -808,7 +808,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-38.html
 - title（51）：NH-MET24-1000-38 24 V 1000 A manganese EW rectifier
@@ -817,7 +817,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-24.html
 - title（55）：NH-MET200-10000-24 200 V 10000 A manganese EW rectifier
@@ -826,7 +826,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met200-500-2.html
 - title（58）：NH-MET200-500-2 100 kW 200 V / 500 A Metals Electrowinning
@@ -835,7 +835,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met24-8000.html
 - title（56）：NH-MET24-8000 192 kW 24 V / 8000 A Metals Electrowinning
@@ -844,7 +844,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-18.html
 - title（57）：NH-MET250-6000-18 250 V 6000 A nickel-cobalt EW rectifier
@@ -853,7 +853,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met100-5000-10.html
 - title（52）：NH-MET100-5000-10 100 V 5000 A copper foil rectifier
@@ -862,7 +862,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-5000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1189；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-18.html
 - title（55）：NH-MET30-2000-18 30 V 2000 A electropolishing rectifier
@@ -871,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met60-2000.html
 - title（56）：NH-MET60-2000 120 kW 60 V / 2000 A Metals Electrowinning
@@ -880,7 +880,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met150-3000-2.html
 - title（60）：NH-MET150-3000-2 450 kW 150 V / 3000 A Metals Electrowinning
@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met150-3000-6.html
 - title（60）：NH-MET150-3000-6 450 kW 150 V / 3000 A Metals Electrowinning
@@ -898,7 +898,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-16.html
 - title（55）：NH-MET500-16000-16 500 V 16000 A chlor-alkali rectifier
@@ -907,7 +907,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met150-3000.html
 - title（58）：NH-MET150-3000 450 kW 150 V / 3000 A Metals Electrowinning
@@ -916,7 +916,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-13.html
 - title（50）：NH-MET60-1000-13 60 V 1000 A copper foil rectifier
@@ -925,7 +925,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-10.html
 - title（50）：NH-MET300-8000-10 300 V 8000 A copper EW rectifier
@@ -934,7 +934,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met48-20000-4.html
 - title（60）：NH-MET48-20000-4 960 kW 48 V / 20000 A Metals Electrowinning
@@ -943,7 +943,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10000-5.html
 - title（48）：NH-MET100-10000-5 1000 kW 100 V / 10000 A Metals
@@ -952,7 +952,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met48-15000-3.html
 - title（60）：NH-MET48-15000-3 720 kW 48 V / 15000 A Metals Electrowinning
@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-31.html
 - title（55）：NH-MET24-1000-31 24 V 1000 A electropolishing rectifier
@@ -970,7 +970,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1183；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met24-5000-3.html
 - title（58）：NH-MET24-5000-3 120 kW 24 V / 5000 A Metals Electrowinning
@@ -979,7 +979,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000-6.html
 - title（51）：NH-MET18-10000-6 18 V 10000 A copper foil rectifier
@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000.html
 - title（48）：NH-MET24-4000 24 V 4000 A foil etching rectifier
@@ -997,7 +997,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met100-3000-8.html
 - title（47）：NH-MET100-3000-8 100 V 3000 A zinc EW rectifier
@@ -1006,7 +1006,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1191；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-9.html
 - title（56）：NH-MET250-6000-9 250 V 6000 A nickel-cobalt EW rectifier
@@ -1015,7 +1015,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met48-8000-2.html
 - title（58）：NH-MET48-8000-2 384 kW 48 V / 8000 A Metals Electrowinning
@@ -1024,7 +1024,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-11.html
 - title（56）：NH-MET150-8000-11 150 V 8000 A hydrometallurgy rectifier
@@ -1033,7 +1033,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1198；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-8.html
 - title（54）：NH-MET500-16000-8 500 V 16000 A chlor-alkali rectifier
@@ -1042,7 +1042,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met200-3000-7.html
 - title（54）：NH-MET200-3000-7 200 V 3000 A non-ferrous EW rectifier
@@ -1051,7 +1051,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1191；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met48-15000-6.html
 - title（52）：NH-MET48-15000-6 48 V 15000 A electrolysis rectifier
@@ -1060,7 +1060,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-15000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1179；图片：6
+- 词数：1182；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-10.html
 - title（55）：NH-MET24-1000-10 24 V 1000 A electropolishing rectifier
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met12-1000-3.html
 - title（57）：NH-MET12-1000-3 12 kW 12 V / 1000 A Metals Electrowinning
@@ -1078,7 +1078,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/metal-electrolysis/nh-met100-1000.html
 - title（58）：NH-MET100-1000 100 kW 100 V / 1000 A Metals Electrowinning
@@ -1087,7 +1087,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000.html
 - title（52）：NH-MET280-10000 280 V 10000 A manganese EW rectifier
@@ -1096,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met36-500-7.html
 - title（45）：NH-MET36-500-7 36 V 500 A copper EW rectifier
@@ -1105,7 +1105,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1197；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-6.html
 - title（58）：NH-MET48-3000-6 144 kW 48 V / 3000 A Metals Electrowinning
@@ -1114,7 +1114,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-13.html
 - title（50）：NH-MET48-2000-13 48 V 2000 A copper foil rectifier
@@ -1123,7 +1123,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1186；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met12-1000-6.html
 - title（47）：NH-MET12-1000-6 12 V 1000 A copper EW rectifier
@@ -1132,7 +1132,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1197；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-34.html
 - title（55）：NH-MET20-3000-34 20 V 3000 A electropolishing rectifier
@@ -1141,7 +1141,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1200；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met80-500-5.html
 - title（55）：NH-MET80-500-5 40 kW 80 V / 500 A Metals Electrowinning
@@ -1150,7 +1150,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-12.html
 - title（55）：NH-MET280-10000-12 280 V 10000 A manganese EW rectifier
@@ -1159,7 +1159,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/page-15.html
 - title（55）：Metals Electrowinning Rectifiers — p.15 | Nenghua Power
@@ -1177,7 +1177,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1191；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met80-20000.html
 - title（59）：NH-MET80-20000 1600 kW 80 V / 20000 A Metals Electrowinning
@@ -1186,7 +1186,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/metal-electrolysis/nh-met100-500-8.html
 - title（50）：NH-MET100-500-8 100 V 500 A electrolysis rectifier
@@ -1195,7 +1195,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1193；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met36-500-11.html
 - title（51）：NH-MET36-500-11 36 V 500 A non-ferrous EW rectifier
@@ -1204,7 +1204,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1187；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10000-4.html
 - title（48）：NH-MET100-10000-4 1000 kW 100 V / 10000 A Metals
@@ -1213,7 +1213,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met80-5000-5.html
 - title（45）：NH-MET80-5000-5 80 V 5000 A zinc EW rectifier
@@ -1222,7 +1222,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met400-12000-8.html
 - title（49）：NH-MET400-12000-8 400 V 12000 A zinc EW rectifier
@@ -1231,7 +1231,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-12.html
 - title（50）：NH-MET350-15000-12 350 V 15000 A zinc EW rectifier
@@ -1240,7 +1240,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met48-20000-3.html
 - title（60）：NH-MET48-20000-3 960 kW 48 V / 20000 A Metals Electrowinning
@@ -1249,7 +1249,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met24-2000-3.html
 - title（57）：NH-MET24-2000-3 48 kW 24 V / 2000 A Metals Electrowinning
@@ -1258,7 +1258,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met80-5000.html
 - title（56）：NH-MET80-5000 400 kW 80 V / 5000 A Metals Electrowinning
@@ -1267,7 +1267,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-8.html
 - title（51）：NH-MET150-15000-8 150 V 15000 A copper EW rectifier
@@ -1276,7 +1276,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met60-500-3.html
 - title（48）：NH-MET60-500-3 60 V 500 A manganese EW rectifier
@@ -1285,7 +1285,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1185；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-20.html
 - title（55）：NH-MET400-20000-20 400 V 20000 A chlor-alkali rectifier
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1186；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met24-5000-5.html
 - title（58）：NH-MET24-5000-5 120 kW 24 V / 5000 A Metals Electrowinning
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met80-500-4.html
 - title（55）：NH-MET80-500-4 40 kW 80 V / 500 A Metals Electrowinning
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met30-10000.html
 - title（51）：NH-MET30-10000 30 V 10000 A rare-earth EW rectifier
@@ -1321,7 +1321,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met20-5000.html
 - title（48）：NH-MET20-5000 20 V 5000 A foil etching rectifier
@@ -1330,7 +1330,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met150-5000-9.html
 - title（54）：NH-MET150-5000-9 150 V 5000 A non-ferrous EW rectifier
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1183；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000.html
 - title（52）：NH-MET20-3000 20 V 3000 A electropolishing rectifier
@@ -1348,7 +1348,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1191；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met100-500-7.html
 - title（57）：NH-MET100-500-7 50 kW 100 V / 500 A Metals Electrowinning
@@ -1357,7 +1357,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met18-2000.html
 - title（55）：NH-MET18-2000 36 kW 18 V / 2000 A Metals Electrowinning
@@ -1366,7 +1366,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-23.html
 - title（52）：NH-MET12-15000-23 12 V 15000 A copper foil rectifier
@@ -1375,7 +1375,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met36-2000.html
 - title（55）：NH-MET36-2000 72 kW 36 V / 2000 A Metals Electrowinning
@@ -1384,7 +1384,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-14.html
 - title（52）：NH-MET200-10000-14 200 V 10000 A copper EW rectifier
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met36-500-8.html
 - title（45）：NH-MET36-500-8 36 V 500 A copper EW rectifier
@@ -1402,7 +1402,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1187；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-15.html
 - title（57）：NH-MET220-8000-15 220 V 8000 A nickel-cobalt EW rectifier
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/page-19.html
 - title（55）：Metals Electrowinning Rectifiers — p.19 | Nenghua Power
@@ -1429,7 +1429,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-8000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met18-8000-5.html
 - title（54）：NH-MET18-8000-5 18 V 8000 A electropolishing rectifier
@@ -1438,7 +1438,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/page-7.html
 - title（54）：Metals Electrowinning Rectifiers — p.7 | Nenghua Power
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met100-15000-2.html
 - title（48）：NH-MET100-15000-2 1500 kW 100 V / 15000 A Metals
@@ -1465,7 +1465,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met200-500-7.html
 - title（52）：NH-MET200-500-7 200 V 500 A non-ferrous EW rectifier
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1191；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met100-8000-13.html
 - title（50）：NH-MET100-8000-13 100 V 8000 A copper EW rectifier
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-8000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1199；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-11.html
 - title（55）：NH-MET500-16000-11 500 V 16000 A chlor-alkali rectifier
@@ -1492,7 +1492,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000-2.html
 - title（51）：NH-MET18-10000-2 18 V 10000 A copper foil rectifier
@@ -1501,7 +1501,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met80-3000-3.html
 - title（58）：NH-MET80-3000-3 240 kW 80 V / 3000 A Metals Electrowinning
@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1226；图片：6
 
 ## /products/metal-electrolysis/nh-met150-5000-2.html
 - title（60）：NH-MET150-5000-2 750 kW 150 V / 5000 A Metals Electrowinning
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1208；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met400-12000-11.html
 - title（50）：NH-MET400-12000-11 400 V 12000 A zinc EW rectifier
@@ -1528,7 +1528,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met60-3000-10.html
 - title（51）：NH-MET60-3000-10 60 V 3000 A electrolysis rectifier
@@ -1537,7 +1537,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-3000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1188；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met150-500-2.html
 - title（57）：NH-MET150-500-2 75 kW 150 V / 500 A Metals Electrowinning
@@ -1546,7 +1546,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met24-15000-4.html
 - title（52）：NH-MET24-15000-4 24 V 15000 A manganese EW rectifier
@@ -1555,7 +1555,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1189；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-10.html
 - title（52）：NH-MET150-15000-10 150 V 15000 A copper EW rectifier
@@ -1564,7 +1564,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met80-8000-2.html
 - title（58）：NH-MET80-8000-2 640 kW 80 V / 8000 A Metals Electrowinning
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/metal-electrolysis/nh-met200-3000-2.html
 - title（60）：NH-MET200-3000-2 600 kW 200 V / 3000 A Metals Electrowinning
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000-6.html
 - title（60）：NH-MET36-15000-6 540 kW 36 V / 15000 A Metals Electrowinning
@@ -1591,7 +1591,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-9.html
 - title（51）：NH-MET12-15000-9 12 V 15000 A copper foil rectifier
@@ -1600,7 +1600,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met100-5000-8.html
 - title（49）：NH-MET100-5000-8 100 V 5000 A copper EW rectifier
@@ -1609,7 +1609,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1203；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-23.html
 - title（55）：NH-MET30-2000-23 30 V 2000 A electropolishing rectifier
@@ -1618,7 +1618,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-9.html
 - title（54）：NH-MET30-2000-9 30 V 2000 A electropolishing rectifier
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-11.html
 - title（50）：NH-MET300-8000-11 300 V 8000 A copper EW rectifier
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met18-8000-3.html
 - title（58）：NH-MET18-8000-3 144 kW 18 V / 8000 A Metals Electrowinning
@@ -1645,7 +1645,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1219；图片：6
+- 词数：1222；图片：6
 
 ## /products/metal-electrolysis/nh-met100-2000-5.html
 - title（52）：NH-MET100-2000-5 100 V 2000 A manganese EW rectifier
@@ -1654,7 +1654,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met60-3000-4.html
 - title（58）：NH-MET60-3000-4 180 kW 60 V / 3000 A Metals Electrowinning
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-19.html
 - title（55）：NH-MET24-1000-19 24 V 1000 A electropolishing rectifier
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-17.html
 - title（55）：NH-MET280-10000-17 280 V 10000 A manganese EW rectifier
@@ -1681,7 +1681,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met80-10000-5.html
 - title（52）：NH-MET80-10000-5 80 V 10000 A chlor-alkali rectifier
@@ -1690,7 +1690,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-10000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1190；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000-9.html
 - title（51）：NH-MET24-20000-9 24 V 20000 A copper foil rectifier
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1194；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met30-10000-8.html
 - title（53）：NH-MET30-10000-8 30 V 10000 A rare-earth EW rectifier
@@ -1708,7 +1708,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-10000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met60-8000-7.html
 - title（45）：NH-MET60-8000-7 60 V 8000 A zinc EW rectifier
@@ -1717,7 +1717,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-8000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1193；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met36-500-4.html
 - title（55）：NH-MET36-500-4 18 kW 36 V / 500 A Metals Electrowinning
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met36-10000-6.html
 - title（60）：NH-MET36-10000-6 360 kW 36 V / 10000 A Metals Electrowinning
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/nh-met6-1500.html
 - title（52）：NH-MET6-1500 9 kW 6 V / 1500 A Metals Electrowinning
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met6-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-10.html
 - title（56）：NH-MET200-5000-10 200 V 5000 A hydrometallurgy rectifier
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-12.html
 - title（51）：NH-MET24-4000-12 24 V 4000 A foil etching rectifier
@@ -1762,7 +1762,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-21.html
 - title（55）：NH-MET30-2000-21 30 V 2000 A electropolishing rectifier
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1182；图片：6
+- 词数：1185；图片：6
 
 ## /products/metal-electrolysis/nh-met20-5000-9.html
 - title（50）：NH-MET20-5000-9 20 V 5000 A foil etching rectifier
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1205；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-14.html
 - title（55）：NH-MET280-10000-14 280 V 10000 A manganese EW rectifier
@@ -1789,7 +1789,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met36-10000.html
 - title（58）：NH-MET36-10000 360 kW 36 V / 10000 A Metals Electrowinning
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1221；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000-7.html
 - title（51）：NH-MET24-20000-7 24 V 20000 A copper foil rectifier
@@ -1807,7 +1807,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1193；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met24-5000-6.html
 - title（58）：NH-MET24-5000-6 120 kW 24 V / 5000 A Metals Electrowinning
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-5000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-24.html
 - title（53）：NH-MET300-8000-24 300 V 8000 A manganese EW rectifier
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-23.html
 - title（53）：NH-MET300-8000-23 300 V 8000 A manganese EW rectifier
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-8.html
 - title（51）：NH-MET12-15000-8 12 V 15000 A copper foil rectifier
@@ -1843,7 +1843,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met100-3000-4.html
 - title（60）：NH-MET100-3000-4 300 kW 100 V / 3000 A Metals Electrowinning
@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1216；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-26.html
 - title（55）：NH-MET24-1000-26 24 V 1000 A electropolishing rectifier
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met12-20000-4.html
 - title（60）：NH-MET12-20000-4 240 kW 12 V / 20000 A Metals Electrowinning
@@ -1870,7 +1870,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/metal-electrolysis/nh-met30-10000-9.html
 - title（53）：NH-MET30-10000-9 30 V 10000 A rare-earth EW rectifier
@@ -1879,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-10000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1211；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met36-5000-2.html
 - title（58）：NH-MET36-5000-2 180 kW 36 V / 5000 A Metals Electrowinning
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1207；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-23.html
 - title（55）：NH-MET20-3000-23 20 V 3000 A electropolishing rectifier
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500-13.html
 - title（44）：NH-MET12-500-13 12 V 500 A zinc EW rectifier
@@ -1906,7 +1906,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1189；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met48-8000.html
 - title（56）：NH-MET48-8000 384 kW 48 V / 8000 A Metals Electrowinning
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met60-500-2.html
 - title（55）：NH-MET60-500-2 30 kW 60 V / 500 A Metals Electrowinning
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met24-3000-3.html
 - title（57）：NH-MET24-3000-3 72 kW 24 V / 3000 A Metals Electrowinning
@@ -1933,7 +1933,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1212；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-2.html
 - title（48）：NH-MET200-10000-2 2000 kW 200 V / 10000 A Metals
@@ -1942,7 +1942,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1215；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/page-3.html
 - title（54）：Metals Electrowinning Rectifiers — p.3 | Nenghua Power
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-18.html
 - title（51）：NH-MET24-4000-18 24 V 4000 A foil etching rectifier
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1197；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met24-8000-2.html
 - title（58）：NH-MET24-8000-2 192 kW 24 V / 8000 A Metals Electrowinning
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1209；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met150-2000-5.html
 - title（54）：NH-MET150-2000-5 150 V 2000 A non-ferrous EW rectifier
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1197；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met100-500-11.html
 - title（46）：NH-MET100-500-11 100 V 500 A zinc EW rectifier
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1197；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-15.html
 - title（55）：NH-MET20-3000-15 20 V 3000 A electropolishing rectifier
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-12.html
 - title（55）：NH-MET500-16000-12 500 V 16000 A chlor-alkali rectifier
@@ -2014,7 +2014,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1186；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met12-1000-2.html
 - title（57）：NH-MET12-1000-2 12 kW 12 V / 1000 A Metals Electrowinning
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met100-2000-4.html
 - title（60）：NH-MET100-2000-4 200 kW 100 V / 2000 A Metals Electrowinning
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/
 - title（48）：Metals Electrowinning Rectifiers - Nenghua Power
@@ -2050,7 +2050,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met12-10000.html
 - title（58）：NH-MET12-10000 120 kW 12 V / 10000 A Metals Electrowinning
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/metal-electrolysis/nh-met100-3000-2.html
 - title（60）：NH-MET100-3000-2 300 kW 100 V / 3000 A Metals Electrowinning
@@ -2068,7 +2068,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-18.html
 - title（55）：NH-MET500-16000-18 500 V 16000 A chlor-alkali rectifier
@@ -2077,7 +2077,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000-2.html
 - title（60）：NH-MET24-20000-2 480 kW 24 V / 20000 A Metals Electrowinning
@@ -2086,7 +2086,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-18.html
 - title（55）：NH-MET280-10000-18 280 V 10000 A manganese EW rectifier
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met60-8000-4.html
 - title（58）：NH-MET60-8000-4 480 kW 60 V / 8000 A Metals Electrowinning
@@ -2104,7 +2104,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-10.html
 - title（55）：NH-MET280-10000-10 280 V 10000 A manganese EW rectifier
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met48-20000-6.html
 - title（49）：NH-MET48-20000-6 48 V 20000 A copper EW rectifier
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-20000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met60-5000-6.html
 - title（49）：NH-MET60-5000-6 60 V 5000 A copper foil rectifier
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-5000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1193；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met24-15000-3.html
 - title（52）：NH-MET24-15000-3 24 V 15000 A electrolysis rectifier
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1201；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met100-2000-6.html
 - title（49）：NH-MET100-2000-6 100 V 2000 A copper EW rectifier
@@ -2149,7 +2149,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1195；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met8-2000-2.html
 - title（55）：NH-MET8-2000-2 16 kW 8 V / 2000 A Metals Electrowinning
@@ -2158,7 +2158,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met8-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met8-3000.html
 - title（53）：NH-MET8-3000 24 kW 8 V / 3000 A Metals Electrowinning
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met8-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1204；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met150-1000.html
 - title（58）：NH-MET150-1000 150 kW 150 V / 1000 A Metals Electrowinning
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1217；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-7.html
 - title（54）：NH-MET280-10000-7 280 V 10000 A manganese EW rectifier
@@ -2185,7 +2185,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1210；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-8.html
 - title（50）：NH-MET48-3000-8 48 V 3000 A manganese EW rectifier
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1198；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-19.html
 - title（55）：NH-MET20-3000-19 20 V 3000 A electropolishing rectifier
@@ -2203,7 +2203,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1196；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met8-3000-2.html
 - title（52）：NH-MET8-3000-2 8 V 3000 A electropolishing rectifier
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met8-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1192；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met12-5000-7.html
 - title（47）：NH-MET12-5000-7 12 V 5000 A copper EW rectifier
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1188；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000-4.html
 - title（60）：NH-MET24-20000-4 480 kW 24 V / 20000 A Metals Electrowinning
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-4.html
 - title（49）：NH-MET350-15000-4 350 V 15000 A zinc EW rectifier
@@ -2239,7 +2239,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met6-20000.html
 - title（56）：NH-MET6-20000 120 kW 6 V / 20000 A Metals Electrowinning
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met6-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1224；图片：6
 
 ## /products/metal-electrolysis/nh-met36-500-2.html
 - title（55）：NH-MET36-500-2 18 kW 36 V / 500 A Metals Electrowinning
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1213；图片：6
+- 词数：1216；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-290.html
 - title（52）：NH-PWR0003-290 3kW/290V High-Power Rectifier Cabinet
@@ -2266,7 +2266,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-290.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-170.html
 - title（52）：NH-PWR0003-170 3kW/170V High-Power Rectifier Cabinet
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-170.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-950.html
 - title（52）：NH-PWR0003-950 3kW/950V High-Power Rectifier Cabinet
@@ -2284,7 +2284,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-950.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-140.html
 - title（52）：NH-PWR0003-140 3kW/140V High-Power Rectifier Cabinet
@@ -2293,7 +2293,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-140.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1579；图片：6
+- 词数：1582；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-260.html
 - title（52）：NH-PWR0005-260 5kW/260V High-Power Rectifier Cabinet
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-260.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-250.html
 - title（52）：NH-PWR0002-250 2kW/250V High-Power Rectifier Cabinet
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-250.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-250.html
 - title（52）：NH-PWR0001-250 1kW/250V High-Power Rectifier Cabinet
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-250.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-170.html
 - title（52）：NH-PWR0002-170 2kW/170V High-Power Rectifier Cabinet
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-170.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-180.html
 - title（52）：NH-PWR0003-180 3kW/180V High-Power Rectifier Cabinet
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-180.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-500.html
 - title（52）：NH-PWR0003-500 3kW/500V High-Power Rectifier Cabinet
@@ -2347,7 +2347,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-330.html
 - title（52）：NH-PWR0002-330 2kW/330V High-Power Rectifier Cabinet
@@ -2356,7 +2356,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-330.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-440.html
 - title（52）：NH-PWR0002-440 2kW/440V High-Power Rectifier Cabinet
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-440.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-180.html
 - title（52）：NH-PWR0001-180 1kW/180V High-Power Rectifier Cabinet
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-180.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-150.html
 - title（52）：NH-PWR0001-150 1kW/150V High-Power Rectifier Cabinet
@@ -2383,7 +2383,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-150.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-280.html
 - title（52）：NH-PWR0001-280 1kW/280V High-Power Rectifier Cabinet
@@ -2392,7 +2392,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-280.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-220.html
 - title（52）：NH-PWR0005-220 5kW/220V High-Power Rectifier Cabinet
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-220.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1583；图片：6
+- 词数：1586；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-120.html
 - title（52）：NH-PWR0002-120 2kW/120V High-Power Rectifier Cabinet
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-120.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1575；图片：6
+- 词数：1578；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-140.html
 - title（52）：NH-PWR0001-140 1kW/140V High-Power Rectifier Cabinet
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-140.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-150.html
 - title（52）：NH-PWR0005-150 5kW/150V High-Power Rectifier Cabinet
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-150.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1573；图片：6
+- 词数：1576；图片：6
 
 ## /products/power-cabinet/page-4.html
 - title（51）：High-Power Rectifier Cabinets — p.4 | Nenghua Power
@@ -2446,7 +2446,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-260.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-360.html
 - title（52）：NH-PWR0002-360 2kW/360V High-Power Rectifier Cabinet
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-360.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-280.html
 - title（52）：NH-PWR0002-280 2kW/280V High-Power Rectifier Cabinet
@@ -2464,7 +2464,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-280.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-450.html
 - title（52）：NH-PWR0003-450 3kW/450V High-Power Rectifier Cabinet
@@ -2473,7 +2473,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-450.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-550.html
 - title（52）：NH-PWR0002-550 2kW/550V High-Power Rectifier Cabinet
@@ -2482,7 +2482,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-550.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-650.html
 - title（52）：NH-PWR0003-650 3kW/650V High-Power Rectifier Cabinet
@@ -2491,7 +2491,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-650.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-210.html
 - title（52）：NH-PWR0003-210 3kW/210V High-Power Rectifier Cabinet
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-210.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-180.html
 - title（52）：NH-PWR0002-180 2kW/180V High-Power Rectifier Cabinet
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-180.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-490.html
 - title（52）：NH-PWR0003-490 3kW/490V High-Power Rectifier Cabinet
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-490.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-270.html
 - title（52）：NH-PWR0001-270 1kW/270V High-Power Rectifier Cabinet
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-270.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1574；图片：6
+- 词数：1577；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-200.html
 - title（52）：NH-PWR0001-200 1kW/200V High-Power Rectifier Cabinet
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-410.html
 - title（52）：NH-PWR0005-410 5kW/410V High-Power Rectifier Cabinet
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-410.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1570；图片：6
+- 词数：1573；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-480.html
 - title（52）：NH-PWR0003-480 3kW/480V High-Power Rectifier Cabinet
@@ -2554,7 +2554,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-480.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-350.html
 - title（52）：NH-PWR0003-350 3kW/350V High-Power Rectifier Cabinet
@@ -2563,7 +2563,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-150.html
 - title（52）：NH-PWR0003-150 3kW/150V High-Power Rectifier Cabinet
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-150.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-440.html
 - title（52）：NH-PWR0003-440 3kW/440V High-Power Rectifier Cabinet
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-440.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-190.html
 - title（52）：NH-PWR0003-190 3kW/190V High-Power Rectifier Cabinet
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-190.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-750.html
 - title（52）：NH-PWR0002-750 2kW/750V High-Power Rectifier Cabinet
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-750.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-520.html
 - title（52）：NH-PWR0002-520 2kW/520V High-Power Rectifier Cabinet
@@ -2608,7 +2608,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-520.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-160.html
 - title（52）：NH-PWR0001-160 1kW/160V High-Power Rectifier Cabinet
@@ -2617,7 +2617,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-160.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-240.html
 - title（52）：NH-PWR0003-240 3kW/240V High-Power Rectifier Cabinet
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-240.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-110.html
 - title（52）：NH-PWR0002-110 2kW/110V High-Power Rectifier Cabinet
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-520.html
 - title（52）：NH-PWR0003-520 3kW/520V High-Power Rectifier Cabinet
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-520.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-230.html
 - title（52）：NH-PWR0003-230 3kW/230V High-Power Rectifier Cabinet
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-230.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-350.html
 - title（52）：NH-PWR0001-350 1kW/350V High-Power Rectifier Cabinet
@@ -2662,7 +2662,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-240.html
 - title（52）：NH-PWR0002-240 2kW/240V High-Power Rectifier Cabinet
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-240.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-310.html
 - title（52）：NH-PWR0002-310 2kW/310V High-Power Rectifier Cabinet
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-310.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1574；图片：6
+- 词数：1577；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-300.html
 - title（52）：NH-PWR0001-300 1kW/300V High-Power Rectifier Cabinet
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-210.html
 - title（52）：NH-PWR0001-210 1kW/210V High-Power Rectifier Cabinet
@@ -2698,7 +2698,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-210.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-110.html
 - title（52）：NH-PWR0003-110 3kW/110V High-Power Rectifier Cabinet
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-850.html
 - title（52）：NH-PWR0003-850 3kW/850V High-Power Rectifier Cabinet
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-850.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-460.html
 - title（52）：NH-PWR0003-460 3kW/460V High-Power Rectifier Cabinet
@@ -2725,7 +2725,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-460.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-430.html
 - title（52）：NH-PWR0003-430 3kW/430V High-Power Rectifier Cabinet
@@ -2734,7 +2734,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-430.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-310.html
 - title（52）：NH-PWR0003-310 3kW/310V High-Power Rectifier Cabinet
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-310.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-130.html
 - title（52）：NH-PWR0005-130 5kW/130V High-Power Rectifier Cabinet
@@ -2752,7 +2752,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-130.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1573；图片：6
+- 词数：1576；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-340.html
 - title（52）：NH-PWR0003-340 3kW/340V High-Power Rectifier Cabinet
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-340.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-140.html
 - title（52）：NH-PWR0005-140 5kW/140V High-Power Rectifier Cabinet
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-140.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-400.html
 - title（52）：NH-PWR0005-400 5kW/400V High-Power Rectifier Cabinet
@@ -2779,7 +2779,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-400.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1579；图片：6
+- 词数：1582；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-340.html
 - title（52）：NH-PWR0002-340 2kW/340V High-Power Rectifier Cabinet
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-340.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-320.html
 - title（52）：NH-PWR0003-320 3kW/320V High-Power Rectifier Cabinet
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-320.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-700.html
 - title（52）：NH-PWR0002-700 2kW/700V High-Power Rectifier Cabinet
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-700.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-330.html
 - title（52）：NH-PWR0003-330 3kW/330V High-Power Rectifier Cabinet
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-330.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-340.html
 - title（52）：NH-PWR0005-340 5kW/340V High-Power Rectifier Cabinet
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-340.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1573；图片：6
+- 词数：1576；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-160.html
 - title（52）：NH-PWR0003-160 3kW/160V High-Power Rectifier Cabinet
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-160.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-300.html
 - title（52）：NH-PWR0003-300 3kW/300V High-Power Rectifier Cabinet
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-100.html
 - title（52）：NH-PWR0003-100 3kW/100V High-Power Rectifier Cabinet
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1566；图片：6
+- 词数：1569；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-280.html
 - title（52）：NH-PWR0005-280 5kW/280V High-Power Rectifier Cabinet
@@ -2860,7 +2860,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-280.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1573；图片：6
+- 词数：1576；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-1000.html
 - title（54）：NH-PWR0003-1000 3kW/1000V High-Power Rectifier Cabinet
@@ -2869,7 +2869,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-260.html
 - title（52）：NH-PWR0003-260 3kW/260V High-Power Rectifier Cabinet
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-260.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-200.html
 - title（52）：NH-PWR0003-200 3kW/200V High-Power Rectifier Cabinet
@@ -2887,7 +2887,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-270.html
 - title（52）：NH-PWR0003-270 3kW/270V High-Power Rectifier Cabinet
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-270.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-390.html
 - title（52）：NH-PWR0003-390 3kW/390V High-Power Rectifier Cabinet
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-390.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-420.html
 - title（52）：NH-PWR0002-420 2kW/420V High-Power Rectifier Cabinet
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-420.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-510.html
 - title（52）：NH-PWR0003-510 3kW/510V High-Power Rectifier Cabinet
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-510.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-110.html
 - title（52）：NH-PWR0001-110 1kW/110V High-Power Rectifier Cabinet
@@ -2932,7 +2932,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-220.html
 - title（52）：NH-PWR0002-220 2kW/220V High-Power Rectifier Cabinet
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-220.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-800.html
 - title（52）：NH-PWR0003-800 3kW/800V High-Power Rectifier Cabinet
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-350.html
 - title（52）：NH-PWR0005-350 5kW/350V High-Power Rectifier Cabinet
@@ -2959,7 +2959,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-290.html
 - title（52）：NH-PWR0005-290 5kW/290V High-Power Rectifier Cabinet
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-290.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1577；图片：6
+- 词数：1580；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-360.html
 - title（52）：NH-PWR0005-360 5kW/360V High-Power Rectifier Cabinet
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-360.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1570；图片：6
+- 词数：1573；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-220.html
 - title（52）：NH-PWR0001-220 1kW/220V High-Power Rectifier Cabinet
@@ -2986,7 +2986,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-220.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-240.html
 - title（52）：NH-PWR0001-240 1kW/240V High-Power Rectifier Cabinet
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-240.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-380.html
 - title（52）：NH-PWR0002-380 2kW/380V High-Power Rectifier Cabinet
@@ -3004,7 +3004,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-380.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-290.html
 - title（52）：NH-PWR0001-290 1kW/290V High-Power Rectifier Cabinet
@@ -3013,7 +3013,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-290.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-310.html
 - title（52）：NH-PWR0001-310 1kW/310V High-Power Rectifier Cabinet
@@ -3022,7 +3022,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-310.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-230.html
 - title（52）：NH-PWR0001-230 1kW/230V High-Power Rectifier Cabinet
@@ -3031,7 +3031,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-230.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-270.html
 - title（52）：NH-PWR0005-270 5kW/270V High-Power Rectifier Cabinet
@@ -3040,7 +3040,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-270.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1573；图片：6
+- 词数：1576；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-700.html
 - title（52）：NH-PWR0003-700 3kW/700V High-Power Rectifier Cabinet
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-700.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-120.html
 - title（52）：NH-PWR0005-120 5kW/120V High-Power Rectifier Cabinet
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-120.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-750.html
 - title（52）：NH-PWR0003-750 3kW/750V High-Power Rectifier Cabinet
@@ -3067,7 +3067,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-750.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-380.html
 - title（52）：NH-PWR0005-380 5kW/380V High-Power Rectifier Cabinet
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-380.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1573；图片：6
+- 词数：1576；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-480.html
 - title（52）：NH-PWR0002-480 2kW/480V High-Power Rectifier Cabinet
@@ -3085,7 +3085,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-480.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-470.html
 - title（52）：NH-PWR0003-470 3kW/470V High-Power Rectifier Cabinet
@@ -3094,7 +3094,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-470.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-230.html
 - title（52）：NH-PWR0005-230 5kW/230V High-Power Rectifier Cabinet
@@ -3103,7 +3103,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-230.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1575；图片：6
+- 词数：1578；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-400.html
 - title（52）：NH-PWR0003-400 3kW/400V High-Power Rectifier Cabinet
@@ -3112,7 +3112,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-400.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-300.html
 - title（52）：NH-PWR0005-300 5kW/300V High-Power Rectifier Cabinet
@@ -3121,7 +3121,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1571；图片：6
+- 词数：1574；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-600.html
 - title（52）：NH-PWR0002-600 2kW/600V High-Power Rectifier Cabinet
@@ -3130,7 +3130,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-600.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-190.html
 - title（52）：NH-PWR0001-190 1kW/190V High-Power Rectifier Cabinet
@@ -3139,7 +3139,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-190.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-470.html
 - title（52）：NH-PWR0002-470 2kW/470V High-Power Rectifier Cabinet
@@ -3148,7 +3148,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-470.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-330.html
 - title（52）：NH-PWR0001-330 1kW/330V High-Power Rectifier Cabinet
@@ -3157,7 +3157,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-330.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-390.html
 - title（52）：NH-PWR0001-390 1kW/390V High-Power Rectifier Cabinet
@@ -3166,7 +3166,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-390.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-130.html
 - title（52）：NH-PWR0001-130 1kW/130V High-Power Rectifier Cabinet
@@ -3175,7 +3175,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-130.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-320.html
 - title（52）：NH-PWR0002-320 2kW/320V High-Power Rectifier Cabinet
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-320.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-100.html
 - title（52）：NH-PWR0002-100 2kW/100V High-Power Rectifier Cabinet
@@ -3193,7 +3193,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-1050.html
 - title（54）：NH-PWR0003-1050 3kW/1050V High-Power Rectifier Cabinet
@@ -3202,7 +3202,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-1050.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-300.html
 - title（52）：NH-PWR0002-300 2kW/300V High-Power Rectifier Cabinet
@@ -3211,7 +3211,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-290.html
 - title（52）：NH-PWR0002-290 2kW/290V High-Power Rectifier Cabinet
@@ -3220,7 +3220,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-290.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-390.html
 - title（52）：NH-PWR0005-390 5kW/390V High-Power Rectifier Cabinet
@@ -3229,7 +3229,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-390.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-310.html
 - title（52）：NH-PWR0005-310 5kW/310V High-Power Rectifier Cabinet
@@ -3238,7 +3238,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-310.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1567；图片：6
+- 词数：1570；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-1100.html
 - title（54）：NH-PWR0003-1100 3kW/1100V High-Power Rectifier Cabinet
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-1100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-360.html
 - title（52）：NH-PWR0001-360 1kW/360V High-Power Rectifier Cabinet
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-360.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-390.html
 - title（52）：NH-PWR0002-390 2kW/390V High-Power Rectifier Cabinet
@@ -3265,7 +3265,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-390.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-500.html
 - title（52）：NH-PWR0002-500 2kW/500V High-Power Rectifier Cabinet
@@ -3274,7 +3274,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-600.html
 - title（52）：NH-PWR0003-600 3kW/600V High-Power Rectifier Cabinet
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-600.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-160.html
 - title（52）：NH-PWR0002-160 2kW/160V High-Power Rectifier Cabinet
@@ -3292,7 +3292,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-160.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-380.html
 - title（52）：NH-PWR0001-380 1kW/380V High-Power Rectifier Cabinet
@@ -3301,7 +3301,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-380.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-150.html
 - title（52）：NH-PWR0002-150 2kW/150V High-Power Rectifier Cabinet
@@ -3310,7 +3310,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-150.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/page-2.html
 - title（51）：High-Power Rectifier Cabinets — p.2 | Nenghua Power
@@ -3328,7 +3328,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-400.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-420.html
 - title（52）：NH-PWR0003-420 3kW/420V High-Power Rectifier Cabinet
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-420.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-450.html
 - title（52）：NH-PWR0002-450 2kW/450V High-Power Rectifier Cabinet
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-450.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-160.html
 - title（52）：NH-PWR0005-160 5kW/160V High-Power Rectifier Cabinet
@@ -3355,7 +3355,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-160.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1579；图片：6
+- 词数：1582；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-120.html
 - title（52）：NH-PWR0001-120 1kW/120V High-Power Rectifier Cabinet
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-120.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-130.html
 - title（52）：NH-PWR0002-130 2kW/130V High-Power Rectifier Cabinet
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-130.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-100.html
 - title（52）：NH-PWR0005-100 5kW/100V High-Power Rectifier Cabinet
@@ -3382,7 +3382,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1571；图片：6
+- 词数：1574；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-260.html
 - title（52）：NH-PWR0001-260 1kW/260V High-Power Rectifier Cabinet
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-260.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-200.html
 - title（52）：NH-PWR0002-200 2kW/200V High-Power Rectifier Cabinet
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-350.html
 - title（52）：NH-PWR0002-350 2kW/350V High-Power Rectifier Cabinet
@@ -3409,7 +3409,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-190.html
 - title（52）：NH-PWR0005-190 5kW/190V High-Power Rectifier Cabinet
@@ -3418,7 +3418,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-190.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1571；图片：6
+- 词数：1574；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-170.html
 - title（52）：NH-PWR0001-170 1kW/170V High-Power Rectifier Cabinet
@@ -3427,7 +3427,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-170.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-100.html
 - title（52）：NH-PWR0001-100 1kW/100V High-Power Rectifier Cabinet
@@ -3436,7 +3436,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-430.html
 - title（52）：NH-PWR0002-430 2kW/430V High-Power Rectifier Cabinet
@@ -3445,7 +3445,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-430.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-110.html
 - title（52）：NH-PWR0005-110 5kW/110V High-Power Rectifier Cabinet
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-370.html
 - title（52）：NH-PWR0002-370 2kW/370V High-Power Rectifier Cabinet
@@ -3463,7 +3463,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-370.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-200.html
 - title（52）：NH-PWR0005-200 5kW/200V High-Power Rectifier Cabinet
@@ -3472,7 +3472,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1579；图片：6
+- 词数：1582；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-370.html
 - title（52）：NH-PWR0005-370 5kW/370V High-Power Rectifier Cabinet
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-370.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1570；图片：6
+- 词数：1573；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-1150.html
 - title（54）：NH-PWR0003-1150 3kW/1150V High-Power Rectifier Cabinet
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-1150.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-410.html
 - title（52）：NH-PWR0002-410 2kW/410V High-Power Rectifier Cabinet
@@ -3499,7 +3499,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-410.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-370.html
 - title（52）：NH-PWR0001-370 1kW/370V High-Power Rectifier Cabinet
@@ -3508,7 +3508,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-370.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1574；图片：6
+- 词数：1577；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-140.html
 - title（52）：NH-PWR0002-140 2kW/140V High-Power Rectifier Cabinet
@@ -3517,7 +3517,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-140.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-240.html
 - title（52）：NH-PWR0005-240 5kW/240V High-Power Rectifier Cabinet
@@ -3526,7 +3526,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-240.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1577；图片：6
+- 词数：1580；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-650.html
 - title（52）：NH-PWR0002-650 2kW/650V High-Power Rectifier Cabinet
@@ -3535,7 +3535,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-650.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-490.html
 - title（52）：NH-PWR0002-490 2kW/490V High-Power Rectifier Cabinet
@@ -3544,7 +3544,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-490.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-130.html
 - title（52）：NH-PWR0003-130 3kW/130V High-Power Rectifier Cabinet
@@ -3553,7 +3553,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-130.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1566；图片：6
+- 词数：1569；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-320.html
 - title（52）：NH-PWR0005-320 5kW/320V High-Power Rectifier Cabinet
@@ -3562,7 +3562,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-320.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-120.html
 - title（52）：NH-PWR0003-120 3kW/120V High-Power Rectifier Cabinet
@@ -3571,7 +3571,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-120.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1569；图片：6
+- 词数：1572；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-320.html
 - title（52）：NH-PWR0001-320 1kW/320V High-Power Rectifier Cabinet
@@ -3580,7 +3580,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-320.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-210.html
 - title（52）：NH-PWR0005-210 5kW/210V High-Power Rectifier Cabinet
@@ -3589,7 +3589,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-210.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1571；图片：6
+- 词数：1574；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-460.html
 - title（52）：NH-PWR0002-460 2kW/460V High-Power Rectifier Cabinet
@@ -3598,7 +3598,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-460.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-190.html
 - title（52）：NH-PWR0002-190 2kW/190V High-Power Rectifier Cabinet
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-190.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1572；图片：6
+- 词数：1575；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-170.html
 - title（52）：NH-PWR0005-170 5kW/170V High-Power Rectifier Cabinet
@@ -3616,7 +3616,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-170.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-330.html
 - title（52）：NH-PWR0005-330 5kW/330V High-Power Rectifier Cabinet
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-330.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-270.html
 - title（52）：NH-PWR0002-270 2kW/270V High-Power Rectifier Cabinet
@@ -3634,7 +3634,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-270.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1574；图片：6
+- 词数：1577；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-550.html
 - title（52）：NH-PWR0003-550 3kW/550V High-Power Rectifier Cabinet
@@ -3643,7 +3643,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-550.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0005-250.html
 - title（52）：NH-PWR0005-250 5kW/250V High-Power Rectifier Cabinet
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-250.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1577；图片：6
+- 词数：1580；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-230.html
 - title（52）：NH-PWR0002-230 2kW/230V High-Power Rectifier Cabinet
@@ -3661,7 +3661,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-230.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1574；图片：6
+- 词数：1577；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-280.html
 - title（52）：NH-PWR0003-280 3kW/280V High-Power Rectifier Cabinet
@@ -3670,7 +3670,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-280.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1562；图片：6
+- 词数：1565；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-220.html
 - title（52）：NH-PWR0003-220 3kW/220V High-Power Rectifier Cabinet
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-220.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-360.html
 - title（52）：NH-PWR0003-360 3kW/360V High-Power Rectifier Cabinet
@@ -3688,7 +3688,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-360.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1556；图片：6
+- 词数：1559；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-510.html
 - title（52）：NH-PWR0002-510 2kW/510V High-Power Rectifier Cabinet
@@ -3697,7 +3697,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-510.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/page-3.html
 - title（51）：High-Power Rectifier Cabinets — p.3 | Nenghua Power
@@ -3715,7 +3715,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0005-180.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1573；图片：6
+- 词数：1576；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-250.html
 - title（52）：NH-PWR0003-250 3kW/250V High-Power Rectifier Cabinet
@@ -3724,7 +3724,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-250.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/power-cabinet/
 - title（45）：High-Power Rectifier Cabinets - Nenghua Power
@@ -3742,7 +3742,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-380.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0002-210.html
 - title（52）：NH-PWR0002-210 2kW/210V High-Power Rectifier Cabinet
@@ -3751,7 +3751,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-210.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1565；图片：6
+- 词数：1568；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-900.html
 - title（52）：NH-PWR0003-900 3kW/900V High-Power Rectifier Cabinet
@@ -3760,7 +3760,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-900.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1568；图片：6
+- 词数：1571；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-370.html
 - title（52）：NH-PWR0003-370 3kW/370V High-Power Rectifier Cabinet
@@ -3769,7 +3769,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-370.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1578；图片：6
+- 词数：1581；图片：6
 
 ## /products/power-cabinet/nh-pwr0001-340.html
 - title（52）：NH-PWR0001-340 1kW/340V High-Power Rectifier Cabinet
@@ -3778,7 +3778,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-340.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1574；图片：6
+- 词数：1577；图片：6
 
 ## /products/power-cabinet/nh-pwr0003-410.html
 - title（52）：NH-PWR0003-410 3kW/410V High-Power Rectifier Cabinet
@@ -3787,7 +3787,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-410.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1559；图片：6
+- 词数：1562；图片：6
 
 ## /products/military-test/nh-mil5000-0p1a.html
 - title（51）：NH-MIL5000-0.1A 5000 V 0.1 A pulsed power rectifier
@@ -3796,7 +3796,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil5000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1239；图片：6
 
 ## /products/military-test/nh-mil1500-500-3.html
 - title（52）：NH-MIL1500-500-3 750 kW 1500 V / 500 A Military Test
@@ -3805,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/military-test/nh-mil1000-300.html
 - title（61）：NH-MIL1000-300 300 kW 1000 V / 300 A Military Test Rectifiers
@@ -3814,7 +3814,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1000-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/military-test/nh-mil100-300-4.html
 - title（60）：NH-MIL100-300-4 30 kW 100 V / 300 A Military Test Rectifiers
@@ -3823,7 +3823,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/military-test/nh-mil100-100-2.html
 - title（60）：NH-MIL100-100-2 10 kW 100 V / 100 A Military Test Rectifiers
@@ -3832,7 +3832,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/military-test/nh-mil800-200-2.html
 - title（61）：NH-MIL800-200-2 160 kW 800 V / 200 A Military Test Rectifiers
@@ -3841,7 +3841,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil800-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/military-test/nh-mil80-800-2.html
 - title（58）：NH-MIL80-800-2 64 kW 80 V / 800 A Military Test Rectifiers
@@ -3850,7 +3850,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil80-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/military-test/nh-mil80-20-2.html
 - title（57）：NH-MIL80-20-2 1.6 kW 80 V / 20 A Military Test Rectifiers
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil80-20-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/military-test/nh-mil30000-1a.html
 - title（50）：NH-MIL30000-1A 30000 V 1 A military test rectifier
@@ -3868,7 +3868,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil30000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1236；图片：6
 
 ## /products/military-test/nh-mil10000-20ma.html
 - title（54）：NH-MIL10000-20mA 0.2 kW 10000 V / 0.02 A Military Test
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil10000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/military-test/nh-mil60-100.html
 - title（55）：NH-MIL60-100 6 kW 60 V / 100 A Military Test Rectifiers
@@ -3886,7 +3886,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil60-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/military-test/nh-mil10000-2000ma.html
 - title（52）：NH-MIL10000-2000mA 20 kW 10000 V / 2 A Military Test
@@ -3895,7 +3895,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil10000-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1253；图片：6
 
 ## /products/military-test/nh-mil1000-200.html
 - title（61）：NH-MIL1000-200 200 kW 1000 V / 200 A Military Test Rectifiers
@@ -3904,7 +3904,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1000-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/military-test/nh-mil1500-0p05a.html
 - title（53）：NH-MIL1500-0.05A 1500 V 0.05 A pulsed power rectifier
@@ -3913,7 +3913,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-0p05a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1235；图片：6
 
 ## /products/military-test/nh-mil400-300-2.html
 - title（61）：NH-MIL400-300-2 120 kW 400 V / 300 A Military Test Rectifiers
@@ -3922,7 +3922,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil400-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/military-test/nh-mil100000-1000ma.html
 - title（55）：NH-MIL100000-1000mA 100 kW 100000 V / 1 A Military Test
@@ -3931,7 +3931,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100000-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
+- 词数：1259；图片：6
 
 ## /products/military-test/nh-mil1500-10.html
 - title（58）：NH-MIL1500-10 15 kW 1500 V / 10 A Military Test Rectifiers
@@ -3940,7 +3940,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1260；图片：6
 
 ## /products/military-test/nh-mil800-100.html
 - title（58）：NH-MIL800-100 80 kW 800 V / 100 A Military Test Rectifiers
@@ -3949,7 +3949,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil800-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/military-test/nh-mil80-300.html
 - title（56）：NH-MIL80-300 24 kW 80 V / 300 A Military Test Rectifiers
@@ -3958,7 +3958,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil80-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/military-test/nh-mil5000-10.html
 - title（58）：NH-MIL5000-10 50 kW 5000 V / 10 A Military Test Rectifiers
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil5000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/military-test/nh-mil50000-50ma.html
 - title（54）：NH-MIL50000-50mA 2.5 kW 50000 V / 0.05 A Military Test
@@ -3976,7 +3976,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil50000-50ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/military-test/nh-mil400-50.html
 - title（56）：NH-MIL400-50 20 kW 400 V / 50 A Military Test Rectifiers
@@ -3985,7 +3985,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil400-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/military-test/nh-mil5000-10-2.html
 - title（50）：NH-MIL5000-10-2 5000 V 10 A pulsed power rectifier
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil5000-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/military-test/nh-mil400-500-2.html
 - title（61）：NH-MIL400-500-2 200 kW 400 V / 500 A Military Test Rectifiers
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil400-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
+- 词数：1262；图片：6
 
 ## /products/military-test/nh-mil400-100.html
 - title（58）：NH-MIL400-100 40 kW 400 V / 100 A Military Test Rectifiers
@@ -4012,7 +4012,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil400-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/military-test/nh-mil500-100.html
 - title（58）：NH-MIL500-100 50 kW 500 V / 100 A Military Test Rectifiers
@@ -4021,7 +4021,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil500-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
+- 词数：1245；图片：6
 
 ## /products/military-test/nh-mil100-20.html
 - title（55）：NH-MIL100-20 2 kW 100 V / 20 A Military Test Rectifiers
@@ -4030,7 +4030,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/military-test/nh-mil400-10.html
 - title（55）：NH-MIL400-10 4 kW 400 V / 10 A Military Test Rectifiers
@@ -4039,7 +4039,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil400-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1252；图片：6
 
 ## /products/military-test/nh-mil1500-500.html
 - title（61）：NH-MIL1500-500 750 kW 1500 V / 500 A Military Test Rectifiers
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/military-test/nh-mil12-800.html
 - title（57）：NH-MIL12-800 9.6 kW 12 V / 800 A Military Test Rectifiers
@@ -4057,7 +4057,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil12-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/military-test/nh-mil2000-200ma.html
 - title（52）：NH-MIL2000-200mA 0.4 kW 2000 V / 0.2 A Military Test
@@ -4066,7 +4066,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil2000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/military-test/nh-mil300-1000-2.html
 - title（52）：NH-MIL300-1000-2 300 kW 300 V / 1000 A Military Test
@@ -4075,7 +4075,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil300-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/military-test/nh-mil1500-3000ma.html
 - title（62）：NH-MIL1500-3000mA 4.5 kW 1500 V / 3 A Military Test Rectifiers
@@ -4084,7 +4084,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/military-test/nh-mil100-800.html
 - title（58）：NH-MIL100-800 80 kW 100 V / 800 A Military Test Rectifiers
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/military-test/nh-mil30000-2a.html
 - title（51）：NH-MIL30000-2A 30000 V 2 A radar supplies rectifier
@@ -4102,7 +4102,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil30000-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/military-test/nh-mil5000-0p01a.html
 - title（54）：NH-MIL5000-0.01A 5000 V 0.01 A military test rectifier
@@ -4111,7 +4111,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil5000-0p01a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1228；图片：6
 
 ## /products/military-test/nh-mil60-300.html
 - title（56）：NH-MIL60-300 18 kW 60 V / 300 A Military Test Rectifiers
@@ -4120,7 +4120,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil60-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
+- 词数：1242；图片：6
 
 ## /products/military-test/page-5.html
 - title（46）：Military Test Rectifiers — p.5 | Nenghua Power
@@ -4138,7 +4138,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil50000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
+- 词数：1223；图片：6
 
 ## /products/military-test/page-4.html
 - title（46）：Military Test Rectifiers — p.4 | Nenghua Power
@@ -4156,7 +4156,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil10000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1233；图片：6
 
 ## /products/military-test/nh-mil3000-0p2a.html
 - title（53）：NH-MIL3000-0.2A 3000 V 0.2 A radar supplies rectifier
@@ -4165,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil3000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1239；图片：6
 
 ## /products/military-test/nh-mil50000-1000ma.html
 - title（52）：NH-MIL50000-1000mA 50 kW 50000 V / 1 A Military Test
@@ -4174,7 +4174,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil50000-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/military-test/nh-mil100000-1000ma-3.html
 - title（57）：NH-MIL100000-1000mA-3 100 kW 100000 V / 1 A Military Test
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100000-1000ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/military-test/nh-mil1000-3a.html
 - title（48）：NH-MIL1000-3A 1000 V 3 A military test rectifier
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1000-3a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1238；图片：6
 
 ## /products/military-test/nh-mil2000-0p02a.html
 - title（55）：NH-MIL2000-0.02A 2000 V 0.02 A radar supplies rectifier
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil2000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/military-test/nh-mil200-20.html
 - title（55）：NH-MIL200-20 4 kW 200 V / 20 A Military Test Rectifiers
@@ -4210,7 +4210,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/military-test/nh-mil200-300.html
 - title（58）：NH-MIL200-300 60 kW 200 V / 300 A Military Test Rectifiers
@@ -4219,7 +4219,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
+- 词数：1259；图片：6
 
 ## /products/military-test/nh-mil5000-500ma.html
 - title（52）：NH-MIL5000-500mA 2.5 kW 5000 V / 0.5 A Military Test
@@ -4228,7 +4228,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil5000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/military-test/nh-mil24-100.html
 - title（57）：NH-MIL24-100 2.4 kW 24 V / 100 A Military Test Rectifiers
@@ -4237,7 +4237,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil24-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/military-test/nh-mil2000-3a-2.html
 - title（49）：NH-MIL2000-3A-2 2000 V 3 A pulsed power rectifier
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil2000-3a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
+- 词数：1234；图片：6
 
 ## /products/military-test/nh-mil1500-100ma.html
 - title（53）：NH-MIL1500-100mA 0.15 kW 1500 V / 0.1 A Military Test
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/military-test/nh-mil10000-2a.html
 - title（50）：NH-MIL10000-2A 10000 V 2 A military test rectifier
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil10000-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1237；图片：6
 
 ## /products/military-test/nh-mil200000-0p2a.html
 - title（55）：NH-MIL200000-0.2A 200000 V 0.2 A pulsed power rectifier
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/military-test/nh-mil400-1000.html
 - title（61）：NH-MIL400-1000 400 kW 400 V / 1000 A Military Test Rectifiers
@@ -4282,7 +4282,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil400-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/military-test/nh-mil200-800-2.html
 - title（61）：NH-MIL200-800-2 160 kW 200 V / 800 A Military Test Rectifiers
@@ -4291,7 +4291,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
+- 词数：1247；图片：6
 
 ## /products/military-test/nh-mil30000-3000ma.html
 - title（52）：NH-MIL30000-3000mA 90 kW 30000 V / 3 A Military Test
@@ -4300,7 +4300,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil30000-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1254；图片：6
 
 ## /products/military-test/nh-mil30000-50ma-2.html
 - title（56）：NH-MIL30000-50mA-2 1.5 kW 30000 V / 0.05 A Military Test
@@ -4309,7 +4309,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil30000-50ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1244；图片：6
 
 ## /products/military-test/nh-mil1500-300-2.html
 - title（52）：NH-MIL1500-300-2 450 kW 1500 V / 300 A Military Test
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/military-test/nh-mil30000-0p2a-3.html
 - title（56）：NH-MIL30000-0.2A-3 30000 V 0.2 A military test rectifier
@@ -4327,7 +4327,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil30000-0p2a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 ## /products/military-test/nh-mil800-50.html
 - title（56）：NH-MIL800-50 40 kW 800 V / 50 A Military Test Rectifiers
@@ -4336,7 +4336,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil800-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
+- 词数：1256；图片：6
 
 ## /products/military-test/nh-mil10000-100ma.html
 - title（52）：NH-MIL10000-100mA 1 kW 10000 V / 0.1 A Military Test
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil10000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1243；图片：6
 
 ## /products/military-test/nh-mil3000-10ma-2.html
 - title（55）：NH-MIL3000-10mA-2 0.03 kW 3000 V / 0.01 A Military Test
@@ -4354,7 +4354,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil3000-10ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1250；图片：6
 
 ## /products/military-test/nh-mil200000-50ma.html
 - title（55）：NH-MIL200000-50mA 10 kW 200000 V / 0.05 A Military Test
@@ -4363,7 +4363,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200000-50ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
+- 词数：1258；图片：6
 
 ## /products/military-test/nh-mil1500-3a-2.html
 - title（51）：NH-MIL1500-3A-2 1500 V 3 A radar supplies rectifier
@@ -4372,7 +4372,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-3a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1228；图片：6
 
 ## /products/military-test/nh-mil300-800.html
 - title（59）：NH-MIL300-800 240 kW 300 V / 800 A Military Test Rectifiers
@@ -4381,7 +4381,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil300-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1251；图片：6
 
 ## /products/military-test/nh-mil600-50.html
 - title（56）：NH-MIL600-50 30 kW 600 V / 50 A Military Test Rectifiers
@@ -4390,7 +4390,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil600-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1260；图片：6
 
 ## /products/military-test/nh-mil2000-0p1a.html
 - title（51）：NH-MIL2000-0.1A 2000 V 0.1 A pulsed power rectifier
@@ -4399,7 +4399,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil2000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1228；图片：6
 
 ## /products/military-test/nh-mil30000-0p2a-2.html
 - title（57）：NH-MIL30000-0.2A-2 30000 V 0.2 A radar supplies rectifier
@@ -4408,7 +4408,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil30000-0p2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1227；图片：6
 
 ## /products/military-test/nh-mil200-100-2.html
 - title（60）：NH-MIL200-100-2 20 kW 200 V / 100 A Military Test Rectifiers
@@ -4417,7 +4417,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1246；图片：6
 
 ## /products/military-test/nh-mil1500-0p05a-3.html
 - title（57）：NH-MIL1500-0.05A-3 1500 V 0.05 A radar supplies rectifier
@@ -4426,7 +4426,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-0p05a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1229；图片：6
 
 ## /products/military-test/nh-mil300-1500.html
 - title（61）：NH-MIL300-1500 450 kW 300 V / 1500 A Military Test Rectifiers
@@ -4435,7 +4435,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil300-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
+- 词数：1241；图片：6
 
 ## /products/military-test/nh-mil48-800.html
 - title（58）：NH-MIL48-800 38.4 kW 48 V / 800 A Military Test Rectifiers
@@ -4444,7 +4444,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil48-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
+- 词数：1257；图片：6
 
 ## /products/military-test/nh-mil1000-800-2.html
 - title（52）：NH-MIL1000-800-2 800 kW 1000 V / 800 A Military Test
@@ -4453,7 +4453,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1000-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1260；图片：6
 
 ## /products/military-test/nh-mil1000-20.html
 - title（58）：NH-MIL1000-20 20 kW 1000 V / 20 A Military Test Rectifiers
@@ -4462,7 +4462,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1255；图片：6
 
 ## /products/military-test/nh-mil100-500.html
 - title（58）：NH-MIL100-500 50 kW 100 V / 500 A Military Test Rectifiers
@@ -4471,7 +4471,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1248；图片：6
 
 ## /products/military-test/nh-mil100000-50ma-2.html
 - title（56）：NH-MIL100000-50mA-2 5 kW 100000 V / 0.05 A Military Test
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100000-50ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1240；图片：6
 
 ## /products/military-test/nh-mil200-100.html
 - title（58）：NH-MIL200-100 20 kW 200 V / 100 A Military Test Rectifiers
@@ -4489,7 +4489,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1252；图片：6
 
 ## /products/military-test/nh-mil1500-0p1a-2.html
 - title（54）：NH-MIL1500-0.1A-2 1500 V 0.1 A military test rectifier
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-0p1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1225；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

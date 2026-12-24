@@ -1,31 +1,31 @@
 # Rectifier Power Supply — articles (17/35)
 
-## 6000 A 250 V IGBT water-cooled for (10,000 A / 200 V)
+## 6000 A 250 V IGBT water-cooled (10,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3200-7432.html
 - Section: Selection Guides　Date: 2025-11-06
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V IGBT water-cooled for nickel-cobalt EW #4. 20,000 A at 200 V DC (1000 kW x 4 units)
 
-## 6000 A 250 V SCR phase-control for (11,800 A / 200 V)
+## 6000 A 250 V SCR phase-control (11,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-3201-6823.html
 - Section: Application Cases　Date: 2025-11-07
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #6. 21,800 A at 200 V DC (1000 kW x 5 units)
 
-## 6000 A 250 V IGBT water-cooled for (13,500 A / 200 V)
+## 6000 A 250 V IGBT water-cooled (13,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3202-7432.html
 - Section: Selection Guides　Date: 2025-11-07
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V IGBT water-cooled for nickel-cobalt EW #5. 23,500 A at 200 V DC (1000 kW x 5 units)
 
-## 6000 A 250 V SCR phase-control for (15,200 A / 200 V)
+## 6000 A 250 V SCR phase-control (15,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3203-6823.html
 - Section: Fault & Maintenance　Date: 2025-11-08
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #7. 25,200 A at 200 V DC (1000 kW x 6 units)
 
-## 6000 A 250 V SCR phase-control for (17,000 A / 200 V)
+## 6000 A 250 V SCR phase-control (17,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3204-6823.html
 - Section: Selection Guides　Date: 2025-11-08
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #8. 27,000 A at 200 V DC (1000 kW x 6 units)
 
-## 500 A 15 V SCR phase-control for (1,100 A / 6 V)
+## 500 A 15 V SCR phase-control (1,100 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3205-6764.html
 - Section: Selection Guides　Date: 2025-11-09
 - Summary: electroforming: 500 A 15 V SCR phase-control for electroforming: sizing notes. 990 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
@@ -35,17 +35,17 @@
 - Section: Selection Guides　Date: 2025-11-09
 - Summary: electroforming: 500 A 15 V pulse for electroforming: sizing notes. 1,200 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V high-frequency switching for (1,600 A / 6 V)
+## 500 A 15 V high-frequency switching (1,600 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-foil-3207-5623.html
 - Section: Application Cases　Date: 2025-11-10
 - Summary: electroforming: 500 A 15 V high-frequency switching for electroforming. 1,400 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V high-frequency switching for (1,800 A / 6 V)
+## 500 A 15 V high-frequency switching (1,800 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3208-5623.html
 - Section: Selection Guides　Date: 2025-11-10
 - Summary: electroforming: 500 A 15 V high-frequency switching for electroforming #2. 1,700 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V high-frequency switching for (2,000 A / 6 V)
+## 500 A 15 V high-frequency switching (2,000 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3209-5623.html
 - Section: Selection Guides　Date: 2025-11-11
 - Summary: electroforming: 500 A 15 V high-frequency switching for electroforming #3. 1,900 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
@@ -55,32 +55,32 @@
 - Section: Selection Guides　Date: 2025-11-11
 - Summary: electroforming: 500 A 15 V pulse for electroforming: rating and reserve. 2,100 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V IGBT water-cooled for (2,400 A / 6 V)
+## 500 A 15 V IGBT water-cooled (2,400 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3211-686.html
 - Section: Selection Guides　Date: 2025-11-12
 - Summary: electroforming: 500 A 15 V IGBT water-cooled for electroforming: sizing notes. 2,300 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V high-frequency switching for (2,700 A / 6 V)
+## 500 A 15 V high-frequency switching (2,700 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-foil-3212-5623.html
 - Section: Application Cases　Date: 2025-11-13
 - Summary: electroforming: 500 A 15 V high-frequency switching for electroforming #4. 2,500 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V IGBT water-cooled for (2,900 A / 6 V)
+## 500 A 15 V IGBT water-cooled (2,900 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3213-686.html
 - Section: Technical Q&A　Date: 2025-11-13
 - Summary: electroforming: 500 A 15 V IGBT water-cooled for electroforming. 2,800 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V SCR phase-control for (3,100 A / 6 V)
+## 500 A 15 V SCR phase-control (3,100 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3214-6764.html
 - Section: Fault & Maintenance　Date: 2025-11-14
 - Summary: electroforming: 500 A 15 V SCR phase-control for electroforming: fault checklist. 3,000 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V IGBT water-cooled for (3,300 A / 6 V)
+## 500 A 15 V IGBT water-cooled (3,300 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-foil-3215-686.html
 - Section: Process & Standards　Date: 2025-11-14
 - Summary: electroforming: 500 A 15 V IGBT water-cooled for electroforming: process window. 3,200 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V high-frequency switching for (3,600 A / 6 V)
+## 500 A 15 V high-frequency switching (3,600 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-foil-3216-5623.html
 - Section: Process & Standards　Date: 2025-11-15
 - Summary: electroforming: 500 A 15 V high-frequency switching for electroforming #5. 3,400 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
@@ -90,52 +90,52 @@
 - Section: Application Cases　Date: 2025-11-15
 - Summary: electroforming: 500 A 15 V pulse for electroforming: retrofit notes. 650 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V high-frequency switching for (1,000 A / 6 V)
+## 500 A 15 V high-frequency switching (1,000 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3218-5623.html
 - Section: Fault & Maintenance　Date: 2025-11-16
 - Summary: electroforming: 500 A 15 V high-frequency switching for electroforming #6. 880 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V IGBT water-cooled for (1,200 A / 6 V)
+## 500 A 15 V IGBT water-cooled (1,200 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3219-686.html
 - Section: Selection Guides　Date: 2025-11-16
 - Summary: electroforming: 500 A 15 V IGBT water-cooled for electroforming #2. 1,100 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V SCR phase-control for (1,400 A / 6 V)
+## 500 A 15 V SCR phase-control (1,400 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3220-6764.html
 - Section: Selection Guides　Date: 2025-11-17
 - Summary: electroforming: 500 A 15 V SCR phase-control for electroforming. 1,300 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V SCR phase-control for (1,700 A / 6 V)
+## 500 A 15 V SCR phase-control (1,700 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3221-6764.html
 - Section: Technical Q&A　Date: 2025-11-17
 - Summary: electroforming: 500 A 15 V SCR phase-control for electroforming #2. 1,500 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V pulse for electroforming: how to (1,900 A / 6 V)
+## 500 A 15 V pulse for electroforming: how (1,900 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3222-3658.html
 - Section: Selection Guides　Date: 2025-11-18
 - Summary: electroforming: 500 A 15 V pulse for electroforming: how to choose the rating. 1,800 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V high-frequency switching for (2,100 A / 6 V)
+## 500 A 15 V high-frequency switching (2,100 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-foil-3223-5623.html
 - Section: Application Cases　Date: 2025-11-18
 - Summary: electroforming: 500 A 15 V high-frequency switching for electroforming #7. 2,000 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
 
-## 500 A 15 V IGBT water-cooled for (2,300 A / 6 V)
+## 500 A 15 V IGBT water-cooled (2,300 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3224-686.html
 - Section: Selection Guides　Date: 2025-11-19
 - Summary: electroforming: 500 A 15 V IGBT water-cooled for electroforming #3. 2,200 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V SCR phase-control for (2,600 A / 6 V)
+## 300 A 12 V SCR phase-control (2,600 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-foil-3225-3882.html
 - Section: Application Cases　Date: 2025-11-20
 - Summary: electroforming: 300 A 12 V SCR phase-control for electroforming: retrofit notes. 2,400 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V high-frequency switching for (2,800 A / 6 V)
+## 300 A 12 V high-frequency switching (2,800 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3226-7666.html
 - Section: Selection Guides　Date: 2025-11-20
 - Summary: electroforming: 300 A 12 V high-frequency switching for electroforming. 2,700 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V SCR phase-control for (3,000 A / 6 V)
+## 300 A 12 V SCR phase-control (3,000 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3227-3882.html
 - Section: Selection Guides　Date: 2025-11-21
 - Summary: electroforming: 300 A 12 V SCR phase-control for electroforming: sizing notes. 2,900 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
@@ -145,7 +145,7 @@
 - Section: Process & Standards　Date: 2025-11-21
 - Summary: electroforming: 300 A 12 V pulse for electroforming: process window. 3,100 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V IGBT water-cooled for (3,400 A / 6 V)
+## 300 A 12 V IGBT water-cooled (3,400 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3229-5623.html
 - Section: Selection Guides　Date: 2025-11-22
 - Summary: electroforming: 300 A 12 V IGBT water-cooled for electroforming: sizing notes. 3,300 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
@@ -160,27 +160,27 @@
 - Section: Process & Standards　Date: 2025-11-23
 - Summary: electroforming: 300 A 12 V pulse for electroforming: parameter settings. 760 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V IGBT water-cooled for (1,100 A / 6 V)
+## 300 A 12 V IGBT water-cooled (1,100 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-foil-3232-5623.html
 - Section: Process & Standards　Date: 2025-11-23
 - Summary: electroforming: 300 A 12 V IGBT water-cooled for electroforming: process window. 980 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V SCR phase-control for (1,300 A / 6 V)
+## 300 A 12 V SCR phase-control (1,300 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3233-3882.html
 - Section: Selection Guides　Date: 2025-11-24
 - Summary: electroforming: 300 A 12 V SCR phase-control for electroforming. 1,200 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V IGBT water-cooled for (1,500 A / 6 V)
+## 300 A 12 V IGBT water-cooled (1,500 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3234-5623.html
 - Section: Technical Q&A　Date: 2025-11-24
 - Summary: electroforming: 300 A 12 V IGBT water-cooled for electroforming. 1,400 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V IGBT water-cooled for (1,800 A / 6 V)
+## 300 A 12 V IGBT water-cooled (1,800 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3235-5623.html
 - Section: Selection Guides　Date: 2025-11-25
 - Summary: electroforming: 300 A 12 V IGBT water-cooled for electroforming #2. 1,600 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V IGBT water-cooled for (2,000 A / 6 V)
+## 300 A 12 V IGBT water-cooled (2,000 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3236-5623.html
 - Section: Selection Guides　Date: 2025-11-25
 - Summary: electroforming: 300 A 12 V IGBT water-cooled for electroforming #3. 1,900 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
@@ -190,7 +190,7 @@
 - Section: Application Cases　Date: 2025-11-26
 - Summary: electroforming: 300 A 12 V pulse for electroforming: retrofit notes. 2,100 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V high-frequency switching for (2,400 A / 6 V)
+## 300 A 12 V high-frequency switching (2,400 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3238-7666.html
 - Section: Technical Q&A　Date: 2025-11-27
 - Summary: electroforming: 300 A 12 V high-frequency switching for electroforming #2. 2,300 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
@@ -200,22 +200,22 @@
 - Section: Selection Guides　Date: 2025-11-27
 - Summary: electroforming: 300 A 12 V pulse for electroforming: rating and reserve. 2,500 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V SCR phase-control for (2,900 A / 6 V)
+## 300 A 12 V SCR phase-control (2,900 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3240-3882.html
 - Section: Fault & Maintenance　Date: 2025-11-28
 - Summary: electroforming: 300 A 12 V SCR phase-control for electroforming: fault checklist. 2,800 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V SCR phase-control for (3,100 A / 6 V)
+## 300 A 12 V SCR phase-control (3,100 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3241-3882.html
 - Section: Selection Guides　Date: 2025-11-28
 - Summary: electroforming: 300 A 12 V SCR phase-control for electroforming #2. 3,000 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V IGBT water-cooled for (3,300 A / 6 V)
+## 300 A 12 V IGBT water-cooled (3,300 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-foil-3242-5623.html
 - Section: Application Cases　Date: 2025-11-29
 - Summary: electroforming: 300 A 12 V IGBT water-cooled for electroforming: retrofit notes. 3,200 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V high-frequency switching for (3,500 A / 6 V)
+## 300 A 12 V high-frequency switching (3,500 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3243-7666.html
 - Section: Selection Guides　Date: 2025-11-29
 - Summary: electroforming: 300 A 12 V high-frequency switching for electroforming #3. 3,400 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
@@ -230,22 +230,22 @@
 - Section: Application Cases　Date: 2025-11-30
 - Summary: electroforming: 300 A 12 V SCR phase-control for electroforming #4. 870 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V high-frequency switching for (1,200 A / 6 V)
+## 300 A 12 V high-frequency switching (1,200 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3246-7666.html
 - Section: Fault & Maintenance　Date: 2025-12-01
 - Summary: electroforming: 300 A 12 V high-frequency switching for electroforming #4. 1,100 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V pulse for electroforming: how to (1,400 A / 6 V)
+## 300 A 12 V pulse for electroforming: how (1,400 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3247-5253.html
 - Section: Selection Guides　Date: 2025-12-01
 - Summary: electroforming: 300 A 12 V pulse for electroforming: how to choose the rating. 1,300 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V high-frequency switching for (1,700 A / 6 V)
+## 300 A 12 V high-frequency switching (1,700 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-foil-3248-7666.html
 - Section: Process & Standards　Date: 2025-12-02
 - Summary: electroforming: 300 A 12 V high-frequency switching for electroforming #5. 1,500 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
 
-## 300 A 12 V SCR phase-control for (1,900 A / 6 V)
+## 300 A 12 V SCR phase-control (1,900 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3249-3882.html
 - Section: Selection Guides　Date: 2025-12-02
 - Summary: electroforming: 300 A 12 V SCR phase-control for electroforming #5. 1,800 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
@@ -275,7 +275,7 @@
 - Section: Selection Guides　Date: 2025-12-05
 - Summary: hard chrome plating: 5000 A 12 V SCR phase-control for hard chrome plating. 40,400 A at 12 V DC (500 kW cabinet), sized at 30–60 A/dm².
 
-## 5000 A 12 V high-frequency switching for (130,300 A / 12 V)
+## 5000 A 12 V high-frequency switching (130,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3255-9350.html
 - Section: Application Cases　Date: 2025-12-06
 - Summary: hard chrome plating: 5000 A 12 V high-frequency switching for hard chrome plating. 42,100 A at 12 V DC (500 kW cabinet), sized at 30–60 A/dm².
@@ -320,7 +320,7 @@
 - Section: Application Cases　Date: 2025-12-10
 - Summary: hard chrome plating: 5000 A 12 V IGBT water-cooled for hard chrome: retrofit notes. 55,400 A at 12 V DC (800 kW cabinet)
 
-## 5000 A 12 V high-frequency switching for (13,000 A / 12 V)
+## 5000 A 12 V high-frequency switching (13,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3264-9350.html
 - Section: Selection Guides　Date: 2025-12-11
 - Summary: hard chrome plating: 5000 A 12 V high-frequency switching for hard chrome #2. 57,100 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
@@ -330,7 +330,7 @@
 - Section: Fault & Maintenance　Date: 2025-12-11
 - Summary: hard chrome plating: 5000 A 12 V IGBT water-cooled for hard chrome. 58,700 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
 
-## 5000 A 12 V high-frequency switching for (16,300 A / 12 V)
+## 5000 A 12 V high-frequency switching (16,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3266-9350.html
 - Section: Application Cases　Date: 2025-12-12
 - Summary: hard chrome plating: 5000 A 12 V high-frequency switching for hard chrome #3. 60,400 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
@@ -340,12 +340,12 @@
 - Section: Selection Guides　Date: 2025-12-12
 - Summary: hard chrome plating: 5000 A 12 V pulse for hard chrome: rating and reserve. 62,100 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
 
-## 5000 A 12 V pulse for hard chrome: how to (19,600 A / 12 V)
+## 5000 A 12 V pulse for hard chrome: how (19,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3268-5246.html
 - Section: Selection Guides　Date: 2025-12-13
 - Summary: hard chrome plating: 5000 A 12 V pulse for hard chrome: how to choose the rating. 63,700 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
 
-## 3000 A 15 V high-frequency switching for (21,300 A / 12 V)
+## 3000 A 15 V high-frequency switching (21,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3269-4170.html
 - Section: Application Cases　Date: 2025-12-13
 - Summary: hard chrome plating: 3000 A 15 V high-frequency switching for hard chrome plating. 65,400 A at 12 V DC (1000 kW cabinet)
@@ -375,7 +375,7 @@
 - Section: Selection Guides　Date: 2025-12-16
 - Summary: hard chrome plating: 3000 A 15 V IGBT water-cooled for hard chrome: sizing notes. 73,700 A at 12 V DC (1000 kW cabinet), sized at 30–60 A/dm².
 
-## 3000 A 15 V high-frequency switching for (31,300 A / 12 V)
+## 3000 A 15 V high-frequency switching (31,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3275-4170.html
 - Section: Application Cases　Date: 2025-12-16
 - Summary: hard chrome plating: 3000 A 15 V high-frequency switching for hard chrome. 75,400 A at 12 V DC (1000 kW cabinet), sized at 30–60 A/dm².
@@ -400,7 +400,7 @@
 - Section: Application Cases　Date: 2025-12-19
 - Summary: hard chrome plating: 3000 A 15 V IGBT water-cooled for hard chrome: retrofit notes. 82,000 A at 12 V DC (1000 kW cabinet)
 
-## 3000 A 15 V high-frequency switching for (39,600 A / 12 V)
+## 3000 A 15 V high-frequency switching (39,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3280-4170.html
 - Section: Technical Q&A　Date: 2025-12-19
 - Summary: hard chrome plating: 3000 A 15 V high-frequency switching for hard chrome #2. 83,700 A at 12 V DC (500 kW x 2 units), sized at 30–60 A/dm².
@@ -465,12 +465,12 @@
 - Section: Selection Guides　Date: 2025-12-26
 - Summary: hard chrome plating: 2000 A 18 V pulse for hard chrome plating: sizing notes. 103,700 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
 
-## 2000 A 18 V high-frequency switching for (61,200 A / 12 V)
+## 2000 A 18 V high-frequency switching (61,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3293-9430.html
 - Section: Selection Guides　Date: 2025-12-26
 - Summary: hard chrome plating: 2000 A 18 V high-frequency switching for hard chrome plating. 105,300 A at 12 V DC (800 kW x 2 units)
 
-## 2000 A 18 V high-frequency switching for (62,900 A / 12 V)
+## 2000 A 18 V high-frequency switching (62,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3294-9430.html
 - Section: Selection Guides　Date: 2025-12-27
 - Summary: hard chrome plating: 2000 A 18 V high-frequency switching for hard chrome. 107,000 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
@@ -480,7 +480,7 @@
 - Section: Process & Standards　Date: 2025-12-27
 - Summary: hard chrome plating: 2000 A 18 V SCR phase-control for hard chrome: process window. 108,700 A at 12 V DC (800 kW x 2 units)
 
-## 2000 A 18 V high-frequency switching for (66,200 A / 12 V)
+## 2000 A 18 V high-frequency switching (66,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3296-9430.html
 - Section: Fault & Maintenance　Date: 2025-12-28
 - Summary: hard chrome plating: 2000 A 18 V high-frequency switching for hard chrome #2. 110,300 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
@@ -535,7 +535,7 @@
 - Section: Selection Guides　Date: 2026-01-02
 - Summary: hard chrome plating: 2000 A 18 V SCR phase-control for hard chrome #5. 127,000 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
 
-## 2000 A 18 V high-frequency switching for (84,600 A / 12 V)
+## 2000 A 18 V high-frequency switching (84,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-3307-9430.html
 - Section: Process & Standards　Date: 2026-01-03
 - Summary: hard chrome plating: 2000 A 18 V high-frequency switching for hard chrome #3. 128,700 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
@@ -555,7 +555,7 @@
 - Section: Process & Standards　Date: 2026-01-04
 - Summary: zinc-nickel plating: 1500 A 12 V SCR phase-control for zinc-nickel plating. 7,400 A at 12 V DC (100 kW cabinet), sized at 1–4 A/dm².
 
-## 1500 A 12 V high-frequency switching for (5,100 A / 12 V)
+## 1500 A 12 V high-frequency switching (5,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-3311-7664.html
 - Section: Process & Standards　Date: 2026-01-05
 - Summary: zinc-nickel plating: 1500 A 12 V high-frequency switching for zinc-nickel plating. 170 A at 12 V DC (5 kW cabinet), sized at 1–4 A/dm².
@@ -575,7 +575,7 @@
 - Section: Selection Guides　Date: 2026-01-06
 - Summary: zinc-nickel plating: 1500 A 12 V SCR phase-control for zinc-nickel plating #3. 440 A at 12 V DC (5 kW cabinet), sized at 1–4 A/dm².
 
-## 1500 A 12 V high-frequency switching for (2)
+## 1500 A 12 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-3315-7664.html
 - Section: Process & Standards　Date: 2026-01-07
 - Summary: zinc-nickel plating: 1500 A 12 V high-frequency switching for zinc-nickel plating #2. 540 A at 12 V DC (5 kW cabinet), sized at 1–4 A/dm².
@@ -610,7 +610,7 @@
 - Section: Technical Q&A　Date: 2026-01-10
 - Summary: zinc-nickel plating: 1500 A 12 V pulse for zinc-nickel plating: common questions. 1,100 A at 12 V DC (15 kW cabinet), sized at 1–4 A/dm².
 
-## 1500 A 12 V high-frequency switching for (3)
+## 1500 A 12 V high-frequency switching (3)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3322-7664.html
 - Section: Fault & Maintenance　Date: 2026-01-11
 - Summary: zinc-nickel plating: 1500 A 12 V high-frequency switching for zinc-nickel plating #3. 1,200 A at 12 V DC (15 kW cabinet)
@@ -625,7 +625,7 @@
 - Section: Selection Guides　Date: 2026-01-12
 - Summary: zinc-nickel plating: 1500 A 12 V IGBT water-cooled for zinc-nickel plating #7. 1,400 A at 12 V DC (20 kW cabinet), sized at 1–4 A/dm².
 
-## 1500 A 12 V high-frequency switching for (4)
+## 1500 A 12 V high-frequency switching (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3325-7664.html
 - Section: Application Cases　Date: 2026-01-12
 - Summary: zinc-nickel plating: 1500 A 12 V high-frequency switching for zinc-nickel plating #4. 1,500 A at 12 V DC (20 kW cabinet)
@@ -640,7 +640,7 @@
 - Section: Application Cases　Date: 2026-01-13
 - Summary: zinc-nickel plating: 1500 A 12 V SCR phase-control for zinc-nickel plating #4. 1,600 A at 12 V DC (20 kW cabinet), sized at 1–4 A/dm².
 
-## 1500 A 12 V high-frequency switching for (5)
+## 1500 A 12 V high-frequency switching (5)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3328-7664.html
 - Section: Selection Guides　Date: 2026-01-14
 - Summary: zinc-nickel plating: 1500 A 12 V high-frequency switching for zinc-nickel plating #5. 1,700 A at 12 V DC (20 kW cabinet)
@@ -650,12 +650,12 @@
 - Section: Selection Guides　Date: 2026-01-15
 - Summary: zinc-nickel plating: 1000 A 15 V SCR phase-control for zinc-nickel plating. 1,800 A at 12 V DC (20 kW cabinet), sized at 1–4 A/dm².
 
-## 1000 A 15 V high-frequency switching for (6,800 A / 12 V)
+## 1000 A 15 V high-frequency switching (6,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3330-4542.html
 - Section: Technical Q&A　Date: 2026-01-15
 - Summary: zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating. 1,900 A at 12 V DC (30 kW cabinet), sized at 1–4 A/dm².
 
-## 1000 A 15 V high-frequency switching for (2)
+## 1000 A 15 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3331-4542.html
 - Section: Fault & Maintenance　Date: 2026-01-16
 - Summary: zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating #2. 2,000 A at 12 V DC (30 kW cabinet)
@@ -690,7 +690,7 @@
 - Section: Selection Guides　Date: 2026-01-19
 - Summary: zinc-nickel plating: 1000 A 15 V pulse for zinc-nickel plating: rating and reserve. 2,600 A at 12 V DC (30 kW cabinet), sized at 1–4 A/dm².
 
-## 1000 A 15 V high-frequency switching for (3)
+## 1000 A 15 V high-frequency switching (3)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3338-4542.html
 - Section: Selection Guides　Date: 2026-01-19
 - Summary: zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating #3. 2,700 A at 12 V DC (30 kW cabinet)
@@ -715,7 +715,7 @@
 - Section: Application Cases　Date: 2026-01-22
 - Summary: zinc-nickel plating: 1000 A 15 V IGBT water-cooled for zinc-nickel plating #4. 3,000 A at 12 V DC (50 kW cabinet), sized at 1–4 A/dm².
 
-## 1000 A 15 V high-frequency switching for (4)
+## 1000 A 15 V high-frequency switching (4)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3343-4542.html
 - Section: Application Cases　Date: 2026-01-22
 - Summary: zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating #4. 3,100 A at 12 V DC (50 kW cabinet)
@@ -845,7 +845,7 @@
 - Section: Selection Guides　Date: 2026-02-05
 - Summary: resistance heating: 150 A 400 V IGBT water-cooled for resistance heating #6. 100 A at 300 V DC (30 kW cabinet), sized at 500–5,000 A heater.
 
-## 200 A 220 V high-frequency switching for (400 A / 300 V)
+## 200 A 220 V high-frequency switching (400 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3369-2268.html
 - Section: Application Cases　Date: 2026-02-05
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels. 120 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -865,12 +865,12 @@
 - Section: Process & Standards　Date: 2026-02-07
 - Summary: station DC panels: 200 A 220 V SCR phase-control for station DC panels. 160 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (150 A / 300 V)
+## 200 A 220 V high-frequency switching (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3373-2268.html
 - Section: Application Cases　Date: 2026-02-07
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #2. 170 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (160 A / 300 V)
+## 200 A 220 V high-frequency switching (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3374-2268.html
 - Section: Fault & Maintenance　Date: 2026-02-08
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #3. 180 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -880,42 +880,42 @@
 - Section: Selection Guides　Date: 2026-02-08
 - Summary: station DC panels: 200 A 220 V SCR phase-control for station DC panels #2. 200 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (190 A / 300 V)
+## 200 A 220 V high-frequency switching (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3376-2268.html
 - Section: Application Cases　Date: 2026-02-09
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #4. 210 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (200 A / 300 V)
+## 200 A 220 V high-frequency switching (200 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3377-2268.html
 - Section: Selection Guides　Date: 2026-02-09
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #5. 220 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (210 A / 300 V)
+## 200 A 220 V high-frequency switching (210 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3378-2268.html
 - Section: Selection Guides　Date: 2026-02-10
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #6. 230 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (230 A / 300 V)
+## 200 A 220 V high-frequency switching (230 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3379-2268.html
 - Section: Fault & Maintenance　Date: 2026-02-11
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #7. 250 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (240 A / 300 V)
+## 200 A 220 V high-frequency switching (240 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3380-2268.html
 - Section: Selection Guides　Date: 2026-02-11
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #8. 260 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (250 A / 300 V)
+## 200 A 220 V high-frequency switching (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3381-2268.html
 - Section: Selection Guides　Date: 2026-02-12
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #9. 270 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (270 A / 300 V)
+## 200 A 220 V high-frequency switching (270 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-3382-2268.html
 - Section: Process & Standards　Date: 2026-02-12
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #10. 290 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 220 V high-frequency switching for (280 A / 300 V)
+## 200 A 220 V high-frequency switching (280 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3383-2268.html
 - Section: Selection Guides　Date: 2026-02-13
 - Summary: station DC panels: 200 A 220 V high-frequency switching for station DC panels #11. 300 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -940,7 +940,7 @@
 - Section: Process & Standards　Date: 2026-02-15
 - Summary: station DC panels: 200 A 220 V modular for station DC panels: process window. 350 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 110 V high-frequency switching for (340 A / 300 V)
+## 200 A 110 V high-frequency switching (340 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3388-5311.html
 - Section: Application Cases　Date: 2026-02-15
 - Summary: station DC panels: 200 A 110 V high-frequency switching for station DC panels. 360 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -960,7 +960,7 @@
 - Section: Selection Guides　Date: 2026-02-17
 - Summary: station DC panels: 200 A 110 V modular for station DC panels. 100 A at 300 V DC (30 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 110 V high-frequency switching for (400 A / 300 V)
+## 200 A 110 V high-frequency switching (400 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3392-5311.html
 - Section: Application Cases　Date: 2026-02-18
 - Summary: station DC panels: 200 A 110 V high-frequency switching for station DC panels #2. 120 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
@@ -995,7 +995,7 @@
 - Section: Selection Guides　Date: 2026-02-21
 - Summary: station DC panels: 200 A 110 V SCR phase-control for station DC panels #6. 190 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
-## 200 A 110 V high-frequency switching for (190 A / 300 V)
+## 200 A 110 V high-frequency switching (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3399-5311.html
 - Section: Selection Guides　Date: 2026-02-21
 - Summary: station DC panels: 200 A 110 V high-frequency switching for station DC panels #3. 210 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.

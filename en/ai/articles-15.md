@@ -5,7 +5,7 @@
 - Section: Selection Guides　Date: 2025-04-05
 - Summary: burn-in testing: 200 A 300 V modular for burn-in test: sizing notes. 220 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.
 
-## 200 A 300 V high-frequency switching for (210 A / 300 V)
+## 200 A 300 V high-frequency switching (210 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2801-5293.html
 - Section: Selection Guides　Date: 2025-04-05
 - Summary: burn-in testing: 200 A 300 V high-frequency switching for burn-in test #3. 230 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.
@@ -40,7 +40,7 @@
 - Section: Selection Guides　Date: 2025-04-08
 - Summary: burn-in testing: 200 A 300 V modular for burn-in test: rating and reserve. 310 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
 
-## 100 A 600 V high-frequency switching for (300 A / 300 V)
+## 100 A 600 V high-frequency switching (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2808-7602.html
 - Section: Selection Guides　Date: 2025-04-09
 - Summary: burn-in testing: 100 A 600 V high-frequency switching for burn-in testing. 320 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
@@ -65,7 +65,7 @@
 - Section: Selection Guides　Date: 2025-04-11
 - Summary: burn-in testing: 100 A 600 V SCR phase-control for burn-in testing: sizing notes. 380 A at 300 V DC (150 kW cabinet), sized at 5–50 A per channel.
 
-## 100 A 600 V high-frequency switching for (370 A / 300 V)
+## 100 A 600 V high-frequency switching (370 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-2813-7602.html
 - Section: Process & Standards　Date: 2025-04-12
 - Summary: burn-in testing: 100 A 600 V high-frequency switching for burn-in test. 390 A at 300 V DC (150 kW cabinet), sized at 5–50 A per channel.
@@ -80,17 +80,17 @@
 - Section: Application Cases　Date: 2025-04-13
 - Summary: burn-in testing: 100 A 600 V modular for burn-in testing: retrofit notes. 120 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
 
-## 100 A 600 V high-frequency switching for (110 A / 300 V)
+## 100 A 600 V high-frequency switching (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2816-7602.html
 - Section: Fault & Maintenance　Date: 2025-04-13
 - Summary: burn-in testing: 100 A 600 V high-frequency switching for burn-in test #2. 130 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
 
-## 100 A 600 V high-frequency switching for (120 A / 300 V)
+## 100 A 600 V high-frequency switching (120 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2817-7602.html
 - Section: Technical Q&A　Date: 2025-04-14
 - Summary: burn-in testing: 100 A 600 V high-frequency switching for burn-in test #3. 140 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
 
-## 100 A 600 V high-frequency switching for (130 A / 300 V)
+## 100 A 600 V high-frequency switching (130 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2818-7602.html
 - Section: Selection Guides　Date: 2025-04-14
 - Summary: burn-in testing: 100 A 600 V high-frequency switching for burn-in test #4. 150 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
@@ -105,7 +105,7 @@
 - Section: Application Cases　Date: 2025-04-15
 - Summary: burn-in testing: 100 A 600 V SCR phase-control for burn-in test: retrofit notes. 180 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
 
-## 100 A 600 V high-frequency switching for (170 A / 300 V)
+## 100 A 600 V high-frequency switching (170 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2821-7602.html
 - Section: Selection Guides　Date: 2025-04-16
 - Summary: burn-in testing: 100 A 600 V high-frequency switching for burn-in test #5. 190 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.
@@ -115,12 +115,12 @@
 - Section: Process & Standards　Date: 2025-04-16
 - Summary: burn-in testing: 50 A 1000 V SCR phase-control for burn-in test: process window. 210 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.
 
-## 50 A 1000 V high-frequency switching for (200 A / 300 V)
+## 50 A 1000 V high-frequency switching (200 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2823-528.html
 - Section: Application Cases　Date: 2025-04-17
 - Summary: burn-in testing: 50 A 1000 V high-frequency switching for burn-in testing. 220 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.
 
-## 50 A 1000 V high-frequency switching for (210 A / 300 V)
+## 50 A 1000 V high-frequency switching (210 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2824-528.html
 - Section: Selection Guides　Date: 2025-04-17
 - Summary: burn-in testing: 50 A 1000 V high-frequency switching for burn-in test. 230 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.
@@ -140,12 +140,12 @@
 - Section: Process & Standards　Date: 2025-04-19
 - Summary: burn-in testing: 50 A 1000 V SCR phase-control for burn-in test: efficiency notes. 270 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
 
-## 50 A 1000 V high-frequency switching for (260 A / 300 V)
+## 50 A 1000 V high-frequency switching (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2828-528.html
 - Section: Fault & Maintenance　Date: 2025-04-20
 - Summary: burn-in testing: 50 A 1000 V high-frequency switching for burn-in test #2. 280 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
 
-## 50 A 1000 V high-frequency switching for (280 A / 300 V)
+## 50 A 1000 V high-frequency switching (280 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2829-528.html
 - Section: Selection Guides　Date: 2025-04-20
 - Summary: burn-in testing: 50 A 1000 V high-frequency switching for burn-in test #3. 300 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
@@ -165,7 +165,7 @@
 - Section: Selection Guides　Date: 2025-04-22
 - Summary: burn-in testing: 50 A 1000 V SCR phase-control for burn-in testing: sizing notes. 340 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
 
-## 50 A 1000 V high-frequency switching for (330 A / 300 V)
+## 50 A 1000 V high-frequency switching (330 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2833-528.html
 - Section: Selection Guides　Date: 2025-04-22
 - Summary: burn-in testing: 50 A 1000 V high-frequency switching for burn-in test #4. 350 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
@@ -240,7 +240,7 @@
 - Section: Selection Guides　Date: 2025-04-30
 - Summary: electromagnetic stirring: 500 A 30 V SCR phase-control for EM stirring: sizing notes. 230 A at 300 V DC (75 kW cabinet), sized at 200–2,000 A coil.
 
-## 500 A 30 V IGBT water-cooled for (220 A / 300 V)
+## 500 A 30 V IGBT water-cooled (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2848-2112.html
 - Section: Selection Guides　Date: 2025-04-30
 - Summary: electromagnetic stirring: 500 A 30 V IGBT water-cooled for electromagnetic stirring. 240 A at 300 V DC (75 kW cabinet), sized at 200–2,000 A coil.
@@ -270,7 +270,7 @@
 - Section: Application Cases　Date: 2025-05-03
 - Summary: electromagnetic stirring: 500 A 30 V SCR phase-control for EM stirring: throughput ramp-up. 310 A at 300 V DC (100 kW cabinet)
 
-## 500 A 30 V SCR phase-control for (300 A / 300 V)
+## 500 A 30 V SCR phase-control (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2854-2801.html
 - Section: Selection Guides　Date: 2025-05-04
 - Summary: electromagnetic stirring: 500 A 30 V SCR phase-control for electromagnetic stirring. 320 A at 300 V DC (100 kW cabinet), sized at 200–2,000 A coil.
@@ -310,7 +310,7 @@
 - Section: Application Cases　Date: 2025-05-07
 - Summary: electromagnetic stirring: 300 A 45 V SCR phase-control for EM stirring: throughput ramp-up. 110 A at 300 V DC (30 kW cabinet)
 
-## 300 A 45 V IGBT water-cooled for (110 A / 300 V)
+## 300 A 45 V IGBT water-cooled (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2862-1814.html
 - Section: Selection Guides　Date: 2025-05-08
 - Summary: electromagnetic stirring: 300 A 45 V IGBT water-cooled for electromagnetic stirring. 130 A at 300 V DC (50 kW cabinet), sized at 200–2,000 A coil.
@@ -365,7 +365,7 @@
 - Section: Selection Guides　Date: 2025-05-13
 - Summary: electrocoagulation wastewater: 500 A 24 V pulse for electrocoagulation wastewater: sizing notes. 5,300 A at 60 V DC (300 kW cabinet)
 
-## 500 A 24 V high-frequency switching for (2,200 A / 60 V)
+## 500 A 24 V high-frequency switching (2,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2873-5015.html
 - Section: Selection Guides　Date: 2025-05-14
 - Summary: electrocoagulation wastewater: 500 A 24 V high-frequency switching for electrocoagulation. 5,400 A at 60 V DC (300 kW cabinet)
@@ -385,7 +385,7 @@
 - Section: Process & Standards　Date: 2025-05-16
 - Summary: electrocoagulation wastewater: 500 A 24 V pulse for electrocoagulation: process window. 5,600 A at 60 V DC (300 kW cabinet)
 
-## 500 A 24 V high-frequency switching for (2,500 A / 60 V)
+## 500 A 24 V high-frequency switching (2,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-2877-5015.html
 - Section: Process & Standards　Date: 2025-05-16
 - Summary: electrocoagulation wastewater: 500 A 24 V high-frequency switching for electrocoagulation #2. 5,700 A at 60 V DC (300 kW cabinet)
@@ -395,7 +395,7 @@
 - Section: Selection Guides　Date: 2025-05-17
 - Summary: electrocoagulation wastewater: 500 A 24 V pulse for electrocoagulation: sizing notes. 5,700 A at 60 V DC (300 kW cabinet)
 
-## 500 A 24 V high-frequency switching for (2,600 A / 60 V)
+## 500 A 24 V high-frequency switching (2,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2879-5015.html
 - Section: Fault & Maintenance　Date: 2025-05-17
 - Summary: electrocoagulation wastewater: 500 A 24 V high-frequency switching for electrocoagulation #3. 5,800 A at 60 V DC (500 kW cabinet)
@@ -415,7 +415,7 @@
 - Section: Technical Q&A　Date: 2025-05-19
 - Summary: electrocoagulation wastewater: 500 A 24 V modular for electrocoagulation: common questions. 6,000 A at 60 V DC (500 kW cabinet)
 
-## 500 A 24 V high-frequency switching for (2,900 A / 60 V)
+## 500 A 24 V high-frequency switching (2,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-2883-5015.html
 - Section: Application Cases　Date: 2025-05-19
 - Summary: electrocoagulation wastewater: 500 A 24 V high-frequency switching for electrocoagulation #4. 6,100 A at 60 V DC (500 kW cabinet)
@@ -450,7 +450,7 @@
 - Section: Application Cases　Date: 2025-05-23
 - Summary: electrocoagulation wastewater: 500 A 24 V modular for electrocoagulation: retrofit notes. 6,500 A at 60 V DC (500 kW cabinet)
 
-## 300 A 36 V high-frequency switching for (3,500 A / 60 V)
+## 300 A 36 V high-frequency switching (3,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-2890-761.html
 - Section: Process & Standards　Date: 2025-05-23
 - Summary: electrocoagulation wastewater: 300 A 36 V high-frequency switching for electrocoagulation. 6,600 A at 60 V DC (500 kW cabinet)
@@ -465,7 +465,7 @@
 - Section: Selection Guides　Date: 2025-05-24
 - Summary: electrocoagulation wastewater: 300 A 36 V pulse for electrocoagulation wastewater: sizing notes. 6,800 A at 60 V DC (500 kW cabinet)
 
-## 300 A 36 V high-frequency switching for (3,700 A / 60 V)
+## 300 A 36 V high-frequency switching (3,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2893-761.html
 - Section: Technical Q&A　Date: 2025-05-25
 - Summary: electrocoagulation wastewater: 300 A 36 V high-frequency switching for electrocoagulation #2. 6,800 A at 60 V DC (500 kW cabinet)
@@ -500,12 +500,12 @@
 - Section: Selection Guides　Date: 2025-05-28
 - Summary: electrocoagulation wastewater: 300 A 36 V pulse for electrocoagulation: rating and reserve. 7,300 A at 60 V DC (500 kW cabinet)
 
-## 300 A 36 V high-frequency switching for (4,200 A / 60 V)
+## 300 A 36 V high-frequency switching (4,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2900-761.html
 - Section: Selection Guides　Date: 2025-05-28
 - Summary: electrocoagulation wastewater: 300 A 36 V high-frequency switching for electrocoagulation #3. 7,400 A at 60 V DC (500 kW cabinet)
 
-## 300 A 36 V high-frequency switching for (4,300 A / 60 V)
+## 300 A 36 V high-frequency switching (4,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2901-761.html
 - Section: Selection Guides　Date: 2025-05-29
 - Summary: electrocoagulation wastewater: 300 A 36 V high-frequency switching for electrocoagulation #4. 7,400 A at 60 V DC (500 kW cabinet)
@@ -515,12 +515,12 @@
 - Section: Process & Standards　Date: 2025-05-30
 - Summary: electrocoagulation wastewater: 300 A 36 V modular for electrocoagulation: process window. 7,500 A at 60 V DC (500 kW cabinet)
 
-## 300 A 36 V high-frequency switching for (4,400 A / 60 V)
+## 300 A 36 V high-frequency switching (4,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2903-761.html
 - Section: Selection Guides　Date: 2025-05-30
 - Summary: electrocoagulation wastewater: 300 A 36 V high-frequency switching for electrocoagulation #5. 7,600 A at 60 V DC (500 kW cabinet)
 
-## 200 A 48 V high-frequency switching for (4,500 A / 60 V)
+## 200 A 48 V high-frequency switching (4,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2904-2393.html
 - Section: Selection Guides　Date: 2025-05-31
 - Summary: electrocoagulation wastewater: 200 A 48 V high-frequency switching for electrocoagulation. 7,700 A at 60 V DC (500 kW cabinet)
@@ -540,12 +540,12 @@
 - Section: Selection Guides　Date: 2025-06-01
 - Summary: electrocoagulation wastewater: 200 A 48 V pulse for electrocoagulation: rating and reserve. 7,900 A at 60 V DC (500 kW cabinet)
 
-## 200 A 48 V high-frequency switching for (4,800 A / 60 V)
+## 200 A 48 V high-frequency switching (4,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2908-2393.html
 - Section: Selection Guides　Date: 2025-06-02
 - Summary: electrocoagulation wastewater: 200 A 48 V high-frequency switching for electrocoagulation #2. 8,000 A at 60 V DC (500 kW cabinet)
 
-## 200 A 48 V high-frequency switching for (4,900 A / 60 V)
+## 200 A 48 V high-frequency switching (4,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2909-2393.html
 - Section: Selection Guides　Date: 2025-06-02
 - Summary: electrocoagulation wastewater: 200 A 48 V high-frequency switching for electrocoagulation #3. 230 A at 60 V DC (15 kW cabinet)
@@ -555,7 +555,7 @@
 - Section: Fault & Maintenance　Date: 2025-06-03
 - Summary: electrocoagulation wastewater: 200 A 48 V pulse for electrocoagulation: fault checklist. 300 A at 60 V DC (20 kW cabinet)
 
-## 200 A 48 V high-frequency switching for (5,000 A / 60 V)
+## 200 A 48 V high-frequency switching (5,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-2911-2393.html
 - Section: Application Cases　Date: 2025-06-03
 - Summary: electrocoagulation wastewater: 200 A 48 V high-frequency switching for electrocoagulation #4. 370 A at 60 V DC (30 kW cabinet)
@@ -705,7 +705,7 @@
 - Section: Process & Standards　Date: 2025-06-19
 - Summary: hydrogen electrolysis: 4000 A 75 V IGBT water-cooled for hydrogen: parameter settings. 6,000 A at 300 V DC (1000 kW x 2 units)
 
-## 3000 A 100 V SCR phase-control for (12,000 A / 300 V)
+## 3000 A 100 V SCR phase-control (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-2941-8963.html
 - Section: Application Cases　Date: 2025-06-20
 - Summary: hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: retrofit notes. 12,000 A at 300 V DC (1000 kW x 4 units)
@@ -715,7 +715,7 @@
 - Section: Technical Q&A　Date: 2025-06-20
 - Summary: hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: common questions. 6,000 A at 300 V DC (1000 kW x 2 units)
 
-## 3000 A 100 V IGBT water-cooled for (12,000 A / 300 V)
+## 3000 A 100 V IGBT water-cooled (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-2943-459.html
 - Section: Application Cases　Date: 2025-06-21
 - Summary: hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: retrofit notes. 12,000 A at 300 V DC (1000 kW x 4 units)
@@ -725,7 +725,7 @@
 - Section: Selection Guides　Date: 2025-06-21
 - Summary: hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: sizing notes. 6,000 A at 300 V DC (1000 kW x 2 units)
 
-## 3000 A 100 V SCR phase-control for (2)
+## 3000 A 100 V SCR phase-control (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2945-8963.html
 - Section: Selection Guides　Date: 2025-06-22
 - Summary: hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: rating and reserve. 12,000 A at 300 V DC (1000 kW x 4 units)
@@ -735,7 +735,7 @@
 - Section: Selection Guides　Date: 2025-06-22
 - Summary: hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: sizing notes. 6,000 A at 300 V DC (1000 kW x 2 units)
 
-## 3000 A 100 V IGBT water-cooled for (2)
+## 3000 A 100 V IGBT water-cooled (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2947-459.html
 - Section: Selection Guides　Date: 2025-06-23
 - Summary: hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: rating and reserve. 12,000 A at 300 V DC (1000 kW x 4 units)
@@ -745,7 +745,7 @@
 - Section: Selection Guides　Date: 2025-06-23
 - Summary: hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen electrolysis. 6,000 A at 300 V DC (1000 kW x 2 units)
 
-## 3000 A 100 V IGBT water-cooled for (3)
+## 3000 A 100 V IGBT water-cooled (3)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2949-459.html
 - Section: Technical Q&A　Date: 2025-06-24
 - Summary: hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: common questions. 12,000 A at 300 V DC (1000 kW x 4 units)
@@ -755,7 +755,7 @@
 - Section: Application Cases　Date: 2025-06-24
 - Summary: hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: throughput ramp-up. 6,000 A at 300 V DC (1000 kW x 2 units)
 
-## 3000 A 100 V SCR phase-control for (3)
+## 3000 A 100 V SCR phase-control (3)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2951-8963.html
 - Section: Fault & Maintenance　Date: 2025-06-25
 - Summary: hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: fault checklist. 12,000 A at 300 V DC (1000 kW x 4 units)
@@ -765,7 +765,7 @@
 - Section: Process & Standards　Date: 2025-06-25
 - Summary: hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: process window. 6,000 A at 300 V DC (1000 kW x 2 units)
 
-## 3000 A 100 V IGBT water-cooled for (4)
+## 3000 A 100 V IGBT water-cooled (4)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2953-459.html
 - Section: Fault & Maintenance　Date: 2025-06-26
 - Summary: hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: fault checklist. 12,000 A at 300 V DC (1000 kW x 4 units)
@@ -775,12 +775,12 @@
 - Section: Process & Standards　Date: 2025-06-27
 - Summary: hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: process window. 6,000 A at 300 V DC (1000 kW x 2 units)
 
-## 3000 A 20 V IGBT water-cooled for (16,900 A / 12 V)
+## 3000 A 20 V IGBT water-cooled (16,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2955-6903.html
 - Section: Selection Guides　Date: 2025-06-27
 - Summary: electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing: sizing notes. 43,900 A at 12 V DC (500 kW cabinet)
 
-## 3000 A 20 V high-frequency switching for (17,900 A / 12 V)
+## 3000 A 20 V high-frequency switching (17,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2956-1190.html
 - Section: Fault & Maintenance　Date: 2025-06-28
 - Summary: electropolishing: 3000 A 20 V high-frequency switching for electropolishing. 44,900 A at 12 V DC (500 kW cabinet), sized at 15–40 A/dm².
@@ -790,7 +790,7 @@
 - Section: Selection Guides　Date: 2025-06-28
 - Summary: electropolishing: 3000 A 20 V pulse for electropolishing: sizing notes. 45,900 A at 12 V DC (500 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V IGBT water-cooled for (20,000 A / 12 V)
+## 3000 A 20 V IGBT water-cooled (20,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2958-6903.html
 - Section: Selection Guides　Date: 2025-06-29
 - Summary: electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing. 46,900 A at 12 V DC (500 kW cabinet), sized at 15–40 A/dm².
@@ -800,7 +800,7 @@
 - Section: Selection Guides　Date: 2025-06-29
 - Summary: electropolishing: 3000 A 20 V pulse for electropolishing: rating and reserve. 47,900 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V IGBT water-cooled for (22,000 A / 12 V)
+## 3000 A 20 V IGBT water-cooled (22,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2960-6903.html
 - Section: Technical Q&A　Date: 2025-06-30
 - Summary: electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing #2. 49,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
@@ -810,32 +810,32 @@
 - Section: Selection Guides　Date: 2025-06-30
 - Summary: electropolishing: 3000 A 20 V pulse for electropolishing: how to choose the rating. 50,000 A at 12 V DC (800 kW cabinet)
 
-## 3000 A 20 V high-frequency switching for (24,000 A / 12 V)
+## 3000 A 20 V high-frequency switching (24,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2962-1190.html
 - Section: Selection Guides　Date: 2025-07-01
 - Summary: electropolishing: 3000 A 20 V high-frequency switching for electropolishing #2. 51,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V high-frequency switching for (25,100 A / 12 V)
+## 3000 A 20 V high-frequency switching (25,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2963-1190.html
 - Section: Application Cases　Date: 2025-07-01
 - Summary: electropolishing: 3000 A 20 V high-frequency switching for electropolishing #3. 52,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V high-frequency switching for (26,100 A / 12 V)
+## 3000 A 20 V high-frequency switching (26,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2964-1190.html
 - Section: Selection Guides　Date: 2025-07-02
 - Summary: electropolishing: 3000 A 20 V high-frequency switching for electropolishing #4. 53,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V SCR phase-control for (27,100 A / 12 V)
+## 3000 A 20 V SCR phase-control (27,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2965-698.html
 - Section: Fault & Maintenance　Date: 2025-07-02
 - Summary: electropolishing: 3000 A 20 V SCR phase-control for electropolishing. 54,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V IGBT water-cooled for (28,100 A / 12 V)
+## 3000 A 20 V IGBT water-cooled (28,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2966-6903.html
 - Section: Selection Guides　Date: 2025-07-03
 - Summary: electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing #3. 55,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V SCR phase-control for (29,100 A / 12 V)
+## 3000 A 20 V SCR phase-control (29,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2967-698.html
 - Section: Selection Guides　Date: 2025-07-04
 - Summary: electropolishing: 3000 A 20 V SCR phase-control for electropolishing: sizing notes. 56,100 A at 12 V DC (800 kW cabinet)
@@ -845,57 +845,57 @@
 - Section: Technical Q&A　Date: 2025-07-04
 - Summary: electropolishing: 3000 A 20 V pulse for electropolishing: common questions. 57,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V SCR phase-control for (31,200 A / 12 V)
+## 3000 A 20 V SCR phase-control (31,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2969-698.html
 - Section: Technical Q&A　Date: 2025-07-05
 - Summary: electropolishing: 3000 A 20 V SCR phase-control for electropolishing #2. 58,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V IGBT water-cooled for (32,200 A / 12 V)
+## 3000 A 20 V IGBT water-cooled (32,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2970-6903.html
 - Section: Process & Standards　Date: 2025-07-05
 - Summary: electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing #4. 59,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V SCR phase-control for (33,200 A / 12 V)
+## 3000 A 20 V SCR phase-control (33,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2971-698.html
 - Section: Process & Standards　Date: 2025-07-06
 - Summary: electropolishing: 3000 A 20 V SCR phase-control for electropolishing #3. 60,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V SCR phase-control for (34,200 A / 12 V)
+## 3000 A 20 V SCR phase-control (34,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2972-698.html
 - Section: Application Cases　Date: 2025-07-06
 - Summary: electropolishing: 3000 A 20 V SCR phase-control for electropolishing #4. 61,200 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V high-frequency switching for (35,200 A / 12 V)
+## 3000 A 20 V high-frequency switching (35,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2973-1190.html
 - Section: Technical Q&A　Date: 2025-07-07
 - Summary: electropolishing: 3000 A 20 V high-frequency switching for electropolishing #5. 62,200 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 3000 A 20 V IGBT water-cooled for (36,200 A / 12 V)
+## 3000 A 20 V IGBT water-cooled (36,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2974-6903.html
 - Section: Selection Guides　Date: 2025-07-07
 - Summary: electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing #5. 63,200 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V SCR phase-control for (37,300 A / 12 V)
+## 2000 A 30 V SCR phase-control (37,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2975-2450.html
 - Section: Application Cases　Date: 2025-07-08
 - Summary: electropolishing: 2000 A 30 V SCR phase-control for electropolishing. 64,200 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V SCR phase-control for (38,300 A / 12 V)
+## 2000 A 30 V SCR phase-control (38,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2976-2450.html
 - Section: Selection Guides　Date: 2025-07-08
 - Summary: electropolishing: 2000 A 30 V SCR phase-control for electropolishing: sizing notes. 65,200 A at 12 V DC (800 kW cabinet)
 
-## 2000 A 30 V high-frequency switching for (39,300 A / 12 V)
+## 2000 A 30 V high-frequency switching (39,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2977-1843.html
 - Section: Selection Guides　Date: 2025-07-09
 - Summary: electropolishing: 2000 A 30 V high-frequency switching for electropolishing. 66,200 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V IGBT water-cooled for (40,300 A / 12 V)
+## 2000 A 30 V IGBT water-cooled (40,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2978-5636.html
 - Section: Selection Guides　Date: 2025-07-09
 - Summary: electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing: sizing notes. 67,300 A at 12 V DC (1000 kW cabinet)
 
-## 2000 A 30 V IGBT water-cooled for (41,300 A / 12 V)
+## 2000 A 30 V IGBT water-cooled (41,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2979-5636.html
 - Section: Process & Standards　Date: 2025-07-10
 - Summary: electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing. 68,300 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
@@ -910,12 +910,12 @@
 - Section: Selection Guides　Date: 2025-07-11
 - Summary: electropolishing: 2000 A 30 V pulse for electropolishing: rating and reserve. 70,300 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V high-frequency switching for (44,400 A / 12 V)
+## 2000 A 30 V high-frequency switching (44,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2982-1843.html
 - Section: Fault & Maintenance　Date: 2025-07-12
 - Summary: electropolishing: 2000 A 30 V high-frequency switching for electropolishing #2. 71,300 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V high-frequency switching for (45,400 A / 12 V)
+## 2000 A 30 V high-frequency switching (45,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2983-1843.html
 - Section: Selection Guides　Date: 2025-07-12
 - Summary: electropolishing: 2000 A 30 V high-frequency switching for electropolishing #3. 72,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
@@ -925,7 +925,7 @@
 - Section: Selection Guides　Date: 2025-07-13
 - Summary: electropolishing: 2000 A 30 V pulse for electropolishing: how to choose the rating. 73,400 A at 12 V DC (1000 kW cabinet)
 
-## 2000 A 30 V IGBT water-cooled for (47,400 A / 12 V)
+## 2000 A 30 V IGBT water-cooled (47,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2985-5636.html
 - Section: Process & Standards　Date: 2025-07-13
 - Summary: electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing #2. 74,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
@@ -935,12 +935,12 @@
 - Section: Selection Guides　Date: 2025-07-14
 - Summary: electropolishing: 2000 A 30 V pulse for electropolishing. 75,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V high-frequency switching for (49,500 A / 12 V)
+## 2000 A 30 V high-frequency switching (49,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2987-1843.html
 - Section: Process & Standards　Date: 2025-07-14
 - Summary: electropolishing: 2000 A 30 V high-frequency switching for electropolishing #4. 76,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V IGBT water-cooled for (50,500 A / 12 V)
+## 2000 A 30 V IGBT water-cooled (50,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2988-5636.html
 - Section: Technical Q&A　Date: 2025-07-15
 - Summary: electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing #3. 77,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
@@ -950,37 +950,37 @@
 - Section: Application Cases　Date: 2025-07-15
 - Summary: electropolishing: 2000 A 30 V pulse for electropolishing: retrofit notes. 78,500 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V IGBT water-cooled for (52,500 A / 12 V)
+## 2000 A 30 V IGBT water-cooled (52,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2990-5636.html
 - Section: Selection Guides　Date: 2025-07-16
 - Summary: electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing #4. 79,500 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V SCR phase-control for (53,500 A / 12 V)
+## 2000 A 30 V SCR phase-control (53,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2991-2450.html
 - Section: Technical Q&A　Date: 2025-07-16
 - Summary: electropolishing: 2000 A 30 V SCR phase-control for electropolishing #2. 80,500 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V IGBT water-cooled for (54,600 A / 12 V)
+## 2000 A 30 V IGBT water-cooled (54,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2992-5636.html
 - Section: Selection Guides　Date: 2025-07-17
 - Summary: electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing #5. 81,500 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V SCR phase-control for (55,600 A / 12 V)
+## 2000 A 30 V SCR phase-control (55,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2993-2450.html
 - Section: Selection Guides　Date: 2025-07-18
 - Summary: electropolishing: 2000 A 30 V SCR phase-control for electropolishing #3. 1,700 A at 12 V DC (20 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V high-frequency switching for (56,600 A / 12 V)
+## 2000 A 30 V high-frequency switching (56,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2994-1843.html
 - Section: Selection Guides　Date: 2025-07-18
 - Summary: electropolishing: 2000 A 30 V high-frequency switching for electropolishing #5. 2,700 A at 12 V DC (30 kW cabinet), sized at 15–40 A/dm².
 
-## 2000 A 30 V high-frequency switching for (57,600 A / 12 V)
+## 2000 A 30 V high-frequency switching (57,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-2995-1843.html
 - Section: Application Cases　Date: 2025-07-19
 - Summary: electropolishing: 2000 A 30 V high-frequency switching for electropolishing #6. 3,700 A at 12 V DC (50 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V IGBT water-cooled for (58,600 A / 12 V)
+## 1000 A 24 V IGBT water-cooled (58,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-2996-1174.html
 - Section: Process & Standards　Date: 2025-07-19
 - Summary: electropolishing: 1000 A 24 V IGBT water-cooled for electropolishing. 4,700 A at 12 V DC (75 kW cabinet), sized at 15–40 A/dm².
@@ -990,7 +990,7 @@
 - Section: Application Cases　Date: 2025-07-20
 - Summary: electropolishing: 1000 A 24 V pulse for electropolishing: retrofit notes. 5,700 A at 12 V DC (75 kW cabinet), sized at 15–40 A/dm².
 
-## 1000 A 24 V high-frequency switching for (60,700 A / 12 V)
+## 1000 A 24 V high-frequency switching (60,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2998-4844.html
 - Section: Selection Guides　Date: 2025-07-20
 - Summary: electropolishing: 1000 A 24 V high-frequency switching for electropolishing. 6,800 A at 12 V DC (100 kW cabinet), sized at 15–40 A/dm².

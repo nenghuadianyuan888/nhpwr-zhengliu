@@ -7,7 +7,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6765-5252.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-battery-5562-8973.html
 - title（48）：12 V 30 A stabilised rectifier for cable testing
@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5562-8973.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-anodizing-3020-2739.html
 - title（58）：3000 A 20 V SCR phase-control for colour anodising: sizing
@@ -34,7 +34,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2362-8264.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：919；图片：3
 
 ## /news/guide/guide-pcb-1970-7593.html
 - title（54）：800 A 18 V high-frequency switching for PCB plating #4
@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1970-7593.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：944；图片：3
 
 ## /news/guide/guide-plating-3086-4622.html
 - title（52）：1000 A 12 V SCR phase-control for metal stripping #2
@@ -52,7 +52,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3086-4622.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：925；图片：3
 
 ## /news/guide/guide-battery-5536-3370.html
 - title（50）：380 V 20 A modular rectifier for battery formation
@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5536-3370.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
+- 词数：862；图片：3
 
 ## /news/guide/guide-ec-3915-7033.html
 - title（42）：100 A 24 V modular for cathodic protection
@@ -70,7 +70,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3915-7033.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-anodizing-5198-9090.html
 - title（46）：24 V 300 A three-phase rectifier for anodising
@@ -88,7 +88,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1997-9558.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：966；图片：3
+- 词数：965；图片：3
 
 ## /news/guide/guide-plating-2120-1938.html
 - title（58）：1000 A 12 V pulse for hardware plating: rating and reserve
@@ -97,16 +97,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2120-1938.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：964；图片：3
+- 词数：967；图片：3
 
 ## /news/guide/guide-pcb-1971-2672.html
-- title（56）：800 A 18 V IGBT water-cooled for PCB plating: rating and
+- title（52）：800 A 18 V IGBT water-cooled for PCB plating: rating
 - description（150）：PCB plating: 800 A 18 V IGBT water-cooled for PCB plating: rating and reserve. 1,600 A at 18 V DC (30 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/d
-- h1：800 A 18 V IGBT water-cooled for PCB plating: rating and
+- h1：800 A 18 V IGBT water-cooled for PCB plating: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1971-2672.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：956；图片：3
+- 词数：953；图片：3
 
 ## /news/guide/guide-plating-3290-3336.html
 - title（53）：2000 A 18 V IGBT water-cooled for hard chrome plating
@@ -115,7 +115,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3290-3336.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-ec-6626-6086.html
 - title（58）：800 V 50 A high-voltage rectifier for wastewater treatment
@@ -124,7 +124,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6626-6086.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
+- 词数：845；图片：3
 
 ## /news/guide/guide-battery-4215-9287.html
 - title（44）：36 V 30 A thyristor rectifier for capacitors
@@ -133,7 +133,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4215-9287.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-plating-2031-6933.html
 - title（53）：3000 A 18 V SCR phase-control for hardware plating #2
@@ -142,16 +142,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2031-6933.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：956；图片：3
+- 词数：959；图片：3
 
 ## /news/guide/guide-ec-1784-6162.html
-- title（57）：electrocoagulation rectifier: control interface(retrofit)
+- title（58）：electrocoagulation rectifier: control interface (retrofit)
 - description（149）：electrochemical water treatment — control interface (legacy rectifier retrofit): 7,400 A at 60 V (500 kW single cabinet) for a 3708 dm² load at 20.0,
-- h1：electrocoagulation rectifier: control interface(retrofit)
+- h1：electrocoagulation rectifier: control interface (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-1784-6162.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：931；图片：3
 
 ## /news/guide/guide-cu-5776-400.html
 - title（44）：12 V 150 A pulsed rectifier for electrolysis
@@ -160,7 +160,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5776-400.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-plating-5650-8514.html
 - title（59）：60 V 200 A stabilised rectifier for metal surface finishing
@@ -169,7 +169,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5650-8514.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
+- 词数：856；图片：3
 
 ## /news/guide/guide-ec-2523-3860.html
 - title（53）：1000 A 12 V pulse for electro-oxidation: sizing notes
@@ -178,7 +178,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2523-3860.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
+- 词数：906；图片：3
 
 ## /news/guide/guide-plating-3868-3594.html
 - title（56）：4000 A 24 V IGBT water-cooled for aluminium foil etching
@@ -187,7 +187,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3868-3594.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：919；图片：3
 
 ## /news/guide/guide-anodizing-6091-6688.html
 - title（58）：48V 2,000A electrolysis rectifier - Rectifier Power Supply
@@ -214,7 +214,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4744-6442.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
+- 词数：851；图片：3
 
 ## /news/guide/guide-battery-2746-4764.html
 - title（56）：200 A 400 V high-frequency switching for e-coat lines #6
@@ -223,7 +223,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2746-4764.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：917；图片：3
 
 ## /news/guide/guide-plating-2033-39.html
 - title（60）：3000 A 18 V high-frequency switching for hardware plating #4
@@ -232,7 +232,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2033-39.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
+- 词数：960；图片：3
 
 ## /news/guide/guide-foil-1415-4677.html
 - title（62）：copper foil rectifier: output voltage - Rectifier Power Supply
@@ -259,7 +259,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2177-9430.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
+- 词数：956；图片：3
 
 ## /news/guide/guide-h2-1155-9070.html
 - title（54）：H2 electrolysis rectifier: efficiency and power factor
@@ -268,7 +268,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1155-9070.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：949；图片：3
 
 ## /news/guide/guide-battery-5708-9516.html
 - title（53）：220 V 30 A stabilised rectifier for induction heating
@@ -277,7 +277,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5708-9516.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
+- 词数：859；图片：3
 
 ## /news/guide/guide-plating-6938-3344.html
 - title（38）：380 V 30 A DC rectifier for laboratory
@@ -286,16 +286,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6938-3344.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：834；图片：3
+- 词数：837；图片：3
 
 ## /news/guide/guide-plating-1676-8455.html
-- title（56）：plating rectifier: efficiency and power factor(retrofit)
+- title（57）：plating rectifier: efficiency and power factor (retrofit)
 - description（150）：hardware electroplating — efficiency and power factor (legacy rectifier retrofit): 1,300 A at 12 V (20 kW single cabinet) for a 332 dm² load at 4.0, w
-- h1：plating rectifier: efficiency and power factor(retrofit)
+- h1：plating rectifier: efficiency and power factor (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1676-8455.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- 词数：960；图片：3
 
 ## /news/guide/guide-battery-1400-1474.html
 - title（48）：battery formation rectifier: overload capability
@@ -304,7 +304,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1400-1474.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：932；图片：3
 
 ## /news/guide/guide-battery-4774-760.html
 - title（57）：6 V 1,000 A water-cooled rectifier for continuous casting
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4774-760.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-battery-2485-548.html
 - title（61）：200 A 48 V SCR phase-control for laser supplies: sizing notes
@@ -322,7 +322,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2485-548.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- 词数：933；图片：3
 
 ## /news/guide/guide-battery-3420-2882.html
 - title（51）：30 A 600 V modular for vacuum coating: sizing notes
@@ -331,7 +331,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3420-2882.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：939；图片：3
 
 ## /news/guide/guide-cu-3129-410.html
 - title（57）：15000 A 350 V SCR phase-control for zinc EW: sizing notes
@@ -340,7 +340,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3129-410.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：932；图片：3
 
 ## /news/guide/guide-battery-5267-8096.html
 - title（50）：60 V 300 A three-phase rectifier for machine tools
@@ -349,7 +349,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5267-8096.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：855；图片：3
 
 ## /news/guide/guide-battery-2616-7477.html
 - title（54）：500 A 100 V SCR phase-control for battery pack testing
@@ -358,7 +358,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2616-7477.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：944；图片：3
 
 ## /news/guide/guide-pcb-5600-9435.html
 - title（53）：24 V 300 A stabilised rectifier for PCB manufacturing
@@ -367,7 +367,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-5600-9435.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
+- 词数：862；图片：3
 
 ## /news/guide/guide-ec-2884-2801.html
 - title（41）：500 A 24 V modular for electrocoagulation
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2884-2801.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
+- 词数：898；图片：3
 
 ## /news/guide/guide-battery-5688-718.html
 - title（51）：110 V 50 A stabilised rectifier for electrodialysis
@@ -385,7 +385,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5688-718.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：848；图片：3
+- 词数：849；图片：3
 
 ## /news/guide/guide-foil-3751-5652.html
 - title（49）：20000 A 15 V IGBT water-cooled for copper foil #3
@@ -403,7 +403,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3925-4338.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/page-22.html
 - title（42）：Selection Guides - page 22 - Nenghua Power
@@ -421,7 +421,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1030-3792.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：928；图片：3
 
 ## /news/guide/guide-plating-2027-7561.html
 - title（52）：3000 A 18 V pulse for hardware plating: sizing notes
@@ -430,7 +430,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2027-7561.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：961；图片：3
+- 词数：964；图片：3
 
 ## /news/guide/guide-plating-1190-4195.html
 - title（61）：plating rectifier: control interface - Rectifier Power Supply
@@ -439,25 +439,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1190-4195.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：929；图片：3
 
 ## /news/guide/guide-plating-1656-8165.html
-- title（41）：plating rectifier: power margin(retrofit)
+- title（42）：plating rectifier: power margin (retrofit)
 - description（149）：hardware electroplating — power margin (legacy rectifier retrofit): 10,100 A at 12 V (150 kW single cabinet) for a 2532 dm² load at 4.0, with process
-- h1：plating rectifier: power margin(retrofit)
+- h1：plating rectifier: power margin (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1656-8165.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：944；图片：3
 
 ## /news/guide/guide-chlor-1584-6162.html
-- title（51）：chlor-alkali rectifier: control interface(retrofit)
+- title（52）：chlor-alkali rectifier: control interface (retrofit)
 - description（150）：chlor-alkali electrolysis — control interface (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load
-- h1：chlor-alkali rectifier: control interface(retrofit)
+- h1：chlor-alkali rectifier: control interface (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1584-6162.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：924；图片：3
 
 ## /news/guide/guide-battery-2300-9959.html
 - title（60）：100 A 500 V high-frequency switching for micro-arc oxidation
@@ -466,16 +466,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2300-9959.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：917；图片：3
 
 ## /news/guide/guide-ec-1780-4110.html
-- title（54）：electrocoagulation rectifier: cooling method(retrofit)
+- title（55）：electrocoagulation rectifier: cooling method (retrofit)
 - description（150）：electrochemical water treatment — cooling method (legacy rectifier retrofit): 7,100 A at 60 V (500 kW single cabinet) for a 3560 dm² load at 20.0, wit
-- h1：electrocoagulation rectifier: cooling method(retrofit)
+- h1：electrocoagulation rectifier: cooling method (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-1780-4110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- 词数：915；图片：3
 
 ## /news/guide/guide-battery-2162-6683.html
 - title（52）：4000 A 36 V SCR phase-control for crystal growing #6
@@ -484,7 +484,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2162-6683.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-plating-4249-4642.html
 - title（44）：60 V 30 A thyristor rectifier for laboratory
@@ -493,7 +493,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4249-4642.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：842；图片：3
+- 词数：845；图片：3
 
 ## /news/guide/guide-plating-5438-8741.html
 - title（47）：48 V 100 A modular rectifier for electroplating
@@ -502,7 +502,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5438-8741.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
+- 词数：849；图片：3
 
 ## /news/guide/guide-battery-2378-5372.html
 - title（55）：200 A 24 V high-frequency switching for xenon UV curing
@@ -511,7 +511,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2378-5372.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- 词数：941；图片：3
 
 ## /news/guide/guide-battery-6006-3718.html
 - title（55）：15 V 1,500 A electrolysis rectifier for electrophoretic
@@ -520,7 +520,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6006-3718.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-ec-3900-5865.html
 - title（61）：50 A 50 V high-frequency switching for cathodic protection #8
@@ -529,7 +529,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3900-5865.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：932；图片：3
 
 ## /news/guide/guide-battery-2848-2112.html
 - title（57）：500 A 30 V IGBT water-cooled for electromagnetic stirring
@@ -538,7 +538,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2848-2112.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-cu-3154-7769.html
 - title（62）：10000 A 280 V IGBT water-cooled for manganese EW: sizing notes
@@ -547,7 +547,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3154-7769.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：931；图片：3
 
 ## /news/guide/guide-chlor-2434-8318.html
 - title（51）：16000 A 500 V SCR phase-control for chlor-alkali #5
@@ -556,16 +556,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2434-8318.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-battery-1828-6596.html
-- title（51）：battery formation rectifier: shared tanks(retrofit)
+- title（52）：battery formation rectifier: shared tanks (retrofit)
 - description（149）：battery formation and cycling — shared tanks (legacy rectifier retrofit): 160 A at 300 V (50 kW single cabinet) for a 76 通道 load at 0.1, with process
-- h1：battery formation rectifier: shared tanks(retrofit)
+- h1：battery formation rectifier: shared tanks (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1828-6596.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：937；图片：3
 
 ## /news/guide/guide-chlor-1090-4195.html
 - title（41）：chlor-alkali rectifier: control interface
@@ -574,21 +574,21 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1090-4195.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：892；图片：3
+- 词数：895；图片：3
 
 ## /news/guide/guide-battery-3563-4241.html
-- title（55）：40 A 600 V modular for magnetron sputtering: rating and
+- title（51）：40 A 600 V modular for magnetron sputtering: rating
 - description（120）：magnetron sputtering: 40 A 600 V modular for magnetron sputtering: rating and reserve. 240 A at 300 V DC (75 kW cabinet)
-- h1：40 A 600 V modular for magnetron sputtering: rating and
+- h1：40 A 600 V modular for magnetron sputtering: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3563-4241.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：928；图片：3
 
 ## /news/guide/guide-cu-3127-7314.html
-- title（55）：15000 A 350 V IGBT water-cooled for zinc EW: rating and
+- title（51）：15000 A 350 V IGBT water-cooled for zinc EW: rating
 - description（126）：zinc electrowinning: 15000 A 350 V IGBT water-cooled for zinc EW: rating and reserve. 22,000 A at 200 V DC (1000 kW x 5 units)
-- h1：15000 A 350 V IGBT water-cooled for zinc EW: rating and
+- h1：15000 A 350 V IGBT water-cooled for zinc EW: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3127-7314.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3312-8196.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-battery-4015-1613.html
 - title（53）：36 V 200 A high-frequency rectifier for machine tools
@@ -610,7 +610,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4015-1613.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
+- 词数：859；图片：3
 
 ## /news/guide/guide-h2-2935-3898.html
 - title（62）：4000 A 75 V SCR phase-control for hydrogen: rating and reserve
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2935-3898.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：934；图片：3
 
 ## /news/guide/guide-plating-5139-5387.html
 - title（50）：380 V 20 A air-cooled rectifier for electroplating
@@ -628,16 +628,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5139-5387.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-chlor-1940-5291.html
-- title（49）：chlor-alkali rectifier: rated current(multi-tank)
+- title（50）：chlor-alkali rectifier: rated current (multi-tank)
 - description（150）：chlor-alkali electrolysis — rated current (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4
-- h1：chlor-alkali rectifier: rated current(multi-tank)
+- h1：chlor-alkali rectifier: rated current (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1940-5291.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-battery-6593-2520.html
 - title（48）：600 V 80 A high-voltage rectifier for capacitors
@@ -646,16 +646,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6593-2520.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-pcb-1700-4110.html
-- title（47）：PCB plating rectifier: cooling method(retrofit)
+- title（48）：PCB plating rectifier: cooling method (retrofit)
 - description（150）：PCB copper plating — cooling method (legacy rectifier retrofit): 1,900 A at 18 V (30 kW single cabinet) for a 540 dm² load at 3.5, with process window
-- h1：PCB plating rectifier: cooling method(retrofit)
+- h1：PCB plating rectifier: cooling method (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1700-4110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- 词数：937；图片：3
 
 ## /news/guide/guide-anodizing-5305-5837.html
 - title（47）：110 V 200 A three-phase rectifier for anodising
@@ -673,7 +673,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4754-4327.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-ec-3916-7033.html
 - title（45）：100 A 24 V modular for cathodic protection #2
@@ -682,7 +682,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3916-7033.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：924；图片：3
 
 ## /news/guide/guide-battery-2316-671.html
 - title（52）：50 A 600 V SCR phase-control for micro-arc oxidation
@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2316-671.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-plating-2176-9430.html
 - title（60）：2000 A 18 V high-frequency switching for plating on plastics
@@ -700,7 +700,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2176-9430.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
+- 词数：952；图片：3
 
 ## /news/guide/guide-h2-1140-4195.html
 - title（44）：H2 electrolysis rectifier: control interface
@@ -709,16 +709,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1140-4195.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：928；图片：3
 
 ## /news/guide/guide-pcb-1712-9554.html
-- title（52）：PCB plating rectifier: overload capability(retrofit)
+- title（53）：PCB plating rectifier: overload capability (retrofit)
 - description（150）：PCB copper plating — overload capability (legacy rectifier retrofit): 3,400 A at 18 V (75 kW single cabinet) for a 984 dm² load at 3.5, with process w
-- h1：PCB plating rectifier: overload capability(retrofit)
+- h1：PCB plating rectifier: overload capability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1712-9554.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- 词数：937；图片：3
 
 ## /news/guide/guide-h2-1120-9447.html
 - title（50）：H2 electrolysis rectifier: pulse number and ripple
@@ -727,7 +727,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1120-9447.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
+- 词数：951；图片：3
 
 ## /news/guide/guide-ec-6592-458.html
 - title（59）：600 V 80 A high-voltage rectifier for seawater desalination
@@ -736,7 +736,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6592-458.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
+- 词数：845；图片：3
 
 ## /news/guide/guide-battery-2590-3811.html
 - title（54）：200 A 300 V SCR phase-control for battery pack testing
@@ -745,7 +745,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2590-3811.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：938；图片：3
 
 ## /news/guide/guide-ec-6735-3096.html
 - title（59）：1,500 V 80 A high-voltage rectifier for cathodic protection
@@ -754,16 +754,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6735-3096.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：851；图片：3
 
 ## /news/guide/guide-plating-2227-9289.html
-- title（56）：800 A 12 V pulse for plastics plating: how to choose the
+- title（52）：800 A 12 V pulse for plastics plating: how to choose
 - description（120）：plating on plastics: 800 A 12 V pulse for plastics plating: how to choose the rating. 2,200 A at 12 V DC (30 kW cabinet)
-- h1：800 A 12 V pulse for plastics plating: how to choose the
+- h1：800 A 12 V pulse for plastics plating: how to choose
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2227-9289.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- 词数：956；图片：3
 
 ## /news/guide/guide-battery-6508-4921.html
 - title（45）：110 V 100 A battery charger for photovoltaics
@@ -772,7 +772,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6508-4921.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-battery-4392-5728.html
 - title（52）：36 V 2,000 A high-power rectifier for graphitisation
@@ -781,7 +781,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4392-5728.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-battery-2472-2195.html
 - title（62）：20 A 1000 V SCR phase-control for laser supplies: sizing notes
@@ -790,7 +790,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2472-2195.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：935；图片：3
 
 ## /news/guide/guide-anodizing-4836-4807.html
 - title（47）：24 V 800 A water-cooled rectifier for anodising
@@ -808,7 +808,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3115-7773.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-anodizing-3815-7477.html
 - title（58）：6000 A 20 V high-frequency switching for profile anodising
@@ -826,7 +826,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3099-4401.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：929；图片：3
 
 ## /news/guide/guide-battery-4146-2481.html
 - title（57）：380 V 50 A high-frequency rectifier for induction heating
@@ -835,7 +835,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4146-2481.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
+- 词数：862；图片：3
 
 ## /news/guide/guide-battery-3565-3453.html
 - title（60）：25 A 800 V high-frequency switching for magnetron sputtering
@@ -844,16 +844,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3565-3453.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
+- 词数：922；图片：3
 
 ## /news/guide/guide-h2-1604-7520.html
-- title（51）：H2 electrolysis rectifier: output voltage(retrofit)
+- title（52）：H2 electrolysis rectifier: output voltage (retrofit)
 - description（150）：water electrolysis for hydrogen — output voltage (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² l
-- h1：H2 electrolysis rectifier: output voltage(retrofit)
+- h1：H2 electrolysis rectifier: output voltage (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1604-7520.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：936；图片：3
 
 ## /news/guide/guide-alu-1000-1474.html
 - title（42）：Al smelting rectifier: overload capability
@@ -871,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3945-3218.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-battery-5545-4077.html
 - title（46）：380 V 100 A modular rectifier for rail transit
@@ -880,7 +880,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5545-4077.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-battery-5727-5915.html
 - title（50）：220 V 500 A stabilised rectifier for photovoltaics
@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5727-5915.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
+- 词数：854；图片：3
 
 ## /news/guide/guide-battery-2608-1156.html
 - title（61）：500 A 100 V high-frequency switching for battery pack testing
@@ -898,7 +898,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2608-1156.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：934；图片：3
 
 ## /news/guide/guide-battery-2339-8074.html
 - title（62）：30 A 750 V high-frequency switching for micro-arc oxidation #7
@@ -907,7 +907,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2339-8074.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-plating-3253-9846.html
 - title（55）：5000 A 12 V pulse for hard chrome plating: sizing notes
@@ -916,7 +916,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3253-9846.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-battery-6354-2566.html
 - title（50）：110 V 2,000 A plating rectifier for graphitisation
@@ -925,7 +925,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6354-2566.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-plating-3724-1576.html
 - title（49）：150 A 15 V pulse for diamond wheels: sizing notes
@@ -934,7 +934,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3724-1576.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
+- 词数：924；图片：3
 
 ## /news/guide/guide-battery-2604-1788.html
 - title（56）：200 A 300 V modular for pack testing: rating and reserve
@@ -943,16 +943,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2604-1788.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
+- 词数：950；图片：3
 
 ## /news/guide/guide-plating-1652-6918.html
-- title（46）：plating rectifier: current stability(retrofit)
+- title（47）：plating rectifier: current stability (retrofit)
 - description（150）：hardware electroplating — current stability (legacy rectifier retrofit): 9,500 A at 12 V (150 kW single cabinet) for a 2384 dm² load at 4.0, with proc
-- h1：plating rectifier: current stability(retrofit)
+- h1：plating rectifier: current stability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1652-6918.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：946；图片：3
 
 ## /news/guide/guide-battery-5365-2002.html
 - title（45）：12 V 50 A modular rectifier for machine tools
@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5365-2002.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-pcb-1963-2672.html
 - title（58）：800 A 18 V IGBT water-cooled for PCB plating: sizing notes
@@ -970,7 +970,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1963-2672.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
+- 词数：950；图片：3
 
 ## /news/guide/guide-plating-3867-3011.html
 - title（46）：4000 A 24 V SCR phase-control for foil etching
@@ -979,7 +979,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3867-3011.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：925；图片：3
 
 ## /news/guide/guide-ec-5624-1591.html
 - title（55）：48 V 30 A stabilised rectifier for wastewater treatment
@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5624-1591.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：845；图片：3
+- 词数：844；图片：3
 
 ## /news/guide/guide-plating-5443-5562.html
 - title（43）：48 V 200 A modular rectifier for laboratory
@@ -997,7 +997,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5443-5562.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：838；图片：3
+- 词数：841；图片：3
 
 ## /news/guide/guide-battery-3409-8017.html
 - title（61）：100 A 220 V modular for station DC panels: rating and reserve
@@ -1006,7 +1006,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3409-8017.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：961；图片：3
+- 词数：962；图片：3
 
 ## /news/guide/guide-battery-2336-8074.html
 - title（62）：30 A 750 V high-frequency switching for micro-arc oxidation #5
@@ -1015,16 +1015,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2336-8074.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-battery-3689-6023.html
-- title（57）：500 A 2 V modular for battery charging: how to choose the
+- title（53）：500 A 2 V modular for battery charging: how to choose
 - description（139）：battery charging: 500 A 2 V modular for battery charging: how to choose the rating. 380 A at 300 V DC (150 kW cabinet), sized at 0.1–0.3 C.
-- h1：500 A 2 V modular for battery charging: how to choose the
+- h1：500 A 2 V modular for battery charging: how to choose
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3689-6023.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-plating-3701-4023.html
 - title（54）：200 A 12 V IGBT water-cooled for diamond wheel plating
@@ -1033,16 +1033,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3701-4023.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-h2-1624-6162.html
-- title（54）：H2 electrolysis rectifier: control interface(retrofit)
+- title（55）：H2 electrolysis rectifier: control interface (retrofit)
 - description（150）：water electrolysis for hydrogen — control interface (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m
-- h1：H2 electrolysis rectifier: control interface(retrofit)
+- h1：H2 electrolysis rectifier: control interface (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1624-6162.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：936；图片：3
 
 ## /news/guide/guide-ec-3509-5870.html
 - title（48）：2000 A 60 V IGBT water-cooled for hard anodising
@@ -1051,7 +1051,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3509-5870.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- 词数：913；图片：3
 
 ## /news/guide/guide-anodizing-4140-6236.html
 - title（49）：380 V 20 A high-frequency rectifier for anodising
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3095-4401.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-plating-2123-9835.html
 - title（50）：1000 A 12 V IGBT water-cooled for hardware plating
@@ -1078,7 +1078,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2123-9835.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：958；图片：3
+- 词数：961；图片：3
 
 ## /news/guide/guide-cu-4046-6661.html
 - title（51）：60 V 30 A high-frequency rectifier for electrolysis
@@ -1087,7 +1087,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4046-6661.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- 词数：864；图片：3
 
 ## /news/guide/guide-battery-3383-2268.html
 - title（62）：200 A 220 V high-frequency switching for station DC panels #11
@@ -1096,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3383-2268.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：964；图片：3
+- 词数：965；图片：3
 
 ## /news/guide/guide-battery-2402-3452.html
 - title（59）：150 A 30 V high-frequency switching for xenon and UV curing
@@ -1105,7 +1105,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2402-3452.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：944；图片：3
 
 ## /news/guide/guide-battery-4766-6206.html
 - title（60）：6 V 800 A water-cooled rectifier for electrophoretic coating
@@ -1114,7 +1114,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4766-6206.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
+- 词数：859；图片：3
 
 ## /news/guide/guide-anodizing-2269-9768.html
 - title（61）：2000 A 24 V high-frequency switching for small-part anodising
@@ -1126,13 +1126,13 @@
 - 词数：911；图片：3
 
 ## /news/guide/guide-cu-1510-1899.html
-- title（55）：Cu/Zn electrowinning rectifier: rated current(retrofit)
+- title（56）：Cu/Zn electrowinning rectifier: rated current (retrofit)
 - description（150）：copper and zinc electrowinning — rated current (legacy rectifier retrofit): 15,800 A at 200 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 50 m² l
-- h1：Cu/Zn electrowinning rectifier: rated current(retrofit)
+- h1：Cu/Zn electrowinning rectifier: rated current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1510-1899.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：945；图片：3
 
 ## /news/guide/guide-foil-3769-9894.html
 - title（49）：10000 A 18 V IGBT water-cooled for copper foil #2
@@ -1150,7 +1150,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3399-5311.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
+- 词数：958；图片：3
 
 ## /news/guide/guide-ec-1340-4195.html
 - title（47）：electrocoagulation rectifier: control interface
@@ -1159,12 +1159,12 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-1340-4195.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- 词数：910；图片：3
 
 ## /news/guide/guide-cu-3140-4248.html
-- title（55）：12000 A 400 V IGBT water-cooled for zinc EW: rating and
+- title（51）：12000 A 400 V IGBT water-cooled for zinc EW: rating
 - description（127）：zinc electrowinning: 12000 A 400 V IGBT water-cooled for zinc EW: rating and reserve. 63,000 A at 200 V DC (1000 kW x 13 units)
-- h1：12000 A 400 V IGBT water-cooled for zinc EW: rating and
+- h1：12000 A 400 V IGBT water-cooled for zinc EW: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3140-4248.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
@@ -1177,16 +1177,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2739-4764.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-chlor-1560-1899.html
-- title（47）：chlor-alkali rectifier: rated current(retrofit)
+- title（48）：chlor-alkali rectifier: rated current (retrofit)
 - description（149）：chlor-alkali electrolysis — rated current (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at
-- h1：chlor-alkali rectifier: rated current(retrofit)
+- h1：chlor-alkali rectifier: rated current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1560-1899.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：924；图片：3
 
 ## /news/guide/guide-plating-3277-683.html
 - title（61）：3000 A 15 V pulse for hard chrome plating: rating and reserve
@@ -1195,7 +1195,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3277-683.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-cu-2460-8680.html
 - title（53）：5000 A 200 V SCR phase-control for hydrometallurgy #4
@@ -1204,16 +1204,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2460-8680.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：919；图片：3
 
 ## /news/guide/guide-battery-2312-9959.html
-- title（56）：100 A 500 V high-frequency switching for (160 A / 300 V)
+- title（52）：100 A 500 V high-frequency switching (160 A / 300 V)
 - description（141）：micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #7. 180 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
-- h1：100 A 500 V high-frequency switching for (160 A / 300 V)
+- h1：100 A 500 V high-frequency switching (160 A / 300 V)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2312-9959.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：922；图片：3
 
 ## /news/guide/guide-pcb-2008-4159.html
 - title（54）：500 A 12 V high-frequency switching for PCB plating #4
@@ -1222,7 +1222,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-2008-4159.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- 词数：939；图片：3
 
 ## /news/guide/guide-plating-5171-5654.html
 - title（51）：12 V 100 A three-phase rectifier for electroplating
@@ -1231,7 +1231,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5171-5654.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：844；图片：3
+- 词数：847；图片：3
 
 ## /news/guide/guide-battery-5276-7921.html
 - title（53）：72 V 30 A three-phase rectifier for induction heating
@@ -1240,7 +1240,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5276-7921.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
+- 词数：862；图片：3
 
 ## /news/guide/guide-battery-3572-9940.html
 - title（55）：25 A 800 V pulse for magnetron sputtering: sizing notes
@@ -1249,7 +1249,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3572-9940.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：935；图片：3
 
 ## /news/guide/guide-battery-3930-471.html
 - title（60）：200 A 110 V IGBT water-cooled for electromagnetic separation
@@ -1258,7 +1258,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3930-471.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-battery-2600-3813.html
 - title（50）：200 A 300 V modular for pack testing: sizing notes
@@ -1267,7 +1267,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2600-3813.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
+- 词数：950；图片：3
 
 ## /news/guide/guide-plating-2181-7549.html
 - title（55）：2000 A 18 V pulse for plating on plastics: sizing notes
@@ -1276,7 +1276,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2181-7549.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：965；图片：3
+- 词数：968；图片：3
 
 ## /news/guide/guide-battery-2646-9512.html
 - title（53）：200 A 3 V modular for battery formation: sizing notes
@@ -1285,7 +1285,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2646-9512.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-plating-3713-8673.html
 - title（54）：200 A 12 V high-frequency switching for diamond wheels
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3713-8673.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- 词数：913；图片：3
 
 ## /news/guide/guide-plating-4185-2410.html
 - title（58）：12 V 500 A thyristor rectifier for metal surface finishing
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4185-2410.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-pcb-1987-3846.html
 - title（54）：1000 A 6 V high-frequency switching for PCB plating #2
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1987-3846.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- 词数：939；图片：3
 
 ## /news/guide/guide-battery-5808-552.html
 - title（45）：36 V 20 A pulsed rectifier for heat treatment
@@ -1321,7 +1321,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5808-552.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-plating-4871-901.html
 - title（54）：36 V 3,000 A water-cooled rectifier for electroplating
@@ -1330,7 +1330,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4871-901.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：848；图片：3
+- 词数：851；图片：3
 
 ## /news/guide/guide-plating-5175-1587.html
 - title（47）：12 V 300 A three-phase rectifier for laboratory
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5175-1587.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：836；图片：3
+- 词数：839；图片：3
 
 ## /news/guide/guide-chlor-6054-7586.html
 - title（52）：36 V 2,000 A electrolysis rectifier for chlor-alkali
@@ -1348,16 +1348,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-6054-7586.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：840；图片：3
+- 词数：843；图片：3
 
 ## /news/guide/guide-plating-2984-8303.html
-- title（57）：2000 A 30 V pulse for electropolishing: how to choose the
+- title（53）：2000 A 30 V pulse for electropolishing: how to choose
 - description（121）：electropolishing: 2000 A 30 V pulse for electropolishing: how to choose the rating. 73,400 A at 12 V DC (1000 kW cabinet)
-- h1：2000 A 30 V pulse for electropolishing: how to choose the
+- h1：2000 A 30 V pulse for electropolishing: how to choose
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2984-8303.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
+- 词数：908；图片：3
 
 ## /news/guide/guide-foil-3233-3882.html
 - title（47）：300 A 12 V SCR phase-control for electroforming
@@ -1375,7 +1375,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5472-1900.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-alu-0985-9467.html
 - title（62）：Al smelting rectifier: cooling method - Rectifier Power Supply
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3124-7314.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-battery-2304-7032.html
 - title（56）：100 A 500 V SCR phase-control for micro-arc oxidation #2
@@ -1402,7 +1402,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2304-7032.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-battery-4680-2490.html
 - title（43）：72 V 50 A smart rectifier for cable testing
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4680-2490.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-ec-2506-8190.html
 - title（58）：800 A 24 V pulse for electro-oxidation: rating and reserve
@@ -1420,7 +1420,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2506-8190.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
+- 词数：899；图片：3
 
 ## /news/guide/guide-battery-3439-6435.html
 - title（57）：20 A 800 V high-frequency switching for vacuum coating #2
@@ -1429,7 +1429,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3439-6435.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-plating-4641-8912.html
 - title（41）：48 V 150 A smart rectifier for laboratory
@@ -1438,7 +1438,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4641-8912.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：836；图片：3
+- 词数：839；图片：3
 
 ## /news/guide/guide-battery-5611-4760.html
 - title（46）：36 V 200 A stabilised rectifier for capacitors
@@ -1447,7 +1447,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5611-4760.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-ec-3535-6428.html
 - title（51）：1500 A 80 V SCR phase-control for hard anodising #2
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3535-6428.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- 词数：909；图片：3
 
 ## /news/guide/guide-plating-2034-7561.html
 - title（58）：3000 A 18 V pulse for hardware plating: rating and reserve
@@ -1465,7 +1465,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2034-7561.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：959；图片：3
+- 词数：962；图片：3
 
 ## /news/guide/guide-ec-2502-7191.html
 - title（60）：800 A 24 V high-frequency switching for electro-oxidation #2
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2502-7191.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
+- 词数：902；图片：3
 
 ## /news/guide/guide-battery-3493-7538.html
 - title（57）：20000 A 100 V SCR phase-control for graphitising furnaces
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3493-7538.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：917；图片：3
 
 ## /news/guide/guide-anodizing-4863-3866.html
 - title（47）：36 V 800 A water-cooled rectifier for anodising
@@ -1501,7 +1501,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3919-5404.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-plating-3857-7924.html
 - title（49）：5000 A 20 V SCR phase-control for foil etching #5
@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3857-7924.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-plating-4424-3596.html
 - title（52）：48 V 2,000 A high-power rectifier for electroplating
@@ -1519,16 +1519,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4424-3596.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：847；图片：3
+- 词数：850；图片：3
 
 ## /news/guide/guide-plating-1640-1899.html
-- title（42）：plating rectifier: rated current(retrofit)
+- title（43）：plating rectifier: rated current (retrofit)
 - description（149）：hardware electroplating — rated current (legacy rectifier retrofit): 7,800 A at 12 V (100 kW single cabinet) for a 1940 dm² load at 4.0, with process
-- h1：plating rectifier: rated current(retrofit)
+- h1：plating rectifier: rated current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1640-1899.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：946；图片：3
 
 ## /news/guide/guide-ec-2515-2701.html
 - title（54）：800 A 24 V modular for electro-oxidation: sizing notes
@@ -1537,7 +1537,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2515-2701.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：897；图片：3
+- 词数：896；图片：3
 
 ## /news/guide/guide-battery-3355-1509.html
 - title（55）：200 A 350 V SCR phase-control for resistance heating #6
@@ -1546,7 +1546,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3355-1509.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：917；图片：3
 
 ## /news/guide/guide-battery-4579-485.html
 - title（44）：12 V 300 A smart rectifier for machine tools
@@ -1555,7 +1555,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4579-485.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：855；图片：3
 
 ## /news/guide/guide-h2-1125-8112.html
 - title（44）：H2 electrolysis rectifier: current stability
@@ -1564,7 +1564,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1125-8112.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：935；图片：3
 
 ## /news/guide/guide-battery-6927-6951.html
 - title（41）：220 V 200 A DC rectifier for rail transit
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6927-6951.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-plating-2078-1349.html
 - title（51）：5000 A 6 V pulse for hardware plating: sizing notes
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2078-1349.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：965；图片：3
+- 词数：968；图片：3
 
 ## /news/guide/guide-ec-6601-1774.html
 - title（59）：800 V 10 A high-voltage rectifier for seawater desalination
@@ -1591,16 +1591,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6601-1774.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
+- 词数：845；图片：3
 
 ## /news/guide/guide-pcb-1708-6596.html
-- title（45）：PCB plating rectifier: shared tanks(retrofit)
+- title（46）：PCB plating rectifier: shared tanks (retrofit)
 - description（149）：PCB copper plating — shared tanks (legacy rectifier retrofit): 2,900 A at 18 V (50 kW single cabinet) for a 836 dm² load at 3.5, with process window,
-- h1：PCB plating rectifier: shared tanks(retrofit)
+- h1：PCB plating rectifier: shared tanks (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1708-6596.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- 词数：933；图片：3
 
 ## /news/guide/guide-battery-6694-7636.html
 - title（50）：1,200 V 50 A high-voltage rectifier for capacitors
@@ -1609,7 +1609,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6694-7636.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-plating-3050-158.html
 - title（62）：600 A 24 V high-frequency switching for electrolytic stripping
@@ -1618,7 +1618,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3050-158.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- 词数：914；图片：3
 
 ## /news/guide/guide-cu-3168-3317.html
 - title（61）：8000 A 300 V SCR phase-control for manganese EW: sizing notes
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3168-3317.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：936；图片：3
 
 ## /news/guide/guide-plating-3720-7004.html
 - title（62）：150 A 15 V pulse for diamond wheel plating: rating and reserve
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3720-7004.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：931；图片：3
 
 ## /news/guide/guide-pcb-1976-9601.html
 - title（58）：800 A 18 V pulse for PCB plating: how to choose the rating
@@ -1645,16 +1645,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1976-9601.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：966；图片：3
+- 词数：965；图片：3
 
 ## /news/guide/guide-battery-2851-8724.html
-- title（56）：500 A 30 V SCR phase-control for EM stirring: rating and
+- title（52）：500 A 30 V SCR phase-control for EM stirring: rating
 - description（126）：electromagnetic stirring: 500 A 30 V SCR phase-control for EM stirring: rating and reserve. 280 A at 300 V DC (100 kW cabinet)
-- h1：500 A 30 V SCR phase-control for EM stirring: rating and
+- h1：500 A 30 V SCR phase-control for EM stirring: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2851-8724.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- 词数：934；图片：3
 
 ## /news/guide/guide-battery-3480-3625.html
 - title（59）：25000 A 80 V IGBT water-cooled for graphitising furnaces #3
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3480-3625.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：925；图片：3
 
 ## /news/guide/guide-battery-2332-8074.html
 - title（62）：30 A 750 V high-frequency switching for micro-arc oxidation #2
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2332-8074.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：917；图片：3
 
 ## /news/guide/guide-cu-2444-5336.html
 - title（53）：8000 A 150 V SCR phase-control for hydrometallurgy #4
@@ -1681,7 +1681,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2444-5336.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- 词数：916；图片：3
 
 ## /news/guide/guide-anodizing-3035-9768.html
 - title（53）：2000 A 24 V high-frequency switching for electrolytic
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4681-737.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：844；图片：3
+- 词数：847；图片：3
 
 ## /news/guide/guide-pcb-6840-242.html
 - title（45）：48 V 500 A DC rectifier for PCB manufacturing
@@ -1708,7 +1708,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-6840-242.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
+- 词数：859；图片：3
 
 ## /news/guide/guide-battery-3389-6318.html
 - title（55）：200 A 110 V modular for station DC panels: sizing notes
@@ -1717,7 +1717,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3389-6318.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：972；图片：3
+- 词数：973；图片：3
 
 ## /news/guide/guide-battery-3365-8005.html
 - title（55）：150 A 400 V SCR phase-control for resistance heating #6
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3365-8005.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- 词数：919；图片：3
 
 ## /news/guide/guide-battery-2609-1103.html
 - title（58）：500 A 100 V modular for battery pack testing: sizing notes
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2609-1103.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
+- 词数：953；图片：3
 
 ## /news/guide/guide-battery-3432-2635.html
 - title（57）：30 A 600 V modular for vacuum coating: rating and reserve
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3432-2635.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：942；图片：3
 
 ## /news/guide/guide-battery-6945-9278.html
 - title（42）：380 V 100 A DC rectifier for machine tools
@@ -1753,16 +1753,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6945-9278.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-plating-1664-6162.html
-- title（46）：plating rectifier: control interface(retrofit)
+- title（47）：plating rectifier: control interface (retrofit)
 - description（150）：hardware electroplating — control interface (legacy rectifier retrofit): 11,300 A at 12 V (150 kW single cabinet) for a 2828 dm² load at 4.0, with pro
-- h1：plating rectifier: control interface(retrofit)
+- h1：plating rectifier: control interface (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1664-6162.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：946；图片：3
 
 ## /news/guide/guide-plating-2352-4513.html
 - title（60）：2000 A 12 V pulse for hypochlorite: how to choose the rating
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2352-4513.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：931；图片：3
 
 ## /news/guide/guide-battery-2752-2917.html
 - title（51）：100 A 200 V pulse for electrodialysis: sizing notes
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2752-2917.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- 词数：914；图片：3
 
 ## /news/guide/guide-battery-2740-8963.html
 - title（48）：200 A 400 V pulse for e-coat lines: sizing notes
@@ -1789,7 +1789,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2740-8963.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：925；图片：3
 
 ## /news/guide/guide-plating-4211-2799.html
 - title（44）：36 V 20 A thyristor rectifier for laboratory
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4211-2799.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：842；图片：3
+- 词数：845；图片：3
 
 ## /news/guide/guide-h2-2944-8963.html
 - title（57）：3000 A 100 V SCR phase-control for hydrogen: sizing notes
@@ -1807,7 +1807,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2944-8963.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：931；图片：3
 
 ## /news/guide/guide-battery-3609-6570.html
 - title（56）：80 A 800 V modular for plasma applications: sizing notes
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3609-6570.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：928；图片：3
 
 ## /news/guide/guide-battery-4051-8926.html
 - title（54）：60 V 50 A high-frequency rectifier for electrodialysis
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4051-8926.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-battery-3616-6580.html
 - title（51）：80 A 800 V modular for plasma systems: sizing notes
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3616-6580.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-pcb-5811-6718.html
 - title（48）：36 V 30 A pulsed rectifier for PCB manufacturing
@@ -1843,16 +1843,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-5811-6718.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-plating-1668-6596.html
-- title（41）：plating rectifier: shared tanks(retrofit)
+- title（42）：plating rectifier: shared tanks (retrofit)
 - description（149）：hardware electroplating — shared tanks (legacy rectifier retrofit): 11,900 A at 12 V (150 kW single cabinet) for a 2976 dm² load at 4.0, with process
-- h1：plating rectifier: shared tanks(retrofit)
+- h1：plating rectifier: shared tanks (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1668-6596.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：944；图片：3
 
 ## /news/guide/guide-ec-5965-1794.html
 - title（54）：6 V 2,000 A electrolysis rectifier for electrochemical
@@ -1861,16 +1861,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5965-1794.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：839；图片：3
+- 词数：838；图片：3
 
 ## /news/guide/guide-battery-2303-9959.html
-- title（56）：100 A 500 V high-frequency switching for (340 A / 300 V)
+- title（52）：100 A 500 V high-frequency switching (340 A / 300 V)
 - description（120）：micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #4. 360 A at 300 V DC (100 kW cabinet)
-- h1：100 A 500 V high-frequency switching for (340 A / 300 V)
+- h1：100 A 500 V high-frequency switching (340 A / 300 V)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2303-9959.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：918；图片：3
 
 ## /news/guide/guide-battery-5131-9045.html
 - title（52）：220 V 300 A air-cooled rectifier for electrodialysis
@@ -1879,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5131-9045.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-cu-3137-4248.html
 - title（57）：12000 A 400 V IGBT water-cooled for zinc EW: sizing notes
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3137-4248.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-battery-2808-7602.html
 - title（56）：100 A 600 V high-frequency switching for burn-in testing
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2808-7602.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：925；图片：3
 
 ## /news/guide/guide-battery-3637-4686.html
 - title（55）：50 A 1000 V pulse for plasma applications: sizing notes
@@ -1906,7 +1906,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3637-4686.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-ec-3537-1322.html
 - title（57）：1000 A 100 V IGBT water-cooled for hard anodising: sizing
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3537-1322.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- 词数：911；图片：3
 
 ## /news/guide/guide-plating-2233-6701.html
 - title（59）：800 A 12 V high-frequency switching for plastics plating #2
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2233-6701.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
+- 词数：952；图片：3
 
 ## /news/guide/guide-plating-2056-8305.html
 - title（58）：1500 A 24 V SCR phase-control for hardware plating: sizing
@@ -1933,7 +1933,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2056-8305.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
+- 词数：955；图片：3
 
 ## /news/guide/guide-ec-6742-2286.html
 - title（60）：2,000 V 20 A high-voltage rectifier for wastewater treatment
@@ -1942,7 +1942,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6742-2286.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
+- 词数：845；图片：3
 
 ## /news/guide/guide-ec-2913-8752.html
 - title（50）：200 A 48 V pulse for electrocoagulation wastewater
@@ -1951,16 +1951,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2913-8752.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- 词数：907；图片：3
 
 ## /news/guide/guide-pcb-1688-7001.html
-- title（56）：PCB plating rectifier: pulse number and ripple(retrofit)
+- title（57）：PCB plating rectifier: pulse number and ripple (retrofit)
 - description（150）：PCB copper plating — pulse number and ripple (legacy rectifier retrofit): 340 A at 18 V (5 kW single cabinet) for a 96 dm² load at 3.5, with process w
-- h1：PCB plating rectifier: pulse number and ripple(retrofit)
+- h1：PCB plating rectifier: pulse number and ripple (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1688-7001.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
+- 词数：951；图片：3
 
 ## /news/guide/guide-plating-3054-4718.html
 - title（55）：600 A 24 V SCR phase-control for electrolytic stripping
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3054-4718.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- 词数：921；图片：3
 
 ## /news/guide/guide-battery-5546-5441.html
 - title（47）：380 V 150 A modular rectifier for photovoltaics
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5546-5441.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：855；图片：3
 
 ## /news/guide/guide-plating-3083-4622.html
 - title（49）：1000 A 12 V SCR phase-control for metal stripping
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3083-4622.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：922；图片：3
 
 ## /news/guide/guide-battery-3656-7107.html
 - title（59）：100 A 48 V high-frequency switching for battery charging #6
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3656-7107.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- 词数：914；图片：3
 
 ## /news/guide/guide-plating-3998-3477.html
 - title（49）：36 V 20 A high-frequency rectifier for laboratory
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3998-3477.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：844；图片：3
+- 词数：847；图片：3
 
 ## /news/guide/guide-anodizing-6267-2152.html
 - title（42）：48 V 800 A plating rectifier for anodising
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5072-7184.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：841；图片：3
+- 词数：844；图片：3
 
 ## /news/guide/guide-battery-6506-5396.html
 - title（43）：110 V 50 A battery charger for rail transit
@@ -2032,16 +2032,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6506-5396.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-ec-1760-1899.html
-- title（53）：electrocoagulation rectifier: rated current(retrofit)
+- title（54）：electrocoagulation rectifier: rated current (retrofit)
 - description（150）：electrochemical water treatment — rated current (legacy rectifier retrofit): 5,600 A at 60 V (300 kW single cabinet) for a 2820 dm² load at 20.0, with
-- h1：electrocoagulation rectifier: rated current(retrofit)
+- h1：electrocoagulation rectifier: rated current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-1760-1899.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：931；图片：3
 
 ## /news/guide/guide-cu-3195-7432.html
 - title（54）：6000 A 250 V IGBT water-cooled for nickel-cobalt EW #2
@@ -2050,7 +2050,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3195-7432.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：940；图片：3
 
 ## /news/guide/guide-battery-2625-173.html
 - title（50）：500 A 100 V modular for pack testing: sizing notes
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2625-173.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- 词数：947；图片：3
 
 ## /news/guide/guide-foil-3765-9894.html
 - title（46）：10000 A 18 V IGBT water-cooled for copper foil
@@ -2071,13 +2071,13 @@
 - 词数：933；图片：3
 
 ## /news/guide/guide-h2-2947-459.html
-- title（55）：3000 A 100 V IGBT water-cooled for hydrogen: rating and
+- title（51）：3000 A 100 V IGBT water-cooled for hydrogen: rating
 - description（128）：hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: rating and reserve. 12,000 A at 300 V DC (1000 kW x 4 units)
-- h1：3000 A 100 V IGBT water-cooled for hydrogen: rating and
+- h1：3000 A 100 V IGBT water-cooled for hydrogen: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2947-459.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-foil-1425-8112.html
 - title（40）：copper foil rectifier: current stability
@@ -2095,16 +2095,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5610-6286.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-anodizing-2277-9768.html
-- title（44）：2000 A 24 V high-frequency switching for (2)
+- title（40）：2000 A 24 V high-frequency switching (2)
 - description（122）：small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #5. 2,400 A at 18 V DC (50 kW cabinet)
-- h1：2000 A 24 V high-frequency switching for (2)
+- h1：2000 A 24 V high-frequency switching (2)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2277-9768.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- 词数：910；图片：3
 
 ## /news/guide/guide-battery-5243-8214.html
 - title（50）：48 V 300 A three-phase rectifier for cable testing
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5243-8214.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-battery-2744-327.html
 - title（57）：200 A 400 V IGBT water-cooled for electrophoretic coating
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2744-327.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- 词数：921；图片：3
 
 ## /news/guide/guide-battery-4768-4633.html
 - title（56）：6 V 800 A water-cooled rectifier for rare earth smelting
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4768-4633.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
+- 词数：856；图片：3
 
 ## /news/guide/guide-cu-4877-4440.html
 - title（50）：48 V 800 A water-cooled rectifier for electrolysis
@@ -2140,16 +2140,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4877-4440.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：856；图片：3
 
 ## /news/guide/guide-alu-1495-6596.html
-- title（45）：Al smelting rectifier: shared tanks(retrofit)
+- title（46）：Al smelting rectifier: shared tanks (retrofit)
 - description（149）：aluminium smelting — shared tanks (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8,
-- h1：Al smelting rectifier: shared tanks(retrofit)
+- h1：Al smelting rectifier: shared tanks (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1495-6596.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：941；图片：3
 
 ## /news/guide/guide-battery-2678-1209.html
 - title（56）：100 A 5 V high-frequency switching for cell formation #6
@@ -2158,7 +2158,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2678-1209.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：924；图片：3
 
 ## /news/guide/guide-ec-4786-852.html
 - title（53）：12 V 800 A water-cooled rectifier for electrochemical
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4786-852.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：843；图片：3
+- 词数：842；图片：3
 
 ## /news/guide/guide-battery-2555-8587.html
 - title（53）：300 A 300 V SCR phase-control for motor and generator
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2555-8587.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：945；图片：3
 
 ## /news/guide/guide-plating-2137-2455.html
 - title（51）：500 A 12 V pulse for hardware plating: sizing notes
@@ -2185,7 +2185,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2137-2455.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- 词数：958；图片：3
 
 ## /news/guide/guide-plating-2359-3258.html
 - title（50）：1500 A 15 V modular for hypochlorite: sizing notes
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2359-3258.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-ec-5223-161.html
 - title（56）：48 V 20 A three-phase rectifier for wastewater treatment
@@ -2203,7 +2203,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5223-161.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：844；图片：3
+- 词数：843；图片：3
 
 ## /news/guide/guide-ec-2522-1573.html
 - title（57）：1000 A 12 V pulse for electro-catalytic oxidation: sizing
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2522-1573.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- 词数：907；图片：3
 
 ## /news/guide/guide-ec-3547-8033.html
 - title（52）：1000 A 100 V SCR phase-control for hard anodising #2
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3547-8033.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
+- 词数：905；图片：3
 
 ## /news/guide/guide-h2-1115-4677.html
 - title（41）：H2 electrolysis rectifier: output voltage
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1115-4677.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/page-49.html
 - title（42）：Selection Guides - page 49 - Nenghua Power
@@ -2239,7 +2239,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-49.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：390；图片：3
+- 词数：392；图片：3
 
 ## /news/guide/guide-plating-2114-3987.html
 - title（60）：1000 A 12 V high-frequency switching for hardware plating #2
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2114-3987.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
+- 词数：960；图片：3
 
 ## /news/guide/guide-ec-6110-3899.html
 - title（53）：60V 2,000A electrolysis rectifier for electrochemical
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6110-3899.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：833；图片：3
+- 词数：832；图片：3
 
 ## /news/guide/guide-foil-3206-7606.html
 - title（49）：500 A 15 V pulse for electroforming: sizing notes
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3478-3625.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-battery-6519-4549.html
 - title（43）：220 V 10 A battery charger for rail transit
@@ -2284,12 +2284,12 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6519-4549.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-cu-3097-4401.html
-- title（56）：8000 A 300 V SCR phase-control for copper EW: rating and
+- title（52）：8000 A 300 V SCR phase-control for copper EW: rating
 - description（130）：copper electrowinning: 8000 A 300 V SCR phase-control for copper EW: rating and reserve. 50,100 A at 200 V DC (1000 kW x 11 units)
-- h1：8000 A 300 V SCR phase-control for copper EW: rating and
+- h1：8000 A 300 V SCR phase-control for copper EW: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3097-4401.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4608-4777.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-battery-6256-7456.html
 - title（49）：36 V 2,000 A plating rectifier for heat treatment
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6256-7456.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-ec-2529-3987.html
 - title（61）：1000 A 12 V high-frequency switching for electro-oxidation #4
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2529-3987.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
+- 词数：902；图片：3
 
 ## /news/guide/guide-battery-3690-6696.html
 - title（51）：500 A 2 V SCR phase-control for battery charging #3
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3690-6696.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-battery-5555-371.html
 - title（51）：380 V 300 A modular rectifier for induction heating
@@ -2347,16 +2347,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5555-371.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-battery-2598-1299.html
-- title（56）：200 A 300 V modular for battery pack testing: rating and
+- title（52）：200 A 300 V modular for battery pack testing: rating
 - description（122）：battery pack testing: 200 A 300 V modular for battery pack testing: rating and reserve. 290 A at 300 V DC (100 kW cabinet)
-- h1：200 A 300 V modular for battery pack testing: rating and
+- h1：200 A 300 V modular for battery pack testing: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2598-1299.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：942；图片：3
 
 ## /news/guide/guide-ec-5989-9231.html
 - title（53）：12V 2,000A electrolysis rectifier for electrochemical
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5989-9231.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：833；图片：3
+- 词数：832；图片：3
 
 ## /news/guide/guide-battery-2698-4792.html
 - title（57）：400 A 250 V SCR phase-control for electrophoretic coating
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2698-4792.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：918；图片：3
 
 ## /news/guide/guide-battery-2382-5372.html
 - title（58）：200 A 24 V high-frequency switching for xenon UV curing #3
@@ -2383,7 +2383,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2382-5372.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：946；图片：3
 
 ## /news/guide/guide-battery-5014-6343.html
 - title（45）：36 V 150 A air-cooled rectifier for DC panels
@@ -2392,7 +2392,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5014-6343.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：873；图片：3
+- 词数：874；图片：3
 
 ## /news/guide/guide-battery-6198-702.html
 - title（53）：12 V 5,000 A plating rectifier for continuous casting
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6198-702.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-battery-5858-9496.html
 - title（43）：60 V 20 A pulsed rectifier for rail transit
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5858-9496.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- 词数：863；图片：3
 
 ## /news/guide/guide-pcb-4565-4044.html
 - title（47）：12 V 30 A smart rectifier for PCB manufacturing
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-4565-4044.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-ec-2527-1573.html
 - title（49）：1000 A 12 V pulse for electro-catalytic oxidation
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2527-1573.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：898；图片：3
+- 词数：897；图片：3
 
 ## /news/guide/page-18.html
 - title（42）：Selection Guides - page 18 - Nenghua Power
@@ -2446,16 +2446,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-4820-203.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-cu-1545-6596.html
-- title（54）：Cu/Zn electrowinning rectifier: shared tanks(retrofit)
+- title（55）：Cu/Zn electrowinning rectifier: shared tanks (retrofit)
 - description（150）：copper and zinc electrowinning — shared tanks (legacy rectifier retrofit): 42,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 135 m² l
-- h1：Cu/Zn electrowinning rectifier: shared tanks(retrofit)
+- h1：Cu/Zn electrowinning rectifier: shared tanks (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1545-6596.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
+- 词数：955；图片：3
 
 ## /news/guide/guide-h2-1130-3792.html
 - title（39）：H2 electrolysis rectifier: power margin
@@ -2464,16 +2464,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1130-3792.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- 词数：919；图片：3
 
 ## /news/guide/guide-cu-1515-7520.html
-- title（56）：Cu/Zn electrowinning rectifier: output voltage(retrofit)
+- title（57）：Cu/Zn electrowinning rectifier: output voltage (retrofit)
 - description（149）：copper and zinc electrowinning — output voltage (legacy rectifier retrofit): 26,800 A at 200 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 85 m²
-- h1：Cu/Zn electrowinning rectifier: output voltage(retrofit)
+- h1：Cu/Zn electrowinning rectifier: output voltage (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1515-7520.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
+- 词数：955；图片：3
 
 ## /news/guide/guide-battery-2672-5507.html
 - title（59）：100 A 5 V modular for battery formation: rating and reserve
@@ -2482,7 +2482,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2672-5507.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-battery-5093-6884.html
 - title（50）：110 V 100 A air-cooled rectifier for photovoltaics
@@ -2491,7 +2491,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5093-6884.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-battery-3581-7635.html
 - title（62）：10000 A 30 V IGBT water-cooled for rare-earth EW: sizing notes
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3581-7635.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-anodizing-3799-2309.html
 - title（51）：8000 A 24 V SCR phase-control for profile anodising
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3362-8005.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- 词数：919；图片：3
 
 ## /news/guide/guide-h2-5980-5784.html
 - title（57）：12 V 800 A electrolysis rectifier for hydrogen production
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-5980-5784.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
+- 词数：854；图片：3
 
 ## /news/guide/guide-battery-3583-7635.html
 - title（48）：10000 A 30 V IGBT water-cooled for rare-earth EW
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3583-7635.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
+- 词数：916；图片：3
 
 ## /news/guide/guide-h2-2931-1317.html
 - title（62）：4000 A 75 V IGBT water-cooled for hydrogen: rating and reserve
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2931-1317.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：939；图片：3
 
 ## /news/guide/guide-plating-3264-9350.html
 - title（55）：5000 A 12 V high-frequency switching for hard chrome #2
@@ -2554,7 +2554,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3264-9350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
+- 词数：924；图片：3
 
 ## /news/guide/guide-battery-5636-5677.html
 - title（48）：48 V 300 A stabilised rectifier for rail transit
@@ -2563,7 +2563,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5636-5677.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-plating-5598-5200.html
 - title（46）：24 V 300 A stabilised rectifier for laboratory
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5598-5200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：837；图片：3
+- 词数：840；图片：3
 
 ## /news/guide/guide-ec-2873-5015.html
 - title（58）：500 A 24 V high-frequency switching for electrocoagulation
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2873-5015.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- 词数：907；图片：3
 
 ## /news/guide/guide-battery-6411-2616.html
 - title（43）：48 V 20 A battery charger for photovoltaics
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6411-2616.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
+- 词数：856；图片：3
 
 ## /news/guide/guide-battery-5779-1017.html
 - title（49）：12 V 300 A pulsed rectifier for charging stations
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5779-1017.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
+- 词数：856；图片：3
 
 ## /news/guide/guide-battery-2173-7608.html
 - title（52）：3000 A 40 V IGBT water-cooled for crystal growing #3
@@ -2608,16 +2608,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2173-7608.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-anodizing-1736-8165.html
-- title（43）：anodising rectifier: power margin(retrofit)
+- title（44）：anodising rectifier: power margin (retrofit)
 - description（150）：aluminium anodising — power margin (legacy rectifier retrofit): 870 A at 18 V (20 kW single cabinet) for a 582 dm² load at 1.5, with process window, s
-- h1：anodising rectifier: power margin(retrofit)
+- h1：anodising rectifier: power margin (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1736-8165.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-plating-3849-7924.html
 - title（46）：5000 A 20 V SCR phase-control for foil etching
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3849-7924.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：925；图片：3
 
 ## /news/guide/guide-battery-6382-1783.html
 - title（45）：12 V 150 A battery charger for energy storage
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6382-1783.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-battery-6954-1619.html
 - title（42）：380 V 300 A DC rectifier for photovoltaics
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6954-1619.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
+- 词数：851；图片：3
 
 ## /news/guide/guide-battery-4977-4226.html
 - title（49）：12 V 300 A air-cooled rectifier for machine tools
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4977-4226.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-plating-5055-6001.html
 - title（46）：60 V 300 A air-cooled rectifier for laboratory
@@ -2662,16 +2662,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5055-6001.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：841；图片：3
+- 词数：844；图片：3
 
 ## /news/guide/guide-battery-3554-2046.html
-- title（55）：40 A 600 V high-frequency switching for (100 A / 300 V)
+- title（51）：40 A 600 V high-frequency switching (100 A / 300 V)
 - description（120）：magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering #4. 120 A at 300 V DC (50 kW cabinet)
-- h1：40 A 600 V high-frequency switching for (100 A / 300 V)
+- h1：40 A 600 V high-frequency switching (100 A / 300 V)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3554-2046.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-plating-2093-110.html
 - title（58）：2000 A 15 V SCR phase-control for hardware plating: sizing
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2093-110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
+- 词数：965；图片：3
 
 ## /news/guide/guide-battery-4557-6318.html
 - title（57）：110 V 5,000 A high-power rectifier for continuous casting
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4557-6318.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-cu-1050-1474.html
 - title（51）：Cu/Zn electrowinning rectifier: overload capability
@@ -2698,7 +2698,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1050-1474.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：943；图片：3
 
 ## /news/guide/guide-plating-2098-6550.html
 - title（58）：2000 A 15 V IGBT water-cooled for hardware plating: sizing
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2098-6550.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
+- 词数：955；图片：3
 
 ## /news/guide/guide-ec-2903-761.html
 - title（61）：300 A 36 V high-frequency switching for electrocoagulation #5
@@ -2716,16 +2716,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2903-761.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- 词数：910；图片：3
 
 ## /news/guide/guide-alu-1889-8278.html
-- title（52）：Al smelting rectifier: current stability(multi-tank)
+- title（53）：Al smelting rectifier: current stability (multi-tank)
 - description（150）：aluminium smelting — current stability (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0
-- h1：Al smelting rectifier: current stability(multi-tank)
+- h1：Al smelting rectifier: current stability (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1889-8278.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：940；图片：3
 
 ## /news/guide/guide-anodizing-4377-433.html
 - title（53）：24V 3,000A high-power rectifier for aluminium profile
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5143-7222.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-battery-6108-4256.html
 - title（59）：60 V 1,500 A electrolysis rectifier for rare earth smelting
@@ -2752,7 +2752,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6108-4256.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-cu-3110-5689.html
 - title（48）：15000 A 150 V IGBT water-cooled for copper EW #2
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3110-5689.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：928；图片：3
 
 ## /news/guide/guide-battery-6418-1240.html
 - title（42）：48 V 50 A battery charger for rail transit
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6418-1240.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-anodizing-1270-9447.html
 - title（44）：anodising rectifier: pulse number and ripple
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2895-3416.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
+- 词数：906；图片：3
 
 ## /news/guide/guide-battery-2154-6683.html
 - title（49）：4000 A 36 V SCR phase-control for crystal growing
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2154-6683.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：929；图片：3
 
 ## /news/guide/guide-ec-4049-1114.html
 - title（59）：60 V 50 A high-frequency rectifier for wastewater treatment
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4049-1114.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：848；图片：3
+- 词数：847；图片：3
 
 ## /news/guide/guide-ec-6279-9817.html
 - title（54）：48 V 3,000 A plating rectifier for cathodic protection
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6279-9817.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-battery-2771-6210.html
 - title（52）：80 A 250 V modular for electrodialysis: sizing notes
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2771-6210.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：918；图片：3
 
 ## /news/guide/guide-battery-3398-4140.html
 - title（54）：200 A 110 V SCR phase-control for station DC panels #6
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3398-4140.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：968；图片：3
+- 词数：969；图片：3
 
 ## /news/guide/guide-battery-2651-9393.html
 - title（53）：200 A 3 V high-frequency switching for cell formation
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2651-9393.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- 词数：921；图片：3
 
 ## /news/guide/guide-battery-3674-9437.html
 - title（39）：200 A 12 V modular for battery charging
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3674-9437.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- 词数：912；图片：3
 
 ## /news/guide/guide-foil-6248-7583.html
 - title（55）：36 V 800 A plating rectifier for copper foil production
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6885-6684.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-anodizing-5527-378.html
 - title（43）：220 V 150 A modular rectifier for anodising
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6435-1900.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
+- 词数：854；图片：3
 
 ## /news/guide/guide-plating-2077-7586.html
 - title（52）：5000 A 6 V SCR phase-control for hardware plating #4
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2077-7586.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
+- 词数：954；图片：3
 
 ## /news/guide/guide-anodizing-2296-1095.html
 - title（57）：1000 A 30 V SCR phase-control for small-part anodising #7
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3186-9583.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：940；图片：3
 
 ## /news/guide/guide-foil-3741-7546.html
 - title（46）：20000 A 15 V SCR phase-control for copper foil
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-5907-7252.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-pcb-4619-1600.html
 - title（48）：36 V 100 A smart rectifier for PCB manufacturing
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-4619-1600.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-foil-3224-686.html
 - title（50）：500 A 15 V IGBT water-cooled for electroforming #3
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4294-7083.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：870；图片：3
+- 词数：871；图片：3
 
 ## /news/guide/guide-battery-3498-2343.html
 - title（60）：20000 A 100 V IGBT water-cooled for graphitising furnaces #8
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3498-2343.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-plating-2242-9096.html
 - title（59）：100 A 30 V high-frequency switching for lab electrolysis #2
@@ -2986,7 +2986,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2242-9096.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
+- 词数：909；图片：3
 
 ## /news/guide/guide-chlor-1100-1474.html
 - title（43）：chlor-alkali rectifier: overload capability
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1100-1474.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：902；图片：3
+- 词数：905；图片：3
 
 ## /news/guide/guide-ec-5027-4698.html
 - title（56）：48 V 100 A air-cooled rectifier for wastewater treatment
@@ -3004,16 +3004,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5027-4698.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
+- 词数：848；图片：3
 
 ## /news/guide/guide-chlor-1592-9554.html
-- title（53）：chlor-alkali rectifier: overload capability(retrofit)
+- title（54）：chlor-alkali rectifier: overload capability (retrofit)
 - description（150）：chlor-alkali electrolysis — overload capability (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² lo
-- h1：chlor-alkali rectifier: overload capability(retrofit)
+- h1：chlor-alkali rectifier: overload capability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1592-9554.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-plating-2184-490.html
 - title（58）：2000 A 18 V SCR phase-control for plastics plating: sizing
@@ -3022,7 +3022,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2184-490.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
+- 词数：954；图片：3
 
 ## /news/guide/guide-anodizing-3827-476.html
 - title（61）：5000 A 24 V IGBT water-cooled for aluminium profile anodising
@@ -3034,13 +3034,13 @@
 - 词数：914；图片：3
 
 ## /news/guide/guide-plating-2095-3916.html
-- title（57）：2000 A 15 V pulse for hardware plating: how to choose the
+- title（53）：2000 A 15 V pulse for hardware plating: how to choose
 - description（150）：hardware plating: 2000 A 15 V pulse for hardware plating: how to choose the rating. 8,500 A at 12 V DC (100 kW cabinet), sized at 2–6 A/dm² nickel, 30
-- h1：2000 A 15 V pulse for hardware plating: how to choose the
+- h1：2000 A 15 V pulse for hardware plating: how to choose
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2095-3916.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：958；图片：3
+- 词数：959；图片：3
 
 ## /news/guide/page-23.html
 - title（42）：Selection Guides - page 23 - Nenghua Power
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-2021-4159.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：944；图片：3
 
 ## /news/guide/guide-battery-2572-488.html
 - title（54）：800 A 110 V modular for motor and generator excitation
@@ -3067,7 +3067,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2572-488.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：945；图片：3
 
 ## /news/guide/guide-battery-3993-8658.html
 - title（57）：24 V 200 A high-frequency rectifier for charging stations
@@ -3076,12 +3076,12 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3993-8658.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-cu-3092-1804.html
-- title（56）：8000 A 300 V IGBT water-cooled for copper EW: rating and
+- title（52）：8000 A 300 V IGBT water-cooled for copper EW: rating
 - description（129）：copper electrowinning: 8000 A 300 V IGBT water-cooled for copper EW: rating and reserve. 39,100 A at 200 V DC (1000 kW x 8 units)
-- h1：8000 A 300 V IGBT water-cooled for copper EW: rating and
+- h1：8000 A 300 V IGBT water-cooled for copper EW: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3092-1804.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
@@ -3103,7 +3103,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5316-6340.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-cu-1010-8664.html
 - title（45）：Cu/Zn electrowinning rectifier: rated current
@@ -3112,7 +3112,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1010-8664.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：943；图片：3
 
 ## /news/guide/guide-battery-2637-8262.html
 - title（49）：50 A 600 V modular for pack testing: sizing notes
@@ -3121,7 +3121,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2637-8262.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- 词数：947；图片：3
 
 ## /news/guide/guide-chlor-1070-9447.html
 - title（47）：chlor-alkali rectifier: pulse number and ripple
@@ -3130,7 +3130,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1070-9447.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- 词数：935；图片：3
 
 ## /news/guide/guide-cu-3182-110.html
 - title（54）：8000 A 220 V SCR phase-control for nickel-cobalt EW #3
@@ -3139,7 +3139,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3182-110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- 词数：934；图片：3
 
 ## /news/guide/guide-battery-6722-7252.html
 - title（58）：1,500V 30A high-voltage rectifier - Rectifier Power Supply
@@ -3148,7 +3148,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6722-7252.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：843；图片：3
+- 词数：844；图片：3
 
 ## /news/guide/guide-anodizing-3801-2309.html
 - title（54）：8000 A 24 V SCR phase-control for profile anodising #2
@@ -3169,13 +3169,13 @@
 - 词数：918；图片：3
 
 ## /news/guide/guide-anodizing-2278-9768.html
-- title（44）：2000 A 24 V high-frequency switching for (3)
+- title（40）：2000 A 24 V high-frequency switching (3)
 - description（122）：small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #6. 2,400 A at 18 V DC (50 kW cabinet)
-- h1：2000 A 24 V high-frequency switching for (3)
+- h1：2000 A 24 V high-frequency switching (3)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2278-9768.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
+- 词数：904；图片：3
 
 ## /news/guide/guide-plating-2069-6029.html
 - title（56）：5000 A 6 V high-frequency switching for hardware plating
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2069-6029.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
+- 词数：957；图片：3
 
 ## /news/guide/guide-plating-3845-7924.html
 - title（60）：5000 A 20 V SCR phase-control for foil etching: sizing notes
@@ -3193,7 +3193,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3845-7924.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-battery-6763-6731.html
 - title（62）：12 V 30 A DC rectifier for capacitors - Rectifier Power Supply
@@ -3202,7 +3202,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6763-6731.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-battery-5881-7476.html
 - title（44）：72 V 50 A pulsed rectifier for machine tools
@@ -3211,7 +3211,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5881-7476.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：855；图片：3
 
 ## /news/guide/guide-ec-3532-8691.html
 - title（58）：1500 A 80 V high-frequency switching for hard anodising #2
@@ -3220,7 +3220,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3532-8691.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：902；图片：3
+- 词数：901；图片：3
 
 ## /news/guide/guide-plating-2251-8378.html
 - title（62）：50 A 60 V SCR phase-control for lab electrolysis: sizing notes
@@ -3229,16 +3229,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2251-8378.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：920；图片：3
 
 ## /news/guide/guide-alu-1500-9554.html
-- title（52）：Al smelting rectifier: overload capability(retrofit)
+- title（53）：Al smelting rectifier: overload capability (retrofit)
 - description（150）：aluminium smelting — overload capability (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load a
-- h1：Al smelting rectifier: overload capability(retrofit)
+- h1：Al smelting rectifier: overload capability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1500-9554.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
+- 词数：949；图片：3
 
 ## /news/guide/guide-anodizing-3039-7394.html
 - title（58）：2000 A 24 V SCR phase-control for colour anodising: sizing
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3543-1322.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- 词数：910；图片：3
 
 ## /news/guide/guide-anodizing-2285-6255.html
 - title（61）：1000 A 30 V high-frequency switching for small-part anodising
@@ -3274,7 +3274,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6838-3508.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-plating-2073-9137.html
 - title（57）：5000 A 6 V IGBT water-cooled for hardware plating: sizing
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2073-9137.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
+- 词数：960；图片：3
 
 ## /news/guide/guide-battery-6534-774.html
 - title（49）：220 V 100 A battery charger for battery formation
@@ -3292,7 +3292,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6534-774.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
+- 词数：859；图片：3
 
 ## /news/guide/guide-cu-3184-110.html
 - title（54）：8000 A 220 V SCR phase-control for nickel-cobalt EW #4
@@ -3301,7 +3301,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3184-110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：933；图片：3
 
 ## /news/guide/guide-plating-3301-1474.html
 - title（48）：2000 A 18 V SCR phase-control for hard chrome #4
@@ -3310,7 +3310,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3301-1474.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-battery-6584-3944.html
 - title（48）：600 V 50 A high-voltage rectifier for capacitors
@@ -3319,7 +3319,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6584-3944.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-battery-2322-2882.html
 - title（62）：50 A 600 V high-frequency switching for micro-arc oxidation #4
@@ -3328,7 +3328,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2322-2882.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-plating-6473-7384.html
 - title（41）：72 V 150 A battery charger for laboratory
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6473-7384.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：835；图片：3
+- 词数：838；图片：3
 
 ## /news/guide/guide-battery-6483-8925.html
 - title（45）：110 V 10 A battery charger for energy storage
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6483-8925.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-plating-5957-4565.html
 - title（43）：380 V 300 A pulsed rectifier for laboratory
@@ -3355,7 +3355,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5957-4565.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：836；图片：3
+- 词数：839；图片：3
 
 ## /news/guide/guide-battery-4251-495.html
 - title（47）：60 V 50 A thyristor rectifier for photovoltaics
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4251-495.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：855；图片：3
 
 ## /news/guide/guide-battery-3593-7635.html
 - title（51）：10000 A 30 V IGBT water-cooled for rare-earth EW #4
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3593-7635.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-battery-2715-7197.html
 - title（56）：300 A 300 V high-frequency switching for e-coat lines #3
@@ -3382,7 +3382,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2715-7197.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-foil-3230-5374.html
 - title（49）：300 A 12 V pulse for electroforming: sizing notes
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2239-9096.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
+- 词数：904；图片：3
 
 ## /news/guide/guide-foil-4501-3448.html
 - title（60）：72 V 3,000 A high-power rectifier for copper foil production
@@ -3418,7 +3418,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2040-39.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
+- 词数：956；图片：3
 
 ## /news/guide/guide-pcb-5180-9314.html
 - title（54）：12 V 500 A three-phase rectifier for PCB manufacturing
@@ -3427,7 +3427,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-5180-9314.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-plating-2091-3916.html
 - title（58）：2000 A 15 V pulse for hardware plating: rating and reserve
@@ -3436,7 +3436,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2091-3916.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：959；图片：3
+- 词数：962；图片：3
 
 ## /news/guide/guide-battery-3632-2484.html
 - title（52）：50 A 1000 V modular for plasma systems: sizing notes
@@ -3445,7 +3445,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3632-2484.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：929；图片：3
 
 ## /news/guide/guide-battery-2681-5961.html
 - title（60）：100 A 5 V SCR phase-control for cell formation: sizing notes
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2681-5961.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：931；图片：3
 
 ## /news/guide/guide-battery-5315-9745.html
 - title（50）：220 V 30 A three-phase rectifier for photovoltaics
@@ -3463,7 +3463,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5315-9745.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-cu-2455-8157.html
 - title（53）：5000 A 200 V IGBT water-cooled for hydrometallurgy #2
@@ -3472,16 +3472,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2455-8157.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- 词数：915；图片：3
 
 ## /news/guide/guide-anodizing-1720-1899.html
-- title（44）：anodising rectifier: rated current(retrofit)
+- title（45）：anodising rectifier: rated current (retrofit)
 - description（150）：aluminium anodising — rated current (legacy rectifier retrofit): 3,700 A at 18 V (75 kW single cabinet) for a 2440 dm² load at 1.5, with process windo
-- h1：anodising rectifier: rated current(retrofit)
+- h1：anodising rectifier: rated current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1720-1899.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- 词数：922；图片：3
 
 ## /news/guide/guide-ec-3887-1200.html
 - title（55）：50 A 50 V modular for cathodic protection: sizing notes
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3887-1200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：938；图片：3
 
 ## /news/guide/guide-plating-3861-3011.html
 - title（60）：4000 A 24 V SCR phase-control for foil etching: sizing notes
@@ -3499,16 +3499,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3861-3011.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-alu-1470-7001.html
-- title（56）：Al smelting rectifier: pulse number and ripple(retrofit)
+- title（57）：Al smelting rectifier: pulse number and ripple (retrofit)
 - description（150）：aluminium smelting — pulse number and ripple (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² lo
-- h1：Al smelting rectifier: pulse number and ripple(retrofit)
+- h1：Al smelting rectifier: pulse number and ripple (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1470-7001.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：959；图片：3
+- 词数：961；图片：3
 
 ## /news/guide/guide-ec-6570-1337.html
 - title（59）：600 V 20 A high-voltage rectifier for seawater desalination
@@ -3517,7 +3517,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6570-1337.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
+- 词数：845；图片：3
 
 ## /news/guide/guide-ec-6724-9972.html
 - title（60）：1,500 V 50 A high-voltage rectifier for wastewater treatment
@@ -3526,7 +3526,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6724-9972.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
+- 词数：845；图片：3
 
 ## /news/guide/guide-battery-2172-5164.html
 - title（52）：3000 A 40 V SCR phase-control for crystal growing #4
@@ -3535,7 +3535,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2172-5164.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：932；图片：3
 
 ## /news/guide/guide-plating-6161-6561.html
 - title（55）：6 V 800 A plating rectifier for metal surface finishing
@@ -3544,7 +3544,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6161-6561.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-ec-2880-6354.html
 - title（59）：500 A 24 V pulse for electrocoagulation: rating and reserve
@@ -3553,7 +3553,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2880-6354.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- 词数：909；图片：3
 
 ## /news/guide/guide-battery-5492-5122.html
 - title（46）：72 V 150 A modular rectifier for machine tools
@@ -3562,7 +3562,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5492-5122.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-battery-6732-3096.html
 - title（55）：1,500 V 80 A high-voltage rectifier for electrodialysis
@@ -3571,7 +3571,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6732-3096.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
+- 词数：850；图片：3
 
 ## /news/guide/guide-h2-2937-1317.html
 - title（42）：4000 A 75 V IGBT water-cooled for hydrogen
@@ -3580,7 +3580,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2937-1317.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：934；图片：3
 
 ## /news/guide/guide-battery-2694-7666.html
 - title（56）：400 A 250 V high-frequency switching for e-coat lines #2
@@ -3589,16 +3589,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2694-7666.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-h2-1636-8455.html
-- title（47）：H2 electrolysis rectifier: efficiency and power
+- title（58）：H2 electrolysis rectifier: efficiency and power (retrofit)
 - description（150）：water electrolysis for hydrogen — efficiency and power factor (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total))
-- h1：H2 electrolysis rectifier: efficiency and power
+- h1：H2 electrolysis rectifier: efficiency and power (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1636-8455.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：948；图片：3
 
 ## /news/guide/guide-h2-6206-1263.html
 - title（54）：15 V 1,500 A plating rectifier for hydrogen production
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-6206-1263.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-plating-4757-5679.html
 - title（42）：380 V 500 A smart rectifier for laboratory
@@ -3616,7 +3616,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4757-5679.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：836；图片：3
+- 词数：839；图片：3
 
 ## /news/guide/guide-plating-5707-4073.html
 - title（46）：220 V 30 A stabilised rectifier for laboratory
@@ -3625,16 +3625,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5707-4073.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：837；图片：3
+- 词数：840；图片：3
 
 ## /news/guide/guide-anodizing-1724-7520.html
-- title（45）：anodising rectifier: output voltage(retrofit)
+- title（46）：anodising rectifier: output voltage (retrofit)
 - description（149）：aluminium anodising — output voltage (legacy rectifier retrofit): 210 A at 18 V (5 kW single cabinet) for a 138 dm² load at 1.5, with process window,
-- h1：anodising rectifier: output voltage(retrofit)
+- h1：anodising rectifier: output voltage (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1724-7520.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：927；图片：3
 
 ## /news/guide/guide-plating-3276-2243.html
 - title（59）：3000 A 15 V SCR phase-control for hard chrome: sizing notes
@@ -3643,7 +3643,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3276-2243.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：933；图片：3
 
 ## /news/guide/guide-battery-4417-7752.html
 - title（52）：48 V 1,500 A high-power rectifier for graphitisation
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4417-7752.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-battery-5602-1699.html
 - title（48）：36 V 20 A stabilised rectifier for cable testing
@@ -3661,16 +3661,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5602-1699.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：858；图片：3
 
 ## /news/guide/guide-chlor-1564-7520.html
-- title（48）：chlor-alkali rectifier: output voltage(retrofit)
+- title（49）：chlor-alkali rectifier: output voltage (retrofit)
 - description（150）：chlor-alkali electrolysis — output voltage (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at
-- h1：chlor-alkali rectifier: output voltage(retrofit)
+- h1：chlor-alkali rectifier: output voltage (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1564-7520.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- 词数：916；图片：3
 
 ## /news/guide/guide-cu-5037-9622.html
 - title（48）：48 V 300 A air-cooled rectifier for electrolysis
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5037-9622.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-ec-2535-7267.html
 - title（41）：1000 A 12 V modular for electro-oxidation
@@ -3688,16 +3688,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2535-7267.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
+- 词数：900；图片：3
 
 ## /news/guide/guide-anodizing-1740-4110.html
-- title（45）：anodising rectifier: cooling method(retrofit)
+- title（46）：anodising rectifier: cooling method (retrofit)
 - description（150）：aluminium anodising — cooling method (legacy rectifier retrofit): 1,100 A at 18 V (20 kW single cabinet) for a 730 dm² load at 1.5, with process windo
-- h1：anodising rectifier: cooling method(retrofit)
+- h1：anodising rectifier: cooling method (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1740-4110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-battery-3933-6600.html
 - title（56）：200 A 110 V SCR phase-control for magnetic separation #2
@@ -3706,16 +3706,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3933-6600.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：935；图片：3
 
 ## /news/guide/guide-cu-1910-5291.html
-- title（57）：Cu/Zn electrowinning rectifier: rated current(multi-tank)
+- title（58）：Cu/Zn electrowinning rectifier: rated current (multi-tank)
 - description（150）：copper and zinc electrowinning — rated current (multi-tank parallel line): 41,000 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 130 m² l
-- h1：Cu/Zn electrowinning rectifier: rated current(multi-tank)
+- h1：Cu/Zn electrowinning rectifier: rated current (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1910-5291.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- 词数：950；图片：3
 
 ## /news/guide/guide-battery-3635-528.html
 - title（58）：50 A 1000 V high-frequency switching for plasma systems #2
@@ -3724,7 +3724,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3635-528.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：925；图片：3
 
 ## /news/guide/guide-battery-3559-6079.html
 - title（41）：40 A 600 V pulse for magnetron sputtering
@@ -3733,7 +3733,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3559-6079.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：923；图片：3
 
 ## /news/guide/guide-battery-4106-9706.html
 - title（55）：110 V 150 A high-frequency rectifier for heat treatment
@@ -3742,16 +3742,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4106-9706.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
+- 词数：861；图片：3
 
 ## /news/guide/guide-cu-1540-6162.html
-- title（59）：Cu/Zn electrowinning rectifier: control interface(retrofit)
+- title（60）：Cu/Zn electrowinning rectifier: control interface (retrofit)
 - description（150）：copper and zinc electrowinning — control interface (legacy rectifier retrofit): 31,500 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) for a 100
-- h1：Cu/Zn electrowinning rectifier: control interface(retrofit)
+- h1：Cu/Zn electrowinning rectifier: control interface (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1540-6162.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：945；图片：3
 
 ## /news/guide/guide-battery-3503-1198.html
 - title（59）：30000 A 60 V IGBT water-cooled for graphitising furnaces #3
@@ -3760,7 +3760,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3503-1198.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-ec-2504-8190.html
 - title（52）：800 A 24 V pulse for electro-oxidation: sizing notes
@@ -3769,7 +3769,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2504-8190.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- 词数：910；图片：3
 
 ## /news/guide/guide-ec-6780-3927.html
 - title（48）：12 V 300 A DC rectifier for wastewater treatment
@@ -3778,7 +3778,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6780-3927.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：842；图片：3
+- 词数：841；图片：3
 
 ## /news/guide/guide-battery-5495-1665.html
 - title（50）：72 V 200 A modular rectifier for induction heating
@@ -3787,7 +3787,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5495-1665.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-battery-2554-4569.html
 - title（42）：500 A 200 V modular for machine excitation
@@ -3796,7 +3796,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2554-4569.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：940；图片：3
 
 ## /news/guide/guide-cu-5824-4917.html
 - title（44）：36 V 200 A pulsed rectifier for electrolysis
@@ -3805,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5824-4917.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-anodizing-3818-9062.html
 - title（51）：6000 A 20 V SCR phase-control for profile anodising
@@ -3823,16 +3823,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2247-9476.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：922；图片：3
 
 ## /news/guide/guide-alu-1892-7890.html
-- title（47）：Al smelting rectifier: power margin(multi-tank)
+- title（48）：Al smelting rectifier: power margin (multi-tank)
 - description（150）：aluminium smelting — power margin (multi-tank parallel line): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, w
-- h1：Al smelting rectifier: power margin(multi-tank)
+- h1：Al smelting rectifier: power margin (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1892-7890.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：940；图片：3
 
 ## /news/guide/guide-anodizing-3016-6044.html
 - title（58）：3000 A 20 V IGBT water-cooled for colour anodising: sizing
@@ -3844,13 +3844,13 @@
 - 词数：917；图片：3
 
 ## /news/guide/guide-h2-1608-7001.html
-- title（60）：H2 electrolysis rectifier: pulse number and ripple(retrofit)
+- title（61）：H2 electrolysis rectifier: pulse number and ripple (retrofit)
 - description（150）：water electrolysis for hydrogen — pulse number and ripple (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for
-- h1：H2 electrolysis rectifier: pulse number and ripple(retrofit)
+- h1：H2 electrolysis rectifier: pulse number and ripple (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1608-7001.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- 词数：958；图片：3
 
 ## /news/guide/guide-plating-6284-5448.html
 - title（47）：60 V 800 A plating rectifier for electroplating
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6284-5448.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：847；图片：3
+- 词数：850；图片：3
 
 ## /news/guide/guide-plating-2146-4159.html
 - title（59）：500 A 12 V high-frequency switching for hardware plating #5
@@ -3868,7 +3868,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2146-4159.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
+- 词数：950；图片：3
 
 ## /news/guide/guide-plating-2198-7531.html
 - title（58）：1200 A 15 V IGBT water-cooled for plastics plating: sizing
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2198-7531.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
+- 词数：955；图片：3
 
 ## /news/guide/guide-foil-3229-5623.html
 - title（61）：300 A 12 V IGBT water-cooled for electroforming: sizing notes
@@ -3895,7 +3895,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6502-8675.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-h2-1145-1833.html
 - title（39）：H2 electrolysis rectifier: shared tanks
@@ -3904,7 +3904,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1145-1833.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
+- 词数：916；图片：3
 
 ## /news/guide/guide-plating-5618-8848.html
 - title（46）：36 V 500 A stabilised rectifier for laboratory
@@ -3913,16 +3913,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5618-8848.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：837；图片：3
+- 词数：840；图片：3
 
 ## /news/guide/guide-plating-1648-7001.html
-- title（52）：plating rectifier: pulse number and ripple(retrofit)
+- title（53）：plating rectifier: pulse number and ripple (retrofit)
 - description（150）：hardware electroplating — pulse number and ripple (legacy rectifier retrofit): 8,900 A at 12 V (100 kW single cabinet) for a 2236 dm² load at 4.0, wit
-- h1：plating rectifier: pulse number and ripple(retrofit)
+- h1：plating rectifier: pulse number and ripple (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1648-7001.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：950；图片：3
 
 ## /news/guide/guide-anodizing-1265-4677.html
 - title（60）：anodising rectifier: output voltage - Rectifier Power Supply
@@ -3940,7 +3940,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1135-9467.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：924；图片：3
 
 ## /news/guide/guide-anodizing-1280-3792.html
 - title（58）：anodising rectifier: power margin - Rectifier Power Supply
@@ -3958,7 +3958,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2661-3294.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：929；图片：3
 
 ## /news/guide/guide-plating-2364-4782.html
 - title（48）：1500 A 15 V pulse for hypochlorite: sizing notes
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2364-4782.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：926；图片：3
 
 ## /news/guide/guide-cu-3193-7432.html
 - title（51）：6000 A 250 V IGBT water-cooled for nickel-cobalt EW
@@ -3976,7 +3976,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3193-7432.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-plating-5125-3740.html
 - title（60）：220 V 200 A air-cooled rectifier for metal surface finishing
@@ -3985,7 +3985,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5125-3740.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- 词数：860；图片：3
 
 ## /news/guide/guide-ec-3528-7853.html
 - title（51）：1500 A 80 V IGBT water-cooled for hard anodising #4
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3528-7853.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- 词数：913；图片：3
 
 ## /news/guide/guide-plating-3254-560.html
 - title（53）：5000 A 12 V SCR phase-control for hard chrome plating
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3254-560.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-cu-5369-8308.html
 - title（45）：12 V 100 A modular rectifier for electrolysis
@@ -4012,16 +4012,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5369-8308.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
+- 词数：862；图片：3
 
 ## /news/guide/guide-battery-1832-9554.html
-- title（58）：battery formation rectifier: overload capability(retrofit)
+- title（59）：battery formation rectifier: overload capability (retrofit)
 - description（150）：battery formation and cycling — overload capability (legacy rectifier retrofit): 220 A at 300 V (75 kW single cabinet) for a 32 通道 load at 0.1, with p
-- h1：battery formation rectifier: overload capability(retrofit)
+- h1：battery formation rectifier: overload capability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1832-9554.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：947；图片：3
 
 ## /news/guide/guide-battery-3928-4338.html
 - title（55）：300 A 90 V IGBT water-cooled for magnetic separation #3
@@ -4030,7 +4030,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3928-4338.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-plating-2085-7586.html
 - title（52）：5000 A 6 V SCR phase-control for hardware plating #7
@@ -4039,7 +4039,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2085-7586.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：956；图片：3
+- 词数：959；图片：3
 
 ## /news/guide/guide-pcb-1975-9485.html
 - title（58）：800 A 18 V SCR phase-control for PCB plating: sizing notes
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1975-9485.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
+- 词数：950；图片：3
 
 ## /news/guide/guide-pcb-1979-948.html
 - title（57）：800 A 18 V pulse for PCB plating - Rectifier Power Supply
@@ -4057,7 +4057,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1979-948.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
+- 词数：946；图片：3
 
 ## /news/guide/guide-battery-3474-3625.html
 - title（57）：25000 A 80 V IGBT water-cooled for graphitisation furnace
@@ -4066,7 +4066,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3474-3625.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
+- 词数：922；图片：3
 
 ## /news/guide/guide-plating-3281-3464.html
 - title（47）：3000 A 15 V pulse for hard chrome: sizing notes
@@ -4075,7 +4075,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3281-3464.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/page-32.html
 - title（42）：Selection Guides - page 32 - Nenghua Power
@@ -4084,7 +4084,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-32.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1870；图片：3
+- 词数：1868；图片：3
 
 ## /news/guide/guide-battery-3641-9651.html
 - title（53）：100 A 48 V modular for battery charging: sizing notes
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3641-9651.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：918；图片：3
 
 ## /news/guide/guide-battery-2151-5402.html
 - title（57）：4000 A 36 V IGBT water-cooled for crystal growing: sizing
@@ -4102,7 +4102,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2151-5402.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：928；图片：3
 
 ## /news/guide/guide-battery-6816-290.html
 - title（48）：36 V 500 A battery charger for charging stations
@@ -4111,7 +4111,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6816-290.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：855；图片：3
 
 ## /news/guide/guide-battery-6511-871.html
 - title（49）：110 V 150 A battery charger for electric vehicles
@@ -4120,7 +4120,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6511-871.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- 词数：857；图片：3
 
 ## /news/guide/guide-anodizing-3980-677.html
 - title（49）：12 V 500 A high-frequency rectifier for anodising
@@ -4132,13 +4132,13 @@
 - 词数：849；图片：3
 
 ## /news/guide/guide-h2-1600-1899.html
-- title（50）：H2 electrolysis rectifier: rated current(retrofit)
+- title（51）：H2 electrolysis rectifier: rated current (retrofit)
 - description（150）：water electrolysis for hydrogen — rated current (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² lo
-- h1：H2 electrolysis rectifier: rated current(retrofit)
+- h1：H2 electrolysis rectifier: rated current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1600-1899.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：936；图片：3
 
 ## /news/guide/guide-plating-3059-5927.html
 - title（51）：600 A 24 V SCR phase-control for metal stripping #3
@@ -4147,7 +4147,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3059-5927.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：929；图片：3
 
 ## /news/guide/guide-alu-0965-4677.html
 - title（62）：Al smelting rectifier: output voltage - Rectifier Power Supply
@@ -4165,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4515-2463.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/page-12.html
 - title（42）：Selection Guides - page 12 - Nenghua Power
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6935-1441.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-plating-2257-7674.html
 - title（59）：50 A 60 V modular for laboratory electrolysis: sizing notes
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2257-7674.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- 词数：913；图片：3
 
 ## /news/guide/guide-cu-5889-2812.html
 - title（44）：72 V 150 A pulsed rectifier for electrolysis
@@ -4210,7 +4210,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5889-2812.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-plating-2990-5636.html
 - title（53）：2000 A 30 V IGBT water-cooled for electropolishing #4
@@ -4219,7 +4219,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2990-5636.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- 词数：911；图片：3
 
 ## /news/guide/guide-plating-2213-7531.html
 - title（53）：1200 A 15 V IGBT water-cooled for plastics plating #7
@@ -4228,7 +4228,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2213-7531.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
+- 词数：963；图片：3
 
 ## /news/guide/guide-battery-5775-2385.html
 - title（49）：12 V 150 A pulsed rectifier for battery formation
@@ -4237,7 +4237,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5775-2385.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
+- 词数：864；图片：3
 
 ## /news/guide/guide-battery-4035-5022.html
 - title（55）：48 V 200 A high-frequency rectifier for electrodialysis
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4035-5022.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
+- 词数：852；图片：3
 
 ## /news/guide/guide-ec-3539-8033.html
 - title（57）：1000 A 100 V SCR phase-control for hard anodising: sizing
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3539-8033.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- 词数：913；图片：3
 
 ## /news/guide/guide-plating-3256-6541.html
 - title（59）：5000 A 12 V IGBT water-cooled for hard chrome: sizing notes
@@ -4264,25 +4264,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3256-6541.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：930；图片：3
 
 ## /news/guide/guide-battery-3562-2046.html
-- title（55）：40 A 600 V high-frequency switching for (210 A / 300 V)
+- title（51）：40 A 600 V high-frequency switching (210 A / 300 V)
 - description（120）：magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering #6. 230 A at 300 V DC (75 kW cabinet)
-- h1：40 A 600 V high-frequency switching for (210 A / 300 V)
+- h1：40 A 600 V high-frequency switching (210 A / 300 V)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3562-2046.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：921；图片：3
 
 ## /news/guide/guide-cu-1916-6064.html
-- title（56）：Cu/Zn electrowinning rectifier: pulse (54,200 A / 200 V)
+- title（61）：Cu/Zn electrowinning rectifier: pulse number and (multi-tank)
 - description（150）：copper and zinc electrowinning — pulse number and ripple (multi-tank parallel line): 54,200 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) fo
-- h1：Cu/Zn electrowinning rectifier: pulse (54,200 A / 200 V)
+- h1：Cu/Zn electrowinning rectifier: pulse number and (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1916-6064.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：964；图片：3
+- 词数：962；图片：3
 
 ## /news/guide/guide-anodizing-3841-1856.html
 - title（54）：5000 A 24 V IGBT water-cooled for profile anodising #6
@@ -4300,16 +4300,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5751-5458.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：848；图片：3
+- 词数：849；图片：3
 
 ## /news/guide/guide-battery-2858-863.html
-- title（56）：300 A 45 V IGBT water-cooled for EM stirring: rating and
+- title（52）：300 A 45 V IGBT water-cooled for EM stirring: rating
 - description（126）：electromagnetic stirring: 300 A 45 V IGBT water-cooled for EM stirring: rating and reserve. 370 A at 300 V DC (150 kW cabinet)
-- h1：300 A 45 V IGBT water-cooled for EM stirring: rating and
+- h1：300 A 45 V IGBT water-cooled for EM stirring: rating
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2858-863.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- 词数：941；图片：3
 
 ## /news/guide/guide-ec-2872-9151.html
 - title（58）：500 A 24 V pulse for electrocoagulation wastewater: sizing
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2872-9151.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：902；图片：3
+- 词数：901；图片：3
 
 ## /news/guide/guide-battery-3648-7107.html
 - title（59）：100 A 48 V high-frequency switching for battery charging #3
@@ -4327,7 +4327,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3648-7107.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：917；图片：3
 
 ## /news/guide/guide-battery-3611-633.html
 - title（60）：80 A 800 V pulse for plasma applications: rating and reserve
@@ -4336,7 +4336,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3611-633.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：932；图片：3
 
 ## /news/guide/guide-battery-6429-142.html
 - title（40）：48 V 200 A battery charger for DC panels
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6429-142.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
+- 词数：868；图片：3
 
 ## /news/guide/guide-plating-2070-6029.html
 - title（59）：5000 A 6 V high-frequency switching for hardware plating #2
@@ -4354,7 +4354,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2070-6029.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
+- 词数：956；图片：3
 
 ## /news/guide/guide-plating-4147-2481.html
 - title（54）：380 V 50 A high-frequency rectifier for electroplating
@@ -4363,7 +4363,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4147-2481.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：848；图片：3
+- 词数：851；图片：3
 
 ## /news/guide/guide-battery-4771-6357.html
 - title（62）：6 V 1,000 A water-cooled rectifier for electrophoretic coating
@@ -4372,7 +4372,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4771-6357.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
+- 词数：859；图片：3
 
 ## /news/guide/guide-plating-5850-4912.html
 - title（55）：48 V 300 A pulsed rectifier for metal surface finishing
@@ -4381,16 +4381,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5850-4912.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：855；图片：3
 
 ## /news/guide/guide-alu-1480-8165.html
-- title（45）：Al smelting rectifier: power margin(retrofit)
+- title（46）：Al smelting rectifier: power margin (retrofit)
 - description（149）：aluminium smelting — power margin (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8,
-- h1：Al smelting rectifier: power margin(retrofit)
+- h1：Al smelting rectifier: power margin (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1480-8165.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：941；图片：3
 
 ## /news/guide/page-45.html
 - title（42）：Selection Guides - page 45 - Nenghua Power
@@ -4399,16 +4399,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-45.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1844；图片：3
+- 词数：1849；图片：3
 
 ## /news/guide/guide-battery-1800-1899.html
-- title（52）：battery formation rectifier: rated current(retrofit)
+- title（53）：battery formation rectifier: rated current (retrofit)
 - description（150）：battery formation and cycling — rated current (legacy rectifier retrofit): 100 A at 300 V (30 kW single cabinet) for a 24 通道 load at 0.1, with process
-- h1：battery formation rectifier: rated current(retrofit)
+- h1：battery formation rectifier: rated current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1800-1899.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：947；图片：3
 
 ## /news/guide/guide-battery-4299-6286.html
 - title（46）：110 V 200 A thyristor rectifier for capacitors
@@ -4417,7 +4417,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4299-6286.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
+- 词数：853；图片：3
 
 ## /news/guide/guide-battery-2588-5635.html
 - title（60）：200 A 300 V SCR phase-control for pack testing: sizing notes
@@ -4426,7 +4426,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2588-5635.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
+- 词数：953；图片：3
 
 ## /news/guide/guide-cu-4060-6819.html
 - title（52）：60 V 300 A high-frequency rectifier for electrolysis
@@ -4435,7 +4435,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4060-6819.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- 词数：856；图片：3
 
 ## /news/guide/guide-pcb-2002-4159.html
 - title（51）：500 A 12 V high-frequency switching for PCB plating
@@ -4444,7 +4444,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-2002-4159.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：936；图片：3
 
 ## /news/guide/guide-battery-3453-537.html
 - title（50）：10 A 1000 V pulse for vacuum coating: sizing notes
@@ -4453,25 +4453,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3453-537.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：939；图片：3
 
 ## /news/guide/guide-battery-1816-8165.html
-- title（51）：battery formation rectifier: power margin(retrofit)
+- title（52）：battery formation rectifier: power margin (retrofit)
 - description（150）：battery formation and cycling — power margin (legacy rectifier retrofit): 310 A at 300 V (100 kW single cabinet) for a 64 通道 load at 0.1, with process
-- h1：battery formation rectifier: power margin(retrofit)
+- h1：battery formation rectifier: power margin (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1816-8165.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：937；图片：3
 
 ## /news/guide/guide-pcb-1704-6162.html
-- title（50）：PCB plating rectifier: control interface(retrofit)
+- title（51）：PCB plating rectifier: control interface (retrofit)
 - description（150）：PCB copper plating — control interface (legacy rectifier retrofit): 2,400 A at 18 V (50 kW single cabinet) for a 688 dm² load at 3.5, with process win
-- h1：PCB plating rectifier: control interface(retrofit)
+- h1：PCB plating rectifier: control interface (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1704-6162.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- 词数：942；图片：3
 
 ## /news/guide/guide-battery-2841-8057.html
 - title（58）：500 A 30 V IGBT water-cooled for EM stirring: sizing notes
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2841-8057.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：944；图片：3
 
 ## /news/guide/guide-foil-3210-1451.html
 - title（55）：500 A 15 V pulse for electroforming: rating and reserve
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6336-5787.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- 词数：860；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

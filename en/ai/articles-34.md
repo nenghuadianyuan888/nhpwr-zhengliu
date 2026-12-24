@@ -1,6 +1,6 @@
 # Rectifier Power Supply — articles (34/35)
 
-## 800 V 10 A high-voltage rectifier for (137,500 A / 60 V)
+## 800 V 10 A high-voltage rectifier (137,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6600-6010.html
 - Section: Buying Guides　Date: 2026-11-12
 - Summary: 800 V 10 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -10,7 +10,7 @@
 - Section: Selection Guides　Date: 2026-11-12
 - Summary: 800 V 10 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 10 A high-voltage rectifier for (707,800 A / 60 V)
+## 800 V 10 A high-voltage rectifier (707,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6602-1874.html
 - Section: Process & Standards　Date: 2026-11-12
 - Summary: 800 V 10 A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -30,7 +30,7 @@
 - Section: Selection Guides　Date: 2026-11-12
 - Summary: 800 V 10 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 10 A high-voltage rectifier for (69,400 A / 60 V)
+## 800 V 10 A high-voltage rectifier (69,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6606-1959.html
 - Section: Buying Guides　Date: 2026-11-12
 - Summary: 800 V 10 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -45,7 +45,7 @@
 - Section: Selection Guides　Date: 2026-11-13
 - Summary: 800 V 20 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 20 A high-voltage rectifier for (779,100 A / 60 V)
+## 800 V 20 A high-voltage rectifier (779,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6609-7421.html
 - Section: Process & Standards　Date: 2026-11-13
 - Summary: 800 V 20 A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -65,7 +65,7 @@
 - Section: Buying Guides　Date: 2026-11-13
 - Summary: 800 V 20 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 20 A high-voltage rectifier for (76,000 A / 60 V)
+## 800 V 20 A high-voltage rectifier (76,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6613-6946.html
 - Section: Buying Guides　Date: 2026-11-13
 - Summary: 800 V 20 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -75,17 +75,17 @@
 - Section: Buying Guides　Date: 2026-11-13
 - Summary: 800V 20A high-voltage rectifier for electrostatic precipitation: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 30 A high-voltage rectifier for (12,000 A / 300 V)
+## 800 V 30 A high-voltage rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-h2-6615-3182.html
 - Section: Process & Standards　Date: 2026-11-14
 - Summary: 800 V 30 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 30 A high-voltage rectifier for (8,400 A / 12 V)
+## 800 V 30 A high-voltage rectifier (8,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-6616-8528.html
 - Section: Process & Standards　Date: 2026-11-14
 - Summary: 800 V 30 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 30 A high-voltage rectifier for (172,100 A / 60 V)
+## 800 V 30 A high-voltage rectifier (172,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6617-9339.html
 - Section: Buying Guides　Date: 2026-11-14
 - Summary: 800 V 30 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -95,7 +95,7 @@
 - Section: Buying Guides　Date: 2026-11-14
 - Summary: 800 V 30 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 30 A high-voltage rectifier for (880,800 A / 60 V)
+## 800 V 30 A high-voltage rectifier (880,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6619-2118.html
 - Section: Application Cases　Date: 2026-11-14
 - Summary: 800 V 30 A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -110,7 +110,7 @@
 - Section: Application Cases　Date: 2026-11-14
 - Summary: 800 V 30 A high-voltage rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 30 A high-voltage rectifier for (84,500 A / 60 V)
+## 800 V 30 A high-voltage rectifier (84,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6622-1584.html
 - Section: Process & Standards　Date: 2026-11-14
 - Summary: 800 V 30 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -120,22 +120,22 @@
 - Section: Buying Guides　Date: 2026-11-14
 - Summary: 800V 30A high-voltage rectifier for electrostatic precipitation: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 50 A high-voltage rectifier for (6,000 A / 300 V)
+## 800 V 50 A high-voltage rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-6624-8594.html
 - Section: Application Cases　Date: 2026-11-15
 - Summary: 800 V 50 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 50 A high-voltage rectifier for (11,800 A / 12 V)
+## 800 V 50 A high-voltage rectifier (11,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6625-9816.html
 - Section: Application Cases　Date: 2026-11-15
 - Summary: 800 V 50 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 50 A high-voltage rectifier for (190,400 A / 60 V)
+## 800 V 50 A high-voltage rectifier (190,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6626-6086.html
 - Section: Selection Guides　Date: 2026-11-15
 - Summary: 800 V 50 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 50 A high-voltage rectifier for (962,200 A / 60 V)
+## 800 V 50 A high-voltage rectifier (962,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6627-9810.html
 - Section: Process & Standards　Date: 2026-11-15
 - Summary: 800 V 50 A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -165,22 +165,22 @@
 - Section: Buying Guides　Date: 2026-11-16
 - Summary: 800V 50A high-voltage rectifier for electrostatic precipitation: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 80 A high-voltage rectifier for (12,000 A / 300 V)
+## 800 V 80 A high-voltage rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-6633-807.html
 - Section: Application Cases　Date: 2026-11-16
 - Summary: 800 V 80 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 80 A high-voltage rectifier for (15,100 A / 12 V)
+## 800 V 80 A high-voltage rectifier (15,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6634-100.html
 - Section: Buying Guides　Date: 2026-11-16
 - Summary: 800 V 80 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 80 A high-voltage rectifier for (208,700 A / 60 V)
+## 800 V 80 A high-voltage rectifier (208,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6635-2877.html
 - Section: Buying Guides　Date: 2026-11-16
 - Summary: 800 V 80 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 80 A high-voltage rectifier for (1,053,800 A / 60 V)
+## 800 V 80 A high-voltage rectifier (1,053,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6636-3852.html
 - Section: Application Cases　Date: 2026-11-16
 - Summary: 800 V 80 A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -195,12 +195,12 @@
 - Section: Application Cases　Date: 2026-11-16
 - Summary: 800 V 80 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 800 V 80 A high-voltage rectifier for (100,500 A / 60 V)
+## 800 V 80 A high-voltage rectifier (100,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6639-3506.html
 - Section: Application Cases　Date: 2026-11-16
 - Summary: 800 V 80 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 10 A high-voltage rectifier for (218,900 A / 60 V)
+## 1,000 V 10 A high-voltage rectifier (218,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6640-2322.html
 - Section: Process & Standards　Date: 2026-11-16
 - Summary: 1,000 V 10 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -210,7 +210,7 @@
 - Section: Selection Guides　Date: 2026-11-17
 - Summary: 1,000 V 10 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000V 10A high-voltage rectifier for (42,400 A / 60 V)
+## 1,000V 10A high-voltage rectifier (42,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6642-1144.html
 - Section: Application Cases　Date: 2026-11-17
 - Summary: 1,000V 10A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -225,17 +225,17 @@
 - Section: Application Cases　Date: 2026-11-17
 - Summary: 1,000V 10A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 20 A high-voltage rectifier for (12,000 A / 300 V)
+## 1,000 V 20 A high-voltage rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-6645-1468.html
 - Section: Application Cases　Date: 2026-11-17
 - Summary: 1,000 V 20 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 20 A high-voltage rectifier for (16,600 A / 60 V)
+## 1,000 V 20 A high-voltage rectifier (16,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6646-1468.html
 - Section: Application Cases　Date: 2026-11-17
 - Summary: 1,000 V 20 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000V 20A high-voltage rectifier for (93,200 A / 60 V)
+## 1,000V 20A high-voltage rectifier (93,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6647-7342.html
 - Section: Process & Standards　Date: 2026-11-17
 - Summary: 1,000V 20A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -245,7 +245,7 @@
 - Section: Application Cases　Date: 2026-11-17
 - Summary: 1,000 V 20 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 30 A high-voltage rectifier for (12,000 A / 300 V)
+## 1,000 V 30 A high-voltage rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6649-5910.html
 - Section: Buying Guides　Date: 2026-11-18
 - Summary: 1,000 V 30 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
@@ -260,12 +260,12 @@
 - Section: Application Cases　Date: 2026-11-18
 - Summary: 1,000 V 30 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 30 A high-voltage rectifier for (13,400 A / 60 V)
+## 1,000 V 30 A high-voltage rectifier (13,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6652-5910.html
 - Section: Buying Guides　Date: 2026-11-18
 - Summary: 1,000 V 30 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 50 A high-voltage rectifier for (12,000 A / 300 V)
+## 1,000 V 50 A high-voltage rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-6653-4915.html
 - Section: Selection Guides　Date: 2026-11-18
 - Summary: 1,000 V 50 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
@@ -280,7 +280,7 @@
 - Section: Process & Standards　Date: 2026-11-18
 - Summary: 1,000 V 50 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 50 A high-voltage rectifier for (17,100 A / 60 V)
+## 1,000 V 50 A high-voltage rectifier (17,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6656-4915.html
 - Section: Application Cases　Date: 2026-11-18
 - Summary: 1,000 V 50 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -290,17 +290,17 @@
 - Section: Buying Guides　Date: 2026-11-18
 - Summary: 1,000V 50A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 80 A high-voltage rectifier for (6,000 A / 300 V)
+## 1,000 V 80 A high-voltage rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-6658-9847.html
 - Section: Selection Guides　Date: 2026-11-19
 - Summary: 1,000 V 80 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 80 A high-voltage rectifier for (24,500 A / 12 V)
+## 1,000 V 80 A high-voltage rectifier (24,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6659-9847.html
 - Section: Selection Guides　Date: 2026-11-19
 - Summary: 1,000 V 80 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000 V 80 A high-voltage rectifier for (45,100 A / 60 V)
+## 1,000 V 80 A high-voltage rectifier (45,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6660-9847.html
 - Section: Application Cases　Date: 2026-11-19
 - Summary: 1,000 V 80 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -310,7 +310,7 @@
 - Section: Buying Guides　Date: 2026-11-19
 - Summary: 1,000 V 80 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 1,000V 80A high-voltage rectifier for (245,800 A / 60 V)
+## 1,000V 80A high-voltage rectifier (245,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6662-6161.html
 - Section: Application Cases　Date: 2026-11-19
 - Summary: 1,000V 80A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -340,12 +340,12 @@
 - Section: Selection Guides　Date: 2026-11-20
 - Summary: 1,000V 80A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 10 A high-voltage rectifier for (6,000 A / 300 V)
+## 1,200 V 10 A high-voltage rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6668-7121.html
 - Section: Buying Guides　Date: 2026-11-20
 - Summary: 1,200 V 10 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 10 A high-voltage rectifier for (28,200 A / 12 V)
+## 1,200 V 10 A high-voltage rectifier (28,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6669-7121.html
 - Section: Application Cases　Date: 2026-11-20
 - Summary: 1,200 V 10 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -375,12 +375,12 @@
 - Section: Buying Guides　Date: 2026-11-20
 - Summary: 1,200V 10A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 20 A high-voltage rectifier for (760 A / 12 V)
+## 1,200 V 20 A high-voltage rectifier (760 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6675-1720.html
 - Section: Application Cases　Date: 2026-11-21
 - Summary: 1,200 V 20 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 20 A high-voltage rectifier for (77,700 A / 60 V)
+## 1,200 V 20 A high-voltage rectifier (77,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6676-1720.html
 - Section: Buying Guides　Date: 2026-11-21
 - Summary: 1,200 V 20 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -410,22 +410,22 @@
 - Section: Application Cases　Date: 2026-11-21
 - Summary: 1,200 V 20 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 20 A high-voltage rectifier for (41,700 A / 60 V)
+## 1,200 V 20 A high-voltage rectifier (41,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6682-1720.html
 - Section: Process & Standards　Date: 2026-11-21
 - Summary: 1,200 V 20 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 30 A high-voltage rectifier for (12,000 A / 300 V)
+## 1,200 V 30 A high-voltage rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6683-526.html
 - Section: Buying Guides　Date: 2026-11-22
 - Summary: 1,200 V 30 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 30 A high-voltage rectifier for (4,100 A / 12 V)
+## 1,200 V 30 A high-voltage rectifier (4,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6684-526.html
 - Section: Application Cases　Date: 2026-11-22
 - Summary: 1,200 V 30 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 30 A high-voltage rectifier for (96,000 A / 60 V)
+## 1,200 V 30 A high-voltage rectifier (96,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6685-526.html
 - Section: Application Cases　Date: 2026-11-22
 - Summary: 1,200 V 30 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -435,7 +435,7 @@
 - Section: Application Cases　Date: 2026-11-22
 - Summary: 1,200 V 30 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200V 30A high-voltage rectifier for (500,200 A / 60 V)
+## 1,200V 30A high-voltage rectifier (500,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6687-7886.html
 - Section: Buying Guides　Date: 2026-11-22
 - Summary: 1,200V 30A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -455,12 +455,12 @@
 - Section: Application Cases　Date: 2026-11-22
 - Summary: 1,200 V 30 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 50 A high-voltage rectifier for (6,700 A / 12 V)
+## 1,200 V 50 A high-voltage rectifier (6,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6691-7636.html
 - Section: Application Cases　Date: 2026-11-22
 - Summary: 1,200 V 50 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 50 A high-voltage rectifier for (110,200 A / 60 V)
+## 1,200 V 50 A high-voltage rectifier (110,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6692-7636.html
 - Section: Process & Standards　Date: 2026-11-23
 - Summary: 1,200 V 50 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -490,12 +490,12 @@
 - Section: Selection Guides　Date: 2026-11-23
 - Summary: 1,200V 50A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200 V 80 A high-voltage rectifier for (9,400 A / 12 V)
+## 1,200 V 80 A high-voltage rectifier (9,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6698-9063.html
 - Section: Selection Guides　Date: 2026-11-23
 - Summary: 1,200 V 80 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,200V 80A high-voltage rectifier for (622,300 A / 60 V)
+## 1,200V 80A high-voltage rectifier (622,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6699-7445.html
 - Section: Application Cases　Date: 2026-11-23
 - Summary: 1,200V 80A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -515,12 +515,12 @@
 - Section: Process & Standards　Date: 2026-11-24
 - Summary: 1,200V 80A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 10 A high-voltage rectifier for (11,200 A / 12 V)
+## 1,500 V 10 A high-voltage rectifier (11,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6703-536.html
 - Section: Buying Guides　Date: 2026-11-24
 - Summary: 1,500 V 10 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 10 A high-voltage rectifier for (134,600 A / 60 V)
+## 1,500 V 10 A high-voltage rectifier (134,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6704-536.html
 - Section: Selection Guides　Date: 2026-11-24
 - Summary: 1,500 V 10 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -550,7 +550,7 @@
 - Section: Application Cases　Date: 2026-11-25
 - Summary: 1,500 V 20 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500V 20A high-voltage rectifier for (734,200 A / 60 V)
+## 1,500V 20A high-voltage rectifier (734,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6710-8245.html
 - Section: Process & Standards　Date: 2026-11-25
 - Summary: 1,500V 20A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -565,12 +565,12 @@
 - Section: Buying Guides　Date: 2026-11-25
 - Summary: 1,500 V 20 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 30 A high-voltage rectifier for (15,000 A / 12 V)
+## 1,500 V 30 A high-voltage rectifier (15,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-6713-2633.html
 - Section: Process & Standards　Date: 2026-11-25
 - Summary: 1,500 V 30 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 30 A high-voltage rectifier for (155,000 A / 60 V)
+## 1,500 V 30 A high-voltage rectifier (155,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6714-2633.html
 - Section: Buying Guides　Date: 2026-11-25
 - Summary: 1,500 V 30 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -580,7 +580,7 @@
 - Section: Application Cases　Date: 2026-11-25
 - Summary: 1,500 V 30 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500V 30A high-voltage rectifier for (795,300 A / 60 V)
+## 1,500V 30A high-voltage rectifier (795,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6716-1477.html
 - Section: Selection Guides　Date: 2026-11-25
 - Summary: 1,500V 30A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -605,7 +605,7 @@
 - Section: Selection Guides　Date: 2026-11-26
 - Summary: 1,500 V 30 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 30 A high-voltage rectifier for (78,500 A / 60 V)
+## 1,500 V 30 A high-voltage rectifier (78,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6721-2633.html
 - Section: Selection Guides　Date: 2026-11-26
 - Summary: 1,500 V 30 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -615,12 +615,12 @@
 - Section: Selection Guides　Date: 2026-11-26
 - Summary: 1,500V 30A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 50 A high-voltage rectifier for (18,700 A / 12 V)
+## 1,500 V 50 A high-voltage rectifier (18,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6723-9972.html
 - Section: Application Cases　Date: 2026-11-26
 - Summary: 1,500 V 50 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 50 A high-voltage rectifier for (175,300 A / 60 V)
+## 1,500 V 50 A high-voltage rectifier (175,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6724-9972.html
 - Section: Selection Guides　Date: 2026-11-26
 - Summary: 1,500 V 50 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -640,17 +640,17 @@
 - Section: Selection Guides　Date: 2026-11-27
 - Summary: 1,500V 50A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 80 A high-voltage rectifier for (6,000 A / 300 V)
+## 1,500 V 80 A high-voltage rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-6728-3096.html
 - Section: Application Cases　Date: 2026-11-27
 - Summary: 1,500 V 80 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 80 A high-voltage rectifier for (20,900 A / 12 V)
+## 1,500 V 80 A high-voltage rectifier (20,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6729-3096.html
 - Section: Buying Guides　Date: 2026-11-27
 - Summary: 1,500 V 80 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 80 A high-voltage rectifier for (187,600 A / 60 V)
+## 1,500 V 80 A high-voltage rectifier (187,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6730-3096.html
 - Section: Buying Guides　Date: 2026-11-27
 - Summary: 1,500 V 80 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -675,12 +675,12 @@
 - Section: Buying Guides　Date: 2026-11-28
 - Summary: 1,500 V 80 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 1,500 V 80 A high-voltage rectifier for (91,700 A / 60 V)
+## 1,500 V 80 A high-voltage rectifier (91,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6735-3096.html
 - Section: Selection Guides　Date: 2026-11-28
 - Summary: 1,500 V 80 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 10 A high-voltage rectifier for (6,000 A / 300 V)
+## 2,000 V 10 A high-voltage rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-6736-8810.html
 - Section: Selection Guides　Date: 2026-11-28
 - Summary: 2,000 V 10 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
@@ -690,7 +690,7 @@
 - Section: Buying Guides　Date: 2026-11-28
 - Summary: 2,000 V 10 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000V 10A high-voltage rectifier for (1,019,200 A / 60 V)
+## 2,000V 10A high-voltage rectifier (1,019,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6738-9886.html
 - Section: Buying Guides　Date: 2026-11-28
 - Summary: 2,000V 10A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -710,12 +710,12 @@
 - Section: Application Cases　Date: 2026-11-28
 - Summary: 2,000 V 10 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 20 A high-voltage rectifier for (212,000 A / 60 V)
+## 2,000 V 20 A high-voltage rectifier (212,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6742-2286.html
 - Section: Selection Guides　Date: 2026-11-28
 - Summary: 2,000 V 20 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 20 A high-voltage rectifier for (99,200 A / 60 V)
+## 2,000 V 20 A high-voltage rectifier (99,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6743-2286.html
 - Section: Buying Guides　Date: 2026-11-29
 - Summary: 2,000 V 20 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -725,17 +725,17 @@
 - Section: Buying Guides　Date: 2026-11-29
 - Summary: 2,000V 20A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 30 A high-voltage rectifier for (12,000 A / 300 V)
+## 2,000 V 30 A high-voltage rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6745-8766.html
 - Section: Buying Guides　Date: 2026-11-29
 - Summary: 2,000 V 30 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 30 A high-voltage rectifier for (27,300 A / 12 V)
+## 2,000 V 30 A high-voltage rectifier (27,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6746-8766.html
 - Section: Buying Guides　Date: 2026-11-29
 - Summary: 2,000 V 30 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 30 A high-voltage rectifier for (7,600 A / 60 V)
+## 2,000 V 30 A high-voltage rectifier (7,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6747-8766.html
 - Section: Selection Guides　Date: 2026-11-29
 - Summary: 2,000 V 30 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -750,7 +750,7 @@
 - Section: Buying Guides　Date: 2026-11-29
 - Summary: 2,000 V 30 A high-voltage rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 30 A high-voltage rectifier for (6,400 A / 60 V)
+## 2,000 V 30 A high-voltage rectifier (6,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6750-8766.html
 - Section: Buying Guides　Date: 2026-11-29
 - Summary: 2,000 V 30 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -760,7 +760,7 @@
 - Section: Application Cases　Date: 2026-11-30
 - Summary: 2,000V 30A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000V 50A high-voltage rectifier for (89,100 A / 60 V)
+## 2,000V 50A high-voltage rectifier (89,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6752-1324.html
 - Section: Selection Guides　Date: 2026-11-30
 - Summary: 2,000V 50A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -775,17 +775,17 @@
 - Section: Selection Guides　Date: 2026-11-30
 - Summary: 2,000 V 50 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 50 A high-voltage rectifier for (11,100 A / 60 V)
+## 2,000 V 50 A high-voltage rectifier (11,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6755-8812.html
 - Section: Buying Guides　Date: 2026-11-30
 - Summary: 2,000 V 50 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000 V 80 A high-voltage rectifier for (6,000 A / 300 V)
+## 2,000 V 80 A high-voltage rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-6756-6983.html
 - Section: Application Cases　Date: 2026-11-30
 - Summary: 2,000 V 80 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 2,000V 80A high-voltage rectifier for (140,000 A / 60 V)
+## 2,000V 80A high-voltage rectifier (140,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6757-1013.html
 - Section: Application Cases　Date: 2026-11-30
 - Summary: 2,000V 80A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -820,7 +820,7 @@
 - Section: Selection Guides　Date: 2026-12-01
 - Summary: 12 V 30 A DC rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 30 A electrolysis rectifier for (75,200 A / 200 V)
+## 12 V 30 A electrolysis rectifier (75,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-6764-6600.html
 - Section: Process & Standards　Date: 2026-12-01
 - Summary: 12 V 30 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -840,7 +840,7 @@
 - Section: Application Cases　Date: 2026-12-01
 - Summary: 12 V 50 A DC rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 50 A electrolysis rectifier for (22,400 A / 200 V)
+## 12 V 50 A electrolysis rectifier (22,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6768-6897.html
 - Section: Application Cases　Date: 2026-12-02
 - Summary: 12 V 50 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -865,7 +865,7 @@
 - Section: Process & Standards　Date: 2026-12-02
 - Summary: 12 V 150 A DC rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 150 A electrolysis rectifier for (36,400 A / 200 V)
+## 12 V 150 A electrolysis rectifier (36,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6773-4661.html
 - Section: Buying Guides　Date: 2026-12-02
 - Summary: 12 V 150 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -945,7 +945,7 @@
 - Section: Application Cases　Date: 2026-12-04
 - Summary: 24 V 100 A DC rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 100 A electrolysis rectifier for (17,200 A / 200 V)
+## 24 V 100 A electrolysis rectifier (17,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6789-5574.html
 - Section: Application Cases　Date: 2026-12-04
 - Summary: 24 V 100 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -960,7 +960,7 @@
 - Section: Selection Guides　Date: 2026-12-04
 - Summary: 24 V 150 A DC rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 150 A electrolysis rectifier for (25,600 A / 200 V)
+## 24 V 150 A electrolysis rectifier (25,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6792-7899.html
 - Section: Application Cases　Date: 2026-12-04
 - Summary: 24 V 150 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -985,7 +985,7 @@
 - Section: Process & Standards　Date: 2026-12-05
 - Summary: 24 V 200 A DC rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 200 A plating rectifier for (50,300 A / 12 V)
+## 24 V 200 A plating rectifier (50,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-6797-3581.html
 - Section: Process & Standards　Date: 2026-12-05
 - Summary: 24 V 200 A plating rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.

@@ -40,7 +40,7 @@
 - Section: Application Cases　Date: 2026-05-08
 - Summary: 36 V 50 A air-cooled rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 100 A air-cooled rectifier for (1,400 A / 12 V)
+## 36 V 100 A air-cooled rectifier (1,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5008-5845.html
 - Section: Buying Guides　Date: 2026-05-08
 - Summary: 36 V 100 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -65,7 +65,7 @@
 - Section: Application Cases　Date: 2026-05-09
 - Summary: 36 V 150 A air-cooled rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 150 A air-cooled rectifier for (9,800 A / 12 V)
+## 36 V 150 A air-cooled rectifier (9,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5013-6517.html
 - Section: Buying Guides　Date: 2026-05-09
 - Summary: 36 V 150 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -80,7 +80,7 @@
 - Section: Application Cases　Date: 2026-05-09
 - Summary: 36 V 150 A air-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 200 A air-cooled rectifier for (44,800 A / 200 V)
+## 36 V 200 A air-cooled rectifier (44,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5016-1339.html
 - Section: Application Cases　Date: 2026-05-09
 - Summary: 36 V 200 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -105,7 +105,7 @@
 - Section: Buying Guides　Date: 2026-05-10
 - Summary: 48 V 20 A air-cooled rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 20 A air-cooled rectifier for (58,800 A / 200 V)
+## 48 V 20 A air-cooled rectifier (58,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5021-7437.html
 - Section: Application Cases　Date: 2026-05-10
 - Summary: 48 V 20 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -135,7 +135,7 @@
 - Section: Application Cases　Date: 2026-05-10
 - Summary: 48 V 100 A air-cooled rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 100 A air-cooled rectifier for (153,900 A / 60 V)
+## 48 V 100 A air-cooled rectifier (153,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5027-4698.html
 - Section: Selection Guides　Date: 2026-05-11
 - Summary: 48 V 100 A air-cooled rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -185,12 +185,12 @@
 - Section: Application Cases　Date: 2026-05-12
 - Summary: 48 V 300 A air-cooled rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 300 A air-cooled rectifier for (39,600 A / 200 V)
+## 48 V 300 A air-cooled rectifier (39,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5037-9622.html
 - Section: Selection Guides　Date: 2026-05-12
 - Summary: 48 V 300 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 500 A air-cooled rectifier for (12,600 A / 12 V)
+## 48 V 500 A air-cooled rectifier (12,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5038-1957.html
 - Section: Selection Guides　Date: 2026-05-12
 - Summary: 48 V 500 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -205,7 +205,7 @@
 - Section: Application Cases　Date: 2026-05-12
 - Summary: 60 V 20 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 20 A air-cooled rectifier for (50,800 A / 200 V)
+## 60 V 20 A air-cooled rectifier (50,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5041-1076.html
 - Section: Buying Guides　Date: 2026-05-12
 - Summary: 60 V 20 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -230,7 +230,7 @@
 - Section: Process & Standards　Date: 2026-05-13
 - Summary: 60 V 50 A air-cooled rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 50 A air-cooled rectifier for (64,800 A / 200 V)
+## 60 V 50 A air-cooled rectifier (64,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5046-4146.html
 - Section: Buying Guides　Date: 2026-05-13
 - Summary: 60 V 50 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -250,12 +250,12 @@
 - Section: Application Cases　Date: 2026-05-13
 - Summary: 60 V 150 A air-cooled rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 150 A air-cooled rectifier for (76,000 A / 200 V)
+## 60 V 150 A air-cooled rectifier (76,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5050-1810.html
 - Section: Application Cases　Date: 2026-05-13
 - Summary: 60 V 150 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 150 A air-cooled rectifier for (52,700 A / 12 V)
+## 60 V 150 A air-cooled rectifier (52,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5051-1810.html
 - Section: Application Cases　Date: 2026-05-13
 - Summary: 60 V 150 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -275,7 +275,7 @@
 - Section: Buying Guides　Date: 2026-05-14
 - Summary: 60 V 200 A air-cooled rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 300 A air-cooled rectifier for (18,900 A / 12 V)
+## 60 V 300 A air-cooled rectifier (18,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5055-6001.html
 - Section: Selection Guides　Date: 2026-05-14
 - Summary: 60 V 300 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -305,12 +305,12 @@
 - Section: Process & Standards　Date: 2026-05-14
 - Summary: 72 V 20 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 20 A air-cooled rectifier for (42,800 A / 200 V)
+## 72 V 20 A air-cooled rectifier (42,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5061-7372.html
 - Section: Application Cases　Date: 2026-05-15
 - Summary: 72 V 20 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 20 A air-cooled rectifier for (65,100 A / 12 V)
+## 72 V 20 A air-cooled rectifier (65,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5062-7372.html
 - Section: Application Cases　Date: 2026-05-15
 - Summary: 72 V 20 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -320,7 +320,7 @@
 - Section: Buying Guides　Date: 2026-05-15
 - Summary: 72 V 30 A air-cooled rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 30 A air-cooled rectifier for (14,700 A / 60 V)
+## 72 V 30 A air-cooled rectifier (14,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5064-4301.html
 - Section: Selection Guides　Date: 2026-05-15
 - Summary: 72 V 30 A air-cooled rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -360,7 +360,7 @@
 - Section: Buying Guides　Date: 2026-05-16
 - Summary: 72 V 150 A air-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 150 A air-cooled rectifier for (25,300 A / 12 V)
+## 72 V 150 A air-cooled rectifier (25,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5072-7184.html
 - Section: Selection Guides　Date: 2026-05-16
 - Summary: 72 V 150 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -370,7 +370,7 @@
 - Section: Selection Guides　Date: 2026-05-16
 - Summary: 72 V 150 A air-cooled rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 150 A air-cooled rectifier for (78,600 A / 12 V)
+## 72 V 150 A air-cooled rectifier (78,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5074-3580.html
 - Section: Application Cases　Date: 2026-05-16
 - Summary: 72 V 150 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -385,7 +385,7 @@
 - Section: Application Cases　Date: 2026-05-16
 - Summary: 72 V 200 A air-cooled rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 200 A air-cooled rectifier for (23,600 A / 200 V)
+## 72 V 200 A air-cooled rectifier (23,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5077-9781.html
 - Section: Buying Guides　Date: 2026-05-16
 - Summary: 72 V 200 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -495,7 +495,7 @@
 - Section: Application Cases　Date: 2026-05-19
 - Summary: 110 V 200 A air-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 200 A air-cooled rectifier for (86,000 A / 60 V)
+## 110 V 200 A air-cooled rectifier (86,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5099-4012.html
 - Section: Buying Guides　Date: 2026-05-19
 - Summary: 110 V 200 A air-cooled rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -515,7 +515,7 @@
 - Section: Buying Guides　Date: 2026-05-19
 - Summary: 110 V 200 A air-cooled rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 200 A air-cooled rectifier for (32,400 A / 200 V)
+## 110 V 200 A air-cooled rectifier (32,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5103-4616.html
 - Section: Buying Guides　Date: 2026-05-20
 - Summary: 110 V 200 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -530,7 +530,7 @@
 - Section: Application Cases　Date: 2026-05-20
 - Summary: 110 V 300 A air-cooled rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 300 A air-cooled rectifier for (40,800 A / 200 V)
+## 110 V 300 A air-cooled rectifier (40,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5106-1417.html
 - Section: Buying Guides　Date: 2026-05-20
 - Summary: 110 V 300 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -565,7 +565,7 @@
 - Section: Selection Guides　Date: 2026-05-21
 - Summary: 220 V 20 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 20 A air-cooled rectifier for (114,500 A / 60 V)
+## 220 V 20 A air-cooled rectifier (114,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5113-1657.html
 - Section: Selection Guides　Date: 2026-05-21
 - Summary: 220 V 20 A air-cooled rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -595,7 +595,7 @@
 - Section: Process & Standards　Date: 2026-05-21
 - Summary: 220 V 100 A air-cooled rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 100 A air-cooled rectifier for (39,700 A / 12 V)
+## 220 V 100 A air-cooled rectifier (39,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5119-6971.html
 - Section: Selection Guides　Date: 2026-05-21
 - Summary: 220 V 100 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -635,7 +635,7 @@
 - Section: Buying Guides　Date: 2026-05-22
 - Summary: 220 V 200 A air-cooled rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 200 A air-cooled rectifier for (142,900 A / 60 V)
+## 220 V 200 A air-cooled rectifier (142,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-5127-7820.html
 - Section: Application Cases　Date: 2026-05-22
 - Summary: 220 V 200 A air-cooled rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -650,7 +650,7 @@
 - Section: Buying Guides　Date: 2026-05-23
 - Summary: 220 V 300 A air-cooled rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 300 A air-cooled rectifier for (149,000 A / 60 V)
+## 220 V 300 A air-cooled rectifier (149,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-5130-4.html
 - Section: Application Cases　Date: 2026-05-23
 - Summary: 220 V 300 A air-cooled rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -660,12 +660,12 @@
 - Section: Selection Guides　Date: 2026-05-23
 - Summary: 220 V 300 A air-cooled rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 300 A high-power rectifier for (49,600 A / 200 V)
+## 220 V 300 A high-power rectifier (49,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-5132-3412.html
 - Section: Process & Standards　Date: 2026-05-23
 - Summary: 220 V 300 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 300 A high-power rectifier for (2,000 A / 18 V)
+## 220 V 300 A high-power rectifier (2,000 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-5133-1933.html
 - Section: Process & Standards　Date: 2026-05-23
 - Summary: 220 V 300 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -685,7 +685,7 @@
 - Section: Application Cases　Date: 2026-05-23
 - Summary: 220 V 500 A air-cooled rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 500 A air-cooled rectifier for (2,200 A / 18 V)
+## 220 V 500 A air-cooled rectifier (2,200 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-5137-5611.html
 - Section: Buying Guides　Date: 2026-05-24
 - Summary: 220 V 500 A air-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -695,12 +695,12 @@
 - Section: Buying Guides　Date: 2026-05-24
 - Summary: 380 V 20 A air-cooled rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 20 A air-cooled rectifier for (62,300 A / 12 V)
+## 380 V 20 A air-cooled rectifier (62,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5139-5387.html
 - Section: Selection Guides　Date: 2026-05-24
 - Summary: 380 V 20 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 30 A air-cooled rectifier for (21,000 A / 12 V)
+## 380 V 30 A air-cooled rectifier (21,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-5140-1310.html
 - Section: Process & Standards　Date: 2026-05-24
 - Summary: 380 V 30 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -710,7 +710,7 @@
 - Section: Buying Guides　Date: 2026-05-24
 - Summary: 380 V 30 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 30 A air-cooled rectifier for (65,700 A / 12 V)
+## 380 V 30 A air-cooled rectifier (65,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5142-3244.html
 - Section: Selection Guides　Date: 2026-05-24
 - Summary: 380 V 30 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -740,12 +740,12 @@
 - Section: Selection Guides　Date: 2026-05-25
 - Summary: 380 V 50 A air-cooled rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 100 A air-cooled rectifier for (24,000 A / 12 V)
+## 380 V 100 A air-cooled rectifier (24,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5148-3621.html
 - Section: Application Cases　Date: 2026-05-25
 - Summary: 380 V 100 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 100 A air-cooled rectifier for (73,600 A / 12 V)
+## 380 V 100 A air-cooled rectifier (73,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5149-8023.html
 - Section: Buying Guides　Date: 2026-05-25
 - Summary: 380 V 100 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -765,12 +765,12 @@
 - Section: Application Cases　Date: 2026-05-25
 - Summary: 380 V 300 A air-cooled rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 300 A high-power rectifier for (44,400 A / 200 V)
+## 380 V 300 A high-power rectifier (44,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-5153-5456.html
 - Section: Process & Standards　Date: 2026-05-25
 - Summary: 380 V 300 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 300 A air-cooled rectifier for (79,200 A / 12 V)
+## 380 V 300 A air-cooled rectifier (79,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5154-2431.html
 - Section: Application Cases　Date: 2026-05-26
 - Summary: 380 V 300 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -790,7 +790,7 @@
 - Section: Application Cases　Date: 2026-05-26
 - Summary: 380 V 500 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 500 A air-cooled rectifier for (83,800 A / 12 V)
+## 380 V 500 A air-cooled rectifier (83,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-5158-9253.html
 - Section: Application Cases　Date: 2026-05-26
 - Summary: 380 V 500 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -825,7 +825,7 @@
 - Section: Application Cases　Date: 2026-05-27
 - Summary: 12 V 30 A three-phase rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 30 A three-phase rectifier for (2,000 A / 12 V)
+## 12 V 30 A three-phase rectifier (2,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-5165-3473.html
 - Section: Process & Standards　Date: 2026-05-27
 - Summary: 12 V 30 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -850,12 +850,12 @@
 - Section: Application Cases　Date: 2026-05-27
 - Summary: 12 V 100 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 100 A three-phase rectifier for (28,000 A / 200 V)
+## 12 V 100 A three-phase rectifier (28,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-5170-5654.html
 - Section: Application Cases　Date: 2026-05-27
 - Summary: 12 V 100 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 100 A three-phase rectifier for (8,800 A / 12 V)
+## 12 V 100 A three-phase rectifier (8,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5171-5654.html
 - Section: Selection Guides　Date: 2026-05-28
 - Summary: 12 V 100 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -875,7 +875,7 @@
 - Section: Application Cases　Date: 2026-05-28
 - Summary: 12 V 300 A three-phase rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 300 A three-phase rectifier for (4,400 A / 12 V)
+## 12 V 300 A three-phase rectifier (4,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5175-1587.html
 - Section: Selection Guides　Date: 2026-05-28
 - Summary: 12 V 300 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -920,7 +920,7 @@
 - Section: Buying Guides　Date: 2026-05-29
 - Summary: 24 V 20 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 20 A three-phase rectifier for (44,400 A / 60 V)
+## 24 V 20 A three-phase rectifier (44,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-5184-7846.html
 - Section: Application Cases　Date: 2026-05-29
 - Summary: 24 V 20 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -970,7 +970,7 @@
 - Section: Selection Guides　Date: 2026-05-30
 - Summary: 24 V 200 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 200 A three-phase rectifier for (64,800 A / 60 V)
+## 24 V 200 A three-phase rectifier (64,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5194-6336.html
 - Section: Buying Guides　Date: 2026-05-30
 - Summary: 24 V 200 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -980,7 +980,7 @@
 - Section: Application Cases　Date: 2026-05-30
 - Summary: 24 V 200 A three-phase rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 300 A three-phase rectifier for (12,200 A / 12 V)
+## 24 V 300 A three-phase rectifier (12,200 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5196-5221.html
 - Section: Selection Guides　Date: 2026-05-30
 - Summary: 24 V 300 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -990,7 +990,7 @@
 - Section: Buying Guides　Date: 2026-05-31
 - Summary: 24 V 300 A three-phase rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 300 A three-phase rectifier for (1,900 A / 18 V)
+## 24 V 300 A three-phase rectifier (1,900 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-5198-9090.html
 - Section: Selection Guides　Date: 2026-05-31
 - Summary: 24 V 300 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.

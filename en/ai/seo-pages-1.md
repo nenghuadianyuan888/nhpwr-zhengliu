@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/
 - hreflang：en,x-default,zh-CN
 - schema：GeoCoordinates, PostalAddress, WebSite
-- 词数：779；图片：32
+- 词数：782；图片：32
 
 ## /scenes/
 - title（54）：Rectifier applications (99 industries) - Nenghua Power
@@ -1564,7 +1564,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-137.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2140；图片：3
+- 词数：2134；图片：3
 
 ## /news/page-78.html
 - title（41）：Technical notes - page 78 - Nenghua Power
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-78.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1581；图片：3
+- 词数：1578；图片：3
 
 ## /news/page-125.html
 - title（42）：Technical notes - page 125 - Nenghua Power
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-125.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1846；图片：3
+- 词数：1839；图片：3
 
 ## /news/page-114.html
 - title（42）：Technical notes - page 114 - Nenghua Power
@@ -1591,7 +1591,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-114.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1839；图片：3
+- 词数：1835；图片：3
 
 ## /news/page-119.html
 - title（42）：Technical notes - page 119 - Nenghua Power
@@ -1600,7 +1600,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-119.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1960；图片：3
+- 词数：1955；图片：3
 
 ## /news/page-76.html
 - title（41）：Technical notes - page 76 - Nenghua Power
@@ -1609,7 +1609,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-76.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1554；图片：3
+- 词数：1553；图片：3
 
 ## /news/page-46.html
 - title（41）：Technical notes - page 46 - Nenghua Power
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-68.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1562；图片：3
+- 词数：1561；图片：3
 
 ## /news/page-161.html
 - title（42）：Technical notes - page 161 - Nenghua Power
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-161.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2145；图片：3
+- 词数：2156；图片：3
 
 ## /news/page-109.html
 - title（42）：Technical notes - page 109 - Nenghua Power
@@ -1645,7 +1645,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-109.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1884；图片：3
+- 词数：1875；图片：3
 
 ## /news/page-112.html
 - title（42）：Technical notes - page 112 - Nenghua Power
@@ -1654,7 +1654,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-112.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1836；图片：3
+- 词数：1835；图片：3
 
 ## /news/page-11.html
 - title（41）：Technical notes - page 11 - Nenghua Power
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-11.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1548；图片：3
+- 词数：1550；图片：3
 
 ## /news/page-53.html
 - title（41）：Technical notes - page 53 - Nenghua Power
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-53.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1576；图片：3
+- 词数：1570；图片：3
 
 ## /news/page-40.html
 - title（41）：Technical notes - page 40 - Nenghua Power
@@ -1681,7 +1681,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-40.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1550；图片：3
+- 词数：1549；图片：3
 
 ## /news/page-27.html
 - title（41）：Technical notes - page 27 - Nenghua Power
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-110.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1885；图片：3
+- 词数：1873；图片：3
 
 ## /news/page-104.html
 - title（42）：Technical notes - page 104 - Nenghua Power
@@ -1708,7 +1708,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-104.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1877；图片：3
+- 词数：1864；图片：3
 
 ## /news/page-17.html
 - title（41）：Technical notes - page 17 - Nenghua Power
@@ -1717,7 +1717,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-17.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1578；图片：3
+- 词数：1577；图片：3
 
 ## /news/page-64.html
 - title（41）：Technical notes - page 64 - Nenghua Power
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-64.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1540；图片：3
+- 词数：1541；图片：3
 
 ## /news/page-121.html
 - title（42）：Technical notes - page 121 - Nenghua Power
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-121.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2014；图片：3
+- 词数：2016；图片：3
 
 ## /news/page-128.html
 - title（42）：Technical notes - page 128 - Nenghua Power
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-128.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2022；图片：3
+- 词数：2019；图片：3
 
 ## /news/page-28.html
 - title（41）：Technical notes - page 28 - Nenghua Power
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1510；图片：3
+- 词数：1511；图片：3
 
 ## /news/page-5.html
 - title（40）：Technical notes - page 5 - Nenghua Power
@@ -1762,7 +1762,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1522；图片：3
+- 词数：1524；图片：3
 
 ## /news/page-4.html
 - title（40）：Technical notes - page 4 - Nenghua Power
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1531；图片：3
+- 词数：1534；图片：3
 
 ## /news/page-132.html
 - title（42）：Technical notes - page 132 - Nenghua Power
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-132.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1905；图片：3
+- 词数：1911；图片：3
 
 ## /news/page-39.html
 - title（41）：Technical notes - page 39 - Nenghua Power
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-43.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1533；图片：3
+- 词数：1532；图片：3
 
 ## /news/page-69.html
 - title（41）：Technical notes - page 69 - Nenghua Power
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-126.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1786；图片：3
+- 词数：1780；图片：3
 
 ## /news/page-95.html
 - title（41）：Technical notes - page 95 - Nenghua Power
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-95.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1578；图片：3
+- 词数：1575；图片：3
 
 ## /news/page-83.html
 - title（41）：Technical notes - page 83 - Nenghua Power
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-83.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1627；图片：3
+- 词数：1625；图片：3
 
 ## /news/page-70.html
 - title（41）：Technical notes - page 70 - Nenghua Power
@@ -1843,7 +1843,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-70.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1542；图片：3
+- 词数：1541；图片：3
 
 ## /news/page-73.html
 - title（41）：Technical notes - page 73 - Nenghua Power
@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-73.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1560；图片：3
+- 词数：1561；图片：3
 
 ## /news/page-20.html
 - title（41）：Technical notes - page 20 - Nenghua Power
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-20.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1548；图片：3
+- 词数：1550；图片：3
 
 ## /news/page-48.html
 - title（41）：Technical notes - page 48 - Nenghua Power
@@ -1870,7 +1870,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-48.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1541；图片：3
+- 词数：1540；图片：3
 
 ## /news/page-81.html
 - title（41）：Technical notes - page 81 - Nenghua Power
@@ -1879,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-81.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1540；图片：3
+- 词数：1539；图片：3
 
 ## /news/page-145.html
 - title（42）：Technical notes - page 145 - Nenghua Power
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-145.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2075；图片：3
+- 词数：2070；图片：3
 
 ## /news/page-148.html
 - title（42）：Technical notes - page 148 - Nenghua Power
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-148.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2187；图片：3
+- 词数：2180；图片：3
 
 ## /news/page-67.html
 - title（41）：Technical notes - page 67 - Nenghua Power
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-169.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2148；图片：3
+- 词数：2172；图片：3
 
 ## /news/page-127.html
 - title（42）：Technical notes - page 127 - Nenghua Power
@@ -1933,7 +1933,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-127.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2002；图片：3
+- 词数：1992；图片：3
 
 ## /news/page-103.html
 - title（42）：Technical notes - page 103 - Nenghua Power
@@ -1942,7 +1942,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-103.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1885；图片：3
+- 词数：1880；图片：3
 
 ## /news/page-155.html
 - title（42）：Technical notes - page 155 - Nenghua Power
@@ -1951,7 +1951,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-155.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1940；图片：3
+- 词数：1948；图片：3
 
 ## /news/page-158.html
 - title（42）：Technical notes - page 158 - Nenghua Power
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-158.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2056；图片：3
+- 词数：2041；图片：3
 
 ## /news/page-63.html
 - title（41）：Technical notes - page 63 - Nenghua Power
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-63.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1542；图片：3
+- 词数：1541；图片：3
 
 ## /news/page-31.html
 - title（41）：Technical notes - page 31 - Nenghua Power
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-31.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1497；图片：3
+- 词数：1498；图片：3
 
 ## /news/page-107.html
 - title（42）：Technical notes - page 107 - Nenghua Power
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-107.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1947；图片：3
+- 词数：1943；图片：3
 
 ## /news/page-164.html
 - title（42）：Technical notes - page 164 - Nenghua Power
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-164.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2180；图片：3
+- 词数：2199；图片：3
 
 ## /news/page-99.html
 - title（41）：Technical notes - page 99 - Nenghua Power
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-99.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2010；图片：3
+- 词数：1994；图片：3
 
 ## /news/page-58.html
 - title（41）：Technical notes - page 58 - Nenghua Power
@@ -2014,7 +2014,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-58.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1563；图片：3
+- 词数：1558；图片：3
 
 ## /news/page-143.html
 - title（42）：Technical notes - page 143 - Nenghua Power
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-143.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2031；图片：3
+- 词数：2029；图片：3
 
 ## /news/page-163.html
 - title（42）：Technical notes - page 163 - Nenghua Power
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-163.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2226；图片：3
+- 词数：2234；图片：3
 
 ## /news/page-140.html
 - title（42）：Technical notes - page 140 - Nenghua Power
@@ -2041,7 +2041,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-140.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2065；图片：3
+- 词数：2067；图片：3
 
 ## /news/page-52.html
 - title（41）：Technical notes - page 52 - Nenghua Power
@@ -2050,7 +2050,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-52.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1585；图片：3
+- 词数：1584；图片：3
 
 ## /news/page-36.html
 - title（41）：Technical notes - page 36 - Nenghua Power
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-36.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1541；图片：3
+- 词数：1542；图片：3
 
 ## /news/page-79.html
 - title（41）：Technical notes - page 79 - Nenghua Power
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-123.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2053；图片：3
+- 词数：2046；图片：3
 
 ## /news/page-97.html
 - title（41）：Technical notes - page 97 - Nenghua Power
@@ -2104,7 +2104,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-97.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1550；图片：3
+- 词数：1551；图片：3
 
 ## /news/page-10.html
 - title（41）：Technical notes - page 10 - Nenghua Power
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1538；图片：3
+- 词数：1539；图片：3
 
 ## /news/page-55.html
 - title（41）：Technical notes - page 55 - Nenghua Power
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-55.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1557；图片：3
+- 词数：1559；图片：3
 
 ## /news/page-88.html
 - title（41）：Technical notes - page 88 - Nenghua Power
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-88.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1620；图片：3
+- 词数：1619；图片：3
 
 ## /news/page-22.html
 - title（41）：Technical notes - page 22 - Nenghua Power
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1558；图片：3
+- 词数：1559；图片：3
 
 ## /news/page-77.html
 - title（41）：Technical notes - page 77 - Nenghua Power
@@ -2149,7 +2149,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-77.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1576；图片：3
+- 词数：1575；图片：3
 
 ## /news/page-61.html
 - title（41）：Technical notes - page 61 - Nenghua Power
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-90.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1593；图片：3
+- 词数：1592；图片：3
 
 ## /news/page-144.html
 - title（42）：Technical notes - page 144 - Nenghua Power
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-144.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2102；图片：3
+- 词数：2092；图片：3
 
 ## /news/page-133.html
 - title（42）：Technical notes - page 133 - Nenghua Power
@@ -2185,7 +2185,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-133.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1959；图片：3
+- 词数：1955；图片：3
 
 ## /news/page-170.html
 - title（42）：Technical notes - page 170 - Nenghua Power
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-170.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2110；图片：3
+- 词数：2128；图片：3
 
 ## /news/page-89.html
 - title（41）：Technical notes - page 89 - Nenghua Power
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-146.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2171；图片：3
+- 词数：2142；图片：3
 
 ## /news/page-82.html
 - title（41）：Technical notes - page 82 - Nenghua Power
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-82.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1616；图片：3
+- 词数：1615；图片：3
 
 ## /news/page-153.html
 - title（42）：Technical notes - page 153 - Nenghua Power
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-153.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2059；图片：3
+- 词数：2061；图片：3
 
 ## /news/page-150.html
 - title（42）：Technical notes - page 150 - Nenghua Power
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-162.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2171；图片：3
+- 词数：2198；图片：3
 
 ## /news/page-62.html
 - title（41）：Technical notes - page 62 - Nenghua Power
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-62.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1597；图片：3
+- 词数：1594；图片：3
 
 ## /news/page-85.html
 - title（41）：Technical notes - page 85 - Nenghua Power
@@ -2266,7 +2266,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-85.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1632；图片：3
+- 词数：1630；图片：3
 
 ## /news/page-174.html
 - title（42）：Technical notes - page 174 - Nenghua Power
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-174.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2109；图片：3
+- 词数：2114；图片：3
 
 ## /news/page-108.html
 - title（42）：Technical notes - page 108 - Nenghua Power
@@ -2284,7 +2284,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-108.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1950；图片：3
+- 词数：1947；图片：3
 
 ## /news/page-93.html
 - title（41）：Technical notes - page 93 - Nenghua Power
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-49.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1594；图片：3
+- 词数：1588；图片：3
 
 ## /news/page-120.html
 - title（42）：Technical notes - page 120 - Nenghua Power
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-120.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1935；图片：3
+- 词数：1923；图片：3
 
 ## /news/page-18.html
 - title（41）：Technical notes - page 18 - Nenghua Power
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1520；图片：3
+- 词数：1522；图片：3
 
 ## /news/page-92.html
 - title（41）：Technical notes - page 92 - Nenghua Power
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-54.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1583；图片：3
+- 词数：1582；图片：3
 
 ## /news/page-165.html
 - title（42）：Technical notes - page 165 - Nenghua Power
@@ -2347,7 +2347,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-165.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2106；图片：3
+- 词数：2138；图片：3
 
 ## /news/page-80.html
 - title（41）：Technical notes - page 80 - Nenghua Power
@@ -2356,7 +2356,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-80.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1602；图片：3
+- 词数：1601；图片：3
 
 ## /news/page-75.html
 - title（41）：Technical notes - page 75 - Nenghua Power
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-75.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1565；图片：3
+- 词数：1568；图片：3
 
 ## /news/page-51.html
 - title（41）：Technical notes - page 51 - Nenghua Power
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-51.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1553；图片：3
+- 词数：1551；图片：3
 
 ## /news/page-72.html
 - title（41）：Technical notes - page 72 - Nenghua Power
@@ -2383,7 +2383,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-72.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1583；图片：3
+- 词数：1580；图片：3
 
 ## /news/page-173.html
 - title（42）：Technical notes - page 173 - Nenghua Power
@@ -2392,7 +2392,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-173.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2170；图片：3
+- 词数：2182；图片：3
 
 ## /news/page-160.html
 - title（42）：Technical notes - page 160 - Nenghua Power
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-160.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2051；图片：3
+- 词数：2044；图片：3
 
 ## /news/page-60.html
 - title（41）：Technical notes - page 60 - Nenghua Power
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-60.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1589；图片：3
+- 词数：1585；图片：3
 
 ## /news/page-23.html
 - title（41）：Technical notes - page 23 - Nenghua Power
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-149.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2156；图片：3
+- 词数：2120；图片：3
 
 ## /news/page-117.html
 - title（42）：Technical notes - page 117 - Nenghua Power
@@ -2437,7 +2437,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-117.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1928；图片：3
+- 词数：1922；图片：3
 
 ## /news/page-129.html
 - title（42）：Technical notes - page 129 - Nenghua Power
@@ -2446,7 +2446,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-129.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1960；图片：3
+- 词数：1959；图片：3
 
 ## /news/page-32.html
 - title（41）：Technical notes - page 32 - Nenghua Power
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-32.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1523；图片：3
+- 词数：1522；图片：3
 
 ## /news/page-65.html
 - title（41）：Technical notes - page 65 - Nenghua Power
@@ -2464,7 +2464,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-65.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1562；图片：3
+- 词数：1561；图片：3
 
 ## /news/page-50.html
 - title（41）：Technical notes - page 50 - Nenghua Power
@@ -2473,7 +2473,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-50.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1582；图片：3
+- 词数：1580；图片：3
 
 ## /news/page-12.html
 - title（41）：Technical notes - page 12 - Nenghua Power
@@ -2482,7 +2482,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-12.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1568；图片：3
+- 词数：1570；图片：3
 
 ## /news/page-101.html
 - title（42）：Technical notes - page 101 - Nenghua Power
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-45.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1583；图片：3
+- 词数：1582；图片：3
 
 ## /news/page-136.html
 - title（42）：Technical notes - page 136 - Nenghua Power
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-136.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2033；图片：3
+- 词数：2028；图片：3
 
 ## /news/page-57.html
 - title（41）：Technical notes - page 57 - Nenghua Power
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-57.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1570；图片：3
+- 词数：1566；图片：3
 
 ## /news/page-147.html
 - title（42）：Technical notes - page 147 - Nenghua Power
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-147.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2335；图片：3
+- 词数：2310；图片：3
 
 ## /news/page-6.html
 - title（40）：Technical notes - page 6 - Nenghua Power
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1571；图片：3
+- 词数：1570；图片：3
 
 ## /news/page-171.html
 - title（42）：Technical notes - page 171 - Nenghua Power
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-171.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2173；图片：3
+- 词数：2188；图片：3
 
 ## /news/page-44.html
 - title（41）：Technical notes - page 44 - Nenghua Power
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-168.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2112；图片：3
+- 词数：2139；图片：3
 
 ## /news/page-30.html
 - title（41）：Technical notes - page 30 - Nenghua Power
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-30.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1510；图片：3
+- 词数：1513；图片：3
 
 ## /news/page-131.html
 - title（42）：Technical notes - page 131 - Nenghua Power
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-131.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2042；图片：3
+- 词数：2029；图片：3
 
 ## /news/page-105.html
 - title（42）：Technical notes - page 105 - Nenghua Power
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-105.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1919；图片：3
+- 词数：1910；图片：3
 
 ## /news/page-87.html
 - title（41）：Technical notes - page 87 - Nenghua Power
@@ -2608,7 +2608,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-87.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1615；图片：3
+- 词数：1614；图片：3
 
 ## /news/page-42.html
 - title（41）：Technical notes - page 42 - Nenghua Power
@@ -2617,7 +2617,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-42.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1568；图片：3
+- 词数：1567；图片：3
 
 ## /news/page-25.html
 - title（41）：Technical notes - page 25 - Nenghua Power
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1583；图片：3
+- 词数：1585；图片：3
 
 ## /news/page-167.html
 - title（42）：Technical notes - page 167 - Nenghua Power
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-167.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2045；图片：3
+- 词数：2069；图片：3
 
 ## /news/page-74.html
 - title（41）：Technical notes - page 74 - Nenghua Power
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-74.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1555；图片：3
+- 词数：1556；图片：3
 
 ## /news/page-56.html
 - title（41）：Technical notes - page 56 - Nenghua Power
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-56.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1570；图片：3
+- 词数：1567；图片：3
 
 ## /news/page-8.html
 - title（40）：Technical notes - page 8 - Nenghua Power
@@ -2662,7 +2662,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1520；图片：3
+- 词数：1519；图片：3
 
 ## /news/page-130.html
 - title（42）：Technical notes - page 130 - Nenghua Power
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-130.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2085；图片：3
+- 词数：2087；图片：3
 
 ## /news/page-71.html
 - title（41）：Technical notes - page 71 - Nenghua Power
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-71.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1547；图片：3
+- 词数：1546；图片：3
 
 ## /news/page-29.html
 - title（41）：Technical notes - page 29 - Nenghua Power
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-29.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1543；图片：3
+- 词数：1546；图片：3
 
 ## /news/page-141.html
 - title（42）：Technical notes - page 141 - Nenghua Power
@@ -2698,7 +2698,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-141.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2087；图片：3
+- 词数：2070；图片：3
 
 ## /news/page-102.html
 - title（42）：Technical notes - page 102 - Nenghua Power
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-102.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1889；图片：3
+- 词数：1880；图片：3
 
 ## /news/page-139.html
 - title（42）：Technical notes - page 139 - Nenghua Power
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-139.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2030；图片：3
+- 词数：2031；图片：3
 
 ## /news/page-106.html
 - title（42）：Technical notes - page 106 - Nenghua Power
@@ -2725,7 +2725,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-106.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1904；图片：3
+- 词数：1891；图片：3
 
 ## /news/page-122.html
 - title（42）：Technical notes - page 122 - Nenghua Power
@@ -2734,7 +2734,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-122.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2013；图片：3
+- 词数：2010；图片：3
 
 ## /news/page-24.html
 - title（41）：Technical notes - page 24 - Nenghua Power
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-24.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1583；图片：3
+- 词数：1584；图片：3
 
 ## /news/page-152.html
 - title（42）：Technical notes - page 152 - Nenghua Power
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1577；图片：3
+- 词数：1576；图片：3
 
 ## /news/page-166.html
 - title（42）：Technical notes - page 166 - Nenghua Power
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-166.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2091；图片：3
+- 词数：2111；图片：3
 
 ## /news/page-151.html
 - title（42）：Technical notes - page 151 - Nenghua Power
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-21.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1543；图片：3
+- 词数：1545；图片：3
 
 ## /news/page-115.html
 - title（42）：Technical notes - page 115 - Nenghua Power
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-115.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1956；图片：3
+- 词数：1950；图片：3
 
 ## /news/page-172.html
 - title（42）：Technical notes - page 172 - Nenghua Power
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-172.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2148；图片：3
+- 词数：2155；图片：3
 
 ## /news/page-59.html
 - title（41）：Technical notes - page 59 - Nenghua Power
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-59.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1569；图片：3
+- 词数：1564；图片：3
 
 ## /news/page-37.html
 - title（41）：Technical notes - page 37 - Nenghua Power
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-157.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2014；图片：3
+- 词数：2015；图片：3
 
 ## /news/page-86.html
 - title（41）：Technical notes - page 86 - Nenghua Power
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-86.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1587；图片：3
+- 词数：1586；图片：3
 
 ## /news/page-16.html
 - title（41）：Technical notes - page 16 - Nenghua Power
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1585；图片：3
+- 词数：1582；图片：3
 
 ## /news/page-9.html
 - title（40）：Technical notes - page 9 - Nenghua Power
@@ -2860,7 +2860,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1548；图片：3
+- 词数：1552；图片：3
 
 ## /news/page-116.html
 - title（42）：Technical notes - page 116 - Nenghua Power
@@ -2869,7 +2869,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-116.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2008；图片：3
+- 词数：2000；图片：3
 
 ## /news/page-91.html
 - title（41）：Technical notes - page 91 - Nenghua Power
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-91.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1580；图片：3
+- 词数：1578；图片：3
 
 ## /news/page-14.html
 - title（41）：Technical notes - page 14 - Nenghua Power
@@ -2887,7 +2887,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-14.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1606；图片：3
+- 词数：1607；图片：3
 
 ## /news/page-98.html
 - title（41）：Technical notes - page 98 - Nenghua Power
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-98.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1651；图片：3
+- 词数：1644；图片：3
 
 ## /news/page-134.html
 - title（42）：Technical notes - page 134 - Nenghua Power
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-134.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1929；图片：3
+- 词数：1915；图片：3
 
 ## /news/page-84.html
 - title（41）：Technical notes - page 84 - Nenghua Power
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-84.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1571；图片：3
+- 词数：1570；图片：3
 
 ## /news/page-15.html
 - title（41）：Technical notes - page 15 - Nenghua Power
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1544；图片：3
+- 词数：1540；图片：3
 
 ## /news/page-142.html
 - title（42）：Technical notes - page 142 - Nenghua Power
@@ -2932,7 +2932,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-142.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2107；图片：3
+- 词数：2110；图片：3
 
 ## /news/page-100.html
 - title（42）：Technical notes - page 100 - Nenghua Power
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-100.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2016；图片：3
+- 词数：2015；图片：3
 
 ## /news/page-156.html
 - title（42）：Technical notes - page 156 - Nenghua Power
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-156.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1974；图片：3
+- 词数：1985；图片：3
 
 ## /news/page-19.html
 - title（41）：Technical notes - page 19 - Nenghua Power
@@ -2959,7 +2959,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-19.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1543；图片：3
+- 词数：1545；图片：3
 
 ## /news/page-33.html
 - title（41）：Technical notes - page 33 - Nenghua Power
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1527；图片：3
+- 词数：1528；图片：3
 
 ## /news/page-35.html
 - title（41）：Technical notes - page 35 - Nenghua Power
@@ -2986,7 +2986,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-35.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1556；图片：3
+- 词数：1558；图片：3
 
 ## /news/page-111.html
 - title（42）：Technical notes - page 111 - Nenghua Power
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-111.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1882；图片：3
+- 词数：1883；图片：3
 
 ## /news/page-47.html
 - title（41）：Technical notes - page 47 - Nenghua Power
@@ -3004,7 +3004,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-47.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1599；图片：3
+- 词数：1598；图片：3
 
 ## /news/page-159.html
 - title（42）：Technical notes - page 159 - Nenghua Power
@@ -3013,7 +3013,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-159.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1981；图片：3
+- 词数：1985；图片：3
 
 ## /news/page-113.html
 - title（42）：Technical notes - page 113 - Nenghua Power
@@ -3022,7 +3022,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-113.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1752；图片：3
+- 词数：1744；图片：3
 
 ## /news/page-38.html
 - title（41）：Technical notes - page 38 - Nenghua Power
@@ -3040,7 +3040,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-96.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1561；图片：3
+- 词数：1552；图片：3
 
 ## /news/page-154.html
 - title（42）：Technical notes - page 154 - Nenghua Power
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-154.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2035；图片：3
+- 词数：2042；图片：3
 
 ## /news/page-135.html
 - title（42）：Technical notes - page 135 - Nenghua Power
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-135.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1875；图片：3
+- 词数：1874；图片：3
 
 ## /news/page-66.html
 - title（41）：Technical notes - page 66 - Nenghua Power
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1546；图片：3
+- 词数：1544；图片：3
 
 ## /news/
 - title（31）：Technical notes - Nenghua Power
@@ -3094,7 +3094,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-138.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2076；图片：3
+- 词数：2071；图片：3
 
 ## /news/page-34.html
 - title（41）：Technical notes - page 34 - Nenghua Power
@@ -3103,34 +3103,34 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/page-34.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1535；图片：3
+- 词数：1536；图片：3
 
 ## /news/qa/qa-alu-1725-5118.html
-- title（48）：Al smelting: 6-pulse versus 12-pulse(multi-tank)
+- title（49）：Al smelting: 6-pulse versus 12-pulse (multi-tank)
 - description（150）：aluminium smelting — 6-pulse versus 12-pulse (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² loa
-- h1：Al smelting: 6-pulse versus 12-pulse(multi-tank)
+- h1：Al smelting: 6-pulse versus 12-pulse (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1725-5118.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：936；图片：3
 
 ## /news/qa/qa-anodizing-1609-2510.html
-- title（47）：anodising: on-load tap changer or not(retrofit)
+- title（48）：anodising: on-load tap changer or not (retrofit)
 - description（150）：aluminium anodising — on-load tap changer or not (legacy rectifier retrofit): 1,200 A at 18 V (20 kW single cabinet) for a 783 dm² load at 1.5, with p
-- h1：anodising: on-load tap changer or not(retrofit)
+- h1：anodising: on-load tap changer or not (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1609-2510.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：932；图片：3
 
 ## /news/qa/qa-pcb-1893-6628.html
-- title（51）：PCB plating: on-load tap changer or not(multi-tank)
+- title（52）：PCB plating: on-load tap changer or not (multi-tank)
 - description（150）：PCB copper plating — on-load tap changer or not (multi-tank parallel line): 5,000 A at 18 V (100 kW single cabinet) for a 1441 dm² load at 3.5, with p
-- h1：PCB plating: on-load tap changer or not(multi-tank)
+- h1：PCB plating: on-load tap changer or not (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1893-6628.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：945；图片：3
 
 ## /news/qa/qa-cu-1006-7976.html
 - title（45）：Cu/Zn electrowinning: 6-pulse versus 12-pulse
@@ -3139,7 +3139,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1006-7976.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- 词数：926；图片：3
 
 ## /news/qa/qa-plating-3340-5742.html
 - title（59）：1000 A 15 V pulse for zinc-nickel plating: common questions
@@ -3148,25 +3148,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3340-5742.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- 词数：911；图片：3
 
 ## /news/qa/qa-cu-1411-8.html
-- title（45）：Cu/Zn electrowinning: ripple target(retrofit)
+- title（46）：Cu/Zn electrowinning: ripple target (retrofit)
 - description（150）：copper and zinc electrowinning — ripple target (legacy rectifier retrofit): 49,500 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) for a 157 m
-- h1：Cu/Zn electrowinning: ripple target(retrofit)
+- h1：Cu/Zn electrowinning: ripple target (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1411-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- 词数：936；图片：3
 
 ## /news/qa/qa-cu-1406-2697.html
-- title（55）：Cu/Zn electrowinning: 6-pulse versus 12-pulse(retrofit)
+- title（56）：Cu/Zn electrowinning: 6-pulse versus 12-pulse (retrofit)
 - description（150）：copper and zinc electrowinning — 6-pulse versus 12-pulse (legacy rectifier retrofit): 38,400 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for
-- h1：Cu/Zn electrowinning: 6-pulse versus 12-pulse(retrofit)
+- h1：Cu/Zn electrowinning: 6-pulse versus 12-pulse (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1406-2697.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：941；图片：3
 
 ## /news/qa/qa-battery-3394-4140.html
 - title（54）：200 A 110 V SCR phase-control for station DC panels #2
@@ -3175,7 +3175,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3394-4140.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
+- 词数：955；图片：3
 
 ## /news/qa/qa-battery-1301-9380.html
 - title（45）：battery formation: on-load tap changer or not
@@ -3184,16 +3184,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1301-9380.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：939；图片：3
 
 ## /news/qa/qa-anodizing-1617-3363.html
-- title（56）：anodising: sharing one rectifier between tanks(retrofit)
+- title（57）：anodising: sharing one rectifier between tanks (retrofit)
 - description（150）：aluminium anodising — sharing one rectifier between tanks (legacy rectifier retrofit): 1,600 A at 18 V (30 kW single cabinet) for a 1079 dm² load at 1
-- h1：anodising: sharing one rectifier between tanks(retrofit)
+- h1：anodising: sharing one rectifier between tanks (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1617-3363.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：933；图片：3
 
 ## /news/qa/qa-battery-2308-7032.html
 - title（56）：100 A 500 V SCR phase-control for micro-arc oxidation #4
@@ -3202,25 +3202,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2308-7032.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
+- 词数：916；图片：3
 
 ## /news/qa/qa-chlor-1797-747.html
-- title（58）：chlor-alkali: water cooling versus air cooling(multi-tank)
+- title（59）：chlor-alkali: water cooling versus air cooling (multi-tank)
 - description（149）：chlor-alkali electrolysis — water cooling versus air cooling (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total))
-- h1：chlor-alkali: water cooling versus air cooling(multi-tank)
+- h1：chlor-alkali: water cooling versus air cooling (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1797-747.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：939；图片：3
 
 ## /news/qa/qa-battery-1669-3043.html
-- title（61）：battery formation: water cooling versus air cooling(retrofit)
+- title（62）：battery formation: water cooling versus air cooling (retrofit)
 - description（150）：battery formation and cycling — water cooling versus air cooling (legacy rectifier retrofit): 200 A at 300 V (75 kW single cabinet) for a 43 通道 load a
-- h1：battery formation: water cooling versus air cooling(retrofit)
+- h1：battery formation: water cooling versus air cooling (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1669-3043.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：956；图片：3
+- 词数：959；图片：3
 
 ## /news/qa/qa-battery-2843-8057.html
 - title（62）：500 A 30 V IGBT water-cooled for EM stirring: common questions
@@ -3229,7 +3229,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2843-8057.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：929；图片：3
 
 ## /news/qa/qa-ec-2893-761.html
 - title（61）：300 A 36 V high-frequency switching for electrocoagulation #2
@@ -3238,7 +3238,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2893-761.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
+- 词数：899；图片：3
 
 ## /news/qa/qa-plating-1126-7976.html
 - title（57）：plating: 6-pulse versus 12-pulse - Rectifier Power Supply
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1126-7976.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- 词数：921；图片：3
 
 ## /news/qa/qa-plating-3330-4542.html
 - title（60）：1000 A 15 V high-frequency switching for zinc-nickel plating
@@ -3256,25 +3256,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3330-4542.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
+- 词数：908；图片：3
 
 ## /news/qa/qa-plating-1853-5118.html
-- title（44）：plating: 6-pulse versus 12-pulse(multi-tank)
+- title（45）：plating: 6-pulse versus 12-pulse (multi-tank)
 - description（149）：hardware electroplating — 6-pulse versus 12-pulse (multi-tank parallel line): 4,000 A at 12 V (50 kW single cabinet) for a 1001 dm² load at 4.0, with
-- h1：plating: 6-pulse versus 12-pulse(multi-tank)
+- h1：plating: 6-pulse versus 12-pulse (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1853-5118.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：931；图片：3
 
 ## /news/qa/qa-chlor-1461-2510.html
-- title（50）：chlor-alkali: on-load tap changer or not(retrofit)
+- title（51）：chlor-alkali: on-load tap changer or not (retrofit)
 - description（150）：chlor-alkali electrolysis — on-load tap changer or not (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a
-- h1：chlor-alkali: on-load tap changer or not(retrofit)
+- h1：chlor-alkali: on-load tap changer or not (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1461-2510.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：939；图片：3
 
 ## /news/qa/qa-ec-2912-8342.html
 - title（59）：200 A 48 V modular for electrocoagulation: common questions
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2912-8342.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
+- 词数：898；图片：3
 
 ## /news/qa/qa-battery-2805-3610.html
 - title（57）：200 A 300 V modular for burn-in testing: common questions
@@ -3292,7 +3292,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2805-3610.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：918；图片：3
 
 ## /news/qa/qa-ec-1271-1740.html
 - title（55）：electrocoagulation: sharing one rectifier between tanks
@@ -3301,16 +3301,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1271-1740.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- 词数：919；图片：3
 
 ## /news/qa/qa-alu-1745-393.html
-- title（60）：Al smelting: sharing one rectifier between tanks(multi-tank)
+- title（61）：Al smelting: sharing one rectifier between tanks (multi-tank)
 - description（150）：aluminium smelting — sharing one rectifier between tanks (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) fo
-- h1：Al smelting: sharing one rectifier between tanks(multi-tank)
+- h1：Al smelting: sharing one rectifier between tanks (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1745-393.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：945；图片：3
 
 ## /news/qa/qa-plating-2099-3916.html
 - title（56）：2000 A 15 V pulse for hardware plating: common questions
@@ -3319,16 +3319,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2099-3916.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：941；图片：3
 
 ## /news/qa/qa-ec-1629-2697.html
-- title（53）：electrocoagulation: 6-pulse versus 12-pulse(retrofit)
+- title（54）：electrocoagulation: 6-pulse versus 12-pulse (retrofit)
 - description（149）：electrochemical water treatment — 6-pulse versus 12-pulse (legacy rectifier retrofit): 3,700 A at 60 V (300 kW single cabinet) for a 1873 dm² load at
-- h1：electrocoagulation: 6-pulse versus 12-pulse(retrofit)
+- h1：electrocoagulation: 6-pulse versus 12-pulse (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1629-2697.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：927；图片：3
 
 ## /news/qa/qa-anodizing-1216-6815.html
 - title（43）：anodising: water cooling versus air cooling
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2547-4233.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：931；图片：3
 
 ## /news/qa/qa-plating-1136-6815.html
 - title（41）：plating: water cooling versus air cooling
@@ -3355,16 +3355,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1136-6815.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：928；图片：3
 
 ## /news/qa/qa-pcb-1577-2510.html
-- title（49）：PCB plating: on-load tap changer or not(retrofit)
+- title（50）：PCB plating: on-load tap changer or not (retrofit)
 - description（150）：PCB copper plating — on-load tap changer or not (legacy rectifier retrofit): 2,300 A at 18 V (50 kW single cabinet) for a 669 dm² load at 3.5, with pr
-- h1：PCB plating: on-load tap changer or not(retrofit)
+- h1：PCB plating: on-load tap changer or not (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1577-2510.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：940；图片：3
 
 ## /news/qa/qa-alu-0986-7733.html
 - title（46）：Al smelting: capacity margin over load current
@@ -3376,13 +3376,13 @@
 - 词数：928；图片：3
 
 ## /news/qa/qa-pcb-1899-393.html
-- title（60）：PCB plating: sharing one rectifier between tanks(multi-tank)
+- title（61）：PCB plating: sharing one rectifier between tanks (multi-tank)
 - description（150）：PCB copper plating — sharing one rectifier between tanks (multi-tank parallel line): 360 A at 18 V (5 kW single cabinet) for a 103 dm² load at 3.5, wi
-- h1：PCB plating: sharing one rectifier between tanks(multi-tank)
+- h1：PCB plating: sharing one rectifier between tanks (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1899-393.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：945；图片：3
 
 ## /news/qa/qa-plating-2037-39.html
 - title（60）：3000 A 18 V high-frequency switching for hardware plating #5
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2037-39.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：942；图片：3
 
 ## /news/qa/qa-chlor-1066-7733.html
 - title（47）：chlor-alkali: capacity margin over load current
@@ -3400,25 +3400,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1066-7733.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- 词数：915；图片：3
 
 ## /news/qa/qa-h2-1817-2693.html
-- title（62）：H2 electrolysis: rectifier versus switching supply(multi-tank)
+- title（56）：H2 electrolysis: rectifier versus switching (multi-tank)
 - description（150）：water electrolysis for hydrogen — rectifier versus switching supply (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in t
-- h1：H2 electrolysis: rectifier versus switching supply(multi-tank)
+- h1：H2 electrolysis: rectifier versus switching (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1817-2693.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- 词数：937；图片：3
 
 ## /news/qa/qa-cu-1401-8582.html
-- title（48）：Cu/Zn electrowinning: rectifier versus switching
+- title（59）：Cu/Zn electrowinning: rectifier versus switching (retrofit)
 - description（150）：copper and zinc electrowinning — rectifier versus switching supply (legacy rectifier retrofit): 27,400 A at 200 V (1000 kW × 6 cabinets (6,000 kW in t
-- h1：Cu/Zn electrowinning: rectifier versus switching
+- h1：Cu/Zn electrowinning: rectifier versus switching (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1401-8582.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
+- 词数：951；图片：3
 
 ## /news/qa/qa-plating-3717-3987.html
 - title（54）：150 A 15 V high-frequency switching for diamond wheels
@@ -3427,7 +3427,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3717-3987.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- 词数：911；图片：3
 
 ## /news/qa/qa-alu-0976-6815.html
 - title（45）：Al smelting: water cooling versus air cooling
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2869-863.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- 词数：936；图片：3
 
 ## /news/qa/qa-battery-1286-7976.html
 - title（42）：battery formation: 6-pulse versus 12-pulse
@@ -3463,16 +3463,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1286-7976.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：927；图片：3
 
 ## /news/qa/qa-ec-1645-7736.html
-- title（45）：electrocoagulation: capacity margin over load
+- title（56）：electrocoagulation: capacity margin over load (retrofit)
 - description（150）：electrochemical water treatment — capacity margin over load current (legacy rectifier retrofit): 4,900 A at 60 V (300 kW single cabinet) for a 2465 dm
-- h1：electrocoagulation: capacity margin over load
+- h1：electrocoagulation: capacity margin over load (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1645-7736.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：935；图片：3
 
 ## /news/qa/qa-battery-2582-4791.html
 - title（62）：800 A 110 V high-frequency switching for machine excitation #5
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2582-4791.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：926；图片：3
 
 ## /news/qa/qa-battery-2817-7602.html
 - title（56）：100 A 600 V high-frequency switching for burn-in test #3
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2817-7602.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- 词数：914；图片：3
 
 ## /news/qa/qa-ec-2896-3416.html
 - title（59）：300 A 36 V modular for electrocoagulation: common questions
@@ -3499,25 +3499,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2896-3416.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
+- 词数：898；图片：3
 
 ## /news/qa/qa-h2-1837-2350.html
-- title（62）：H2 electrolysis: capacity margin over load current(multi-tank)
+- title（55）：H2 electrolysis: capacity margin over load (multi-tank)
 - description（150）：water electrolysis for hydrogen — capacity margin over load current (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in t
-- h1：H2 electrolysis: capacity margin over load current(multi-tank)
+- h1：H2 electrolysis: capacity margin over load (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1837-2350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：949；图片：3
 
 ## /news/qa/qa-ec-1941-6628.html
-- title（58）：electrocoagulation: on-load tap changer or not(multi-tank)
+- title（59）：electrocoagulation: on-load tap changer or not (multi-tank)
 - description（150）：electrochemical water treatment — on-load tap changer or not (multi-tank parallel line): 3,400 A at 60 V (200 kW single cabinet) for a 1717 dm² load a
-- h1：electrocoagulation: on-load tap changer or not(multi-tank)
+- h1：electrocoagulation: on-load tap changer or not (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1941-6628.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- 词数：941；图片：3
 
 ## /news/qa/qa-plating-2125-2215.html
 - title（53）：1000 A 12 V SCR phase-control for hardware plating #7
@@ -3526,34 +3526,34 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2125-2215.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：946；图片：3
 
 ## /news/qa/qa-ec-1944-2350.html
-- title（62）：electrocoagulation: capacity margin over load (3,700 A / 60 V)
+- title（58）：electrocoagulation: capacity margin over load (multi-tank)
 - description（150）：electrochemical water treatment — capacity margin over load current (multi-tank parallel line): 3,700 A at 60 V (300 kW single cabinet) for a 1828 dm²
-- h1：electrocoagulation: capacity margin over load (3,700 A / 60 V)
+- h1：electrocoagulation: capacity margin over load (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1944-2350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：939；图片：3
 
 ## /news/qa/qa-anodizing-1601-8.html
-- title（59）：anodising: ripple target(retrofit) - Rectifier Power Supply
+- title（60）：anodising: ripple target (retrofit) - Rectifier Power Supply
 - description（149）：aluminium anodising — ripple target (legacy rectifier retrofit): 730 A at 18 V (15 kW single cabinet) for a 487 dm² load at 1.5, with process window,
-- h1：anodising: ripple target(retrofit)
+- h1：anodising: ripple target (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1601-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
+- 词数：911；图片：3
 
 ## /news/qa/qa-plating-1551-3363.html
-- title（54）：plating: sharing one rectifier between tanks(retrofit)
+- title（55）：plating: sharing one rectifier between tanks (retrofit)
 - description（149）：hardware electroplating — sharing one rectifier between tanks (legacy rectifier retrofit): 6,300 A at 12 V (75 kW single cabinet) for a 1587 dm² load
-- h1：plating: sharing one rectifier between tanks(retrofit)
+- h1：plating: sharing one rectifier between tanks (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1551-3363.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：950；图片：3
 
 ## /news/qa/page-5.html
 - title（42）：Technical Q&amp;A - page 5 - Nenghua Power
@@ -3580,16 +3580,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2762-8721.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
+- 词数：904；图片：3
 
 ## /news/qa/qa-cu-1753-2693.html
-- title（57）：Cu/Zn electrowinning: rectifier versus (47,600 A / 200 V)
+- title（61）：Cu/Zn electrowinning: rectifier versus switching (multi-tank)
 - description（149）：copper and zinc electrowinning — rectifier versus switching supply (multi-tank parallel line): 47,600 A at 200 V (1000 kW × 10 cabinets (10,000 kW in
-- h1：Cu/Zn electrowinning: rectifier versus (47,600 A / 200 V)
+- h1：Cu/Zn electrowinning: rectifier versus switching (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1753-2693.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
+- 词数：950；图片：3
 
 ## /news/qa/qa-battery-2868-9332.html
 - title（62）：300 A 45 V SCR phase-control for EM stirring: common questions
@@ -3598,7 +3598,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2868-9332.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：934；图片：3
 
 ## /news/qa/qa-plating-2969-698.html
 - title（53）：3000 A 20 V SCR phase-control for electropolishing #2
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2969-698.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：898；图片：3
+- 词数：901；图片：3
 
 ## /news/qa/qa-h2-1111-1740.html
 - title（52）：H2 electrolysis: sharing one rectifier between tanks
@@ -3616,34 +3616,34 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1111-1740.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：931；图片：3
 
 ## /news/qa/qa-foil-1693-2697.html
-- title（46）：copper foil: 6-pulse versus 12-pulse(retrofit)
+- title（47）：copper foil: 6-pulse versus 12-pulse (retrofit)
 - description（150）：copper foil electrodeposition — 6-pulse versus 12-pulse (legacy rectifier retrofit): 9,600 A at 6 V (75 kW single cabinet) for a 241 dm² load at 40.0,
-- h1：copper foil: 6-pulse versus 12-pulse(retrofit)
+- h1：copper foil: 6-pulse versus 12-pulse (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1693-2697.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：931；图片：3
 
 ## /news/qa/qa-ec-1929-2693.html
-- title（53）：electrocoagulation: rectifier versus (2,500 A / 60 V)
+- title（59）：electrocoagulation: rectifier versus switching (multi-tank)
 - description（150）：electrochemical water treatment — rectifier versus switching supply (multi-tank parallel line): 2,500 A at 60 V (150 kW single cabinet) for a 1273 dm²
-- h1：electrocoagulation: rectifier versus (2,500 A / 60 V)
+- h1：electrocoagulation: rectifier versus switching (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1929-2693.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：932；图片：3
 
 ## /news/qa/qa-anodizing-1908-5118.html
-- title（46）：anodising: 6-pulse versus 12-pulse(multi-tank)
+- title（47）：anodising: 6-pulse versus 12-pulse (multi-tank)
 - description（150）：aluminium anodising — 6-pulse versus 12-pulse (multi-tank parallel line): 3,100 A at 18 V (75 kW single cabinet) for a 2046 dm² load at 1.5, with proc
-- h1：anodising: 6-pulse versus 12-pulse(multi-tank)
+- h1：anodising: 6-pulse versus 12-pulse (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1908-5118.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：919；图片：3
 
 ## /news/qa/qa-chlor-1051-1420.html
 - title（52）：chlor-alkali: ripple target - Rectifier Power Supply
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1051-1420.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：895；图片：3
+- 词数：898；图片：3
 
 ## /news/qa/qa-ec-2511-7191.html
 - title（60）：800 A 24 V high-frequency switching for electro-oxidation #3
@@ -3661,16 +3661,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2511-7191.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
+- 词数：903；图片：3
 
 ## /news/qa/qa-foil-1705-2510.html
-- title（49）：copper foil: on-load tap changer or not(retrofit)
+- title（50）：copper foil: on-load tap changer or not (retrofit)
 - description（150）：copper foil electrodeposition — on-load tap changer or not (legacy rectifier retrofit): 7,400 A at 6 V (50 kW single cabinet) for a 185 dm² load at 40
-- h1：copper foil: on-load tap changer or not(retrofit)
+- h1：copper foil: on-load tap changer or not (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1705-2510.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：947；图片：3
 
 ## /news/qa/qa-battery-3680-6696.html
 - title（48）：500 A 2 V SCR phase-control for battery charging
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3680-6696.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
+- 词数：905；图片：3
 
 ## /news/qa/qa-battery-2492-2393.html
 - title（57）：200 A 48 V high-frequency switching for laser supplies #3
@@ -3688,7 +3688,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2492-2393.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：917；图片：3
 
 ## /news/qa/qa-anodizing-3045-7394.html
 - title（53）：2000 A 24 V SCR phase-control for colour anodising #5
@@ -3706,25 +3706,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3171-9079.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：928；图片：3
 
 ## /news/qa/qa-cu-1431-3363.html
-- title（51）：Cu/Zn electrowinning: sharing one rectifier between
+- title（62）：Cu/Zn electrowinning: sharing one rectifier between (retrofit)
 - description（150）：copper and zinc electrowinning — sharing one rectifier between tanks (legacy rectifier retrofit): 43,200 A at 200 V (1000 kW × 9 cabinets (9,000 kW in
-- h1：Cu/Zn electrowinning: sharing one rectifier between
+- h1：Cu/Zn electrowinning: sharing one rectifier between (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1431-3363.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
+- 词数：958；图片：3
 
 ## /news/qa/qa-battery-1661-2697.html
-- title（52）：battery formation: 6-pulse versus 12-pulse(retrofit)
+- title（53）：battery formation: 6-pulse versus 12-pulse (retrofit)
 - description（150）：battery formation and cycling — 6-pulse versus 12-pulse (legacy rectifier retrofit): 390 A at 300 V (150 kW single cabinet) for a 59 通道 load at 0.1, w
-- h1：battery formation: 6-pulse versus 12-pulse(retrofit)
+- h1：battery formation: 6-pulse versus 12-pulse (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1661-2697.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：942；图片：3
 
 ## /news/qa/qa-ec-1241-8624.html
 - title（53）：electrocoagulation: rectifier versus switching supply
@@ -3733,7 +3733,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1241-8624.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- 词数：913；图片：3
 
 ## /news/qa/qa-plating-3008-472.html
 - title（56）：1000 A 24 V pulse for electropolishing: common questions
@@ -3742,43 +3742,43 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3008-472.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：894；图片：3
+- 词数：897；图片：3
 
 ## /news/qa/qa-ec-1950-3825.html
-- title（41）：electrocoagulation: how to accept current
+- title（54）：electrocoagulation: how to accept current (multi-tank)
 - description（150）：electrochemical water treatment — how to accept current stability (multi-tank parallel line): 4,100 A at 60 V (300 kW single cabinet) for a 2050 dm² l
-- h1：electrocoagulation: how to accept current
+- h1：electrocoagulation: how to accept current (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1950-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-pcb-1881-2693.html
+- title（59）：PCB plating: rectifier versus switching supply (multi-tank)
+- description（150）：PCB copper plating — rectifier versus switching supply (multi-tank parallel line): 3,500 A at 18 V (75 kW single cabinet) for a 997 dm² load at 3.5, w
+- h1：PCB plating: rectifier versus switching supply (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1881-2693.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：938；图片：3
 
-## /news/qa/qa-pcb-1881-2693.html
-- title（58）：PCB plating: rectifier versus switching supply(multi-tank)
-- description（150）：PCB copper plating — rectifier versus switching supply (multi-tank parallel line): 3,500 A at 18 V (75 kW single cabinet) for a 997 dm² load at 3.5, w
-- h1：PCB plating: rectifier versus switching supply(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1881-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
 ## /news/qa/qa-cu-1416-3043.html
-- title（46）：Cu/Zn electrowinning: water cooling versus air
+- title（57）：Cu/Zn electrowinning: water cooling versus air (retrofit)
 - description（149）：copper and zinc electrowinning — water cooling versus air cooling (legacy rectifier retrofit): 60,500 A at 200 V (1000 kW × 13 cabinets (13,000 kW in
-- h1：Cu/Zn electrowinning: water cooling versus air
+- h1：Cu/Zn electrowinning: water cooling versus air (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1416-3043.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
+- 词数：958；图片：3
 
 ## /news/qa/qa-ec-1653-5840.html
-- title（61）：electrocoagulation: how to accept current stability(retrofit)
+- title（62）：electrocoagulation: how to accept current stability (retrofit)
 - description（149）：electrochemical water treatment — how to accept current stability (legacy rectifier retrofit): 5,500 A at 60 V (300 kW single cabinet) for a 2761 dm²
-- h1：electrocoagulation: how to accept current stability(retrofit)
+- h1：electrocoagulation: how to accept current stability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1653-5840.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- 词数：941；图片：3
 
 ## /news/qa/qa-cu-1036-1094.html
 - title（53）：Cu/Zn electrowinning: how to accept current stability
@@ -3787,25 +3787,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1036-1094.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：940；图片：3
 
 ## /news/qa/qa-h2-1516-5840.html
-- title（58）：H2 electrolysis: how to accept current stability(retrofit)
+- title（59）：H2 electrolysis: how to accept current stability (retrofit)
 - description（150）：water electrolysis for hydrogen — how to accept current stability (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in tot
-- h1：H2 electrolysis: how to accept current stability(retrofit)
+- h1：H2 electrolysis: how to accept current stability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1516-5840.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：951；图片：3
 
 ## /news/qa/qa-foil-1689-8582.html
-- title（56）：copper foil: rectifier versus switching supply(retrofit)
+- title（57）：copper foil: rectifier versus switching supply (retrofit)
 - description（150）：copper foil electrodeposition — rectifier versus switching supply (legacy rectifier retrofit): 23,700 A at 6 V (150 kW single cabinet) for a 593 dm² l
-- h1：copper foil: rectifier versus switching supply(retrofit)
+- h1：copper foil: rectifier versus switching supply (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1689-8582.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- 词数：944；图片：3
 
 ## /news/qa/qa-battery-2313-9464.html
 - title（56）：100 A 500 V IGBT water-cooled for micro-arc oxidation #5
@@ -3814,7 +3814,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2313-9464.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- 词数：917；图片：3
 
 ## /news/qa/qa-battery-2538-4569.html
 - title（60）：500 A 200 V modular for machine excitation: common questions
@@ -3823,7 +3823,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2538-4569.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：935；图片：3
 
 ## /news/qa/qa-cu-1016-6815.html
 - title（54）：Cu/Zn electrowinning: water cooling versus air cooling
@@ -3832,7 +3832,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1016-6815.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- 词数：938；图片：3
 
 ## /news/qa/qa-battery-2556-3790.html
 - title（60）：300 A 300 V modular for machine excitation: common questions
@@ -3841,16 +3841,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2556-3790.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：935；图片：3
 
 ## /news/qa/qa-plating-1531-8.html
-- title（57）：plating: ripple target(retrofit) - Rectifier Power Supply
+- title（58）：plating: ripple target (retrofit) - Rectifier Power Supply
 - description（150）：hardware electroplating — ripple target (legacy rectifier retrofit): 3,400 A at 12 V (50 kW single cabinet) for a 847 dm² load at 4.0, with process wi
-- h1：plating: ripple target(retrofit)
+- h1：plating: ripple target (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1531-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：931；图片：3
 
 ## /news/qa/qa-battery-3660-408.html
 - title（53）：100 A 48 V SCR phase-control for battery charging #11
@@ -3859,16 +3859,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3660-408.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- 词数：913；图片：3
 
 ## /news/qa/qa-pcb-1573-3043.html
-- title（55）：PCB plating: water cooling versus air cooling(retrofit)
+- title（56）：PCB plating: water cooling versus air cooling (retrofit)
 - description（150）：PCB copper plating — water cooling versus air cooling (legacy rectifier retrofit): 1,800 A at 18 V (30 kW single cabinet) for a 521 dm² load at 3.5, w
-- h1：PCB plating: water cooling versus air cooling(retrofit)
+- h1：PCB plating: water cooling versus air cooling (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1573-3043.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- 词数：941；图片：3
 
 ## /news/qa/qa-battery-2602-5635.html
 - title（54）：200 A 300 V SCR phase-control for pack testing: common
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2602-5635.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：932；图片：3
 
 ## /news/qa/qa-battery-3564-6079.html
 - title（59）：40 A 600 V pulse for magnetron sputtering: common questions
@@ -3886,34 +3886,34 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3564-6079.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：928；图片：3
 
 ## /news/qa/qa-plating-1869-2350.html
-- title（54）：plating: capacity margin over load current(multi-tank)
+- title（55）：plating: capacity margin over load current (multi-tank)
 - description（150）：hardware electroplating — capacity margin over load current (multi-tank parallel line): 6,400 A at 12 V (100 kW single cabinet) for a 1593 dm² load at
-- h1：plating: capacity margin over load current(multi-tank)
+- h1：plating: capacity margin over load current (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1869-2350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：950；图片：3
 
 ## /news/qa/qa-alu-1737-6628.html
-- title（51）：Al smelting: on-load tap changer or not(multi-tank)
+- title（52）：Al smelting: on-load tap changer or not (multi-tank)
 - description（149）：aluminium smelting — on-load tap changer or not (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m²
-- h1：Al smelting: on-load tap changer or not(multi-tank)
+- h1：Al smelting: on-load tap changer or not (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1737-6628.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：950；图片：3
 
 ## /news/qa/qa-cu-1426-7736.html
-- title（47）：Cu/Zn electrowinning: capacity margin over load
+- title（58）：Cu/Zn electrowinning: capacity margin over load (retrofit)
 - description（150）：copper and zinc electrowinning — capacity margin over load current (legacy rectifier retrofit): 32,100 A at 200 V (1000 kW × 7 cabinets (7,000 kW in t
-- h1：Cu/Zn electrowinning: capacity margin over load
+- h1：Cu/Zn electrowinning: capacity margin over load (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1426-7736.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
+- 词数：958；图片：3
 
 ## /news/qa/qa-plating-1121-8624.html
 - title（42）：plating: rectifier versus switching supply
@@ -3922,25 +3922,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1121-8624.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：922；图片：3
 
 ## /news/qa/qa-battery-1673-2510.html
-- title（55）：battery formation: on-load tap changer or not(retrofit)
+- title（56）：battery formation: on-load tap changer or not (retrofit)
 - description（150）：battery formation and cycling — on-load tap changer or not (legacy rectifier retrofit): 250 A at 300 V (75 kW single cabinet) for a 71 通道 load at 0.1,
-- h1：battery formation: on-load tap changer or not(retrofit)
+- h1：battery formation: on-load tap changer or not (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1673-2510.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
+- 词数：956；图片：3
 
 ## /news/qa/qa-cu-1765-747.html
-- title（61）：Cu/Zn electrowinning: water cooling versus (23,600 A / 200 V)
+- title（59）：Cu/Zn electrowinning: water cooling versus air (multi-tank)
 - description（150）：copper and zinc electrowinning — water cooling versus air cooling (multi-tank parallel line): 23,600 A at 200 V (1000 kW × 5 cabinets (5,000 kW in tot
-- h1：Cu/Zn electrowinning: water cooling versus (23,600 A / 200 V)
+- h1：Cu/Zn electrowinning: water cooling versus air (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1765-747.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
+- 词数：958；图片：3
 
 ## /news/qa/qa-pcb-1983-7775.html
 - title（62）：1000 A 6 V SCR phase-control for PCB plating: common questions
@@ -3949,7 +3949,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1983-7775.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- 词数：941；图片：3
 
 ## /news/qa/qa-anodizing-1221-9380.html
 - title（62）：anodising: on-load tap changer or not - Rectifier Power Supply
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1056-6815.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：922；图片：3
 
 ## /news/qa/qa-pcb-1176-6815.html
 - title（45）：PCB plating: water cooling versus air cooling
@@ -3976,16 +3976,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1176-6815.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：928；图片：3
 
 ## /news/qa/qa-h2-1821-5118.html
-- title（52）：H2 electrolysis: 6-pulse versus 12-pulse(multi-tank)
+- title（53）：H2 electrolysis: 6-pulse versus 12-pulse (multi-tank)
 - description（150）：water electrolysis for hydrogen — 6-pulse versus 12-pulse (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for
-- h1：H2 electrolysis: 6-pulse versus 12-pulse(multi-tank)
+- h1：H2 electrolysis: 6-pulse versus 12-pulse (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1821-5118.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：937；图片：3
 
 ## /news/qa/qa-h2-1096-6815.html
 - title（49）：H2 electrolysis: water cooling versus air cooling
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1096-6815.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：931；图片：3
 
 ## /news/qa/qa-plating-2363-2356.html
 - title（52）：1500 A 15 V pulse for hypochlorite: common questions
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2363-2356.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
+- 词数：904；图片：3
 
 ## /news/qa/qa-battery-2400-6066.html
 - title（48）：150 A 30 V SCR phase-control for xenon UV curing
@@ -4012,25 +4012,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2400-6066.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- 词数：943；图片：3
 
 ## /news/qa/qa-pcb-1896-2350.html
-- title（58）：PCB plating: capacity margin over load current(multi-tank)
+- title（59）：PCB plating: capacity margin over load current (multi-tank)
 - description（150）：PCB copper plating — capacity margin over load current (multi-tank parallel line): 5,400 A at 18 V (100 kW single cabinet) for a 1552 dm² load at 3.5,
-- h1：PCB plating: capacity margin over load current(multi-tank)
+- h1：PCB plating: capacity margin over load current (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1896-2350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：945；图片：3
 
 ## /news/qa/qa-alu-1386-7736.html
-- title（56）：Al smelting: capacity margin over load current(retrofit)
+- title（57）：Al smelting: capacity margin over load current (retrofit)
 - description（150）：aluminium smelting — capacity margin over load current (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for
-- h1：Al smelting: capacity margin over load current(retrofit)
+- h1：Al smelting: capacity margin over load current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1386-7736.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：950；图片：3
 
 ## /news/qa/qa-plating-3012-6911.html
 - title（50）：1000 A 24 V SCR phase-control for electropolishing
@@ -4039,34 +4039,34 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3012-6911.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
+- 词数：903；图片：3
 
 ## /news/qa/qa-h2-1845-3825.html
-- title（60）：H2 electrolysis: how to accept current stability(multi-tank)
+- title（61）：H2 electrolysis: how to accept current stability (multi-tank)
 - description（150）：water electrolysis for hydrogen — how to accept current stability (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in tot
-- h1：H2 electrolysis: how to accept current stability(multi-tank)
+- h1：H2 electrolysis: how to accept current stability (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1845-3825.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：951；图片：3
 
 ## /news/qa/qa-plating-1849-2693.html
-- title（54）：plating: rectifier versus switching supply(multi-tank)
+- title（55）：plating: rectifier versus switching supply (multi-tank)
 - description（150）：hardware electroplating — rectifier versus switching supply (multi-tank parallel line): 3,400 A at 12 V (50 kW single cabinet) for a 853 dm² load at 4
-- h1：plating: rectifier versus switching supply(multi-tank)
+- h1：plating: rectifier versus switching supply (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1849-2693.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：943；图片：3
 
 ## /news/qa/qa-alu-1376-3043.html
-- title（55）：Al smelting: water cooling versus air cooling(retrofit)
+- title（56）：Al smelting: water cooling versus air cooling (retrofit)
 - description（149）：aluminium smelting — water cooling versus air cooling (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for
-- h1：Al smelting: water cooling versus air cooling(retrofit)
+- h1：Al smelting: water cooling versus air cooling (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1376-3043.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：945；图片：3
 
 ## /news/qa/qa-battery-2319-2882.html
 - title（62）：50 A 600 V high-frequency switching for micro-arc oxidation #3
@@ -4075,16 +4075,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2319-2882.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- 词数：913；图片：3
 
 ## /news/qa/qa-h2-1491-8.html
-- title（40）：H2 electrolysis: ripple target(retrofit)
+- title（41）：H2 electrolysis: ripple target (retrofit)
 - description（150）：water electrolysis for hydrogen — ripple target (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² l
-- h1：H2 electrolysis: ripple target(retrofit)
+- h1：H2 electrolysis: ripple target (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1491-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：930；图片：3
 
 ## /news/qa/qa-battery-2702-1097.html
 - title（54）：400 A 250 V SCR phase-control for e-coat lines: common
@@ -4093,16 +4093,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2702-1097.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
+- 词数：906；图片：3
 
 ## /news/qa/qa-foil-1717-5840.html
-- title（54）：copper foil: how to accept current stability(retrofit)
+- title（55）：copper foil: how to accept current stability (retrofit)
 - description（149）：copper foil electrodeposition — how to accept current stability (legacy rectifier retrofit): 5,200 A at 6 V (30 kW single cabinet) for a 129 dm² load
-- h1：copper foil: how to accept current stability(retrofit)
+- h1：copper foil: how to accept current stability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1717-5840.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：947；图片：3
 
 ## /news/qa/qa-plating-2261-7674.html
 - title（53）：50 A 60 V modular for laboratory electrolysis: common
@@ -4111,16 +4111,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2261-7674.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
+- 词数：902；图片：3
 
 ## /news/qa/qa-chlor-1805-2350.html
-- title（59）：chlor-alkali: capacity margin over load current(multi-tank)
+- title（60）：chlor-alkali: capacity margin over load current (multi-tank)
 - description（150）：chlor-alkali electrolysis — capacity margin over load current (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total))
-- h1：chlor-alkali: capacity margin over load current(multi-tank)
+- h1：chlor-alkali: capacity margin over load current (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1805-2350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：934；图片：3
 
 ## /news/qa/qa-battery-1296-6815.html
 - title（51）：battery formation: water cooling versus air cooling
@@ -4129,25 +4129,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1296-6815.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：944；图片：3
 
 ## /news/qa/qa-battery-1959-3284.html
-- title（44）：battery formation: ripple target(multi-tank)
+- title（45）：battery formation: ripple target (multi-tank)
 - description（150）：battery formation and cycling — ripple target (multi-tank parallel line): 370 A at 300 V (150 kW single cabinet) for a 57 通道 load at 0.1, with process
-- h1：battery formation: ripple target(multi-tank)
+- h1：battery formation: ripple target (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1959-3284.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：940；图片：3
 
 ## /news/qa/qa-chlor-1456-3043.html
-- title（56）：chlor-alkali: water cooling versus air cooling(retrofit)
+- title（57）：chlor-alkali: water cooling versus air cooling (retrofit)
 - description（149）：chlor-alkali electrolysis — water cooling versus air cooling (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: water cooling versus air cooling(retrofit)
+- h1：chlor-alkali: water cooling versus air cooling (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1456-3043.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：935；图片：3
 
 ## /news/qa/qa-foil-1326-7976.html
 - title（61）：copper foil: 6-pulse versus 12-pulse - Rectifier Power Supply
@@ -4168,13 +4168,13 @@
 - 词数：927；图片：3
 
 ## /news/qa/qa-anodizing-1926-3825.html
-- title（54）：anodising: how to accept current stability(multi-tank)
+- title（55）：anodising: how to accept current stability (multi-tank)
 - description（150）：aluminium anodising — how to accept current stability (multi-tank parallel line): 390 A at 18 V (10 kW single cabinet) for a 262 dm² load at 1.5, with
-- h1：anodising: how to accept current stability(multi-tank)
+- h1：anodising: how to accept current stability (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1926-3825.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：933；图片：3
 
 ## /news/qa/qa-ec-2882-2801.html
 - title（59）：500 A 24 V modular for electrocoagulation: common questions
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2882-2801.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
+- 词数：898；图片：3
 
 ## /news/qa/qa-battery-2855-8724.html
 - title（62）：500 A 30 V SCR phase-control for EM stirring: common questions
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2855-8724.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：929；图片：3
 
 ## /news/qa/qa-cu-1001-8624.html
 - title（55）：Cu/Zn electrowinning: rectifier versus switching supply
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1001-8624.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：932；图片：3
 
 ## /news/qa/qa-h2-1116-1094.html
 - title（48）：H2 electrolysis: how to accept current stability
@@ -4210,34 +4210,34 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1116-1094.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：934；图片：3
 
 ## /news/qa/qa-plating-1556-5840.html
-- title（50）：plating: how to accept current stability(retrofit)
+- title（51）：plating: how to accept current stability (retrofit)
 - description（149）：hardware electroplating — how to accept current stability (legacy rectifier retrofit): 7,100 A at 12 V (100 kW single cabinet) for a 1772 dm² load at
-- h1：plating: how to accept current stability(retrofit)
+- h1：plating: how to accept current stability (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1556-5840.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- 词数：945；图片：3
 
 ## /news/qa/qa-chlor-1466-7736.html
-- title（57）：chlor-alkali: capacity margin over load current(retrofit)
+- title（58）：chlor-alkali: capacity margin over load current (retrofit)
 - description（150）：chlor-alkali electrolysis — capacity margin over load current (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: capacity margin over load current(retrofit)
+- h1：chlor-alkali: capacity margin over load current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1466-7736.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：934；图片：3
 
 ## /news/qa/qa-cu-1773-2350.html
-- title（61）：Cu/Zn electrowinning: capacity margin over (41,300 A / 200 V)
+- title（60）：Cu/Zn electrowinning: capacity margin over load (multi-tank)
 - description（150）：copper and zinc electrowinning — capacity margin over load current (multi-tank parallel line): 41,300 A at 200 V (1000 kW × 9 cabinets (9,000 kW in to
-- h1：Cu/Zn electrowinning: capacity margin over (41,300 A / 200 V)
+- h1：Cu/Zn electrowinning: capacity margin over load (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1773-2350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
+- 词数：958；图片：3
 
 ## /news/qa/qa-cu-3145-4248.html
 - title（61）：12000 A 400 V IGBT water-cooled for zinc EW: common questions
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3145-4248.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- 词数：921；图片：3
 
 ## /news/qa/qa-cu-3126-7314.html
 - title（61）：15000 A 350 V IGBT water-cooled for zinc EW: common questions
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3126-7314.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：925；图片：3
 
 ## /news/qa/qa-chlor-1041-8624.html
 - title（47）：chlor-alkali: rectifier versus switching supply
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1041-8624.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- 词数：916；图片：3
 
 ## /news/qa/qa-plating-2080-6029.html
 - title（59）：5000 A 6 V high-frequency switching for hardware plating #3
@@ -4273,25 +4273,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2080-6029.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- 词数：942；图片：3
 
 ## /news/qa/qa-alu-1729-3284.html
-- title（38）：Al smelting: ripple target(multi-tank)
+- title（39）：Al smelting: ripple target (multi-tank)
 - description（149）：aluminium smelting — ripple target (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8,
-- h1：Al smelting: ripple target(multi-tank)
+- h1：Al smelting: ripple target (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1729-3284.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：924；图片：3
 
 ## /news/qa/qa-cu-1781-3825.html
-- title（62）：Cu/Zn electrowinning: how to accept current (58,900 A / 200 V)
+- title（56）：Cu/Zn electrowinning: how to accept current (multi-tank)
 - description（150）：copper and zinc electrowinning — how to accept current stability (multi-tank parallel line): 58,900 A at 200 V (1000 kW × 12 cabinets (12,000 kW in to
-- h1：Cu/Zn electrowinning: how to accept current (58,900 A / 200 V)
+- h1：Cu/Zn electrowinning: how to accept current (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1781-3825.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：959；图片：3
+- 词数：953；图片：3
 
 ## /news/qa/qa-alu-0961-8624.html
 - title（46）：Al smelting: rectifier versus switching supply
@@ -4303,31 +4303,31 @@
 - 词数：921；图片：3
 
 ## /news/qa/qa-anodizing-1917-6628.html
-- title（49）：anodising: on-load tap changer or not(multi-tank)
+- title（50）：anodising: on-load tap changer or not (multi-tank)
 - description（150）：aluminium anodising — on-load tap changer or not (multi-tank parallel line): 3,600 A at 18 V (75 kW single cabinet) for a 2379 dm² load at 1.5, with p
-- h1：anodising: on-load tap changer or not(multi-tank)
+- h1：anodising: on-load tap changer or not (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1917-6628.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- 词数：933；图片：3
 
 ## /news/qa/qa-pcb-1902-3825.html
-- title（56）：PCB plating: how to accept current stability(multi-tank)
+- title（57）：PCB plating: how to accept current stability (multi-tank)
 - description（149）：PCB copper plating — how to accept current stability (multi-tank parallel line): 750 A at 18 V (15 kW single cabinet) for a 214 dm² load at 3.5, with
-- h1：PCB plating: how to accept current stability(multi-tank)
+- h1：PCB plating: how to accept current stability (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1902-3825.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：945；图片：3
 
 ## /news/qa/qa-chlor-1451-8.html
-- title（62）：chlor-alkali: ripple target(retrofit) - Rectifier Power Supply
+- title（38）：chlor-alkali: ripple target (retrofit)
 - description（150）：chlor-alkali electrolysis — ripple target (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at
-- h1：chlor-alkali: ripple target(retrofit)
+- h1：chlor-alkali: ripple target (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1451-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- 词数：913；图片：3
 
 ## /news/qa/qa-ec-1246-7976.html
 - title（43）：electrocoagulation: 6-pulse versus 12-pulse
@@ -4336,7 +4336,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1246-7976.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
+- 词数：903；图片：3
 
 ## /news/qa/qa-cu-2465-8157.html
 - title（53）：5000 A 200 V IGBT water-cooled for hydrometallurgy #7
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2465-8157.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- 词数：910；图片：3
 
 ## /news/qa/qa-foil-3221-6764.html
 - title（50）：500 A 15 V SCR phase-control for electroforming #2
@@ -4363,7 +4363,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：820；图片：3
+- 词数：819；图片：3
 
 ## /news/qa/qa-plating-2042-9101.html
 - title（53）：3000 A 18 V IGBT water-cooled for hardware plating #3
@@ -4372,16 +4372,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2042-9101.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- 词数：941；图片：3
 
 ## /news/qa/qa-chlor-1789-5118.html
-- title（49）：chlor-alkali: 6-pulse versus 12-pulse(multi-tank)
+- title（50）：chlor-alkali: 6-pulse versus 12-pulse (multi-tank)
 - description（150）：chlor-alkali electrolysis — 6-pulse versus 12-pulse (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m
-- h1：chlor-alkali: 6-pulse versus 12-pulse(multi-tank)
+- h1：chlor-alkali: 6-pulse versus 12-pulse (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1789-5118.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- 词数：919；图片：3
 
 ## /news/qa/qa-alu-0971-1420.html
 - title（51）：Al smelting: ripple target - Rectifier Power Supply
@@ -4399,7 +4399,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2179-7549.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
+- 词数：960；图片：3
 
 ## /news/qa/qa-cu-2442-3854.html
 - title（53）：8000 A 150 V IGBT water-cooled for hydrometallurgy #2
@@ -4408,16 +4408,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2442-3854.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- 词数：915；图片：3
 
 ## /news/qa/qa-cu-1436-5840.html
-- title（43）：Cu/Zn electrowinning: how to accept current
+- title（54）：Cu/Zn electrowinning: how to accept current (retrofit)
 - description（150）：copper and zinc electrowinning — how to accept current stability (legacy rectifier retrofit): 54,200 A at 200 V (1000 kW × 11 cabinets (11,000 kW in t
-- h1：Cu/Zn electrowinning: how to accept current
+- h1：Cu/Zn electrowinning: how to accept current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1436-5840.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
+- 词数：953；图片：3
 
 ## /news/qa/qa-anodizing-1231-1740.html
 - title（46）：anodising: sharing one rectifier between tanks
@@ -4435,16 +4435,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3321-8563.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- 词数：915；图片：3
 
 ## /news/qa/qa-anodizing-1613-7736.html
-- title（54）：anodising: capacity margin over load current(retrofit)
+- title（55）：anodising: capacity margin over load current (retrofit)
 - description（150）：aluminium anodising — capacity margin over load current (legacy rectifier retrofit): 1,400 A at 18 V (30 kW single cabinet) for a 931 dm² load at 1.5,
-- h1：anodising: capacity margin over load current(retrofit)
+- h1：anodising: capacity margin over load current (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1613-7736.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- 词数：928；图片：3
 
 ## /news/qa/qa-h2-1106-7733.html
 - title（50）：H2 electrolysis: capacity margin over load current
@@ -4453,16 +4453,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1106-7733.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：929；图片：3
 
 ## /news/qa/qa-battery-1657-8582.html
-- title（62）：battery formation: rectifier versus switching supply(retrofit)
+- title（56）：battery formation: rectifier versus switching (retrofit)
 - description（150）：battery formation and cycling — rectifier versus switching supply (legacy rectifier retrofit): 340 A at 300 V (100 kW single cabinet) for a 31 通道 load
-- h1：battery formation: rectifier versus switching supply(retrofit)
+- h1：battery formation: rectifier versus switching (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1657-8582.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：949；图片：3
 
 ## /news/qa/qa-plating-1141-9380.html
 - title（60）：plating: on-load tap changer or not - Rectifier Power Supply
@@ -4471,7 +4471,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1141-9380.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- 词数：935；图片：3
 
 ## /news/qa/qa-battery-2595-5293.html
 - title（56）：200 A 300 V high-frequency switching for pack testing #3
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2595-5293.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：931；图片：3
 
 ## /news/qa/qa-foil-3744-5652.html
 - title（54）：20000 A 15 V IGBT water-cooled for copper foil: common
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1031-1740.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- 词数：938；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

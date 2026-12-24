@@ -30,7 +30,7 @@
 - Section: Application Cases　Date: 2026-02-03
 - Summary: 24 V 500 A thyristor rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 500 A thyristor rectifier for (199,200 A / 60 V)
+## 24 V 500 A thyristor rectifier (199,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4206-7214.html
 - Section: Application Cases　Date: 2026-02-03
 - Summary: 24 V 500 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -85,7 +85,7 @@
 - Section: Buying Guides　Date: 2026-02-04
 - Summary: 36 V 100 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 100 A thyristor rectifier for (47,600 A / 200 V)
+## 36 V 100 A thyristor rectifier (47,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4217-7410.html
 - Section: Selection Guides　Date: 2026-02-04
 - Summary: 36 V 100 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -115,7 +115,7 @@
 - Section: Buying Guides　Date: 2026-02-05
 - Summary: 36 V 300 A thyristor rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 300 A thyristor rectifier for (19,300 A / 60 V)
+## 36 V 300 A thyristor rectifier (19,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-4223-483.html
 - Section: Process & Standards　Date: 2026-02-05
 - Summary: 36 V 300 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -195,7 +195,7 @@
 - Section: Buying Guides　Date: 2026-02-07
 - Summary: 48 V 300 A thyristor rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 300 A thyristor rectifier for (33,000 A / 12 V)
+## 48 V 300 A thyristor rectifier (33,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4239-153.html
 - Section: Application Cases　Date: 2026-02-07
 - Summary: 48 V 300 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -215,7 +215,7 @@
 - Section: Application Cases　Date: 2026-02-07
 - Summary: 48 V 500 A thyristor rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 500 A thyristor rectifier for (60,000 A / 60 V)
+## 48 V 500 A thyristor rectifier (60,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4243-4756.html
 - Section: Application Cases　Date: 2026-02-07
 - Summary: 48 V 500 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -315,12 +315,12 @@
 - Section: Selection Guides　Date: 2026-02-10
 - Summary: 60 V 150 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 150 A thyristor rectifier for (60,100 A / 12 V)
+## 60 V 150 A thyristor rectifier (60,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4263-7730.html
 - Section: Selection Guides　Date: 2026-02-10
 - Summary: 60 V 150 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 200 A thyristor rectifier for (102,700 A / 60 V)
+## 60 V 200 A thyristor rectifier (102,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4264-3527.html
 - Section: Buying Guides　Date: 2026-02-10
 - Summary: 60 V 200 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -345,7 +345,7 @@
 - Section: Process & Standards　Date: 2026-02-10
 - Summary: 60 V 500 A thyristor rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 500 A thyristor rectifier for (66,900 A / 12 V)
+## 60 V 500 A thyristor rectifier (66,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4269-7187.html
 - Section: Application Cases　Date: 2026-02-10
 - Summary: 60 V 500 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -360,7 +360,7 @@
 - Section: Process & Standards　Date: 2026-02-11
 - Summary: 72 V 20 A thyristor rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 20 A thyristor rectifier for (70,300 A / 12 V)
+## 72 V 20 A thyristor rectifier (70,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4272-1943.html
 - Section: Buying Guides　Date: 2026-02-11
 - Summary: 72 V 20 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -390,7 +390,7 @@
 - Section: Application Cases　Date: 2026-02-11
 - Summary: 72 V 50 A thyristor rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 100 A thyristor rectifier for (26,400 A / 200 V)
+## 72 V 100 A thyristor rectifier (26,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4278-1338.html
 - Section: Application Cases　Date: 2026-02-11
 - Summary: 72 V 100 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -425,7 +425,7 @@
 - Section: Application Cases　Date: 2026-02-12
 - Summary: 72 V 500 A thyristor rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 500 A thyristor rectifier for (84,900 A / 12 V)
+## 72 V 500 A thyristor rectifier (84,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4285-3965.html
 - Section: Application Cases　Date: 2026-02-12
 - Summary: 72 V 500 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -435,7 +435,7 @@
 - Section: Buying Guides　Date: 2026-02-12
 - Summary: 72 V 500 A thyristor rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 20 A thyristor rectifier for (28,900 A / 12 V)
+## 110 V 20 A thyristor rectifier (28,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4287-307.html
 - Section: Application Cases　Date: 2026-02-12
 - Summary: 110 V 20 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -445,7 +445,7 @@
 - Section: Buying Guides　Date: 2026-02-13
 - Summary: 110 V 20 A thyristor rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 20 A thyristor rectifier for (57,200 A / 200 V)
+## 110 V 20 A thyristor rectifier (57,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4289-9063.html
 - Section: Selection Guides　Date: 2026-02-13
 - Summary: 110 V 20 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -480,12 +480,12 @@
 - Section: Process & Standards　Date: 2026-02-13
 - Summary: 110 V 100 A thyristor rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 150 A thyristor rectifier for (2,500 A / 12 V)
+## 110 V 150 A thyristor rectifier (2,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4296-1911.html
 - Section: Buying Guides　Date: 2026-02-14
 - Summary: 110 V 150 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 150 A thyristor rectifier for (169,900 A / 60 V)
+## 110 V 150 A thyristor rectifier (169,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4297-8772.html
 - Section: Buying Guides　Date: 2026-02-14
 - Summary: 110 V 150 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -500,7 +500,7 @@
 - Section: Selection Guides　Date: 2026-02-14
 - Summary: 110 V 200 A thyristor rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 200 A thyristor rectifier for (24,000 A / 200 V)
+## 110 V 200 A thyristor rectifier (24,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4300-3310.html
 - Section: Application Cases　Date: 2026-02-14
 - Summary: 110 V 200 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -525,12 +525,12 @@
 - Section: Application Cases　Date: 2026-02-14
 - Summary: 110 V 300 A thyristor rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 500 A thyristor rectifier for (5,900 A / 12 V)
+## 110 V 500 A thyristor rectifier (5,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4305-5750.html
 - Section: Buying Guides　Date: 2026-02-15
 - Summary: 110 V 500 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 500 A thyristor rectifier for (188,200 A / 60 V)
+## 110 V 500 A thyristor rectifier (188,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4306-2853.html
 - Section: Application Cases　Date: 2026-02-15
 - Summary: 110 V 500 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -545,7 +545,7 @@
 - Section: Process & Standards　Date: 2026-02-15
 - Summary: 110 V 500 A thyristor rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 500 A thyristor rectifier for (49,200 A / 200 V)
+## 110 V 500 A thyristor rectifier (49,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4309-4130.html
 - Section: Buying Guides　Date: 2026-02-15
 - Summary: 110 V 500 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -590,7 +590,7 @@
 - Section: Application Cases　Date: 2026-02-16
 - Summary: 220 V 50 A thyristor rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 50 A thyristor rectifier for (10,800 A / 12 V)
+## 220 V 50 A thyristor rectifier (10,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4318-4644.html
 - Section: Application Cases　Date: 2026-02-16
 - Summary: 220 V 50 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -605,12 +605,12 @@
 - Section: Buying Guides　Date: 2026-02-16
 - Summary: 220 V 50 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 50 A thyristor rectifier for (18,800 A / 200 V)
+## 220 V 50 A thyristor rectifier (18,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4321-2335.html
 - Section: Buying Guides　Date: 2026-02-16
 - Summary: 220 V 50 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 100 A thyristor rectifier for (12,300 A / 12 V)
+## 220 V 100 A thyristor rectifier (12,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4322-3820.html
 - Section: Buying Guides　Date: 2026-02-17
 - Summary: 220 V 100 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -620,12 +620,12 @@
 - Section: Application Cases　Date: 2026-02-17
 - Summary: 220 V 100 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 100 A thyristor rectifier for (27,200 A / 200 V)
+## 220 V 100 A thyristor rectifier (27,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4324-5049.html
 - Section: Application Cases　Date: 2026-02-17
 - Summary: 220 V 100 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 100 A thyristor rectifier for (40,400 A / 12 V)
+## 220 V 100 A thyristor rectifier (40,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4325-5049.html
 - Section: Application Cases　Date: 2026-02-17
 - Summary: 220 V 100 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -635,12 +635,12 @@
 - Section: Application Cases　Date: 2026-02-17
 - Summary: 220 V 200 A thyristor rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 200 A thyristor rectifier for (14,100 A / 12 V)
+## 220 V 200 A thyristor rectifier (14,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4327-3116.html
 - Section: Buying Guides　Date: 2026-02-17
 - Summary: 220 V 200 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 200 A thyristor rectifier for (18,500 A / 60 V)
+## 220 V 200 A thyristor rectifier (18,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4328-1433.html
 - Section: Application Cases　Date: 2026-02-17
 - Summary: 220 V 200 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
@@ -675,7 +675,7 @@
 - Section: Application Cases　Date: 2026-02-18
 - Summary: 220 V 500 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 220 V 500 A thyristor rectifier for (51,700 A / 12 V)
+## 220 V 500 A thyristor rectifier (51,700 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4335-6446.html
 - Section: Application Cases　Date: 2026-02-18
 - Summary: 220 V 500 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -690,17 +690,17 @@
 - Section: Application Cases　Date: 2026-02-18
 - Summary: 380 V 20 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 20 A thyristor rectifier for (66,400 A / 200 V)
+## 380 V 20 A thyristor rectifier (66,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4338-351.html
 - Section: Application Cases　Date: 2026-02-18
 - Summary: 380 V 20 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 30 A thyristor rectifier for (40,900 A / 60 V)
+## 380 V 30 A thyristor rectifier (40,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4339-4354.html
 - Section: Application Cases　Date: 2026-02-19
 - Summary: 380 V 30 A thyristor rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 50 A thyristor rectifier for (19,000 A / 12 V)
+## 380 V 50 A thyristor rectifier (19,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4340-563.html
 - Section: Selection Guides　Date: 2026-02-19
 - Summary: 380 V 50 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
@@ -725,7 +725,7 @@
 - Section: Application Cases　Date: 2026-02-19
 - Summary: 380 V 100 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 100 A thyristor rectifier for (22,000 A / 200 V)
+## 380 V 100 A thyristor rectifier (22,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4345-9610.html
 - Section: Application Cases　Date: 2026-02-19
 - Summary: 380 V 100 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -750,7 +750,7 @@
 - Section: Selection Guides　Date: 2026-02-20
 - Summary: 380 V 150 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 150 A thyristor rectifier for (36,000 A / 200 V)
+## 380 V 150 A thyristor rectifier (36,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-4350-1308.html
 - Section: Process & Standards　Date: 2026-02-20
 - Summary: 380 V 150 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -795,12 +795,12 @@
 - Section: Selection Guides　Date: 2026-02-21
 - Summary: 380 V 500 A thyristor rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 380 V 500 A thyristor rectifier for (78,800 A / 12 V)
+## 380 V 500 A thyristor rectifier (78,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4359-3699.html
 - Section: Application Cases　Date: 2026-02-21
 - Summary: 380 V 500 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 5,000 A high-power rectifier for (6,000 A / 300 V)
+## 12 V 5,000 A high-power rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-4360-3812.html
 - Section: Application Cases　Date: 2026-02-21
 - Summary: 12 V 5,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
@@ -810,12 +810,12 @@
 - Section: Selection Guides　Date: 2026-02-21
 - Summary: 12 V 5,000 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 5,000 A high-power rectifier for (110 A / 300 V)
+## 12 V 5,000 A high-power rectifier (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-4362-2639.html
 - Section: Process & Standards　Date: 2026-02-21
 - Summary: 12 V 5,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 5,000 A high-power rectifier for (83,300 A / 12 V)
+## 12 V 5,000 A high-power rectifier (83,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4363-2639.html
 - Section: Application Cases　Date: 2026-02-21
 - Summary: 12 V 5,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -835,12 +835,12 @@
 - Section: Buying Guides　Date: 2026-02-22
 - Summary: 12V 5,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 5,000 A high-power rectifier for (3,600 A / 18 V)
+## 12 V 5,000 A high-power rectifier (3,600 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4367-4079.html
 - Section: Application Cases　Date: 2026-02-22
 - Summary: 12 V 5,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 15 V 5,000 A high-power rectifier for (9,000 A / 400 V)
+## 15 V 5,000 A high-power rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-4368-1161.html
 - Section: Buying Guides　Date: 2026-02-22
 - Summary: 15 V 5,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -850,22 +850,22 @@
 - Section: Application Cases　Date: 2026-02-22
 - Summary: 15V 5,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 15 V 5,000 A high-power rectifier for (48,200 A / 60 V)
+## 15 V 5,000 A high-power rectifier (48,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4370-8798.html
 - Section: Application Cases　Date: 2026-02-22
 - Summary: 15 V 5,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 3,000 A high-power rectifier for (12,000 A / 300 V)
+## 24 V 3,000 A high-power rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4371-1754.html
 - Section: Buying Guides　Date: 2026-02-22
 - Summary: 24 V 3,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 3,000 A high-power rectifier for (9,000 A / 400 V)
+## 24 V 3,000 A high-power rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-4372-1101.html
 - Section: Application Cases　Date: 2026-02-22
 - Summary: 24 V 3,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 3,000 A high-power rectifier for (250 A / 300 V)
+## 24 V 3,000 A high-power rectifier (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-4373-3933.html
 - Section: Process & Standards　Date: 2026-02-23
 - Summary: 24 V 3,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
@@ -890,22 +890,22 @@
 - Section: Selection Guides　Date: 2026-02-23
 - Summary: 24V 3,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 5,000 A high-power rectifier for (6,000 A / 300 V)
+## 24 V 5,000 A high-power rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4378-6207.html
 - Section: Buying Guides　Date: 2026-02-23
 - Summary: 24 V 5,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 5,000 A high-power rectifier for (13,500 A / 400 V)
+## 24 V 5,000 A high-power rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-4379-2464.html
 - Section: Process & Standards　Date: 2026-02-23
 - Summary: 24 V 5,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 5,000 A high-power rectifier for (621,500 A / 60 V)
+## 24 V 5,000 A high-power rectifier (621,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4380-3153.html
 - Section: Buying Guides　Date: 2026-02-23
 - Summary: 24 V 5,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 5,000 A high-power rectifier for (13,900 A / 12 V)
+## 24 V 5,000 A high-power rectifier (13,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4381-3153.html
 - Section: Application Cases　Date: 2026-02-24
 - Summary: 24 V 5,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -915,22 +915,22 @@
 - Section: Buying Guides　Date: 2026-02-24
 - Summary: 24 V 5,000 A high-power rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 1,500 A high-power rectifier for (13,500 A / 400 V)
+## 36 V 1,500 A high-power rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-4383-8639.html
 - Section: Buying Guides　Date: 2026-02-24
 - Summary: 36 V 1,500 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 1,500 A high-power rectifier for (662,200 A / 60 V)
+## 36 V 1,500 A high-power rectifier (662,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4384-24.html
 - Section: Selection Guides　Date: 2026-02-24
 - Summary: 36 V 1,500 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 1,500 A high-power rectifier for (70,000 A / 200 V)
+## 36 V 1,500 A high-power rectifier (70,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4385-24.html
 - Section: Application Cases　Date: 2026-02-24
 - Summary: 36 V 1,500 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 1,500 A high-power rectifier for (19,600 A / 12 V)
+## 36 V 1,500 A high-power rectifier (19,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4386-24.html
 - Section: Application Cases　Date: 2026-02-24
 - Summary: 36 V 1,500 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -955,7 +955,7 @@
 - Section: Selection Guides　Date: 2026-02-25
 - Summary: 36 V 2,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 2,000 A high-power rectifier for (733,400 A / 60 V)
+## 36 V 2,000 A high-power rectifier (733,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4391-5930.html
 - Section: Application Cases　Date: 2026-02-25
 - Summary: 36 V 2,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
@@ -975,12 +975,12 @@
 - Section: Application Cases　Date: 2026-02-25
 - Summary: 36 V 2,000 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 2,000 A high-power rectifier for (1,400 A / 18 V)
+## 36 V 2,000 A high-power rectifier (1,400 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4395-982.html
 - Section: Buying Guides　Date: 2026-02-25
 - Summary: 36 V 2,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 2,000 A high-power rectifier for (72,700 A / 60 V)
+## 36 V 2,000 A high-power rectifier (72,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4396-9629.html
 - Section: Buying Guides　Date: 2026-02-25
 - Summary: 36 V 2,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -990,7 +990,7 @@
 - Section: Buying Guides　Date: 2026-02-25
 - Summary: 36 V 3,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 3,000 A high-power rectifier for (6,000 A / 300 V)
+## 36 V 3,000 A high-power rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-h2-4398-655.html
 - Section: Process & Standards　Date: 2026-02-26
 - Summary: 36 V 3,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.

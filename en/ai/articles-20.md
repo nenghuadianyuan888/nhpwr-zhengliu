@@ -20,7 +20,7 @@
 - Section: Selection Guides　Date: 2026-09-27
 - Summary: aluminium profile anodising: 8000 A 24 V SCR phase-control for profile anodising #3. 3,100 A at 18 V DC (75 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 8000 A 24 V high-frequency switching for (1,700 A / 18 V)
+## 8000 A 24 V high-frequency switching (1,700 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-3804-7306.html
 - Section: Process & Standards　Date: 2026-09-27
 - Summary: aluminium profile anodising: 8000 A 24 V high-frequency switching for profile anodising #3. 3,200 A at 18 V DC (75 kW cabinet)
@@ -40,12 +40,12 @@
 - Section: Process & Standards　Date: 2026-09-29
 - Summary: aluminium profile anodising: 8000 A 24 V SCR phase-control for profile anodising #4. 3,400 A at 18 V DC (75 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 8000 A 24 V high-frequency switching for (1,900 A / 18 V)
+## 8000 A 24 V high-frequency switching (1,900 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-3808-7306.html
 - Section: Process & Standards　Date: 2026-09-30
 - Summary: aluminium profile anodising: 8000 A 24 V high-frequency switching for profile anodising #4. 3,400 A at 18 V DC (75 kW cabinet)
 
-## 8000 A 24 V high-frequency switching for (2,000 A / 18 V)
+## 8000 A 24 V high-frequency switching (2,000 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3809-7306.html
 - Section: Fault & Maintenance　Date: 2026-09-30
 - Summary: aluminium profile anodising: 8000 A 24 V high-frequency switching for profile anodising #5. 3,500 A at 18 V DC (75 kW cabinet)
@@ -75,12 +75,12 @@
 - Section: Fault & Maintenance　Date: 2026-10-03
 - Summary: aluminium profile anodising: 6000 A 20 V SCR phase-control for aluminium profile anodising. 3,700 A at 18 V DC (75 kW cabinet)
 
-## 6000 A 20 V high-frequency switching for (2,300 A / 18 V)
+## 6000 A 20 V high-frequency switching (2,300 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3815-7477.html
 - Section: Selection Guides　Date: 2026-10-03
 - Summary: aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising. 130 A at 18 V DC (5 kW cabinet)
 
-## 6000 A 20 V high-frequency switching for (2,400 A / 18 V)
+## 6000 A 20 V high-frequency switching (2,400 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-3816-7477.html
 - Section: Process & Standards　Date: 2026-10-04
 - Summary: aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising #2. 180 A at 18 V DC (5 kW cabinet)
@@ -100,7 +100,7 @@
 - Section: Application Cases　Date: 2026-10-06
 - Summary: aluminium profile anodising: 6000 A 20 V IGBT water-cooled for profile anodising #4. 350 A at 18 V DC (5 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 6000 A 20 V high-frequency switching for (2,600 A / 18 V)
+## 6000 A 20 V high-frequency switching (2,600 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3820-7477.html
 - Section: Selection Guides　Date: 2026-10-06
 - Summary: aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising #3. 400 A at 18 V DC (10 kW cabinet)
@@ -110,17 +110,17 @@
 - Section: Application Cases　Date: 2026-10-07
 - Summary: aluminium profile anodising: 6000 A 20 V SCR phase-control for profile anodising #2. 460 A at 18 V DC (10 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 6000 A 20 V high-frequency switching for (2,700 A / 18 V)
+## 6000 A 20 V high-frequency switching (2,700 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3822-7477.html
 - Section: Technical Q&A　Date: 2026-10-07
 - Summary: aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising #4. 520 A at 18 V DC (10 kW cabinet)
 
-## 6000 A 20 V high-frequency switching for (2,800 A / 18 V)
+## 6000 A 20 V high-frequency switching (2,800 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3823-7477.html
 - Section: Application Cases　Date: 2026-10-08
 - Summary: aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising #5. 570 A at 18 V DC (10 kW cabinet)
 
-## 6000 A 20 V high-frequency switching for (2)
+## 6000 A 20 V high-frequency switching (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3824-7477.html
 - Section: Application Cases　Date: 2026-10-08
 - Summary: aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising #6. 630 A at 18 V DC (15 kW cabinet)
@@ -145,7 +145,7 @@
 - Section: Process & Standards　Date: 2026-10-10
 - Summary: aluminium profile anodising: 5000 A 24 V IGBT water-cooled for profile anodising. 850 A at 18 V DC (20 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 5000 A 24 V high-frequency switching for (3,100 A / 18 V)
+## 5000 A 24 V high-frequency switching (3,100 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3829-3541.html
 - Section: Selection Guides　Date: 2026-10-11
 - Summary: aluminium profile anodising: 5000 A 24 V high-frequency switching for profile anodising. 900 A at 18 V DC (20 kW cabinet)
@@ -160,7 +160,7 @@
 - Section: Application Cases　Date: 2026-10-12
 - Summary: aluminium profile anodising: 5000 A 24 V IGBT water-cooled for profile anodising #2. 1,000 A at 18 V DC (20 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 5000 A 24 V high-frequency switching for (3,300 A / 18 V)
+## 5000 A 24 V high-frequency switching (3,300 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3832-3541.html
 - Section: Selection Guides　Date: 2026-10-13
 - Summary: aluminium profile anodising: 5000 A 24 V high-frequency switching for profile anodising #2. 1,100 A at 18 V DC (20 kW cabinet)
@@ -195,7 +195,7 @@
 - Section: Selection Guides　Date: 2026-10-16
 - Summary: aluminium profile anodising: 5000 A 24 V IGBT water-cooled for profile anodising #4. 1,400 A at 18 V DC (30 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 5000 A 24 V high-frequency switching for (3,700 A / 18 V)
+## 5000 A 24 V high-frequency switching (3,700 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-3839-3541.html
 - Section: Process & Standards　Date: 2026-10-16
 - Summary: aluminium profile anodising: 5000 A 24 V high-frequency switching for profile anodising #3. 1,500 A at 18 V DC (30 kW cabinet)
@@ -215,7 +215,7 @@
 - Section: Process & Standards　Date: 2026-10-18
 - Summary: aluminium profile anodising: 5000 A 24 V SCR phase-control for profile anodising #5. 1,600 A at 18 V DC (30 kW cabinet), sized at 1.2–1.8 A/dm².
 
-## 5000 A 24 V high-frequency switching for (210 A / 18 V)
+## 5000 A 24 V high-frequency switching (210 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3843-3541.html
 - Section: Selection Guides　Date: 2026-10-19
 - Summary: aluminium profile anodising: 5000 A 24 V high-frequency switching for profile anodising #4. 1,700 A at 18 V DC (30 kW cabinet)
@@ -610,12 +610,12 @@
 - Section: Selection Guides　Date: 2026-11-30
 - Summary: cathodic protection: 100 A 24 V modular for cathodic protection #3. 290 A at 60 V DC (20 kW cabinet), sized at 0.5–2 mA/cm² protection current density.
 
-## 300 A 90 V IGBT water-cooled for (390 A / 300 V)
+## 300 A 90 V IGBT water-cooled (390 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3922-9284.html
 - Section: Application Cases　Date: 2026-11-30
 - Summary: electromagnetic separation: 300 A 90 V IGBT water-cooled for electromagnetic separation. 110 A at 300 V DC (30 kW cabinet)
 
-## 300 A 90 V SCR phase-control for (400 A / 300 V)
+## 300 A 90 V SCR phase-control (400 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3923-5707.html
 - Section: Selection Guides　Date: 2026-12-01
 - Summary: electromagnetic separation: 300 A 90 V SCR phase-control for electromagnetic separation. 120 A at 300 V DC (50 kW cabinet)
@@ -650,12 +650,12 @@
 - Section: Selection Guides　Date: 2026-12-04
 - Summary: electromagnetic separation: 300 A 90 V SCR phase-control for magnetic separation #3. 200 A at 300 V DC (75 kW cabinet), sized at 200–2,000 A coil.
 
-## 200 A 110 V IGBT water-cooled for (190 A / 300 V)
+## 200 A 110 V IGBT water-cooled (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3930-471.html
 - Section: Selection Guides　Date: 2026-12-04
 - Summary: electromagnetic separation: 200 A 110 V IGBT water-cooled for electromagnetic separation. 210 A at 300 V DC (75 kW cabinet)
 
-## 200 A 110 V SCR phase-control for (200 A / 300 V)
+## 200 A 110 V SCR phase-control (200 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-3931-9792.html
 - Section: Application Cases　Date: 2026-12-05
 - Summary: electromagnetic separation: 200 A 110 V SCR phase-control for electromagnetic separation. 220 A at 300 V DC (75 kW cabinet)
@@ -720,12 +720,12 @@
 - Section: Technical Q&A　Date: 2026-12-11
 - Summary: electromagnetic separation: 200 A 110 V SCR phase-control for magnetic separation #7. 380 A at 300 V DC (150 kW cabinet)
 
-## 100 A 220 V SCR phase-control for (370 A / 300 V)
+## 100 A 220 V SCR phase-control (370 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3944-409.html
 - Section: Selection Guides　Date: 2026-12-12
 - Summary: electromagnetic separation: 100 A 220 V SCR phase-control for electromagnetic separation. 390 A at 300 V DC (150 kW cabinet)
 
-## 100 A 220 V IGBT water-cooled for (380 A / 300 V)
+## 100 A 220 V IGBT water-cooled (380 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3945-3218.html
 - Section: Selection Guides　Date: 2026-12-12
 - Summary: electromagnetic separation: 100 A 220 V IGBT water-cooled for electromagnetic separation. 100 A at 300 V DC (30 kW cabinet)
@@ -810,12 +810,12 @@
 - Section: Application Cases　Date: 2026-01-05
 - Summary: 12 V 30 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 30 A high-frequency rectifier for (79,100 A / 12 V)
+## 12 V 30 A high-frequency rectifier (79,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3962-665.html
 - Section: Application Cases　Date: 2026-01-05
 - Summary: 12 V 30 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 30 A high-frequency rectifier for (3,200 A / 18 V)
+## 12 V 30 A high-frequency rectifier (3,200 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-3963-4088.html
 - Section: Buying Guides　Date: 2026-01-05
 - Summary: 12 V 30 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -850,12 +850,12 @@
 - Section: Buying Guides　Date: 2026-01-06
 - Summary: 12 V 150 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 150 A high-frequency rectifier for (88,100 A / 12 V)
+## 12 V 150 A high-frequency rectifier (88,100 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-3970-4053.html
 - Section: Buying Guides　Date: 2026-01-06
 - Summary: 12 V 150 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 150 A high-frequency rectifier for (3,600 A / 18 V)
+## 12 V 150 A high-frequency rectifier (3,600 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3971-4053.html
 - Section: Application Cases　Date: 2026-01-06
 - Summary: 12 V 150 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -870,7 +870,7 @@
 - Section: Selection Guides　Date: 2026-01-07
 - Summary: 12 V 300 A high-frequency rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 300 A high-frequency rectifier for (3,000 A / 12 V)
+## 12 V 300 A high-frequency rectifier (3,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-3974-9073.html
 - Section: Application Cases　Date: 2026-01-07
 - Summary: 12 V 300 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -890,7 +890,7 @@
 - Section: Application Cases　Date: 2026-01-07
 - Summary: 12 V 500 A high-frequency rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 500 A high-frequency rectifier for (18,400 A / 200 V)
+## 12 V 500 A high-frequency rectifier (18,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-3978-677.html
 - Section: Buying Guides　Date: 2026-01-07
 - Summary: 12 V 500 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -900,7 +900,7 @@
 - Section: Process & Standards　Date: 2026-01-07
 - Summary: 12 V 500 A high-frequency rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 500 A high-frequency rectifier for (460 A / 18 V)
+## 12 V 500 A high-frequency rectifier (460 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3980-677.html
 - Section: Selection Guides　Date: 2026-01-07
 - Summary: 12 V 500 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -985,12 +985,12 @@
 - Section: Application Cases　Date: 2026-01-09
 - Summary: 24 V 300 A high-frequency rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
 
-## 24 V 500 A high-frequency rectifier for (1,400 A / 18 V)
+## 24 V 500 A high-frequency rectifier (1,400 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3997-7034.html
 - Section: Application Cases　Date: 2026-01-09
 - Summary: 24 V 500 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 20 A high-frequency rectifier for (10,000 A / 12 V)
+## 36 V 20 A high-frequency rectifier (10,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3998-3477.html
 - Section: Selection Guides　Date: 2026-01-09
 - Summary: 36 V 20 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.

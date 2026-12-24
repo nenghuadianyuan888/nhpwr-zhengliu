@@ -1,6 +1,6 @@
 # Rectifier Power Supply — articles (23/35)
 
-## 36 V 3,000 A high-power rectifier for (300 A / 300 V)
+## 36 V 3,000 A high-power rectifier (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4400-3926.html
 - Section: Buying Guides　Date: 2026-02-26
 - Summary: 36 V 3,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
@@ -20,7 +20,7 @@
 - Section: Buying Guides　Date: 2026-02-26
 - Summary: 36 V 5,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 5,000 A high-power rectifier for (9,000 A / 400 V)
+## 36 V 5,000 A high-power rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-4404-6267.html
 - Section: Buying Guides　Date: 2026-02-26
 - Summary: 36 V 5,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -30,12 +30,12 @@
 - Section: Selection Guides　Date: 2026-02-26
 - Summary: 36 V 5,000 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 5,000 A high-power rectifier for (886,000 A / 60 V)
+## 36 V 5,000 A high-power rectifier (886,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4406-7814.html
 - Section: Selection Guides　Date: 2026-02-26
 - Summary: 36 V 5,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 5,000 A high-power rectifier for (67,600 A / 200 V)
+## 36 V 5,000 A high-power rectifier (67,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4407-7814.html
 - Section: Buying Guides　Date: 2026-02-27
 - Summary: 36 V 5,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -55,7 +55,7 @@
 - Section: Application Cases　Date: 2026-02-27
 - Summary: 36V 5,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 36 V 5,000 A high-power rectifier for (86,900 A / 60 V)
+## 36 V 5,000 A high-power rectifier (86,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4411-6110.html
 - Section: Buying Guides　Date: 2026-02-27
 - Summary: 36 V 5,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -65,22 +65,22 @@
 - Section: Application Cases　Date: 2026-02-27
 - Summary: 48 V 1,500 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 1,500 A high-power rectifier for (13,500 A / 400 V)
+## 48 V 1,500 A high-power rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-4413-3721.html
 - Section: Application Cases　Date: 2026-02-27
 - Summary: 48 V 1,500 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 1,500 A high-power rectifier for (180 A / 300 V)
+## 48 V 1,500 A high-power rectifier (180 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4414-7847.html
 - Section: Selection Guides　Date: 2026-02-27
 - Summary: 48 V 1,500 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 1,500 A high-power rectifier for (26,000 A / 200 V)
+## 48 V 1,500 A high-power rectifier (26,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-4415-7847.html
 - Section: Process & Standards　Date: 2026-02-28
 - Summary: 48 V 1,500 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 1,500 A high-power rectifier for (53,400 A / 12 V)
+## 48 V 1,500 A high-power rectifier (53,400 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4416-7847.html
 - Section: Buying Guides　Date: 2026-02-28
 - Summary: 48 V 1,500 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -95,12 +95,12 @@
 - Section: Buying Guides　Date: 2026-02-28
 - Summary: 48 V 1,500 A high-power rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 2,000 A high-power rectifier for (12,000 A / 300 V)
+## 48 V 2,000 A high-power rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4419-9373.html
 - Section: Buying Guides　Date: 2026-02-28
 - Summary: 48 V 2,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 2,000 A high-power rectifier for (9,000 A / 400 V)
+## 48 V 2,000 A high-power rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-4420-9898.html
 - Section: Application Cases　Date: 2026-02-28
 - Summary: 48 V 2,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -110,17 +110,17 @@
 - Section: Selection Guides　Date: 2026-02-28
 - Summary: 48 V 2,000 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 2,000 A high-power rectifier for (1,048,800 A / 60 V)
+## 48 V 2,000 A high-power rectifier (1,048,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4422-3596.html
 - Section: Buying Guides　Date: 2026-02-28
 - Summary: 48 V 2,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 2,000 A high-power rectifier for (300 A / 300 V)
+## 48 V 2,000 A high-power rectifier (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4423-3596.html
 - Section: Application Cases　Date: 2026-02-28
 - Summary: 48 V 2,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 2,000 A high-power rectifier for (62,500 A / 12 V)
+## 48 V 2,000 A high-power rectifier (62,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4424-3596.html
 - Section: Selection Guides　Date: 2026-03-01
 - Summary: 48 V 2,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -140,12 +140,12 @@
 - Section: Selection Guides　Date: 2026-03-01
 - Summary: 48V 2,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 2,000 A high-power rectifier for (3,300 A / 18 V)
+## 48 V 2,000 A high-power rectifier (3,300 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4428-3746.html
 - Section: Application Cases　Date: 2026-03-01
 - Summary: 48 V 2,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 2,000 A high-power rectifier for (4,400 A / 60 V)
+## 48 V 2,000 A high-power rectifier (4,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4429-8475.html
 - Section: Buying Guides　Date: 2026-03-01
 - Summary: 48 V 2,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -155,17 +155,17 @@
 - Section: Application Cases　Date: 2026-03-01
 - Summary: 48 V 3,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 3,000 A high-power rectifier for (12,000 A / 300 V)
+## 48 V 3,000 A high-power rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4431-2394.html
 - Section: Buying Guides　Date: 2026-03-01
 - Summary: 48 V 3,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 3,000 A high-power rectifier for (9,000 A / 400 V)
+## 48 V 3,000 A high-power rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-4432-4546.html
 - Section: Process & Standards　Date: 2026-03-02
 - Summary: 48 V 3,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 3,000 A high-power rectifier for (76,400 A / 200 V)
+## 48 V 3,000 A high-power rectifier (76,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4433-4102.html
 - Section: Selection Guides　Date: 2026-03-02
 - Summary: 48 V 3,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -180,27 +180,27 @@
 - Section: Buying Guides　Date: 2026-03-02
 - Summary: 48V 3,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 3,000 A high-power rectifier for (3,700 A / 18 V)
+## 48 V 3,000 A high-power rectifier (3,700 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4436-5003.html
 - Section: Application Cases　Date: 2026-03-02
 - Summary: 48 V 3,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 3,000 A high-power rectifier for (12,000 A / 60 V)
+## 48 V 3,000 A high-power rectifier (12,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4437-9046.html
 - Section: Application Cases　Date: 2026-03-02
 - Summary: 48 V 3,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 5,000 A high-power rectifier for (6,000 A / 300 V)
+## 48 V 5,000 A high-power rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4438-5640.html
 - Section: Buying Guides　Date: 2026-03-02
 - Summary: 48 V 5,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 5,000 A high-power rectifier for (149,300 A / 60 V)
+## 48 V 5,000 A high-power rectifier (149,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4439-2947.html
 - Section: Buying Guides　Date: 2026-03-02
 - Summary: 48 V 5,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 5,000 A high-power rectifier for (32,000 A / 200 V)
+## 48 V 5,000 A high-power rectifier (32,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4440-2947.html
 - Section: Application Cases　Date: 2026-03-02
 - Summary: 48 V 5,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -220,7 +220,7 @@
 - Section: Application Cases　Date: 2026-03-03
 - Summary: 60 V 1,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 1,000 A high-power rectifier for (6,000 A / 300 V)
+## 60 V 1,000 A high-power rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-4444-5503.html
 - Section: Application Cases　Date: 2026-03-03
 - Summary: 60 V 1,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
@@ -235,12 +235,12 @@
 - Section: Buying Guides　Date: 2026-03-03
 - Summary: 60 V 1,000 A high-power rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 1,000 A high-power rectifier for (21,400 A / 60 V)
+## 60 V 1,000 A high-power rectifier (21,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4447-1789.html
 - Section: Selection Guides　Date: 2026-03-03
 - Summary: 60 V 1,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 1,500 A high-power rectifier for (320 A / 300 V)
+## 60 V 1,500 A high-power rectifier (320 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4448-332.html
 - Section: Application Cases　Date: 2026-03-03
 - Summary: 60 V 1,500 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
@@ -260,7 +260,7 @@
 - Section: Buying Guides　Date: 2026-03-04
 - Summary: 60 V 1,500 A high-power rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 1,500 A high-power rectifier for (26,100 A / 60 V)
+## 60 V 1,500 A high-power rectifier (26,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-4452-3295.html
 - Section: Process & Standards　Date: 2026-03-04
 - Summary: 60 V 1,500 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -275,12 +275,12 @@
 - Section: Application Cases　Date: 2026-03-04
 - Summary: 60 V 2,000 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 2,000 A high-power rectifier for (312,100 A / 60 V)
+## 60 V 2,000 A high-power rectifier (312,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4455-3171.html
 - Section: Buying Guides　Date: 2026-03-04
 - Summary: 60 V 2,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 2,000 A high-power rectifier for (8,900 A / 12 V)
+## 60 V 2,000 A high-power rectifier (8,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4456-3171.html
 - Section: Selection Guides　Date: 2026-03-04
 - Summary: 60 V 2,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -300,7 +300,7 @@
 - Section: Selection Guides　Date: 2026-03-05
 - Summary: 60 V 3,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 3,000 A high-power rectifier for (9,000 A / 400 V)
+## 60 V 3,000 A high-power rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-4460-9910.html
 - Section: Application Cases　Date: 2026-03-05
 - Summary: 60 V 3,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -310,17 +310,17 @@
 - Section: Application Cases　Date: 2026-03-05
 - Summary: 60 V 3,000 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 3,000 A high-power rectifier for (383,400 A / 60 V)
+## 60 V 3,000 A high-power rectifier (383,400 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4462-2033.html
 - Section: Selection Guides　Date: 2026-03-05
 - Summary: 60 V 3,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 3,000 A high-power rectifier for (220 A / 300 V)
+## 60 V 3,000 A high-power rectifier (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4463-2033.html
 - Section: Buying Guides　Date: 2026-03-05
 - Summary: 60 V 3,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 3,000 A high-power rectifier for (35,200 A / 200 V)
+## 60 V 3,000 A high-power rectifier (35,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4464-2033.html
 - Section: Selection Guides　Date: 2026-03-05
 - Summary: 60 V 3,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -330,7 +330,7 @@
 - Section: Application Cases　Date: 2026-03-05
 - Summary: 60 V 3,000 A high-power rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 3,000 A high-power rectifier for (1,700 A / 18 V)
+## 60 V 3,000 A high-power rectifier (1,700 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4466-1189.html
 - Section: Buying Guides　Date: 2026-03-06
 - Summary: 60 V 3,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -340,12 +340,12 @@
 - Section: Process & Standards　Date: 2026-03-06
 - Summary: 60 V 5,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 5,000 A high-power rectifier for (6,000 A / 300 V)
+## 60 V 5,000 A high-power rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-4468-3605.html
 - Section: Application Cases　Date: 2026-03-06
 - Summary: 60 V 5,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 5,000 A high-power rectifier for (23,600 A / 12 V)
+## 60 V 5,000 A high-power rectifier (23,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4469-9897.html
 - Section: Buying Guides　Date: 2026-03-06
 - Summary: 60 V 5,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -365,7 +365,7 @@
 - Section: Process & Standards　Date: 2026-03-06
 - Summary: 60 V 5,000 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 5,000 A high-power rectifier for (45,900 A / 60 V)
+## 60 V 5,000 A high-power rectifier (45,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4473-8036.html
 - Section: Application Cases　Date: 2026-03-06
 - Summary: 60 V 5,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -375,22 +375,22 @@
 - Section: Selection Guides　Date: 2026-03-07
 - Summary: 72 V 800 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 800 A high-power rectifier for (13,500 A / 400 V)
+## 72 V 800 A high-power rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-4475-7936.html
 - Section: Application Cases　Date: 2026-03-07
 - Summary: 72 V 800 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 800 A high-power rectifier for (525,800 A / 60 V)
+## 72 V 800 A high-power rectifier (525,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4476-6512.html
 - Section: Selection Guides　Date: 2026-03-07
 - Summary: 72 V 800 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 800 A high-power rectifier for (100 A / 300 V)
+## 72 V 800 A high-power rectifier (100 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4477-6512.html
 - Section: Application Cases　Date: 2026-03-07
 - Summary: 72 V 800 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 800 A high-power rectifier for (74,400 A / 200 V)
+## 72 V 800 A high-power rectifier (74,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4478-6512.html
 - Section: Selection Guides　Date: 2026-03-07
 - Summary: 72 V 800 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -415,17 +415,17 @@
 - Section: Application Cases　Date: 2026-03-07
 - Summary: 72 V 1,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 1,000 A high-power rectifier for (180 A / 300 V)
+## 72 V 1,000 A high-power rectifier (180 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4483-9936.html
 - Section: Application Cases　Date: 2026-03-08
 - Summary: 72 V 1,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 1,000 A high-power rectifier for (27,200 A / 200 V)
+## 72 V 1,000 A high-power rectifier (27,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4484-9936.html
 - Section: Buying Guides　Date: 2026-03-08
 - Summary: 72 V 1,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 1,000 A high-power rectifier for (41,600 A / 12 V)
+## 72 V 1,000 A high-power rectifier (41,600 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4485-9936.html
 - Section: Buying Guides　Date: 2026-03-08
 - Summary: 72 V 1,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -445,12 +445,12 @@
 - Section: Selection Guides　Date: 2026-03-08
 - Summary: 72 V 1,500 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 1,500 A high-power rectifier for (260 A / 300 V)
+## 72 V 1,500 A high-power rectifier (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4489-5610.html
 - Section: Application Cases　Date: 2026-03-08
 - Summary: 72 V 1,500 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 1,500 A high-power rectifier for (47,300 A / 12 V)
+## 72 V 1,500 A high-power rectifier (47,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4490-5610.html
 - Section: Buying Guides　Date: 2026-03-08
 - Summary: 72 V 1,500 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -465,12 +465,12 @@
 - Section: Application Cases　Date: 2026-03-09
 - Summary: 72V 1,500A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 1,500 A high-power rectifier for (64,800 A / 60 V)
+## 72 V 1,500 A high-power rectifier (64,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4493-8193.html
 - Section: Buying Guides　Date: 2026-03-09
 - Summary: 72 V 1,500 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 2,000 A high-power rectifier for (9,000 A / 400 V)
+## 72 V 2,000 A high-power rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-4494-4847.html
 - Section: Application Cases　Date: 2026-03-09
 - Summary: 72 V 2,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -480,12 +480,12 @@
 - Section: Buying Guides　Date: 2026-03-09
 - Summary: 72 V 2,000 A high-power rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 3,000 A high-power rectifier for (6,000 A / 300 V)
+## 72 V 3,000 A high-power rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-4496-1253.html
 - Section: Selection Guides　Date: 2026-03-09
 - Summary: 72 V 3,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 3,000 A high-power rectifier for (13,500 A / 400 V)
+## 72 V 3,000 A high-power rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-4497-4303.html
 - Section: Buying Guides　Date: 2026-03-09
 - Summary: 72 V 3,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -495,7 +495,7 @@
 - Section: Buying Guides　Date: 2026-03-09
 - Summary: 72 V 3,000 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 3,000 A high-power rectifier for (69,200 A / 200 V)
+## 72 V 3,000 A high-power rectifier (69,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-4499-2295.html
 - Section: Process & Standards　Date: 2026-03-09
 - Summary: 72 V 3,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -515,22 +515,22 @@
 - Section: Application Cases　Date: 2026-03-10
 - Summary: 72 V 5,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 5,000 A high-power rectifier for (13,500 A / 400 V)
+## 72 V 5,000 A high-power rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-4503-900.html
 - Section: Selection Guides　Date: 2026-03-10
 - Summary: 72 V 5,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 5,000 A high-power rectifier for (810,700 A / 60 V)
+## 72 V 5,000 A high-power rectifier (810,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4504-6223.html
 - Section: Selection Guides　Date: 2026-03-10
 - Summary: 72 V 5,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 5,000 A high-power rectifier for (160 A / 300 V)
+## 72 V 5,000 A high-power rectifier (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4505-6223.html
 - Section: Application Cases　Date: 2026-03-10
 - Summary: 72 V 5,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 5,000 A high-power rectifier for (24,800 A / 200 V)
+## 72 V 5,000 A high-power rectifier (24,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4506-6223.html
 - Section: Buying Guides　Date: 2026-03-10
 - Summary: 72 V 5,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -545,17 +545,17 @@
 - Section: Buying Guides　Date: 2026-03-11
 - Summary: 72V 5,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 5,000 A high-power rectifier for (79,900 A / 60 V)
+## 72 V 5,000 A high-power rectifier (79,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4509-3457.html
 - Section: Buying Guides　Date: 2026-03-11
 - Summary: 72 V 5,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 500 A high-power rectifier for (871,800 A / 60 V)
+## 110 V 500 A high-power rectifier (871,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-4510-3517.html
 - Section: Process & Standards　Date: 2026-03-11
 - Summary: 110 V 500 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 500 A high-power rectifier for (71,000 A / 12 V)
+## 110 V 500 A high-power rectifier (71,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4511-3517.html
 - Section: Application Cases　Date: 2026-03-11
 - Summary: 110 V 500 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -575,7 +575,7 @@
 - Section: Application Cases　Date: 2026-03-11
 - Summary: 110 V 500 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 500 A high-power rectifier for (85,600 A / 60 V)
+## 110 V 500 A high-power rectifier (85,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4515-2463.html
 - Section: Selection Guides　Date: 2026-03-11
 - Summary: 110 V 500 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -590,7 +590,7 @@
 - Section: Process & Standards　Date: 2026-03-12
 - Summary: 110 V 800 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 800 A high-power rectifier for (78,900 A / 12 V)
+## 110 V 800 A high-power rectifier (78,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4518-3801.html
 - Section: Buying Guides　Date: 2026-03-12
 - Summary: 110 V 800 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -610,12 +610,12 @@
 - Section: Buying Guides　Date: 2026-03-12
 - Summary: 110 V 800 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 800 A high-power rectifier for (1,100 A / 18 V)
+## 110 V 800 A high-power rectifier (1,100 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-4522-9352.html
 - Section: Process & Standards　Date: 2026-03-12
 - Summary: 110 V 800 A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 800 A high-power rectifier for (93,100 A / 60 V)
+## 110 V 800 A high-power rectifier (93,100 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-4523-3075.html
 - Section: Application Cases　Date: 2026-03-12
 - Summary: 110 V 800 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -625,7 +625,7 @@
 - Section: Application Cases　Date: 2026-03-12
 - Summary: 110 V 1,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 1,000 A high-power rectifier for (13,500 A / 400 V)
+## 110 V 1,000 A high-power rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-4525-9807.html
 - Section: Application Cases　Date: 2026-03-13
 - Summary: 110 V 1,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -640,12 +640,12 @@
 - Section: Selection Guides　Date: 2026-03-13
 - Summary: 110 V 1,500 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 1,500 A high-power rectifier for (9,000 A / 400 V)
+## 110 V 1,500 A high-power rectifier (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-4528-9294.html
 - Section: Process & Standards　Date: 2026-03-13
 - Summary: 110 V 1,500 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 1,500 A high-power rectifier for (91,300 A / 12 V)
+## 110 V 1,500 A high-power rectifier (91,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4529-6067.html
 - Section: Selection Guides　Date: 2026-03-13
 - Summary: 110 V 1,500 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -660,17 +660,17 @@
 - Section: Buying Guides　Date: 2026-03-13
 - Summary: 110 V 1,500 A high-power rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 1,500 A high-power rectifier for (101,600 A / 60 V)
+## 110 V 1,500 A high-power rectifier (101,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4532-9294.html
 - Section: Buying Guides　Date: 2026-03-13
 - Summary: 110 V 1,500 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 2,000 A high-power rectifier for (36,400 A / 200 V)
+## 110 V 2,000 A high-power rectifier (36,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4533-5195.html
 - Section: Application Cases　Date: 2026-03-13
 - Summary: 110 V 2,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 2,000 A high-power rectifier for (7,300 A / 12 V)
+## 110 V 2,000 A high-power rectifier (7,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4534-5195.html
 - Section: Application Cases　Date: 2026-03-14
 - Summary: 110 V 2,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -690,12 +690,12 @@
 - Section: Buying Guides　Date: 2026-03-14
 - Summary: 110 V 2,000 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
 
-## 110V 2,000A high-power rectifier for (2,000 A / 18 V)
+## 110V 2,000A high-power rectifier (2,000 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4538-1015.html
 - Section: Buying Guides　Date: 2026-03-14
 - Summary: 110V 2,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 2,000 A high-power rectifier for (8,700 A / 60 V)
+## 110 V 2,000 A high-power rectifier (8,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-4539-5419.html
 - Section: Process & Standards　Date: 2026-03-14
 - Summary: 110 V 2,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -705,22 +705,22 @@
 - Section: Application Cases　Date: 2026-03-14
 - Summary: 110 V 3,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 3,000 A high-power rectifier for (114,700 A / 60 V)
+## 110 V 3,000 A high-power rectifier (114,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4541-846.html
 - Section: Selection Guides　Date: 2026-03-14
 - Summary: 110 V 3,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 3,000 A high-power rectifier for (350 A / 300 V)
+## 110 V 3,000 A high-power rectifier (350 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-4542-846.html
 - Section: Application Cases　Date: 2026-03-15
 - Summary: 110 V 3,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 3,000 A high-power rectifier for (64,400 A / 200 V)
+## 110 V 3,000 A high-power rectifier (64,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4543-846.html
 - Section: Selection Guides　Date: 2026-03-15
 - Summary: 110 V 3,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 3,000 A high-power rectifier for (18,500 A / 12 V)
+## 110 V 3,000 A high-power rectifier (18,500 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4544-846.html
 - Section: Application Cases　Date: 2026-03-15
 - Summary: 110 V 3,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -735,27 +735,27 @@
 - Section: Selection Guides　Date: 2026-03-15
 - Summary: 110 V 3,000 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
 
-## 110V 3,000A high-power rectifier for (2,500 A / 18 V)
+## 110V 3,000A high-power rectifier (2,500 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-4547-8304.html
 - Section: Process & Standards　Date: 2026-03-15
 - Summary: 110V 3,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 3,000 A high-power rectifier for (2,600 A / 18 V)
+## 110 V 3,000 A high-power rectifier (2,600 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4548-1803.html
 - Section: Buying Guides　Date: 2026-03-15
 - Summary: 110 V 3,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 3,000 A high-power rectifier for (18,200 A / 60 V)
+## 110 V 3,000 A high-power rectifier (18,200 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4549-5675.html
 - Section: Buying Guides　Date: 2026-03-15
 - Summary: 110 V 3,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 5,000 A high-power rectifier for (6,000 A / 300 V)
+## 110 V 5,000 A high-power rectifier (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-4550-7036.html
 - Section: Application Cases　Date: 2026-03-15
 - Summary: 110 V 5,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 5,000 A high-power rectifier for (13,500 A / 400 V)
+## 110 V 5,000 A high-power rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-4551-6318.html
 - Section: Selection Guides　Date: 2026-03-16
 - Summary: 110 V 5,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -765,17 +765,17 @@
 - Section: Buying Guides　Date: 2026-03-16
 - Summary: 110 V 5,000 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 5,000 A high-power rectifier for (190 A / 300 V)
+## 110 V 5,000 A high-power rectifier (190 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4553-322.html
 - Section: Selection Guides　Date: 2026-03-16
 - Summary: 110 V 5,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 5,000 A high-power rectifier for (31,200 A / 200 V)
+## 110 V 5,000 A high-power rectifier (31,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-4554-322.html
 - Section: Application Cases　Date: 2026-03-16
 - Summary: 110 V 5,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 5,000 A high-power rectifier for (31,000 A / 12 V)
+## 110 V 5,000 A high-power rectifier (31,000 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-4555-322.html
 - Section: Process & Standards　Date: 2026-03-16
 - Summary: 110 V 5,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -790,12 +790,12 @@
 - Section: Selection Guides　Date: 2026-03-16
 - Summary: 110 V 5,000 A high-power rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
 
-## 110V 5,000A high-power rectifier for (3,100 A / 18 V)
+## 110V 5,000A high-power rectifier (3,100 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-4558-2833.html
 - Section: Process & Standards　Date: 2026-03-16
 - Summary: 110V 5,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
 
-## 110 V 5,000 A high-power rectifier for (3,200 A / 18 V)
+## 110 V 5,000 A high-power rectifier (3,200 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-anodizing-4559-9658.html
 - Section: Process & Standards　Date: 2026-03-17
 - Summary: 110 V 5,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -845,7 +845,7 @@
 - Section: Application Cases　Date: 2026-03-18
 - Summary: 12 V 100 A smart rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
-## 12 V 100 A smart rectifier for (46,800 A / 12 V)
+## 12 V 100 A smart rectifier (46,800 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-4569-6884.html
 - Section: Application Cases　Date: 2026-03-18
 - Summary: 12 V 100 A smart rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.

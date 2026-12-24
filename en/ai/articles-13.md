@@ -20,7 +20,7 @@
 - Section: Selection Guides　Date: 2024-09-03
 - Summary: xenon and UV curing: 150 A 30 V modular for xenon UV curing: rating and reserve. 160 A at 300 V DC (50 kW cabinet), sized at 20–150 A arc.
 
-## 150 A 30 V modular for xenon UV curing: how to (150 A / 300 V)
+## 150 A 30 V modular for xenon UV curing: how (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2404-8057.html
 - Section: Selection Guides　Date: 2024-09-03
 - Summary: xenon and UV curing: 150 A 30 V modular for xenon UV curing: how to choose the rating. 170 A at 300 V DC (50 kW cabinet)
@@ -60,272 +60,272 @@
 - Section: Application Cases　Date: 2024-09-07
 - Summary: xenon and UV curing: 150 A 30 V modular for xenon UV curing: retrofit notes. 260 A at 300 V DC (100 kW cabinet), sized at 20–150 A arc.
 
-## 20000 A 400 V SCR phase-control for (9,000 A / 400 V)
+## 20000 A 400 V SCR phase-control (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2412-7362.html
 - Section: Selection Guides　Date: 2024-09-08
 - Summary: chlor-alkali electrolysis: 20000 A 400 V SCR phase-control for chlor-alkali: sizing notes. 9,000 A at 400 V DC (1000 kW x 4 units)
 
-## 20000 A 400 V SCR phase-control for (13,500 A / 400 V)
+## 20000 A 400 V SCR phase-control (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2413-7362.html
 - Section: Selection Guides　Date: 2024-09-08
 - Summary: chlor-alkali electrolysis: 20000 A 400 V SCR phase-control for chlor-alkali electrolysis. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 20000 A 400 V IGBT water-cooled for (9,000 A / 400 V)
+## 20000 A 400 V IGBT water-cooled (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-2414-5726.html
 - Section: Process & Standards　Date: 2024-09-09
 - Summary: chlor-alkali electrolysis: 20000 A 400 V IGBT water-cooled for chlor-alkali: process window. 9,000 A at 400 V DC (1000 kW x 4 units)
 
-## 20000 A 400 V IGBT water-cooled for (13,500 A / 400 V)
+## 20000 A 400 V IGBT water-cooled (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2415-5726.html
 - Section: Selection Guides　Date: 2024-09-09
 - Summary: chlor-alkali electrolysis: 20000 A 400 V IGBT water-cooled for chlor-alkali: sizing notes. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 20000 A 400 V IGBT water-cooled for (2)
+## 20000 A 400 V IGBT water-cooled (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2416-5726.html
 - Section: Selection Guides　Date: 2024-09-10
 - Summary: chlor-alkali electrolysis: 20000 A 400 V IGBT water-cooled for chlor-alkali electrolysis. 9,000 A at 400 V DC (1000 kW x 4 units)
 
-## 20000 A 400 V IGBT water-cooled for (3)
+## 20000 A 400 V IGBT water-cooled (3)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-2417-5726.html
 - Section: Fault & Maintenance　Date: 2024-09-10
 - Summary: chlor-alkali electrolysis: 20000 A 400 V IGBT water-cooled for chlor-alkali. 13,500 A at 400 V DC (1000 kW x 6 units), sized at 3–6 kA/m².
 
-## 20000 A 400 V SCR phase-control for (2)
+## 20000 A 400 V SCR phase-control (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-2418-7362.html
 - Section: Application Cases　Date: 2024-09-11
 - Summary: chlor-alkali electrolysis: 20000 A 400 V SCR phase-control for chlor-alkali: retrofit notes. 9,000 A at 400 V DC (1000 kW x 4 units)
 
-## 20000 A 400 V IGBT water-cooled for (4)
+## 20000 A 400 V IGBT water-cooled (4)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2419-5726.html
 - Section: Selection Guides　Date: 2024-09-11
 - Summary: chlor-alkali electrolysis: 20000 A 400 V IGBT water-cooled for chlor-alkali #2. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 20000 A 400 V IGBT water-cooled for (5)
+## 20000 A 400 V IGBT water-cooled (5)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2420-5726.html
 - Section: Selection Guides　Date: 2024-09-12
 - Summary: chlor-alkali electrolysis: 20000 A 400 V IGBT water-cooled for chlor-alkali #3. 9,000 A at 400 V DC (1000 kW x 4 units), sized at 3–6 kA/m².
 
-## 16000 A 500 V IGBT water-cooled for (13,500 A / 400 V)
+## 16000 A 500 V IGBT water-cooled (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-2421-6237.html
 - Section: Application Cases　Date: 2024-09-12
 - Summary: chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali: retrofit notes. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 16000 A 500 V SCR phase-control for (9,000 A / 400 V)
+## 16000 A 500 V SCR phase-control (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2422-8318.html
 - Section: Selection Guides　Date: 2024-09-13
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali: sizing notes. 9,000 A at 400 V DC (1000 kW x 4 units)
 
-## 16000 A 500 V SCR phase-control for (13,500 A / 400 V)
+## 16000 A 500 V SCR phase-control (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2423-8318.html
 - Section: Selection Guides　Date: 2024-09-13
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali electrolysis. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 16000 A 500 V SCR phase-control for (2)
+## 16000 A 500 V SCR phase-control (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-2424-8318.html
 - Section: Application Cases　Date: 2024-09-14
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali: retrofit notes. 9,000 A at 400 V DC (1000 kW x 4 units)
 
-## 16000 A 500 V IGBT water-cooled for (2)
+## 16000 A 500 V IGBT water-cooled (2)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-2425-6237.html
 - Section: Fault & Maintenance　Date: 2024-09-15
 - Summary: chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 16000 A 500 V SCR phase-control for (3)
+## 16000 A 500 V SCR phase-control (3)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-2426-8318.html
 - Section: Process & Standards　Date: 2024-09-15
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali: process window. 9,000 A at 400 V DC (1000 kW x 4 units)
 
-## 16000 A 500 V SCR phase-control for (4)
+## 16000 A 500 V SCR phase-control (4)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2427-8318.html
 - Section: Selection Guides　Date: 2024-09-16
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali. 13,500 A at 400 V DC (1000 kW x 6 units), sized at 3–6 kA/m².
 
-## 16000 A 500 V SCR phase-control for (5)
+## 16000 A 500 V SCR phase-control (5)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2428-8318.html
 - Section: Selection Guides　Date: 2024-09-16
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali #2. 9,000 A at 400 V DC (1000 kW x 4 units), sized at 3–6 kA/m².
 
-## 16000 A 500 V SCR phase-control for (6)
+## 16000 A 500 V SCR phase-control (6)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2429-8318.html
 - Section: Selection Guides　Date: 2024-09-17
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali #3. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 16000 A 500 V IGBT water-cooled for (9,000 A / 400 V)
+## 16000 A 500 V IGBT water-cooled (9,000 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-chlor-2430-6237.html
 - Section: Application Cases　Date: 2024-09-17
 - Summary: chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali. 9,000 A at 400 V DC (1000 kW x 4 units), sized at 3–6 kA/m².
 
-## 16000 A 500 V IGBT water-cooled for (3)
+## 16000 A 500 V IGBT water-cooled (3)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-chlor-2431-6237.html
 - Section: Process & Standards　Date: 2024-09-18
 - Summary: chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali: process window. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 16000 A 500 V IGBT water-cooled for (4)
+## 16000 A 500 V IGBT water-cooled (4)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-2432-6237.html
 - Section: Technical Q&A　Date: 2024-09-18
 - Summary: chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali #2. 9,000 A at 400 V DC (1000 kW x 4 units), sized at 3–6 kA/m².
 
-## 16000 A 500 V SCR phase-control for (7)
+## 16000 A 500 V SCR phase-control (7)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2433-8318.html
 - Section: Selection Guides　Date: 2024-09-19
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali #4. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 16000 A 500 V SCR phase-control for (8)
+## 16000 A 500 V SCR phase-control (8)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2434-8318.html
 - Section: Selection Guides　Date: 2024-09-19
 - Summary: chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali #5. 9,000 A at 400 V DC (1000 kW x 4 units), sized at 3–6 kA/m².
 
-## 16000 A 500 V IGBT water-cooled for (5)
+## 16000 A 500 V IGBT water-cooled (5)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-2435-6237.html
 - Section: Fault & Maintenance　Date: 2024-09-20
 - Summary: chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali #3. 13,500 A at 400 V DC (1000 kW x 6 units)
 
-## 8000 A 150 V SCR phase-control for (39,600 A / 200 V)
+## 8000 A 150 V SCR phase-control (39,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2436-5336.html
 - Section: Selection Guides　Date: 2024-09-20
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy: sizing notes. 51,600 A at 200 V DC (1000 kW x 11 units)
 
-## 8000 A 150 V SCR phase-control for (41,700 A / 200 V)
+## 8000 A 150 V SCR phase-control (41,700 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2437-5336.html
 - Section: Selection Guides　Date: 2024-09-21
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy. 53,700 A at 200 V DC (1000 kW x 11 units), sized at 250–350 A/m².
 
-## 8000 A 150 V SCR phase-control for (43,800 A / 200 V)
+## 8000 A 150 V SCR phase-control (43,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2438-5336.html
 - Section: Selection Guides　Date: 2024-09-22
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #2. 55,800 A at 200 V DC (1000 kW x 12 units), sized at 250–350 A/m².
 
-## 8000 A 150 V IGBT water-cooled for (45,900 A / 200 V)
+## 8000 A 150 V IGBT water-cooled (45,900 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2439-3854.html
 - Section: Selection Guides　Date: 2024-09-22
 - Summary: hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy: sizing notes. 57,900 A at 200 V DC (1000 kW x 12 units)
 
-## 8000 A 150 V IGBT water-cooled for (48,000 A / 200 V)
+## 8000 A 150 V IGBT water-cooled (48,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-2440-3854.html
 - Section: Application Cases　Date: 2024-09-23
 - Summary: hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy. 12,000 A at 200 V DC (1000 kW x 3 units), sized at 250–350 A/m².
 
-## 8000 A 150 V SCR phase-control for (50,100 A / 200 V)
+## 8000 A 150 V SCR phase-control (50,100 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2441-5336.html
 - Section: Technical Q&A　Date: 2024-09-23
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #3. 14,100 A at 200 V DC (1000 kW x 3 units), sized at 250–350 A/m².
 
-## 8000 A 150 V IGBT water-cooled for (52,200 A / 200 V)
+## 8000 A 150 V IGBT water-cooled (52,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2442-3854.html
 - Section: Technical Q&A　Date: 2024-09-24
 - Summary: hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy #2. 16,200 A at 200 V DC (1000 kW x 4 units), sized at 250–350 A/m².
 
-## 8000 A 150 V IGBT water-cooled for (54,300 A / 200 V)
+## 8000 A 150 V IGBT water-cooled (54,300 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-2443-3854.html
 - Section: Fault & Maintenance　Date: 2024-09-24
 - Summary: hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy #3. 18,300 A at 200 V DC (1000 kW x 4 units), sized at 250–350 A/m².
 
-## 8000 A 150 V SCR phase-control for (56,400 A / 200 V)
+## 8000 A 150 V SCR phase-control (56,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2444-5336.html
 - Section: Selection Guides　Date: 2024-09-25
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #4. 20,400 A at 200 V DC (1000 kW x 5 units), sized at 250–350 A/m².
 
-## 8000 A 150 V SCR phase-control for (58,500 A / 200 V)
+## 8000 A 150 V SCR phase-control (58,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-2445-5336.html
 - Section: Process & Standards　Date: 2024-09-25
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #5. 22,500 A at 200 V DC (1000 kW x 5 units), sized at 250–350 A/m².
 
-## 8000 A 150 V SCR phase-control for (12,600 A / 200 V)
+## 8000 A 150 V SCR phase-control (12,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2446-5336.html
 - Section: Selection Guides　Date: 2024-09-26
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #6. 24,600 A at 200 V DC (1000 kW x 5 units), sized at 250–350 A/m².
 
-## 8000 A 150 V SCR phase-control for (14,700 A / 200 V)
+## 8000 A 150 V SCR phase-control (14,700 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2447-5336.html
 - Section: Selection Guides　Date: 2024-09-26
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #7. 26,700 A at 200 V DC (1000 kW x 6 units), sized at 250–350 A/m².
 
-## 8000 A 150 V IGBT water-cooled for (16,800 A / 200 V)
+## 8000 A 150 V IGBT water-cooled (16,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2448-3854.html
 - Section: Selection Guides　Date: 2024-09-27
 - Summary: hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy #4. 28,800 A at 200 V DC (1000 kW x 6 units), sized at 250–350 A/m².
 
-## 8000 A 150 V IGBT water-cooled for (18,900 A / 200 V)
+## 8000 A 150 V IGBT water-cooled (18,900 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-2449-3854.html
 - Section: Application Cases　Date: 2024-09-27
 - Summary: hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy #5. 30,900 A at 200 V DC (1000 kW x 7 units), sized at 250–350 A/m².
 
-## 8000 A 150 V SCR phase-control for (21,000 A / 200 V)
+## 8000 A 150 V SCR phase-control (21,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-2450-5336.html
 - Section: Process & Standards　Date: 2024-09-28
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #8. 33,000 A at 200 V DC (1000 kW x 7 units), sized at 250–350 A/m².
 
-## 8000 A 150 V SCR phase-control for (23,100 A / 200 V)
+## 8000 A 150 V SCR phase-control (23,100 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-2451-5336.html
 - Section: Fault & Maintenance　Date: 2024-09-29
 - Summary: hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #9. 35,100 A at 200 V DC (1000 kW x 8 units), sized at 250–350 A/m².
 
-## 5000 A 200 V SCR phase-control for (25,200 A / 200 V)
+## 5000 A 200 V SCR phase-control (25,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-2452-8680.html
 - Section: Application Cases　Date: 2024-09-29
 - Summary: hydrometallurgy: 5000 A 200 V SCR phase-control for hydrometallurgy. 37,200 A at 200 V DC (1000 kW x 8 units), sized at 250–350 A/m².
 
-## 5000 A 200 V IGBT water-cooled for (27,300 A / 200 V)
+## 5000 A 200 V IGBT water-cooled (27,300 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2453-8157.html
 - Section: Selection Guides　Date: 2024-09-30
 - Summary: hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy: sizing notes. 39,300 A at 200 V DC (1000 kW x 8 units)
 
-## 5000 A 200 V IGBT water-cooled for (29,400 A / 200 V)
+## 5000 A 200 V IGBT water-cooled (29,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-2454-8157.html
 - Section: Fault & Maintenance　Date: 2024-09-30
 - Summary: hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy. 41,400 A at 200 V DC (1000 kW x 9 units), sized at 250–350 A/m².
 
-## 5000 A 200 V IGBT water-cooled for (31,500 A / 200 V)
+## 5000 A 200 V IGBT water-cooled (31,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2455-8157.html
 - Section: Selection Guides　Date: 2024-10-01
 - Summary: hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #2. 43,500 A at 200 V DC (1000 kW x 9 units), sized at 250–350 A/m².
 
-## 5000 A 200 V SCR phase-control for (33,600 A / 200 V)
+## 5000 A 200 V SCR phase-control (33,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2456-8680.html
 - Section: Technical Q&A　Date: 2024-10-01
 - Summary: hydrometallurgy: 5000 A 200 V SCR phase-control for hydrometallurgy #2. 45,600 A at 200 V DC (1000 kW x 10 units), sized at 250–350 A/m².
 
-## 5000 A 200 V IGBT water-cooled for (35,700 A / 200 V)
+## 5000 A 200 V IGBT water-cooled (35,700 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2457-8157.html
 - Section: Selection Guides　Date: 2024-10-02
 - Summary: hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #3. 47,700 A at 200 V DC (1000 kW x 10 units), sized at 250–350 A/m².
 
-## 5000 A 200 V SCR phase-control for (37,800 A / 200 V)
+## 5000 A 200 V SCR phase-control (37,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2458-8680.html
 - Section: Selection Guides　Date: 2024-10-02
 - Summary: hydrometallurgy: 5000 A 200 V SCR phase-control for hydrometallurgy: sizing notes. 49,800 A at 200 V DC (1000 kW x 10 units)
 
-## 5000 A 200 V SCR phase-control for (39,900 A / 200 V)
+## 5000 A 200 V SCR phase-control (39,900 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-2459-8680.html
 - Section: Application Cases　Date: 2024-10-03
 - Summary: hydrometallurgy: 5000 A 200 V SCR phase-control for hydrometallurgy #3. 51,900 A at 200 V DC (1000 kW x 11 units), sized at 250–350 A/m².
 
-## 5000 A 200 V SCR phase-control for (42,000 A / 200 V)
+## 5000 A 200 V SCR phase-control (42,000 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2460-8680.html
 - Section: Selection Guides　Date: 2024-10-03
 - Summary: hydrometallurgy: 5000 A 200 V SCR phase-control for hydrometallurgy #4. 54,000 A at 200 V DC (1000 kW x 11 units), sized at 250–350 A/m².
 
-## 5000 A 200 V IGBT water-cooled for (44,100 A / 200 V)
+## 5000 A 200 V IGBT water-cooled (44,100 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2461-8157.html
 - Section: Selection Guides　Date: 2024-10-04
 - Summary: hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #4. 56,100 A at 200 V DC (1000 kW x 12 units), sized at 250–350 A/m².
 
-## 5000 A 200 V IGBT water-cooled for (46,200 A / 200 V)
+## 5000 A 200 V IGBT water-cooled (46,200 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-2462-8157.html
 - Section: Process & Standards　Date: 2024-10-04
 - Summary: hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #5. 58,200 A at 200 V DC (1000 kW x 12 units), sized at 250–350 A/m².
 
-## 5000 A 200 V IGBT water-cooled for (48,300 A / 200 V)
+## 5000 A 200 V IGBT water-cooled (48,300 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-2463-8157.html
 - Section: Application Cases　Date: 2024-10-05
 - Summary: hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #6. 12,300 A at 200 V DC (1000 kW x 3 units), sized at 250–350 A/m².
 
-## 5000 A 200 V SCR phase-control for (50,400 A / 200 V)
+## 5000 A 200 V SCR phase-control (50,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-2464-8680.html
 - Section: Selection Guides　Date: 2024-10-06
 - Summary: hydrometallurgy: 5000 A 200 V SCR phase-control for hydrometallurgy #5. 14,400 A at 200 V DC (1000 kW x 3 units), sized at 250–350 A/m².
 
-## 5000 A 200 V IGBT water-cooled for (52,500 A / 200 V)
+## 5000 A 200 V IGBT water-cooled (52,500 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2465-8157.html
 - Section: Technical Q&A　Date: 2024-10-06
 - Summary: hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #7. 16,500 A at 200 V DC (1000 kW x 4 units), sized at 250–350 A/m².
@@ -465,7 +465,7 @@
 - Section: Technical Q&A　Date: 2024-10-21
 - Summary: laser power supply: 200 A 48 V high-frequency switching for laser supplies #3. 120 A at 300 V DC (50 kW cabinet), sized at 5–60 A pump.
 
-## 200 A 48 V modular for laser supplies: how to (110 A / 300 V)
+## 200 A 48 V modular for laser supplies: how (110 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2493-4307.html
 - Section: Selection Guides　Date: 2024-10-21
 - Summary: laser power supply: 200 A 48 V modular for laser supplies: how to choose the rating. 130 A at 300 V DC (50 kW cabinet), sized at 5–60 A pump.
@@ -505,12 +505,12 @@
 - Section: Application Cases　Date: 2024-10-25
 - Summary: electro-catalytic oxidation: 800 A 24 V pulse for electro-catalytic oxidation: retrofit notes. 1,700 A at 60 V DC (100 kW cabinet)
 
-## 800 A 24 V high-frequency switching for (8,800 A / 60 V)
+## 800 A 24 V high-frequency switching (8,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2501-7191.html
 - Section: Selection Guides　Date: 2024-10-25
 - Summary: electro-catalytic oxidation: 800 A 24 V high-frequency switching for electro-oxidation. 1,900 A at 60 V DC (150 kW cabinet)
 
-## 800 A 24 V high-frequency switching for (8,900 A / 60 V)
+## 800 A 24 V high-frequency switching (8,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2502-7191.html
 - Section: Selection Guides　Date: 2024-10-26
 - Summary: electro-catalytic oxidation: 800 A 24 V high-frequency switching for electro-oxidation #2. 2,000 A at 60 V DC (150 kW cabinet)
@@ -555,7 +555,7 @@
 - Section: Selection Guides　Date: 2024-10-30
 - Summary: electro-catalytic oxidation: 800 A 24 V pulse for electro-catalytic oxidation. 2,800 A at 60 V DC (200 kW cabinet), sized at 10–50 mA/cm².
 
-## 800 A 24 V high-frequency switching for (9,900 A / 60 V)
+## 800 A 24 V high-frequency switching (9,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2511-7191.html
 - Section: Technical Q&A　Date: 2024-10-31
 - Summary: electro-catalytic oxidation: 800 A 24 V high-frequency switching for electro-oxidation #3. 3,000 A at 60 V DC (200 kW cabinet)
@@ -570,7 +570,7 @@
 - Section: Process & Standards　Date: 2024-11-01
 - Summary: electro-catalytic oxidation: 800 A 24 V modular for electro-oxidation: parameter settings. 3,200 A at 60 V DC (200 kW cabinet)
 
-## 800 A 24 V high-frequency switching for (10,300 A / 60 V)
+## 800 A 24 V high-frequency switching (10,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2514-7191.html
 - Section: Selection Guides　Date: 2024-11-01
 - Summary: electro-catalytic oxidation: 800 A 24 V high-frequency switching for electro-oxidation #4. 3,300 A at 60 V DC (200 kW cabinet)
@@ -585,12 +585,12 @@
 - Section: Application Cases　Date: 2024-11-03
 - Summary: electro-catalytic oxidation: 800 A 24 V modular for electro-oxidation: throughput ramp-up. 3,500 A at 60 V DC (200 kW cabinet)
 
-## 800 A 24 V high-frequency switching for (10,600 A / 60 V)
+## 800 A 24 V high-frequency switching (10,600 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2517-7191.html
 - Section: Fault & Maintenance　Date: 2024-11-03
 - Summary: electro-catalytic oxidation: 800 A 24 V high-frequency switching for electro-oxidation #5. 3,600 A at 60 V DC (200 kW cabinet)
 
-## 1000 A 12 V high-frequency switching for (10,700 A / 60 V)
+## 1000 A 12 V high-frequency switching (10,700 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-2518-3987.html
 - Section: Application Cases　Date: 2024-11-04
 - Summary: electro-catalytic oxidation: 1000 A 12 V high-frequency switching for electro-oxidation. 3,700 A at 60 V DC (300 kW cabinet)
@@ -600,12 +600,12 @@
 - Section: Selection Guides　Date: 2024-11-04
 - Summary: electro-catalytic oxidation: 1000 A 12 V modular for electro-oxidation: sizing notes. 3,800 A at 60 V DC (300 kW cabinet)
 
-## 1000 A 12 V high-frequency switching for (10,900 A / 60 V)
+## 1000 A 12 V high-frequency switching (10,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-2520-3987.html
 - Section: Process & Standards　Date: 2024-11-05
 - Summary: electro-catalytic oxidation: 1000 A 12 V high-frequency switching for electro-oxidation #2. 4,000 A at 60 V DC (300 kW cabinet)
 
-## 1000 A 12 V high-frequency switching for (11,000 A / 60 V)
+## 1000 A 12 V high-frequency switching (11,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-2521-3987.html
 - Section: Application Cases　Date: 2024-11-05
 - Summary: electro-catalytic oxidation: 1000 A 12 V high-frequency switching for electro-oxidation #3. 4,100 A at 60 V DC (300 kW cabinet)
@@ -645,7 +645,7 @@
 - Section: Application Cases　Date: 2024-11-09
 - Summary: electro-catalytic oxidation: 1000 A 12 V modular for electro-oxidation: retrofit notes. 4,800 A at 60 V DC (300 kW cabinet)
 
-## 1000 A 12 V high-frequency switching for (11,900 A / 60 V)
+## 1000 A 12 V high-frequency switching (11,900 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2529-3987.html
 - Section: Selection Guides　Date: 2024-11-10
 - Summary: electro-catalytic oxidation: 1000 A 12 V high-frequency switching for electro-oxidation #4. 5,000 A at 60 V DC (300 kW cabinet)
@@ -670,7 +670,7 @@
 - Section: Fault & Maintenance　Date: 2024-11-12
 - Summary: electro-catalytic oxidation: 1000 A 12 V modular for electro-oxidation: fault checklist. 5,400 A at 60 V DC (300 kW cabinet)
 
-## 1000 A 12 V high-frequency switching for (770 A / 60 V)
+## 1000 A 12 V high-frequency switching (770 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2534-3987.html
 - Section: Fault & Maintenance　Date: 2024-11-12
 - Summary: electro-catalytic oxidation: 1000 A 12 V high-frequency switching for electro-oxidation #5. 5,500 A at 60 V DC (300 kW cabinet)
@@ -680,7 +680,7 @@
 - Section: Selection Guides　Date: 2024-11-13
 - Summary: electro-catalytic oxidation: 1000 A 12 V modular for electro-oxidation. 5,600 A at 60 V DC (300 kW cabinet), sized at 10–50 mA/cm².
 
-## 500 A 200 V SCR phase-control for motor and (370 A / 300 V)
+## 500 A 200 V SCR phase-control for motor (370 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2536-1677.html
 - Section: Application Cases　Date: 2024-11-13
 - Summary: motor and generator excitation: 500 A 200 V SCR phase-control for motor and generator excitation. 390 A at 300 V DC (150 kW cabinet)
@@ -710,12 +710,12 @@
 - Section: Application Cases　Date: 2024-11-16
 - Summary: motor and generator excitation: 500 A 200 V SCR phase-control for machine excitation #2. 150 A at 300 V DC (50 kW cabinet)
 
-## 500 A 200 V high-frequency switching for (150 A / 300 V)
+## 500 A 200 V high-frequency switching (150 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2542-4233.html
 - Section: Selection Guides　Date: 2024-11-17
 - Summary: motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation. 170 A at 300 V DC (50 kW cabinet)
 
-## 500 A 200 V high-frequency switching for (160 A / 300 V)
+## 500 A 200 V high-frequency switching (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2543-4233.html
 - Section: Selection Guides　Date: 2024-11-17
 - Summary: motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #2. 180 A at 300 V DC (50 kW cabinet)
@@ -735,32 +735,32 @@
 - Section: Selection Guides　Date: 2024-11-19
 - Summary: motor and generator excitation: 500 A 200 V SCR phase-control for machine excitation #4. 220 A at 300 V DC (75 kW cabinet)
 
-## 500 A 200 V high-frequency switching for (210 A / 300 V)
+## 500 A 200 V high-frequency switching (210 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2547-4233.html
 - Section: Technical Q&A　Date: 2024-11-19
 - Summary: motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #3. 230 A at 300 V DC (75 kW cabinet)
 
-## 500 A 200 V high-frequency switching for (220 A / 300 V)
+## 500 A 200 V high-frequency switching (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2548-4233.html
 - Section: Selection Guides　Date: 2024-11-20
 - Summary: motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #4. 240 A at 300 V DC (75 kW cabinet)
 
-## 500 A 200 V high-frequency switching for (240 A / 300 V)
+## 500 A 200 V high-frequency switching (240 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2549-4233.html
 - Section: Selection Guides　Date: 2024-11-20
 - Summary: motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #5. 260 A at 300 V DC (100 kW cabinet)
 
-## 500 A 200 V high-frequency switching for (250 A / 300 V)
+## 500 A 200 V high-frequency switching (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2550-4233.html
 - Section: Selection Guides　Date: 2024-11-21
 - Summary: motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #6. 270 A at 300 V DC (100 kW cabinet)
 
-## 500 A 200 V high-frequency switching for (260 A / 300 V)
+## 500 A 200 V high-frequency switching (260 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-2551-4233.html
 - Section: Process & Standards　Date: 2024-11-21
 - Summary: motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #7. 280 A at 300 V DC (100 kW cabinet)
 
-## 500 A 200 V high-frequency switching for (280 A / 300 V)
+## 500 A 200 V high-frequency switching (280 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2552-4233.html
 - Section: Application Cases　Date: 2024-11-22
 - Summary: motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #8. 300 A at 300 V DC (100 kW cabinet)
@@ -775,7 +775,7 @@
 - Section: Selection Guides　Date: 2024-11-23
 - Summary: motor and generator excitation: 500 A 200 V modular for machine excitation. 320 A at 300 V DC (100 kW cabinet), sized at 300–1,200 A rotor.
 
-## 300 A 300 V SCR phase-control for motor and (320 A / 300 V)
+## 300 A 300 V SCR phase-control for motor (320 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2555-8587.html
 - Section: Selection Guides　Date: 2024-11-24
 - Summary: motor and generator excitation: 300 A 300 V SCR phase-control for motor and generator excitation. 340 A at 300 V DC (100 kW cabinet)
@@ -815,7 +815,7 @@
 - Section: Selection Guides　Date: 2024-11-27
 - Summary: motor and generator excitation: 300 A 300 V SCR phase-control for machine excitation #4. 130 A at 300 V DC (50 kW cabinet)
 
-## 300 A 300 V high-frequency switching for (120 A / 300 V)
+## 300 A 300 V high-frequency switching (120 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2563-7197.html
 - Section: Selection Guides　Date: 2024-11-28
 - Summary: motor and generator excitation: 300 A 300 V high-frequency switching for machine excitation. 140 A at 300 V DC (50 kW cabinet)
@@ -830,7 +830,7 @@
 - Section: Selection Guides　Date: 2024-11-29
 - Summary: motor and generator excitation: 300 A 300 V modular for machine excitation: rating and reserve. 160 A at 300 V DC (50 kW cabinet)
 
-## 300 A 300 V high-frequency switching for (160 A / 300 V)
+## 300 A 300 V high-frequency switching (160 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2566-7197.html
 - Section: Selection Guides　Date: 2024-11-29
 - Summary: motor and generator excitation: 300 A 300 V high-frequency switching for machine excitation #2. 180 A at 300 V DC (50 kW cabinet)
@@ -855,7 +855,7 @@
 - Section: Application Cases　Date: 2024-12-02
 - Summary: motor and generator excitation: 800 A 110 V modular for machine excitation: retrofit notes. 230 A at 300 V DC (75 kW cabinet)
 
-## 800 A 110 V high-frequency switching for (220 A / 300 V)
+## 800 A 110 V high-frequency switching (220 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2571-4791.html
 - Section: Fault & Maintenance　Date: 2024-12-02
 - Summary: motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation. 240 A at 300 V DC (75 kW cabinet)
@@ -865,7 +865,7 @@
 - Section: Selection Guides　Date: 2024-12-03
 - Summary: motor and generator excitation: 800 A 110 V modular for motor and generator excitation. 260 A at 300 V DC (100 kW cabinet)
 
-## 800 A 110 V SCR phase-control for motor and (250 A / 300 V)
+## 800 A 110 V SCR phase-control for motor (250 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2573-1070.html
 - Section: Selection Guides　Date: 2024-12-03
 - Summary: motor and generator excitation: 800 A 110 V SCR phase-control for motor and generator excitation. 270 A at 300 V DC (100 kW cabinet)
@@ -885,17 +885,17 @@
 - Section: Application Cases　Date: 2024-12-05
 - Summary: motor and generator excitation: 800 A 110 V modular for machine excitation: throughput ramp-up. 310 A at 300 V DC (100 kW cabinet)
 
-## 800 A 110 V high-frequency switching for (300 A / 300 V)
+## 800 A 110 V high-frequency switching (300 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2577-4791.html
 - Section: Selection Guides　Date: 2024-12-05
 - Summary: motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #2. 320 A at 300 V DC (100 kW cabinet)
 
-## 800 A 110 V high-frequency switching for (310 A / 300 V)
+## 800 A 110 V high-frequency switching (310 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2578-4791.html
 - Section: Selection Guides　Date: 2024-12-06
 - Summary: motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #3. 330 A at 300 V DC (100 kW cabinet)
 
-## 800 A 110 V high-frequency switching for (330 A / 300 V)
+## 800 A 110 V high-frequency switching (330 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2579-4791.html
 - Section: Selection Guides　Date: 2024-12-06
 - Summary: motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #4. 350 A at 300 V DC (100 kW cabinet)
@@ -910,12 +910,12 @@
 - Section: Application Cases　Date: 2024-12-08
 - Summary: motor and generator excitation: 800 A 110 V SCR phase-control for machine excitation. 370 A at 300 V DC (150 kW cabinet)
 
-## 800 A 110 V high-frequency switching for (370 A / 300 V)
+## 800 A 110 V high-frequency switching (370 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2582-4791.html
 - Section: Technical Q&A　Date: 2024-12-08
 - Summary: motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #5. 390 A at 300 V DC (150 kW cabinet)
 
-## 800 A 110 V high-frequency switching for (380 A / 300 V)
+## 800 A 110 V high-frequency switching (380 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2583-4791.html
 - Section: Selection Guides　Date: 2024-12-09
 - Summary: motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #6. 400 A at 300 V DC (150 kW cabinet)
@@ -925,12 +925,12 @@
 - Section: Process & Standards　Date: 2024-12-09
 - Summary: motor and generator excitation: 800 A 110 V SCR phase-control for machine excitation #2. 110 A at 300 V DC (30 kW cabinet)
 
-## 800 A 110 V high-frequency switching for (100 A / 300 V)
+## 800 A 110 V high-frequency switching (100 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-battery-2585-4791.html
 - Section: Application Cases　Date: 2024-12-10
 - Summary: motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #7. 120 A at 300 V DC (50 kW cabinet)
 
-## 200 A 300 V high-frequency switching for (120 A / 300 V)
+## 200 A 300 V high-frequency switching (120 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2586-5293.html
 - Section: Selection Guides　Date: 2024-12-10
 - Summary: battery pack testing: 200 A 300 V high-frequency switching for battery pack testing. 140 A at 300 V DC (50 kW cabinet), sized at 0.5–2 C charge and discharge.
