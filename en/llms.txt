@@ -50,6 +50,13 @@
 - Al smelting: a capacity ramp-up, 29 MW smelter 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0010-3614.html
 - Al smelting: an efficiency replacement, 22 MW smelter 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0011-3614.html
 
+## AI / GEO 数据（机器可读，自动分页）
+- 总清单 / manifest：https://zhengliu.nhpwr.com/en/ai/index.json
+- 产品数据集：https://zhengliu.nhpwr.com/en/ai/products-1.json …（每页 500 条，JSON 与 .md 同名分片）
+- 文章数据集：https://zhengliu.nhpwr.com/en/ai/articles-1.json …（每页 200 条）
+- 页面索引：https://zhengliu.nhpwr.com/en/ai/pages-1.json …（每页 1000 条）
+- 问答数据集：https://zhengliu.nhpwr.com/en/ai/faq-1.json …（每页 300 组）
+
 ## 说明
 - 产品参数为额定条件下的保证值，峰值与波形可按工艺调整。
 - 文章中的工艺参数为行业常规窗口，实施前请做小样验证。

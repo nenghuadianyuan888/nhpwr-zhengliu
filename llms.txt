@@ -50,6 +50,13 @@
 - 电解铝产能置换项目产能爬坡的电源选型——电解铝 29 MW 算例：https://zhengliu.nhpwr.com/news/case/case-alu-0010-2305.html
 - 电解铝电解铝产能置换项目节能替换，为什么把整流方式改成 6 脉波整机：https://zhengliu.nhpwr.com/news/case/case-alu-0011-2305.html
 
+## AI / GEO 数据（机器可读，自动分页）
+- 总清单 / manifest：https://zhengliu.nhpwr.com/ai/index.json
+- 产品数据集：https://zhengliu.nhpwr.com/ai/products-1.json …（每页 500 条，JSON 与 .md 同名分片）
+- 文章数据集：https://zhengliu.nhpwr.com/ai/articles-1.json …（每页 200 条）
+- 页面索引：https://zhengliu.nhpwr.com/ai/pages-1.json …（每页 1000 条）
+- 问答数据集：https://zhengliu.nhpwr.com/ai/faq-1.json …（每页 300 组）
+
 ## 说明
 - 产品参数为额定条件下的保证值，峰值与波形可按工艺调整。
 - 文章中的工艺参数为行业常规窗口，实施前请做小样验证。

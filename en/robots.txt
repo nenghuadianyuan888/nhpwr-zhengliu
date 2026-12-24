@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Allow: /ai/
 
 Sitemap: https://zhengliu.nhpwr.com/en/sitemap.xml
+# 机器可读数据：https://zhengliu.nhpwr.com/en/llms.txt 与 https://zhengliu.nhpwr.com/en/ai/index.json
