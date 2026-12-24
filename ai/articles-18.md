@@ -1,4 +1,4 @@
-# 整流电源 — articles (18/20)
+# 整流电源 — articles (18/35)
 
 ## 直流电源在直流屏操作电源中的触摸屏操作设计：110V/200A实例
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-3400-2355.html

@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (2/20)
+# Rectifier Power Supply — articles (2/35)
 
 ## anodising: a full-line retrofit, 3 kW colour 12-pulse(retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0200-2263.html

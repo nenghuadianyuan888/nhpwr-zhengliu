@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (13/20)
+# Rectifier Power Supply — articles (13/35)
 
 ## 150 A 30 V SCR phase-control for xenon UV curing
 - URL: https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2400-6066.html

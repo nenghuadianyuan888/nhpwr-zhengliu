@@ -1,4 +1,4 @@
-# 整流电源 — articles (1/20)
+# 整流电源 — articles (1/35)
 
 ## 200 kA 预焙槽系列整线改造的电源选型——电解铝 14 MW 算例
 - 网址: https://zhengliu.nhpwr.com/news/case/case-alu-0000-1362.html

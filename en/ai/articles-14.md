@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (14/20)
+# Rectifier Power Supply — articles (14/35)
 
 ## 200 A 300 V modular for pack testing: sizing notes
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2600-3813.html

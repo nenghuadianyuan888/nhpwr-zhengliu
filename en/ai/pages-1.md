@@ -1,4 +1,4 @@
-# Rectifier Power Supply — pages (1/12)
+# Rectifier Power Supply — pages (1/15)
 
 - /（home）
 - /products/page-2.html（products）

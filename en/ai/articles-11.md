@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (11/20)
+# Rectifier Power Supply — articles (11/35)
 
 ## 1000 A 6 V pulse for PCB plating: retrofit notes
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-pcb-2000-2601.html

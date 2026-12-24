@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (18/20)
+# Rectifier Power Supply — articles (18/35)
 
 ## 200 A 110 V high-frequency switching for station DC panels #4
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3400-5311.html

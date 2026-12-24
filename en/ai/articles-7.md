@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (7/20)
+# Rectifier Power Supply — articles (7/35)
 
 ## plating rectifier: overload capability
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1200-1474.html

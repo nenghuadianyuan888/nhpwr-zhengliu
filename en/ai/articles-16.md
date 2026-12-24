@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (16/20)
+# Rectifier Power Supply — articles (16/35)
 
 ## 1000 A 24 V high-frequency switching for electropolishing #2
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-3000-4844.html

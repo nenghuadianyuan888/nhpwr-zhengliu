@@ -1,4 +1,4 @@
-# 整流电源 — articles (8/20)
+# 整流电源 — articles (8/35)
 
 ## 从过载能力看电池化成与充放电整流电源的容量与型号选择
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-1400-2397.html

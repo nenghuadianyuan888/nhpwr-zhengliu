@@ -1,4 +1,4 @@
-# 整流电源 — pages (5/12)
+# 整流电源 — pages (5/15)
 
 - /products/vacuum-coating/nh-vac400-300-2.html（products）
 - /products/vacuum-coating/nh-vac400-20.html（products）

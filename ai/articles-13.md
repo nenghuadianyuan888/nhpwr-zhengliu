@@ -1,4 +1,4 @@
-# 整流电源 — articles (13/20)
+# 整流电源 — articles (13/35)
 
 ## 30V/150A 可控硅整流器在氙灯紫外固化中的应用要点
 - 网址: https://zhengliu.nhpwr.com/news/qa/qa-battery-2400-7210.html

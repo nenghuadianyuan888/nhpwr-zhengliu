@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (10/20)
+# Rectifier Power Supply — articles (10/35)
 
 ## battery formation rectifier: rated current(retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1800-1899.html

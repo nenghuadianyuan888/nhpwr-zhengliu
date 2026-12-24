@@ -1,4 +1,4 @@
-# 整流电源 — articles (7/20)
+# 整流电源 — articles (7/35)
 
 ## 五金电镀整流电源怎么选（过载能力篇）
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-plating-1200-2397.html

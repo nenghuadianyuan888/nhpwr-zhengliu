@@ -1,4 +1,4 @@
-# 整流电源 — articles (20/20)
+# 整流电源 — articles (20/35)
 
 ## 192kW级铝型材阳极氧化直流电源：24V/8000A怎么选
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-anodizing-3800-855.html
@@ -799,6 +799,206 @@
 - 网址: https://zhengliu.nhpwr.com/news/process/process-battery-3959-3171.html
 - 栏目: 工艺与标准　日期: 2026-12-20
 - 摘要: 除铁器磁选·220V/100A IGBT水冷直流电源在除铁器磁选的能效表现：290 A / 300 V（100 kW 单柜），按 49 路负载、线圈 200–2,000 A 工况核算；含工艺窗口、参数配置与验收指标。
+
+## 电容器用高频开关整流电源 12V30A 稳定输出
+- 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-3960-2133.html
+- 栏目: 选型指南　日期: 2026-01-05
+- 摘要: 电容器用高频开关整流电源 12V30A 稳定输出：12 V / 30 A，标称 0.36 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源 12V 30A 电池化成配套电源
+- 网址: https://zhengliu.nhpwr.com/news/case/case-battery-3961-4074.html
+- 栏目: 应用案例　日期: 2026-01-05
+- 摘要: 高频开关整流电源 12V 30A 电池化成配套电源：12 V / 30 A，标称 0.36 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源 12V 30A 电镀配套电源
+- 网址: https://zhengliu.nhpwr.com/news/case/case-plating-3962-4664.html
+- 栏目: 应用案例　日期: 2026-01-05
+- 摘要: 高频开关整流电源 12V 30A 电镀配套电源：12 V / 30 A，标称 0.36 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源机 12V 30A 阳极氧化一体机
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-anodizing-3963-7232.html
+- 栏目: 采购参考　日期: 2026-01-05
+- 摘要: 高频开关整流电源机 12V 30A 阳极氧化一体机：12 V / 30 A，标称 0.36 kW，含工艺窗口、容量核算与验收要点。
+
+## 光伏高频开关整流电源 12V 50A 整流电源柜
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3964-8015.html
+- 栏目: 采购参考　日期: 2026-01-05
+- 摘要: 光伏高频开关整流电源 12V 50A 整流电源柜：12 V / 50 A，标称 0.60 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源机 12V 50A 热处理一体机
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3965-7756.html
+- 栏目: 采购参考　日期: 2026-01-06
+- 摘要: 高频开关整流电源机 12V 50A 热处理一体机：12 V / 50 A，标称 0.60 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源机 12V 100A 热处理一体机
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3966-3785.html
+- 栏目: 采购参考　日期: 2026-01-06
+- 摘要: 高频开关整流电源机 12V 100A 热处理一体机：12 V / 100 A，标称 1.20 kW，含工艺窗口、容量核算与验收要点。
+
+## 工业级高频开关整流电源 12V 150A 充电站适用
+- 网址: https://zhengliu.nhpwr.com/news/process/process-battery-3967-4169.html
+- 栏目: 工艺与标准　日期: 2026-01-06
+- 摘要: 工业级高频开关整流电源 12V 150A 充电站适用：12 V / 150 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
+
+## 光伏用高频开关整流电源 12V150A 稳定输出
+- 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-3968-3018.html
+- 栏目: 选型指南　日期: 2026-01-06
+- 摘要: 光伏用高频开关整流电源 12V150A 稳定输出：12 V / 150 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源机 12V 150A 电渗析一体机
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3969-3804.html
+- 栏目: 采购参考　日期: 2026-01-06
+- 摘要: 高频开关整流电源机 12V 150A 电渗析一体机：12 V / 150 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源 12V150A 电镀定制款
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-plating-3970-1441.html
+- 栏目: 采购参考　日期: 2026-01-06
+- 摘要: 高频开关整流电源 12V150A 电镀定制款：12 V / 150 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
+
+## 12V150A高频开关整流电源 阳极氧化生产设备配套
+- 网址: https://zhengliu.nhpwr.com/news/case/case-anodizing-3971-8013.html
+- 栏目: 应用案例　日期: 2026-01-06
+- 摘要: 12V150A高频开关整流电源 阳极氧化生产设备配套：12 V / 150 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源 12V 200A 热处理配套电源
+- 网址: https://zhengliu.nhpwr.com/news/case/case-battery-3972-2697.html
+- 栏目: 应用案例　日期: 2026-01-06
+- 摘要: 高频开关整流电源 12V 200A 热处理配套电源：12 V / 200 A，标称 2.40 kW，含工艺窗口、容量核算与验收要点。
+
+## 感应加热用高频开关整流电源 12V300A 稳定输出
+- 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-3973-4815.html
+- 栏目: 选型指南　日期: 2026-01-07
+- 摘要: 感应加热用高频开关整流电源 12V300A 稳定输出：12 V / 300 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
+
+## 12V300A高频开关整流电源 电镀生产设备配套
+- 网址: https://zhengliu.nhpwr.com/news/case/case-plating-3974-4631.html
+- 栏目: 应用案例　日期: 2026-01-07
+- 摘要: 12V300A高频开关整流电源 电镀生产设备配套：12 V / 300 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
+
+## 工业级高频开关整流电源 12V 300A 线路板适用
+- 网址: https://zhengliu.nhpwr.com/news/process/process-pcb-3975-2473.html
+- 栏目: 工艺与标准　日期: 2026-01-07
+- 摘要: 工业级高频开关整流电源 12V 300A 线路板适用：12 V / 300 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
+
+## 充电站高频开关整流电源 12V 500A 整流电源柜
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3976-9124.html
+- 栏目: 采购参考　日期: 2026-01-07
+- 摘要: 充电站高频开关整流电源 12V 500A 整流电源柜：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
+
+## 12V500A高频开关整流电源 机床生产设备配套
+- 网址: https://zhengliu.nhpwr.com/news/case/case-battery-3977-8025.html
+- 栏目: 应用案例　日期: 2026-01-07
+- 摘要: 12V500A高频开关整流电源 机床生产设备配套：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
+
+## 电解高频开关整流电源 12V 500A 整流电源柜
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-cu-3978-3513.html
+- 栏目: 采购参考　日期: 2026-01-07
+- 摘要: 电解高频开关整流电源 12V 500A 整流电源柜：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
+
+## 工业级高频开关整流电源 12V 500A 直流屏适用
+- 网址: https://zhengliu.nhpwr.com/news/process/process-battery-3979-6727.html
+- 栏目: 工艺与标准　日期: 2026-01-07
+- 摘要: 工业级高频开关整流电源 12V 500A 直流屏适用：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
+
+## 阳极氧化用高频开关整流电源 12V500A 稳定输出
+- 网址: https://zhengliu.nhpwr.com/news/guide/guide-anodizing-3980-6878.html
+- 栏目: 选型指南　日期: 2026-01-07
+- 摘要: 阳极氧化用高频开关整流电源 12V500A 稳定输出：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
+
+## 24V20A高频开关整流电源 五金表面处理专用
+- 网址: https://zhengliu.nhpwr.com/news/case/case-plating-3981-2628.html
+- 栏目: 应用案例　日期: 2026-01-07
+- 摘要: 24V20A高频开关整流电源 五金表面处理专用：24 V / 20 A，标称 0.48 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源机 24V 20A 电池化成一体机
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3982-2757.html
+- 栏目: 采购参考　日期: 2026-01-08
+- 摘要: 高频开关整流电源机 24V 20A 电池化成一体机：24 V / 20 A，标称 0.48 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源机 24V 20A 直流屏一体机
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3983-5666.html
+- 栏目: 采购参考　日期: 2026-01-08
+- 摘要: 高频开关整流电源机 24V 20A 直流屏一体机：24 V / 20 A，标称 0.48 kW，含工艺窗口、容量核算与验收要点。
+
+## 24V20A高频开关整流电源 线路板专用
+- 网址: https://zhengliu.nhpwr.com/news/case/case-pcb-3984-187.html
+- 栏目: 应用案例　日期: 2026-01-08
+- 摘要: 24V20A高频开关整流电源 线路板专用：24 V / 20 A，标称 0.48 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源 24V 30A 电容器配套电源
+- 网址: https://zhengliu.nhpwr.com/news/case/case-battery-3985-5218.html
+- 栏目: 应用案例　日期: 2026-01-08
+- 摘要: 高频开关整流电源 24V 30A 电容器配套电源：24 V / 30 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
+
+## 工业级高频开关整流电源 24V 30A 电渗析适用
+- 网址: https://zhengliu.nhpwr.com/news/process/process-battery-3986-74.html
+- 栏目: 工艺与标准　日期: 2026-01-08
+- 摘要: 工业级高频开关整流电源 24V 30A 电渗析适用：24 V / 30 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源 24V30A 电缆定制款
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3987-7096.html
+- 栏目: 采购参考　日期: 2026-01-08
+- 摘要: 高频开关整流电源 24V30A 电缆定制款：24 V / 30 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源机 24V 30A 直流屏一体机
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3988-2074.html
+- 栏目: 采购参考　日期: 2026-01-08
+- 摘要: 高频开关整流电源机 24V 30A 直流屏一体机：24 V / 30 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
+
+## 轨道交通高频开关整流电源 24V 30A 整流电源柜
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3989-5622.html
+- 栏目: 采购参考　日期: 2026-01-08
+- 摘要: 轨道交通高频开关整流电源 24V 30A 整流电源柜：24 V / 30 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
+
+## 24V100A高频开关整流电源 线路板生产设备配套
+- 网址: https://zhengliu.nhpwr.com/news/case/case-pcb-3990-7355.html
+- 栏目: 应用案例　日期: 2026-01-09
+- 摘要: 24V100A高频开关整流电源 线路板生产设备配套：24 V / 100 A，标称 2.40 kW，含工艺窗口、容量核算与验收要点。
+
+## 24V150A高频开关整流电源 电渗析生产设备配套
+- 网址: https://zhengliu.nhpwr.com/news/case/case-battery-3991-9892.html
+- 栏目: 应用案例　日期: 2026-01-09
+- 摘要: 24V150A高频开关整流电源 电渗析生产设备配套：24 V / 150 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
+
+## 24V150A高频开关整流电源 轨道交通专用
+- 网址: https://zhengliu.nhpwr.com/news/case/case-battery-3992-2806.html
+- 栏目: 应用案例　日期: 2026-01-09
+- 摘要: 24V150A高频开关整流电源 轨道交通专用：24 V / 150 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
+
+## 24V200A高频开关整流电源 充电站用高效整流
+- 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-3993-5970.html
+- 栏目: 选型指南　日期: 2026-01-09
+- 摘要: 24V200A高频开关整流电源 充电站用高效整流：24 V / 200 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
+
+## 24V300A高频开关整流电源 充电站用高效整流
+- 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-3994-7747.html
+- 栏目: 选型指南　日期: 2026-01-09
+- 摘要: 24V300A高频开关整流电源 充电站用高效整流：24 V / 300 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
+
+## 24V300A高频开关整流电源 机床用高效整流
+- 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-3995-1192.html
+- 栏目: 选型指南　日期: 2026-01-09
+- 摘要: 24V300A高频开关整流电源 机床用高效整流：24 V / 300 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源 24V 300A 线路板配套电源
+- 网址: https://zhengliu.nhpwr.com/news/case/case-pcb-3996-4624.html
+- 栏目: 应用案例　日期: 2026-01-09
+- 摘要: 高频开关整流电源 24V 300A 线路板配套电源：24 V / 300 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
+
+## 高频开关整流电源 24V 500A 阳极氧化配套电源
+- 网址: https://zhengliu.nhpwr.com/news/case/case-anodizing-3997-3710.html
+- 栏目: 应用案例　日期: 2026-01-09
+- 摘要: 高频开关整流电源 24V 500A 阳极氧化配套电源：24 V / 500 A，标称 12 kW，含工艺窗口、容量核算与验收要点。
+
+## 实验室用高频开关整流电源 36V20A 稳定输出
+- 网址: https://zhengliu.nhpwr.com/news/guide/guide-plating-3998-5742.html
+- 栏目: 选型指南　日期: 2026-01-09
+- 摘要: 实验室用高频开关整流电源 36V20A 稳定输出：36 V / 20 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
+
+## 电渗析高频开关整流电源 36V 20A 整流电源柜
+- 网址: https://zhengliu.nhpwr.com/news/buying/buying-battery-3999-7858.html
+- 栏目: 采购参考　日期: 2026-01-10
+- 摘要: 电渗析高频开关整流电源 36V 20A 整流电源柜：36 V / 20 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24

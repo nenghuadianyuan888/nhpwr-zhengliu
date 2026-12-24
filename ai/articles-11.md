@@ -1,4 +1,4 @@
-# 整流电源 — articles (11/20)
+# 整流电源 — articles (11/35)
 
 ## 脉冲整流装置护航PCB电镀：6V/1000A稳定输出方案
 - 网址: https://zhengliu.nhpwr.com/news/case/case-pcb-2000-4457.html

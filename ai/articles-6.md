@@ -1,4 +1,4 @@
-# 整流电源 — articles (6/20)
+# 整流电源 — articles (6/35)
 
 ## 电解铝整流电源选型：过载能力到底怎么定
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-alu-1000-2397.html

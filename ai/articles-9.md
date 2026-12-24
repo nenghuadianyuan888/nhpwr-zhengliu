@@ -1,4 +1,4 @@
-# 整流电源 — articles (9/20)
+# 整流电源 — articles (9/35)
 
 ## 水电解制氢整流电源选型：额定电流（老整流柜改造）到底怎么定
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-h2-1600-8408.html

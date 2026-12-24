@@ -1,4 +1,4 @@
-# 整流电源 — articles (12/20)
+# 整流电源 — articles (12/35)
 
 ## 塑料电镀电源工艺匹配：15V/1200A 可控硅整流柜调试要点
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-plating-2200-4908.html

@@ -1,4 +1,4 @@
-# 整流电源 — articles (16/20)
+# 整流电源 — articles (16/35)
 
 ## 24V/1000A直流电源如何降低电解抛光电耗
 - 网址: https://zhengliu.nhpwr.com/news/process/process-plating-3000-6366.html

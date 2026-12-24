@@ -1,4 +1,4 @@
-# 整流电源 — articles (14/20)
+# 整流电源 — articles (14/35)
 
 ## 电池包测试直流供电方案：300V/200A整流装置与母线配置
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-2600-524.html

@@ -1,4 +1,4 @@
-# 整流电源 — articles (2/20)
+# 整流电源 — articles (2/35)
 
 ## 铝型材阳极氧化着色阳极氧化（老整流柜改造）整线改造：3 kW 整流电源配置
 - 网址: https://zhengliu.nhpwr.com/news/case/case-anodizing-0200-1155.html

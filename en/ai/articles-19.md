@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (19/20)
+# Rectifier Power Supply — articles (19/35)
 
 ## 8000 A 36 V IGBT water-cooled for rare-earth EW: sizing notes
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3600-3288.html

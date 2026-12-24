@@ -1,4 +1,4 @@
-# 整流电源 — articles (17/20)
+# 整流电源 — articles (17/35)
 
 ## 电解镍钴用250V/6000A整流器的散热与防护设计
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-cu-3200-7903.html

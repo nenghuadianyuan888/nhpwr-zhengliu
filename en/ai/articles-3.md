@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (3/20)
+# Rectifier Power Supply — articles (3/35)
 
 ## H2 electrolysis: a full-line retrofit, 2 MW on-site 12-pulse(acid mist)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0400-1898.html

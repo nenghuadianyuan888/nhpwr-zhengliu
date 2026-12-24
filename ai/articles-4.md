@@ -1,4 +1,4 @@
-# 整流电源 — articles (4/20)
+# 整流电源 — articles (4/35)
 
 ## 电解铝200 kA 预焙槽系列（新建产线首调）整线改造，为什么把整流方式改成 12 脉波整机
 - 网址: https://zhengliu.nhpwr.com/news/case/case-alu-0600-2966.html

@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (12/20)
+# Rectifier Power Supply — articles (12/35)
 
 ## 1200 A 15 V SCR phase-control for plastics plating: sizing notes
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2200-8818.html

@@ -1,4 +1,4 @@
-# 整流电源 — pages (3/12)
+# 整流电源 — pages (3/15)
 
 - /products/crystal-growth/nh-cry50-2000.html（products）
 - /products/traction-heavy/nh-trc500-1500-2.html（products）

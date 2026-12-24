@@ -1,4 +1,4 @@
-# 整流电源 — pages (6/12)
+# 整流电源 — pages (6/15)
 
 - /products/plating-finishing/nh-plt750-30-7.html（products）
 - /products/plating-finishing/nh-plt750-30-8.html（products）

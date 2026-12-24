@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (9/20)
+# Rectifier Power Supply — articles (9/35)
 
 ## H2 electrolysis rectifier: rated current(retrofit)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-1600-1899.html

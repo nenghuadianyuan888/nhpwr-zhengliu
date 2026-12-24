@@ -1,4 +1,4 @@
-# 整流电源 — articles (15/20)
+# 整流电源 — articles (15/35)
 
 ## 60kW 300V/200A整流装置：电源老化测试工况下的可靠性设计
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-2800-3227.html

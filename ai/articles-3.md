@@ -1,4 +1,4 @@
-# 整流电源 — articles (3/20)
+# 整流电源 — articles (3/35)
 
 ## 加氢站现场制氢（高湿酸雾车间）整线改造的电源选型——水电解制氢 2 MW 算例
 - 网址: https://zhengliu.nhpwr.com/news/case/case-h2-0400-9389.html

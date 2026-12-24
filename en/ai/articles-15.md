@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (15/20)
+# Rectifier Power Supply — articles (15/35)
 
 ## 200 A 300 V modular for burn-in test: sizing notes
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2800-2427.html

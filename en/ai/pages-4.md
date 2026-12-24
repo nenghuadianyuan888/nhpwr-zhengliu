@@ -1,4 +1,4 @@
-# Rectifier Power Supply — pages (4/12)
+# Rectifier Power Supply — pages (4/15)
 
 - /products/plating-finishing/nh-plt36-1500-3.html（products）
 - /products/crystal-growth/nh-cry10-3000-4.html（products）

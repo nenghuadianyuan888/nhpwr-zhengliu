@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (1/20)
+# Rectifier Power Supply — articles (1/35)
 
 ## Al smelting: a full-line retrofit, 14 MW 200 kA prebake series 12-pulse
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-alu-0000-7508.html

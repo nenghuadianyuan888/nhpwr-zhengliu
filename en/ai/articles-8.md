@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (8/20)
+# Rectifier Power Supply — articles (8/35)
 
 ## battery formation rectifier: overload capability
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1400-1474.html

@@ -1,4 +1,4 @@
-# Rectifier Power Supply — pages (7/12)
+# Rectifier Power Supply — pages (7/15)
 
 - /products/plating-finishing/nh-plt20-3000-24.html（products）
 - /products/plating-finishing/nh-plt20-3000-25.html（products）

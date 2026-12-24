@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (6/20)
+# Rectifier Power Supply — articles (6/35)
 
 ## Al smelting rectifier: overload capability
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1000-1474.html

@@ -1,4 +1,4 @@
-# Rectifier Power Supply — articles (17/20)
+# Rectifier Power Supply — articles (17/35)
 
 ## 6000 A 250 V IGBT water-cooled for nickel-cobalt EW #4
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3200-7432.html

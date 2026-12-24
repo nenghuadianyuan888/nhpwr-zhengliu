@@ -1,4 +1,4 @@
-# 整流电源 — articles (19/20)
+# 整流电源 — articles (19/35)
 
 ## 288kW 36V/8000A直流电源：稀土电解工况下的可靠性设计
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-3600-8110.html

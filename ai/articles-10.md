@@ -1,4 +1,4 @@
-# 整流电源 — articles (10/20)
+# 整流电源 — articles (10/35)
 
 ## 电池化成与充放电整流电源怎么选（额定电流（老整流柜改造）篇）
 - 网址: https://zhengliu.nhpwr.com/news/guide/guide-battery-1800-8408.html
