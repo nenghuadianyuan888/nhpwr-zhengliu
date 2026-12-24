@@ -1,5 +1,14 @@
 # Rectifier Power Supply — seo-pages (7/36)
 
+## /news/guide/guide-battery-6765-5252.html
+- title（39）：12 V 30 A DC rectifier for rail transit
+- description（100）：12 V 30 A DC rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 30 A DC rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6765-5252.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
 ## /news/guide/guide-battery-5562-8973.html
 - title（48）：12 V 30 A stabilised rectifier for cable testing
 - description（109）：12 V 30 A stabilised rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
@@ -1431,15 +1440,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：839；图片：3
 
-## /news/guide/guide-cu-6308-2732.html
-- title（61）：72 V 500 A electrolysis rectifier #2 - Rectifier Power Supply
-- description（97）：72 V 500 A electrolysis rectifier #2: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 500 A electrolysis rectifier #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6308-2732.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
 ## /news/guide/guide-battery-5611-4760.html
 - title（46）：36 V 200 A stabilised rectifier for capacitors
 - description（107）：36 V 200 A stabilised rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
@@ -1529,15 +1529,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：946；图片：3
-
-## /news/guide/guide-cu-6168-8841.html
-- title（59）：6 V 1,000 A electrolysis rectifier - Rectifier Power Supply
-- description（95）：6 V 1,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：6 V 1,000 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6168-8841.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
 
 ## /news/guide/guide-ec-2515-2701.html
 - title（54）：800 A 24 V modular for electro-oxidation: sizing notes
@@ -3276,6 +3267,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：911；图片：3
 
+## /news/guide/guide-cu-6838-3508.html
+- title（50）：48 V 500 A electrolysis rectifier for electrolysis
+- description（111）：48 V 500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6838-3508.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：852；图片：3
+
 ## /news/guide/guide-plating-2073-9137.html
 - title（57）：5000 A 6 V IGBT water-cooled for hardware plating: sizing
 - description（150）：hardware plating: 5000 A 6 V IGBT water-cooled for hardware plating: sizing notes. 5,200 A at 12 V DC (75 kW cabinet), sized at 2–6 A/dm² nickel, 30–6
@@ -4185,6 +4185,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：917；图片：3
 
+## /news/guide/guide-cu-6935-1441.html
+- title（51）：220 V 500 A electrolysis rectifier for electrolysis
+- description（112）：220 V 500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 500 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6935-1441.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：852；图片：3
+
 ## /news/guide/guide-plating-2257-7674.html
 - title（59）：50 A 60 V modular for laboratory electrolysis: sizing notes
 - description（122）：laboratory electrolysis: 50 A 60 V modular for laboratory electrolysis: sizing notes. 11,100 A at 12 V DC (150 kW cabinet)
@@ -4490,15 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：860；图片：3
-
-## /news/guide/guide-foil-3738-7546.html
-- title（60）：20000 A 15 V SCR phase-control for copper foil: sizing notes
-- description（128）：copper foil electrodeposition: 20000 A 15 V SCR phase-control for copper foil: sizing notes. 15,400 A at 6 V DC (100 kW cabinet)
-- h1：20000 A 15 V SCR phase-control for copper foil: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3738-7546.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

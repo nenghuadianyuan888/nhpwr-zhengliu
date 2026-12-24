@@ -1,5 +1,14 @@
 # Rectifier Power Supply — seo-pages (14/36)
 
+## /news/case/case-battery-0822-2504.html
+- title（55）：battery formation: lithium module 12-pulse (shock load)
+- description（149）：battery formation and cycling a capacity ramp-up — lithium module testing (high-current shock loads): 290 A at 300 V (100 kW single cabinet) for a 90
+- h1：battery formation: lithium module 12-pulse (shock load)
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0822-2504.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1097；图片：3
+
 ## /news/case/case-anodizing-0921-6928.html
 - title（61）：anodising: colour anodising, 61 kW new 6-pulse(energy saving)
 - description（150）：aluminium anodising a single-tank addition — colour anodising (energy cost sensitive): 3,400 A at 18 V (75 kW single cabinet) for a 2277 dm² load at 1
@@ -297,15 +306,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：856；图片：3
 
-## /news/case/case-cu-6298-9475.html
-- title（38）：60 V 3,000 A electrolysis rectifier #2
-- description（99）：60 V 3,000 A electrolysis rectifier #2: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 3,000 A electrolysis rectifier #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6298-9475.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
 ## /news/case/case-anodizing-4931-4533.html
 - title（49）：72 V 1,000 A water-cooled rectifier for anodising
 - description（110）：72 V 1,000 A water-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -522,6 +522,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：860；图片：3
 
+## /news/case/case-cu-6912-9643.html
+- title（50）：220 V 20 A electrolysis rectifier for electrolysis
+- description（111）：220 V 20 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 20 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6912-9643.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：860；图片：3
+
 ## /news/case/case-chlor-6061-386.html
 - title（52）：36 V 3,000 A electrolysis rectifier for chlor-alkali
 - description（113）：36 V 3,000 A electrolysis rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -700,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1602；图片：3
+- 词数：1606；图片：3
 
 ## /news/case/case-plating-3261-9846.html
 - title（61）：5000 A 12 V pulse for hard chrome plating: throughput ramp-up
@@ -862,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1678；图片：3
+- 词数：1694；图片：3
 
 ## /news/case/case-chlor-0865-6770.html
 - title（62）：chlor-alkali: membrane caustic plant, 5 6-pulse(energy saving)
@@ -1413,15 +1422,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：870；图片：3
 
-## /news/case/case-cu-6815-1651.html
-- title（58）：36 V 300 A electrolysis rectifier - Rectifier Power Supply
-- description（94）：36 V 300 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 300 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6815-1651.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
 ## /news/case/case-pcb-0063-5458.html
 - title（54）：PCB plating: through-hole panel plating, 50 kW 6-pulse
 - description（150）：PCB copper plating an efficiency replacement — through-hole panel plating: 2,800 A at 18 V (50 kW single cabinet) for a 811 dm² load at 3.5, with proc
@@ -1556,15 +1556,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：856；图片：3
-
-## /news/process/process-cu-6136-5288.html
-- title（60）：72 V 3,000 A electrolysis rectifier - Rectifier Power Supply
-- description（96）：72 V 3,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 3,000 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6136-5288.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
 
 ## /news/process/process-ec-5311-9377.html
 - title（57）：220 V 20 A three-phase rectifier for wastewater treatment
@@ -2295,15 +2286,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：874；图片：3
 
-## /news/process/process-cu-5966-2887.html
-- title（59）：6 V 2,000 A electrolysis rectifier - Rectifier Power Supply
-- description（95）：6 V 2,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：6 V 2,000 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-5966-2887.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
 ## /news/process/process-battery-5993-1411.html
 - title（58）：12 V 3,000 A electrolysis rectifier for continuous casting
 - description（119）：12 V 3,000 A electrolysis rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
@@ -2437,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1498；图片：3
+- 词数：1514；图片：3
 
 ## /news/process/process-cu-5132-3412.html
 - title（49）：220 V 300 A high-power rectifier for electrolysis
@@ -3033,6 +3015,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：990；图片：3
 
+## /news/process/process-cu-5960-7916.html
+- title（49）：6 V 500 A electrolysis rectifier for electrolysis
+- description（110）：6 V 500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 500 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-5960-7916.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
+
 ## /news/process/process-anodizing-1113-2457.html
 - title（41）：anodising: current density and throughput
 - description（150）：aluminium anodising — current density and throughput: 3,000 A at 18 V (50 kW single cabinet) for a 2031 dm² load at 1.5, with process window, settings
@@ -3464,6 +3455,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：924；图片：3
+
+## /news/process/process-cu-5966-1794.html
+- title（51）：6 V 2,000 A electrolysis rectifier for electrolysis
+- description（112）：6 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 2,000 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-5966-1794.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
 
 ## /news/process/process-battery-6247-4447.html
 - title（52）：36 V 800 A plating rectifier for rare earth smelting

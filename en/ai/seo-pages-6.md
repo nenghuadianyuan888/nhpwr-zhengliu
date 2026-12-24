@@ -117,15 +117,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：927；图片：3
 
-## /news/guide/guide-cu-6083-4670.html
-- title（60）：48 V 1,500 A electrolysis rectifier - Rectifier Power Supply
-- description（96）：48 V 1,500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 1,500 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6083-4670.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
-
 ## /news/guide/guide-cu-3181-9583.html
 - title（54）：8000 A 220 V IGBT water-cooled for nickel-cobalt EW #2
 - description（130）：nickel and cobalt electrowinning: 8000 A 220 V IGBT water-cooled for nickel-cobalt EW #2. 26,800 A at 200 V DC (1000 kW x 6 units)
@@ -2016,6 +2007,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：854；图片：3
 
+## /news/guide/guide-cu-6308-404.html
+- title（53）：72 V 500 A electrolysis rectifier for electrolysis #2
+- description（114）：72 V 500 A electrolysis rectifier for electrolysis #2: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 500 A electrolysis rectifier for electrolysis #2
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6308-404.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
+
 ## /news/guide/guide-foil-1844-7520.html
 - title（48）：copper foil rectifier: output voltage (retrofit)
 - description（150）：copper foil electrodeposition — output voltage (legacy rectifier retrofit): 13,100 A at 6 V (100 kW single cabinet) for a 328 dm² load at 40.0, with p
@@ -2879,6 +2879,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：933；图片：3
+
+## /news/guide/guide-cu-6168-8361.html
+- title（51）：6 V 1,000 A electrolysis rectifier for electrolysis
+- description（112）：6 V 1,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 1,000 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6168-8361.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：852；图片：3
 
 ## /news/guide/guide-plating-3850-7924.html
 - title（49）：5000 A 20 V SCR phase-control for foil etching #2
@@ -4490,15 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：938；图片：3
-
-## /news/guide/guide-battery-6765-5252.html
-- title（39）：12 V 30 A DC rectifier for rail transit
-- description（100）：12 V 30 A DC rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 30 A DC rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6765-5252.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

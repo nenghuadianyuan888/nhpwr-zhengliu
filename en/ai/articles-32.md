@@ -26,9 +26,9 @@
 - Summary: 15 V 1,000 A plating rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
 
 ## 15 V 1,000 A electrolysis rectifier (46,000 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6205-8943.html
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6205-8323.html
 - Section: Buying Guides　Date: 2026-09-26
-- Summary: 15 V 1,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 15 V 1,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 15 V 1,500 A plating rectifier for hydrogen (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-h2-6206-1263.html
@@ -50,10 +50,10 @@
 - Section: Selection Guides　Date: 2026-09-27
 - Summary: 15 V 2,000 A plating rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 15 V 2,000 A electrolysis rectifier #2 (60,000 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6210-636.html
+## 15 V 2,000 A electrolysis rectifier (60,000 A / 200 V)
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6210-6917.html
 - Section: Buying Guides　Date: 2026-09-27
-- Summary: 15 V 2,000 A electrolysis rectifier #2: process window, cable and busbar sizing, acceptance checks.
+- Summary: 15 V 2,000 A electrolysis rectifier for electrolysis #2: process window, cable and busbar sizing, acceptance checks.
 
 ## 15 V 3,000 A plating rectifier (13,500 A / 400 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-6211-471.html
@@ -126,9 +126,9 @@
 - Summary: 24 V 800 A plating rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
 ## 24 V 800 A electrolysis rectifier (38,000 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6225-7391.html
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6225-8478.html
 - Section: Buying Guides　Date: 2026-09-29
-- Summary: 24 V 800 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 24 V 800 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 24 V 800 A plating rectifier for rare earth (340 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6226-6016.html
@@ -201,9 +201,9 @@
 - Summary: 24 V 5,000 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
 ## 24 V 5,000 A electrolysis rectifier (16,000 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6240-7289.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6240-9892.html
 - Section: Application Cases　Date: 2026-09-30
-- Summary: 24 V 5,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 24 V 5,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 24 V 5,000 A plating rectifier for copper (28,400 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-foil-6241-9829.html
@@ -346,9 +346,9 @@
 - Summary: 48 V 800 A plating rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
 ## 48 V 1,000 A electrolysis rectifier (33,200 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-6269-6135.html
+- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-6269-1835.html
 - Section: Process & Standards　Date: 2026-10-04
-- Summary: 48 V 1,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 48 V 1,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 48 V 1,000 A plating rectifier (83,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6270-3410.html
@@ -375,10 +375,10 @@
 - Section: Buying Guides　Date: 2026-10-04
 - Summary: 48 V 1,500 A plating rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
-## 48 V 1,500 A electrolysis rectifier #2 (50,000 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6275-9904.html
+## 48 V 1,500 A electrolysis rectifier (50,000 A / 200 V)
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6275-1937.html
 - Section: Buying Guides　Date: 2026-10-04
-- Summary: 48 V 1,500 A electrolysis rectifier #2: process window, cable and busbar sizing, acceptance checks.
+- Summary: 48 V 1,500 A electrolysis rectifier for electrolysis #2: process window, cable and busbar sizing, acceptance checks.
 
 ## 48 V 2,000 A plating rectifier for hydrogen (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-h2-6276-325.html
@@ -406,9 +406,9 @@
 - Summary: 60 V 500 A plating rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
 
 ## 60 V 500 A electrolysis rectifier (66,800 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6281-2297.html
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6281-6259.html
 - Section: Buying Guides　Date: 2026-10-05
-- Summary: 60 V 500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 60 V 500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 60 V 500 A plating rectifier for continuous casting (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6282-5443.html
@@ -490,10 +490,10 @@
 - Section: Buying Guides　Date: 2026-10-07
 - Summary: 60 V 3,000 A plating rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
 
-## 60 V 3,000 A electrolysis rectifier #2 (50,400 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6298-9475.html
+## 60 V 3,000 A electrolysis rectifier (50,400 A / 200 V)
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6298-8696.html
 - Section: Application Cases　Date: 2026-10-07
-- Summary: 60 V 3,000 A electrolysis rectifier #2: process window, cable and busbar sizing, acceptance checks.
+- Summary: 60 V 3,000 A electrolysis rectifier for electrolysis #2: process window, cable and busbar sizing, acceptance checks.
 
 ## 60 V 3,000 A plating rectifier for aluminium (540 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-6299-5754.html
@@ -540,10 +540,10 @@
 - Section: Buying Guides　Date: 2026-10-08
 - Summary: 72 V 500 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
-## 72 V 500 A electrolysis rectifier #2 (78,400 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6308-2732.html
+## 72 V 500 A electrolysis rectifier (78,400 A / 200 V)
+- URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6308-404.html
 - Section: Selection Guides　Date: 2026-10-08
-- Summary: 72 V 500 A electrolysis rectifier #2: process window, cable and busbar sizing, acceptance checks.
+- Summary: 72 V 500 A electrolysis rectifier for electrolysis #2: process window, cable and busbar sizing, acceptance checks.
 
 ## 72 V 500 A plating rectifier for graphitisation (2)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6309-1970.html
@@ -596,9 +596,9 @@
 - Summary: 72 V 1,000 A plating rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
 
 ## 72 V 1,000 A electrolysis rectifier (45,200 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6319-8040.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6319-5536.html
 - Section: Application Cases　Date: 2026-10-10
-- Summary: 72 V 1,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 72 V 1,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 72 V 1,000 A plating rectifier for copper (24,200 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-foil-6320-8146.html
@@ -621,9 +621,9 @@
 - Summary: 72 V 1,500 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
 ## 72 V 1,500 A electrolysis rectifier (59,200 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6324-5294.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6324-3211.html
 - Section: Application Cases　Date: 2026-10-10
-- Summary: 72 V 1,500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 72 V 1,500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 72 V 1,500 A plating rectifier for continuous casting (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6325-8509.html
@@ -741,9 +741,9 @@
 - Summary: 110 V 1,000 A plating rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
 
 ## 110 V 1,500 A electrolysis rectifier (62,400 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6348-5457.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6348-1750.html
 - Section: Application Cases　Date: 2026-10-13
-- Summary: 110 V 1,500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 110 V 1,500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 110 V 1,500 A plating rectifier for rare earth (140 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6349-9552.html
@@ -761,9 +761,9 @@
 - Summary: 110 V 2,000 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
 
 ## 110 V 2,000 A electrolysis rectifier (73,600 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6352-9979.html
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6352-6323.html
 - Section: Buying Guides　Date: 2026-10-14
-- Summary: 110 V 2,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 110 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 110 V 2,000 A plating rectifier (87,300 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-plating-6353-1081.html
@@ -781,9 +781,9 @@
 - Summary: 110 V 2,000 A plating rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
 
 ## 110 V 3,000 A electrolysis rectifier (20,800 A / 200 V)
-- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6356-8490.html
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-cu-6356-3937.html
 - Section: Application Cases　Date: 2026-10-14
-- Summary: 110 V 3,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- Summary: 110 V 3,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
 
 ## 110 V 5,000 A high-power rectifier (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-h2-6357-7036.html

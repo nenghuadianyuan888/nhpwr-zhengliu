@@ -117,15 +117,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：936；图片：3
 
-## /news/buying/buying-cu-6089-143.html
-- title（60）：48 V 2,000 A electrolysis rectifier - Rectifier Power Supply
-- description（96）：48 V 2,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 2,000 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6089-143.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
 ## /news/buying/buying-battery-6325-8509.html
 - title（53）：72 V 1,500 A plating rectifier for continuous casting
 - description（114）：72 V 1,500 A plating rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
@@ -657,15 +648,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：921；图片：3
 
-## /news/buying/buying-cu-6007-4316.html
-- title（60）：15 V 1,500 A electrolysis rectifier - Rectifier Power Supply
-- description（96）：15 V 1,500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 1,500 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6007-4316.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
 ## /news/buying/buying-ec-4549-5675.html
 - title（58）：110 V 3,000 A high-power rectifier for cathodic protection
 - description（119）：110 V 3,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -1106,6 +1088,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：930；图片：3
+
+## /news/buying/buying-cu-6089-4956.html
+- title（52）：48 V 2,000 A electrolysis rectifier for electrolysis
+- description（113）：48 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 2,000 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6089-4956.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
 
 ## /news/buying/buying-battery-5141-2096.html
 - title（53）：380 V 30 A air-cooled rectifier for induction heating
@@ -1548,6 +1539,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：863；图片：3
 
+## /news/buying/buying-cu-6225-8478.html
+- title（50）：24 V 800 A electrolysis rectifier for electrolysis
+- description（111）：24 V 800 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 800 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6225-8478.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
+
 ## /news/buying/buying-cu-4144-8464.html
 - title（52）：380 V 30 A high-frequency rectifier for electrolysis
 - description（113）：380 V 30 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
@@ -1673,6 +1673,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：854；图片：3
+
+## /news/buying/buying-cu-6828-4605.html
+- title（49）：48 V 50 A electrolysis rectifier for electrolysis
+- description（110）：48 V 50 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 50 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6828-4605.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
 
 ## /news/buying/buying-alu-1274-2920.html
 - title（54）：Al smelting rectifier: spares and service (multi-tank)
@@ -2277,14 +2286,14 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：872；图片：3
 
-## /news/buying/buying-cu-6205-8943.html
-- title（60）：15 V 1,000 A electrolysis rectifier - Rectifier Power Supply
-- description（96）：15 V 1,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 1,000 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6205-8943.html
+## /news/buying/buying-cu-6773-4661.html
+- title（50）：12 V 150 A electrolysis rectifier for electrolysis
+- description（111）：12 V 150 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 150 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6773-4661.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
+- 词数：863；图片：3
 
 ## /news/buying/buying-battery-5248-5239.html
 - title（53）：60 V 20 A three-phase rectifier for battery formation
@@ -2754,15 +2763,6 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：863；图片：3
 
-## /news/buying/buying-cu-6352-9979.html
-- title（61）：110 V 2,000 A electrolysis rectifier - Rectifier Power Supply
-- description（97）：110 V 2,000 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 2,000 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6352-9979.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
 ## /news/buying/buying-plating-4490-5610.html
 - title（52）：72 V 1,500 A high-power rectifier for electroplating
 - description（113）：72 V 1,500 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
@@ -3167,15 +3167,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：837；图片：3
-
-## /news/buying/buying-cu-5997-4062.html
-- title（58）：15 V 500 A electrolysis rectifier - Rectifier Power Supply
-- description（94）：15 V 500 A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 500 A electrolysis rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5997-4062.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
 
 ## /news/buying/buying-battery-6028-8669.html
 - title（54）：24 V 1,500 A electrolysis rectifier for heat treatment
@@ -3814,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1445；图片：3
+- 词数：1457；图片：3
 
 ## /news/buying/buying-plating-6169-8550.html
 - title（48）：6 V 1,000 A plating rectifier for electroplating
@@ -4032,6 +4023,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：841；图片：3
 
+## /news/buying/buying-cu-6210-6917.html
+- title（55）：15 V 2,000 A electrolysis rectifier for electrolysis #2
+- description（116）：15 V 2,000 A electrolysis rectifier for electrolysis #2: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 2,000 A electrolysis rectifier for electrolysis #2
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6210-6917.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
 ## /news/buying/buying-foil-1409-2920.html
 - title（54）：copper foil rectifier: spares and service (multi-tank)
 - description（150）：copper foil electrodeposition — spares and service response (multi-tank parallel line): 9,300 A at 6 V (75 kW single cabinet) for a 233 dm² load at 40
@@ -4237,7 +4237,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1432；图片：3
+- 词数：1440；图片：3
 
 ## /news/buying/buying-battery-5784-6227.html
 - title（47）：12 V 500 A pulsed rectifier for electrodialysis
@@ -4401,6 +4401,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：856；图片：3
 
+## /news/buying/buying-cu-6352-6323.html
+- title（53）：110 V 2,000 A electrolysis rectifier for electrolysis
+- description（114）：110 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 2,000 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6352-6323.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
+
 ## /news/buying/buying-battery-6282-5443.html
 - title（51）：60 V 500 A plating rectifier for continuous casting
 - description（112）：60 V 500 A plating rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
@@ -4409,6 +4418,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：863；图片：3
+
+## /news/buying/buying-cu-6074-1769.html
+- title（50）：48 V 800 A electrolysis rectifier for electrolysis
+- description（111）：48 V 800 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 800 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6074-1769.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
 
 ## /news/buying/buying-battery-5918-9582.html
 - title（45）：110 V 200 A pulsed rectifier for rail transit
@@ -4446,6 +4464,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：856；图片：3
 
+## /news/buying/buying-cu-5997-3496.html
+- title（50）：15 V 500 A electrolysis rectifier for electrolysis
+- description（111）：15 V 500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 500 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5997-3496.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
+
 ## /news/buying/buying-ec-6606-1959.html
 - title（57）：800 V 10 A high-voltage rectifier for cathodic protection
 - description（118）：800 V 10 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
@@ -4472,33 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：854；图片：3
-
-## /news/buying/buying-plating-6301-2917.html
-- title（58）：60 V 5,000 A plating rectifier for metal surface finishing
-- description（119）：60 V 5,000 A plating rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 5,000 A plating rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6301-2917.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/buying/buying-anodizing-5005-5597.html
-- title（44）：36 V 30 A air-cooled rectifier for anodising
-- description（105）：36 V 30 A air-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 30 A air-cooled rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-5005-5597.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/buying/buying-battery-4053-2664.html
-- title（57）：60 V 150 A high-frequency rectifier for charging stations
-- description（118）：60 V 150 A high-frequency rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 150 A high-frequency rectifier for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4053-2664.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
