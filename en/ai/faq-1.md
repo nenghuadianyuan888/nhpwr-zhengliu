@@ -1,4 +1,4 @@
-# Rectifier Power Supply — faq (1/1)
+# Rectifier Power Supply — faq (1/2)
 
 ### What current density is typical for hardware plating?
 镍 2–6 A/dm²、铬 30–60 A/dm² at 8–18 V; convert to rated current from the effective area and keep 15% headroom.
@@ -751,6 +751,454 @@ Source: https://zhengliu.nhpwr.com/en/scenes/rare-earth/
 ### Which rectifier type suits rare-earth electrolysis?
 Series ELY, PWR, SCR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
 Source: https://zhengliu.nhpwr.com/en/scenes/rare-earth/
+
+### What current density is typical for vacuum sintering?
+按发热体功率折算，单区 20–60 kW at 10–100 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/vacuum-sintering/
+
+### How is the bath controlled in vacuum sintering?
+1–10 Pa vacuum furnaces with graphite or W-Mo heating elements; hold 1200–2200 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/vacuum-sintering/
+
+### What is the most common supply problem in vacuum sintering?
+cold element resistance is low and the inrush overshoots the ramp. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/vacuum-sintering/
+
+### Which rectifier type suits vacuum sintering?
+Series SCR, PWR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/vacuum-sintering/
+
+### What current density is typical for hot-press sintering?
+按模具与发热体折算，60–150 kW at 10–60 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/hot-press-sintering/
+
+### How is the bath controlled in hot-press sintering?
+vacuum or protective-atmosphere hot presses at 20–50 MPa in graphite dies; hold 1500–2000 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/hot-press-sintering/
+
+### What is the most common supply problem in hot-press sintering?
+closing the press steps the load and slow current loops overshoot temperature. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/hot-press-sintering/
+
+### Which rectifier type suits hot-press sintering?
+Series SCR, PWR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/hot-press-sintering/
+
+### What current density is typical for vacuum melting?
+起弧段 2000–8000 A，熔清后按电极直径折算 at 30–600 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/vacuum-melting/
+
+### How is the bath controlled in vacuum melting?
+0.01–1 Pa melting furnaces, consumable electrodes or induction crucibles; hold 1500–1800 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/vacuum-melting/
+
+### What is the most common supply problem in vacuum melting?
+arc length wanders during melt-down and ripple shows up in the ingot chemistry. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/vacuum-melting/
+
+### Which rectifier type suits vacuum melting?
+Series SCR, PWR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/vacuum-melting/
+
+### What current density is typical for electron beam melting?
+束流 0.1–2 A，按熔速折算 at 30–100 kV; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/electron-beam-melting/
+
+### How is the bath controlled in electron beam melting?
+≤1e-2 Pa vacuum, 30–100 kV guns, 0.1–2 A beam current; hold melt pool 1700–3000 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/electron-beam-melting/
+
+### What is the most common supply problem in electron beam melting?
+HV breakdown and beam drift can scrap a whole melt. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/electron-beam-melting/
+
+### Which rectifier type suits electron beam melting?
+Series HFR, SCR, VAC are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/electron-beam-melting/
+
+### What current density is typical for graphite heating?
+低压大电流，10–100 V 侧 1000–25000 A at 10–100 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/graphite-heating/
+
+### How is the bath controlled in graphite heating?
+graphite elements and boats under vacuum or argon; hold 1500–2500 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/graphite-heating/
+
+### What is the most common supply problem in graphite heating?
+aged graphite drifts upward in resistance and current creeps in constant-power mode. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/graphite-heating/
+
+### Which rectifier type suits graphite heating?
+Series SCR, PWR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/graphite-heating/
+
+### What current density is typical for silicon carbide rod heating?
+按棒组串并联折算，20–100 V 侧 100–2000 A at 20–100 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/sic-heating/
+
+### How is the bath controlled in silicon carbide rod heating?
+1–10 ohm SiC rods in air or protective atmosphere; hold 1200–1500 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/sic-heating/
+
+### What is the most common supply problem in silicon carbide rod heating?
+rod ageing raises resistance, unbalances phases and spoils uniformity. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/sic-heating/
+
+### Which rectifier type suits silicon carbide rod heating?
+Series SCR, PWR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/sic-heating/
+
+### What current density is typical for crystal growth?
+按发热体折算，30–300 kW at 30–600 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/crystal-growth/
+
+### How is the bath controlled in crystal growth?
+crucible or heater heating under vacuum or protective gas; hold 1450–2100 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/crystal-growth/
+
+### What is the most common supply problem in crystal growth?
+seeding, shouldering and body growth need different ramps; ripple disturbs diameter control. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/crystal-growth/
+
+### Which rectifier type suits crystal growth?
+Series SCR, HFR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/crystal-growth/
+
+### What current density is typical for mono-silicon growth?
+加热器 60–200 kW，30–100 V 侧 1000–3000 A at 30–100 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/mono-silicon-growth/
+
+### How is the bath controlled in mono-silicon growth?
+1420–1450 °C silicon melt under argon, 60–200 kW heaters; hold 1420–1450 °C melt — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/mono-silicon-growth/
+
+### What is the most common supply problem in mono-silicon growth?
+slow power ramps during seeding; ripple shows up in diameter and crown loss. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/mono-silicon-growth/
+
+### Which rectifier type suits mono-silicon growth?
+Series SCR, HFR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/mono-silicon-growth/
+
+### What current density is typical for polysilicon reduction?
+按硅芯对数折算，单对 1000–3000 A at 100–600 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/polysilicon-reduction/
+
+### How is the bath controlled in polysilicon reduction?
+TCS-to-silicon Siemens reactors with self-heating filaments; hold 1050–1150 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/polysilicon-reduction/
+
+### What is the most common supply problem in polysilicon reduction?
+filament breakdown and ramp steps the load; a trip loses the run. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/polysilicon-reduction/
+
+### Which rectifier type suits polysilicon reduction?
+Series SCR, PWR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/polysilicon-reduction/
+
+### What current density is typical for sapphire growth?
+30–150 kW 加热功率 at 50–600 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/sapphire-growth/
+
+### How is the bath controlled in sapphire growth?
+Kyropoulos or heat-exchanger method in W-Mo crucibles; hold 2050–2100 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/sapphire-growth/
+
+### What is the most common supply problem in sapphire growth?
+seeding needs fine power resolution; 1% ripple changes orientation. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/sapphire-growth/
+
+### Which rectifier type suits sapphire growth?
+Series HFR, SCR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/sapphire-growth/
+
+### What current density is typical for silicon carbide growth?
+30–200 kW，按坩埚尺寸折算 at 30–200 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/sic-growth/
+
+### How is the bath controlled in silicon carbide growth?
+PVT sublimation at 2200–2400 °C in graphite crucibles; hold 2200–2400 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/sic-growth/
+
+### What is the most common supply problem in silicon carbide growth?
+runs last hundreds of hours and power drift sets defect density. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/sic-growth/
+
+### Which rectifier type suits silicon carbide growth?
+Series HFR, SCR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/sic-growth/
+
+### What current density is typical for ion plating?
+弧源 20–100 A，偏压 20–200 V at 80–1000 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/ion-plating/
+
+### How is the bath controlled in ion plating?
+0.1–1 Pa arc sources at 20–100 A with 20–200 V bias; hold 200–500 °C substrate — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/ion-plating/
+
+### What is the most common supply problem in ion plating?
+arcs steal current from each other and the coating colour drifts. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/ion-plating/
+
+### Which rectifier type suits ion plating?
+Series HFR, SCR, VAC are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/ion-plating/
+
+### What current density is typical for electron gun?
+束流 1 mA–5 A at 1–100 kV; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/electron-gun/
+
+### How is the bath controlled in electron gun?
+≤1e-3 Pa vacuum, 1–100 kV acceleration, 1 mA–5 A beam; hold spot 1000–3000 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/electron-gun/
+
+### What is the most common supply problem in electron gun?
+HV arcing and ageing filaments make emission and spot position drift. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/electron-gun/
+
+### Which rectifier type suits electron gun?
+Series HFR, VAC, SCR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/electron-gun/
+
+### What current density is typical for plasma cutting?
+切割电流 20–500 A at 100–1500 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/plasma-cutting/
+
+### How is the bath controlled in plasma cutting?
+20–500 A cutting current at 100–200 V arc voltage; hold arc column above 10000 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/plasma-cutting/
+
+### What is the most common supply problem in plasma cutting?
+piercing shorts the arc and striking fails often. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/plasma-cutting/
+
+### Which rectifier type suits plasma cutting?
+Series HFR, SCR, PWR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/plasma-cutting/
+
+### What current density is typical for plasma spraying?
+300–800 A at 60–800 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/plasma-spraying/
+
+### How is the bath controlled in plasma spraying?
+300–800 A at 60–80 V with Ar/H2 plasma gas; hold plume 8000–15000 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/plasma-spraying/
+
+### What is the most common supply problem in plasma spraying?
+nozzle wear lifts arc voltage and raises coating porosity. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/plasma-spraying/
+
+### Which rectifier type suits plasma spraying?
+Series HFR, SCR, PWR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/plasma-spraying/
+
+### What current density is typical for electrostatic chucking?
+吸附电流 μA 级，残余吸附需可控泄放 at 300–3000 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrostatic-chuck/
+
+### How is the bath controlled in electrostatic chucking?
+300–3000 V clamping for wafers and glass substrates in vacuum; hold 23–300 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrostatic-chuck/
+
+### What is the most common supply problem in electrostatic chucking?
+weak clamping drops the wafer, residual charge fails release. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrostatic-chuck/
+
+### Which rectifier type suits electrostatic chucking?
+Series HFR, VAC, SCR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrostatic-chuck/
+
+### What current density is typical for powder coating?
+喷枪 10–100 μA at 60–300 V（喷枪高压 60–100 kV）; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/powder-coating/
+
+### How is the bath controlled in powder coating?
+60–100 kV charging at 10–100 μA gun current; hold cure 180–200 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/powder-coating/
+
+### What is the most common supply problem in powder coating?
+poor grounding cuts transfer efficiency and causes orange peel. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/powder-coating/
+
+### Which rectifier type suits powder coating?
+Series HFR, SCR, PLR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/powder-coating/
+
+### What current density is typical for electrolytic cleaning?
+5–30 A/dm²，按带速折算 at 6–48 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrolytic-cleaning/
+
+### How is the bath controlled in electrolytic cleaning?
+alkaline 20–60 g/L NaOH or 50–100 g/L H2SO4 cleaning baths; hold 50–80 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrolytic-cleaning/
+
+### What is the most common supply problem in electrolytic cleaning?
+passivated electrodes cut current and leave soil that kills adhesion. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrolytic-cleaning/
+
+### Which rectifier type suits electrolytic cleaning?
+Series PLR, SCR, HFR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrolytic-cleaning/
+
+### What current density is typical for non-ferrous electrowinning?
+200–400 A/m² 阴极 at 24–150 V（多槽串联）; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/nonferrous-electrolysis/
+
+### How is the bath controlled in non-ferrous electrowinning?
+sulphate or chloride electrolytes at 2–5 V per cell; hold 40–65 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/nonferrous-electrolysis/
+
+### What is the most common supply problem in non-ferrous electrowinning?
+cell-to-cell current spread accumulates and grades drift. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/nonferrous-electrolysis/
+
+### Which rectifier type suits non-ferrous electrowinning?
+Series ELY, SCR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/nonferrous-electrolysis/
+
+### What current density is typical for general electrolysis?
+100–500 A/m² at 12–300 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrolysis-general/
+
+### How is the bath controlled in general electrolysis?
+general electrolyser cells at 2–8 V per cell; hold 30–80 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrolysis-general/
+
+### What is the most common supply problem in general electrolysis?
+after a line change the cell count no longer matches the supply. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrolysis-general/
+
+### Which rectifier type suits general electrolysis?
+Series ELY, SCR, WCS are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/electrolysis-general/
+
+### What current density is typical for electrolytic ozone?
+1–3 A/cm² 膜电极 at 12–150 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/ozone-generation/
+
+### How is the bath controlled in electrolytic ozone?
+PEM ozone cells on pure water at 12–150 V; hold 5–25 °C cell (cooled) — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/ozone-generation/
+
+### What is the most common supply problem in electrolytic ozone?
+MEAs die on reverse polarity or over-temperature. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/ozone-generation/
+
+### Which rectifier type suits electrolytic ozone?
+Series HFR, SCR, WTR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/ozone-generation/
+
+### What current density is typical for cooling water treatment?
+10–100 A/m² at 12–300 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/cooling-water-treatment/
+
+### How is the bath controlled in cooling water treatment?
+electrochemical descaling at 10–100 A/m²; hold 20–50 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/cooling-water-treatment/
+
+### What is the most common supply problem in cooling water treatment?
+water quality swings scale and corrode at once; electrodes need polarity reversal. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/cooling-water-treatment/
+
+### Which rectifier type suits cooling water treatment?
+Series HFR, SCR, WTR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/cooling-water-treatment/
+
+### What current density is typical for wastewater treatment?
+5–50 mA/cm² at 10–200 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/wastewater-treatment/
+
+### How is the bath controlled in wastewater treatment?
+electro-oxidation of 200–5000 mg/L COD; hold 15–60 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/wastewater-treatment/
+
+### What is the most common supply problem in wastewater treatment?
+scaling and passivation cut current efficiency month by month. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/wastewater-treatment/
+
+### Which rectifier type suits wastewater treatment?
+Series HFR, SCR, WTR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/wastewater-treatment/
+
+### What current density is typical for dyeing wastewater treatment?
+10–40 mA/cm² at 24–200 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/dyeing-wastewater/
+
+### How is the bath controlled in dyeing wastewater treatment?
+electrocoagulation and electro-oxidation for 200–2000 Pt-Co colour; hold 20–45 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/dyeing-wastewater/
+
+### What is the most common supply problem in dyeing wastewater treatment?
+a dye change resets the optimum current density and pH. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/dyeing-wastewater/
+
+### Which rectifier type suits dyeing wastewater treatment?
+Series HFR, SCR, WTR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/dyeing-wastewater/
+
+### What current density is typical for seawater desalination?
+按膜堆折算，100–600 A at 24–300 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/seawater-desalination/
+
+### How is the bath controlled in seawater desalination?
+electrodialysis and electrolysis support on 30000–45000 mg/L TDS; hold 10–35 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/seawater-desalination/
+
+### What is the most common supply problem in seawater desalination?
+salt spray corrodes while scale forms; constant current and sealed enclosures are mandatory. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/seawater-desalination/
+
+### Which rectifier type suits seawater desalination?
+Series HFR, SCR, WTR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/seawater-desalination/
+
+### What current density is typical for PV module testing?
+按组件面积折算，100–1500 A at 12–1500 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/pv-module-test/
+
+### How is the bath controlled in PV module testing?
+IV flash testing at 12–1500 V and 1–1500 A; hold 25 °C STC — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/pv-module-test/
+
+### What is the most common supply problem in PV module testing?
+the flash step is steep; unsynchronised sampling misreads Pmax. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/pv-module-test/
+
+### Which rectifier type suits PV module testing?
+Series HFR, ESS, SCR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/pv-module-test/
+
+### What current density is typical for solar simulator?
+灯电源 1–20 kW at 12–1500 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/solar-simulator/
+
+### How is the bath controlled in solar simulator?
+steady-state or pulsed xenon simulators at AM1.5G; hold 25 °C STC — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/solar-simulator/
+
+### What is the most common supply problem in solar simulator?
+lamp ageing drops irradiance and skews spectral match. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/solar-simulator/
+
+### Which rectifier type suits solar simulator?
+Series HFR, ESS, SCR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/solar-simulator/
+
+### What current density is typical for supercapacitor charging?
+100–2000 A 充电电流 at 12–600 V; convert to rated current from the effective area and keep 15% headroom.
+Source: https://zhengliu.nhpwr.com/en/scenes/supercapacitor-charging/
+
+### How is the bath controlled in supercapacitor charging?
+12–600 V modules of 100–3000 F charged CC-CV; hold −40–65 °C — outside that window coating quality drifts.
+Source: https://zhengliu.nhpwr.com/en/scenes/supercapacitor-charging/
+
+### What is the most common supply problem in supercapacitor charging?
+near-zero ESR looks like a short at t=0; the current loop must be fast. It is usually a rating or rectifier-mode mismatch rather than a failed unit.
+Source: https://zhengliu.nhpwr.com/en/scenes/supercapacitor-charging/
+
+### Which rectifier type suits supercapacitor charging?
+Series HFR, ESS, SCR are common; high-frequency or IGBT for tight ripple, thyristor phase-control for high-current low-voltage duty.
+Source: https://zhengliu.nhpwr.com/en/scenes/supercapacitor-charging/
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24

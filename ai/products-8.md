@@ -1,4 +1,4 @@
-# 整流电源 — products (8/14)
+# 整流电源 — products (8/20)
 
 ## 静电吸附水冷整流电源柜 300V100A 成套供货（NH-PLT300-100）
 - 网址: https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-100.html

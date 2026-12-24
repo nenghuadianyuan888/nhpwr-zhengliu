@@ -1,4 +1,4 @@
-# Rectifier Power Supply — seo-pages (1/30)
+# Rectifier Power Supply — seo-pages (1/36)
 
 ## /404.html
 - title（30）：Page not found - Nenghua Power
@@ -19,67 +19,112 @@
 - 词数：791；图片：32
 
 ## /scenes/
-- title（54）：Rectifier applications (47 industries) - Nenghua Power
-- description（158）：47 applications for industrial rectifiers: plating, anodising, PCB, electrolysis, hydrogen, cathodic protection, battery testing, with current density and vol
+- title（54）：Rectifier applications (99 industries) - Nenghua Power
+- description（158）：99 applications for industrial rectifiers: plating, anodising, PCB, electrolysis, hydrogen, cathodic protection, battery testing, with current density and vol
 - h1：Applications
 - canonical：https://zhengliu.nhpwr.com/en/scenes/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1019；图片：3
+- 词数：1691；图片：3
+
+## /scenes/pulsed-power/
+- title（44）：pulsed power rectifiers (29) - Nenghua Power
+- description（158）：29 pre-configured models for pulsed power: current density kA peak, low average, output 1–200 kV, bath −20–55 °C. 29 models from 1 to 1000 kW and 6 to 1200 V,
+- h1：pulsed power rectifiers (29)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/pulsed-power/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1231；图片：32
+
+## /scenes/chlor-alkali/page-2.html
+- title（53）：chlor-alkali rectifiers (72) - page 2 - Nenghua Power
+- description（157）：Page 2. 72 pre-configured models for chlor-alkali electrolysis: current density 3–6 kA/m², output 2.9–3.3 V per cell, 200–600 V per series, bath 80–90 °C. 72
+- h1：chlor-alkali rectifiers (72) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/chlor-alkali/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1101；图片：27
 
 ## /scenes/chlor-alkali/
-- title（44）：chlor-alkali rectifiers (39) - Nenghua Power
-- description（158）：39 pre-configured models for chlor-alkali electrolysis: current density 3–6 kA/m², output 2.9–3.3 V per cell, 200–600 V per series, bath 80–90 °C. 39 models f
-- h1：chlor-alkali rectifiers (39)
+- title（44）：chlor-alkali rectifiers (72) - Nenghua Power
+- description（158）：72 pre-configured models for chlor-alkali electrolysis: current density 3–6 kA/m², output 2.9–3.3 V per cell, 200–600 V per series, bath 80–90 °C. 72 models f
+- h1：chlor-alkali rectifiers (72)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/chlor-alkali/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1437；图片：42
+- 词数：1647；图片：51
 
 ## /scenes/plating-hard-chrome/page-2.html
-- title（53）：hard chrome rectifiers (111) - page 2 - Nenghua Power
-- description（158）：Page 2. 111 pre-configured models for hard chrome plating: current density 30–60 A/dm², output 8–12 V, bath 50–55 °C. 111 models from 1 to 1000 kW and 6 to 12
-- h1：hard chrome rectifiers (111) - page 2
+- title（53）：hard chrome rectifiers (142) - page 2 - Nenghua Power
+- description（158）：Page 2. 142 pre-configured models for hard chrome plating: current density 30–60 A/dm², output 8–12 V, bath 50–55 °C. 142 models from 1 to 1000 kW and 6 to 12
+- h1：hard chrome rectifiers (142) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hard-chrome/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1797；图片：51
 
 ## /scenes/plating-hard-chrome/page-3.html
-- title（53）：hard chrome rectifiers (111) - page 3 - Nenghua Power
-- description（158）：Page 3. 111 pre-configured models for hard chrome plating: current density 30–60 A/dm², output 8–12 V, bath 50–55 °C. 111 models from 1 to 1000 kW and 6 to 12
-- h1：hard chrome rectifiers (111) - page 3
+- title（53）：hard chrome rectifiers (142) - page 3 - Nenghua Power
+- description（158）：Page 3. 142 pre-configured models for hard chrome plating: current density 30–60 A/dm², output 8–12 V, bath 50–55 °C. 142 models from 1 to 1000 kW and 6 to 12
+- h1：hard chrome rectifiers (142) - page 3
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hard-chrome/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：938；图片：18
+- 词数：1744；图片：49
 
 ## /scenes/plating-hard-chrome/
-- title（44）：hard chrome rectifiers (111) - Nenghua Power
-- description（158）：111 pre-configured models for hard chrome plating: current density 30–60 A/dm², output 8–12 V, bath 50–55 °C. 111 models from 1 to 1000 kW and 6 to 1200 V, ea
-- h1：hard chrome rectifiers (111)
+- title（44）：hard chrome rectifiers (142) - Nenghua Power
+- description（158）：142 pre-configured models for hard chrome plating: current density 30–60 A/dm², output 8–12 V, bath 50–55 °C. 142 models from 1 to 1000 kW and 6 to 1200 V, ea
+- h1：hard chrome rectifiers (142)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hard-chrome/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1790；图片：51
 
+## /scenes/nonferrous-electrolysis/
+- title（46）：non-ferrous EW rectifiers (33) - Nenghua Power
+- description（158）：33 pre-configured models for non-ferrous electrowinning: current density 200–400 A/m² cathode, output 24–150 V (cells in series), bath 40–65 °C. 33 models fro
+- h1：non-ferrous EW rectifiers (33)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/nonferrous-electrolysis/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1331；图片：36
+
+## /scenes/graphite-heating/
+- title（48）：graphite heating rectifiers (31) - Nenghua Power
+- description（158）：31 pre-configured models for graphite heating: current density 1000–25000 A at 10–100 V, output 10–100 V, bath 1500–2500 °C. 31 models from 1 to 1000 kW and 6
+- h1：graphite heating rectifiers (31)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/graphite-heating/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1342；图片：34
+
 ## /scenes/magnetron-sputtering/page-2.html
-- title（61）：magnetron sputtering rectifiers (57) - page 2 - Nenghua Power
-- description（158）：Page 2. 57 pre-configured models for magnetron sputtering: current density 5–100 A per target, output 300–600 V, bath substrate 100–300 °C. 57 models from 1 t
-- h1：magnetron sputtering rectifiers (57) - page 2
+- title（61）：magnetron sputtering rectifiers (84) - page 2 - Nenghua Power
+- description（158）：Page 2. 84 pre-configured models for magnetron sputtering: current density 5–100 A per target, output 300–600 V, bath substrate 100–300 °C. 84 models from 1 t
+- h1：magnetron sputtering rectifiers (84) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/magnetron-sputtering/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：784；图片：12
+- 词数：1486；图片：39
 
 ## /scenes/magnetron-sputtering/
-- title（52）：magnetron sputtering rectifiers (57) - Nenghua Power
-- description（158）：57 pre-configured models for magnetron sputtering: current density 5–100 A per target, output 300–600 V, bath substrate 100–300 °C. 57 models from 1 to 1000 k
-- h1：magnetron sputtering rectifiers (57)
+- title（52）：magnetron sputtering rectifiers (84) - Nenghua Power
+- description（158）：84 pre-configured models for magnetron sputtering: current density 5–100 A per target, output 300–600 V, bath substrate 100–300 °C. 84 models from 1 to 1000 k
+- h1：magnetron sputtering rectifiers (84)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/magnetron-sputtering/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1792；图片：51
+
+## /scenes/electrostatic-chuck/
+- title（40）：E-chucks rectifiers (28) - Nenghua Power
+- description（158）：28 pre-configured models for electrostatic chucking: current density microamp level with controlled release, output 300–3000 V, bath 23–300 °C. 28 models from
+- h1：E-chucks rectifiers (28)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electrostatic-chuck/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1235；图片：31
 
 ## /scenes/diamond-wheel-plating/page-2.html
 - title（55）：diamond wheels rectifiers (59) - page 2 - Nenghua Power
@@ -99,14 +144,50 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1786；图片：51
 
+## /scenes/capacitor-charging/
+- title（44）：cap charging rectifiers (33) - Nenghua Power
+- description（157）：33 pre-configured models for capacitor charging: current density 10 mA–10 A CC by bank size, output 1–200 kV, bath −10–45 °C. 33 models from 1 to 1000 kW and
+- h1：cap charging rectifiers (33)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/capacitor-charging/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1398；图片：36
+
+## /scenes/dc-motor-drive/
+- title（41）：DC drives rectifiers (24) - Nenghua Power
+- description（157）：24 pre-configured models for DC motor drives: current density 50–2000 A armature, output 110–750 V, bath −20–60 °C. 24 models from 1 to 1000 kW and 6 to 1200
+- h1：DC drives rectifiers (24)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/dc-motor-drive/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1161；图片：27
+
+## /scenes/aviation-ground-power/
+- title（44）：aviation GPU rectifiers (30) - Nenghua Power
+- description（157）：30 pre-configured models for aviation ground power: current density 100–2000 A, output 28.5–1000 V, bath −40–55 °C. 30 models from 1 to 1000 kW and 6 to 1200
+- h1：aviation GPU rectifiers (30)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/aviation-ground-power/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1318；图片：33
+
+## /scenes/zinc/page-2.html
+- title（48）：zinc EW rectifiers (65) - page 2 - Nenghua Power
+- description（157）：Page 2. 65 pre-configured models for zinc electrowinning: current density 400–500 A/m², output 3.2–3.6 V per cell, bath 35–40 °C. 65 models from 1 to 1000 kW
+- h1：zinc EW rectifiers (65) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/zinc/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：955；图片：20
+
 ## /scenes/zinc/
-- title（39）：zinc EW rectifiers (31) - Nenghua Power
-- description（158）：31 pre-configured models for zinc electrowinning: current density 400–500 A/m², output 3.2–3.6 V per cell, bath 35–40 °C. 31 models from 1 to 1000 kW and 6 to
-- h1：zinc EW rectifiers (31)
+- title（39）：zinc EW rectifiers (65) - Nenghua Power
+- description（158）：65 pre-configured models for zinc electrowinning: current density 400–500 A/m², output 3.2–3.6 V per cell, bath 35–40 °C. 65 models from 1 to 1000 kW and 6 to
+- h1：zinc EW rectifiers (65)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/zinc/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1282；图片：34
+- 词数：1693；图片：51
 
 ## /scenes/aluminium-foil-etching/
 - title（44）：foil etching rectifiers (33) - Nenghua Power
@@ -118,27 +199,27 @@
 - 词数：1331；图片：36
 
 ## /scenes/electropolishing/page-2.html
-- title（58）：electropolishing rectifiers (101) - page 2 - Nenghua Power
-- description（157）：Page 2. 101 pre-configured models for electropolishing: current density 15–40 A/dm², output 8–20 V, bath 55–75 °C. 101 models from 1 to 1000 kW and 6 to 1200
-- h1：electropolishing rectifiers (101) - page 2
+- title（58）：electropolishing rectifiers (131) - page 2 - Nenghua Power
+- description（157）：Page 2. 131 pre-configured models for electropolishing: current density 15–40 A/dm², output 8–20 V, bath 55–75 °C. 131 models from 1 to 1000 kW and 6 to 1200
+- h1：electropolishing rectifiers (131) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/electropolishing/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1641；图片：51
 
 ## /scenes/electropolishing/page-3.html
-- title（58）：electropolishing rectifiers (101) - page 3 - Nenghua Power
-- description（157）：Page 3. 101 pre-configured models for electropolishing: current density 15–40 A/dm², output 8–20 V, bath 55–75 °C. 101 models from 1 to 1000 kW and 6 to 1200
-- h1：electropolishing rectifiers (101) - page 3
+- title（58）：electropolishing rectifiers (131) - page 3 - Nenghua Power
+- description（157）：Page 3. 131 pre-configured models for electropolishing: current density 15–40 A/dm², output 8–20 V, bath 55–75 °C. 131 models from 1 to 1000 kW and 6 to 1200
+- h1：electropolishing rectifiers (131) - page 3
 - canonical：https://zhengliu.nhpwr.com/en/scenes/electropolishing/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：651；图片：8
+- 词数：1341；图片：38
 
 ## /scenes/electropolishing/
-- title（49）：electropolishing rectifiers (101) - Nenghua Power
-- description（157）：101 pre-configured models for electropolishing: current density 15–40 A/dm², output 8–20 V, bath 55–75 °C. 101 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：electropolishing rectifiers (101)
+- title（49）：electropolishing rectifiers (131) - Nenghua Power
+- description（157）：131 pre-configured models for electropolishing: current density 15–40 A/dm², output 8–20 V, bath 55–75 °C. 131 models from 1 to 1000 kW and 6 to 1200 V, each
+- h1：electropolishing rectifiers (131)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/electropolishing/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
@@ -180,41 +261,104 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1733；图片：51
 
+## /scenes/manganese/page-2.html
+- title（53）：manganese EW rectifiers (74) - page 2 - Nenghua Power
+- description（158）：Page 2. 74 pre-configured models for manganese electrowinning: current density 350–450 A/m², output 4.0–5.0 V per cell, bath 35–45 °C. 74 models from 1 to 100
+- h1：manganese EW rectifiers (74) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/manganese/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1173；图片：29
+
 ## /scenes/manganese/
-- title（44）：manganese EW rectifiers (33) - Nenghua Power
-- description（158）：33 pre-configured models for manganese electrowinning: current density 350–450 A/m², output 4.0–5.0 V per cell, bath 35–45 °C. 33 models from 1 to 1000 kW and
-- h1：manganese EW rectifiers (33)
+- title（44）：manganese EW rectifiers (74) - Nenghua Power
+- description（158）：74 pre-configured models for manganese electrowinning: current density 350–450 A/m², output 4.0–5.0 V per cell, bath 35–45 °C. 74 models from 1 to 1000 kW and
+- h1：manganese EW rectifiers (74)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/manganese/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1332；图片：36
+- 词数：1695；图片：51
+
+## /scenes/sic-growth/
+- title（42）：SiC growth rectifiers (23) - Nenghua Power
+- description（157）：23 pre-configured models for silicon carbide growth: current density 30–200 kW by crucible size, output 30–200 V, bath 2200–2400 °C. 23 models from 1 to 1000
+- h1：SiC growth rectifiers (23)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/sic-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1137；图片：26
+
+## /scenes/vacuum-sintering/
+- title（48）：vacuum sintering rectifiers (32) - Nenghua Power
+- description（158）：32 pre-configured models for vacuum sintering: current density 20–60 kW per zone by element, output 10–100 V, bath 1200–2200 °C. 32 models from 1 to 1000 kW a
+- h1：vacuum sintering rectifiers (32)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/vacuum-sintering/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1372；图片：35
 
 ## /scenes/battery-charging/page-2.html
-- title（57）：battery charging rectifiers (74) - page 2 - Nenghua Power
-- description（158）：Page 2. 74 pre-configured models for battery charging: current density 0.1–0.3 C, output 48–600 V, bath 15–35 °C. 74 models from 1 to 1000 kW and 6 to 1200 V,
-- h1：battery charging rectifiers (74) - page 2
+- title（58）：battery charging rectifiers (100) - page 2 - Nenghua Power
+- description（157）：Page 2. 100 pre-configured models for battery charging: current density 0.1–0.3 C, output 48–600 V, bath 15–35 °C. 100 models from 1 to 1000 kW and 6 to 1200
+- h1：battery charging rectifiers (100) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/battery-charging/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1217；图片：29
+- 词数：1791；图片：51
+
+## /scenes/battery-charging/page-3.html
+- title（58）：battery charging rectifiers (100) - page 3 - Nenghua Power
+- description（157）：Page 3. 100 pre-configured models for battery charging: current density 0.1–0.3 C, output 48–600 V, bath 15–35 °C. 100 models from 1 to 1000 kW and 6 to 1200
+- h1：battery charging rectifiers (100) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/battery-charging/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：646；图片：7
 
 ## /scenes/battery-charging/
-- title（48）：battery charging rectifiers (74) - Nenghua Power
-- description（158）：74 pre-configured models for battery charging: current density 0.1–0.3 C, output 48–600 V, bath 15–35 °C. 74 models from 1 to 1000 kW and 6 to 1200 V, each wi
-- h1：battery charging rectifiers (74)
+- title（49）：battery charging rectifiers (100) - Nenghua Power
+- description（157）：100 pre-configured models for battery charging: current density 0.1–0.3 C, output 48–600 V, bath 15–35 °C. 100 models from 1 to 1000 kW and 6 to 1200 V, each
+- h1：battery charging rectifiers (100)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/battery-charging/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1783；图片：51
+- 词数：1784；图片：51
+
+## /scenes/accelerator/
+- title（44）：accelerators rectifiers (36) - Nenghua Power
+- description（158）：36 pre-configured models for particle accelerator: current density 1 mA–1 A beam, output 1–200 kV, bath −10–40 °C. 36 models from 1 to 1000 kW and 6 to 1200 V
+- h1：accelerators rectifiers (36)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/accelerator/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1395；图片：39
+
+## /scenes/xenon-lamp/
+- title（43）：xenon lamps rectifiers (35) - Nenghua Power
+- description（158）：35 pre-configured models for xenon lamp: current density kA pulse current, output 20–1000 V (10–30 kV ignition), bath lamp body 60–200 °C. 35 models from 1 to
+- h1：xenon lamps rectifiers (35)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/xenon-lamp/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1417；图片：38
+
+## /scenes/electromagnetic-stirring/page-2.html
+- title（52）：EM stirring rectifiers (66) - page 2 - Nenghua Power
+- description（158）：Page 2. 66 pre-configured models for electromagnetic stirring: current density 200–2,000 A coil, output 100–300 V, bath ambient ≤ 60 °C near the ladle. 66 mod
+- h1：EM stirring rectifiers (66) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electromagnetic-stirring/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1025；图片：21
 
 ## /scenes/electromagnetic-stirring/
-- title（43）：EM stirring rectifiers (30) - Nenghua Power
-- description（158）：30 pre-configured models for electromagnetic stirring: current density 200–2,000 A coil, output 100–300 V, bath ambient ≤ 60 °C near the ladle. 30 models from
-- h1：EM stirring rectifiers (30)
+- title（43）：EM stirring rectifiers (66) - Nenghua Power
+- description（158）：66 pre-configured models for electromagnetic stirring: current density 200–2,000 A coil, output 100–300 V, bath ambient ≤ 60 °C near the ladle. 66 models from
+- h1：EM stirring rectifiers (66)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/electromagnetic-stirring/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1328；图片：33
+- 词数：1799；图片：51
 
 ## /scenes/lab-electrolysis/page-2.html
 - title（57）：lab electrolysis rectifiers (55) - page 2 - Nenghua Power
@@ -234,6 +378,33 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1739；图片：51
 
+## /scenes/electrostatic-precipitator/page-2.html
+- title（44）：ESP rectifiers (61) - page 2 - Nenghua Power
+- description（157）：Page 2. 61 pre-configured models for electrostatic precipitation: current density 0.1–1 mA/m² collecting area, output 60–120 kV, bath flue gas 120–180 °C. 61
+- h1：ESP rectifiers (61) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electrostatic-precipitator/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：868；图片：16
+
+## /scenes/electrostatic-precipitator/
+- title（35）：ESP rectifiers (61) - Nenghua Power
+- description（158）：61 pre-configured models for electrostatic precipitation: current density 0.1–1 mA/m² collecting area, output 60–120 kV, bath flue gas 120–180 °C. 61 models f
+- h1：ESP rectifiers (61)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electrostatic-precipitator/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1737；图片：51
+
+## /scenes/superconducting-magnet/
+- title（42）：SC magnets rectifiers (30) - Nenghua Power
+- description（158）：30 pre-configured models for superconducting magnets: current density 100 A–2 kA excitation, output 5–100 V, bath 4 K cryogenic. 30 models from 1 to 1000 kW a
+- h1：SC magnets rectifiers (30)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/superconducting-magnet/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1288；图片：33
+
 ## /scenes/zinc-nickel-plating/page-2.html
 - title（60）：zinc-nickel plating rectifiers (64) - page 2 - Nenghua Power
 - description（158）：Page 2. 64 pre-configured models for zinc-nickel plating: current density 1–4 A/dm², output 6–12 V, bath 25–35 °C. 64 models from 1 to 1000 kW and 6 to 1200 V
@@ -251,6 +422,42 @@
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1785；图片：51
+
+## /scenes/electron-gun/
+- title（45）：electron guns rectifiers (38) - Nenghua Power
+- description（158）：38 pre-configured models for electron gun: current density 1 mA–5 A beam, output 1–100 kV, bath spot 1000–3000 °C. 38 models from 1 to 1000 kW and 6 to 1200 V
+- h1：electron guns rectifiers (38)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electron-gun/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1526；图片：41
+
+## /scenes/polysilicon-reduction/
+- title（49）：poly-Si reduction rectifiers (26) - Nenghua Power
+- description（158）：26 pre-configured models for polysilicon reduction: current density 1000–3000 A per filament pair, output 100–600 V, bath 1050–1150 °C. 26 models from 1 to 10
+- h1：poly-Si reduction rectifiers (26)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/polysilicon-reduction/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1210；图片：29
+
+## /scenes/seawater-desalination/
+- title（44）：desalination rectifiers (30) - Nenghua Power
+- description（158）：30 pre-configured models for seawater desalination: current density 100–600 A by stack, output 24–300 V, bath 10–35 °C. 30 models from 1 to 1000 kW and 6 to 1
+- h1：desalination rectifiers (30)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/seawater-desalination/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1281；图片：33
+
+## /scenes/plasma-cutting/
+- title（46）：plasma cutting rectifiers (27) - Nenghua Power
+- description（157）：27 pre-configured models for plasma cutting: current density 20–500 A cutting current, output 100–1500 V, bath arc column above 10000 °C. 27 models from 1 to
+- h1：plasma cutting rectifiers (27)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/plasma-cutting/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1243；图片：30
 
 ## /scenes/stripping/page-2.html
 - title（56）：metal stripping rectifiers (72) - page 2 - Nenghua Power
@@ -271,22 +478,58 @@
 - 词数：1788；图片：51
 
 ## /scenes/battery-pack-test/page-2.html
-- title（53）：pack testing rectifiers (73) - page 2 - Nenghua Power
-- description（157）：Page 2. 73 pre-configured models for battery pack testing: current density 0.5–2 C charge and discharge, output 60–800 V, bath 25 ± 2 °C. 73 models from 1 to
-- h1：pack testing rectifiers (73) - page 2
+- title（54）：pack testing rectifiers (109) - page 2 - Nenghua Power
+- description（158）：Page 2. 109 pre-configured models for battery pack testing: current density 0.5–2 C charge and discharge, output 60–800 V, bath 25 ± 2 °C. 109 models from 1 t
+- h1：pack testing rectifiers (109) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/battery-pack-test/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1210；图片：28
+- 词数：1810；图片：51
+
+## /scenes/battery-pack-test/page-3.html
+- title（54）：pack testing rectifiers (109) - page 3 - Nenghua Power
+- description（158）：Page 3. 109 pre-configured models for battery pack testing: current density 0.5–2 C charge and discharge, output 60–800 V, bath 25 ± 2 °C. 109 models from 1 t
+- h1：pack testing rectifiers (109) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/battery-pack-test/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：899；图片：16
 
 ## /scenes/battery-pack-test/
-- title（44）：pack testing rectifiers (73) - Nenghua Power
-- description（157）：73 pre-configured models for battery pack testing: current density 0.5–2 C charge and discharge, output 60–800 V, bath 25 ± 2 °C. 73 models from 1 to 1000 kW
-- h1：pack testing rectifiers (73)
+- title（45）：pack testing rectifiers (109) - Nenghua Power
+- description（158）：109 pre-configured models for battery pack testing: current density 0.5–2 C charge and discharge, output 60–800 V, bath 25 ± 2 °C. 109 models from 1 to 1000 k
+- h1：pack testing rectifiers (109)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/battery-pack-test/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1802；图片：51
+- 词数：1803；图片：51
+
+## /scenes/crystal-growth/
+- title（46）：crystal growth rectifiers (26) - Nenghua Power
+- description（158）：26 pre-configured models for crystal growth: current density 30–300 kW by heater, output 30–600 V, bath 1450–2100 °C. 26 models from 1 to 1000 kW and 6 to 120
+- h1：crystal growth rectifiers (26)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/crystal-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1211；图片：29
+
+## /scenes/research-test/
+- title（44）：lab supplies rectifiers (35) - Nenghua Power
+- description（158）：35 pre-configured models for research laboratory: current density mA to kA by experiment, output 1–200 kV, bath −10–45 °C. 35 models from 1 to 1000 kW and 6 t
+- h1：lab supplies rectifiers (35)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/research-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1410；图片：38
+
+## /scenes/pv-module-test/
+- title（42）：PV testing rectifiers (37) - Nenghua Power
+- description（158）：37 pre-configured models for PV module testing: current density 100–1500 A by module area, output 12–1500 V, bath 25 °C STC. 37 models from 1 to 1000 kW and 6
+- h1：PV testing rectifiers (37)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/pv-module-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1504；图片：40
 
 ## /scenes/burn-in-test/page-2.html
 - title（53）：burn-in test rectifiers (73) - page 2 - Nenghua Power
@@ -306,59 +549,140 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1742；图片：51
 
+## /scenes/ev-charger-module/
+- title（42）：EV modules rectifiers (30) - Nenghua Power
+- description（157）：30 pre-configured models for EV charger modules: current density 50–150 A per module, output 200–1000 V, bath −30–55 °C. 30 models from 1 to 1000 kW and 6 to
+- h1：EV modules rectifiers (30)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/ev-charger-module/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1316；图片：33
+
+## /scenes/fusion-experiment/
+- title（47）：fusion supplies rectifiers (34) - Nenghua Power
+- description（158）：34 pre-configured models for fusion experiment: current density mA to kA by coil, output 1–200 kV, bath −10–40 °C. 34 models from 1 to 1000 kW and 6 to 1200 V
+- h1：fusion supplies rectifiers (34)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/fusion-experiment/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1387；图片：37
+
 ## /scenes/plating-hardware/page-5.html
-- title（58）：hardware plating rectifiers (201) - page 5 - Nenghua Power
-- description（158）：Page 5. 201 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
-- h1：hardware plating rectifiers (201) - page 5
+- title（58）：hardware plating rectifiers (363) - page 5 - Nenghua Power
+- description（158）：Page 5. 363 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
+- h1：hardware plating rectifiers (363) - page 5
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hardware/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：801；图片：12
+- 词数：1818；图片：51
 
 ## /scenes/plating-hardware/page-4.html
-- title（58）：hardware plating rectifiers (201) - page 4 - Nenghua Power
-- description（158）：Page 4. 201 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
-- h1：hardware plating rectifiers (201) - page 4
+- title（58）：hardware plating rectifiers (363) - page 4 - Nenghua Power
+- description（158）：Page 4. 363 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
+- h1：hardware plating rectifiers (363) - page 4
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hardware/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1817；图片：51
+- 词数：1818；图片：51
+
+## /scenes/plating-hardware/page-6.html
+- title（58）：hardware plating rectifiers (363) - page 6 - Nenghua Power
+- description（158）：Page 6. 363 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
+- h1：hardware plating rectifiers (363) - page 6
+- canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hardware/page-6.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1818；图片：51
+
+## /scenes/plating-hardware/page-8.html
+- title（58）：hardware plating rectifiers (363) - page 8 - Nenghua Power
+- description（158）：Page 8. 363 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
+- h1：hardware plating rectifiers (363) - page 8
+- canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hardware/page-8.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1269；图片：30
 
 ## /scenes/plating-hardware/page-2.html
-- title（58）：hardware plating rectifiers (201) - page 2 - Nenghua Power
-- description（158）：Page 2. 201 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
-- h1：hardware plating rectifiers (201) - page 2
+- title（58）：hardware plating rectifiers (363) - page 2 - Nenghua Power
+- description（158）：Page 2. 363 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
+- h1：hardware plating rectifiers (363) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hardware/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1817；图片：51
 
+## /scenes/plating-hardware/page-7.html
+- title（58）：hardware plating rectifiers (363) - page 7 - Nenghua Power
+- description（158）：Page 7. 363 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
+- h1：hardware plating rectifiers (363) - page 7
+- canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hardware/page-7.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1817；图片：51
+
 ## /scenes/plating-hardware/page-3.html
-- title（58）：hardware plating rectifiers (201) - page 3 - Nenghua Power
-- description（158）：Page 3. 201 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
-- h1：hardware plating rectifiers (201) - page 3
+- title（58）：hardware plating rectifiers (363) - page 3 - Nenghua Power
+- description（158）：Page 3. 363 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C ch
+- h1：hardware plating rectifiers (363) - page 3
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hardware/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1818；图片：51
 
 ## /scenes/plating-hardware/
-- title（49）：hardware plating rectifiers (201) - Nenghua Power
-- description（158）：201 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C chrome. 20
-- h1：hardware plating rectifiers (201)
+- title（49）：hardware plating rectifiers (363) - Nenghua Power
+- description（158）：363 pre-configured models for hardware plating: current density 2–6 A/dm² nickel, 30–60 A/dm² chrome, output 8–18 V, bath 50–58 °C nickel, 50–55 °C chrome. 36
+- h1：hardware plating rectifiers (363)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-hardware/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1809；图片：51
 
+## /scenes/battery-formation/page-2.html
+- title（56）：cell formation rectifiers (105) - page 2 - Nenghua Power
+- description（158）：Page 2. 105 pre-configured models for battery formation: current density 0.05–0.2 C, output 3–5 V per cell, bath 25 ± 2 °C. 105 models from 1 to 1000 kW and 6
+- h1：cell formation rectifiers (105) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/battery-formation/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1797；图片：51
+
+## /scenes/battery-formation/page-3.html
+- title（56）：cell formation rectifiers (105) - page 3 - Nenghua Power
+- description（158）：Page 3. 105 pre-configured models for battery formation: current density 0.05–0.2 C, output 3–5 V per cell, bath 25 ± 2 °C. 105 models from 1 to 1000 kW and 6
+- h1：cell formation rectifiers (105) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/battery-formation/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：782；图片：12
+
 ## /scenes/battery-formation/
-- title（46）：cell formation rectifiers (48) - Nenghua Power
-- description（158）：48 pre-configured models for battery formation: current density 0.05–0.2 C, output 3–5 V per cell, bath 25 ± 2 °C. 48 models from 1 to 1000 kW and 6 to 1200 V
-- h1：cell formation rectifiers (48)
+- title（47）：cell formation rectifiers (105) - Nenghua Power
+- description（158）：105 pre-configured models for battery formation: current density 0.05–0.2 C, output 3–5 V per cell, bath 25 ± 2 °C. 105 models from 1 to 1000 kW and 6 to 1200
+- h1：cell formation rectifiers (105)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/battery-formation/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1786；图片：51
+- 词数：1790；图片：51
+
+## /scenes/capacitor-aging/
+- title（42）：cap ageing rectifiers (31) - Nenghua Power
+- description（158）：31 pre-configured models for capacitor ageing: current density 0.1–10 A per station, output 100–1000 V, bath 40–85 °C. 31 models from 1 to 1000 kW and 6 to 12
+- h1：cap ageing rectifiers (31)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/capacitor-aging/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1340；图片：34
+
+## /scenes/cable-test/
+- title（42）：cable test rectifiers (34) - Nenghua Power
+- description（158）：34 pre-configured models for cable testing: current density mA-level leakage, output 1–200 kV, bath −10–45 °C. 34 models from 1 to 1000 kW and 6 to 1200 V, ea
+- h1：cable test rectifiers (34)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/cable-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1379；图片：37
 
 ## /scenes/resistance-heating/
 - title（50）：resistance heating rectifiers (34) - Nenghua Power
@@ -368,6 +692,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1417；图片：37
+
+## /scenes/electrolysis-general/
+- title（44）：electrolysis rectifiers (30) - Nenghua Power
+- description（157）：30 pre-configured models for general electrolysis: current density 100–500 A/m², output 12–300 V, bath 30–80 °C. 30 models from 1 to 1000 kW and 6 to 1200 V,
+- h1：electrolysis rectifiers (30)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electrolysis-general/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1217；图片：33
 
 ## /scenes/nickel-cobalt/
 - title（48）：nickel-cobalt EW rectifiers (38) - Nenghua Power
@@ -397,31 +730,40 @@
 - 词数：1739；图片：51
 
 ## /scenes/plating-plastic/page-2.html
-- title（58）：plastics plating rectifiers (107) - page 2 - Nenghua Power
-- description（158）：Page 2. 107 pre-configured models for plating on plastics: current density 1–3 A/dm² electroless, 2–4 A/dm² acid copper, output 6–15 V, bath 22–30 °C, electro
-- h1：plastics plating rectifiers (107) - page 2
+- title（58）：plastics plating rectifiers (136) - page 2 - Nenghua Power
+- description（158）：Page 2. 136 pre-configured models for plating on plastics: current density 1–3 A/dm² electroless, 2–4 A/dm² acid copper, output 6–15 V, bath 22–30 °C, electro
+- h1：plastics plating rectifiers (136) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-plastic/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1819；图片：51
 
 ## /scenes/plating-plastic/page-3.html
-- title（58）：plastics plating rectifiers (107) - page 3 - Nenghua Power
-- description（158）：Page 3. 107 pre-configured models for plating on plastics: current density 1–3 A/dm² electroless, 2–4 A/dm² acid copper, output 6–15 V, bath 22–30 °C, electro
-- h1：plastics plating rectifiers (107) - page 3
+- title（58）：plastics plating rectifiers (136) - page 3 - Nenghua Power
+- description（158）：Page 3. 136 pre-configured models for plating on plastics: current density 1–3 A/dm² electroless, 2–4 A/dm² acid copper, output 6–15 V, bath 22–30 °C, electro
+- h1：plastics plating rectifiers (136) - page 3
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-plastic/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：856；图片：14
+- 词数：1610；图片：43
 
 ## /scenes/plating-plastic/
-- title（49）：plastics plating rectifiers (107) - Nenghua Power
-- description（158）：107 pre-configured models for plating on plastics: current density 1–3 A/dm² electroless, 2–4 A/dm² acid copper, output 6–15 V, bath 22–30 °C, electroless nic
-- h1：plastics plating rectifiers (107)
+- title（49）：plastics plating rectifiers (136) - Nenghua Power
+- description（158）：136 pre-configured models for plating on plastics: current density 1–3 A/dm² electroless, 2–4 A/dm² acid copper, output 6–15 V, bath 22–30 °C, electroless nic
+- h1：plastics plating rectifiers (136)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/plating-plastic/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1812；图片：51
+
+## /scenes/dyeing-wastewater/
+- title（46）：dye wastewater rectifiers (26) - Nenghua Power
+- description（158）：26 pre-configured models for dyeing wastewater treatment: current density 10–40 mA/cm², output 24–200 V, bath 20–45 °C. 26 models from 1 to 1000 kW and 6 to 1
+- h1：dye wastewater rectifiers (26)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/dyeing-wastewater/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1208；图片：29
 
 ## /scenes/pcb-plating/page-2.html
 - title（53）：PCB plating rectifiers (115) - page 2 - Nenghua Power
@@ -450,19 +792,64 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1797；图片：51
 
+## /scenes/mono-silicon-growth/
+- title（46）：mono-Si growth rectifiers (36) - Nenghua Power
+- description（158）：36 pre-configured models for mono-silicon growth: current density 1000–3000 A at 30–100 V, output 30–100 V, bath 1420–1450 °C melt. 36 models from 1 to 1000 k
+- h1：mono-Si growth rectifiers (36)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/mono-silicon-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1475；图片：39
+
+## /scenes/supercapacitor-charging/
+- title（49）：supercap charging rectifiers (31) - Nenghua Power
+- description（157）：31 pre-configured models for supercapacitor charging: current density 100–2000 A charge current, output 12–600 V, bath −40–65 °C. 31 models from 1 to 1000 kW
+- h1：supercap charging rectifiers (31)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/supercapacitor-charging/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1340；图片：34
+
+## /scenes/lifting-magnet/page-2.html
+- title（56）：lifting magnets rectifiers (58) - page 2 - Nenghua Power
+- description（158）：Page 2. 58 pre-configured models for lifting magnets: current density 100–2000 A by magnet size, output 110–500 V, bath −20–60 °C. 58 models from 1 to 1000 kW
+- h1：lifting magnets rectifiers (58) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/lifting-magnet/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：804；图片：13
+
+## /scenes/lifting-magnet/
+- title（47）：lifting magnets rectifiers (58) - Nenghua Power
+- description（158）：58 pre-configured models for lifting magnets: current density 100–2000 A by magnet size, output 110–500 V, bath −20–60 °C. 58 models from 1 to 1000 kW and 6 t
+- h1：lifting magnets rectifiers (58)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/lifting-magnet/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1786；图片：51
+
+## /scenes/wastewater-treatment/
+- title（42）：wastewater rectifiers (35) - Nenghua Power
+- description（158）：35 pre-configured models for wastewater treatment: current density 5–50 mA/cm², output 10–200 V, bath 15–60 °C. 35 models from 1 to 1000 kW and 6 to 1200 V, e
+- h1：wastewater rectifiers (35)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/wastewater-treatment/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1399；图片：38
+
 ## /scenes/electrodialysis/page-2.html
-- title（56）：electrodialysis rectifiers (52) - page 2 - Nenghua Power
-- description（157）：Page 2. 52 pre-configured models for electrodialysis: current density 100–800 A stack, output 100–300 V stack, bath 15–40 °C. 52 models from 1 to 1000 kW and
-- h1：electrodialysis rectifiers (52) - page 2
+- title（56）：electrodialysis rectifiers (82) - page 2 - Nenghua Power
+- description（157）：Page 2. 82 pre-configured models for electrodialysis: current density 100–800 A stack, output 100–300 V stack, bath 15–40 °C. 82 models from 1 to 1000 kW and
+- h1：electrodialysis rectifiers (82) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/electrodialysis/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：642；图片：7
+- 词数：1392；图片：37
 
 ## /scenes/electrodialysis/
-- title（47）：electrodialysis rectifiers (52) - Nenghua Power
-- description（158）：52 pre-configured models for electrodialysis: current density 100–800 A stack, output 100–300 V stack, bath 15–40 °C. 52 models from 1 to 1000 kW and 6 to 120
-- h1：electrodialysis rectifiers (52)
+- title（47）：electrodialysis rectifiers (82) - Nenghua Power
+- description（158）：82 pre-configured models for electrodialysis: current density 100–800 A stack, output 100–300 V stack, bath 15–40 °C. 82 models from 1 to 1000 kW and 6 to 120
+- h1：electrodialysis rectifiers (82)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/electrodialysis/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
@@ -477,6 +864,15 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1787；图片：51
 
+## /scenes/cooling-water-treatment/
+- title（45）：cooling water rectifiers (36) - Nenghua Power
+- description（158）：36 pre-configured models for cooling water treatment: current density 10–100 A/m², output 12–300 V, bath 20–50 °C. 36 models from 1 to 1000 kW and 6 to 1200 V
+- h1：cooling water rectifiers (36)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/cooling-water-treatment/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1466；图片：39
+
 ## /scenes/rare-earth/
 - title（45）：rare-earth EW rectifiers (27) - Nenghua Power
 - description（158）：27 pre-configured models for rare-earth electrolysis: current density 20–60 kA per cell, output 6–10 V per cell, bath 950–1,050 °C. 27 models from 1 to 1000 k
@@ -487,94 +883,274 @@
 - 词数：1187；图片：30
 
 ## /scenes/hard-anodizing/page-2.html
-- title（55）：hard anodising rectifiers (77) - page 2 - Nenghua Power
-- description（158）：Page 2. 77 pre-configured models for hard anodising: current density 2–3.5 A/dm², output 40–80 V, bath −2–5 °C. 77 models from 1 to 1000 kW and 6 to 1200 V, e
-- h1：hard anodising rectifiers (77) - page 2
+- title（56）：hard anodising rectifiers (104) - page 2 - Nenghua Power
+- description（158）：Page 2. 104 pre-configured models for hard anodising: current density 2–3.5 A/dm², output 40–80 V, bath −2–5 °C. 104 models from 1 to 1000 kW and 6 to 1200 V,
+- h1：hard anodising rectifiers (104) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/hard-anodizing/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1297；图片：32
+- 词数：1793；图片：51
+
+## /scenes/hard-anodizing/page-3.html
+- title（56）：hard anodising rectifiers (104) - page 3 - Nenghua Power
+- description（158）：Page 3. 104 pre-configured models for hard anodising: current density 2–3.5 A/dm², output 40–80 V, bath −2–5 °C. 104 models from 1 to 1000 kW and 6 to 1200 V,
+- h1：hard anodising rectifiers (104) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/hard-anodizing/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：752；图片：11
 
 ## /scenes/hard-anodizing/
-- title（46）：hard anodising rectifiers (77) - Nenghua Power
-- description（158）：77 pre-configured models for hard anodising: current density 2–3.5 A/dm², output 40–80 V, bath −2–5 °C. 77 models from 1 to 1000 kW and 6 to 1200 V, each with
-- h1：hard anodising rectifiers (77)
+- title（47）：hard anodising rectifiers (104) - Nenghua Power
+- description（158）：104 pre-configured models for hard anodising: current density 2–3.5 A/dm², output 40–80 V, bath −2–5 °C. 104 models from 1 to 1000 kW and 6 to 1200 V, each wi
+- h1：hard anodising rectifiers (104)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/hard-anodizing/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1785；图片：51
+- 词数：1786；图片：51
 
 ## /scenes/magnetic-separation/page-2.html
-- title（60）：magnetic separation rectifiers (50) - page 2 - Nenghua Power
-- description（157）：Page 2. 50 pre-configured models for electromagnetic separation: current density 200–2,000 A coil, output 110–220 V DC, bath coil ≤ 120 °C class B. 50 models
-- h1：magnetic separation rectifiers (50) - page 2
+- title（61）：magnetic separation rectifiers (113) - page 2 - Nenghua Power
+- description（158）：Page 2. 113 pre-configured models for electromagnetic separation: current density 200–2,000 A coil, output 110–220 V DC, bath coil ≤ 120 °C class B. 113 model
+- h1：magnetic separation rectifiers (113) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/magnetic-separation/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：604；图片：5
+- 词数：1802；图片：51
+
+## /scenes/magnetic-separation/page-3.html
+- title（61）：magnetic separation rectifiers (113) - page 3 - Nenghua Power
+- description（158）：Page 3. 113 pre-configured models for electromagnetic separation: current density 200–2,000 A coil, output 110–220 V DC, bath coil ≤ 120 °C class B. 113 model
+- h1：magnetic separation rectifiers (113) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/magnetic-separation/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：995；图片：20
 
 ## /scenes/magnetic-separation/
-- title（51）：magnetic separation rectifiers (50) - Nenghua Power
-- description（158）：50 pre-configured models for electromagnetic separation: current density 200–2,000 A coil, output 110–220 V DC, bath coil ≤ 120 °C class B. 50 models from 1 t
-- h1：magnetic separation rectifiers (50)
+- title（52）：magnetic separation rectifiers (113) - Nenghua Power
+- description（158）：113 pre-configured models for electromagnetic separation: current density 200–2,000 A coil, output 110–220 V DC, bath coil ≤ 120 °C class B. 113 models from 1
+- h1：magnetic separation rectifiers (113)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/magnetic-separation/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1794；图片：51
+- 词数：1795；图片：51
+
+## /scenes/shore-power/
+- title（43）：shore power rectifiers (26) - Nenghua Power
+- description（158）：26 pre-configured models for shore power: current density 200–2000 A, output 400–1000 V, bath −20–50 °C. 26 models from 1 to 1000 kW and 6 to 1200 V, each wit
+- h1：shore power rectifiers (26)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/shore-power/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1208；图片：29
+
+## /scenes/powder-coating/
+- title（46）：powder coating rectifiers (27) - Nenghua Power
+- description（157）：27 pre-configured models for powder coating: current density 10–100 μA per gun, output 60–300 V (gun HV 60–100 kV), bath cure 180–200 °C. 27 models from 1 to
+- h1：powder coating rectifiers (27)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/powder-coating/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1246；图片：30
+
+## /scenes/electrolytic-cleaning/
+- title（48）：electro-cleaning rectifiers (39) - Nenghua Power
+- description（157）：39 pre-configured models for electrolytic cleaning: current density 5–30 A/dm² by line speed, output 6–48 V, bath 50–80 °C. 39 models from 1 to 1000 kW and 6
+- h1：electro-cleaning rectifiers (39)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electrolytic-cleaning/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1510；图片：42
+
+## /scenes/motor-excitation/page-5.html
+- title（60）：machine excitation rectifiers (215) - page 5 - Nenghua Power
+- description（157）：Page 5. 215 pre-configured models for motor and generator excitation: current density 300–1,200 A rotor, output 110–400 V, bath winding ≤ 130 °C class F. 215
+- h1：machine excitation rectifiers (215) - page 5
+- canonical：https://zhengliu.nhpwr.com/en/scenes/motor-excitation/page-5.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1158；图片：26
+
+## /scenes/motor-excitation/page-4.html
+- title（60）：machine excitation rectifiers (215) - page 4 - Nenghua Power
+- description（157）：Page 4. 215 pre-configured models for motor and generator excitation: current density 300–1,200 A rotor, output 110–400 V, bath winding ≤ 130 °C class F. 215
+- h1：machine excitation rectifiers (215) - page 4
+- canonical：https://zhengliu.nhpwr.com/en/scenes/motor-excitation/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1810；图片：51
 
 ## /scenes/motor-excitation/page-2.html
-- title（59）：machine excitation rectifiers (81) - page 2 - Nenghua Power
-- description（158）：Page 2. 81 pre-configured models for motor and generator excitation: current density 300–1,200 A rotor, output 110–400 V, bath winding ≤ 130 °C class F. 81 mo
-- h1：machine excitation rectifiers (81) - page 2
+- title（60）：machine excitation rectifiers (215) - page 2 - Nenghua Power
+- description（157）：Page 2. 215 pre-configured models for motor and generator excitation: current density 300–1,200 A rotor, output 110–400 V, bath winding ≤ 130 °C class F. 215
+- h1：machine excitation rectifiers (215) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/motor-excitation/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1417；图片：36
+- 词数：1810；图片：51
+
+## /scenes/motor-excitation/page-3.html
+- title（60）：machine excitation rectifiers (215) - page 3 - Nenghua Power
+- description（157）：Page 3. 215 pre-configured models for motor and generator excitation: current density 300–1,200 A rotor, output 110–400 V, bath winding ≤ 130 °C class F. 215
+- h1：machine excitation rectifiers (215) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/motor-excitation/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1811；图片：51
 
 ## /scenes/motor-excitation/
-- title（50）：machine excitation rectifiers (81) - Nenghua Power
-- description（158）：81 pre-configured models for motor and generator excitation: current density 300–1,200 A rotor, output 110–400 V, bath winding ≤ 130 °C class F. 81 models fro
-- h1：machine excitation rectifiers (81)
+- title（51）：machine excitation rectifiers (215) - Nenghua Power
+- description（158）：215 pre-configured models for motor and generator excitation: current density 300–1,200 A rotor, output 110–400 V, bath winding ≤ 130 °C class F. 215 models f
+- h1：machine excitation rectifiers (215)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/motor-excitation/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1801；图片：51
+- 词数：1802；图片：51
 
 ## /scenes/electrocoagulation/page-2.html
-- title（59）：electrocoagulation rectifiers (83) - page 2 - Nenghua Power
-- description（157）：Page 2. 83 pre-configured models for electrocoagulation wastewater: current density 10–30 mA/cm², output 10–30 V per cell, bath 10–40 °C. 83 models from 1 to
-- h1：electrocoagulation rectifiers (83) - page 2
+- title（60）：electrocoagulation rectifiers (111) - page 2 - Nenghua Power
+- description（158）：Page 2. 111 pre-configured models for electrocoagulation wastewater: current density 10–30 mA/cm², output 10–30 V per cell, bath 10–40 °C. 111 models from 1 t
+- h1：electrocoagulation rectifiers (111) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/electrocoagulation/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1420；图片：38
+- 词数：1747；图片：51
+
+## /scenes/electrocoagulation/page-3.html
+- title（60）：electrocoagulation rectifiers (111) - page 3 - Nenghua Power
+- description（158）：Page 3. 111 pre-configured models for electrocoagulation wastewater: current density 10–30 mA/cm², output 10–30 V per cell, bath 10–40 °C. 111 models from 1 t
+- h1：electrocoagulation rectifiers (111) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electrocoagulation/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：921；图片：18
 
 ## /scenes/electrocoagulation/
-- title（50）：electrocoagulation rectifiers (83) - Nenghua Power
-- description（157）：83 pre-configured models for electrocoagulation wastewater: current density 10–30 mA/cm², output 10–30 V per cell, bath 10–40 °C. 83 models from 1 to 1000 kW
-- h1：electrocoagulation rectifiers (83)
+- title（51）：electrocoagulation rectifiers (111) - Nenghua Power
+- description（158）：111 pre-configured models for electrocoagulation wastewater: current density 10–30 mA/cm², output 10–30 V per cell, bath 10–40 °C. 111 models from 1 to 1000 k
+- h1：electrocoagulation rectifiers (111)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/electrocoagulation/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1739；图片：51
+- 词数：1740；图片：51
+
+## /scenes/hot-press-sintering/
+- title（51）：hot-press sintering rectifiers (33) - Nenghua Power
+- description（158）：33 pre-configured models for hot-press sintering: current density 60–150 kW by die and element, output 10–60 V, bath 1500–2000 °C. 33 models from 1 to 1000 kW
+- h1：hot-press sintering rectifiers (33)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/hot-press-sintering/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1399；图片：36
+
+## /scenes/mist-eliminator/
+- title（39）：wet ESP rectifiers (25) - Nenghua Power
+- description（158）：25 pre-configured models for electrostatic mist elimination: current density 0.2–1 mA/m², output 40–72 kV, bath flue gas 40–60 °C. 25 models from 1 to 1000 kW
+- h1：wet ESP rectifiers (25)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/mist-eliminator/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1187；图片：28
+
+## /scenes/ion-plating/
+- title（43）：ion plating rectifiers (26) - Nenghua Power
+- description（158）：26 pre-configured models for ion plating: current density 20–100 A arc, 20–200 V bias, output 80–1000 V, bath 200–500 °C substrate. 26 models from 1 to 1000 k
+- h1：ion plating rectifiers (26)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/ion-plating/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1219；图片：29
+
+## /scenes/military-test/
+- title（45）：military test rectifiers (28) - Nenghua Power
+- description（157）：28 pre-configured models for military test: current density mA to kA by test plan, output 1–200 kV, bath −40–55 °C. 28 models from 1 to 1000 kW and 6 to 1200
+- h1：military test rectifiers (28)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/military-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1210；图片：31
+
+## /scenes/ozone-generation/
+- title（43）：ozone cells rectifiers (35) - Nenghua Power
+- description（158）：35 pre-configured models for electrolytic ozone: current density 1–3 A/cm² MEA, output 12–150 V, bath 5–25 °C cell (cooled). 35 models from 1 to 1000 kW and 6
+- h1：ozone cells rectifiers (35)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/ozone-generation/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1447；图片：38
+
+## /scenes/vacuum-melting/
+- title（46）：vacuum melting rectifiers (37) - Nenghua Power
+- description（158）：37 pre-configured models for vacuum melting: current density 2000–8000 A during arc, then by electrode diameter, output 30–600 V, bath 1500–1800 °C. 37 models
+- h1：vacuum melting rectifiers (37)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/vacuum-melting/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1505；图片：40
+
+## /scenes/cathodic-protection/page-5.html
+- title（61）：cathodic protection rectifiers (250) - page 5 - Nenghua Power
+- description（158）：Page 5. 250 pre-configured models for cathodic protection: current density 0.5–2 mA/cm² protection current density, output 10–50 V output, protection potentia
+- h1：cathodic protection rectifiers (250) - page 5
+- canonical：https://zhengliu.nhpwr.com/en/scenes/cathodic-protection/page-5.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1717；图片：51
+
+## /scenes/cathodic-protection/page-4.html
+- title（61）：cathodic protection rectifiers (250) - page 4 - Nenghua Power
+- description（158）：Page 4. 250 pre-configured models for cathodic protection: current density 0.5–2 mA/cm² protection current density, output 10–50 V output, protection potentia
+- h1：cathodic protection rectifiers (250) - page 4
+- canonical：https://zhengliu.nhpwr.com/en/scenes/cathodic-protection/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1718；图片：51
+
+## /scenes/cathodic-protection/page-6.html
+- title（61）：cathodic protection rectifiers (250) - page 6 - Nenghua Power
+- description（158）：Page 6. 250 pre-configured models for cathodic protection: current density 0.5–2 mA/cm² protection current density, output 10–50 V output, protection potentia
+- h1：cathodic protection rectifiers (250) - page 6
+- canonical：https://zhengliu.nhpwr.com/en/scenes/cathodic-protection/page-6.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：803；图片：13
 
 ## /scenes/cathodic-protection/page-2.html
-- title（60）：cathodic protection rectifiers (89) - page 2 - Nenghua Power
-- description（158）：Page 2. 89 pre-configured models for cathodic protection: current density 0.5–2 mA/cm² protection current density, output 10–50 V output, protection potential
-- h1：cathodic protection rectifiers (89) - page 2
+- title（61）：cathodic protection rectifiers (250) - page 2 - Nenghua Power
+- description（158）：Page 2. 250 pre-configured models for cathodic protection: current density 0.5–2 mA/cm² protection current density, output 10–50 V output, protection potentia
+- h1：cathodic protection rectifiers (250) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/cathodic-protection/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1546；图片：44
+- 词数：1717；图片：51
+
+## /scenes/cathodic-protection/page-3.html
+- title（61）：cathodic protection rectifiers (250) - page 3 - Nenghua Power
+- description（158）：Page 3. 250 pre-configured models for cathodic protection: current density 0.5–2 mA/cm² protection current density, output 10–50 V output, protection potentia
+- h1：cathodic protection rectifiers (250) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/cathodic-protection/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1718；图片：51
 
 ## /scenes/cathodic-protection/
-- title（51）：cathodic protection rectifiers (89) - Nenghua Power
-- description（158）：89 pre-configured models for cathodic protection: current density 0.5–2 mA/cm² protection current density, output 10–50 V output, protection potential −0.85 V
-- h1：cathodic protection rectifiers (89)
+- title（52）：cathodic protection rectifiers (250) - Nenghua Power
+- description（157）：250 pre-configured models for cathodic protection: current density 0.5–2 mA/cm² protection current density, output 10–50 V output, protection potential −0.85
+- h1：cathodic protection rectifiers (250)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/cathodic-protection/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1708；图片：51
+- 词数：1709；图片：51
+
+## /scenes/solar-simulator/
+- title（48）：solar simulators rectifiers (29) - Nenghua Power
+- description（158）：29 pre-configured models for solar simulator: current density 1–20 kW lamp supply, output 12–1500 V, bath 25 °C STC. 29 models from 1 to 1000 kW and 6 to 1200
+- h1：solar simulators rectifiers (29)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/solar-simulator/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1289；图片：32
 
 ## /scenes/xenon-uv-curing/page-2.html
 - title（56）：xenon UV curing rectifiers (52) - page 2 - Nenghua Power
@@ -595,45 +1171,54 @@
 - 词数：1853；图片：51
 
 ## /scenes/graphitization-furnace/page-2.html
-- title（62）：graphitising furnaces rectifiers (57) - page 2 - Nenghua Power
-- description（158）：Page 2. 57 pre-configured models for graphitisation furnace: current density 500–5,000 A heater, output 30–100 V, bath 2,500–3,000 °C core. 57 models from 1 t
-- h1：graphitising furnaces rectifiers (57) - page 2
+- title（62）：graphitising furnaces rectifiers (87) - page 2 - Nenghua Power
+- description（158）：Page 2. 87 pre-configured models for graphitisation furnace: current density 500–5,000 A heater, output 30–100 V, bath 2,500–3,000 °C core. 87 models from 1 t
+- h1：graphitising furnaces rectifiers (87) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/graphitization-furnace/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：782；图片：12
+- 词数：1562；图片：42
 
 ## /scenes/graphitization-furnace/
-- title（53）：graphitising furnaces rectifiers (57) - Nenghua Power
-- description（158）：57 pre-configured models for graphitisation furnace: current density 500–5,000 A heater, output 30–100 V, bath 2,500–3,000 °C core. 57 models from 1 to 1000 k
-- h1：graphitising furnaces rectifiers (57)
+- title（53）：graphitising furnaces rectifiers (87) - Nenghua Power
+- description（158）：87 pre-configured models for graphitisation furnace: current density 500–5,000 A heater, output 30–100 V, bath 2,500–3,000 °C core. 87 models from 1 to 1000 k
+- h1：graphitising furnaces rectifiers (87)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/graphitization-furnace/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1790；图片：51
 
+## /scenes/anodizing-alu-profile/page-4.html
+- title（59）：profile anodising rectifiers (163) - page 4 - Nenghua Power
+- description（157）：Page 4. 163 pre-configured models for aluminium profile anodising: current density 1.2–1.8 A/dm², output 15–20 V, bath 18–22 °C. 163 models from 1 to 1000 kW
+- h1：profile anodising rectifiers (163) - page 4
+- canonical：https://zhengliu.nhpwr.com/en/scenes/anodizing-alu-profile/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1037；图片：22
+
 ## /scenes/anodizing-alu-profile/page-2.html
-- title（59）：profile anodising rectifiers (117) - page 2 - Nenghua Power
-- description（157）：Page 2. 117 pre-configured models for aluminium profile anodising: current density 1.2–1.8 A/dm², output 15–20 V, bath 18–22 °C. 117 models from 1 to 1000 kW
-- h1：profile anodising rectifiers (117) - page 2
+- title（59）：profile anodising rectifiers (163) - page 2 - Nenghua Power
+- description（157）：Page 2. 163 pre-configured models for aluminium profile anodising: current density 1.2–1.8 A/dm², output 15–20 V, bath 18–22 °C. 163 models from 1 to 1000 kW
+- h1：profile anodising rectifiers (163) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/anodizing-alu-profile/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1792；图片：51
+- 词数：1793；图片：51
 
 ## /scenes/anodizing-alu-profile/page-3.html
-- title（59）：profile anodising rectifiers (117) - page 3 - Nenghua Power
-- description（157）：Page 3. 117 pre-configured models for aluminium profile anodising: current density 1.2–1.8 A/dm², output 15–20 V, bath 18–22 °C. 117 models from 1 to 1000 kW
-- h1：profile anodising rectifiers (117) - page 3
+- title（59）：profile anodising rectifiers (163) - page 3 - Nenghua Power
+- description（157）：Page 3. 163 pre-configured models for aluminium profile anodising: current density 1.2–1.8 A/dm², output 15–20 V, bath 18–22 °C. 163 models from 1 to 1000 kW
+- h1：profile anodising rectifiers (163) - page 3
 - canonical：https://zhengliu.nhpwr.com/en/scenes/anodizing-alu-profile/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1089；图片：24
+- 词数：1793；图片：51
 
 ## /scenes/anodizing-alu-profile/
-- title（50）：profile anodising rectifiers (117) - Nenghua Power
-- description（158）：117 pre-configured models for aluminium profile anodising: current density 1.2–1.8 A/dm², output 15–20 V, bath 18–22 °C. 117 models from 1 to 1000 kW and 6 to
-- h1：profile anodising rectifiers (117)
+- title（50）：profile anodising rectifiers (163) - Nenghua Power
+- description（158）：163 pre-configured models for aluminium profile anodising: current density 1.2–1.8 A/dm², output 15–20 V, bath 18–22 °C. 163 models from 1 to 1000 kW and 6 to
+- h1：profile anodising rectifiers (163)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/anodizing-alu-profile/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
@@ -657,23 +1242,77 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1913；图片：51
 
+## /scenes/plasma-spraying/
+- title（47）：plasma spraying rectifiers (22) - Nenghua Power
+- description（157）：22 pre-configured models for plasma spraying: current density 300–800 A, output 60–800 V, bath plume 8000–15000 °C. 22 models from 1 to 1000 kW and 6 to 1200
+- h1：plasma spraying rectifiers (22)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/plasma-spraying/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1105；图片：25
+
+## /scenes/sic-heating/
+- title（47）：SiC rod heating rectifiers (35) - Nenghua Power
+- description（158）：35 pre-configured models for silicon carbide rod heating: current density 100–2000 A at 20–100 V, output 20–100 V, bath 1200–1500 °C. 35 models from 1 to 1000
+- h1：SiC rod heating rectifiers (35)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/sic-heating/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1491；图片：38
+
+## /scenes/x-ray-tube/
+- title（43）：X-ray tubes rectifiers (31) - Nenghua Power
+- description（158）：31 pre-configured models for X-ray tube: current density 1–1000 mA, output 20–200 kV, bath anode coolant 30–70 °C. 31 models from 1 to 1000 kW and 6 to 1200 V
+- h1：X-ray tubes rectifiers (31)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/x-ray-tube/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1341；图片：34
+
+## /scenes/locomotive-traction/
+- title（40）：traction rectifiers (36) - Nenghua Power
+- description（158）：36 pre-configured models for locomotive traction: current density 200–2000 A traction, output 750–3000 V, bath −40–70 °C. 36 models from 1 to 1000 kW and 6 to
+- h1：traction rectifiers (36)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/locomotive-traction/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1428；图片：39
+
+## /scenes/electron-beam-melting/
+- title（42）：EB melting rectifiers (27) - Nenghua Power
+- description（158）：27 pre-configured models for electron beam melting: current density 0.1–2 A beam by melt rate, output 30–100 kV, bath melt pool 1700–3000 °C. 27 models from 1
+- h1：EB melting rectifiers (27)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electron-beam-melting/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1249；图片：30
+
 ## /scenes/copper-foil/page-2.html
-- title（52）：copper foil rectifiers (50) - page 2 - Nenghua Power
-- description（157）：Page 2. 50 pre-configured models for copper foil electrodeposition: current density 30–50 A/dm², output 5–7 V, bath 45–55 °C. 50 models from 1 to 1000 kW and
-- h1：copper foil rectifiers (50) - page 2
+- title（52）：copper foil rectifiers (87) - page 2 - Nenghua Power
+- description（157）：Page 2. 87 pre-configured models for copper foil electrodeposition: current density 30–50 A/dm², output 5–7 V, bath 45–55 °C. 87 models from 1 to 1000 kW and
+- h1：copper foil rectifiers (87) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/copper-foil/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：594；图片：5
+- 词数：1482；图片：42
 
 ## /scenes/copper-foil/
-- title（43）：copper foil rectifiers (50) - Nenghua Power
-- description（158）：50 pre-configured models for copper foil electrodeposition: current density 30–50 A/dm², output 5–7 V, bath 45–55 °C. 50 models from 1 to 1000 kW and 6 to 120
-- h1：copper foil rectifiers (50)
+- title（43）：copper foil rectifiers (87) - Nenghua Power
+- description（158）：87 pre-configured models for copper foil electrodeposition: current density 30–50 A/dm², output 5–7 V, bath 45–55 °C. 87 models from 1 to 1000 kW and 6 to 120
+- h1：copper foil rectifiers (87)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/copper-foil/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1692；图片：51
+
+## /scenes/radar-transmitter/
+- title（46）：radar supplies rectifiers (30) - Nenghua Power
+- description（157）：30 pre-configured models for radar transmitter: current density 10 mA–200 A pulse, output 1–200 kV, bath −40–55 °C. 30 models from 1 to 1000 kW and 6 to 1200
+- h1：radar supplies rectifiers (30)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/radar-transmitter/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1256；图片：33
 
 ## /scenes/micro-arc-oxidation/page-2.html
 - title（60）：micro-arc oxidation rectifiers (75) - page 2 - Nenghua Power
@@ -693,23 +1332,41 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1789；图片：51
 
+## /scenes/energy-storage-converter/
+- title（35）：PCS rectifiers (33) - Nenghua Power
+- description（158）：33 pre-configured models for energy storage conversion: current density 100–2000 A charge and discharge, output 48–1000 V, bath −20–50 °C. 33 models from 1 to
+- h1：PCS rectifiers (33)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/energy-storage-converter/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1360；图片：36
+
 ## /scenes/vacuum-coating/page-2.html
-- title（55）：vacuum coating rectifiers (61) - page 2 - Nenghua Power
-- description（158）：Page 2. 61 pre-configured models for vacuum coating: current density 10–200 A per target, output 300–800 V, bath chamber ≤ 200 °C. 61 models from 1 to 1000 kW
-- h1：vacuum coating rectifiers (61) - page 2
+- title（55）：vacuum coating rectifiers (94) - page 2 - Nenghua Power
+- description（158）：Page 2. 94 pre-configured models for vacuum coating: current density 10–200 A per target, output 300–800 V, bath chamber ≤ 200 °C. 94 models from 1 to 1000 kW
+- h1：vacuum coating rectifiers (94) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/vacuum-coating/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：887；图片：16
+- 词数：1745；图片：49
 
 ## /scenes/vacuum-coating/
-- title（46）：vacuum coating rectifiers (61) - Nenghua Power
-- description（158）：61 pre-configured models for vacuum coating: current density 10–200 A per target, output 300–800 V, bath chamber ≤ 200 °C. 61 models from 1 to 1000 kW and 6 t
-- h1：vacuum coating rectifiers (61)
+- title（46）：vacuum coating rectifiers (94) - Nenghua Power
+- description（158）：94 pre-configured models for vacuum coating: current density 10–200 A per target, output 300–800 V, bath chamber ≤ 200 °C. 94 models from 1 to 1000 kW and 6 t
+- h1：vacuum coating rectifiers (94)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/vacuum-coating/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1791；图片：51
+
+## /scenes/hipot-test/
+- title（42）：hipot sets rectifiers (34) - Nenghua Power
+- description（158）：34 pre-configured models for hipot and dielectric test: current density 1–500 mA leakage, output 1–200 kV, bath −10–45 °C. 34 models from 1 to 1000 kW and 6 t
+- h1：hipot sets rectifiers (34)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/hipot-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1389；图片：37
 
 ## /scenes/small-anodizing/page-2.html
 - title（61）：small-part anodising rectifiers (52) - page 2 - Nenghua Power
@@ -738,41 +1395,104 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1371；图片：35
 
+## /scenes/sodium-hypochlorite/page-2.html
+- title（53）：hypochlorite rectifiers (75) - page 2 - Nenghua Power
+- description（158）：Page 2. 75 pre-configured models for sodium hypochlorite generation: current density 15–30 A/dm², output 10–24 V, bath 20–40 °C. 75 models from 1 to 1000 kW a
+- h1：hypochlorite rectifiers (75) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/sodium-hypochlorite/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1216；图片：30
+
 ## /scenes/sodium-hypochlorite/
-- title（44）：hypochlorite rectifiers (47) - Nenghua Power
-- description（157）：47 pre-configured models for sodium hypochlorite generation: current density 15–30 A/dm², output 10–24 V, bath 20–40 °C. 47 models from 1 to 1000 kW and 6 to
-- h1：hypochlorite rectifiers (47)
+- title（44）：hypochlorite rectifiers (75) - Nenghua Power
+- description（157）：75 pre-configured models for sodium hypochlorite generation: current density 15–30 A/dm², output 10–24 V, bath 20–40 °C. 75 models from 1 to 1000 kW and 6 to
+- h1：hypochlorite rectifiers (75)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/sodium-hypochlorite/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1707；图片：50
+- 词数：1735；图片：51
+
+## /scenes/hydrogen/page-2.html
+- title（49）：hydrogen rectifiers (80) - page 2 - Nenghua Power
+- description（158）：Page 2. 80 pre-configured models for hydrogen electrolysis: current density 2–10 kA/m², output 1.7–2.0 V per cell, 200–600 V per stack, bath 80–90 °C alkaline
+- h1：hydrogen rectifiers (80) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/hydrogen/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1290；图片：35
 
 ## /scenes/hydrogen/
-- title（40）：hydrogen rectifiers (42) - Nenghua Power
-- description（158）：42 pre-configured models for hydrogen electrolysis: current density 2–10 kA/m², output 1.7–2.0 V per cell, 200–600 V per stack, bath 80–90 °C alkaline. 42 mod
-- h1：hydrogen rectifiers (42)
+- title（40）：hydrogen rectifiers (80) - Nenghua Power
+- description（158）：80 pre-configured models for hydrogen electrolysis: current density 2–10 kA/m², output 1.7–2.0 V per cell, 200–600 V per stack, bath 80–90 °C alkaline. 80 mod
+- h1：hydrogen rectifiers (80)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/hydrogen/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1511；图片：45
+- 词数：1652；图片：51
+
+## /scenes/copper-electrolysis/page-2.html
+- title（50）：copper EW rectifiers (76) - page 2 - Nenghua Power
+- description（158）：Page 2. 76 pre-configured models for copper electrowinning: current density 280–350 A/m², output 1.8–2.2 V per cell, bath 45–55 °C. 76 models from 1 to 1000 k
+- h1：copper EW rectifiers (76) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/copper-electrolysis/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1217；图片：31
 
 ## /scenes/copper-electrolysis/
-- title（41）：copper EW rectifiers (37) - Nenghua Power
-- description（157）：37 pre-configured models for copper electrowinning: current density 280–350 A/m², output 1.8–2.2 V per cell, bath 45–55 °C. 37 models from 1 to 1000 kW and 6
-- h1：copper EW rectifiers (37)
+- title（41）：copper EW rectifiers (76) - Nenghua Power
+- description（157）：76 pre-configured models for copper electrowinning: current density 280–350 A/m², output 1.8–2.2 V per cell, bath 45–55 °C. 76 models from 1 to 1000 kW and 6
+- h1：copper EW rectifiers (76)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/copper-electrolysis/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1424；图片：40
+- 词数：1691；图片：51
+
+## /scenes/electromagnetic-vibration/
+- title（44）：EM vibration rectifiers (32) - Nenghua Power
+- description（157）：32 pre-configured models for electromagnetic vibration: current density 50–1500 A half-wave, output 24–400 V, bath −20–60 °C. 32 models from 1 to 1000 kW and
+- h1：EM vibration rectifiers (32)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/electromagnetic-vibration/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1364；图片：35
+
+## /scenes/edm/
+- title（35）：EDM rectifiers (35) - Nenghua Power
+- description（158）：35 pre-configured models for EDM: current density 1–100 A peak, output 60–300 V, bath 20–40 °C dielectric. 35 models from 1 to 1000 kW and 6 to 1200 V, each w
+- h1：EDM rectifiers (35)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/edm/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1368；图片：38
+
+## /scenes/sapphire-growth/
+- title（47）：sapphire growth rectifiers (26) - Nenghua Power
+- description（158）：26 pre-configured models for sapphire growth: current density 30–150 kW heating power, output 50–600 V, bath 2050–2100 °C. 26 models from 1 to 1000 kW and 6 t
+- h1：sapphire growth rectifiers (26)
+- canonical：https://zhengliu.nhpwr.com/en/scenes/sapphire-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1209；图片：29
+
+## /scenes/laser-power/page-2.html
+- title（55）：laser supplies rectifiers (79) - page 2 - Nenghua Power
+- description（158）：Page 2. 79 pre-configured models for laser power supply: current density 5–60 A pump, output 500–1,500 V, bath coolant 20–30 °C. 79 models from 1 to 1000 kW a
+- h1：laser supplies rectifiers (79) - page 2
+- canonical：https://zhengliu.nhpwr.com/en/scenes/laser-power/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1356；图片：34
 
 ## /scenes/laser-power/
-- title（46）：laser supplies rectifiers (47) - Nenghua Power
-- description（157）：47 pre-configured models for laser power supply: current density 5–60 A pump, output 500–1,500 V, bath coolant 20–30 °C. 47 models from 1 to 1000 kW and 6 to
-- h1：laser supplies rectifiers (47)
+- title（46）：laser supplies rectifiers (79) - Nenghua Power
+- description（157）：79 pre-configured models for laser power supply: current density 5–60 A pump, output 500–1,500 V, bath coolant 20–30 °C. 79 models from 1 to 1000 kW and 6 to
+- h1：laser supplies rectifiers (79)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/laser-power/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1763；图片：50
+- 词数：1792；图片：51
 
 ## /scenes/hydrometallurgy/
 - title（47）：hydrometallurgy rectifiers (28) - Nenghua Power
@@ -783,23 +1503,41 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1173；图片：31
 
+## /scenes/e-coat/page-4.html
+- title（54）：e-coat lines rectifiers (153) - page 4 - Nenghua Power
+- description（158）：Page 4. 153 pre-configured models for electrophoretic coating: current density 0.5–1.5 A/dm² equivalent, output 150–300 V, bath 28–32 °C bath. 153 models from
+- h1：e-coat lines rectifiers (153) - page 4
+- canonical：https://zhengliu.nhpwr.com/en/scenes/e-coat/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：780；图片：12
+
 ## /scenes/e-coat/page-2.html
-- title（53）：e-coat lines rectifiers (92) - page 2 - Nenghua Power
-- description（158）：Page 2. 92 pre-configured models for electrophoretic coating: current density 0.5–1.5 A/dm² equivalent, output 150–300 V, bath 28–32 °C bath. 92 models from 1
-- h1：e-coat lines rectifiers (92) - page 2
+- title（54）：e-coat lines rectifiers (153) - page 2 - Nenghua Power
+- description（158）：Page 2. 153 pre-configured models for electrophoretic coating: current density 0.5–1.5 A/dm² equivalent, output 150–300 V, bath 28–32 °C bath. 153 models from
+- h1：e-coat lines rectifiers (153) - page 2
 - canonical：https://zhengliu.nhpwr.com/en/scenes/e-coat/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1689；图片：47
+- 词数：1796；图片：51
+
+## /scenes/e-coat/page-3.html
+- title（54）：e-coat lines rectifiers (153) - page 3 - Nenghua Power
+- description（158）：Page 3. 153 pre-configured models for electrophoretic coating: current density 0.5–1.5 A/dm² equivalent, output 150–300 V, bath 28–32 °C bath. 153 models from
+- h1：e-coat lines rectifiers (153) - page 3
+- canonical：https://zhengliu.nhpwr.com/en/scenes/e-coat/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1796；图片：51
 
 ## /scenes/e-coat/
-- title（44）：e-coat lines rectifiers (92) - Nenghua Power
-- description（158）：92 pre-configured models for electrophoretic coating: current density 0.5–1.5 A/dm² equivalent, output 150–300 V, bath 28–32 °C bath. 92 models from 1 to 1000
-- h1：e-coat lines rectifiers (92)
+- title（45）：e-coat lines rectifiers (153) - Nenghua Power
+- description（158）：153 pre-configured models for electrophoretic coating: current density 0.5–1.5 A/dm² equivalent, output 150–300 V, bath 28–32 °C bath. 153 models from 1 to 10
+- h1：e-coat lines rectifiers (153)
 - canonical：https://zhengliu.nhpwr.com/en/scenes/e-coat/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1787；图片：51
+- 词数：1788；图片：51
 
 ## /news/page-41.html
 - title（41）：Technical notes - page 41 - Nenghua Power
@@ -3761,744 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：943；图片：3
-
-## /news/qa/qa-battery-3943-6600.html
-- title（56）：200 A 110 V SCR phase-control for magnetic separation #7
-- description（120）：electromagnetic separation: 200 A 110 V SCR phase-control for magnetic separation #7. 380 A at 300 V DC (150 kW cabinet)
-- h1：200 A 110 V SCR phase-control for magnetic separation #7
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3943-6600.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/qa/qa-alu-1396-5840.html
-- title（54）：Al smelting: how to accept current stability(retrofit)
-- description（150）：aluminium smelting — how to accept current stability (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a
-- h1：Al smelting: how to accept current stability(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1396-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
-
-## /news/qa/qa-plating-2973-1190.html
-- title（60）：3000 A 20 V high-frequency switching for electropolishing #5
-- description（139）：electropolishing: 3000 A 20 V high-frequency switching for electropolishing #5. 62,200 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V high-frequency switching for electropolishing #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2973-1190.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
-
-## /news/qa/qa-h2-2930-3898.html
-- title（60）：4000 A 75 V SCR phase-control for hydrogen: common questions
-- description（124）：hydrogen electrolysis: 4000 A 75 V SCR phase-control for hydrogen: common questions. 6,000 A at 300 V DC (1000 kW x 2 units)
-- h1：4000 A 75 V SCR phase-control for hydrogen: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2930-3898.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/qa/qa-battery-3426-8025.html
-- title（57）：30 A 600 V high-frequency switching for vacuum coating #2
-- description（140）：vacuum coating: 30 A 600 V high-frequency switching for vacuum coating #2. 260 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
-- h1：30 A 600 V high-frequency switching for vacuum coating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3426-8025.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-h2-1506-7736.html
-- title（60）：H2 electrolysis: capacity margin over load current(retrofit)
-- description（150）：water electrolysis for hydrogen — capacity margin over load current (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in t
-- h1：H2 electrolysis: capacity margin over load current(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1506-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/qa/qa-plating-3859-8984.html
-- title（64）：4000 A 24 V IGBT water-cooled for foil etching: common questions
-- description（126）：aluminium foil etching: 4000 A 24 V IGBT water-cooled for foil etching: common questions. 33,800 A at 12 V DC (500 kW cabinet)
-- h1：4000 A 24 V IGBT water-cooled for foil etching: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3859-8984.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/qa/qa-cu-1769-6628.html
-- title（60）：Cu/Zn electrowinning: on-load tap changer or not(multi-tank)
-- description（150）：copper and zinc electrowinning — on-load tap changer or not (multi-tank parallel line): 32,400 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) f
-- h1：Cu/Zn electrowinning: on-load tap changer or not(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1769-6628.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：958；图片：3
-
-## /news/qa/qa-foil-1336-6815.html
-- title（45）：copper foil: water cooling versus air cooling
-- description（150）：copper foil electrodeposition — water cooling versus air cooling: 21,300 A at 6 V (150 kW single cabinet) for a 532 dm² load at 40.0, with process win
-- h1：copper foil: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1336-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/qa/qa-battery-3948-9033.html
-- title（56）：100 A 220 V SCR phase-control for magnetic separation #3
-- description（147）：electromagnetic separation: 100 A 220 V SCR phase-control for magnetic separation #3. 140 A at 300 V DC (50 kW cabinet), sized at 200–2,000 A coil.
-- h1：100 A 220 V SCR phase-control for magnetic separation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3948-9033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-pcb-1887-3284.html
-- title（63）：PCB plating: ripple target(multi-tank) - Rectifier Power Supply
-- description（150）：PCB copper plating — ripple target (multi-tank parallel line): 4,300 A at 18 V (100 kW single cabinet) for a 1219 dm² load at 3.5, with process window
-- h1：PCB plating: ripple target(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1887-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/qa/qa-battery-3350-1509.html
-- title（55）：200 A 350 V SCR phase-control for resistance heating #2
-- description（140）：resistance heating: 200 A 350 V SCR phase-control for resistance heating #2. 170 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
-- h1：200 A 350 V SCR phase-control for resistance heating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3350-1509.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-plating-1156-1094.html
-- title（65）：plating: how to accept current stability - Rectifier Power Supply
-- description（150）：hardware electroplating — how to accept current stability: 6,700 A at 12 V (100 kW single cabinet) for a 1672 dm² load at 4.0, with process window, se
-- h1：plating: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1156-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/qa/qa-cu-1761-3284.html
-- title（47）：Cu/Zn electrowinning: ripple target(multi-tank)
-- description（150）：copper and zinc electrowinning — ripple target (multi-tank parallel line): 14,800 A at 200 V (1000 kW × 3 cabinets (3,000 kW in total)) for a 47 m² lo
-- h1：Cu/Zn electrowinning: ripple target(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1761-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/qa/qa-h2-1086-7976.html
-- title（65）：H2 electrolysis: 6-pulse versus 12-pulse - Rectifier Power Supply
-- description（150）：water electrolysis for hydrogen — 6-pulse versus 12-pulse: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with pr
-- h1：H2 electrolysis: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1086-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/qa/qa-h2-1841-393.html
-- title（64）：H2 electrolysis: sharing one rectifier between tanks(multi-tank)
-- description（150）：water electrolysis for hydrogen — sharing one rectifier between tanks (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in
-- h1：H2 electrolysis: sharing one rectifier between tanks(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1841-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-cu-3156-7769.html
-- title（60）：10000 A 280 V IGBT water-cooled for manganese electrowinning
-- description（128）：manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese electrowinning. 36,800 A at 200 V DC (1000 kW x 8 units)
-- h1：10000 A 280 V IGBT water-cooled for manganese electrowinning
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3156-7769.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-plating-3259-9350.html
-- title（52）：5000 A 12 V high-frequency switching for hard chrome
-- description（134）：hard chrome plating: 5000 A 12 V high-frequency switching for hard chrome. 48,700 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
-- h1：5000 A 12 V high-frequency switching for hard chrome
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3259-9350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/qa/qa-battery-2169-5164.html
-- title（52）：3000 A 40 V SCR phase-control for crystal growing #2
-- description（150）：single-crystal furnace heating: 3000 A 40 V SCR phase-control for crystal growing #2. 120 A at 300 V DC (50 kW cabinet), sized at 1,000–6,000 A heater
-- h1：3000 A 40 V SCR phase-control for crystal growing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2169-5164.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-plating-2366-2490.html
-- title（54）：1500 A 15 V modular for hypochlorite: common questions
-- description（123）：sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: common questions. 8,600 A at 12 V DC (100 kW cabinet)
-- h1：1500 A 15 V modular for hypochlorite: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2366-2490.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/qa/qa-battery-2326-4851.html
-- title（55）：50 A 600 V IGBT water-cooled for micro-arc oxidation #5
-- description（134）：micro-arc oxidation: 50 A 600 V IGBT water-cooled for micro-arc oxidation #5. 360 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
-- h1：50 A 600 V IGBT water-cooled for micro-arc oxidation #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2326-4851.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/qa/qa-foil-1331-1420.html
-- title（51）：copper foil: ripple target - Rectifier Power Supply
-- description（150）：copper foil electrodeposition — ripple target: 13,900 A at 6 V (100 kW single cabinet) for a 347 dm² load at 40.0, with process window, settings and a
-- h1：copper foil: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1331-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/qa/qa-pcb-1581-7736.html
-- title（56）：PCB plating: capacity margin over load current(retrofit)
-- description（149）：PCB copper plating — capacity margin over load current (legacy rectifier retrofit): 2,900 A at 18 V (50 kW single cabinet) for a 817 dm² load at 3.5,
-- h1：PCB plating: capacity margin over load current(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1581-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-pcb-2004-4159.html
-- title（54）：500 A 12 V high-frequency switching for PCB plating #2
-- description（149）：PCB plating: 500 A 12 V high-frequency switching for PCB plating #2. 380 A at 18 V DC (10 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole.
-- h1：500 A 12 V high-frequency switching for PCB plating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-2004-4159.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-pcb-1191-1740.html
-- title（48）：PCB plating: sharing one rectifier between tanks
-- description（150）：PCB copper plating — sharing one rectifier between tanks: 1,500 A at 18 V (30 kW single cabinet) for a 427 dm² load at 3.5, with process window, setti
-- h1：PCB plating: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1191-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/qa/qa-ec-1256-6815.html
-- title（52）：electrocoagulation: water cooling versus air cooling
-- description（149）：electrochemical water treatment — water cooling versus air cooling: 7,300 A at 60 V (500 kW single cabinet) for a 3672 dm² load at 20.0, with process
-- h1：electrocoagulation: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1256-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-alu-1391-3363.html
-- title（58）：Al smelting: sharing one rectifier between tanks(retrofit)
-- description（150）：aluminium smelting — sharing one rectifier between tanks (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) f
-- h1：Al smelting: sharing one rectifier between tanks(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1391-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/qa/qa-battery-2156-6683.html
-- title（52）：4000 A 36 V SCR phase-control for crystal growing #2
-- description（150）：single-crystal furnace heating: 4000 A 36 V SCR phase-control for crystal growing #2. 250 A at 300 V DC (75 kW cabinet), sized at 1,000–6,000 A heater
-- h1：4000 A 36 V SCR phase-control for crystal growing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2156-6683.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-battery-3566-9940.html
-- title（59）：25 A 800 V pulse for magnetron sputtering: common questions
-- description（147）：magnetron sputtering: 25 A 800 V pulse for magnetron sputtering: common questions. 280 A at 300 V DC (100 kW cabinet), sized at 5–100 A per target.
-- h1：25 A 800 V pulse for magnetron sputtering: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3566-9940.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-plating-3073-2517.html
-- title（56）：1000 A 12 V SCR phase-control for electrolytic stripping
-- description（135）：electrolytic stripping: 1000 A 12 V SCR phase-control for electrolytic stripping. 530 A at 12 V DC (5 kW cabinet), sized at 3–10 A/dm².
-- h1：1000 A 12 V SCR phase-control for electrolytic stripping
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3073-2517.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/qa/qa-anodizing-1211-1420.html
-- title（49）：anodising: ripple target - Rectifier Power Supply
-- description（150）：aluminium anodising — ripple target: 1,100 A at 18 V (20 kW single cabinet) for a 757 dm² load at 1.5, with process window, settings and acceptance cr
-- h1：anodising: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1211-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
-
-## /news/qa/qa-h2-1825-3284.html
-- title（42）：H2 electrolysis: ripple target(multi-tank)
-- description（150）：water electrolysis for hydrogen — ripple target (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² lo
-- h1：H2 electrolysis: ripple target(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1825-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/qa/qa-anodizing-1236-1094.html
-- title（42）：anodising: how to accept current stability
-- description（150）：aluminium anodising — how to accept current stability: 2,500 A at 18 V (50 kW single cabinet) for a 1682 dm² load at 1.5, with process window, setting
-- h1：anodising: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1236-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-pcb-1196-1094.html
-- title（44）：PCB plating: how to accept current stability
-- description（149）：PCB copper plating — how to accept current stability: 2,100 A at 18 V (50 kW single cabinet) for a 612 dm² load at 3.5, with process window, settings
-- h1：PCB plating: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1196-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-foil-3234-5623.html
-- title（47）：300 A 12 V IGBT water-cooled for electroforming
-- description（120）：electroforming: 300 A 12 V IGBT water-cooled for electroforming. 1,400 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V IGBT water-cooled for electroforming
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3234-5623.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/qa/qa-pcb-1186-7733.html
-- title（46）：PCB plating: capacity margin over load current
-- description（149）：PCB copper plating — capacity margin over load current: 850 A at 18 V (20 kW single cabinet) for a 242 dm² load at 3.5, with process window, settings
-- h1：PCB plating: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1186-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-battery-2819-4279.html
-- title（57）：100 A 600 V modular for burn-in testing: common questions
-- description（139）：burn-in testing: 100 A 600 V modular for burn-in testing: common questions. 170 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
-- h1：100 A 600 V modular for burn-in testing: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2819-4279.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/qa/qa-plating-2244-9476.html
-- title（52）：100 A 30 V SCR phase-control for lab electrolysis #2
-- description（140）：laboratory electrolysis: 100 A 30 V SCR phase-control for lab electrolysis #2. 8,700 A at 12 V DC (100 kW cabinet), sized at 0.1–100 mA/cm².
-- h1：100 A 30 V SCR phase-control for lab electrolysis #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2244-9476.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-battery-3460-1154.html
-- title（58）：10 A 1000 V high-frequency switching for vacuum coating #5
-- description（140）：vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #5. 100 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
-- h1：10 A 1000 V high-frequency switching for vacuum coating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3460-1154.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-ec-3917-7033.html
-- title（60）：100 A 24 V modular for cathodic protection: common questions
-- description（149）：cathodic protection: 100 A 24 V modular for cathodic protection: common questions. 280 A at 60 V DC (20 kW cabinet), sized at 0.5–2 mA/cm² protection
-- h1：100 A 24 V modular for cathodic protection: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3917-7033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/qa/qa-foil-1321-8624.html
-- title（46）：copper foil: rectifier versus switching supply
-- description（150）：copper foil electrodeposition — rectifier versus switching supply: 19,100 A at 6 V (150 kW single cabinet) for a 477 dm² load at 40.0, with process wi
-- h1：copper foil: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1321-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-cu-1777-393.html
-- title（69）：Cu/Zn electrowinning: sharing one rectifier between tanks(multi-tank)
-- description（150）：copper and zinc electrowinning — sharing one rectifier between tanks (multi-tank parallel line): 50,100 A at 200 V (1000 kW × 11 cabinets (11,000 kW i
-- h1：Cu/Zn electrowinning: sharing one rectifier between tanks(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1777-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：963；图片：3
-
-## /news/qa/qa-anodizing-1201-8624.html
-- title（44）：anodising: rectifier versus switching supply
-- description（150）：aluminium anodising — rectifier versus switching supply: 580 A at 18 V (10 kW single cabinet) for a 387 dm² load at 1.5, with process window, settings
-- h1：anodising: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1201-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-battery-3592-251.html
-- title（51）：10000 A 30 V SCR phase-control for rare-earth EW #2
-- description（141）：rare-earth electrolysis: 10000 A 30 V SCR phase-control for rare-earth EW #2. 320 A at 300 V DC (100 kW cabinet), sized at 20–60 kA per cell.
-- h1：10000 A 30 V SCR phase-control for rare-earth EW #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3592-251.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-battery-2623-1103.html
-- title（62）：500 A 100 V modular for battery pack testing: common questions
-- description（120）：battery pack testing: 500 A 100 V modular for battery pack testing: common questions. 320 A at 300 V DC (100 kW cabinet)
-- h1：500 A 100 V modular for battery pack testing: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2623-1103.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-pcb-1884-5118.html
-- title（48）：PCB plating: 6-pulse versus 12-pulse(multi-tank)
-- description（150）：PCB copper plating — 6-pulse versus 12-pulse (multi-tank parallel line): 3,900 A at 18 V (75 kW single cabinet) for a 1108 dm² load at 3.5, with proce
-- h1：PCB plating: 6-pulse versus 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1884-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-alu-1733-747.html
-- title（57）：Al smelting: water cooling versus air cooling(multi-tank)
-- description（150）：aluminium smelting — water cooling versus air cooling (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a
-- h1：Al smelting: water cooling versus air cooling(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1733-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/qa/qa-pcb-1161-8624.html
-- title（46）：PCB plating: rectifier versus switching supply
-- description（150）：PCB copper plating — rectifier versus switching supply: 3,100 A at 18 V (75 kW single cabinet) for a 877 dm² load at 3.5, with process window, setting
-- h1：PCB plating: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1161-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/qa/qa-h2-1496-3043.html
-- title（59）：H2 electrolysis: water cooling versus air cooling(retrofit)
-- description（150）：water electrolysis for hydrogen — water cooling versus air cooling (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in to
-- h1：H2 electrolysis: water cooling versus air cooling(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1496-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-chlor-1471-3363.html
-- title（59）：chlor-alkali: sharing one rectifier between tanks(retrofit)
-- description（150）：chlor-alkali electrolysis — sharing one rectifier between tanks (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in tota
-- h1：chlor-alkali: sharing one rectifier between tanks(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1471-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/qa/qa-plating-2960-6903.html
-- title（53）：3000 A 20 V IGBT water-cooled for electropolishing #2
-- description（132）：electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing #2. 49,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V IGBT water-cooled for electropolishing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2960-6903.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
-
-## /news/qa/qa-battery-3437-9156.html
-- title（53）：20 A 800 V pulse for vacuum coating: common questions
-- description（135）：vacuum coating: 20 A 800 V pulse for vacuum coating: common questions. 100 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
-- h1：20 A 800 V pulse for vacuum coating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3437-9156.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/qa/qa-battery-1956-5118.html
-- title（54）：battery formation: 6-pulse versus 12-pulse(multi-tank)
-- description（150）：battery formation and cycling — 6-pulse versus 12-pulse (multi-tank parallel line): 330 A at 300 V (100 kW single cabinet) for a 36 通道 load at 0.1, wi
-- h1：battery formation: 6-pulse versus 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1956-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-cu-1011-1420.html
-- title（60）：Cu/Zn electrowinning: ripple target - Rectifier Power Supply
-- description（150）：copper and zinc electrowinning — ripple target: 24,300 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 77 m² load at 315.0, with process w
-- h1：Cu/Zn electrowinning: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1011-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-h2-2949-459.html
-- title（61）：3000 A 100 V IGBT water-cooled for hydrogen: common questions
-- description（126）：hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: common questions. 12,000 A at 300 V DC (1000 kW x 4 units)
-- h1：3000 A 100 V IGBT water-cooled for hydrogen: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2949-459.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-chlor-2432-6237.html
-- title（51）：16000 A 500 V IGBT water-cooled for chlor-alkali #2
-- description（140）：chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali #2. 9,000 A at 400 V DC (1000 kW x 4 units), sized at 3–6 kA/m².
-- h1：16000 A 500 V IGBT water-cooled for chlor-alkali #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-2432-6237.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-alu-1361-8582.html
-- title（56）：Al smelting: rectifier versus switching supply(retrofit)
-- description（150）：aluminium smelting — rectifier versus switching supply (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
-- h1：Al smelting: rectifier versus switching supply(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1361-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/qa/qa-foil-1701-3043.html
-- title（55）：copper foil: water cooling versus air cooling(retrofit)
-- description（150）：copper foil electrodeposition — water cooling versus air cooling (legacy rectifier retrofit): 21,500 A at 6 V (150 kW single cabinet) for a 537 dm² lo
-- h1：copper foil: water cooling versus air cooling(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1701-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/qa/qa-alu-1371-8.html
-- title（61）：Al smelting: ripple target(retrofit) - Rectifier Power Supply
-- description（150）：aluminium smelting — ripple target (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8,
-- h1：Al smelting: ripple target(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1371-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/qa/qa-battery-1681-3363.html
-- title（64）：battery formation: sharing one rectifier between tanks(retrofit)
-- description（150）：battery formation and cycling — sharing one rectifier between tanks (legacy rectifier retrofit): 350 A at 300 V (100 kW single cabinet) for a 55 通道 lo
-- h1：battery formation: sharing one rectifier between tanks(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1681-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
-
-## /news/qa/qa-battery-2655-9393.html
-- title（56）：200 A 3 V high-frequency switching for cell formation #3
-- description（132）：battery formation: 200 A 3 V high-frequency switching for cell formation #3. 140 A at 300 V DC (50 kW cabinet), sized at 0.05–0.2 C.
-- h1：200 A 3 V high-frequency switching for cell formation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2655-9393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/qa/qa-battery-2666-5507.html
-- title（57）：100 A 5 V modular for battery formation: common questions
-- description（134）：battery formation: 100 A 5 V modular for battery formation: common questions. 280 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
-- h1：100 A 5 V modular for battery formation: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2666-5507.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-battery-1665-8.html
-- title（42）：battery formation: ripple target(retrofit)
-- description（150）：battery formation and cycling — ripple target (legacy rectifier retrofit): 140 A at 300 V (50 kW single cabinet) for a 87 通道 load at 0.1, with process
-- h1：battery formation: ripple target(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1665-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
-
-## /news/qa/qa-plating-1146-7733.html
-- title（42）：plating: capacity margin over load current
-- description（150）：hardware electroplating — capacity margin over load current: 5,200 A at 12 V (75 kW single cabinet) for a 1302 dm² load at 4.0, with process window, s
-- h1：plating: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1146-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/qa/qa-pcb-1171-1420.html
-- title（51）：PCB plating: ripple target - Rectifier Power Supply
-- description（150）：PCB copper plating — ripple target: 4,400 A at 18 V (100 kW single cabinet) for a 1247 dm² load at 3.5, with process window, settings and acceptance c
-- h1：PCB plating: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1171-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-foil-3238-7666.html
-- title（57）：300 A 12 V high-frequency switching for electroforming #2
-- description（130）：electroforming: 300 A 12 V high-frequency switching for electroforming #2. 2,300 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V high-frequency switching for electroforming #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3238-7666.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-chlor-1441-8582.html
-- title（57）：chlor-alkali: rectifier versus switching supply(retrofit)
-- description（150）：chlor-alkali electrolysis — rectifier versus switching supply (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)
-- h1：chlor-alkali: rectifier versus switching supply(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1441-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-plating-1861-747.html
-- title（53）：plating: water cooling versus air cooling(multi-tank)
-- description（150）：hardware electroplating — water cooling versus air cooling (multi-tank parallel line): 5,200 A at 12 V (75 kW single cabinet) for a 1297 dm² load at 4
-- h1：plating: water cooling versus air cooling(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1861-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/qa/qa-chlor-1476-5840.html
-- title（55）：chlor-alkali: how to accept current stability(retrofit)
-- description（150）：chlor-alkali electrolysis — how to accept current stability (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) f
-- h1：chlor-alkali: how to accept current stability(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1476-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/qa/qa-chlor-1446-2697.html
-- title（47）：chlor-alkali: 6-pulse versus 12-pulse(retrofit)
-- description（150）：chlor-alkali electrolysis — 6-pulse versus 12-pulse (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m
-- h1：chlor-alkali: 6-pulse versus 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1446-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-alu-1381-2510.html
-- title（49）：Al smelting: on-load tap changer or not(retrofit)
-- description（150）：aluminium smelting — on-load tap changer or not (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m²
-- h1：Al smelting: on-load tap changer or not(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1381-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
-
-## /news/qa/qa-foil-1346-7733.html
-- title（46）：copper foil: capacity margin over load current
-- description（150）：copper foil electrodeposition — capacity margin over load current: 16,100 A at 6 V (100 kW single cabinet) for a 402 dm² load at 40.0, with process wi
-- h1：copper foil: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1346-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/qa/qa-plating-2235-6701.html
-- title（59）：800 A 12 V high-frequency switching for plastics plating #3
-- description（149）：plating on plastics: 800 A 12 V high-frequency switching for plastics plating #3. 2,800 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless,
-- h1：800 A 12 V high-frequency switching for plastics plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2235-6701.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
-
-## /news/qa/qa-ec-1266-7733.html
-- title（53）：electrocoagulation: capacity margin over load current
-- description（150）：electrochemical water treatment — capacity margin over load current: 280 A at 60 V (20 kW single cabinet) for a 142 dm² load at 20.0, with process win
-- h1：electrocoagulation: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1266-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/qa/qa-ec-3911-6358.html
-- title（55）：100 A 24 V SCR phase-control for cathodic protection #2
-- description（150）：cathodic protection: 100 A 24 V SCR phase-control for cathodic protection #2. 250 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protection curre
-- h1：100 A 24 V SCR phase-control for cathodic protection #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3911-6358.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/qa/qa-plating-3291-4513.html
-- title（59）：2000 A 18 V pulse for hard chrome plating: common questions
-- description（121）：hard chrome plating: 2000 A 18 V pulse for hard chrome plating: common questions. 102,000 A at 12 V DC (800 kW x 2 units)
-- h1：2000 A 18 V pulse for hard chrome plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3291-4513.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-plating-1857-3284.html
-- title（59）：plating: ripple target(multi-tank) - Rectifier Power Supply
-- description（150）：hardware electroplating — ripple target (multi-tank parallel line): 4,600 A at 12 V (75 kW single cabinet) for a 1149 dm² load at 4.0, with process wi
-- h1：plating: ripple target(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1857-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-pcb-1166-7976.html
-- title（61）：PCB plating: 6-pulse versus 12-pulse - Rectifier Power Supply
-- description（150）：PCB copper plating — 6-pulse versus 12-pulse: 3,700 A at 18 V (75 kW single cabinet) for a 1062 dm² load at 3.5, with process window, settings and acc
-- h1：PCB plating: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1166-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-battery-1677-7736.html
-- title（62）：battery formation: capacity margin over load current(retrofit)
-- description（150）：battery formation and cycling — capacity margin over load current (legacy rectifier retrofit): 300 A at 300 V (100 kW single cabinet) for a 27 通道 load
-- h1：battery formation: capacity margin over load current(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1677-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：964；图片：3
-
-## /news/qa/qa-pcb-1890-747.html
-- title（57）：PCB plating: water cooling versus air cooling(multi-tank)
-- description（149）：PCB copper plating — water cooling versus air cooling (multi-tank parallel line): 4,700 A at 18 V (100 kW single cabinet) for a 1330 dm² load at 3.5,
-- h1：PCB plating: water cooling versus air cooling(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1890-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/page-6.html
-- title（42）：Technical Q&amp;A - page 6 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 6, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 6
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-6.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2044；图片：3
-
-## /news/qa/qa-plating-3854-1952.html
-- title（64）：5000 A 20 V IGBT water-cooled for foil etching: common questions
-- description（126）：aluminium foil etching: 5000 A 20 V IGBT water-cooled for foil etching: common questions. 31,500 A at 12 V DC (500 kW cabinet)
-- h1：5000 A 20 V IGBT water-cooled for foil etching: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3854-1952.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24

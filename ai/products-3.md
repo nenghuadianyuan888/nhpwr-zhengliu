@@ -1,4 +1,4 @@
-# 整流电源 — products (3/14)
+# 整流电源 — products (3/20)
 
 ## 1.5kV3A能量回馈整流电源 军工试验专用（NH-MIL1500-3000mA）
 - 网址: https://zhengliu.nhpwr.com/products/military-test/nh-mil1500-3000ma.html

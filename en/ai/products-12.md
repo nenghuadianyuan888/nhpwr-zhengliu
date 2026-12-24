@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (12/14)
+# Rectifier Power Supply — products (12/20)
 
 ## 20 V 3000 A electropolishing rectifier (NH-MET20-3000-15)
 - URL: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-15.html

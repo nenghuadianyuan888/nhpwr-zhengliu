@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (3/14)
+# Rectifier Power Supply — products (3/20)
 
 ## 4.5 kW 1500 V / 3 A Military Test Rectifiers (NH-MIL1500-3000mA)
 - URL: https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1500-3000ma.html

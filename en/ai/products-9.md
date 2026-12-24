@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (9/14)
+# Rectifier Power Supply — products (9/20)
 
 ## 18 V 800 A PCB plating rectifier (NH-PLT18-800-6)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-6.html

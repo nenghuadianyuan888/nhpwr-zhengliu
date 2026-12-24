@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (13/14)
+# Rectifier Power Supply — products (13/20)
 
 ## 18 V 2000 A hard chrome rectifier (NH-PLT18-2000-36)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-36.html

@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (4/14)
+# Rectifier Power Supply — products (4/20)
 
 ## 300 kW 150 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR150-2000)
 - URL: https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000.html

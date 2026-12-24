@@ -1,4 +1,4 @@
-# 整流电源 — products (14/14)
+# 整流电源 — products (14/20)
 
 ## 等离子电源 800V/80A 64kW 脉冲机型（NH-VAC800-80-21）
 - 网址: https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-80-21.html

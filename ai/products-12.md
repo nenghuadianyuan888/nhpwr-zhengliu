@@ -1,4 +1,4 @@
-# 整流电源 — products (12/14)
+# 整流电源 — products (12/20)
 
 ## 电解抛光高频开关整流电源 20V/3000A 可编程工艺段（NH-MET20-3000-15）
 - 网址: https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met20-3000-15.html

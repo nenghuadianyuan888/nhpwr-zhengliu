@@ -1,4 +1,4 @@
-# 整流电源 — products (10/14)
+# 整流电源 — products (10/20)
 
 ## 3kW 高频开关整流电源 实验电源 60V/50A 连续满载运行（NH-RSC60-50-18）
 - 网址: https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-18.html

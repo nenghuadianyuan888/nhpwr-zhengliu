@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (1/14)
+# Rectifier Power Supply — products (1/20)
 
 ## 1 kW 12 V SCR Rectifier Power Supply (NH-SCR0001-12)
 - URL: https://zhengliu.nhpwr.com/en/products/scr-rectifier/nh-scr0001-12.html

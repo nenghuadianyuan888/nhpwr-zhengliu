@@ -1,4 +1,4 @@
-# 整流电源 — products (7/14)
+# 整流电源 — products (7/20)
 
 ## 电子束熔炼用50V5000A数字化整流电源（NH-CRY50-5000-2）
 - 网址: https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-2.html

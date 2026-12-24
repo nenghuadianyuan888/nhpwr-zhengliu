@@ -6,7 +6,7 @@
 公司：济南能华机电设备有限公司，地址：济南市高新区联合财富广场1号楼1506，电话：0531-68684888，邮箱：18766446695@163.com
 
 ## 产品
-- 产品总览：https://zhengliu.nhpwr.com/en/products/（7000 个型号，6 V–200 kV，10 mA–30 kA）
+- 产品总览：https://zhengliu.nhpwr.com/en/products/（10000 个型号，6 V–200 kV，10 mA–30 kA）
 - 可控硅整流电源：https://zhengliu.nhpwr.com/en/products/scr-rectifier/ — 晶闸管相控整流，6/12 脉波可选，过载能力强，适合电解与重载电镀
 - 高频开关整流电源：https://zhengliu.nhpwr.com/en/products/high-frequency/ — IGBT 软开关，纹波 ≤0.5%，效率 96%，体积小、动态响应快
 - 电解整流电源：https://zhengliu.nhpwr.com/en/products/electrolysis/ — 有载调压 + 相控整流，系列电流稳流精度 ±0.5%，服务铝、铜、氯碱与制氢

@@ -1,4 +1,742 @@
-# 整流电源 — seo-pages (6/30)
+# 整流电源 — seo-pages (6/36)
+
+## /news/guide/guide-plating-3268-1142.html
+- title（38）：硬铬电镀电源工艺匹配：12V/5000A 脉冲整流电源调试要点 - 整流电源
+- description（111）：电镀硬铬·硬铬电镀电源工艺匹配：12V/5000A 脉冲整流电源调试要点：63,700 A / 12 V（800 kW 单柜），按 1416 dm²、电流密度 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：硬铬电镀电源工艺匹配：12V/5000A 脉冲整流电源调试要点
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3268-1142.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：420；图片：3
+
+## /news/guide/guide-h2-1636-3841.html
+- title（41）：从效率与功率因数（老整流柜改造）看水电解制氢整流电源的容量与型号选择 - 整流电源
+- description（101）：水电解制氢 · 效率与功率因数（老整流柜改造）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
+- h1：从效率与功率因数（老整流柜改造）看水电解制氢整流电源的容量与型号选择
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-h2-1636-3841.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：428；图片：3
+
+## /news/guide/guide-battery-2325-3465.html
+- title（32）：30kW级微弧氧化整流电源：600V/50A怎么选 - 整流电源
+- description（97）：微弧氧化·30kW级微弧氧化整流电源：600V/50A怎么选：340 A / 300 V（100 kW 单柜），按 59 路负载、5–15 A/dm² 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：30kW级微弧氧化整流电源：600V/50A怎么选
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2325-3465.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：411；图片：3
+
+## /news/guide/guide-cu-3122-116.html
+- title（32）：从200V/10000A看电解铜整流电源的选型逻辑 - 整流电源
+- description（112）：电解铜·从200V/10000A看电解铜整流电源的选型逻辑：54,800 A / 200 V（单柜 1000 kW × 11 台），按 174 m²、电流密度 280–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
+- h1：从200V/10000A看电解铜整流电源的选型逻辑
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-3122-116.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：425；图片：3
+
+## /news/guide/guide-battery-3472-442.html
+- title（35）：大功率真空镀膜整流柜技术解析：1000V/10A方案设计 - 整流电源
+- description（101）：真空镀膜·大功率真空镀膜整流柜技术解析：1000V/10A方案设计：260 A / 300 V（100 kW 单柜），按 24 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：大功率真空镀膜整流柜技术解析：1000V/10A方案设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3472-442.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：423；图片：3
+
+## /news/guide/guide-battery-5315-6125.html
+- title（28）：220V30A三相整流电源 光伏用高效整流 - 整流电源
+- description（62）：220V30A三相整流电源 光伏用高效整流：220 V / 30 A，标称 6.60 kW，含工艺窗口、容量核算与验收要点。
+- h1：220V30A三相整流电源 光伏用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5315-6125.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：462；图片：3
+
+## /news/guide/guide-battery-4932-6083.html
+- title（30）：72V1500A水冷整流电源 热处理用高效整流 - 整流电源
+- description（65）：72V1500A水冷整流电源 热处理用高效整流：72 V / 1,500 A，标称 108 kW，含工艺窗口、容量核算与验收要点。
+- h1：72V1500A水冷整流电源 热处理用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4932-6083.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：471；图片：3
+
+## /news/guide/guide-pcb-1712-8705.html
+- title（36）：PCB 电镀铜整流电源怎么选（过载能力（老整流柜改造）篇） - 整流电源
+- description（81）：PCB 电镀铜 · 过载能力（老整流柜改造）：3,400 A / 18 V（75 kW 单柜），按 984 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
+- h1：PCB 电镀铜整流电源怎么选（过载能力（老整流柜改造）篇）
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-1712-8705.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：431；图片：3
+
+## /news/guide/guide-cu-4900-3431.html
+- title（28）：60V800A水冷整流电源 电解用高效整流 - 整流电源
+- description（60）：60V800A水冷整流电源 电解用高效整流：60 V / 800 A，标称 48 kW，含工艺窗口、容量核算与验收要点。
+- h1：60V800A水冷整流电源 电解用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-4900-3431.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：469；图片：3
+
+## /news/guide/guide-anodizing-1295-3407.html
+- title（28）：铝型材阳极氧化整流电源怎么选（多槽共用篇） - 整流电源
+- description（74）：铝型材阳极氧化 · 多槽共用：2,100 A / 18 V（50 kW 单柜），按 1415 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
+- h1：铝型材阳极氧化整流电源怎么选（多槽共用篇）
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-1295-3407.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：413；图片：3
+
+## /news/guide/guide-battery-4346-5886.html
+- title（31）：380V150A可控硅整流电源 电容器用高效整流 - 整流电源
+- description（64）：380V150A可控硅整流电源 电容器用高效整流：380 V / 150 A，标称 57 kW，含工艺窗口、容量核算与验收要点。
+- h1：380V150A可控硅整流电源 电容器用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4346-5886.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：457；图片：3
+
+## /news/guide/guide-pcb-1973-8867.html
+- title（33）：PCB电镀用18V/800A直流电源的散热与防护设计 - 整流电源
+- description（118）：PCB电镀·PCB电镀用18V/800A直流电源的散热与防护设计：1,800 A / 18 V（30 kW 单柜），按 521 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：PCB电镀用18V/800A直流电源的散热与防护设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-1973-8867.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：426；图片：3
+
+## /news/guide/guide-battery-3467-8904.html
+- title（36）：整流柜在真空镀膜中的功率因数高设计：1000V/10A实例 - 整流电源
+- description（101）：真空镀膜·整流柜在真空镀膜中的功率因数高设计：1000V/10A实例：190 A / 300 V（75 kW 单柜），按 61 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：整流柜在真空镀膜中的功率因数高设计：1000V/10A实例
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3467-8904.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：416；图片：3
+
+## /news/guide/guide-battery-2835-5780.html
+- title（36）：解析电源老化测试整流柜：1000V/50A 模块化方案对比 - 整流电源
+- description（103）：电源老化测试·解析电源老化测试整流柜：1000V/50A 模块化方案对比：380 A / 300 V（150 kW 单柜），按 29 路负载、单通道 5–50 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：解析电源老化测试整流柜：1000V/50A 模块化方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2835-5780.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：419；图片：3
+
+## /news/guide/guide-battery-1385-2334.html
+- title（31）：电池化成与充放电整流电源选型：冷却方式到底怎么定 - 整流电源
+- description（71）：电池化成与充放电 · 冷却方式：100 A / 300 V（30 kW 单柜），按 71 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
+- h1：电池化成与充放电整流电源选型：冷却方式到底怎么定
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-1385-2334.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：419；图片：3
+
+## /news/guide/guide-battery-3632-7766.html
+- title（38）：等离子体应用直流供电方案：1000V/50A直流电源与母线配置 - 整流电源
+- description（103）：等离子体应用·等离子体应用直流供电方案：1000V/50A直流电源与母线配置：240 A / 300 V（75 kW 单柜），按 64 路负载、放电 1–20 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：等离子体应用直流供电方案：1000V/50A直流电源与母线配置
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3632-7766.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：409；图片：3
+
+## /news/guide/guide-h2-1110-1305.html
+- title（30）：从额定电流看水电解制氢整流电源的容量与型号选择 - 整流电源
+- description（90）：水电解制氢 · 额定电流：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
+- h1：从额定电流看水电解制氢整流电源的容量与型号选择
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-h2-1110-1305.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：434；图片：3
+
+## /news/guide/guide-anodizing-3777-7375.html
+- title（39）：解析铝型材阳极氧化整流柜：22V/10000A 高频开关方案对比 - 整流电源
+- description（115）：铝型材阳极氧化·解析铝型材阳极氧化整流柜：22V/10000A 高频开关方案对比：1,700 A / 18 V（30 kW 单柜），按 1129 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：解析铝型材阳极氧化整流柜：22V/10000A 高频开关方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-3777-7375.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：414；图片：3
+
+## /news/guide/guide-ec-2919-7489.html
+- title（35）：电絮凝电源工艺匹配：48V/200A 脉冲整流柜调试要点 - 整流电源
+- description（107）：电絮凝废水处理·电絮凝电源工艺匹配：48V/200A 脉冲整流柜调试要点：970 A / 60 V（75 kW 单柜），按 483 dm²、电流密度 10–30 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：电絮凝电源工艺匹配：48V/200A 脉冲整流柜调试要点
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-2919-7489.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：414；图片：3
+
+## /news/guide/guide-battery-3688-1686.html
+- title（29）：从2V/500A看蓄电池充电整流柜的选型逻辑 - 整流电源
+- description（94）：蓄电池充电·从2V/500A看蓄电池充电整流柜的选型逻辑：360 A / 300 V（100 kW 单柜），按 24 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：从2V/500A看蓄电池充电整流柜的选型逻辑
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3688-1686.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：412；图片：3
+
+## /news/guide/page-17.html
+- title（26）：选型指南（1922 篇） - 第17页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 17 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1922 篇）（第 17 页）
+- canonical：https://zhengliu.nhpwr.com/news/guide/page-17.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：750；图片：3
+
+## /news/guide/guide-anodizing-3026-8916.html
+- title（38）：整流电源在电解着色中的防腐防尘结构设计：20V/3000A实例 - 整流电源
+- description（107）：电解着色·整流电源在电解着色中的防腐防尘结构设计：20V/3000A实例：180 A / 18 V（5 kW 单柜），按 292 dm²、电流密度 0.2–1.0 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：整流电源在电解着色中的防腐防尘结构设计：20V/3000A实例
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-3026-8916.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：411；图片：3
+
+## /news/guide/guide-anodizing-2277-8528.html
+- title（38）：解析小件阳极氧化整流电源：24V/2000A 高频开关方案对比 - 整流电源
+- description（113）：小件阳极氧化·解析小件阳极氧化整流电源：24V/2000A 高频开关方案对比：2,400 A / 18 V（50 kW 单柜），按 1979 dm²、电流密度 1.0–1.5 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：解析小件阳极氧化整流电源：24V/2000A 高频开关方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-2277-8528.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：414；图片：3
+
+## /news/guide/guide-battery-5143-9310.html
+- title（28）：380V50A风冷整流电源 光伏用高效整流 - 整流电源
+- description（60）：380V50A风冷整流电源 光伏用高效整流：380 V / 50 A，标称 19 kW，含工艺窗口、容量核算与验收要点。
+- h1：380V50A风冷整流电源 光伏用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5143-9310.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：469；图片：3
+
+## /news/guide/guide-battery-2772-1631.html
+- title（33）：解析电渗析直流电源：250V/80A 模块化方案对比 - 整流电源
+- description（98）：电渗析·解析电渗析直流电源：250V/80A 模块化方案对比：160 A / 300 V（50 kW 单柜），按 92 路负载、膜堆 100–800 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：解析电渗析直流电源：250V/80A 模块化方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2772-1631.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：416；图片：3
+
+## /news/guide/guide-plating-3734-1466.html
+- title（36）：金刚石砂轮电镀整流柜选型：15V/150A规格如何匹配产能 - 整流电源
+- description（108）：金刚石砂轮电镀·金刚石砂轮电镀整流柜选型：15V/150A规格如何匹配产能：2,000 A / 12 V（30 kW 单柜），按 1018 dm²、电流密度 1–3 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：金刚石砂轮电镀整流柜选型：15V/150A规格如何匹配产能
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3734-1466.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：412；图片：3
+
+## /news/guide/guide-plating-3728-1197.html
+- title（35）：解析金刚石砂轮电镀整流器：15V/150A 脉冲方案对比 - 整流电源
+- description（106）：金刚石砂轮电镀·解析金刚石砂轮电镀整流器：15V/150A 脉冲方案对比：1,600 A / 12 V（20 kW 单柜），按 796 dm²、电流密度 1–3 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：解析金刚石砂轮电镀整流器：15V/150A 脉冲方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3728-1197.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：410；图片：3
+
+## /news/guide/guide-battery-2759-7174.html
+- title（35）：解析电渗析直流电源：200V/100A 高频开关方案对比 - 整流电源
+- description（101）：电渗析·解析电渗析直流电源：200V/100A 高频开关方案对比：290 A / 300 V（100 kW 单柜），按 73 路负载、膜堆 100–800 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：解析电渗析直流电源：200V/100A 高频开关方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2759-7174.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：410；图片：3
+
+## /news/guide/guide-cu-4289-7547.html
+- title（30）：电解用可控硅整流电源 110V20A 稳定输出 - 整流电源
+- description（64）：电解用可控硅整流电源 110V20A 稳定输出：110 V / 20 A，标称 2.20 kW，含工艺窗口、容量核算与验收要点。
+- h1：电解用可控硅整流电源 110V20A 稳定输出
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-4289-7547.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：461；图片：3
+
+## /news/guide/guide-plating-3715-7578.html
+- title（42）：2.2kW 15V/150A整流电源：金刚石砂轮电镀工况下的可靠性设计 - 整流电源
+- description（111）：金刚石砂轮电镀·2.2kW 15V/150A整流电源：金刚石砂轮电镀工况下的可靠性设计：630 A / 12 V（10 kW 单柜），按 315 dm²、电流密度 1–3 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：2.2kW 15V/150A整流电源：金刚石砂轮电镀工况下的可靠性设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3715-7578.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：417；图片：3
+
+## /news/guide/guide-plating-3338-9385.html
+- title（37）：电镀锌镍合金整流装置选型：15V/1000A规格如何匹配产能 - 整流电源
+- description（108）：电镀锌镍合金·电镀锌镍合金整流装置选型：15V/1000A规格如何匹配产能：2,700 A / 12 V（30 kW 单柜），按 1066 dm²、电流密度 1–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：电镀锌镍合金整流装置选型：15V/1000A规格如何匹配产能
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3338-9385.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：418；图片：3
+
+## /news/guide/guide-battery-3934-3071.html
+- title（34）：22kW级除铁器磁选整流电源：110V/200A怎么选 - 整流电源
+- description（104）：除铁器磁选·22kW级除铁器磁选整流电源：110V/200A怎么选：260 A / 300 V（100 kW 单柜），按 90 路负载、线圈 200–2,000 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：22kW级除铁器磁选整流电源：110V/200A怎么选
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3934-3071.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：425；图片：3
+
+## /news/guide/guide-battery-3439-575.html
+- title（35）：解析真空镀膜直流电源：800V/20A 高频开关方案对比 - 整流电源
+- description（100）：真空镀膜·解析真空镀膜直流电源：800V/20A 高频开关方案对比：130 A / 300 V（50 kW 单柜），按 81 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：解析真空镀膜直流电源：800V/20A 高频开关方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3439-575.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：426；图片：3
+
+## /news/guide/guide-anodizing-3027-4190.html
+- title（35）：电解着色直流供电方案：20V/3000A整流器与母线配置 - 整流电源
+- description（104）：电解着色·电解着色直流供电方案：20V/3000A整流器与母线配置：200 A / 18 V（5 kW 单柜），按 329 dm²、电流密度 0.2–1.0 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：电解着色直流供电方案：20V/3000A整流器与母线配置
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-3027-4190.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：412；图片：3
+
+## /news/guide/guide-battery-4860-6540.html
+- title（29）：36V500A水冷整流电源 石墨化用高效整流 - 整流电源
+- description（61）：36V500A水冷整流电源 石墨化用高效整流：36 V / 500 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
+- h1：36V500A水冷整流电源 石墨化用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4860-6540.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：470；图片：3
+
+## /news/guide/guide-anodizing-5763-1842.html
+- title（29）：12V20A脉冲整流电源 阳极氧化用高效整流 - 整流电源
+- description（62）：12V20A脉冲整流电源 阳极氧化用高效整流：12 V / 20 A，标称 0.24 kW，含工艺窗口、容量核算与验收要点。
+- h1：12V20A脉冲整流电源 阳极氧化用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-5763-1842.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：461；图片：3
+
+## /news/guide/guide-foil-1435-2334.html
+- title（31）：从冷却方式看电解铜箔生箔整流电源的容量与型号选择 - 整流电源
+- description（72）：电解铜箔生箔 · 冷却方式：7,800 A / 6 V（50 kW 单柜），按 195 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
+- h1：从冷却方式看电解铜箔生箔整流电源的容量与型号选择
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-foil-1435-2334.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：421；图片：3
+
+## /news/guide/guide-battery-2158-4257.html
+- title（32）：从36V/4000A看单晶炉加热整流装置的选型逻辑 - 整流电源
+- description（104）：单晶炉加热·从36V/4000A看单晶炉加热整流装置的选型逻辑：270 A / 300 V（100 kW 单柜），按 42 路负载、加热 1,000–6,000 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：从36V/4000A看单晶炉加热整流装置的选型逻辑
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2158-4257.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：415；图片：3
+
+## /news/guide/guide-plating-4578-535.html
+- title（32）：12V300A智能整流电源 五金表面处理用高效整流 - 整流电源
+- description（66）：12V300A智能整流电源 五金表面处理用高效整流：12 V / 300 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
+- h1：12V300A智能整流电源 五金表面处理用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-4578-535.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：463；图片：3
+
+## /news/guide/guide-plating-3853-5064.html
+- title（34）：100kW级铝箔腐蚀整流装置：20V/5000A怎么选 - 整流电源
+- description（106）：铝箔腐蚀·100kW级铝箔腐蚀整流装置：20V/5000A怎么选：31,000 A / 12 V（500 kW 单柜），按 2481 dm²、电流密度 5–20 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：100kW级铝箔腐蚀整流装置：20V/5000A怎么选
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3853-5064.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：411；图片：3
+
+## /news/guide/guide-cu-3140-5139.html
+- title（38）：解析电解锌整流柜：400V/12000A IGBT水冷方案对比 - 整流电源
+- description（118）：电解锌·解析电解锌整流柜：400V/12000A IGBT水冷方案对比：63,000 A / 200 V（单柜 1000 kW × 13 台），按 140 m²、电流密度 400–500 A/m² 核算；含工艺窗口、参数配置与验收指标。
+- h1：解析电解锌整流柜：400V/12000A IGBT水冷方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-3140-5139.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：418；图片：3
+
+## /news/guide/guide-h2-2921-8093.html
+- title（34）：解析电解制氢整流器：60V/5000A 可控硅方案对比 - 整流电源
+- description（110）：电解制氢·解析电解制氢整流器：60V/5000A 可控硅方案对比：12,000 A / 300 V（单柜 1000 kW × 4 台），按 2 m²、电流密度 2–10 kA/m² 核算；含工艺窗口、参数配置与验收指标。
+- h1：解析电解制氢整流器：60V/5000A 可控硅方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-h2-2921-8093.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：423；图片：3
+
+## /news/guide/guide-battery-5257-7392.html
+- title（29）：60V100A三相整流电源 充电站用高效整流 - 整流电源
+- description（60）：60V100A三相整流电源 充电站用高效整流：60 V / 100 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
+- h1：60V100A三相整流电源 充电站用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5257-7392.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：462；图片：3
+
+## /news/guide/guide-h2-1628-3498.html
+- title（36）：水电解制氢整流电源选型：多槽共用（老整流柜改造）到底怎么定 - 整流电源
+- description（98）：水电解制氢 · 多槽共用（老整流柜改造）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
+- h1：水电解制氢整流电源选型：多槽共用（老整流柜改造）到底怎么定
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-h2-1628-3498.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：421；图片：3
+
+## /news/guide/guide-battery-6706-1545.html
+- title（31）：电渗析用高压整流电源 1500V10A 稳定输出 - 整流电源
+- description（65）：电渗析用高压整流电源 1500V10A 稳定输出：1,500 V / 10 A，标称 15 kW，含工艺窗口、容量核算与验收要点。
+- h1：电渗析用高压整流电源 1500V10A 稳定输出
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-6706-1545.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：465；图片：3
+
+## /news/guide/guide-battery-5232-4546.html
+- title（31）：电池化成用三相整流电源 48V100A 稳定输出 - 整流电源
+- description（65）：电池化成用三相整流电源 48V100A 稳定输出：48 V / 100 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
+- h1：电池化成用三相整流电源 48V100A 稳定输出
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5232-4546.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：466；图片：3
+
+## /news/guide/guide-battery-5112-1783.html
+- title（30）：220V20A风冷整流电源 感应加热用高效整流 - 整流电源
+- description（64）：220V20A风冷整流电源 感应加热用高效整流：220 V / 20 A，标称 4.40 kW，含工艺窗口、容量核算与验收要点。
+- h1：220V20A风冷整流电源 感应加热用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5112-1783.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：466；图片：3
+
+## /news/guide/guide-ec-1768-4373.html
+- title（37）：电化学水处理整流电源怎么选（脉波数与纹波（老整流柜改造）篇） - 整流电源
+- description（85）：电化学水处理 · 脉波数与纹波（老整流柜改造）：6,200 A / 60 V（500 kW 单柜），按 3116 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
+- h1：电化学水处理整流电源怎么选（脉波数与纹波（老整流柜改造）篇）
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-1768-4373.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：410；图片：3
+
+## /news/guide/guide-chlor-6209-9269.html
+- title（32）：氯碱化工用电镀整流电源 15V2000A 稳定输出 - 整流电源
+- description（66）：氯碱化工用电镀整流电源 15V2000A 稳定输出：15 V / 2,000 A，标称 30 kW，含工艺窗口、容量核算与验收要点。
+- h1：氯碱化工用电镀整流电源 15V2000A 稳定输出
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-chlor-6209-9269.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：467；图片：3
+
+## /news/guide/guide-anodizing-3782-6786.html
+- title（34）：从22V/10000A看铝型材阳极氧化整流器的选型逻辑 - 整流电源
+- description（110）：铝型材阳极氧化·从22V/10000A看铝型材阳极氧化整流器的选型逻辑：2,000 A / 18 V（50 kW 单柜），按 1314 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：从22V/10000A看铝型材阳极氧化整流器的选型逻辑
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-3782-6786.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：409；图片：3
+
+## /news/guide/guide-ec-3513-2363.html
+- title（39）：硬质氧化电源工艺匹配：60V/2000A 可控硅直流电源调试要点 - 整流电源
+- description（111）：硬质氧化·硬质氧化电源工艺匹配：60V/2000A 可控硅直流电源调试要点：8,300 A / 60 V（500 kW 单柜），按 2961 dm²、电流密度 2–3.5 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：硬质氧化电源工艺匹配：60V/2000A 可控硅直流电源调试要点
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-3513-2363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：414；图片：3
+
+## /news/guide/guide-battery-1808-4373.html
+- title（41）：电池化成与充放电整流电源选型：脉波数与纹波（老整流柜改造）到底怎么定 - 整流电源
+- description（81）：电池化成与充放电 · 脉波数与纹波（老整流柜改造）：200 A / 300 V（75 kW 单柜），按 80 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
+- h1：电池化成与充放电整流电源选型：脉波数与纹波（老整流柜改造）到底怎么定
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-1808-4373.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：413；图片：3
+
+## /news/guide/guide-pcb-5939-2350.html
+- title（31）：线路板用脉冲整流电源 220V150A 稳定输出 - 整流电源
+- description（64）：线路板用脉冲整流电源 220V150A 稳定输出：220 V / 150 A，标称 33 kW，含工艺窗口、容量核算与验收要点。
+- h1：线路板用脉冲整流电源 220V150A 稳定输出
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-5939-2350.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：469；图片：3
+
+## /news/guide/guide-battery-2780-1215.html
+- title（34）：电渗析直流供电方案：250V/80A整流电源与母线配置 - 整流电源
+- description（100）：电渗析·电渗析直流供电方案：250V/80A整流电源与母线配置：260 A / 300 V（100 kW 单柜），按 76 路负载、膜堆 100–800 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：电渗析直流供电方案：250V/80A整流电源与母线配置
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2780-1215.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：407；图片：3
+
+## /news/guide/guide-battery-2467-3769.html
+- title（34）：20kW级激光器供电整流电源：1000V/20A怎么选 - 整流电源
+- description（99）：激光器供电·20kW级激光器供电整流电源：1000V/20A怎么选：390 A / 300 V（150 kW 单柜），按 45 路负载、泵浦 5–60 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：20kW级激光器供电整流电源：1000V/20A怎么选
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2467-3769.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：416；图片：3
+
+## /news/guide/guide-foil-6070-5710.html
+- title（31）：铜箔生产用电解整流电源 48V500A 稳定输出 - 整流电源
+- description（63）：铜箔生产用电解整流电源 48V500A 稳定输出：48 V / 500 A，标称 24 kW，含工艺窗口、容量核算与验收要点。
+- h1：铜箔生产用电解整流电源 48V500A 稳定输出
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-foil-6070-5710.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：465；图片：3
+
+## /news/guide/guide-ec-4984-2661.html
+- title（30）：污水处理用风冷整流电源 24V30A 稳定输出 - 整流电源
+- description（63）：污水处理用风冷整流电源 24V30A 稳定输出：24 V / 30 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
+- h1：污水处理用风冷整流电源 24V30A 稳定输出
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-4984-2661.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：466；图片：3
+
+## /news/guide/guide-pcb-5011-7560.html
+- title（29）：36V100A风冷整流电源 线路板用高效整流 - 整流电源
+- description（63）：36V100A风冷整流电源 线路板用高效整流：36 V / 100 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
+- h1：36V100A风冷整流电源 线路板用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-5011-7560.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：477；图片：3
+
+## /news/guide/guide-battery-3661-6608.html
+- title（33）：蓄电池充电用48V/100A直流电源的散热与防护设计 - 整流电源
+- description（98）：蓄电池充电·蓄电池充电用48V/100A直流电源的散热与防护设计：310 A / 300 V（100 kW 单柜），按 51 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：蓄电池充电用48V/100A直流电源的散热与防护设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3661-6608.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：412；图片：3
+
+## /news/guide/guide-battery-6834-1892.html
+- title（29）：48V300A直流整流电源 直流屏用高效整流 - 整流电源
+- description（64）：48V300A直流整流电源 直流屏用高效整流：48 V / 300 A，标称 14.40 kW，含工艺窗口、容量核算与验收要点。
+- h1：48V300A直流整流电源 直流屏用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-6834-1892.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：467；图片：3
+
+## /news/guide/guide-chlor-1955-3565.html
+- title（37）：从冷却方式（多槽并联产线）看氯碱电解整流电源的容量与型号选择 - 整流电源
+- description（98）：氯碱电解 · 冷却方式（多槽并联产线）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
+- h1：从冷却方式（多槽并联产线）看氯碱电解整流电源的容量与型号选择
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-chlor-1955-3565.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：424；图片：3
+
+## /news/guide/guide-plating-2352-7247.html
+- title（37）：24kW级次氯酸钠电解消毒整流装置：12V/2000A怎么选 - 整流电源
+- description（114）：次氯酸钠电解消毒·24kW级次氯酸钠电解消毒整流装置：12V/2000A怎么选：63,100 A / 12 V（800 kW 单柜），按 2804 dm²、电流密度 15–30 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：24kW级次氯酸钠电解消毒整流装置：12V/2000A怎么选
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2352-7247.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：414；图片：3
+
+## /news/guide/page-28.html
+- title（26）：选型指南（1922 篇） - 第28页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 28 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1922 篇）（第 28 页）
+- canonical：https://zhengliu.nhpwr.com/news/guide/page-28.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：933；图片：3
+
+## /news/guide/guide-anodizing-1748-3498.html
+- title（38）：铝型材阳极氧化整流电源选型：多槽共用（老整流柜改造）到底怎么定 - 整流电源
+- description（82）：铝型材阳极氧化 · 多槽共用（老整流柜改造）：1,500 A / 18 V（30 kW 单柜），按 1026 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
+- h1：铝型材阳极氧化整流电源选型：多槽共用（老整流柜改造）到底怎么定
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-1748-3498.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：415；图片：3
+
+## /news/guide/guide-chlor-1075-6385.html
+- title（27）：氯碱电解整流电源选型：稳流精度到底怎么定 - 整流电源
+- description（90）：氯碱电解 · 稳流精度：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
+- h1：氯碱电解整流电源选型：稳流精度到底怎么定
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-chlor-1075-6385.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：430；图片：3
+
+## /news/guide/guide-battery-6502-102.html
+- title（28）：110V50A充电整流电源 光伏用高效整流 - 整流电源
+- description（62）：110V50A充电整流电源 光伏用高效整流：110 V / 50 A，标称 5.50 kW，含工艺窗口、容量核算与验收要点。
+- h1：110V50A充电整流电源 光伏用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-6502-102.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：463；图片：3
+
+## /news/guide/guide-plating-2180-2253.html
+- title（36）：大功率塑料电镀整流电源技术解析：18V/2000A方案设计 - 整流电源
+- description（122）：塑料电镀·大功率塑料电镀整流电源技术解析：18V/2000A方案设计：4,600 A / 12 V（75 kW 单柜），按 2320 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：大功率塑料电镀整流电源技术解析：18V/2000A方案设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2180-2253.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：427；图片：3
+
+## /news/guide/guide-battery-3355-7890.html
+- title（35）：电阻加热直流供电方案：350V/200A整流器与母线配置 - 整流电源
+- description（103）：电阻加热·电阻加热直流供电方案：350V/200A整流器与母线配置：240 A / 300 V（75 kW 单柜），按 69 路负载、加热 500–5,000 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：电阻加热直流供电方案：350V/200A整流器与母线配置
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3355-7890.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：415；图片：3
+
+## /news/guide/guide-battery-3623-1624.html
+- title（37）：等离子电源工艺匹配：800V/80A 模块化整流电源调试要点 - 整流电源
+- description（102）：等离子体应用·等离子电源工艺匹配：800V/80A 模块化整流电源调试要点：120 A / 300 V（50 kW 单柜），按 73 路负载、放电 1–20 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：等离子电源工艺匹配：800V/80A 模块化整流电源调试要点
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3623-1624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：412；图片：3
+
+## /news/guide/guide-battery-2381-2103.html
+- title（40）：整流装置在氙灯紫外固化中的RS485通讯设计：24V/200A实例 - 整流电源
+- description（107）：氙灯紫外固化·整流装置在氙灯紫外固化中的RS485通讯设计：24V/200A实例：170 A / 300 V（50 kW 单柜），按 91 路负载、弧光 20–150 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：整流装置在氙灯紫外固化中的RS485通讯设计：24V/200A实例
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2381-2103.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：412；图片：3
+
+## /news/guide/guide-battery-4282-641.html
+- title（30）：72V300A可控硅整流电源 充电站用高效整流 - 整流电源
+- description（65）：72V300A可控硅整流电源 充电站用高效整流：72 V / 300 A，标称 21.60 kW，含工艺窗口、容量核算与验收要点。
+- h1：72V300A可控硅整流电源 充电站用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4282-641.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：464；图片：3
+
+## /news/guide/guide-anodizing-5437-395.html
+- title（31）：阳极氧化用模块化整流电源 48V50A 稳定输出 - 整流电源
+- description（64）：阳极氧化用模块化整流电源 48V50A 稳定输出：48 V / 50 A，标称 2.40 kW，含工艺窗口、容量核算与验收要点。
+- h1：阳极氧化用模块化整流电源 48V50A 稳定输出
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-5437-395.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：465；图片：3
+
+## /news/guide/guide-ec-3529-302.html
+- title（40）：120kW 80V/1500A整流电源：硬质氧化工况下的可靠性设计 - 整流电源
+- description（112）：硬质氧化·120kW 80V/1500A整流电源：硬质氧化工况下的可靠性设计：9,900 A / 60 V（800 kW 单柜），按 3553 dm²、电流密度 2–3.5 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：120kW 80V/1500A整流电源：硬质氧化工况下的可靠性设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-3529-302.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：415；图片：3
+
+## /news/guide/guide-battery-3414-2651.html
+- title（39）：直流屏操作电源直流供电方案：220V/100A整流装置与母线配置 - 整流电源
+- description（116）：直流屏操作电源·直流屏操作电源直流供电方案：220V/100A整流装置与母线配置：100 A / 300 V（30 kW 单柜），按 50 路负载、0.1 C 均充 / 0.01 C 浮充 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：直流屏操作电源直流供电方案：220V/100A整流装置与母线配置
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3414-2651.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：451；图片：3
+
+## /news/guide/guide-plating-2097-3696.html
+- title（35）：五金电镀整流电源选型：15V/2000A规格如何匹配产能 - 整流电源
+- description（121）：五金电镀·五金电镀整流电源选型：15V/2000A规格如何匹配产能：8,800 A / 12 V（100 kW 单柜），按 2189 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：五金电镀整流电源选型：15V/2000A规格如何匹配产能
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2097-3696.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：441；图片：3
+
+## /news/guide/guide-battery-3580-2520.html
+- title（30）：从800V/25A看磁控溅射整流电源的选型逻辑 - 整流电源
+- description（94）：磁控溅射·从800V/25A看磁控溅射整流电源的选型逻辑：160 A / 300 V（50 kW 单柜），按 60 路负载、单靶 5–100 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：从800V/25A看磁控溅射整流电源的选型逻辑
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3580-2520.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：418；图片：3
+
+## /news/guide/guide-anodizing-3841-5906.html
+- title（40）：解析铝型材阳极氧化整流柜：24V/5000A IGBT水冷方案对比 - 整流电源
+- description（116）：铝型材阳极氧化·解析铝型材阳极氧化整流柜：24V/5000A IGBT水冷方案对比：1,600 A / 18 V（30 kW 单柜），按 1047 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：解析铝型材阳极氧化整流柜：24V/5000A IGBT水冷方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-3841-5906.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：415；图片：3
+
+## /news/guide/guide-plating-3324-9456.html
+- title（35）：电镀锌镍合金用12V/1500A整流电源的散热与防护设计 - 整流电源
+- description（105）：电镀锌镍合金·电镀锌镍合金用12V/1500A整流电源的散热与防护设计：1,400 A / 12 V（20 kW 单柜），按 548 dm²、电流密度 1–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：电镀锌镍合金用12V/1500A整流电源的散热与防护设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3324-9456.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：416；图片：3
+
+## /news/guide/guide-battery-5274-4428.html
+- title（29）：72V20A三相整流电源 轨道交通用高效整流 - 整流电源
+- description（62）：72V20A三相整流电源 轨道交通用高效整流：72 V / 20 A，标称 1.44 kW，含工艺窗口、容量核算与验收要点。
+- h1：72V20A三相整流电源 轨道交通用高效整流
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5274-4428.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：466；图片：3
+
+## /news/guide/guide-battery-3678-1028.html
+- title（36）：1kW 2V/500A整流器：蓄电池充电工况下的可靠性设计 - 整流电源
+- description（100）：蓄电池充电·1kW 2V/500A整流器：蓄电池充电工况下的可靠性设计：230 A / 300 V（75 kW 单柜），按 26 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：1kW 2V/500A整流器：蓄电池充电工况下的可靠性设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3678-1028.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：419；图片：3
+
+## /news/guide/guide-plating-2186-5344.html
+- title（35）：解析塑料电镀整流装置：18V/2000A 可控硅方案对比 - 整流电源
+- description（121）：塑料电镀·解析塑料电镀整流装置：18V/2000A 可控硅方案对比：5,100 A / 12 V（75 kW 单柜），按 2542 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：解析塑料电镀整流装置：18V/2000A 可控硅方案对比
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2186-5344.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：440；图片：3
+
+## /news/guide/guide-ec-3905-3354.html
+- title（31）：阴极保护用24V/100A整流器的散热与防护设计 - 整流电源
+- description（109）：阴极保护·阴极保护用24V/100A整流器的散热与防护设计：220 A / 60 V（15 kW 单柜），按 1865 dm²、电流密度 0.5–2 mA/cm²（保护电流密度） 核算；含工艺窗口、参数配置与验收指标。
+- h1：阴极保护用24V/100A整流器的散热与防护设计
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-3905-3354.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：420；图片：3
 
 ## /news/guide/page-5.html
 - title（25）：选型指南（1922 篇） - 第5页 - 能华机电
@@ -3761,744 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：415；图片：3
-
-## /news/guide/guide-h2-6653-6058.html
-- title（29）：1000V50A高压整流电源 制氢用高效整流 - 整流电源
-- description（63）：1000V50A高压整流电源 制氢用高效整流：1,000 V / 50 A，标称 50 kW，含工艺窗口、容量核算与验收要点。
-- h1：1000V50A高压整流电源 制氢用高效整流
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-h2-6653-6058.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/guide/guide-battery-3575-3252.html
-- title（31）：20kW级磁控溅射整流器：800V/25A怎么选 - 整流电源
-- description（96）：磁控溅射·20kW级磁控溅射整流器：800V/25A怎么选：400 A / 300 V（150 kW 单柜），按 25 路负载、单靶 5–100 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：20kW级磁控溅射整流器：800V/25A怎么选
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3575-3252.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/guide/guide-plating-2262-5354.html
-- title（30）：3kW级实验室电解整流器：60V/50A怎么选 - 整流电源
-- description（107）：实验室电解·3kW级实验室电解整流器：60V/50A怎么选：12,100 A / 12 V（150 kW 单柜），按 2414 dm²、电流密度 0.1–100 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：3kW级实验室电解整流器：60V/50A怎么选
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2262-5354.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
-
-## /news/guide/guide-battery-3951-8142.html
-- title（39）：整流柜在除铁器磁选中的恒压恒流双闭环设计：220V/100A实例 - 整流电源
-- description（108）：除铁器磁选·整流柜在除铁器磁选中的恒压恒流双闭环设计：220V/100A实例：180 A / 300 V（50 kW 单柜），按 65 路负载、线圈 200–2,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：整流柜在除铁器磁选中的恒压恒流双闭环设计：220V/100A实例
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3951-8142.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/guide/guide-foil-1844-6930.html
-- title（39）：从输出电压（老整流柜改造）看电解铜箔生箔整流电源的容量与型号选择 - 整流电源
-- description（82）：电解铜箔生箔 · 输出电压（老整流柜改造）：13,100 A / 6 V（100 kW 单柜），按 328 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：从输出电压（老整流柜改造）看电解铜箔生箔整流电源的容量与型号选择
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-foil-1844-6930.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：408；图片：3
-
-## /news/guide/guide-cu-3143-4137.html
-- title（42）：4800kW 400V/12000A整流装置：电解锌工况下的可靠性设计 - 整流电源
-- description（122）：电解锌·4800kW 400V/12000A整流装置：电解锌工况下的可靠性设计：72,400 A / 200 V（单柜 1000 kW × 15 台），按 161 m²、电流密度 400–500 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：4800kW 400V/12000A整流装置：电解锌工况下的可靠性设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-3143-4137.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/guide/guide-plating-5783-6183.html
-- title（30）：实验室用脉冲整流电源 12V500A 稳定输出 - 整流电源
-- description（61）：实验室用脉冲整流电源 12V500A 稳定输出：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：实验室用脉冲整流电源 12V500A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-5783-6183.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：456；图片：3
-
-## /news/guide/guide-plating-5618-1112.html
-- title（30）：实验室用稳压整流电源 36V500A 稳定输出 - 整流电源
-- description（62）：实验室用稳压整流电源 36V500A 稳定输出：36 V / 500 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：实验室用稳压整流电源 36V500A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-5618-1112.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
-
-## /news/guide/guide-battery-2157-4854.html
-- title（36）：单晶炉加热直流供电方案：36V/4000A整流柜与母线配置 - 整流电源
-- description（108）：单晶炉加热·单晶炉加热直流供电方案：36V/4000A整流柜与母线配置：260 A / 300 V（100 kW 单柜），按 35 路负载、加热 1,000–6,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：单晶炉加热直流供电方案：36V/4000A整流柜与母线配置
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2157-4854.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/guide/guide-cu-1020-6948.html
-- title（31）：电解铜锌电积整流电源选型：脉波数与纹波到底怎么定 - 整流电源
-- description（98）：电解铜锌电积 · 脉波数与纹波：44,100 A / 200 V（单柜 1000 kW × 9 台（合计 9,000 kW）），按 140 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积整流电源选型：脉波数与纹波到底怎么定
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-1020-6948.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：442；图片：3
-
-## /news/guide/guide-battery-3676-1924.html
-- title（36）：蓄电池充电直流供电方案：12V/200A整流电源与母线配置 - 整流电源
-- description（100）：蓄电池充电·蓄电池充电直流供电方案：12V/200A整流电源与母线配置：210 A / 300 V（75 kW 单柜），按 84 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：蓄电池充电直流供电方案：12V/200A整流电源与母线配置
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3676-1924.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/guide/guide-ec-6818-234.html
-- title（30）：36V500A直流整流电源 污水处理用高效整流 - 整流电源
-- description（62）：36V500A直流整流电源 污水处理用高效整流：36 V / 500 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：36V500A直流整流电源 污水处理用高效整流
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-6818-234.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：453；图片：3
-
-## /news/guide/guide-plating-2219-9090.html
-- title（36）：塑料电镀电源工艺匹配：12V/800A 脉冲整流柜调试要点 - 整流电源
-- description（121）：塑料电镀·塑料电镀电源工艺匹配：12V/800A 脉冲整流柜调试要点：1,600 A / 12 V（20 kW 单柜），按 823 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：塑料电镀电源工艺匹配：12V/800A 脉冲整流柜调试要点
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2219-9090.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
-
-## /news/guide/guide-battery-4137-5151.html
-- title（32）：光伏用高频开关整流电源 220V500A 稳定输出 - 整流电源
-- description（66）：光伏用高频开关整流电源 220V500A 稳定输出：220 V / 500 A，标称 110 kW，含工艺窗口、容量核算与验收要点。
-- h1：光伏用高频开关整流电源 220V500A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4137-5151.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/guide/guide-battery-4029-8702.html
-- title（32）：电池化成用高频开关整流电源 48V50A 稳定输出 - 整流电源
-- description（65）：电池化成用高频开关整流电源 48V50A 稳定输出：48 V / 50 A，标称 2.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：电池化成用高频开关整流电源 48V50A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4029-8702.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
-
-## /news/guide/guide-battery-5923-7764.html
-- title（32）：轨道交通用脉冲整流电源 110V300A 稳定输出 - 整流电源
-- description（65）：轨道交通用脉冲整流电源 110V300A 稳定输出：110 V / 300 A，标称 33 kW，含工艺窗口、容量核算与验收要点。
-- h1：轨道交通用脉冲整流电源 110V300A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5923-7764.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/guide/guide-cu-1916-9503.html
-- title（41）：从脉波数与纹波（多槽并联产线）看电解铜锌电积整流电源的容量与型号选择 - 整流电源
-- description（108）：电解铜锌电积 · 脉波数与纹波（多槽并联产线）：54,200 A / 200 V（单柜 1000 kW × 11 台（合计 11,000 kW）），按 172 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：从脉波数与纹波（多槽并联产线）看电解铜锌电积整流电源的容量与型号选择
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-1916-9503.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
-
-## /news/guide/guide-alu-1485-1850.html
-- title（34）：电解铝整流电源选型：冷却方式（老整流柜改造）到底怎么定 - 整流电源
-- description（99）：电解铝 · 冷却方式（老整流柜改造）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝整流电源选型：冷却方式（老整流柜改造）到底怎么定
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1485-1850.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/guide/guide-plating-5398-9892.html
-- title（34）：五金表面处理用模块化整流电源 24V200A 稳定输出 - 整流电源
-- description（68）：五金表面处理用模块化整流电源 24V200A 稳定输出：24 V / 200 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：五金表面处理用模块化整流电源 24V200A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-5398-9892.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：458；图片：3
-
-## /news/guide/guide-battery-6740-4214.html
-- title（29）：2000V10A高压整流电源 电缆用高效整流 - 整流电源
-- description（63）：2000V10A高压整流电源 电缆用高效整流：2,000 V / 10 A，标称 20 kW，含工艺窗口、容量核算与验收要点。
-- h1：2000V10A高压整流电源 电缆用高效整流
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-6740-4214.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
-
-## /news/guide/guide-anodizing-4952-427.html
-- title（32）：110V2000A水冷整流电源 阳极氧化用高效整流 - 整流电源
-- description（68）：110V2000A水冷整流电源 阳极氧化用高效整流：110 V / 2,000 A，标称 220 kW，含工艺窗口、容量核算与验收要点。
-- h1：110V2000A水冷整流电源 阳极氧化用高效整流
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-4952-427.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：479；图片：3
-
-## /news/guide/guide-cu-3152-1454.html
-- title（36）：2800kW级电解锰整流装置：280V/10000A怎么选 - 整流电源
-- description（114）：电解锰·2800kW级电解锰整流装置：280V/10000A怎么选：25,600 A / 200 V（单柜 1000 kW × 6 台），按 64 m²、电流密度 350–450 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：2800kW级电解锰整流装置：280V/10000A怎么选
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-3152-1454.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
-
-## /news/guide/guide-pcb-1230-7761.html
-- title（28）：PCB 电镀铜整流电源怎么选（功率余量篇） - 整流电源
-- description（73）：PCB 电镀铜 · 功率余量：1,100 A / 18 V（20 kW 单柜），按 310 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：PCB 电镀铜整流电源怎么选（功率余量篇）
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-1230-7761.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：442；图片：3
-
-## /news/guide/guide-battery-5555-5884.html
-- title（33）：感应加热用模块化整流电源 380V300A 稳定输出 - 整流电源
-- description（67）：感应加热用模块化整流电源 380V300A 稳定输出：380 V / 300 A，标称 114 kW，含工艺窗口、容量核算与验收要点。
-- h1：感应加热用模块化整流电源 380V300A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5555-5884.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/guide/guide-ec-6724-6402.html
-- title（32）：污水处理用高压整流电源 1500V50A 稳定输出 - 整流电源
-- description（66）：污水处理用高压整流电源 1500V50A 稳定输出：1,500 V / 50 A，标称 75 kW，含工艺窗口、容量核算与验收要点。
-- h1：污水处理用高压整流电源 1500V50A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-6724-6402.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/guide/guide-ec-2514-2753.html
-- title（40）：电催化氧化电源工艺匹配：24V/800A 高频开关整流电源调试要点 - 整流电源
-- description（114）：电催化氧化·电催化氧化电源工艺匹配：24V/800A 高频开关整流电源调试要点：3,300 A / 60 V（200 kW 单柜），按 1098 dm²、电流密度 10–50 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：电催化氧化电源工艺匹配：24V/800A 高频开关整流电源调试要点
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-2514-2753.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/guide/guide-foil-3755-4598.html
-- title（34）：铜箔电解用12V/15000A直流电源的散热与防护设计 - 整流电源
-- description（105）：铜箔电解·铜箔电解用12V/15000A直流电源的散热与防护设计：20,600 A / 6 V（150 kW 单柜），按 515 dm²、电流密度 30–50 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：铜箔电解用12V/15000A直流电源的散热与防护设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-foil-3755-4598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：408；图片：3
-
-## /news/guide/guide-plating-3864-9649.html
-- title（33）：铝箔腐蚀用24V/4000A整流电源的散热与防护设计 - 整流电源
-- description（105）：铝箔腐蚀·铝箔腐蚀用24V/4000A整流电源的散热与防护设计：36,100 A / 12 V（500 kW 单柜），按 2888 dm²、电流密度 5–20 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝箔腐蚀用24V/4000A整流电源的散热与防护设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3864-9649.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：410；图片：3
-
-## /news/guide/page-10.html
-- title（26）：选型指南（1922 篇） - 第10页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 10 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 10 页）
-- canonical：https://zhengliu.nhpwr.com/news/guide/page-10.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：749；图片：3
-
-## /news/guide/guide-battery-5247-697.html
-- title（28）：机床用三相整流电源 60V20A 稳定输出 - 整流电源
-- description（61）：机床用三相整流电源 60V20A 稳定输出：60 V / 20 A，标称 1.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：机床用三相整流电源 60V20A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5247-697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
-
-## /news/guide/guide-battery-2569-3907.html
-- title（32）：电机励磁用110V/800A整流柜的散热与防护设计 - 整流电源
-- description（105）：电机励磁·电机励磁用110V/800A整流柜的散热与防护设计：220 A / 300 V（75 kW 单柜），按 39 路负载、转子 300–1,200 A（按机型） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：电机励磁用110V/800A整流柜的散热与防护设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2569-3907.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/guide/guide-pcb-1210-1305.html
-- title（32）：从额定电流看PCB 电镀铜整流电源的容量与型号选择 - 整流电源
-- description（74）：PCB 电镀铜 · 额定电流：4,000 A / 18 V（75 kW 单柜），按 1130 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：从额定电流看PCB 电镀铜整流电源的容量与型号选择
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-1210-1305.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：446；图片：3
-
-## /news/guide/guide-pcb-1987-6650.html
-- title（38）：整流柜在PCB电镀中的RS485通讯设计：6V/1000A实例 - 整流电源
-- description（124）：PCB电镀·整流柜在PCB电镀中的RS485通讯设计：6V/1000A实例：3,600 A / 18 V（75 kW 单柜），按 1039 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流柜在PCB电镀中的RS485通讯设计：6V/1000A实例
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-1987-6650.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/guide/guide-battery-4141-871.html
-- title（31）：光伏用高频开关整流电源 380V30A 稳定输出 - 整流电源
-- description（66）：光伏用高频开关整流电源 380V30A 稳定输出：380 V / 30 A，标称 11.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：光伏用高频开关整流电源 380V30A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4141-871.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/guide/guide-battery-2579-3567.html
-- title（30）：从110V/800A看电机励磁整流器的选型逻辑 - 整流电源
-- description（104）：电机励磁·从110V/800A看电机励磁整流器的选型逻辑：350 A / 300 V（100 kW 单柜），按 37 路负载、转子 300–1,200 A（按机型） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：从110V/800A看电机励磁整流器的选型逻辑
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2579-3567.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
-
-## /news/guide/guide-alu-1005-6358.html
-- title（29）：电解铝整流电源选型：效率与功率因数到底怎么定 - 整流电源
-- description（94）：电解铝 · 效率与功率因数：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝整流电源选型：效率与功率因数到底怎么定
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1005-6358.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/guide/guide-battery-3561-7214.html
-- title（35）：大功率磁控溅射整流电源技术解析：600V/40A方案设计 - 整流电源
-- description（99）：磁控溅射·大功率磁控溅射整流电源技术解析：600V/40A方案设计：210 A / 300 V（75 kW 单柜），按 71 路负载、单靶 5–100 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：大功率磁控溅射整流电源技术解析：600V/40A方案设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3561-7214.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/guide/guide-battery-2316-1342.html
-- title（34）：解析微弧氧化直流电源：600V/50A 可控硅方案对比 - 整流电源
-- description（98）：微弧氧化·解析微弧氧化直流电源：600V/50A 可控硅方案对比：230 A / 300 V（75 kW 单柜），按 68 路负载、5–15 A/dm² 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：解析微弧氧化直流电源：600V/50A 可控硅方案对比
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2316-1342.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/guide/guide-battery-4109-4013.html
-- title（33）：110V200A高频开关整流电源 感应加热用高效整流 - 整流电源
-- description（66）：110V200A高频开关整流电源 感应加热用高效整流：110 V / 200 A，标称 22 kW，含工艺窗口、容量核算与验收要点。
-- h1：110V200A高频开关整流电源 感应加热用高效整流
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4109-4013.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
-
-## /news/guide/guide-ec-3886-2419.html
-- title（37）：阴极保护电源工艺匹配：50V/50A 可控硅直流电源调试要点 - 整流电源
-- description（115）：阴极保护·阴极保护电源工艺匹配：50V/50A 可控硅直流电源调试要点：140 A / 60 V（10 kW 单柜），按 1162 dm²、电流密度 0.5–2 mA/cm²（保护电流密度） 核算；含工艺窗口、参数配置与验收指标。
-- h1：阴极保护电源工艺匹配：50V/50A 可控硅直流电源调试要点
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-3886-2419.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：439；图片：3
-
-## /news/guide/guide-h2-2933-6458.html
-- title（35）：电解制氢直流供电方案：75V/4000A整流柜与母线配置 - 整流电源
-- description（111）：电解制氢·电解制氢直流供电方案：75V/4000A整流柜与母线配置：12,000 A / 300 V（单柜 1000 kW × 4 台），按 2 m²、电流密度 2–10 kA/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解制氢直流供电方案：75V/4000A整流柜与母线配置
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-h2-2933-6458.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/guide/guide-battery-2711-6549.html
-- title（36）：大功率电泳涂装整流装置技术解析：300V/300A方案设计 - 整流电源
-- description（111）：电泳涂装·大功率电泳涂装整流装置技术解析：300V/300A方案设计：260 A / 300 V（100 kW 单柜），按 25 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：大功率电泳涂装整流装置技术解析：300V/300A方案设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2711-6549.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：405；图片：3
-
-## /news/guide/guide-ec-3532-8002.html
-- title（36）：大功率硬质氧化整流装置技术解析：80V/1500A方案设计 - 整流电源
-- description（109）：硬质氧化·大功率硬质氧化整流装置技术解析：80V/1500A方案设计：10,300 A / 60 V（800 kW 单柜），按 3664 dm²、电流密度 2–3.5 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：大功率硬质氧化整流装置技术解析：80V/1500A方案设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-3532-8002.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/guide/guide-battery-5414-6719.html
-- title（29）：电缆用模块化整流电源 36V50A 稳定输出 - 整流电源
-- description（62）：电缆用模块化整流电源 36V50A 稳定输出：36 V / 50 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：电缆用模块化整流电源 36V50A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5414-6719.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：455；图片：3
-
-## /news/guide/guide-plating-2213-92.html
-- title（32）：18kW级塑料电镀整流器：15V/1200A怎么选 - 整流电源
-- description（117）：塑料电镀·18kW级塑料电镀整流器：15V/1200A怎么选：1,200 A / 12 V（15 kW 单柜），按 601 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18kW级塑料电镀整流器：15V/1200A怎么选
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2213-92.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/guide/guide-battery-3434-750.html
-- title（34）：解析真空镀膜直流电源：600V/30A 模块化方案对比 - 整流电源
-- description（100）：真空镀膜·解析真空镀膜直流电源：600V/30A 模块化方案对比：360 A / 300 V（100 kW 单柜），按 46 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：解析真空镀膜直流电源：600V/30A 模块化方案对比
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3434-750.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/guide/guide-battery-3389-4845.html
-- title（38）：解析直流屏操作电源整流电源：110V/200A 模块化方案对比 - 整流电源
-- description（116）：直流屏操作电源·解析直流屏操作电源整流电源：110V/200A 模块化方案对比：380 A / 300 V（150 kW 单柜），按 91 路负载、0.1 C 均充 / 0.01 C 浮充 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：解析直流屏操作电源整流电源：110V/200A 模块化方案对比
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3389-4845.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：436；图片：3
-
-## /news/guide/guide-plating-3054-5926.html
-- title（30）：从24V/600A看电解退镀整流电源的选型逻辑 - 整流电源
-- description（102）：电解退镀·从24V/600A看电解退镀整流电源的选型逻辑：15,100 A / 12 V（200 kW 单柜），按 2318 dm²、电流密度 3–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：从24V/600A看电解退镀整流电源的选型逻辑
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3054-5926.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/guide/guide-cu-4543-4933.html
-- title（31）：110V3000A大功率整流电源 电解用高效整流 - 整流电源
-- description（67）：110V3000A大功率整流电源 电解用高效整流：110 V / 3,000 A，标称 330 kW，含工艺窗口、容量核算与验收要点。
-- h1：110V3000A大功率整流电源 电解用高效整流
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-4543-4933.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/guide/guide-battery-2747-5795.html
-- title（40）：电泳电源工艺匹配：400V/200A IGBT水冷直流电源调试要点 - 整流电源
-- description（114）：电泳涂装·电泳电源工艺匹配：400V/200A IGBT水冷直流电源调试要点：130 A / 300 V（50 kW 单柜），按 61 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：电泳电源工艺匹配：400V/200A IGBT水冷直流电源调试要点
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2747-5795.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：408；图片：3
-
-## /news/guide/page-22.html
-- title（26）：选型指南（1922 篇） - 第22页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 22 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 22 页）
-- canonical：https://zhengliu.nhpwr.com/news/guide/page-22.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：820；图片：3
-
-## /news/guide/guide-anodizing-3980-6878.html
-- title（33）：阳极氧化用高频开关整流电源 12V500A 稳定输出 - 整流电源
-- description（64）：阳极氧化用高频开关整流电源 12V500A 稳定输出：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：阳极氧化用高频开关整流电源 12V500A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-3980-6878.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
-
-## /news/guide/guide-pcb-1975-7972.html
-- title（30）：从18V/800A看PCB电镀整流柜的选型逻辑 - 整流电源
-- description（115）：PCB电镀·从18V/800A看PCB电镀整流柜的选型逻辑：2,100 A / 18 V（50 kW 单柜），按 595 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：从18V/800A看PCB电镀整流柜的选型逻辑
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-1975-7972.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/guide/guide-battery-6874-2599.html
-- title（30）：电渗析用直流整流电源 72V100A 稳定输出 - 整流电源
-- description（64）：电渗析用直流整流电源 72V100A 稳定输出：72 V / 100 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：电渗析用直流整流电源 72V100A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-6874-2599.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：455；图片：3
-
-## /news/guide/guide-battery-4908-142.html
-- title（31）：石墨化用水冷整流电源 60V1500A 稳定输出 - 整流电源
-- description（65）：石墨化用水冷整流电源 60V1500A 稳定输出：60 V / 1,500 A，标称 90 kW，含工艺窗口、容量核算与验收要点。
-- h1：石墨化用水冷整流电源 60V1500A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4908-142.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/guide/guide-cu-6168-106.html
-- title（28）：6V1000A电镀整流电源 电解用高效整流 - 整流电源
-- description（60）：6V1000A电镀整流电源 电解用高效整流：6 V / 1,000 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：6V1000A电镀整流电源 电解用高效整流
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-6168-106.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
-
-## /news/guide/guide-plating-2958-7653.html
-- title（36）：电解抛光直流供电方案：20V/3000A直流电源与母线配置 - 整流电源
-- description（109）：电解抛光·电解抛光直流供电方案：20V/3000A直流电源与母线配置：46,900 A / 12 V（500 kW 单柜），按 1706 dm²、电流密度 15–40 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解抛光直流供电方案：20V/3000A直流电源与母线配置
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2958-7653.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/guide/guide-plating-3337-1120.html
-- title（38）：电镀锌镍合金直流供电方案：15V/1000A整流装置与母线配置 - 整流电源
-- description（109）：电镀锌镍合金·电镀锌镍合金直流供电方案：15V/1000A整流装置与母线配置：2,600 A / 12 V（30 kW 单柜），按 1029 dm²、电流密度 1–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：电镀锌镍合金直流供电方案：15V/1000A整流装置与母线配置
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-3337-1120.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/guide/guide-battery-3454-7856.html
-- title（30）：从1000V/10A看真空镀膜整流柜的选型逻辑 - 整流电源
-- description（96）：真空镀膜·从1000V/10A看真空镀膜整流柜的选型逻辑：320 A / 300 V（100 kW 单柜），按 42 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：从1000V/10A看真空镀膜整流柜的选型逻辑
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3454-7856.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/guide/guide-battery-4405-208.html
-- title（32）：热处理用大功率整流电源 36V5000A 稳定输出 - 整流电源
-- description（67）：热处理用大功率整流电源 36V5000A 稳定输出：36 V / 5,000 A，标称 180 kW，含工艺窗口、容量核算与验收要点。
-- h1：热处理用大功率整流电源 36V5000A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4405-208.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/guide/guide-plating-2045-2734.html
-- title（34）：解析五金电镀直流电源：18V/3000A 脉冲方案对比 - 整流电源
-- description（118）：五金电镀·解析五金电镀直流电源：18V/3000A 脉冲方案对比：1,100 A / 12 V（15 kW 单柜），按 265 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：解析五金电镀直流电源：18V/3000A 脉冲方案对比
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2045-2734.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：438；图片：3
-
-## /news/guide/guide-ec-2507-6163.html
-- title（32）：电催化氧化用24V/800A整流柜的散热与防护设计 - 整流电源
-- description（105）：电催化氧化·电催化氧化用24V/800A整流柜的散热与防护设计：2,500 A / 60 V（150 kW 单柜），按 839 dm²、电流密度 10–50 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：电催化氧化用24V/800A整流柜的散热与防护设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-2507-6163.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：405；图片：3
-
-## /news/guide/guide-battery-2661-65.html
-- title（31）：电池化成用3V/200A整流装置的散热与防护设计 - 整流电源
-- description（95）：电池化成·电池化成用3V/200A整流装置的散热与防护设计：210 A / 300 V（75 kW 单柜），按 35 路负载、0.05–0.2 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成用3V/200A整流装置的散热与防护设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2661-65.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/guide/guide-battery-6822-1989.html
-- title（28）：机床用直流整流电源 48V30A 稳定输出 - 整流电源
-- description（61）：机床用直流整流电源 48V30A 稳定输出：48 V / 30 A，标称 1.44 kW，含工艺窗口、容量核算与验收要点。
-- h1：机床用直流整流电源 48V30A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-6822-1989.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：458；图片：3
-
-## /news/guide/guide-battery-5084-3874.html
-- title（30）：热处理用风冷整流电源 72V500A 稳定输出 - 整流电源
-- description（62）：热处理用风冷整流电源 72V500A 稳定输出：72 V / 500 A，标称 36 kW，含工艺窗口、容量核算与验收要点。
-- h1：热处理用风冷整流电源 72V500A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-5084-3874.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/guide/guide-battery-3498-7330.html
-- title（35）：石墨化炉用100V/20000A整流电源的散热与防护设计 - 整流电源
-- description（104）：石墨化炉·石墨化炉用100V/20000A整流电源的散热与防护设计：290 A / 300 V（100 kW 单柜），按 62 路负载、加热 500–5,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：石墨化炉用100V/20000A整流电源的散热与防护设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3498-7330.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/guide/guide-plating-2234-8938.html
-- title（40）：塑料电镀电源工艺匹配：12V/800A IGBT水冷整流柜调试要点 - 整流电源
-- description（126）：塑料电镀·塑料电镀电源工艺匹配：12V/800A IGBT水冷整流柜调试要点：2,800 A / 12 V（30 kW 单柜），按 1378 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：塑料电镀电源工艺匹配：12V/800A IGBT水冷整流柜调试要点
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2234-8938.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：440；图片：3
-
-## /news/guide/guide-battery-3651-7749.html
-- title（35）：解析蓄电池充电直流电源：48V/100A 可控硅方案对比 - 整流电源
-- description（99）：蓄电池充电·解析蓄电池充电直流电源：48V/100A 可控硅方案对比：180 A / 300 V（50 kW 单柜），按 53 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：解析蓄电池充电直流电源：48V/100A 可控硅方案对比
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3651-7749.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/guide/guide-anodizing-6128-7034.html
-- title（32）：阳极氧化用电解整流电源 72V1000A 稳定输出 - 整流电源
-- description（66）：阳极氧化用电解整流电源 72V1000A 稳定输出：72 V / 1,000 A，标称 72 kW，含工艺窗口、容量核算与验收要点。
-- h1：阳极氧化用电解整流电源 72V1000A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-anodizing-6128-7034.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
-
-## /news/guide/guide-battery-6266-9930.html
-- title（31）：稀土冶炼用电镀整流电源 48V800A 稳定输出 - 整流电源
-- description（66）：稀土冶炼用电镀整流电源 48V800A 稳定输出：48 V / 800 A，标称 38.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：稀土冶炼用电镀整流电源 48V800A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-6266-9930.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：465；图片：3
-
-## /news/guide/guide-ec-3896-1458.html
-- title（34）：大功率阴极保护整流装置技术解析：50V/50A方案设计 - 整流电源
-- description（112）：阴极保护·大功率阴极保护整流装置技术解析：50V/50A方案设计：180 A / 60 V（10 kW 单柜），按 1532 dm²、电流密度 0.5–2 mA/cm²（保护电流密度） 核算；含工艺窗口、参数配置与验收指标。
-- h1：大功率阴极保护整流装置技术解析：50V/50A方案设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-3896-1458.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/guide/guide-battery-2317-514.html
-- title（32）：微弧氧化用600V/50A直流电源的散热与防护设计 - 整流电源
-- description（96）：微弧氧化·微弧氧化用600V/50A直流电源的散热与防护设计：240 A / 300 V（75 kW 单柜），按 75 路负载、5–15 A/dm² 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：微弧氧化用600V/50A直流电源的散热与防护设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2317-514.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/guide/guide-cu-3146-4194.html
-- title（36）：电解锌直流电源选型：400V/12000A规格如何匹配产能 - 整流电源
-- description（116）：电解锌·电解锌直流电源选型：400V/12000A规格如何匹配产能：81,900 A / 200 V（单柜 1000 kW × 17 台），按 182 m²、电流密度 400–500 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解锌直流电源选型：400V/12000A规格如何匹配产能
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-3146-4194.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/guide/guide-battery-6809-7295.html
-- title（31）：电池化成用直流整流电源 36V150A 稳定输出 - 整流电源
-- description（65）：电池化成用直流整流电源 36V150A 稳定输出：36 V / 150 A，标称 5.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：电池化成用直流整流电源 36V150A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-6809-7295.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
-
-## /news/guide/guide-foil-3751-4598.html
-- title（34）：铜箔电解用15V/20000A直流电源的散热与防护设计 - 整流电源
-- description（105）：铜箔电解·铜箔电解用15V/20000A直流电源的散热与防护设计：14,700 A / 6 V（100 kW 单柜），按 367 dm²、电流密度 30–50 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：铜箔电解用15V/20000A直流电源的散热与防护设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-foil-3751-4598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：415；图片：3
-
-## /news/guide/guide-foil-1864-4033.html
-- title（35）：电解铜箔生箔整流电源怎么选（控制接口（老整流柜改造）篇） - 整流电源
-- description（82）：电解铜箔生箔 · 控制接口（老整流柜改造）：22,700 A / 6 V（150 kW 单柜），按 568 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔整流电源怎么选（控制接口（老整流柜改造）篇）
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-foil-1864-4033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：415；图片：3
-
-## /news/guide/guide-battery-3666-2623.html
-- title（36）：整流柜在蓄电池充电中的软启动设计设计：12V/200A实例 - 整流电源
-- description（101）：蓄电池充电·整流柜在蓄电池充电中的软启动设计设计：12V/200A实例：380 A / 300 V（150 kW 单柜），按 86 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：整流柜在蓄电池充电中的软启动设计设计：12V/200A实例
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3666-2623.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：416；图片：3
-
-## /news/guide/guide-plating-2364-5714.html
-- title（39）：次氯酸钠电解消毒整流装置选型：15V/1500A规格如何匹配产能 - 整流电源
-- description（114）：次氯酸钠电解消毒·次氯酸钠电解消毒整流装置选型：15V/1500A规格如何匹配产能：6,900 A / 12 V（100 kW 单柜），按 308 dm²、电流密度 15–30 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：次氯酸钠电解消毒整流装置选型：15V/1500A规格如何匹配产能
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-plating-2364-5714.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/guide/guide-battery-3954-2754.html
-- title（38）：除铁器电源工艺匹配：220V/100A 可控硅整流装置调试要点 - 整流电源
-- description（107）：除铁器磁选·除铁器电源工艺匹配：220V/100A 可控硅整流装置调试要点：220 A / 300 V（75 kW 单柜），按 86 路负载、线圈 200–2,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：除铁器电源工艺匹配：220V/100A 可控硅整流装置调试要点
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3954-2754.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/guide/guide-battery-4015-3588.html
-- title（30）：36V200A高频开关整流电源 机床用高效整流 - 整流电源
-- description（64）：36V200A高频开关整流电源 机床用高效整流：36 V / 200 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：36V200A高频开关整流电源 机床用高效整流
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-4015-3588.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/guide/guide-ec-5622-3685.html
-- title（30）：污水处理用稳压整流电源 48V20A 稳定输出 - 整流电源
-- description（60）：污水处理用稳压整流电源 48V20A 稳定输出：48 V / 20 A，标称 1 kW，含工艺窗口、容量核算与验收要点。
-- h1：污水处理用稳压整流电源 48V20A 稳定输出
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-5622-3685.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/guide/guide-cu-2455-905.html
-- title（38）：解析湿法冶金整流柜：200V/5000A IGBT水冷方案对比 - 整流电源
-- description（118）：湿法冶金·解析湿法冶金整流柜：200V/5000A IGBT水冷方案对比：43,500 A / 200 V（单柜 1000 kW × 9 台），按 145 m²、电流密度 250–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：解析湿法冶金整流柜：200V/5000A IGBT水冷方案对比
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-2455-905.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24

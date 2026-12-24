@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (5/14)
+# Rectifier Power Supply — products (5/20)
 
 ## 100 kW 1000 V / 100 A Generator & Motor Excitation Rectifiers (NH-EXC1000-100)
 - URL: https://zhengliu.nhpwr.com/en/products/generator-excitation/nh-exc1000-100.html

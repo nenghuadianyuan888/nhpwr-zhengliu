@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (7/14)
+# Rectifier Power Supply — products (7/20)
 
 ## 250 kW 50 V / 5000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-5000-2)
 - URL: https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-2.html

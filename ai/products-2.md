@@ -1,4 +1,4 @@
-# 整流电源 — products (2/14)
+# 整流电源 — products (2/20)
 
 ## 5 kW 230 V 电解整流电源（NH-ELY0005-230）
 - 网址: https://zhengliu.nhpwr.com/products/electrolysis/nh-ely0005-230.html

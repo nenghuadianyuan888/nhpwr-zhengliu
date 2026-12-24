@@ -1,4 +1,4 @@
-# 整流电源 — products (1/14)
+# 整流电源 — products (1/20)
 
 ## 1 kW 12 V 可控硅整流电源（NH-SCR0001-12）
 - 网址: https://zhengliu.nhpwr.com/products/scr-rectifier/nh-scr0001-12.html

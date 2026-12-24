@@ -1,4 +1,4 @@
-# 整流电源 — products (6/14)
+# 整流电源 — products (6/20)
 
 ## 铜箔电解工艺24V8000A触摸屏控制整流电源装置（NH-MET24-8000-3）
 - 网址: https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met24-8000-3.html

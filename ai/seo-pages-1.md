@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (1/30)
+# 整流电源 — seo-pages (1/36)
 
 ## /404.html
 - title（20）：页面不存在 - 济南能华机电设备有限公司
@@ -19,67 +19,112 @@
 - 词数：399；图片：32
 
 ## /scenes/
-- title（31）：整流电源应用场景（47 个行业） - 济南能华机电设备有限公司
-- description（64）：按 47 个应用场景归类整流电源型号：电镀、阳极氧化、PCB、电解、制氢、阴极保护、电池测试等，含电流密度、槽温与输出电压基准。
+- title（31）：整流电源应用场景（99 个行业） - 济南能华机电设备有限公司
+- description（64）：按 99 个应用场景归类整流电源型号：电镀、阳极氧化、PCB、电解、制氢、阴极保护、电池测试等，含电流密度、槽温与输出电压基准。
 - h1：应用场景
 - canonical：https://zhengliu.nhpwr.com/scenes/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：764；图片：3
+- 词数：1353；图片：3
+
+## /scenes/pulsed-power/
+- title（31）：脉冲功率整流电源（29 个型号） - 济南能华机电设备有限公司
+- description（131）：脉冲功率工况的整流电源：电流密度 峰值 kA 级，平均电流小，输出电压 1–200 kV，工艺温度 −20–55 ℃；按场景预配置 29 个型号，参数逐台标注。 共 29 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：脉冲功率整流电源（29 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/pulsed-power/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：794；图片：32
+
+## /scenes/chlor-alkali/page-2.html
+- title（37）：氯碱电解整流电源（72 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（150）：第 2 页。氯碱电解工况的整流电源：电流密度 3–6 kA/m²，输出电压 单槽 2.9–3.3 V，整系列 200–600 V，工艺温度 80–90 ℃；按场景预配置 72 个型号，参数逐台标注。 共 72 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：氯碱电解整流电源（72 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/chlor-alkali/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：719；图片：27
 
 ## /scenes/chlor-alkali/
-- title（31）：氯碱电解整流电源（39 个型号） - 济南能华机电设备有限公司
-- description（144）：氯碱电解工况的整流电源：电流密度 3–6 kA/m²，输出电压 单槽 2.9–3.3 V，整系列 200–600 V，工艺温度 80–90 ℃；按场景预配置 39 个型号，参数逐台标注。 共 39 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：氯碱电解整流电源（39 个型号）
+- title（31）：氯碱电解整流电源（72 个型号） - 济南能华机电设备有限公司
+- description（144）：氯碱电解工况的整流电源：电流密度 3–6 kA/m²，输出电压 单槽 2.9–3.3 V，整系列 200–600 V，工艺温度 80–90 ℃；按场景预配置 72 个型号，参数逐台标注。 共 72 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：氯碱电解整流电源（72 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/chlor-alkali/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1032；图片：42
+- 词数：1192；图片：51
 
 ## /scenes/plating-hard-chrome/page-2.html
-- title（38）：电镀硬铬整流电源（111 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（134）：第 2 页。电镀硬铬工况的整流电源：电流密度 30–60 A/dm²，输出电压 8–12 V，工艺温度 50–55 ℃；按场景预配置 111 个型号，参数逐台标注。 共 111 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电镀硬铬整流电源（111 个型号）（第 2 页）
+- title（38）：电镀硬铬整流电源（142 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（134）：第 2 页。电镀硬铬工况的整流电源：电流密度 30–60 A/dm²，输出电压 8–12 V，工艺温度 50–55 ℃；按场景预配置 142 个型号，参数逐台标注。 共 142 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电镀硬铬整流电源（142 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-hard-chrome/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1207；图片：51
 
 ## /scenes/plating-hard-chrome/page-3.html
-- title（38）：电镀硬铬整流电源（111 个型号） - 第3页 - 济南能华机电设备有限公司
-- description（134）：第 3 页。电镀硬铬工况的整流电源：电流密度 30–60 A/dm²，输出电压 8–12 V，工艺温度 50–55 ℃；按场景预配置 111 个型号，参数逐台标注。 共 111 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电镀硬铬整流电源（111 个型号）（第 3 页）
+- title（38）：电镀硬铬整流电源（142 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（134）：第 3 页。电镀硬铬工况的整流电源：电流密度 30–60 A/dm²，输出电压 8–12 V，工艺温度 50–55 ℃；按场景预配置 142 个型号，参数逐台标注。 共 142 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电镀硬铬整流电源（142 个型号）（第 3 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-hard-chrome/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：574；图片：18
+- 词数：1104；图片：49
 
 ## /scenes/plating-hard-chrome/
-- title（32）：电镀硬铬整流电源（111 个型号） - 济南能华机电设备有限公司
-- description（128）：电镀硬铬工况的整流电源：电流密度 30–60 A/dm²，输出电压 8–12 V，工艺温度 50–55 ℃；按场景预配置 111 个型号，参数逐台标注。 共 111 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电镀硬铬整流电源（111 个型号）
+- title（32）：电镀硬铬整流电源（142 个型号） - 济南能华机电设备有限公司
+- description（128）：电镀硬铬工况的整流电源：电流密度 30–60 A/dm²，输出电压 8–12 V，工艺温度 50–55 ℃；按场景预配置 142 个型号，参数逐台标注。 共 142 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电镀硬铬整流电源（142 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-hard-chrome/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1199；图片：51
 
+## /scenes/nonferrous-electrolysis/
+- title（33）：有色金属电解整流电源（33 个型号） - 济南能华机电设备有限公司
+- description（140）：有色金属电解工况的整流电源：电流密度 200–400 A/m² 阴极，输出电压 24–150 V（多槽串联），工艺温度 40–65 ℃；按场景预配置 33 个型号，参数逐台标注。 共 33 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：有色金属电解整流电源（33 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/nonferrous-electrolysis/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：860；图片：36
+
+## /scenes/graphite-heating/
+- title（31）：石墨加热整流电源（31 个型号） - 济南能华机电设备有限公司
+- description（150）：石墨加热工况的整流电源：电流密度 低压大电流，10–100 V 侧 1000–25000 A，输出电压 10–100 V，工艺温度 1500–2500 ℃；按场景预配置 31 个型号，参数逐台标注。 共 31 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：石墨加热整流电源（31 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/graphite-heating/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：835；图片：34
+
 ## /scenes/magnetron-sputtering/page-2.html
-- title（37）：磁控溅射整流电源（57 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（139）：第 2 页。磁控溅射工况的整流电源：电流密度 单靶 5–100 A，输出电压 300–600 V，工艺温度 基片 100–300 ℃；按场景预配置 57 个型号，参数逐台标注。 共 57 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：磁控溅射整流电源（57 个型号）（第 2 页）
+- title（37）：磁控溅射整流电源（84 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（139）：第 2 页。磁控溅射工况的整流电源：电流密度 单靶 5–100 A，输出电压 300–600 V，工艺温度 基片 100–300 ℃；按场景预配置 84 个型号，参数逐台标注。 共 84 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：磁控溅射整流电源（84 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/magnetron-sputtering/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：467；图片：12
+- 词数：943；图片：39
 
 ## /scenes/magnetron-sputtering/
-- title（31）：磁控溅射整流电源（57 个型号） - 济南能华机电设备有限公司
-- description（133）：磁控溅射工况的整流电源：电流密度 单靶 5–100 A，输出电压 300–600 V，工艺温度 基片 100–300 ℃；按场景预配置 57 个型号，参数逐台标注。 共 57 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：磁控溅射整流电源（57 个型号）
+- title（31）：磁控溅射整流电源（84 个型号） - 济南能华机电设备有限公司
+- description（133）：磁控溅射工况的整流电源：电流密度 单靶 5–100 A，输出电压 300–600 V，工艺温度 基片 100–300 ℃；按场景预配置 84 个型号，参数逐台标注。 共 84 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：磁控溅射整流电源（84 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/magnetron-sputtering/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1196；图片：51
+
+## /scenes/electrostatic-chuck/
+- title（31）：静电吸附整流电源（28 个型号） - 济南能华机电设备有限公司
+- description（139）：静电吸附工况的整流电源：电流密度 吸附电流 μA 级，残余吸附需可控泄放，输出电压 300–3000 V，工艺温度 23–300 ℃；按场景预配置 28 个型号，参数逐台标注。 共 28 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：静电吸附整流电源（28 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/electrostatic-chuck/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：769；图片：31
 
 ## /scenes/diamond-wheel-plating/page-2.html
 - title（40）：金刚石砂轮电镀整流电源（59 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -99,14 +144,50 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1201；图片：51
 
+## /scenes/capacitor-charging/
+- title（32）：电容器充电整流电源（33 个型号） - 济南能华机电设备有限公司
+- description（138）：电容器充电工况的整流电源：电流密度 恒流 10 mA–10 A，按容量折算，输出电压 1–200 kV，工艺温度 −10–45 ℃；按场景预配置 33 个型号，参数逐台标注。 共 33 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电容器充电整流电源（33 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/capacitor-charging/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：856；图片：36
+
+## /scenes/dc-motor-drive/
+- title（33）：直流电机调速整流电源（24 个型号） - 济南能华机电设备有限公司
+- description（133）：直流电机调速工况的整流电源：电流密度 电枢 50–2000 A，输出电压 110–750 V，工艺温度 −20–60 ℃；按场景预配置 24 个型号，参数逐台标注。 共 24 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：直流电机调速整流电源（24 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/dc-motor-drive/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：702；图片：27
+
+## /scenes/aviation-ground-power/
+- title（33）：航空地面保障整流电源（30 个型号） - 济南能华机电设备有限公司
+- description（133）：航空地面保障工况的整流电源：电流密度 100–2000 A，输出电压 28.5–1000 V，工艺温度 −40–55 ℃；按场景预配置 30 个型号，参数逐台标注。 共 30 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：航空地面保障整流电源（30 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/aviation-ground-power/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：817；图片：33
+
+## /scenes/zinc/page-2.html
+- title（36）：电解锌整流电源（65 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（138）：第 2 页。电解锌工况的整流电源：电流密度 400–500 A/m²，输出电压 单槽 3.2–3.6 V，工艺温度 35–40 ℃；按场景预配置 65 个型号，参数逐台标注。 共 65 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解锌整流电源（65 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/zinc/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：581；图片：20
+
 ## /scenes/zinc/
-- title（30）：电解锌整流电源（31 个型号） - 济南能华机电设备有限公司
-- description（132）：电解锌工况的整流电源：电流密度 400–500 A/m²，输出电压 单槽 3.2–3.6 V，工艺温度 35–40 ℃；按场景预配置 31 个型号，参数逐台标注。 共 31 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电解锌整流电源（31 个型号）
+- title（30）：电解锌整流电源（65 个型号） - 济南能华机电设备有限公司
+- description（132）：电解锌工况的整流电源：电流密度 400–500 A/m²，输出电压 单槽 3.2–3.6 V，工艺温度 35–40 ℃；按场景预配置 65 个型号，参数逐台标注。 共 65 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解锌整流电源（65 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/zinc/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：873；图片：34
+- 词数：1168；图片：51
 
 ## /scenes/aluminium-foil-etching/
 - title（31）：铝箔腐蚀整流电源（33 个型号） - 济南能华机电设备有限公司
@@ -118,27 +199,27 @@
 - 词数：909；图片：36
 
 ## /scenes/electropolishing/page-2.html
-- title（38）：电解抛光整流电源（101 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（134）：第 2 页。电解抛光工况的整流电源：电流密度 15–40 A/dm²，输出电压 8–20 V，工艺温度 55–75 ℃；按场景预配置 101 个型号，参数逐台标注。 共 101 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电解抛光整流电源（101 个型号）（第 2 页）
+- title（38）：电解抛光整流电源（131 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（134）：第 2 页。电解抛光工况的整流电源：电流密度 15–40 A/dm²，输出电压 8–20 V，工艺温度 55–75 ℃；按场景预配置 131 个型号，参数逐台标注。 共 131 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解抛光整流电源（131 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/electropolishing/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1204；图片：51
 
 ## /scenes/electropolishing/page-3.html
-- title（38）：电解抛光整流电源（101 个型号） - 第3页 - 济南能华机电设备有限公司
-- description（134）：第 3 页。电解抛光工况的整流电源：电流密度 15–40 A/dm²，输出电压 8–20 V，工艺温度 55–75 ℃；按场景预配置 101 个型号，参数逐台标注。 共 101 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电解抛光整流电源（101 个型号）（第 3 页）
+- title（38）：电解抛光整流电源（131 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（134）：第 3 页。电解抛光工况的整流电源：电流密度 15–40 A/dm²，输出电压 8–20 V，工艺温度 55–75 ℃；按场景预配置 131 个型号，参数逐台标注。 共 131 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解抛光整流电源（131 个型号）（第 3 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/electropolishing/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：388；图片：8
+- 词数：912；图片：38
 
 ## /scenes/electropolishing/
-- title（32）：电解抛光整流电源（101 个型号） - 济南能华机电设备有限公司
-- description（128）：电解抛光工况的整流电源：电流密度 15–40 A/dm²，输出电压 8–20 V，工艺温度 55–75 ℃；按场景预配置 101 个型号，参数逐台标注。 共 101 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电解抛光整流电源（101 个型号）
+- title（32）：电解抛光整流电源（131 个型号） - 济南能华机电设备有限公司
+- description（128）：电解抛光工况的整流电源：电流密度 15–40 A/dm²，输出电压 8–20 V，工艺温度 55–75 ℃；按场景预配置 131 个型号，参数逐台标注。 共 131 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解抛光整流电源（131 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/electropolishing/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
@@ -180,41 +261,104 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1197；图片：51
 
+## /scenes/manganese/page-2.html
+- title（36）：电解锰整流电源（74 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（138）：第 2 页。电解锰工况的整流电源：电流密度 350–450 A/m²，输出电压 单槽 4.0–5.0 V，工艺温度 35–45 ℃；按场景预配置 74 个型号，参数逐台标注。 共 74 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解锰整流电源（74 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/manganese/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：753；图片：29
+
 ## /scenes/manganese/
-- title（30）：电解锰整流电源（33 个型号） - 济南能华机电设备有限公司
-- description（132）：电解锰工况的整流电源：电流密度 350–450 A/m²，输出电压 单槽 4.0–5.0 V，工艺温度 35–45 ℃；按场景预配置 33 个型号，参数逐台标注。 共 33 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电解锰整流电源（33 个型号）
+- title（30）：电解锰整流电源（74 个型号） - 济南能华机电设备有限公司
+- description（132）：电解锰工况的整流电源：电流密度 350–450 A/m²，输出电压 单槽 4.0–5.0 V，工艺温度 35–45 ℃；按场景预配置 74 个型号，参数逐台标注。 共 74 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解锰整流电源（74 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/manganese/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：913；图片：36
+- 词数：1185；图片：51
+
+## /scenes/sic-growth/
+- title（32）：碳化硅生长整流电源（23 个型号） - 济南能华机电设备有限公司
+- description（139）：碳化硅生长工况的整流电源：电流密度 30–200 kW，按坩埚尺寸折算，输出电压 30–200 V，工艺温度 2200–2400 ℃；按场景预配置 23 个型号，参数逐台标注。 共 23 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：碳化硅生长整流电源（23 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/sic-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：692；图片：26
+
+## /scenes/vacuum-sintering/
+- title（31）：真空烧结整流电源（32 个型号） - 济南能华机电设备有限公司
+- description（141）：真空烧结工况的整流电源：电流密度 按发热体功率折算，单区 20–60 kW，输出电压 10–100 V，工艺温度 1200–2200 ℃；按场景预配置 32 个型号，参数逐台标注。 共 32 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：真空烧结整流电源（32 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/vacuum-sintering/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：850；图片：35
 
 ## /scenes/battery-charging/page-2.html
-- title（38）：蓄电池充电整流电源（74 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（133）：第 2 页。蓄电池充电工况的整流电源：电流密度 0.1–0.3 C，输出电压 48–600 V，工艺温度 15–35 ℃；按场景预配置 74 个型号，参数逐台标注。 共 74 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：蓄电池充电整流电源（74 个型号）（第 2 页）
+- title（39）：蓄电池充电整流电源（100 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（135）：第 2 页。蓄电池充电工况的整流电源：电流密度 0.1–0.3 C，输出电压 48–600 V，工艺温度 15–35 ℃；按场景预配置 100 个型号，参数逐台标注。 共 100 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：蓄电池充电整流电源（100 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/battery-charging/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：783；图片：29
+- 词数：1167；图片：51
+
+## /scenes/battery-charging/page-3.html
+- title（39）：蓄电池充电整流电源（100 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（135）：第 3 页。蓄电池充电工况的整流电源：电流密度 0.1–0.3 C，输出电压 48–600 V，工艺温度 15–35 ℃；按场景预配置 100 个型号，参数逐台标注。 共 100 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：蓄电池充电整流电源（100 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/battery-charging/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：362；图片：7
 
 ## /scenes/battery-charging/
-- title（32）：蓄电池充电整流电源（74 个型号） - 济南能华机电设备有限公司
-- description（127）：蓄电池充电工况的整流电源：电流密度 0.1–0.3 C，输出电压 48–600 V，工艺温度 15–35 ℃；按场景预配置 74 个型号，参数逐台标注。 共 74 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：蓄电池充电整流电源（74 个型号）
+- title（33）：蓄电池充电整流电源（100 个型号） - 济南能华机电设备有限公司
+- description（129）：蓄电池充电工况的整流电源：电流密度 0.1–0.3 C，输出电压 48–600 V，工艺温度 15–35 ℃；按场景预配置 100 个型号，参数逐台标注。 共 100 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：蓄电池充电整流电源（100 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/battery-charging/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1192；图片：51
+- 词数：1193；图片：51
+
+## /scenes/accelerator/
+- title（30）：加速器整流电源（36 个型号） - 济南能华机电设备有限公司
+- description（128）：加速器工况的整流电源：电流密度 束流 1 mA–1 A，输出电压 1–200 kV，工艺温度 −10–40 ℃；按场景预配置 36 个型号，参数逐台标注。 共 36 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：加速器整流电源（36 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/accelerator/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：911；图片：39
+
+## /scenes/xenon-lamp/
+- title（29）：氙灯整流电源（35 个型号） - 济南能华机电设备有限公司
+- description（142）：氙灯工况的整流电源：电流密度 脉冲电流 kA 级，输出电压 20–1000 V（触发 10–30 kV），工艺温度 灯体 60–200 ℃；按场景预配置 35 个型号，参数逐台标注。 共 35 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：氙灯整流电源（35 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/xenon-lamp/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：906；图片：38
+
+## /scenes/electromagnetic-stirring/page-2.html
+- title（37）：电磁搅拌整流电源（66 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（145）：第 2 页。电磁搅拌工况的整流电源：电流密度 线圈 200–2,000 A，输出电压 100–300 V，工艺温度 环境 ≤ 60 ℃，靠近钢包；按场景预配置 66 个型号，参数逐台标注。 共 66 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电磁搅拌整流电源（66 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/electromagnetic-stirring/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：603；图片：21
 
 ## /scenes/electromagnetic-stirring/
-- title（31）：电磁搅拌整流电源（30 个型号） - 济南能华机电设备有限公司
-- description（139）：电磁搅拌工况的整流电源：电流密度 线圈 200–2,000 A，输出电压 100–300 V，工艺温度 环境 ≤ 60 ℃，靠近钢包；按场景预配置 30 个型号，参数逐台标注。 共 30 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电磁搅拌整流电源（30 个型号）
+- title（31）：电磁搅拌整流电源（66 个型号） - 济南能华机电设备有限公司
+- description（139）：电磁搅拌工况的整流电源：电流密度 线圈 200–2,000 A，输出电压 100–300 V，工艺温度 环境 ≤ 60 ℃，靠近钢包；按场景预配置 66 个型号，参数逐台标注。 共 66 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电磁搅拌整流电源（66 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/electromagnetic-stirring/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：858；图片：33
+- 词数：1179；图片：51
 
 ## /scenes/lab-electrolysis/page-2.html
 - title（38）：实验室电解整流电源（55 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -234,6 +378,33 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1198；图片：51
 
+## /scenes/electrostatic-precipitator/page-2.html
+- title（37）：静电除尘整流电源（61 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（144）：第 2 页。静电除尘工况的整流电源：电流密度 0.1–1 mA/m² 收尘极，输出电压 60–120 kV，工艺温度 烟气 120–180 ℃；按场景预配置 61 个型号，参数逐台标注。 共 61 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：静电除尘整流电源（61 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/electrostatic-precipitator/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：520；图片：16
+
+## /scenes/electrostatic-precipitator/
+- title（31）：静电除尘整流电源（61 个型号） - 济南能华机电设备有限公司
+- description（138）：静电除尘工况的整流电源：电流密度 0.1–1 mA/m² 收尘极，输出电压 60–120 kV，工艺温度 烟气 120–180 ℃；按场景预配置 61 个型号，参数逐台标注。 共 61 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：静电除尘整流电源（61 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/electrostatic-precipitator/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1118；图片：51
+
+## /scenes/superconducting-magnet/
+- title（31）：超导磁体整流电源（30 个型号） - 济南能华机电设备有限公司
+- description（136）：超导磁体工况的整流电源：电流密度 100 A–2 kA 励磁，输出电压 5–100 V，工艺温度 4 K 低温（液氦/制冷机）；按场景预配置 30 个型号，参数逐台标注。 共 30 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：超导磁体整流电源（30 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/superconducting-magnet/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：814；图片：33
+
 ## /scenes/zinc-nickel-plating/page-2.html
 - title（39）：电镀锌镍合金整流电源（64 个型号） - 第2页 - 济南能华机电设备有限公司
 - description（132）：第 2 页。电镀锌镍合金工况的整流电源：电流密度 1–4 A/dm²，输出电压 6–12 V，工艺温度 25–35 ℃；按场景预配置 64 个型号，参数逐台标注。 共 64 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
@@ -251,6 +422,42 @@
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1196；图片：51
+
+## /scenes/electron-gun/
+- title（30）：电子枪整流电源（38 个型号） - 济南能华机电设备有限公司
+- description（134）：电子枪工况的整流电源：电流密度 束流 1 mA–5 A，输出电压 1–100 kV，工艺温度 束斑 1000–3000 ℃；按场景预配置 38 个型号，参数逐台标注。 共 38 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电子枪整流电源（38 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/electron-gun/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：962；图片：41
+
+## /scenes/polysilicon-reduction/
+- title（32）：多晶硅还原整流电源（26 个型号） - 济南能华机电设备有限公司
+- description（145）：多晶硅还原工况的整流电源：电流密度 按硅芯对数折算，单对 1000–3000 A，输出电压 100–600 V，工艺温度 1050–1150 ℃；按场景预配置 26 个型号，参数逐台标注。 共 26 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：多晶硅还原整流电源（26 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/polysilicon-reduction/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：733；图片：29
+
+## /scenes/seawater-desalination/
+- title（31）：海水淡化整流电源（30 个型号） - 济南能华机电设备有限公司
+- description（132）：海水淡化工况的整流电源：电流密度 按膜堆折算，100–600 A，输出电压 24–300 V，工艺温度 10–35 ℃；按场景预配置 30 个型号，参数逐台标注。 共 30 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：海水淡化整流电源（30 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/seawater-desalination/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：813；图片：33
+
+## /scenes/plasma-cutting/
+- title（32）：等离子切割整流电源（27 个型号） - 济南能华机电设备有限公司
+- description（139）：等离子切割工况的整流电源：电流密度 切割电流 20–500 A，输出电压 100–1500 V，工艺温度 弧柱 10000 ℃ 以上；按场景预配置 27 个型号，参数逐台标注。 共 27 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：等离子切割整流电源（27 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/plasma-cutting/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：765；图片：30
 
 ## /scenes/stripping/page-2.html
 - title（37）：电解退镀整流电源（72 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -271,22 +478,58 @@
 - 词数：1206；图片：51
 
 ## /scenes/battery-pack-test/page-2.html
-- title（38）：电池包测试整流电源（73 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（137）：第 2 页。电池包测试工况的整流电源：电流密度 0.5–2 C（充放电），输出电压 60–800 V，工艺温度 25 ± 2 ℃；按场景预配置 73 个型号，参数逐台标注。 共 73 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电池包测试整流电源（73 个型号）（第 2 页）
+- title（39）：电池包测试整流电源（109 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（139）：第 2 页。电池包测试工况的整流电源：电流密度 0.5–2 C（充放电），输出电压 60–800 V，工艺温度 25 ± 2 ℃；按场景预配置 109 个型号，参数逐台标注。 共 109 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电池包测试整流电源（109 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/battery-pack-test/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：772；图片：28
+- 词数：1172；图片：51
+
+## /scenes/battery-pack-test/page-3.html
+- title（39）：电池包测试整流电源（109 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（139）：第 3 页。电池包测试工况的整流电源：电流密度 0.5–2 C（充放电），输出电压 60–800 V，工艺温度 25 ± 2 ℃；按场景预配置 109 个型号，参数逐台标注。 共 109 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电池包测试整流电源（109 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/battery-pack-test/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：529；图片：16
 
 ## /scenes/battery-pack-test/
-- title（32）：电池包测试整流电源（73 个型号） - 济南能华机电设备有限公司
-- description（131）：电池包测试工况的整流电源：电流密度 0.5–2 C（充放电），输出电压 60–800 V，工艺温度 25 ± 2 ℃；按场景预配置 73 个型号，参数逐台标注。 共 73 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电池包测试整流电源（73 个型号）
+- title（33）：电池包测试整流电源（109 个型号） - 济南能华机电设备有限公司
+- description（133）：电池包测试工况的整流电源：电流密度 0.5–2 C（充放电），输出电压 60–800 V，工艺温度 25 ± 2 ℃；按场景预配置 109 个型号，参数逐台标注。 共 109 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电池包测试整流电源（109 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/battery-pack-test/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1203；图片：51
+- 词数：1204；图片：51
+
+## /scenes/crystal-growth/
+- title（31）：晶体生长整流电源（26 个型号） - 济南能华机电设备有限公司
+- description（137）：晶体生长工况的整流电源：电流密度 按发热体折算，30–300 kW，输出电压 30–600 V，工艺温度 1450–2100 ℃；按场景预配置 26 个型号，参数逐台标注。 共 26 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：晶体生长整流电源（26 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/crystal-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：740；图片：29
+
+## /scenes/research-test/
+- title（31）：科研实验整流电源（35 个型号） - 济南能华机电设备有限公司
+- description（131）：科研实验工况的整流电源：电流密度 mA–kA 级，按实验折算，输出电压 1–200 kV，工艺温度 −10–45 ℃；按场景预配置 35 个型号，参数逐台标注。 共 35 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：科研实验整流电源（35 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/research-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：898；图片：38
+
+## /scenes/pv-module-test/
+- title（33）：光伏组件测试整流电源（37 个型号） - 济南能华机电设备有限公司
+- description（140）：光伏组件测试工况的整流电源：电流密度 按组件面积折算，100–1500 A，输出电压 12–1500 V，工艺温度 25 ℃ 标准条件；按场景预配置 37 个型号，参数逐台标注。 共 37 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：光伏组件测试整流电源（37 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/pv-module-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：934；图片：40
 
 ## /scenes/burn-in-test/page-2.html
 - title（39）：电源老化测试整流电源（73 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -306,59 +549,140 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1198；图片：51
 
+## /scenes/ev-charger-module/
+- title（32）：充电桩模块整流电源（30 个型号） - 济南能华机电设备有限公司
+- description（132）：充电桩模块工况的整流电源：电流密度 模块 50–150 A，输出电压 200–1000 V，工艺温度 −30–55 ℃；按场景预配置 30 个型号，参数逐台标注。 共 30 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：充电桩模块整流电源（30 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/ev-charger-module/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：805；图片：33
+
+## /scenes/fusion-experiment/
+- title（32）：核聚变实验整流电源（34 个型号） - 济南能华机电设备有限公司
+- description（132）：核聚变实验工况的整流电源：电流密度 mA–kA 级，按线圈折算，输出电压 1–200 kV，工艺温度 −10–40 ℃；按场景预配置 34 个型号，参数逐台标注。 共 34 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：核聚变实验整流电源（34 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/fusion-experiment/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：877；图片：37
+
 ## /scenes/plating-hardware/page-5.html
-- title（38）：五金电镀整流电源（201 个型号） - 第5页 - 济南能华机电设备有限公司
-- description（158）：第 5 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 201 个型号，参数逐台标注。 共 201 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
-- h1：五金电镀整流电源（201 个型号）（第 5 页）
+- title（38）：五金电镀整流电源（363 个型号） - 第5页 - 济南能华机电设备有限公司
+- description（158）：第 5 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 363 个型号，参数逐台标注。 共 363 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
+- h1：五金电镀整流电源（363 个型号）（第 5 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-hardware/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：486；图片：12
+- 词数：1175；图片：51
 
 ## /scenes/plating-hardware/page-4.html
-- title（38）：五金电镀整流电源（201 个型号） - 第4页 - 济南能华机电设备有限公司
-- description（158）：第 4 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 201 个型号，参数逐台标注。 共 201 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
-- h1：五金电镀整流电源（201 个型号）（第 4 页）
+- title（38）：五金电镀整流电源（363 个型号） - 第4页 - 济南能华机电设备有限公司
+- description（158）：第 4 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 363 个型号，参数逐台标注。 共 363 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
+- h1：五金电镀整流电源（363 个型号）（第 4 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-hardware/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1224；图片：51
+- 词数：1225；图片：51
+
+## /scenes/plating-hardware/page-6.html
+- title（38）：五金电镀整流电源（363 个型号） - 第6页 - 济南能华机电设备有限公司
+- description（158）：第 6 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 363 个型号，参数逐台标注。 共 363 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
+- h1：五金电镀整流电源（363 个型号）（第 6 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/plating-hardware/page-6.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1161；图片：51
+
+## /scenes/plating-hardware/page-8.html
+- title（38）：五金电镀整流电源（363 个型号） - 第8页 - 济南能华机电设备有限公司
+- description（158）：第 8 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 363 个型号，参数逐台标注。 共 363 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
+- h1：五金电镀整流电源（363 个型号）（第 8 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/plating-hardware/page-8.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：789；图片：30
 
 ## /scenes/plating-hardware/page-2.html
-- title（38）：五金电镀整流电源（201 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（158）：第 2 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 201 个型号，参数逐台标注。 共 201 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
-- h1：五金电镀整流电源（201 个型号）（第 2 页）
+- title（38）：五金电镀整流电源（363 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（158）：第 2 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 363 个型号，参数逐台标注。 共 363 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
+- h1：五金电镀整流电源（363 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-hardware/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1229；图片：51
 
+## /scenes/plating-hardware/page-7.html
+- title（38）：五金电镀整流电源（363 个型号） - 第7页 - 济南能华机电设备有限公司
+- description（158）：第 7 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 363 个型号，参数逐台标注。 共 363 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
+- h1：五金电镀整流电源（363 个型号）（第 7 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/plating-hardware/page-7.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1164；图片：51
+
 ## /scenes/plating-hardware/page-3.html
-- title（38）：五金电镀整流电源（201 个型号） - 第3页 - 济南能华机电设备有限公司
-- description（158）：第 3 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 201 个型号，参数逐台标注。 共 201 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
-- h1：五金电镀整流电源（201 个型号）（第 3 页）
+- title（38）：五金电镀整流电源（363 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（158）：第 3 页。五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 363 个型号，参数逐台标注。 共 363 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指
+- h1：五金电镀整流电源（363 个型号）（第 3 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-hardware/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1223；图片：51
 
 ## /scenes/plating-hardware/
-- title（32）：五金电镀整流电源（201 个型号） - 济南能华机电设备有限公司
-- description（154）：五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 201 个型号，参数逐台标注。 共 201 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：五金电镀整流电源（201 个型号）
+- title（32）：五金电镀整流电源（363 个型号） - 济南能华机电设备有限公司
+- description（154）：五金电镀工况的整流电源：电流密度 镍 2–6 A/dm²、铬 30–60 A/dm²，输出电压 8–18 V，工艺温度 镍 50–58 ℃、铬 50–55 ℃；按场景预配置 363 个型号，参数逐台标注。 共 363 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：五金电镀整流电源（363 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-hardware/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1217；图片：51
 
+## /scenes/battery-formation/page-2.html
+- title（38）：电池化成整流电源（105 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（137）：第 2 页。电池化成工况的整流电源：电流密度 0.05–0.2 C，输出电压 3–5 V（单芯），工艺温度 25 ± 2 ℃；按场景预配置 105 个型号，参数逐台标注。 共 105 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电池化成整流电源（105 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/battery-formation/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1138；图片：51
+
+## /scenes/battery-formation/page-3.html
+- title（38）：电池化成整流电源（105 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（137）：第 3 页。电池化成工况的整流电源：电流密度 0.05–0.2 C，输出电压 3–5 V（单芯），工艺温度 25 ± 2 ℃；按场景预配置 105 个型号，参数逐台标注。 共 105 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电池化成整流电源（105 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/battery-formation/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：447；图片：12
+
 ## /scenes/battery-formation/
-- title（31）：电池化成整流电源（48 个型号） - 济南能华机电设备有限公司
-- description（129）：电池化成工况的整流电源：电流密度 0.05–0.2 C，输出电压 3–5 V（单芯），工艺温度 25 ± 2 ℃；按场景预配置 48 个型号，参数逐台标注。 共 48 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电池化成整流电源（48 个型号）
+- title（32）：电池化成整流电源（105 个型号） - 济南能华机电设备有限公司
+- description（131）：电池化成工况的整流电源：电流密度 0.05–0.2 C，输出电压 3–5 V（单芯），工艺温度 25 ± 2 ℃；按场景预配置 105 个型号，参数逐台标注。 共 105 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电池化成整流电源（105 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/battery-formation/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1192；图片：51
+- 词数：1196；图片：51
+
+## /scenes/capacitor-aging/
+- title（31）：电容老炼整流电源（31 个型号） - 济南能华机电设备有限公司
+- description（131）：电容老炼工况的整流电源：电流密度 单工位 0.1–10 A，输出电压 100–1000 V，工艺温度 40–85 ℃；按场景预配置 31 个型号，参数逐台标注。 共 31 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电容老炼整流电源（31 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/capacitor-aging/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：828；图片：34
+
+## /scenes/cable-test/
+- title（31）：电缆测试整流电源（34 个型号） - 济南能华机电设备有限公司
+- description（127）：电缆测试工况的整流电源：电流密度 泄漏电流 mA 级，输出电压 1–200 kV，工艺温度 −10–45 ℃；按场景预配置 34 个型号，参数逐台标注。 共 34 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电缆测试整流电源（34 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/cable-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：884；图片：37
 
 ## /scenes/resistance-heating/
 - title（31）：电阻加热整流电源（34 个型号） - 济南能华机电设备有限公司
@@ -368,6 +692,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：928；图片：37
+
+## /scenes/electrolysis-general/
+- title（33）：电解（通用）整流电源（30 个型号） - 济南能华机电设备有限公司
+- description（131）：电解（通用）工况的整流电源：电流密度 100–500 A/m²，输出电压 12–300 V，工艺温度 30–80 ℃；按场景预配置 30 个型号，参数逐台标注。 共 30 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解（通用）整流电源（30 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/electrolysis-general/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：802；图片：33
 
 ## /scenes/nickel-cobalt/
 - title（31）：电解镍钴整流电源（38 个型号） - 济南能华机电设备有限公司
@@ -397,31 +730,40 @@
 - 词数：1194；图片：51
 
 ## /scenes/plating-plastic/page-2.html
-- title（38）：塑料电镀整流电源（107 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（158）：第 2 页。塑料电镀工况的整流电源：电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm²，输出电压 6–15 V，工艺温度 22–30 ℃（化学镍 30–35 ℃）；按场景预配置 107 个型号，参数逐台标注。 共 107 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验
-- h1：塑料电镀整流电源（107 个型号）（第 2 页）
+- title（38）：塑料电镀整流电源（136 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（158）：第 2 页。塑料电镀工况的整流电源：电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm²，输出电压 6–15 V，工艺温度 22–30 ℃（化学镍 30–35 ℃）；按场景预配置 136 个型号，参数逐台标注。 共 136 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验
+- h1：塑料电镀整流电源（136 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-plastic/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1221；图片：51
 
 ## /scenes/plating-plastic/page-3.html
-- title（38）：塑料电镀整流电源（107 个型号） - 第3页 - 济南能华机电设备有限公司
-- description（158）：第 3 页。塑料电镀工况的整流电源：电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm²，输出电压 6–15 V，工艺温度 22–30 ℃（化学镍 30–35 ℃）；按场景预配置 107 个型号，参数逐台标注。 共 107 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验
-- h1：塑料电镀整流电源（107 个型号）（第 3 页）
+- title（38）：塑料电镀整流电源（136 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（158）：第 3 页。塑料电镀工况的整流电源：电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm²，输出电压 6–15 V，工艺温度 22–30 ℃（化学镍 30–35 ℃）；按场景预配置 136 个型号，参数逐台标注。 共 136 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验
+- h1：塑料电镀整流电源（136 个型号）（第 3 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-plastic/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：516；图片：14
+- 词数：1019；图片：43
 
 ## /scenes/plating-plastic/
-- title（32）：塑料电镀整流电源（107 个型号） - 济南能华机电设备有限公司
-- description（156）：塑料电镀工况的整流电源：电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm²，输出电压 6–15 V，工艺温度 22–30 ℃（化学镍 30–35 ℃）；按场景预配置 107 个型号，参数逐台标注。 共 107 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：塑料电镀整流电源（107 个型号）
+- title（32）：塑料电镀整流电源（136 个型号） - 济南能华机电设备有限公司
+- description（156）：塑料电镀工况的整流电源：电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm²，输出电压 6–15 V，工艺温度 22–30 ℃（化学镍 30–35 ℃）；按场景预配置 136 个型号，参数逐台标注。 共 136 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：塑料电镀整流电源（136 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/plating-plastic/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1217；图片：51
+
+## /scenes/dyeing-wastewater/
+- title（33）：印染废水处理整流电源（26 个型号） - 济南能华机电设备有限公司
+- description（131）：印染废水处理工况的整流电源：电流密度 10–40 mA/cm²，输出电压 24–200 V，工艺温度 20–45 ℃；按场景预配置 26 个型号，参数逐台标注。 共 26 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：印染废水处理整流电源（26 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/dyeing-wastewater/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：741；图片：29
 
 ## /scenes/pcb-plating/page-2.html
 - title（39）：PCB电镀整流电源（115 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -450,19 +792,64 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1199；图片：51
 
+## /scenes/mono-silicon-growth/
+- title（32）：单晶硅生长整流电源（36 个型号） - 济南能华机电设备有限公司
+- description（158）：单晶硅生长工况的整流电源：电流密度 加热器 60–200 kW，30–100 V 侧 1000–3000 A，输出电压 30–100 V，工艺温度 1420–1450 ℃（熔体）；按场景预配置 36 个型号，参数逐台标注。 共 36 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验
+- h1：单晶硅生长整流电源（36 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/mono-silicon-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：923；图片：39
+
+## /scenes/supercapacitor-charging/
+- title（33）：超级电容充电整流电源（31 个型号） - 济南能华机电设备有限公司
+- description（135）：超级电容充电工况的整流电源：电流密度 100–2000 A 充电电流，输出电压 12–600 V，工艺温度 −40–65 ℃；按场景预配置 31 个型号，参数逐台标注。 共 31 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：超级电容充电整流电源（31 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/supercapacitor-charging/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：828；图片：34
+
+## /scenes/lifting-magnet/page-2.html
+- title（38）：起重电磁铁整流电源（58 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（144）：第 2 页。起重电磁铁工况的整流电源：电流密度 按吸盘功率折算，100–2000 A，输出电压 110–500 V，工艺温度 −20–60 ℃；按场景预配置 58 个型号，参数逐台标注。 共 58 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：起重电磁铁整流电源（58 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/lifting-magnet/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：462；图片：13
+
+## /scenes/lifting-magnet/
+- title（32）：起重电磁铁整流电源（58 个型号） - 济南能华机电设备有限公司
+- description（138）：起重电磁铁工况的整流电源：电流密度 按吸盘功率折算，100–2000 A，输出电压 110–500 V，工艺温度 −20–60 ℃；按场景预配置 58 个型号，参数逐台标注。 共 58 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：起重电磁铁整流电源（58 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/lifting-magnet/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1115；图片：51
+
+## /scenes/wastewater-treatment/
+- title（31）：污水处理整流电源（35 个型号） - 济南能华机电设备有限公司
+- description（128）：污水处理工况的整流电源：电流密度 5–50 mA/cm²，输出电压 10–200 V，工艺温度 15–60 ℃；按场景预配置 35 个型号，参数逐台标注。 共 35 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：污水处理整流电源（35 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/wastewater-treatment/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：897；图片：38
+
 ## /scenes/electrodialysis/page-2.html
-- title（36）：电渗析整流电源（52 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（139）：第 2 页。电渗析工况的整流电源：电流密度 膜堆 100–800 A，输出电压 100–300 V（膜堆），工艺温度 15–40 ℃；按场景预配置 52 个型号，参数逐台标注。 共 52 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电渗析整流电源（52 个型号）（第 2 页）
+- title（36）：电渗析整流电源（82 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（139）：第 2 页。电渗析工况的整流电源：电流密度 膜堆 100–800 A，输出电压 100–300 V（膜堆），工艺温度 15–40 ℃；按场景预配置 82 个型号，参数逐台标注。 共 82 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电渗析整流电源（82 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/electrodialysis/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：370；图片：7
+- 词数：893；图片：37
 
 ## /scenes/electrodialysis/
-- title（30）：电渗析整流电源（52 个型号） - 济南能华机电设备有限公司
-- description（133）：电渗析工况的整流电源：电流密度 膜堆 100–800 A，输出电压 100–300 V（膜堆），工艺温度 15–40 ℃；按场景预配置 52 个型号，参数逐台标注。 共 52 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电渗析整流电源（52 个型号）
+- title（30）：电渗析整流电源（82 个型号） - 济南能华机电设备有限公司
+- description（133）：电渗析工况的整流电源：电流密度 膜堆 100–800 A，输出电压 100–300 V（膜堆），工艺温度 15–40 ℃；按场景预配置 82 个型号，参数逐台标注。 共 82 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电渗析整流电源（82 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/electrodialysis/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
@@ -477,6 +864,15 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1194；图片：51
 
+## /scenes/cooling-water-treatment/
+- title（32）：循环水处理整流电源（36 个型号） - 济南能华机电设备有限公司
+- description（129）：循环水处理工况的整流电源：电流密度 10–100 A/m²，输出电压 12–300 V，工艺温度 20–50 ℃；按场景预配置 36 个型号，参数逐台标注。 共 36 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：循环水处理整流电源（36 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/cooling-water-treatment/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：909；图片：39
+
 ## /scenes/rare-earth/
 - title（31）：稀土电解整流电源（27 个型号） - 济南能华机电设备有限公司
 - description（134）：稀土电解工况的整流电源：电流密度 单槽 20–60 kA，输出电压 6–10 V（单槽），工艺温度 950–1,050 ℃；按场景预配置 27 个型号，参数逐台标注。 共 27 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
@@ -487,94 +883,274 @@
 - 词数：799；图片：30
 
 ## /scenes/hard-anodizing/page-2.html
-- title（37）：硬质氧化整流电源（77 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（132）：第 2 页。硬质氧化工况的整流电源：电流密度 2–3.5 A/dm²，输出电压 40–80 V，工艺温度 −2–5 ℃；按场景预配置 77 个型号，参数逐台标注。 共 77 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：硬质氧化整流电源（77 个型号）（第 2 页）
+- title（38）：硬质氧化整流电源（104 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（134）：第 2 页。硬质氧化工况的整流电源：电流密度 2–3.5 A/dm²，输出电压 40–80 V，工艺温度 −2–5 ℃；按场景预配置 104 个型号，参数逐台标注。 共 104 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：硬质氧化整流电源（104 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/hard-anodizing/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：842；图片：32
+- 词数：1172；图片：51
+
+## /scenes/hard-anodizing/page-3.html
+- title（38）：硬质氧化整流电源（104 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（134）：第 3 页。硬质氧化工况的整流电源：电流密度 2–3.5 A/dm²，输出电压 40–80 V，工艺温度 −2–5 ℃；按场景预配置 104 个型号，参数逐台标注。 共 104 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：硬质氧化整流电源（104 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/hard-anodizing/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：433；图片：11
 
 ## /scenes/hard-anodizing/
-- title（31）：硬质氧化整流电源（77 个型号） - 济南能华机电设备有限公司
-- description（126）：硬质氧化工况的整流电源：电流密度 2–3.5 A/dm²，输出电压 40–80 V，工艺温度 −2–5 ℃；按场景预配置 77 个型号，参数逐台标注。 共 77 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：硬质氧化整流电源（77 个型号）
+- title（32）：硬质氧化整流电源（104 个型号） - 济南能华机电设备有限公司
+- description（128）：硬质氧化工况的整流电源：电流密度 2–3.5 A/dm²，输出电压 40–80 V，工艺温度 −2–5 ℃；按场景预配置 104 个型号，参数逐台标注。 共 104 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：硬质氧化整流电源（104 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/hard-anodizing/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1196；图片：51
+- 词数：1197；图片：51
 
 ## /scenes/magnetic-separation/page-2.html
-- title（38）：除铁器磁选整流电源（50 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（150）：第 2 页。除铁器磁选工况的整流电源：电流密度 线圈 200–2,000 A，输出电压 110–220 V DC，工艺温度 线圈 ≤ 120 ℃（B 级）；按场景预配置 50 个型号，参数逐台标注。 共 50 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：除铁器磁选整流电源（50 个型号）（第 2 页）
+- title（39）：除铁器磁选整流电源（113 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（152）：第 2 页。除铁器磁选工况的整流电源：电流密度 线圈 200–2,000 A，输出电压 110–220 V DC，工艺温度 线圈 ≤ 120 ℃（B 级）；按场景预配置 113 个型号，参数逐台标注。 共 113 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：除铁器磁选整流电源（113 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/magnetic-separation/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：335；图片：5
+- 词数：1143；图片：51
+
+## /scenes/magnetic-separation/page-3.html
+- title（39）：除铁器磁选整流电源（113 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（152）：第 3 页。除铁器磁选工况的整流电源：电流密度 线圈 200–2,000 A，输出电压 110–220 V DC，工艺温度 线圈 ≤ 120 ℃（B 级）；按场景预配置 113 个型号，参数逐台标注。 共 113 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：除铁器磁选整流电源（113 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/magnetic-separation/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：594；图片：20
 
 ## /scenes/magnetic-separation/
-- title（32）：除铁器磁选整流电源（50 个型号） - 济南能华机电设备有限公司
-- description（144）：除铁器磁选工况的整流电源：电流密度 线圈 200–2,000 A，输出电压 110–220 V DC，工艺温度 线圈 ≤ 120 ℃（B 级）；按场景预配置 50 个型号，参数逐台标注。 共 50 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：除铁器磁选整流电源（50 个型号）
+- title（33）：除铁器磁选整流电源（113 个型号） - 济南能华机电设备有限公司
+- description（146）：除铁器磁选工况的整流电源：电流密度 线圈 200–2,000 A，输出电压 110–220 V DC，工艺温度 线圈 ≤ 120 ℃（B 级）；按场景预配置 113 个型号，参数逐台标注。 共 113 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：除铁器磁选整流电源（113 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/magnetic-separation/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1203；图片：51
+
+## /scenes/shore-power/
+- title（31）：船用岸电整流电源（26 个型号） - 济南能华机电设备有限公司
+- description（130）：船用岸电工况的整流电源：电流密度 200–2000 A，输出电压 400–1000 V，工艺温度 −20–50 ℃；按场景预配置 26 个型号，参数逐台标注。 共 26 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：船用岸电整流电源（26 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/shore-power/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：740；图片：29
+
+## /scenes/powder-coating/
+- title（31）：静电喷涂整流电源（27 个型号） - 济南能华机电设备有限公司
+- description（150）：静电喷涂工况的整流电源：电流密度 喷枪 10–100 μA，输出电压 60–300 V（喷枪高压 60–100 kV），工艺温度 固化 180–200 ℃；按场景预配置 27 个型号，参数逐台标注。 共 27 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：静电喷涂整流电源（27 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/powder-coating/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：762；图片：30
+
+## /scenes/electrolytic-cleaning/
+- title（31）：电解清洗整流电源（39 个型号） - 济南能华机电设备有限公司
+- description（131）：电解清洗工况的整流电源：电流密度 5–30 A/dm²，按带速折算，输出电压 6–48 V，工艺温度 50–80 ℃；按场景预配置 39 个型号，参数逐台标注。 共 39 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解清洗整流电源（39 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/electrolytic-cleaning/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：967；图片：42
+
+## /scenes/motor-excitation/page-5.html
+- title（38）：电机励磁整流电源（215 个型号） - 第5页 - 济南能华机电设备有限公司
+- description（153）：第 5 页。电机励磁工况的整流电源：电流密度 转子 300–1,200 A（按机型），输出电压 110–400 V，工艺温度 绕组 ≤ 130 ℃（F 级）；按场景预配置 215 个型号，参数逐台标注。 共 215 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电机励磁整流电源（215 个型号）（第 5 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/motor-excitation/page-5.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：694；图片：26
+
+## /scenes/motor-excitation/page-4.html
+- title（38）：电机励磁整流电源（215 个型号） - 第4页 - 济南能华机电设备有限公司
+- description（153）：第 4 页。电机励磁工况的整流电源：电流密度 转子 300–1,200 A（按机型），输出电压 110–400 V，工艺温度 绕组 ≤ 130 ℃（F 级）；按场景预配置 215 个型号，参数逐台标注。 共 215 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电机励磁整流电源（215 个型号）（第 4 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/motor-excitation/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1136；图片：51
+
+## /scenes/motor-excitation/page-2.html
+- title（38）：电机励磁整流电源（215 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（153）：第 2 页。电机励磁工况的整流电源：电流密度 转子 300–1,200 A（按机型），输出电压 110–400 V，工艺温度 绕组 ≤ 130 ℃（F 级）；按场景预配置 215 个型号，参数逐台标注。 共 215 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电机励磁整流电源（215 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/motor-excitation/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1191；图片：51
+
+## /scenes/motor-excitation/page-3.html
+- title（38）：电机励磁整流电源（215 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（153）：第 3 页。电机励磁工况的整流电源：电流密度 转子 300–1,200 A（按机型），输出电压 110–400 V，工艺温度 绕组 ≤ 130 ℃（F 级）；按场景预配置 215 个型号，参数逐台标注。 共 215 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电机励磁整流电源（215 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/motor-excitation/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1142；图片：51
+
+## /scenes/motor-excitation/
+- title（32）：电机励磁整流电源（215 个型号） - 济南能华机电设备有限公司
+- description（147）：电机励磁工况的整流电源：电流密度 转子 300–1,200 A（按机型），输出电压 110–400 V，工艺温度 绕组 ≤ 130 ℃（F 级）；按场景预配置 215 个型号，参数逐台标注。 共 215 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电机励磁整流电源（215 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/motor-excitation/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1202；图片：51
 
-## /scenes/motor-excitation/page-2.html
-- title（37）：电机励磁整流电源（81 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（151）：第 2 页。电机励磁工况的整流电源：电流密度 转子 300–1,200 A（按机型），输出电压 110–400 V，工艺温度 绕组 ≤ 130 ℃（F 级）；按场景预配置 81 个型号，参数逐台标注。 共 81 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电机励磁整流电源（81 个型号）（第 2 页）
-- canonical：https://zhengliu.nhpwr.com/scenes/motor-excitation/page-2.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：924；图片：36
-
-## /scenes/motor-excitation/
-- title（31）：电机励磁整流电源（81 个型号） - 济南能华机电设备有限公司
-- description（145）：电机励磁工况的整流电源：电流密度 转子 300–1,200 A（按机型），输出电压 110–400 V，工艺温度 绕组 ≤ 130 ℃（F 级）；按场景预配置 81 个型号，参数逐台标注。 共 81 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电机励磁整流电源（81 个型号）
-- canonical：https://zhengliu.nhpwr.com/scenes/motor-excitation/
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1201；图片：51
-
 ## /scenes/electrocoagulation/page-2.html
-- title（40）：电絮凝废水处理整流电源（83 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（141）：第 2 页。电絮凝废水处理工况的整流电源：电流密度 10–30 mA/cm²，输出电压 10–30 V（单槽），工艺温度 10–40 ℃；按场景预配置 83 个型号，参数逐台标注。 共 83 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电絮凝废水处理整流电源（83 个型号）（第 2 页）
+- title（41）：电絮凝废水处理整流电源（111 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（143）：第 2 页。电絮凝废水处理工况的整流电源：电流密度 10–30 mA/cm²，输出电压 10–30 V（单槽），工艺温度 10–40 ℃；按场景预配置 111 个型号，参数逐台标注。 共 111 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电絮凝废水处理整流电源（111 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/electrocoagulation/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：952；图片：38
+- 词数：1182；图片：51
+
+## /scenes/electrocoagulation/page-3.html
+- title（41）：电絮凝废水处理整流电源（111 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（143）：第 3 页。电絮凝废水处理工况的整流电源：电流密度 10–30 mA/cm²，输出电压 10–30 V（单槽），工艺温度 10–40 ℃；按场景预配置 111 个型号，参数逐台标注。 共 111 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电絮凝废水处理整流电源（111 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/electrocoagulation/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：553；图片：18
 
 ## /scenes/electrocoagulation/
-- title（34）：电絮凝废水处理整流电源（83 个型号） - 济南能华机电设备有限公司
-- description（135）：电絮凝废水处理工况的整流电源：电流密度 10–30 mA/cm²，输出电压 10–30 V（单槽），工艺温度 10–40 ℃；按场景预配置 83 个型号，参数逐台标注。 共 83 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电絮凝废水处理整流电源（83 个型号）
+- title（35）：电絮凝废水处理整流电源（111 个型号） - 济南能华机电设备有限公司
+- description（137）：电絮凝废水处理工况的整流电源：电流密度 10–30 mA/cm²，输出电压 10–30 V（单槽），工艺温度 10–40 ℃；按场景预配置 111 个型号，参数逐台标注。 共 111 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电絮凝废水处理整流电源（111 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/electrocoagulation/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1201；图片：51
+- 词数：1202；图片：51
+
+## /scenes/hot-press-sintering/
+- title（31）：热压烧结整流电源（33 个型号） - 济南能华机电设备有限公司
+- description（139）：热压烧结工况的整流电源：电流密度 按模具与发热体折算，60–150 kW，输出电压 10–60 V，工艺温度 1500–2000 ℃；按场景预配置 33 个型号，参数逐台标注。 共 33 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：热压烧结整流电源（33 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/hot-press-sintering/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：857；图片：36
+
+## /scenes/mist-eliminator/
+- title（31）：静电除雾整流电源（25 个型号） - 济南能华机电设备有限公司
+- description（131）：静电除雾工况的整流电源：电流密度 0.2–1 mA/m²，输出电压 40–72 kV，工艺温度 烟气 40–60 ℃；按场景预配置 25 个型号，参数逐台标注。 共 25 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：静电除雾整流电源（25 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/mist-eliminator/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：720；图片：28
+
+## /scenes/ion-plating/
+- title（30）：离子镀整流电源（26 个型号） - 济南能华机电设备有限公司
+- description（145）：离子镀工况的整流电源：电流密度 弧源 20–100 A，偏压 20–200 V，输出电压 80–1000 V，工艺温度 200–500 ℃ 基体；按场景预配置 26 个型号，参数逐台标注。 共 26 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：离子镀整流电源（26 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/ion-plating/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：758；图片：29
+
+## /scenes/military-test/
+- title（31）：军工试验整流电源（28 个型号） - 济南能华机电设备有限公司
+- description（133）：军工试验工况的整流电源：电流密度 按试验大纲折算，mA–kA 级，输出电压 1–200 kV，工艺温度 −40–55 ℃；按场景预配置 28 个型号，参数逐台标注。 共 28 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：军工试验整流电源（28 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/military-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：768；图片：31
+
+## /scenes/ozone-generation/
+- title（31）：电解臭氧整流电源（35 个型号） - 济南能华机电设备有限公司
+- description（137）：电解臭氧工况的整流电源：电流密度 1–3 A/cm² 膜电极，输出电压 12–150 V，工艺温度 5–25 ℃ 槽温（需冷却）；按场景预配置 35 个型号，参数逐台标注。 共 35 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解臭氧整流电源（35 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/ozone-generation/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：902；图片：38
+
+## /scenes/vacuum-melting/
+- title（31）：真空熔炼整流电源（37 个型号） - 济南能华机电设备有限公司
+- description（147）：真空熔炼工况的整流电源：电流密度 起弧段 2000–8000 A，熔清后按电极直径折算，输出电压 30–600 V，工艺温度 1500–1800 ℃；按场景预配置 37 个型号，参数逐台标注。 共 37 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：真空熔炼整流电源（37 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/vacuum-melting/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：938；图片：40
+
+## /scenes/cathodic-protection/page-5.html
+- title（38）：阴极保护整流电源（250 个型号） - 第5页 - 济南能华机电设备有限公司
+- description（158）：第 5 页。阴极保护工况的整流电源：电流密度 0.5–2 mA/cm²（保护电流密度），输出电压 10–50 V（输出），保护电位 −0.85 V vs Cu/CuSO₄，工艺温度 环境温度 −20–60 ℃；按场景预配置 250 个型号，参数逐台标注。 共 250 个型号，覆盖 6 V–200 kV、10 mA–
+- h1：阴极保护整流电源（250 个型号）（第 5 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/cathodic-protection/page-5.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1137；图片：51
+
+## /scenes/cathodic-protection/page-4.html
+- title（38）：阴极保护整流电源（250 个型号） - 第4页 - 济南能华机电设备有限公司
+- description（158）：第 4 页。阴极保护工况的整流电源：电流密度 0.5–2 mA/cm²（保护电流密度），输出电压 10–50 V（输出），保护电位 −0.85 V vs Cu/CuSO₄，工艺温度 环境温度 −20–60 ℃；按场景预配置 250 个型号，参数逐台标注。 共 250 个型号，覆盖 6 V–200 kV、10 mA–
+- h1：阴极保护整流电源（250 个型号）（第 4 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/cathodic-protection/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1145；图片：51
+
+## /scenes/cathodic-protection/page-6.html
+- title（38）：阴极保护整流电源（250 个型号） - 第6页 - 济南能华机电设备有限公司
+- description（158）：第 6 页。阴极保护工况的整流电源：电流密度 0.5–2 mA/cm²（保护电流密度），输出电压 10–50 V（输出），保护电位 −0.85 V vs Cu/CuSO₄，工艺温度 环境温度 −20–60 ℃；按场景预配置 250 个型号，参数逐台标注。 共 250 个型号，覆盖 6 V–200 kV、10 mA–
+- h1：阴极保护整流电源（250 个型号）（第 6 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/cathodic-protection/page-6.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：477；图片：13
 
 ## /scenes/cathodic-protection/page-2.html
-- title（37）：阴极保护整流电源（89 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（158）：第 2 页。阴极保护工况的整流电源：电流密度 0.5–2 mA/cm²（保护电流密度），输出电压 10–50 V（输出），保护电位 −0.85 V vs Cu/CuSO₄，工艺温度 环境温度 −20–60 ℃；按场景预配置 89 个型号，参数逐台标注。 共 89 个型号，覆盖 6 V–200 kV、10 mA–30
-- h1：阴极保护整流电源（89 个型号）（第 2 页）
+- title（38）：阴极保护整流电源（250 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（158）：第 2 页。阴极保护工况的整流电源：电流密度 0.5–2 mA/cm²（保护电流密度），输出电压 10–50 V（输出），保护电位 −0.85 V vs Cu/CuSO₄，工艺温度 环境温度 −20–60 ℃；按场景预配置 250 个型号，参数逐台标注。 共 250 个型号，覆盖 6 V–200 kV、10 mA–
+- h1：阴极保护整流电源（250 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/cathodic-protection/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1077；图片：44
+- 词数：1202；图片：51
+
+## /scenes/cathodic-protection/page-3.html
+- title（38）：阴极保护整流电源（250 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（158）：第 3 页。阴极保护工况的整流电源：电流密度 0.5–2 mA/cm²（保护电流密度），输出电压 10–50 V（输出），保护电位 −0.85 V vs Cu/CuSO₄，工艺温度 环境温度 −20–60 ℃；按场景预配置 250 个型号，参数逐台标注。 共 250 个型号，覆盖 6 V–200 kV、10 mA–
+- h1：阴极保护整流电源（250 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/cathodic-protection/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1142；图片：51
 
 ## /scenes/cathodic-protection/
-- title（31）：阴极保护整流电源（89 个型号） - 济南能华机电设备有限公司
-- description（158）：阴极保护工况的整流电源：电流密度 0.5–2 mA/cm²（保护电流密度），输出电压 10–50 V（输出），保护电位 −0.85 V vs Cu/CuSO₄，工艺温度 环境温度 −20–60 ℃；按场景预配置 89 个型号，参数逐台标注。 共 89 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参
-- h1：阴极保护整流电源（89 个型号）
+- title（32）：阴极保护整流电源（250 个型号） - 济南能华机电设备有限公司
+- description（158）：阴极保护工况的整流电源：电流密度 0.5–2 mA/cm²（保护电流密度），输出电压 10–50 V（输出），保护电位 −0.85 V vs Cu/CuSO₄，工艺温度 环境温度 −20–60 ℃；按场景预配置 250 个型号，参数逐台标注。 共 250 个型号，覆盖 6 V–200 kV、10 mA–30 kA，
+- h1：阴极保护整流电源（250 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/cathodic-protection/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1205；图片：51
+- 词数：1206；图片：51
+
+## /scenes/solar-simulator/
+- title（32）：太阳模拟器整流电源（29 个型号） - 济南能华机电设备有限公司
+- description（132）：太阳模拟器工况的整流电源：电流密度 灯电源 1–20 kW，输出电压 12–1500 V，工艺温度 25 ℃ 标准条件；按场景预配置 29 个型号，参数逐台标注。 共 29 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：太阳模拟器整流电源（29 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/solar-simulator/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：792；图片：32
 
 ## /scenes/xenon-uv-curing/page-2.html
 - title（39）：氙灯紫外固化整流电源（52 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -595,45 +1171,54 @@
 - 词数：1201；图片：51
 
 ## /scenes/graphitization-furnace/page-2.html
-- title（37）：石墨化炉整流电源（57 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（147）：第 2 页。石墨化炉工况的整流电源：电流密度 加热 500–5,000 A，输出电压 30–100 V，工艺温度 2,500–3,000 ℃（炉芯）；按场景预配置 57 个型号，参数逐台标注。 共 57 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：石墨化炉整流电源（57 个型号）（第 2 页）
+- title（37）：石墨化炉整流电源（87 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（147）：第 2 页。石墨化炉工况的整流电源：电流密度 加热 500–5,000 A，输出电压 30–100 V，工艺温度 2,500–3,000 ℃（炉芯）；按场景预配置 87 个型号，参数逐台标注。 共 87 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：石墨化炉整流电源（87 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/graphitization-furnace/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：458；图片：12
+- 词数：978；图片：42
 
 ## /scenes/graphitization-furnace/
-- title（31）：石墨化炉整流电源（57 个型号） - 济南能华机电设备有限公司
-- description（141）：石墨化炉工况的整流电源：电流密度 加热 500–5,000 A，输出电压 30–100 V，工艺温度 2,500–3,000 ℃（炉芯）；按场景预配置 57 个型号，参数逐台标注。 共 57 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：石墨化炉整流电源（57 个型号）
+- title（31）：石墨化炉整流电源（87 个型号） - 济南能华机电设备有限公司
+- description（141）：石墨化炉工况的整流电源：电流密度 加热 500–5,000 A，输出电压 30–100 V，工艺温度 2,500–3,000 ℃（炉芯）；按场景预配置 87 个型号，参数逐台标注。 共 87 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：石墨化炉整流电源（87 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/graphitization-furnace/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1189；图片：51
 
+## /scenes/anodizing-alu-profile/page-4.html
+- title（41）：铝型材阳极氧化整流电源（163 个型号） - 第4页 - 济南能华机电设备有限公司
+- description（140）：第 4 页。铝型材阳极氧化工况的整流电源：电流密度 1.2–1.8 A/dm²，输出电压 15–20 V，工艺温度 18–22 ℃；按场景预配置 163 个型号，参数逐台标注。 共 163 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：铝型材阳极氧化整流电源（163 个型号）（第 4 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/anodizing-alu-profile/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：618；图片：22
+
 ## /scenes/anodizing-alu-profile/page-2.html
-- title（41）：铝型材阳极氧化整流电源（117 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（140）：第 2 页。铝型材阳极氧化工况的整流电源：电流密度 1.2–1.8 A/dm²，输出电压 15–20 V，工艺温度 18–22 ℃；按场景预配置 117 个型号，参数逐台标注。 共 117 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：铝型材阳极氧化整流电源（117 个型号）（第 2 页）
+- title（41）：铝型材阳极氧化整流电源（163 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（140）：第 2 页。铝型材阳极氧化工况的整流电源：电流密度 1.2–1.8 A/dm²，输出电压 15–20 V，工艺温度 18–22 ℃；按场景预配置 163 个型号，参数逐台标注。 共 163 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：铝型材阳极氧化整流电源（163 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/anodizing-alu-profile/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1194；图片：51
+- 词数：1195；图片：51
 
 ## /scenes/anodizing-alu-profile/page-3.html
-- title（41）：铝型材阳极氧化整流电源（117 个型号） - 第3页 - 济南能华机电设备有限公司
-- description（140）：第 3 页。铝型材阳极氧化工况的整流电源：电流密度 1.2–1.8 A/dm²，输出电压 15–20 V，工艺温度 18–22 ℃；按场景预配置 117 个型号，参数逐台标注。 共 117 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：铝型材阳极氧化整流电源（117 个型号）（第 3 页）
+- title（41）：铝型材阳极氧化整流电源（163 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（140）：第 3 页。铝型材阳极氧化工况的整流电源：电流密度 1.2–1.8 A/dm²，输出电压 15–20 V，工艺温度 18–22 ℃；按场景预配置 163 个型号，参数逐台标注。 共 163 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：铝型材阳极氧化整流电源（163 个型号）（第 3 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/anodizing-alu-profile/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：692；图片：24
+- 词数：1159；图片：51
 
 ## /scenes/anodizing-alu-profile/
-- title（35）：铝型材阳极氧化整流电源（117 个型号） - 济南能华机电设备有限公司
-- description（134）：铝型材阳极氧化工况的整流电源：电流密度 1.2–1.8 A/dm²，输出电压 15–20 V，工艺温度 18–22 ℃；按场景预配置 117 个型号，参数逐台标注。 共 117 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：铝型材阳极氧化整流电源（117 个型号）
+- title（35）：铝型材阳极氧化整流电源（163 个型号） - 济南能华机电设备有限公司
+- description（134）：铝型材阳极氧化工况的整流电源：电流密度 1.2–1.8 A/dm²，输出电压 15–20 V，工艺温度 18–22 ℃；按场景预配置 163 个型号，参数逐台标注。 共 163 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：铝型材阳极氧化整流电源（163 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/anodizing-alu-profile/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
@@ -657,23 +1242,77 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1214；图片：51
 
+## /scenes/plasma-spraying/
+- title（32）：等离子喷涂整流电源（22 个型号） - 济南能华机电设备有限公司
+- description（135）：等离子喷涂工况的整流电源：电流密度 300–800 A，输出电压 60–800 V，工艺温度 焰流 8000–15000 ℃；按场景预配置 22 个型号，参数逐台标注。 共 22 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：等离子喷涂整流电源（22 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/plasma-spraying/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：674；图片：25
+
+## /scenes/sic-heating/
+- title（32）：硅碳棒加热整流电源（35 个型号） - 济南能华机电设备有限公司
+- description（152）：硅碳棒加热工况的整流电源：电流密度 按棒组串并联折算，20–100 V 侧 100–2000 A，输出电压 20–100 V，工艺温度 1200–1500 ℃；按场景预配置 35 个型号，参数逐台标注。 共 35 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：硅碳棒加热整流电源（35 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/sic-heating/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：906；图片：38
+
+## /scenes/x-ray-tube/
+- title（31）：X射线管整流电源（31 个型号） - 济南能华机电设备有限公司
+- description（136）：X射线管工况的整流电源：电流密度 管电流 1–1000 mA，输出电压 20–200 kV，工艺温度 阳极冷却 30–70 ℃；按场景预配置 31 个型号，参数逐台标注。 共 31 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：X射线管整流电源（31 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/x-ray-tube/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：838；图片：34
+
+## /scenes/locomotive-traction/
+- title（31）：机车牵引整流电源（36 个型号） - 济南能华机电设备有限公司
+- description（133）：机车牵引工况的整流电源：电流密度 牵引 200–2000 A，输出电压 750–3000 V，工艺温度 −40–70 ℃；按场景预配置 36 个型号，参数逐台标注。 共 36 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：机车牵引整流电源（36 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/locomotive-traction/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：911；图片：39
+
+## /scenes/electron-beam-melting/
+- title（32）：电子束熔炼整流电源（27 个型号） - 济南能华机电设备有限公司
+- description（142）：电子束熔炼工况的整流电源：电流密度 束流 0.1–2 A，按熔速折算，输出电压 30–100 kV，工艺温度 熔池 1700–3000 ℃；按场景预配置 27 个型号，参数逐台标注。 共 27 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电子束熔炼整流电源（27 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/electron-beam-melting/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：760；图片：30
+
 ## /scenes/copper-foil/page-2.html
-- title（37）：铜箔电解整流电源（50 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（131）：第 2 页。铜箔电解工况的整流电源：电流密度 30–50 A/dm²，输出电压 5–7 V，工艺温度 45–55 ℃；按场景预配置 50 个型号，参数逐台标注。 共 50 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：铜箔电解整流电源（50 个型号）（第 2 页）
+- title（37）：铜箔电解整流电源（87 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（131）：第 2 页。铜箔电解工况的整流电源：电流密度 30–50 A/dm²，输出电压 5–7 V，工艺温度 45–55 ℃；按场景预配置 87 个型号，参数逐台标注。 共 87 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：铜箔电解整流电源（87 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/copper-foil/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：331；图片：5
+- 词数：982；图片：42
 
 ## /scenes/copper-foil/
-- title（31）：铜箔电解整流电源（50 个型号） - 济南能华机电设备有限公司
-- description（125）：铜箔电解工况的整流电源：电流密度 30–50 A/dm²，输出电压 5–7 V，工艺温度 45–55 ℃；按场景预配置 50 个型号，参数逐台标注。 共 50 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：铜箔电解整流电源（50 个型号）
+- title（31）：铜箔电解整流电源（87 个型号） - 济南能华机电设备有限公司
+- description（125）：铜箔电解工况的整流电源：电流密度 30–50 A/dm²，输出电压 5–7 V，工艺温度 45–55 ℃；按场景预配置 87 个型号，参数逐台标注。 共 87 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：铜箔电解整流电源（87 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/copper-foil/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1198；图片：51
+
+## /scenes/radar-transmitter/
+- title（31）：雷达发射整流电源（30 个型号） - 济南能华机电设备有限公司
+- description（134）：雷达发射工况的整流电源：电流密度 脉冲电流 10 mA–200 A，输出电压 1–200 kV，工艺温度 −40–55 ℃；按场景预配置 30 个型号，参数逐台标注。 共 30 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：雷达发射整流电源（30 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/radar-transmitter/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：816；图片：33
 
 ## /scenes/micro-arc-oxidation/page-2.html
 - title（37）：微弧氧化整流电源（75 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -693,23 +1332,41 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1193；图片：51
 
+## /scenes/energy-storage-converter/
+- title（31）：储能变流整流电源（33 个型号） - 济南能华机电设备有限公司
+- description（133）：储能变流工况的整流电源：电流密度 100–2000 A 充放电，输出电压 48–1000 V，工艺温度 −20–50 ℃；按场景预配置 33 个型号，参数逐台标注。 共 33 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：储能变流整流电源（33 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/energy-storage-converter/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：860；图片：36
+
 ## /scenes/vacuum-coating/page-2.html
-- title（37）：真空镀膜整流电源（61 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（138）：第 2 页。真空镀膜工况的整流电源：电流密度 单靶 10–200 A，输出电压 300–800 V，工艺温度 腔体 ≤ 200 ℃；按场景预配置 61 个型号，参数逐台标注。 共 61 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：真空镀膜整流电源（61 个型号）（第 2 页）
+- title（37）：真空镀膜整流电源（94 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（138）：第 2 页。真空镀膜工况的整流电源：电流密度 单靶 10–200 A，输出电压 300–800 V，工艺温度 腔体 ≤ 200 ℃；按场景预配置 94 个型号，参数逐台标注。 共 94 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：真空镀膜整流电源（94 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/vacuum-coating/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：537；图片：16
+- 词数：1122；图片：49
 
 ## /scenes/vacuum-coating/
-- title（31）：真空镀膜整流电源（61 个型号） - 济南能华机电设备有限公司
-- description（132）：真空镀膜工况的整流电源：电流密度 单靶 10–200 A，输出电压 300–800 V，工艺温度 腔体 ≤ 200 ℃；按场景预配置 61 个型号，参数逐台标注。 共 61 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：真空镀膜整流电源（61 个型号）
+- title（31）：真空镀膜整流电源（94 个型号） - 济南能华机电设备有限公司
+- description（132）：真空镀膜工况的整流电源：电流密度 单靶 10–200 A，输出电压 300–800 V，工艺温度 腔体 ≤ 200 ℃；按场景预配置 94 个型号，参数逐台标注。 共 94 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：真空镀膜整流电源（94 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/vacuum-coating/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：1201；图片：51
+
+## /scenes/hipot-test/
+- title（33）：绝缘耐压试验整流电源（34 个型号） - 济南能华机电设备有限公司
+- description（133）：绝缘耐压试验工况的整流电源：电流密度 泄漏电流 1–500 mA，输出电压 1–200 kV，工艺温度 −10–45 ℃；按场景预配置 34 个型号，参数逐台标注。 共 34 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：绝缘耐压试验整流电源（34 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/hipot-test/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：890；图片：37
 
 ## /scenes/small-anodizing/page-2.html
 - title（39）：小件阳极氧化整流电源（52 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -738,41 +1395,104 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：890；图片：35
 
+## /scenes/sodium-hypochlorite/page-2.html
+- title（41）：次氯酸钠电解消毒整流电源（75 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（137）：第 2 页。次氯酸钠电解消毒工况的整流电源：电流密度 15–30 A/dm²，输出电压 10–24 V，工艺温度 20–40 ℃；按场景预配置 75 个型号，参数逐台标注。 共 75 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：次氯酸钠电解消毒整流电源（75 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/sodium-hypochlorite/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：755；图片：30
+
 ## /scenes/sodium-hypochlorite/
-- title（35）：次氯酸钠电解消毒整流电源（47 个型号） - 济南能华机电设备有限公司
-- description（131）：次氯酸钠电解消毒工况的整流电源：电流密度 15–30 A/dm²，输出电压 10–24 V，工艺温度 20–40 ℃；按场景预配置 47 个型号，参数逐台标注。 共 47 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：次氯酸钠电解消毒整流电源（47 个型号）
+- title（35）：次氯酸钠电解消毒整流电源（75 个型号） - 济南能华机电设备有限公司
+- description（131）：次氯酸钠电解消毒工况的整流电源：电流密度 15–30 A/dm²，输出电压 10–24 V，工艺温度 20–40 ℃；按场景预配置 75 个型号，参数逐台标注。 共 75 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：次氯酸钠电解消毒整流电源（75 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/sodium-hypochlorite/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1175；图片：50
+- 词数：1194；图片：51
+
+## /scenes/hydrogen/page-2.html
+- title（37）：电解制氢整流电源（80 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（155）：第 2 页。电解制氢工况的整流电源：电流密度 2–10 kA/m²，输出电压 单槽 1.7–2.0 V，整系列 200–600 V，工艺温度 80–90 ℃（碱性）；按场景预配置 80 个型号，参数逐台标注。 共 80 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解制氢整流电源（80 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/hydrogen/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：856；图片：35
 
 ## /scenes/hydrogen/
-- title（31）：电解制氢整流电源（42 个型号） - 济南能华机电设备有限公司
-- description（149）：电解制氢工况的整流电源：电流密度 2–10 kA/m²，输出电压 单槽 1.7–2.0 V，整系列 200–600 V，工艺温度 80–90 ℃（碱性）；按场景预配置 42 个型号，参数逐台标注。 共 42 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电解制氢整流电源（42 个型号）
+- title（31）：电解制氢整流电源（80 个型号） - 济南能华机电设备有限公司
+- description（149）：电解制氢工况的整流电源：电流密度 2–10 kA/m²，输出电压 单槽 1.7–2.0 V，整系列 200–600 V，工艺温度 80–90 ℃（碱性）；按场景预配置 80 个型号，参数逐台标注。 共 80 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解制氢整流电源（80 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/hydrogen/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1088；图片：45
+- 词数：1196；图片：51
+
+## /scenes/copper-electrolysis/page-2.html
+- title（36）：电解铜整流电源（76 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（138）：第 2 页。电解铜工况的整流电源：电流密度 280–350 A/m²，输出电压 单槽 1.8–2.2 V，工艺温度 45–55 ℃；按场景预配置 76 个型号，参数逐台标注。 共 76 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解铜整流电源（76 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/copper-electrolysis/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：783；图片：31
 
 ## /scenes/copper-electrolysis/
-- title（30）：电解铜整流电源（37 个型号） - 济南能华机电设备有限公司
-- description（132）：电解铜工况的整流电源：电流密度 280–350 A/m²，输出电压 单槽 1.8–2.2 V，工艺温度 45–55 ℃；按场景预配置 37 个型号，参数逐台标注。 共 37 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电解铜整流电源（37 个型号）
+- title（30）：电解铜整流电源（76 个型号） - 济南能华机电设备有限公司
+- description（132）：电解铜工况的整流电源：电流密度 280–350 A/m²，输出电压 单槽 1.8–2.2 V，工艺温度 45–55 ℃；按场景预配置 76 个型号，参数逐台标注。 共 76 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电解铜整流电源（76 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/copper-electrolysis/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：992；图片：40
+- 词数：1183；图片：51
+
+## /scenes/electromagnetic-vibration/
+- title（31）：电磁振动整流电源（32 个型号） - 济南能华机电设备有限公司
+- description（130）：电磁振动工况的整流电源：电流密度 50–1500 A 半波，输出电压 24–400 V，工艺温度 −20–60 ℃；按场景预配置 32 个型号，参数逐台标注。 共 32 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电磁振动整流电源（32 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/electromagnetic-vibration/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：838；图片：35
+
+## /scenes/edm/
+- title（32）：电火花加工整流电源（35 个型号） - 济南能华机电设备有限公司
+- description（132）：电火花加工工况的整流电源：电流密度 峰值 1–100 A，输出电压 60–300 V，工艺温度 20–40 ℃ 工作液；按场景预配置 35 个型号，参数逐台标注。 共 35 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电火花加工整流电源（35 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/edm/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：890；图片：38
+
+## /scenes/sapphire-growth/
+- title（32）：蓝宝石生长整流电源（26 个型号） - 济南能华机电设备有限公司
+- description（136）：蓝宝石生长工况的整流电源：电流密度 30–150 kW 加热功率，输出电压 50–600 V，工艺温度 2050–2100 ℃；按场景预配置 26 个型号，参数逐台标注。 共 26 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：蓝宝石生长整流电源（26 个型号）
+- canonical：https://zhengliu.nhpwr.com/scenes/sapphire-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：736；图片：29
+
+## /scenes/laser-power/page-2.html
+- title（38）：激光器供电整流电源（79 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（141）：第 2 页。激光器供电工况的整流电源：电流密度 泵浦 5–60 A，输出电压 500–1,500 V，工艺温度 冷却水温 20–30 ℃；按场景预配置 79 个型号，参数逐台标注。 共 79 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：激光器供电整流电源（79 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/laser-power/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：828；图片：34
 
 ## /scenes/laser-power/
-- title（32）：激光器供电整流电源（47 个型号） - 济南能华机电设备有限公司
-- description（135）：激光器供电工况的整流电源：电流密度 泵浦 5–60 A，输出电压 500–1,500 V，工艺温度 冷却水温 20–30 ℃；按场景预配置 47 个型号，参数逐台标注。 共 47 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：激光器供电整流电源（47 个型号）
+- title（32）：激光器供电整流电源（79 个型号） - 济南能华机电设备有限公司
+- description（135）：激光器供电工况的整流电源：电流密度 泵浦 5–60 A，输出电压 500–1,500 V，工艺温度 冷却水温 20–30 ℃；按场景预配置 79 个型号，参数逐台标注。 共 79 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：激光器供电整流电源（79 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/laser-power/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1168；图片：50
+- 词数：1189；图片：51
 
 ## /scenes/hydrometallurgy/
 - title（31）：湿法冶金整流电源（28 个型号） - 济南能华机电设备有限公司
@@ -783,23 +1503,41 @@
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
 - 词数：809；图片：31
 
+## /scenes/e-coat/page-4.html
+- title（38）：电泳涂装整流电源（153 个型号） - 第4页 - 济南能华机电设备有限公司
+- description（150）：第 4 页。电泳涂装工况的整流电源：电流密度 0.5–1.5 A/dm²（按膜厚换算），输出电压 150–300 V，工艺温度 28–32 ℃（槽液）；按场景预配置 153 个型号，参数逐台标注。 共 153 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电泳涂装整流电源（153 个型号）（第 4 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/e-coat/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：451；图片：12
+
 ## /scenes/e-coat/page-2.html
-- title（37）：电泳涂装整流电源（92 个型号） - 第2页 - 济南能华机电设备有限公司
-- description（148）：第 2 页。电泳涂装工况的整流电源：电流密度 0.5–1.5 A/dm²（按膜厚换算），输出电压 150–300 V，工艺温度 28–32 ℃（槽液）；按场景预配置 92 个型号，参数逐台标注。 共 92 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电泳涂装整流电源（92 个型号）（第 2 页）
+- title（38）：电泳涂装整流电源（153 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（150）：第 2 页。电泳涂装工况的整流电源：电流密度 0.5–1.5 A/dm²（按膜厚换算），输出电压 150–300 V，工艺温度 28–32 ℃（槽液）；按场景预配置 153 个型号，参数逐台标注。 共 153 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电泳涂装整流电源（153 个型号）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/scenes/e-coat/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1121；图片：47
+- 词数：1189；图片：51
+
+## /scenes/e-coat/page-3.html
+- title（38）：电泳涂装整流电源（153 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（150）：第 3 页。电泳涂装工况的整流电源：电流密度 0.5–1.5 A/dm²（按膜厚换算），输出电压 150–300 V，工艺温度 28–32 ℃（槽液）；按场景预配置 153 个型号，参数逐台标注。 共 153 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电泳涂装整流电源（153 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/scenes/e-coat/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1148；图片：51
 
 ## /scenes/e-coat/
-- title（31）：电泳涂装整流电源（92 个型号） - 济南能华机电设备有限公司
-- description（142）：电泳涂装工况的整流电源：电流密度 0.5–1.5 A/dm²（按膜厚换算），输出电压 150–300 V，工艺温度 28–32 ℃（槽液）；按场景预配置 92 个型号，参数逐台标注。 共 92 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
-- h1：电泳涂装整流电源（92 个型号）
+- title（32）：电泳涂装整流电源（153 个型号） - 济南能华机电设备有限公司
+- description（144）：电泳涂装工况的整流电源：电流密度 0.5–1.5 A/dm²（按膜厚换算），输出电压 150–300 V，工艺温度 28–32 ℃（槽液）；按场景预配置 153 个型号，参数逐台标注。 共 153 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：电泳涂装整流电源（153 个型号）
 - canonical：https://zhengliu.nhpwr.com/scenes/e-coat/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1203；图片：51
+- 词数：1204；图片：51
 
 ## /news/page-41.html
 - title（30）：资讯中心：整流电源工艺与选型笔记 - 第41页 - 能华机电
@@ -3758,744 +4496,6 @@
 - description（85）：铝型材阳极氧化 · 整流电源要不要配有载调压变压器：1,700 A / 18 V（30 kW 单柜），按 1127 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：整流电源要不要配有载调压变压器？——铝型材阳极氧化工况下的实用答案
 - canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-1221-997.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/qa/qa-chlor-1071-4506.html
-- title（27）：氯碱电解：多槽共用一台整流电源要注意什么 - 整流电源
-- description（101）：氯碱电解 · 多槽共用一台整流电源要注意什么：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：氯碱电解：多槽共用一台整流电源要注意什么
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-chlor-1071-4506.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/qa/qa-plating-1873-5919.html
-- title（35）：五金电镀：多槽共用一台整流电源要注意什么（多槽并联产线） - 整流电源
-- description（91）：五金电镀 · 多槽共用一台整流电源要注意什么（多槽并联产线）：7,000 A / 12 V（100 kW 单柜），按 1741 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：五金电镀：多槽共用一台整流电源要注意什么（多槽并联产线）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-1873-5919.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：432；图片：3
-
-## /news/qa/qa-cu-1411-5321.html
-- title（35）：电解铜锌电积：整流电源的纹波要控制在多少（老整流柜改造） - 整流电源
-- description（115）：电解铜锌电积 · 整流电源的纹波要控制在多少（老整流柜改造）：49,500 A / 200 V（单柜 1000 kW × 10 台（合计 10,000 kW）），按 157 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积：整流电源的纹波要控制在多少（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1411-5321.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：435；图片：3
-
-## /news/qa/qa-cu-1011-3919.html
-- title（37）：整流电源的纹波要控制在多少？——电解铜锌电积工况下的实用答案 - 整流电源
-- description（104）：电解铜锌电积 · 整流电源的纹波要控制在多少：24,300 A / 200 V（单柜 1000 kW × 5 台（合计 5,000 kW）），按 77 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流电源的纹波要控制在多少？——电解铜锌电积工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1011-3919.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/qa/qa-battery-2736-1322.html
-- title（34）：400V/200A 可控硅整流器在电泳涂装中的应用要点 - 整流电源
-- description（109）：电泳涂装·400V/200A 可控硅整流器在电泳涂装中的应用要点：290 A / 300 V（100 kW 单柜），按 56 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/200A 可控硅整流器在电泳涂装中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2736-1322.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/qa/qa-battery-1669-4314.html
-- title（32）：电池化成与充放电：水冷和风冷怎么选（老整流柜改造） - 整流电源
-- description（83）：电池化成与充放电 · 水冷和风冷怎么选（老整流柜改造）：200 A / 300 V（75 kW 单柜），按 43 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电：水冷和风冷怎么选（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-1669-4314.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/qa/qa-pcb-1181-997.html
-- title（30）：PCB 电镀铜：整流电源要不要配有载调压变压器 - 整流电源
-- description（80）：PCB 电镀铜 · 整流电源要不要配有载调压变压器：200 A / 18 V（5 kW 单柜），按 57 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：PCB 电镀铜：整流电源要不要配有载调压变压器
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-pcb-1181-997.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/qa/qa-battery-3660-4816.html
-- title（35）：48V/100A 可控硅直流电源在蓄电池充电中的应用要点 - 整流电源
-- description（100）：蓄电池充电·48V/100A 可控硅直流电源在蓄电池充电中的应用要点：300 A / 300 V（100 kW 单柜），按 44 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：48V/100A 可控硅直流电源在蓄电池充电中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-3660-4816.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/qa/qa-cu-2456-212.html
-- title（35）：200V/5000A 可控硅整流柜在湿法冶金中的应用要点 - 整流电源
-- description（116）：湿法冶金·200V/5000A 可控硅整流柜在湿法冶金中的应用要点：45,600 A / 200 V（单柜 1000 kW × 10 台），按 152 m²、电流密度 250–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：200V/5000A 可控硅整流柜在湿法冶金中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-2456-212.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：416；图片：3
-
-## /news/qa/qa-battery-1291-3919.html
-- title（29）：电池化成与充放电：整流电源的纹波要控制在多少 - 整流电源
-- description（81）：电池化成与充放电 · 整流电源的纹波要控制在多少：380 A / 300 V（150 kW 单柜），按 61 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电：整流电源的纹波要控制在多少
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-1291-3919.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/qa/qa-ec-2912-6805.html
-- title（37）：48V/200A 模块化整流装置在电絮凝废水处理中的应用要点 - 整流电源
-- description（109）：电絮凝废水处理·48V/200A 模块化整流装置在电絮凝废水处理中的应用要点：450 A / 60 V（30 kW 单柜），按 224 dm²、电流密度 10–30 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：48V/200A 模块化整流装置在电絮凝废水处理中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-ec-2912-6805.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/qa/qa-ec-2882-6805.html
-- title（37）：24V/500A 模块化整流装置在电絮凝废水处理中的应用要点 - 整流电源
-- description（113）：电絮凝废水处理·24V/500A 模块化整流装置在电絮凝废水处理中的应用要点：6,000 A / 60 V（500 kW 单柜），按 3014 dm²、电流密度 10–30 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/500A 模块化整流装置在电絮凝废水处理中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-ec-2882-6805.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/qa/qa-battery-2735-3520.html
-- title（35）：400V/200A 高频开关整流器在电泳涂装中的应用要点 - 整流电源
-- description（110）：电泳涂装·400V/200A 高频开关整流器在电泳涂装中的应用要点：280 A / 300 V（100 kW 单柜），按 49 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/200A 高频开关整流器在电泳涂装中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2735-3520.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/qa/qa-pcb-1962-8033.html
-- title（38）：18V/800A IGBT水冷直流电源在PCB电镀中的应用要点 - 整流电源
-- description（121）：PCB电镀·18V/800A IGBT水冷直流电源在PCB电镀中的应用要点：400 A / 18 V（10 kW 单柜），按 114 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/800A IGBT水冷直流电源在PCB电镀中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-pcb-1962-8033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/qa/qa-plating-3291-6131.html
-- title（33）：18V/2000A 脉冲整流柜在电镀硬铬中的应用要点 - 整流电源
-- description（113）：电镀硬铬·18V/2000A 脉冲整流柜在电镀硬铬中的应用要点：102,000 A / 12 V（单柜 800 kW × 2 台），按 2267 dm²、电流密度 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/2000A 脉冲整流柜在电镀硬铬中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-3291-6131.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/qa/qa-battery-3394-3334.html
-- title（38）：110V/200A 可控硅整流电源在直流屏操作电源中的应用要点 - 整流电源
-- description（115）：直流屏操作电源·110V/200A 可控硅整流电源在直流屏操作电源中的应用要点：140 A / 300 V（50 kW 单柜），按 54 路负载、0.1 C 均充 / 0.01 C 浮充 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：110V/200A 可控硅整流电源在直流屏操作电源中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-3394-3334.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：441；图片：3
-
-## /news/qa/qa-anodizing-1236-4547.html
-- title（38）：整流电源的稳流精度怎么验收？——铝型材阳极氧化工况下的实用答案 - 整流电源
-- description（83）：铝型材阳极氧化 · 整流电源的稳流精度怎么验收：2,500 A / 18 V（50 kW 单柜），按 1682 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流电源的稳流精度怎么验收？——铝型材阳极氧化工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-1236-4547.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/qa/qa-chlor-1797-1219.html
-- title（28）：氯碱电解：水冷和风冷怎么选（多槽并联产线） - 整流电源
-- description（102）：氯碱电解 · 水冷和风冷怎么选（多槽并联产线）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：氯碱电解：水冷和风冷怎么选（多槽并联产线）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-chlor-1797-1219.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/qa/qa-plating-1151-4506.html
-- title（27）：五金电镀：多槽共用一台整流电源要注意什么 - 整流电源
-- description（82）：五金电镀 · 多槽共用一台整流电源要注意什么：5,900 A / 12 V（75 kW 单柜），按 1487 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：五金电镀：多槽共用一台整流电源要注意什么
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-1151-4506.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/qa/qa-foil-3238-8920.html
-- title（33）：12V/300A 高频开关整流电源在电铸中的应用要点 - 整流电源
-- description（99）：电铸·12V/300A 高频开关整流电源在电铸中的应用要点：2,300 A / 6 V（15 kW 单柜），按 386 dm²、电流密度 2–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/300A 高频开关整流电源在电铸中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-foil-3238-8920.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
-
-## /news/qa/qa-battery-3360-4032.html
-- title（38）：400V/150A IGBT水冷整流装置在电阻加热中的应用要点 - 整流电源
-- description（107）：电阻加热·400V/150A IGBT水冷整流装置在电阻加热中的应用要点：300 A / 300 V（100 kW 单柜），按 32 路负载、加热 500–5,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/150A IGBT水冷整流装置在电阻加热中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-3360-4032.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/qa/qa-plating-1551-8739.html
-- title（45）：多槽共用一台整流电源要注意什么（老整流柜改造）？——五金电镀工况下的实用答案 - 整流电源
-- description（90）：五金电镀 · 多槽共用一台整流电源要注意什么（老整流柜改造）：6,300 A / 12 V（75 kW 单柜），按 1587 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：多槽共用一台整流电源要注意什么（老整流柜改造）？——五金电镀工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-1551-8739.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/qa/qa-plating-2208-747.html
-- title（38）：15V/1200A IGBT水冷整流装置在塑料电镀中的应用要点 - 整流电源
-- description（121）：塑料电镀·15V/1200A IGBT水冷整流装置在塑料电镀中的应用要点：830 A / 12 V（10 kW 单柜），按 416 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/1200A IGBT水冷整流装置在塑料电镀中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-2208-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/qa/qa-plating-2356-2466.html
-- title（39）：12V/2000A 模块化整流电源在次氯酸钠电解消毒中的应用要点 - 整流电源
-- description（117）：次氯酸钠电解消毒·12V/2000A 模块化整流电源在次氯酸钠电解消毒中的应用要点：66,400 A / 12 V（1000 kW 单柜），按 2952 dm²、电流密度 15–30 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/2000A 模块化整流电源在次氯酸钠电解消毒中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-2356-2466.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/qa/qa-plating-2363-3856.html
-- title（38）：15V/1500A 脉冲整流电源在次氯酸钠电解消毒中的应用要点 - 整流电源
-- description（112）：次氯酸钠电解消毒·15V/1500A 脉冲整流电源在次氯酸钠电解消毒中的应用要点：6,100 A / 12 V（75 kW 单柜），按 271 dm²、电流密度 15–30 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/1500A 脉冲整流电源在次氯酸钠电解消毒中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-2363-3856.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/qa/qa-cu-2465-4029.html
-- title（38）：200V/5000A IGBT水冷整流柜在湿法冶金中的应用要点 - 整流电源
-- description（117）：湿法冶金·200V/5000A IGBT水冷整流柜在湿法冶金中的应用要点：16,500 A / 200 V（单柜 1000 kW × 4 台），按 55 m²、电流密度 250–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：200V/5000A IGBT水冷整流柜在湿法冶金中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-2465-4029.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：416；图片：3
-
-## /news/qa/qa-h2-1091-3919.html
-- title（26）：水电解制氢：整流电源的纹波要控制在多少 - 整流电源
-- description（100）：水电解制氢 · 整流电源的纹波要控制在多少：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢：整流电源的纹波要控制在多少
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-h2-1091-3919.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/qa/qa-cu-1416-4314.html
-- title（30）：电解铜锌电积：水冷和风冷怎么选（老整流柜改造） - 整流电源
-- description（110）：电解铜锌电积 · 水冷和风冷怎么选（老整流柜改造）：60,500 A / 200 V（单柜 1000 kW × 13 台（合计 13,000 kW）），按 192 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积：水冷和风冷怎么选（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1416-4314.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/qa/qa-anodizing-3822-3718.html
-- title（38）：20V/6000A 高频开关整流柜在铝型材阳极氧化中的应用要点 - 整流电源
-- description（111）：铝型材阳极氧化·20V/6000A 高频开关整流柜在铝型材阳极氧化中的应用要点：520 A / 18 V（10 kW 单柜），按 344 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：20V/6000A 高频开关整流柜在铝型材阳极氧化中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-3822-3718.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/qa/qa-battery-3566-3738.html
-- title（33）：800V/25A 脉冲整流装置在磁控溅射中的应用要点 - 整流电源
-- description（98）：磁控溅射·800V/25A 脉冲整流装置在磁控溅射中的应用要点：280 A / 300 V（100 kW 单柜），按 34 路负载、单靶 5–100 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：800V/25A 脉冲整流装置在磁控溅射中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-3566-3738.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/qa/qa-battery-3564-3738.html
-- title（33）：600V/40A 脉冲整流装置在磁控溅射中的应用要点 - 整流电源
-- description（97）：磁控溅射·600V/40A 脉冲整流装置在磁控溅射中的应用要点：250 A / 300 V（75 kW 单柜），按 92 路负载、单靶 5–100 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：600V/40A 脉冲整流装置在磁控溅射中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-3564-3738.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/qa/qa-plating-1136-7376.html
-- title（30）：水冷和风冷怎么选？——五金电镀工况下的实用答案 - 整流电源
-- description（74）：五金电镀 · 水冷和风冷怎么选：3,700 A / 12 V（50 kW 单柜），按 932 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水冷和风冷怎么选？——五金电镀工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-1136-7376.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/qa/qa-battery-2152-255.html
-- title（38）：36V/4000A IGBT水冷整流器在单晶炉加热中的应用要点 - 整流电源
-- description（109）：单晶炉加热·36V/4000A IGBT水冷整流器在单晶炉加热中的应用要点：200 A / 300 V（75 kW 单柜），按 72 路负载、加热 1,000–6,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：36V/4000A IGBT水冷整流器在单晶炉加热中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2152-255.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/qa/qa-h2-1101-997.html
-- title（28）：水电解制氢：整流电源要不要配有载调压变压器 - 整流电源
-- description（102）：水电解制氢 · 整流电源要不要配有载调压变压器：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢：整流电源要不要配有载调压变压器
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-h2-1101-997.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/qa/qa-plating-3859-1283.html
-- title（38）：24V/4000A IGBT水冷整流电源在铝箔腐蚀中的应用要点 - 整流电源
-- description（110）：铝箔腐蚀·24V/4000A IGBT水冷整流电源在铝箔腐蚀中的应用要点：33,800 A / 12 V（500 kW 单柜），按 2703 dm²、电流密度 5–20 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/4000A IGBT水冷整流电源在铝箔腐蚀中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-3859-1283.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：408；图片：3
-
-## /news/qa/qa-cu-2442-4029.html
-- title（38）：150V/8000A IGBT水冷整流柜在湿法冶金中的应用要点 - 整流电源
-- description（117）：湿法冶金·150V/8000A IGBT水冷整流柜在湿法冶金中的应用要点：16,200 A / 200 V（单柜 1000 kW × 4 台），按 54 m²、电流密度 250–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：150V/8000A IGBT水冷整流柜在湿法冶金中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-2442-4029.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：416；图片：3
-
-## /news/qa/qa-battery-2156-3902.html
-- title（35）：36V/4000A 可控硅整流器在单晶炉加热中的应用要点 - 整流电源
-- description（106）：单晶炉加热·36V/4000A 可控硅整流器在单晶炉加热中的应用要点：250 A / 300 V（75 kW 单柜），按 28 路负载、加热 1,000–6,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：36V/4000A 可控硅整流器在单晶炉加热中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2156-3902.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/qa/qa-h2-1111-4506.html
-- title（38）：多槽共用一台整流电源要注意什么？——水电解制氢工况下的实用答案 - 整流电源
-- description（102）：水电解制氢 · 多槽共用一台整流电源要注意什么：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：多槽共用一台整流电源要注意什么？——水电解制氢工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-h2-1111-4506.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/qa/qa-pcb-1899-5919.html
-- title（48）：多槽共用一台整流电源要注意什么（多槽并联产线）？——PCB 电镀铜工况下的实用答案 - 整流电源
-- description（89）：PCB 电镀铜 · 多槽共用一台整流电源要注意什么（多槽并联产线）：360 A / 18 V（5 kW 单柜），按 103 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：多槽共用一台整流电源要注意什么（多槽并联产线）？——PCB 电镀铜工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-pcb-1899-5919.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/qa/qa-alu-0986-4608.html
-- title（38）：电源容量按负载总电流的多少倍留余量？——电解铝工况下的实用答案 - 整流电源
-- description（104）：电解铝 · 电源容量按负载总电流的多少倍留余量：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电源容量按负载总电流的多少倍留余量？——电解铝工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-alu-0986-4608.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/qa/qa-anodizing-3032-2526.html
-- title（38）：20V/3000A IGBT水冷整流装置在电解着色中的应用要点 - 整流电源
-- description（107）：电解着色·20V/3000A IGBT水冷整流装置在电解着色中的应用要点：310 A / 18 V（5 kW 单柜），按 514 dm²、电流密度 0.2–1.0 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：20V/3000A IGBT水冷整流装置在电解着色中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-3032-2526.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/qa/qa-battery-2655-9129.html
-- title（34）：3V/200A 高频开关整流装置在电池化成中的应用要点 - 整流电源
-- description（98）：电池化成·3V/200A 高频开关整流装置在电池化成中的应用要点：140 A / 300 V（50 kW 单柜），按 65 路负载、0.05–0.2 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：3V/200A 高频开关整流装置在电池化成中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2655-9129.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/qa/qa-battery-1956-2179.html
-- title（48）：6 脉波和 12 脉波怎么选（多槽并联产线）？——电池化成与充放电工况下的实用答案 - 整流电源
-- description（90）：电池化成与充放电 · 6 脉波和 12 脉波怎么选（多槽并联产线）：330 A / 300 V（100 kW 单柜），按 36 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：6 脉波和 12 脉波怎么选（多槽并联产线）？——电池化成与充放电工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-1956-2179.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：438；图片：3
-
-## /news/qa/qa-h2-1081-549.html
-- title（27）：水电解制氢：整流电源和开关电源有什么区别 - 整流电源
-- description（101）：水电解制氢 · 整流电源和开关电源有什么区别：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢：整流电源和开关电源有什么区别
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-h2-1081-549.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/qa/qa-cu-1431-8739.html
-- title（37）：电解铜锌电积：多槽共用一台整流电源要注意什么（老整流柜改造） - 整流电源
-- description（115）：电解铜锌电积 · 多槽共用一台整流电源要注意什么（老整流柜改造）：43,200 A / 200 V（单柜 1000 kW × 9 台（合计 9,000 kW）），按 137 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积：多槽共用一台整流电源要注意什么（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1431-8739.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/qa/qa-cu-1773-6124.html
-- title（42）：电源容量按负载总电流的多少倍留余量（多槽并联产线）？——电解铜锌电积工况下的实用答案
-- description（117）：电解铜锌电积 · 电源容量按负载总电流的多少倍留余量（多槽并联产线）：41,300 A / 200 V（单柜 1000 kW × 9 台（合计 9,000 kW）），按 131 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电源容量按负载总电流的多少倍留余量（多槽并联产线）？——电解铜锌电积工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1773-6124.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：432；图片：3
-
-## /news/qa/qa-chlor-1805-6124.html
-- title（37）：氯碱电解：电源容量按负载总电流的多少倍留余量（多槽并联产线） - 整流电源
-- description（111）：氯碱电解 · 电源容量按负载总电流的多少倍留余量（多槽并联产线）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：氯碱电解：电源容量按负载总电流的多少倍留余量（多槽并联产线）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-chlor-1805-6124.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/qa/qa-battery-3437-7220.html
-- title（33）：800V/20A 脉冲直流电源在真空镀膜中的应用要点 - 整流电源
-- description（98）：真空镀膜·800V/20A 脉冲直流电源在真空镀膜中的应用要点：100 A / 300 V（30 kW 单柜），按 67 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：800V/20A 脉冲直流电源在真空镀膜中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-3437-7220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/qa/qa-h2-1506-1593.html
-- title（38）：水电解制氢：电源容量按负载总电流的多少倍留余量（老整流柜改造） - 整流电源
-- description（111）：水电解制氢 · 电源容量按负载总电流的多少倍留余量（老整流柜改造）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢：电源容量按负载总电流的多少倍留余量（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-h2-1506-1593.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/qa/qa-cu-1026-4608.html
-- title（41）：电源容量按负载总电流的多少倍留余量？——电解铜锌电积工况下的实用答案 - 整流电源
-- description（111）：电解铜锌电积 · 电源容量按负载总电流的多少倍留余量：57,300 A / 200 V（单柜 1000 kW × 12 台（合计 12,000 kW）），按 182 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电源容量按负载总电流的多少倍留余量？——电解铜锌电积工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1026-4608.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/qa/qa-alu-1361-9021.html
-- title（43）：整流电源和开关电源有什么区别（老整流柜改造）？——电解铝工况下的实用答案 - 整流电源
-- description（109）：电解铝 · 整流电源和开关电源有什么区别（老整流柜改造）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流电源和开关电源有什么区别（老整流柜改造）？——电解铝工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-alu-1361-9021.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/qa/qa-anodizing-1226-4608.html
-- title（42）：电源容量按负载总电流的多少倍留余量？——铝型材阳极氧化工况下的实用答案 - 整流电源
-- description（87）：铝型材阳极氧化 · 电源容量按负载总电流的多少倍留余量：2,000 A / 18 V（50 kW 单柜），按 1312 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：电源容量按负载总电流的多少倍留余量？——铝型材阳极氧化工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-1226-4608.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/qa/qa-battery-2337-8331.html
-- title（37）：750V/30A IGBT水冷直流电源在微弧氧化中的应用要点 - 整流电源
-- description（101）：微弧氧化·750V/30A IGBT水冷直流电源在微弧氧化中的应用要点：200 A / 300 V（75 kW 单柜），按 71 路负载、5–15 A/dm² 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：750V/30A IGBT水冷直流电源在微弧氧化中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2337-8331.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/qa/qa-cu-3167-96.html
-- title（35）：300V/8000A 可控硅整流电源在电解锰中的应用要点 - 整流电源
-- description（115）：电解锰·300V/8000A 可控硅整流电源在电解锰中的应用要点：67,600 A / 200 V（单柜 1000 kW × 14 台），按 169 m²、电流密度 350–450 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：300V/8000A 可控硅整流电源在电解锰中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-3167-96.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/qa/qa-battery-2313-8331.html
-- title（38）：500V/100A IGBT水冷直流电源在微弧氧化中的应用要点 - 整流电源
-- description（102）：微弧氧化·500V/100A IGBT水冷直流电源在微弧氧化中的应用要点：190 A / 300 V（75 kW 单柜），按 47 路负载、5–15 A/dm² 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：500V/100A IGBT水冷直流电源在微弧氧化中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2313-8331.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/qa/qa-chlor-2432-3849.html
-- title（40）：500V/16000A IGBT水冷直流电源在氯碱电解中的应用要点 - 整流电源
-- description（114）：氯碱电解·500V/16000A IGBT水冷直流电源在氯碱电解中的应用要点：9,000 A / 400 V（单柜 1000 kW × 4 台），按 2 m²、电流密度 3–6 kA/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：500V/16000A IGBT水冷直流电源在氯碱电解中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-chlor-2432-3849.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/qa/qa-battery-1677-1593.html
-- title（41）：电池化成与充放电：电源容量按负载总电流的多少倍留余量（老整流柜改造） - 整流电源
-- description（93）：电池化成与充放电 · 电源容量按负载总电流的多少倍留余量（老整流柜改造）：300 A / 300 V（100 kW 单柜），按 27 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电：电源容量按负载总电流的多少倍留余量（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-1677-1593.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/qa/qa-ec-1649-8739.html
-- title（37）：电化学水处理：多槽共用一台整流电源要注意什么（老整流柜改造） - 整流电源
-- description（94）：电化学水处理 · 多槽共用一台整流电源要注意什么（老整流柜改造）：5,200 A / 60 V（300 kW 单柜），按 2613 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理：多槽共用一台整流电源要注意什么（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-ec-1649-8739.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：407；图片：3
-
-## /news/qa/qa-anodizing-1911-3382.html
-- title（46）：整流电源的纹波要控制在多少（多槽并联产线）？——铝型材阳极氧化工况下的实用答案 - 整流电源
-- description（91）：铝型材阳极氧化 · 整流电源的纹波要控制在多少（多槽并联产线）：3,200 A / 18 V（75 kW 单柜），按 2157 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流电源的纹波要控制在多少（多槽并联产线）？——铝型材阳极氧化工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-1911-3382.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/qa/qa-plating-2366-2466.html
-- title（39）：15V/1500A 模块化整流电源在次氯酸钠电解消毒中的应用要点 - 整流电源
-- description（114）：次氯酸钠电解消毒·15V/1500A 模块化整流电源在次氯酸钠电解消毒中的应用要点：8,600 A / 12 V（100 kW 单柜），按 382 dm²、电流密度 15–30 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/1500A 模块化整流电源在次氯酸钠电解消毒中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-2366-2466.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/qa/qa-plating-3340-6957.html
-- title（36）：15V/1000A 脉冲整流电源在电镀锌镍合金中的应用要点 - 整流电源
-- description（107）：电镀锌镍合金·15V/1000A 脉冲整流电源在电镀锌镍合金中的应用要点：2,800 A / 12 V（30 kW 单柜），按 1140 dm²、电流密度 1–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/1000A 脉冲整流电源在电镀锌镍合金中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-3340-6957.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/qa/qa-foil-3213-7670.html
-- title（35）：15V/500A IGBT水冷整流电源在电铸中的应用要点 - 整流电源
-- description（101）：电铸·15V/500A IGBT水冷整流电源在电铸中的应用要点：2,800 A / 6 V（20 kW 单柜），按 461 dm²、电流密度 2–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/500A IGBT水冷整流电源在电铸中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-foil-3213-7670.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/qa/qa-battery-2869-537.html
-- title（36）：45V/300A IGBT水冷整流器在电磁搅拌中的应用要点 - 整流电源
-- description（104）：电磁搅拌·45V/300A IGBT水冷整流器在电磁搅拌中的应用要点：220 A / 300 V（75 kW 单柜），按 51 路负载、线圈 200–2,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：45V/300A IGBT水冷整流器在电磁搅拌中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2869-537.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
-
-## /news/qa/qa-alu-0996-4547.html
-- title（24）：电解铝：整流电源的稳流精度怎么验收 - 整流电源
-- description（100）：电解铝 · 整流电源的稳流精度怎么验收：16,000 A / 900 V（单柜 1000 kW × 15 台（合计 15,000 kW）），按 2 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝：整流电源的稳流精度怎么验收
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-alu-0996-4547.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/qa/qa-ec-1645-1593.html
-- title（42）：电源容量按负载总电流的多少倍留余量（老整流柜改造）？——电化学水处理工况下的实用答案
-- description（96）：电化学水处理 · 电源容量按负载总电流的多少倍留余量（老整流柜改造）：4,900 A / 60 V（300 kW 单柜），按 2465 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电源容量按负载总电流的多少倍留余量（老整流柜改造）？——电化学水处理工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-ec-1645-1593.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：403；图片：3
-
-## /news/qa/qa-chlor-1056-7376.html
-- title（20）：氯碱电解：水冷和风冷怎么选 - 整流电源
-- description（93）：氯碱电解 · 水冷和风冷怎么选：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：氯碱电解：水冷和风冷怎么选
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-chlor-1056-7376.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/qa/qa-pcb-1589-7002.html
-- title（36）：PCB 电镀铜：整流电源的稳流精度怎么验收（老整流柜改造） - 整流电源
-- description（91）：PCB 电镀铜 · 整流电源的稳流精度怎么验收（老整流柜改造）：3,900 A / 18 V（75 kW 单柜），按 1113 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：PCB 电镀铜：整流电源的稳流精度怎么验收（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-pcb-1589-7002.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/qa/qa-chlor-1793-3382.html
-- title（43）：整流电源的纹波要控制在多少（多槽并联产线）？——氯碱电解工况下的实用答案 - 整流电源
-- description（107）：氯碱电解 · 整流电源的纹波要控制在多少（多槽并联产线）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流电源的纹波要控制在多少（多槽并联产线）？——氯碱电解工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-chlor-1793-3382.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/qa/qa-alu-1391-8739.html
-- title（44）：多槽共用一台整流电源要注意什么（老整流柜改造）？——电解铝工况下的实用答案 - 整流电源
-- description（110）：电解铝 · 多槽共用一台整流电源要注意什么（老整流柜改造）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：多槽共用一台整流电源要注意什么（老整流柜改造）？——电解铝工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-alu-1391-8739.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/qa/qa-battery-3427-7220.html
-- title（33）：600V/30A 脉冲直流电源在真空镀膜中的应用要点 - 整流电源
-- description（99）：真空镀膜·600V/30A 脉冲直流电源在真空镀膜中的应用要点：270 A / 300 V（100 kW 单柜），按 69 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：600V/30A 脉冲直流电源在真空镀膜中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-3427-7220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/qa/qa-alu-1381-4061.html
-- title（44）：整流电源要不要配有载调压变压器（老整流柜改造）？——电解铝工况下的实用答案 - 整流电源
-- description（110）：电解铝 · 整流电源要不要配有载调压变压器（老整流柜改造）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流电源要不要配有载调压变压器（老整流柜改造）？——电解铝工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-alu-1381-4061.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/qa/qa-plating-2968-3683.html
-- title（33）：20V/3000A 脉冲整流柜在电解抛光中的应用要点 - 整流电源
-- description（106）：电解抛光·20V/3000A 脉冲整流柜在电解抛光中的应用要点：57,100 A / 12 V（800 kW 单柜），按 2076 dm²、电流密度 15–40 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：20V/3000A 脉冲整流柜在电解抛光中的应用要点
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-2968-3683.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/qa/qa-anodizing-1926-6765.html
-- title（46）：整流电源的稳流精度怎么验收（多槽并联产线）？——铝型材阳极氧化工况下的实用答案 - 整流电源
-- description（88）：铝型材阳极氧化 · 整流电源的稳流精度怎么验收（多槽并联产线）：390 A / 18 V（10 kW 单柜），按 262 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流电源的稳流精度怎么验收（多槽并联产线）？——铝型材阳极氧化工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-1926-6765.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/qa/qa-alu-1729-3382.html
-- title（32）：电解铝：整流电源的纹波要控制在多少（多槽并联产线） - 整流电源
-- description（108）：电解铝 · 整流电源的纹波要控制在多少（多槽并联产线）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝：整流电源的纹波要控制在多少（多槽并联产线）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-alu-1729-3382.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/qa/qa-cu-1006-4737.html
-- title（28）：电解铜锌电积：6 脉波和 12 脉波怎么选 - 整流电源
-- description（105）：电解铜锌电积 · 6 脉波和 12 脉波怎么选：13,200 A / 200 V（单柜 1000 kW × 3 台（合计 3,000 kW）），按 42 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积：6 脉波和 12 脉波怎么选
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1006-4737.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：456；图片：3
-
-## /news/qa/qa-chlor-1076-4547.html
-- title（35）：整流电源的稳流精度怎么验收？——氯碱电解工况下的实用答案 - 整流电源
-- description（98）：氯碱电解 · 整流电源的稳流精度怎么验收：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流电源的稳流精度怎么验收？——氯碱电解工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-chlor-1076-4547.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/qa/qa-cu-1426-1593.html
-- title（42）：电源容量按负载总电流的多少倍留余量（老整流柜改造）？——电解铜锌电积工况下的实用答案
-- description（117）：电解铜锌电积 · 电源容量按负载总电流的多少倍留余量（老整流柜改造）：32,100 A / 200 V（单柜 1000 kW × 7 台（合计 7,000 kW）），按 102 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电源容量按负载总电流的多少倍留余量（老整流柜改造）？——电解铜锌电积工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1426-1593.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/qa/qa-ec-1941-8635.html
-- title（37）：电化学水处理：整流电源要不要配有载调压变压器（多槽并联产线） - 整流电源
-- description（94）：电化学水处理 · 整流电源要不要配有载调压变压器（多槽并联产线）：3,400 A / 60 V（200 kW 单柜），按 1717 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理：整流电源要不要配有载调压变压器（多槽并联产线）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-ec-1941-8635.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：407；图片：3
-
-## /news/qa/qa-ec-1271-4506.html
-- title（39）：多槽共用一台整流电源要注意什么？——电化学水处理工况下的实用答案 - 整流电源
-- description（82）：电化学水处理 · 多槽共用一台整流电源要注意什么：650 A / 60 V（50 kW 单柜），按 327 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：多槽共用一台整流电源要注意什么？——电化学水处理工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-ec-1271-4506.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：407；图片：3
-
-## /news/qa/qa-pcb-1585-8739.html
-- title（48）：多槽共用一台整流电源要注意什么（老整流柜改造）？——PCB 电镀铜工况下的实用答案 - 整流电源
-- description（92）：PCB 电镀铜 · 多槽共用一台整流电源要注意什么（老整流柜改造）：3,400 A / 18 V（75 kW 单柜），按 965 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：多槽共用一台整流电源要注意什么（老整流柜改造）？——PCB 电镀铜工况下的实用答案
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-pcb-1585-8739.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/qa/qa-cu-1781-6765.html
-- title（35）：电解铜锌电积：整流电源的稳流精度怎么验收（多槽并联产线） - 整流电源
-- description（115）：电解铜锌电积 · 整流电源的稳流精度怎么验收（多槽并联产线）：58,900 A / 200 V（单柜 1000 kW × 12 台（合计 12,000 kW）），按 187 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积：整流电源的稳流精度怎么验收（多槽并联产线）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-cu-1781-6765.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/qa/qa-anodizing-1605-4314.html
-- title（31）：铝型材阳极氧化：水冷和风冷怎么选（老整流柜改造） - 整流电源
-- description（83）：铝型材阳极氧化 · 水冷和风冷怎么选（老整流柜改造）：950 A / 18 V（20 kW 单柜），按 635 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝型材阳极氧化：水冷和风冷怎么选（老整流柜改造）
-- canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-1605-4314.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：420；图片：3

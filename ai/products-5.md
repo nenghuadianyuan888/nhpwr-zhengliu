@@ -1,4 +1,4 @@
-# 整流电源 — products (5/14)
+# 整流电源 — products (5/20)
 
 ## 电机励磁过流过压保护整流电源柜 1kV100A 成套供货（NH-EXC1000-100）
 - 网址: https://zhengliu.nhpwr.com/products/generator-excitation/nh-exc1000-100.html

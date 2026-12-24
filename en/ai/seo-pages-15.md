@@ -1,4 +1,742 @@
-# Rectifier Power Supply — seo-pages (15/30)
+# Rectifier Power Supply — seo-pages (15/36)
+
+## /news/process/process-battery-6545-9461.html
+- title（48）：380 V 20 A battery charger for electric vehicles
+- description（109）：380 V 20 A battery charger for electric vehicles: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 20 A battery charger for electric vehicles
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6545-9461.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/process/process-h2-1553-1968.html
+- title（68）：H2 electrolysis: bath temperature and current efficiency(multi-tank)
+- description（150）：water electrolysis for hydrogen — bath temperature and current efficiency (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 k
+- h1：H2 electrolysis: bath temperature and current efficiency(multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-h2-1553-1968.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1009；图片：3
+
+## /news/process/process-battery-6458-6703.html
+- title（47）：72 V 20 A battery charger for charging stations
+- description（108）：72 V 20 A battery charger for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 20 A battery charger for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6458-6703.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/process/process-anodizing-1378-7400.html
+- title（60）：anodising: bath temperature and current efficiency(retrofit)
+- description（149）：aluminium anodising — bath temperature and current efficiency (legacy rectifier retrofit): 3,100 A at 18 V (75 kW single cabinet) for a 2036 dm² load
+- h1：anodising: bath temperature and current efficiency(retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-anodizing-1378-7400.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：977；图片：3
+
+## /news/process/process-cu-1238-7118.html
+- title（62）：Cu/Zn electrowinning: current density and throughput(retrofit)
+- description（150）：copper and zinc electrowinning — current density and throughput (legacy rectifier retrofit): 20,800 A at 200 V (1000 kW × 5 cabinets (5,000 kW in tota
+- h1：Cu/Zn electrowinning: current density and throughput(retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-1238-7118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1015；图片：3
+
+## /news/process/process-plating-5140-1310.html
+- title（46）：380 V 30 A air-cooled rectifier for laboratory
+- description（107）：380 V 30 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 30 A air-cooled rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-5140-1310.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：852；图片：3
+
+## /news/process/process-pcb-1583-3096.html
+- title（55）：PCB plating: current density and throughput(multi-tank)
+- description（150）：PCB copper plating — current density and throughput (multi-tank parallel line): 3,100 A at 18 V (75 kW single cabinet) for a 891 dm² load at 3.5, with
+- h1：PCB plating: current density and throughput(multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-pcb-1583-3096.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：999；图片：3
+
+## /news/process/process-cu-1253-7400.html
+- title（71）：Cu/Zn electrowinning: bath temperature and current efficiency(retrofit)
+- description（150）：copper and zinc electrowinning — bath temperature and current efficiency (legacy rectifier retrofit): 53,900 A at 200 V (1000 kW × 11 cabinets (11,000
+- h1：Cu/Zn electrowinning: bath temperature and current efficiency(retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-1253-7400.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1023；图片：3
+
+## /news/process/process-cu-3199-6823.html
+- title（54）：6000 A 250 V SCR phase-control for nickel-cobalt EW #5
+- description（130）：nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #5. 18,200 A at 200 V DC (1000 kW x 4 units)
+- h1：6000 A 250 V SCR phase-control for nickel-cobalt EW #5
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-3199-6823.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：962；图片：3
+
+## /news/process/process-battery-5312-5638.html
+- title（47）：220 V 20 A three-phase rectifier for capacitors
+- description（108）：220 V 20 A three-phase rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 20 A three-phase rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-5312-5638.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：859；图片：3
+
+## /news/process/process-battery-6081-6170.html
+- title（52）：48 V 1,500 A high-power rectifier for heat treatment
+- description（113）：48 V 1,500 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 1,500 A high-power rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6081-6170.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/process/process-battery-2679-5507.html
+- title（55）：100 A 5 V modular for battery formation: process window
+- description（131）：battery formation: 100 A 5 V modular for battery formation: process window. 150 A at 300 V DC (50 kW cabinet), sized at 0.05–0.2 C.
+- h1：100 A 5 V modular for battery formation: process window
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-2679-5507.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/process/process-battery-6430-5019.html
+- title（43）：48 V 200 A battery charger for rail transit
+- description（104）：48 V 200 A battery charger for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 200 A battery charger for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6430-5019.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：866；图片：3
+
+## /news/process/process-battery-1173-9572.html
+- title（53）：battery formation: electrode spacing and plate layout
+- description（150）：battery formation and cycling — electrode spacing and plate layout: 350 A at 300 V (100 kW single cabinet) for a 27 通道 load at 0.1, with process windo
+- h1：battery formation: electrode spacing and plate layout
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-1173-9572.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：981；图片：3
+
+## /news/process/process-battery-6505-6719.html
+- title（48）：110 V 50 A battery charger for battery formation
+- description（109）：110 V 50 A battery charger for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 50 A battery charger for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6505-6719.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/process/process-battery-2605-5293.html
+- title（56）：200 A 300 V high-frequency switching for pack testing #5
+- description（150）：battery pack testing: 200 A 300 V high-frequency switching for pack testing #5. 380 A at 300 V DC (150 kW cabinet), sized at 0.5–2 C charge and discha
+- h1：200 A 300 V high-frequency switching for pack testing #5
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-2605-5293.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：971；图片：3
+
+## /news/process/process-cu-4350-1308.html
+- title（48）：380 V 150 A thyristor rectifier for electrolysis
+- description（109）：380 V 150 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 150 A thyristor rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-4350-1308.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/process/process-plating-3318-3432.html
+- title（56）：1500 A 12 V IGBT water-cooled for zinc-nickel plating #4
+- description（132）：zinc-nickel plating: 1500 A 12 V IGBT water-cooled for zinc-nickel plating #4. 820 A at 12 V DC (10 kW cabinet), sized at 1–4 A/dm².
+- h1：1500 A 12 V IGBT water-cooled for zinc-nickel plating #4
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-3318-3432.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
+
+## /news/process/process-ec-6710-8245.html
+- title（63）：1,500V 20A high-voltage rectifier for electrochemical synthesis
+- description（124）：1,500V 20A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：1,500V 20A high-voltage rectifier for electrochemical synthesis
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-6710-8245.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：846；图片：3
+
+## /news/process/process-plating-2119-1938.html
+- title（58）：1000 A 12 V pulse for hardware plating: parameter settings
+- description（149）：hardware plating: 1000 A 12 V pulse for hardware plating: parameter settings. 250 A at 12 V DC (5 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm²
+- h1：1000 A 12 V pulse for hardware plating: parameter settings
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-2119-1938.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1000；图片：3
+
+## /news/process/process-battery-4153-2209.html
+- title（53）：380 V 200 A high-frequency rectifier for rail transit
+- description（114）：380 V 200 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 200 A high-frequency rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-4153-2209.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：871；图片：3
+
+## /news/process/process-battery-3942-746.html
+- title（56）：200 A 110 V IGBT water-cooled for magnetic separation #5
+- description（120）：electromagnetic separation: 200 A 110 V IGBT water-cooled for magnetic separation #5. 370 A at 300 V DC (150 kW cabinet)
+- h1：200 A 110 V IGBT water-cooled for magnetic separation #5
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-3942-746.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：959；图片：3
+
+## /news/process/process-chlor-1033-8649.html
+- title（49）：chlor-alkali: rectifier margin and grid harmonics
+- description（149）：chlor-alkali electrolysis — rectifier margin and grid harmonics: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5,
+- h1：chlor-alkali: rectifier margin and grid harmonics
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-chlor-1033-8649.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
+
+## /news/process/process-anodizing-1128-8555.html
+- title（50）：anodising: bath temperature and current efficiency
+- description（150）：aluminium anodising — bath temperature and current efficiency: 200 A at 18 V (5 kW single cabinet) for a 136 dm² load at 1.5, with process window, set
+- h1：anodising: bath temperature and current efficiency
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-anodizing-1128-8555.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：959；图片：3
+
+## /news/process/process-battery-1413-7118.html
+- title（59）：battery formation: current density and throughput(retrofit)
+- description（149）：battery formation and cycling — current density and throughput (legacy rectifier retrofit): 170 A at 300 V (50 kW single cabinet) for a 51 通道 load at
+- h1：battery formation: current density and throughput(retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-1413-7118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：991；图片：3
+
+## /news/process/process-ec-1158-8649.html
+- title（55）：electrocoagulation: rectifier margin and grid harmonics
+- description（150）：electrochemical water treatment — rectifier margin and grid harmonics: 7,900 A at 60 V (500 kW single cabinet) for a 3946 dm² load at 20.0, with proce
+- h1：electrocoagulation: rectifier margin and grid harmonics
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-1158-8649.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：957；图片：3
+
+## /news/process/process-pcb-4342-2768.html
+- title（52）：380 V 50 A thyristor rectifier for PCB manufacturing
+- description（113）：380 V 50 A thyristor rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A thyristor rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-pcb-4342-2768.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/process/process-plating-2970-6903.html
+- title（53）：3000 A 20 V IGBT water-cooled for electropolishing #4
+- description（132）：electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing #4. 59,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
+- h1：3000 A 20 V IGBT water-cooled for electropolishing #4
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-2970-6903.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/process/process-battery-3418-183.html
+- title（54）：100 A 220 V SCR phase-control for station DC panels #7
+- description（148）：station DC panels: 100 A 220 V SCR phase-control for station DC panels #7. 150 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
+- h1：100 A 220 V SCR phase-control for station DC panels #7
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-3418-183.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1000；图片：3
+
+## /news/process/process-h2-1303-7400.html
+- title（66）：H2 electrolysis: bath temperature and current efficiency(retrofit)
+- description（149）：water electrolysis for hydrogen — bath temperature and current efficiency (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000
+- h1：H2 electrolysis: bath temperature and current efficiency(retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-h2-1303-7400.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：994；图片：3
+
+## /news/process/process-cu-3117-1402.html
+- title（61）：10000 A 200 V IGBT water-cooled for copper EW: process window
+- description（126）：copper electrowinning: 10000 A 200 V IGBT water-cooled for copper EW: process window. 43,800 A at 200 V DC (1000 kW x 9 units)
+- h1：10000 A 200 V IGBT water-cooled for copper EW: process window
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-3117-1402.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：953；图片：3
+
+## /news/process/process-cu-6011-6917.html
+- title（52）：15 V 2,000 A electrolysis rectifier for electrolysis
+- description（113）：15 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 2,000 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-6011-6917.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：860；图片：3
+
+## /news/process/process-anodizing-3802-1568.html
+- title（54）：8000 A 24 V IGBT water-cooled for profile anodising #3
+- description（144）：aluminium profile anodising: 8000 A 24 V IGBT water-cooled for profile anodising #3. 3,100 A at 18 V DC (75 kW cabinet), sized at 1.2–1.8 A/dm².
+- h1：8000 A 24 V IGBT water-cooled for profile anodising #3
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-anodizing-3802-1568.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/process/process-battery-6955-6425.html
+- title（46）：380 V 300 A DC rectifier for induction heating
+- description（107）：380 V 300 A DC rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 300 A DC rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6955-6425.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/process/process-battery-4880-2851.html
+- title（54）：48 V 1,500 A water-cooled rectifier for graphitisation
+- description（115）：48 V 1,500 A water-cooled rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 1,500 A water-cooled rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-4880-2851.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/process/process-battery-3677-6696.html
+- title（64）：500 A 2 V SCR phase-control for battery charging: process window
+- description（138）：battery charging: 500 A 2 V SCR phase-control for battery charging: process window. 220 A at 300 V DC (75 kW cabinet), sized at 0.1–0.3 C.
+- h1：500 A 2 V SCR phase-control for battery charging: process window
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-3677-6696.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：961；图片：3
+
+## /news/process/process-alu-1695-1214.html
+- title（63）：Al smelting: bath temperature and current efficiency(acid mist)
+- description（150）：aluminium smelting — bath temperature and current efficiency (humid acid-mist plant): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) f
+- h1：Al smelting: bath temperature and current efficiency(acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-alu-1695-1214.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1002；图片：3
+
+## /news/process/process-anodizing-1811-47.html
+- title（56）：anodising: electrode spacing and plate layout(acid mist)
+- description（150）：aluminium anodising — electrode spacing and plate layout (humid acid-mist plant): 1,400 A at 18 V (30 kW single cabinet) for a 907 dm² load at 1.5, wi
+- h1：anodising: electrode spacing and plate layout(acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-anodizing-1811-47.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：999；图片：3
+
+## /news/process/process-h2-6276-325.html
+- title（54）：48 V 2,000 A plating rectifier for hydrogen production
+- description（115）：48 V 2,000 A plating rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 2,000 A plating rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-h2-6276-325.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：866；图片：3
+
+## /news/process/process-ec-4889-8475.html
+- title（60）：48 V 2,000 A high-power rectifier for cathodic protection #2
+- description（121）：48 V 2,000 A high-power rectifier for cathodic protection #2: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 2,000 A high-power rectifier for cathodic protection #2
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-4889-8475.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/process/process-ec-6857-8270.html
+- title（48）：60 V 200 A DC rectifier for wastewater treatment
+- description（109）：60 V 200 A DC rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 200 A DC rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-6857-8270.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：851；图片：3
+
+## /news/process/page-18.html
+- title（49）：Process &amp; Standards - page 18 - Nenghua Power
+- description（162）：Process &amp; Standards by industry, with parameter tables and acceptance criteria. Page 18, newest first. 795 articles with parameter tables, worked examples and
+- h1：Process &amp; Standards — page 18
+- canonical：https://zhengliu.nhpwr.com/en/news/process/page-18.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2187；图片：3
+
+## /news/process/process-pcb-1098-9572.html
+- title（47）：PCB plating: electrode spacing and plate layout
+- description（150）：PCB copper plating — electrode spacing and plate layout: 370 A at 18 V (10 kW single cabinet) for a 106 dm² load at 3.5, with process window, settings
+- h1：PCB plating: electrode spacing and plate layout
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-pcb-1098-9572.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：971；图片：3
+
+## /news/process/process-battery-6928-2439.html
+- title（42）：220 V 300 A DC rectifier for photovoltaics
+- description（103）：220 V 300 A DC rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 300 A DC rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6928-2439.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：859；图片：3
+
+## /news/process/process-plating-1763-1659.html
+- title（50）：plating: current density and throughput(acid mist)
+- description（150）：hardware electroplating — current density and throughput (humid acid-mist plant): 2,400 A at 12 V (30 kW single cabinet) for a 611 dm² load at 4.0, wi
+- h1：plating: current density and throughput(acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-1763-1659.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1021；图片：3
+
+## /news/process/process-battery-3959-8267.html
+- title（56）：100 A 220 V IGBT water-cooled for magnetic separation #7
+- description（120）：electromagnetic separation: 100 A 220 V IGBT water-cooled for magnetic separation #7. 290 A at 300 V DC (100 kW cabinet)
+- h1：100 A 220 V IGBT water-cooled for magnetic separation #7
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-3959-8267.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：977；图片：3
+
+## /news/process/process-cu-1003-8555.html
+- title（61）：Cu/Zn electrowinning: bath temperature and current efficiency
+- description（149）：copper and zinc electrowinning — bath temperature and current efficiency: 57,000 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 181 m²
+- h1：Cu/Zn electrowinning: bath temperature and current efficiency
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-1003-8555.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：985；图片：3
+
+## /news/process/process-battery-5594-211.html
+- title（51）：24 V 200 A stabilised rectifier for electrodialysis
+- description（112）：24 V 200 A stabilised rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 200 A stabilised rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-5594-211.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/process/process-battery-4740-8501.html
+- title（66）：380 V 30 A smart rectifier for capacitors - Rectifier Power Supply
+- description（102）：380 V 30 A smart rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 30 A smart rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-4740-8501.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/process/process-battery-6290-4651.html
+- title（55）：60 V 1,500 A high-power rectifier for graphitisation #2
+- description（116）：60 V 1,500 A high-power rectifier for graphitisation #2: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 1,500 A high-power rectifier for graphitisation #2
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6290-4651.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：871；图片：3
+
+## /news/process/process-foil-1448-5972.html
+- title（57）：copper foil: electrode spacing and plate layout(retrofit)
+- description（150）：copper foil electrodeposition — electrode spacing and plate layout (legacy rectifier retrofit): 7,000 A at 6 V (50 kW single cabinet) for a 176 dm² lo
+- h1：copper foil: electrode spacing and plate layout(retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-foil-1448-5972.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1008；图片：3
+
+## /news/process/process-battery-4018-3448.html
+- title（49）：36 V 300 A high-frequency rectifier for DC panels
+- description（110）：36 V 300 A high-frequency rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 300 A high-frequency rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-4018-3448.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：889；图片：3
+
+## /news/process/process-battery-4927-537.html
+- title（54）：72 V 800 A high-power rectifier for continuous casting
+- description（115）：72 V 800 A high-power rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 800 A high-power rectifier for continuous casting
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-4927-537.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/process/process-plating-4703-6921.html
+- title（55）：110 V 150 A smart rectifier for metal surface finishing
+- description（116）：110 V 150 A smart rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 150 A smart rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-4703-6921.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/process/process-ec-1143-514.html
+- title（42）：electrocoagulation: cell voltage breakdown
+- description（150）：electrochemical water treatment — cell voltage breakdown: 6,800 A at 60 V (500 kW single cabinet) for a 3391 dm² load at 20.0, with process window, se
+- h1：electrocoagulation: cell voltage breakdown
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-1143-514.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/process/process-ec-5675-2926.html
+- title（56）：72 V 200 A stabilised rectifier for wastewater treatment
+- description（117）：72 V 200 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 200 A stabilised rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-5675-2926.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：854；图片：3
+
+## /news/process/process-foil-1667-7371.html
+- title（47）：copper foil: cell voltage breakdown(multi-tank)
+- description（149）：copper foil electrodeposition — cell voltage breakdown (multi-tank parallel line): 11,200 A at 6 V (75 kW single cabinet) for a 279 dm² load at 40.0,
+- h1：copper foil: cell voltage breakdown(multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-foil-1667-7371.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：992；图片：3
+
+## /news/process/process-plating-2182-7549.html
+- title（57）：2000 A 18 V pulse for plating on plastics: process window
+- description（150）：plating on plastics: 2000 A 18 V pulse for plating on plastics: process window. 4,800 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm² electroless, 2–
+- h1：2000 A 18 V pulse for plating on plastics: process window
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-2182-7549.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1009；图片：3
+
+## /news/process/process-pcb-3975-9073.html
+- title（57）：12 V 300 A high-frequency rectifier for PCB manufacturing
+- description（118）：12 V 300 A high-frequency rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 300 A high-frequency rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-pcb-3975-9073.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/process/process-foil-1208-8649.html
+- title（48）：copper foil: rectifier margin and grid harmonics
+- description（150）：copper foil electrodeposition — rectifier margin and grid harmonics: 11,800 A at 6 V (75 kW single cabinet) for a 296 dm² load at 40.0, with process w
+- h1：copper foil: rectifier margin and grid harmonics
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-foil-1208-8649.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：990；图片：3
+
+## /news/process/process-battery-4805-2419.html
+- title（59）：12 V 5,000 A water-cooled rectifier for rare earth smelting
+- description（120）：12 V 5,000 A water-cooled rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 5,000 A water-cooled rectifier for rare earth smelting
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-4805-2419.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/process/process-anodizing-6140-9221.html
+- title（47）：72 V 5,000 A high-power rectifier for anodising
+- description（108）：72 V 5,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 5,000 A high-power rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-anodizing-6140-9221.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/process/process-battery-2662-3294.html
+- title（62）：200 A 3 V SCR phase-control for cell formation: process window
+- description（138）：battery formation: 200 A 3 V SCR phase-control for cell formation: process window. 230 A at 300 V DC (75 kW cabinet), sized at 0.05–0.2 C.
+- h1：200 A 3 V SCR phase-control for cell formation: process window
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-2662-3294.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：958；图片：3
+
+## /news/process/process-plating-3735-6422.html
+- title（63）：150 A 15 V SCR phase-control for diamond wheels: process window
+- description（122）：diamond wheel plating: 150 A 15 V SCR phase-control for diamond wheels: process window. 2,100 A at 12 V DC (30 kW cabinet)
+- h1：150 A 15 V SCR phase-control for diamond wheels: process window
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-3735-6422.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
+
+## /news/process/process-battery-1418-8757.html
+- title（51）：battery formation: cell voltage breakdown(retrofit)
+- description（150）：battery formation and cycling — cell voltage breakdown (legacy rectifier retrofit): 230 A at 300 V (75 kW single cabinet) for a 86 通道 load at 0.1, wit
+- h1：battery formation: cell voltage breakdown(retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-1418-8757.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1006；图片：3
+
+## /news/process/process-plating-2191-2420.html
+- title（53）：2000 A 18 V IGBT water-cooled for plastics plating #2
+- description（150）：plating on plastics: 2000 A 18 V IGBT water-cooled for plastics plating #2. 5,500 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/
+- h1：2000 A 18 V IGBT water-cooled for plastics plating #2
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-2191-2420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1001；图片：3
+
+## /news/process/process-battery-5004-1044.html
+- title（50）：36 V 30 A air-cooled rectifier for electrodialysis
+- description（111）：36 V 30 A air-cooled rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 30 A air-cooled rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-5004-1044.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/process/process-plating-1333-4021.html
+- title（54）：plating: rectifier margin and grid harmonics(retrofit)
+- description（150）：hardware electroplating — rectifier margin and grid harmonics (legacy rectifier retrofit): 9,400 A at 12 V (150 kW single cabinet) for a 2341 dm² load
+- h1：plating: rectifier margin and grid harmonics(retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-1333-4021.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1002；图片：3
+
+## /news/process/process-battery-5540-6985.html
+- title（46）：380 V 50 A modular rectifier for machine tools
+- description（107）：380 V 50 A modular rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A modular rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-5540-6985.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/process/process-plating-2985-5636.html
+- title（53）：2000 A 30 V IGBT water-cooled for electropolishing #2
+- description（133）：electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing #2. 74,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
+- h1：2000 A 30 V IGBT water-cooled for electropolishing #2
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-2985-5636.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/process/process-battery-4704-977.html
+- title（45）：110 V 150 A smart rectifier for photovoltaics
+- description（106）：110 V 150 A smart rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 150 A smart rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-4704-977.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
+## /news/process/process-chlor-1013-2457.html
+- title（44）：chlor-alkali: current density and throughput
+- description（149）：chlor-alkali electrolysis — current density and throughput: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with
+- h1：chlor-alkali: current density and throughput
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-chlor-1013-2457.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：957；图片：3
+
+## /news/process/process-battery-2495-548.html
+- title（63）：200 A 48 V SCR phase-control for laser supplies: process window
+- description（141）：laser power supply: 200 A 48 V SCR phase-control for laser supplies: process window. 160 A at 300 V DC (50 kW cabinet), sized at 5–60 A pump.
+- h1：200 A 48 V SCR phase-control for laser supplies: process window
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-2495-548.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：983；图片：3
+
+## /news/process/process-battery-5035-5700.html
+- title（50）：48 V 300 A air-cooled rectifier for heat treatment
+- description（111）：48 V 300 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 300 A air-cooled rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-5035-5700.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/process/process-battery-5760-8740.html
+- title（48）：12 V 20 A pulsed rectifier for charging stations
+- description（109）：12 V 20 A pulsed rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 20 A pulsed rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-5760-8740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/process/process-battery-4914-1909.html
+- title（54）：60 V 3,000 A water-cooled rectifier for graphitisation
+- description（115）：60 V 3,000 A water-cooled rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 3,000 A water-cooled rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-4914-1909.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/process/process-battery-5030-5907.html
+- title（45）：48 V 150 A air-cooled rectifier for DC panels
+- description（106）：48 V 150 A air-cooled rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 150 A air-cooled rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-5030-5907.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/process/process-cu-1703-1659.html
+- title（63）：Cu/Zn electrowinning: current density and throughput(acid mist)
+- description（149）：copper and zinc electrowinning — current density and throughput (humid acid-mist plant): 38,100 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total))
+- h1：Cu/Zn electrowinning: current density and throughput(acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-1703-1659.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1017；图片：3
+
+## /news/process/process-pcb-1795-1214.html
+- title（63）：PCB plating: bath temperature and current efficiency(acid mist)
+- description（150）：PCB copper plating — bath temperature and current efficiency (humid acid-mist plant): 3,300 A at 18 V (75 kW single cabinet) for a 935 dm² load at 3.5
+- h1：PCB plating: bath temperature and current efficiency(acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-pcb-1795-1214.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：990；图片：3
+
+## /news/process/process-plating-1068-514.html
+- title（56）：plating: cell voltage breakdown - Rectifier Power Supply
+- description（150）：hardware electroplating — cell voltage breakdown: 5,400 A at 12 V (75 kW single cabinet) for a 1356 dm² load at 4.0, with process window, settings and
+- h1：plating: cell voltage breakdown
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-1068-514.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：974；图片：3
+
+## /news/process/process-battery-3455-1154.html
+- title（58）：10 A 1000 V high-frequency switching for vacuum coating #3
+- description（141）：vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #3. 340 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
+- h1：10 A 1000 V high-frequency switching for vacuum coating #3
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-3455-1154.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：975；图片：3
+
+## /news/process/process-plating-1767-1836.html
+- title（42）：plating: cell voltage breakdown(acid mist)
+- description（150）：hardware electroplating — cell voltage breakdown (humid acid-mist plant): 3,000 A at 12 V (50 kW single cabinet) for a 759 dm² load at 4.0, with proce
+- h1：plating: cell voltage breakdown(acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-1767-1836.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：988；图片：3
 
 ## /news/process/process-battery-5558-8709.html
 - title（47）：380 V 500 A modular rectifier for machine tools
@@ -3683,822 +4421,84 @@
 
 ## /products/page-41.html
 - title（54）：All rectifier power supplies - page 41 - Nenghua Power
-- description（158）：Page 41. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
+- description（158）：Page 41. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, ea
 - h1：All rectifier power supplies - page 41
 - canonical：https://zhengliu.nhpwr.com/en/products/page-41.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2126；图片：51
+- 词数：2295；图片：51
 
 ## /products/page-13.html
 - title（54）：All rectifier power supplies - page 13 - Nenghua Power
-- description（158）：Page 13. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
+- description（158）：Page 13. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, ea
 - h1：All rectifier power supplies - page 13
 - canonical：https://zhengliu.nhpwr.com/en/products/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1792；图片：51
+- 词数：1961；图片：51
 
 ## /products/page-137.html
 - title（55）：All rectifier power supplies - page 137 - Nenghua Power
-- description（158）：Page 137. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
+- description（158）：Page 137. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
 - h1：All rectifier power supplies - page 137
 - canonical：https://zhengliu.nhpwr.com/en/products/page-137.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
+- 词数：2105；图片：51
 
 ## /products/page-78.html
 - title（54）：All rectifier power supplies - page 78 - Nenghua Power
-- description（158）：Page 78. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
+- description（158）：Page 78. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, ea
 - h1：All rectifier power supplies - page 78
 - canonical：https://zhengliu.nhpwr.com/en/products/page-78.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2096；图片：51
+- 词数：2265；图片：51
+
+## /products/page-180.html
+- title（55）：All rectifier power supplies - page 180 - Nenghua Power
+- description（158）：Page 180. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
+- h1：All rectifier power supplies - page 180
+- canonical：https://zhengliu.nhpwr.com/en/products/page-180.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2074；图片：51
 
 ## /products/page-125.html
 - title（55）：All rectifier power supplies - page 125 - Nenghua Power
-- description（158）：Page 125. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
+- description（158）：Page 125. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
 - h1：All rectifier power supplies - page 125
 - canonical：https://zhengliu.nhpwr.com/en/products/page-125.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
+- 词数：2105；图片：51
 
 ## /products/page-114.html
 - title（55）：All rectifier power supplies - page 114 - Nenghua Power
-- description（158）：Page 114. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
+- description（158）：Page 114. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
 - h1：All rectifier power supplies - page 114
 - canonical：https://zhengliu.nhpwr.com/en/products/page-114.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1832；图片：51
+- 词数：2001；图片：51
 
 ## /products/page-119.html
 - title（55）：All rectifier power supplies - page 119 - Nenghua Power
-- description（158）：Page 119. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
+- description（158）：Page 119. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
 - h1：All rectifier power supplies - page 119
 - canonical：https://zhengliu.nhpwr.com/en/products/page-119.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1934；图片：51
+- 词数：2103；图片：51
 
-## /products/page-76.html
-- title（54）：All rectifier power supplies - page 76 - Nenghua Power
-- description（158）：Page 76. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 76
-- canonical：https://zhengliu.nhpwr.com/en/products/page-76.html
+## /products/page-176.html
+- title（55）：All rectifier power supplies - page 176 - Nenghua Power
+- description（158）：Page 176. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
+- h1：All rectifier power supplies - page 176
+- canonical：https://zhengliu.nhpwr.com/en/products/page-176.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2112；图片：51
-
-## /products/page-46.html
-- title（54）：All rectifier power supplies - page 46 - Nenghua Power
-- description（158）：Page 46. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 46
-- canonical：https://zhengliu.nhpwr.com/en/products/page-46.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2136；图片：51
-
-## /products/page-68.html
-- title（54）：All rectifier power supplies - page 68 - Nenghua Power
-- description（158）：Page 68. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 68
-- canonical：https://zhengliu.nhpwr.com/en/products/page-68.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2126；图片：51
-
-## /products/page-109.html
-- title（55）：All rectifier power supplies - page 109 - Nenghua Power
-- description（158）：Page 109. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 109
-- canonical：https://zhengliu.nhpwr.com/en/products/page-109.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1910；图片：51
-
-## /products/page-112.html
-- title（55）：All rectifier power supplies - page 112 - Nenghua Power
-- description（158）：Page 112. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 112
-- canonical：https://zhengliu.nhpwr.com/en/products/page-112.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1918；图片：51
-
-## /products/page-11.html
-- title（54）：All rectifier power supplies - page 11 - Nenghua Power
-- description（158）：Page 11. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 11
-- canonical：https://zhengliu.nhpwr.com/en/products/page-11.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1792；图片：51
-
-## /products/page-53.html
-- title（54）：All rectifier power supplies - page 53 - Nenghua Power
-- description（158）：Page 53. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 53
-- canonical：https://zhengliu.nhpwr.com/en/products/page-53.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2094；图片：51
-
-## /products/page-40.html
-- title（54）：All rectifier power supplies - page 40 - Nenghua Power
-- description（158）：Page 40. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 40
-- canonical：https://zhengliu.nhpwr.com/en/products/page-40.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2136；图片：51
-
-## /products/page-27.html
-- title（54）：All rectifier power supplies - page 27 - Nenghua Power
-- description（158）：Page 27. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 27
-- canonical：https://zhengliu.nhpwr.com/en/products/page-27.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2126；图片：51
-
-## /products/page-110.html
-- title（55）：All rectifier power supplies - page 110 - Nenghua Power
-- description（158）：Page 110. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 110
-- canonical：https://zhengliu.nhpwr.com/en/products/page-110.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1888；图片：51
-
-## /products/page-104.html
-- title（55）：All rectifier power supplies - page 104 - Nenghua Power
-- description（158）：Page 104. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 104
-- canonical：https://zhengliu.nhpwr.com/en/products/page-104.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-17.html
-- title（54）：All rectifier power supplies - page 17 - Nenghua Power
-- description（158）：Page 17. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 17
-- canonical：https://zhengliu.nhpwr.com/en/products/page-17.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1888；图片：51
-
-## /products/page-64.html
-- title（54）：All rectifier power supplies - page 64 - Nenghua Power
-- description（158）：Page 64. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 64
-- canonical：https://zhengliu.nhpwr.com/en/products/page-64.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2122；图片：51
-
-## /products/page-121.html
-- title（55）：All rectifier power supplies - page 121 - Nenghua Power
-- description（158）：Page 121. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 121
-- canonical：https://zhengliu.nhpwr.com/en/products/page-121.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1840；图片：51
-
-## /products/page-128.html
-- title（55）：All rectifier power supplies - page 128 - Nenghua Power
-- description（158）：Page 128. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 128
-- canonical：https://zhengliu.nhpwr.com/en/products/page-128.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1964；图片：51
-
-## /products/page-28.html
-- title（54）：All rectifier power supplies - page 28 - Nenghua Power
-- description（158）：Page 28. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 28
-- canonical：https://zhengliu.nhpwr.com/en/products/page-28.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2124；图片：51
-
-## /products/page-5.html
-- title（53）：All rectifier power supplies - page 5 - Nenghua Power
-- description（157）：Page 5. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 5
-- canonical：https://zhengliu.nhpwr.com/en/products/page-5.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1888；图片：51
-
-## /products/page-4.html
-- title（53）：All rectifier power supplies - page 4 - Nenghua Power
-- description（157）：Page 4. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 4
-- canonical：https://zhengliu.nhpwr.com/en/products/page-4.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1934；图片：51
-
-## /products/page-132.html
-- title（55）：All rectifier power supplies - page 132 - Nenghua Power
-- description（158）：Page 132. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 132
-- canonical：https://zhengliu.nhpwr.com/en/products/page-132.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-39.html
-- title（54）：All rectifier power supplies - page 39 - Nenghua Power
-- description（158）：Page 39. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 39
-- canonical：https://zhengliu.nhpwr.com/en/products/page-39.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2096；图片：51
-
-## /products/page-43.html
-- title（54）：All rectifier power supplies - page 43 - Nenghua Power
-- description（158）：Page 43. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 43
-- canonical：https://zhengliu.nhpwr.com/en/products/page-43.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2132；图片：51
-
-## /products/page-69.html
-- title（54）：All rectifier power supplies - page 69 - Nenghua Power
-- description（158）：Page 69. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 69
-- canonical：https://zhengliu.nhpwr.com/en/products/page-69.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2122；图片：51
-
-## /products/page-126.html
-- title（55）：All rectifier power supplies - page 126 - Nenghua Power
-- description（158）：Page 126. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 126
-- canonical：https://zhengliu.nhpwr.com/en/products/page-126.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-95.html
-- title（54）：All rectifier power supplies - page 95 - Nenghua Power
-- description（158）：Page 95. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 95
-- canonical：https://zhengliu.nhpwr.com/en/products/page-95.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-83.html
-- title（54）：All rectifier power supplies - page 83 - Nenghua Power
-- description（158）：Page 83. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 83
-- canonical：https://zhengliu.nhpwr.com/en/products/page-83.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2108；图片：51
-
-## /products/page-70.html
-- title（54）：All rectifier power supplies - page 70 - Nenghua Power
-- description（158）：Page 70. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 70
-- canonical：https://zhengliu.nhpwr.com/en/products/page-70.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2124；图片：51
-
-## /products/page-73.html
-- title（54）：All rectifier power supplies - page 73 - Nenghua Power
-- description（158）：Page 73. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 73
-- canonical：https://zhengliu.nhpwr.com/en/products/page-73.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2118；图片：51
-
-## /products/page-20.html
-- title（54）：All rectifier power supplies - page 20 - Nenghua Power
-- description（158）：Page 20. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 20
-- canonical：https://zhengliu.nhpwr.com/en/products/page-20.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1792；图片：51
-
-## /products/page-48.html
-- title（54）：All rectifier power supplies - page 48 - Nenghua Power
-- description（158）：Page 48. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 48
-- canonical：https://zhengliu.nhpwr.com/en/products/page-48.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2134；图片：51
-
-## /products/page-81.html
-- title（54）：All rectifier power supplies - page 81 - Nenghua Power
-- description（158）：Page 81. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 81
-- canonical：https://zhengliu.nhpwr.com/en/products/page-81.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2100；图片：51
-
-## /products/page-145.html
-- title（55）：All rectifier power supplies - page 145 - Nenghua Power
-- description（158）：Page 145. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 145
-- canonical：https://zhengliu.nhpwr.com/en/products/page-145.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1859；图片：51
-
-## /products/page-67.html
-- title（54）：All rectifier power supplies - page 67 - Nenghua Power
-- description（158）：Page 67. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 67
-- canonical：https://zhengliu.nhpwr.com/en/products/page-67.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2128；图片：51
-
-## /products/page-26.html
-- title（54）：All rectifier power supplies - page 26 - Nenghua Power
-- description（158）：Page 26. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 26
-- canonical：https://zhengliu.nhpwr.com/en/products/page-26.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2102；图片：51
-
-## /products/page-127.html
-- title（55）：All rectifier power supplies - page 127 - Nenghua Power
-- description（158）：Page 127. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 127
-- canonical：https://zhengliu.nhpwr.com/en/products/page-127.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-103.html
-- title（55）：All rectifier power supplies - page 103 - Nenghua Power
-- description（158）：Page 103. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 103
-- canonical：https://zhengliu.nhpwr.com/en/products/page-103.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1920；图片：51
-
-## /products/page-63.html
-- title（54）：All rectifier power supplies - page 63 - Nenghua Power
-- description（158）：Page 63. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 63
-- canonical：https://zhengliu.nhpwr.com/en/products/page-63.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2118；图片：51
-
-## /products/page-31.html
-- title（54）：All rectifier power supplies - page 31 - Nenghua Power
-- description（158）：Page 31. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 31
-- canonical：https://zhengliu.nhpwr.com/en/products/page-31.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2122；图片：51
-
-## /products/page-107.html
-- title（55）：All rectifier power supplies - page 107 - Nenghua Power
-- description（158）：Page 107. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 107
-- canonical：https://zhengliu.nhpwr.com/en/products/page-107.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-99.html
-- title（54）：All rectifier power supplies - page 99 - Nenghua Power
-- description（158）：Page 99. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 99
-- canonical：https://zhengliu.nhpwr.com/en/products/page-99.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1920；图片：51
-
-## /products/page-58.html
-- title（54）：All rectifier power supplies - page 58 - Nenghua Power
-- description（158）：Page 58. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 58
-- canonical：https://zhengliu.nhpwr.com/en/products/page-58.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2128；图片：51
-
-## /products/page-143.html
-- title（55）：All rectifier power supplies - page 143 - Nenghua Power
-- description（158）：Page 143. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 143
-- canonical：https://zhengliu.nhpwr.com/en/products/page-143.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1864；图片：51
-
-## /products/page-140.html
-- title（55）：All rectifier power supplies - page 140 - Nenghua Power
-- description（158）：Page 140. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 140
-- canonical：https://zhengliu.nhpwr.com/en/products/page-140.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1858；图片：51
-
-## /products/page-52.html
-- title（54）：All rectifier power supplies - page 52 - Nenghua Power
-- description（158）：Page 52. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 52
-- canonical：https://zhengliu.nhpwr.com/en/products/page-52.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2094；图片：51
-
-## /products/page-36.html
-- title（54）：All rectifier power supplies - page 36 - Nenghua Power
-- description（158）：Page 36. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 36
-- canonical：https://zhengliu.nhpwr.com/en/products/page-36.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2090；图片：51
-
-## /products/page-79.html
-- title（54）：All rectifier power supplies - page 79 - Nenghua Power
-- description（158）：Page 79. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 79
-- canonical：https://zhengliu.nhpwr.com/en/products/page-79.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2126；图片：51
-
-## /products/page-118.html
-- title（55）：All rectifier power supplies - page 118 - Nenghua Power
-- description（158）：Page 118. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 118
-- canonical：https://zhengliu.nhpwr.com/en/products/page-118.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-124.html
-- title（55）：All rectifier power supplies - page 124 - Nenghua Power
-- description（158）：Page 124. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 124
-- canonical：https://zhengliu.nhpwr.com/en/products/page-124.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1919；图片：51
-
-## /products/page-123.html
-- title（55）：All rectifier power supplies - page 123 - Nenghua Power
-- description（158）：Page 123. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 123
-- canonical：https://zhengliu.nhpwr.com/en/products/page-123.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1888；图片：51
-
-## /products/page-97.html
-- title（54）：All rectifier power supplies - page 97 - Nenghua Power
-- description（158）：Page 97. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 97
-- canonical：https://zhengliu.nhpwr.com/en/products/page-97.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1917；图片：51
-
-## /products/page-10.html
-- title（54）：All rectifier power supplies - page 10 - Nenghua Power
-- description（158）：Page 10. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 10
-- canonical：https://zhengliu.nhpwr.com/en/products/page-10.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1792；图片：51
-
-## /products/page-55.html
-- title（54）：All rectifier power supplies - page 55 - Nenghua Power
-- description（158）：Page 55. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 55
-- canonical：https://zhengliu.nhpwr.com/en/products/page-55.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2124；图片：51
-
-## /products/page-88.html
-- title（54）：All rectifier power supplies - page 88 - Nenghua Power
-- description（158）：Page 88. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 88
-- canonical：https://zhengliu.nhpwr.com/en/products/page-88.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-22.html
-- title（54）：All rectifier power supplies - page 22 - Nenghua Power
-- description（158）：Page 22. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 22
-- canonical：https://zhengliu.nhpwr.com/en/products/page-22.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2106；图片：51
-
-## /products/page-77.html
-- title（54）：All rectifier power supplies - page 77 - Nenghua Power
-- description（158）：Page 77. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 77
-- canonical：https://zhengliu.nhpwr.com/en/products/page-77.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2130；图片：51
-
-## /products/page-61.html
-- title（54）：All rectifier power supplies - page 61 - Nenghua Power
-- description（158）：Page 61. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 61
-- canonical：https://zhengliu.nhpwr.com/en/products/page-61.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2114；图片：51
-
-## /products/page-90.html
-- title（54）：All rectifier power supplies - page 90 - Nenghua Power
-- description（158）：Page 90. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 90
-- canonical：https://zhengliu.nhpwr.com/en/products/page-90.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-144.html
-- title（55）：All rectifier power supplies - page 144 - Nenghua Power
-- description（158）：Page 144. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 144
-- canonical：https://zhengliu.nhpwr.com/en/products/page-144.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1840；图片：51
-
-## /products/page-133.html
-- title（55）：All rectifier power supplies - page 133 - Nenghua Power
-- description（158）：Page 133. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 133
-- canonical：https://zhengliu.nhpwr.com/en/products/page-133.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-89.html
-- title（54）：All rectifier power supplies - page 89 - Nenghua Power
-- description（158）：Page 89. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 89
-- canonical：https://zhengliu.nhpwr.com/en/products/page-89.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-146.html
-- title（55）：All rectifier power supplies - page 146 - Nenghua Power
-- description（158）：Page 146. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 146
-- canonical：https://zhengliu.nhpwr.com/en/products/page-146.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1725；图片：43
-
-## /products/page-82.html
-- title（54）：All rectifier power supplies - page 82 - Nenghua Power
-- description（158）：Page 82. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 82
-- canonical：https://zhengliu.nhpwr.com/en/products/page-82.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2138；图片：51
-
-## /products/page-62.html
-- title（54）：All rectifier power supplies - page 62 - Nenghua Power
-- description（158）：Page 62. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 62
-- canonical：https://zhengliu.nhpwr.com/en/products/page-62.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2122；图片：51
-
-## /products/page-85.html
-- title（54）：All rectifier power supplies - page 85 - Nenghua Power
-- description（158）：Page 85. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 85
-- canonical：https://zhengliu.nhpwr.com/en/products/page-85.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-108.html
-- title（55）：All rectifier power supplies - page 108 - Nenghua Power
-- description（158）：Page 108. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 108
-- canonical：https://zhengliu.nhpwr.com/en/products/page-108.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-93.html
-- title（54）：All rectifier power supplies - page 93 - Nenghua Power
-- description（158）：Page 93. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 93
-- canonical：https://zhengliu.nhpwr.com/en/products/page-93.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1927；图片：51
-
-## /products/page-49.html
-- title（54）：All rectifier power supplies - page 49 - Nenghua Power
-- description（158）：Page 49. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 49
-- canonical：https://zhengliu.nhpwr.com/en/products/page-49.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2122；图片：51
-
-## /products/page-120.html
-- title（55）：All rectifier power supplies - page 120 - Nenghua Power
-- description（158）：Page 120. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 120
-- canonical：https://zhengliu.nhpwr.com/en/products/page-120.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1840；图片：51
-
-## /products/page-18.html
-- title（54）：All rectifier power supplies - page 18 - Nenghua Power
-- description（158）：Page 18. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 18
-- canonical：https://zhengliu.nhpwr.com/en/products/page-18.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1828；图片：51
-
-## /products/page-92.html
-- title（54）：All rectifier power supplies - page 92 - Nenghua Power
-- description（158）：Page 92. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 92
-- canonical：https://zhengliu.nhpwr.com/en/products/page-92.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1936；图片：51
-
-## /products/page-54.html
-- title（54）：All rectifier power supplies - page 54 - Nenghua Power
-- description（158）：Page 54. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 54
-- canonical：https://zhengliu.nhpwr.com/en/products/page-54.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2136；图片：51
-
-## /products/page-80.html
-- title（54）：All rectifier power supplies - page 80 - Nenghua Power
-- description（158）：Page 80. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 80
-- canonical：https://zhengliu.nhpwr.com/en/products/page-80.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2110；图片：51
-
-## /products/page-75.html
-- title（54）：All rectifier power supplies - page 75 - Nenghua Power
-- description（158）：Page 75. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 75
-- canonical：https://zhengliu.nhpwr.com/en/products/page-75.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2114；图片：51
-
-## /products/page-51.html
-- title（54）：All rectifier power supplies - page 51 - Nenghua Power
-- description（158）：Page 51. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 51
-- canonical：https://zhengliu.nhpwr.com/en/products/page-51.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2124；图片：51
-
-## /products/page-72.html
-- title（54）：All rectifier power supplies - page 72 - Nenghua Power
-- description（158）：Page 72. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 72
-- canonical：https://zhengliu.nhpwr.com/en/products/page-72.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2130；图片：51
-
-## /products/page-60.html
-- title（54）：All rectifier power supplies - page 60 - Nenghua Power
-- description（158）：Page 60. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 60
-- canonical：https://zhengliu.nhpwr.com/en/products/page-60.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2130；图片：51
-
-## /products/page-23.html
-- title（54）：All rectifier power supplies - page 23 - Nenghua Power
-- description（158）：Page 23. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 23
-- canonical：https://zhengliu.nhpwr.com/en/products/page-23.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2126；图片：51
-
-## /products/page-117.html
-- title（55）：All rectifier power supplies - page 117 - Nenghua Power
-- description（158）：Page 117. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 117
-- canonical：https://zhengliu.nhpwr.com/en/products/page-117.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1879；图片：51
-
-## /products/page-129.html
-- title（55）：All rectifier power supplies - page 129 - Nenghua Power
-- description（158）：Page 129. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 129
-- canonical：https://zhengliu.nhpwr.com/en/products/page-129.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2032；图片：51
-
-## /products/page-32.html
-- title（54）：All rectifier power supplies - page 32 - Nenghua Power
-- description（158）：Page 32. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 32
-- canonical：https://zhengliu.nhpwr.com/en/products/page-32.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2108；图片：51
-
-## /products/page-65.html
-- title（54）：All rectifier power supplies - page 65 - Nenghua Power
-- description（158）：Page 65. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 65
-- canonical：https://zhengliu.nhpwr.com/en/products/page-65.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2136；图片：51
-
-## /products/page-50.html
-- title（54）：All rectifier power supplies - page 50 - Nenghua Power
-- description（158）：Page 50. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 50
-- canonical：https://zhengliu.nhpwr.com/en/products/page-50.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2130；图片：51
-
-## /products/page-12.html
-- title（54）：All rectifier power supplies - page 12 - Nenghua Power
-- description（158）：Page 12. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 12
-- canonical：https://zhengliu.nhpwr.com/en/products/page-12.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1792；图片：51
-
-## /products/page-101.html
-- title（55）：All rectifier power supplies - page 101 - Nenghua Power
-- description（158）：Page 101. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, eac
-- h1：All rectifier power supplies - page 101
-- canonical：https://zhengliu.nhpwr.com/en/products/page-101.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1927；图片：51
-
-## /products/page-45.html
-- title（54）：All rectifier power supplies - page 45 - Nenghua Power
-- description（158）：Page 45. 7000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 7000 models from 1 to 1000 kW and 6 to 1200 V, each
-- h1：All rectifier power supplies - page 45
-- canonical：https://zhengliu.nhpwr.com/en/products/page-45.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2120；图片：51
+- 词数：2075；图片：51
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24

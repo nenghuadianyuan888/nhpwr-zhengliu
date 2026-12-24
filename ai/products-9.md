@@ -1,4 +1,4 @@
-# 整流电源 — products (9/14)
+# 整流电源 — products (9/20)
 
 ## 18V/800A PCB电镀专用IGBT水冷直流电源 PLC远程控制（NH-PLT18-800-6）
 - 网址: https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-6.html

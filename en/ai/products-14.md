@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (14/14)
+# Rectifier Power Supply — products (14/20)
 
 ## 800 V 80 A plasma systems rectifier (NH-VAC800-80-21)
 - URL: https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-21.html

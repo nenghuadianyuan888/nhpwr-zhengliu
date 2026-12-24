@@ -1,4 +1,4 @@
-# 整流电源 — products (11/14)
+# 整流电源 — products (11/20)
 
 ## 电池包测试配套可控硅整流器 300V/200A 按工况定制（NH-ESS300-200-10）
 - 网址: https://zhengliu.nhpwr.com/products/energy-storage/nh-ess300-200-10.html

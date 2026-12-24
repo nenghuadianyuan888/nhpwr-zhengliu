@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (2/14)
+# Rectifier Power Supply — products (2/20)
 
 ## 5 kW 230 V Electrolysis Rectifier (NH-ELY0005-230)
 - URL: https://zhengliu.nhpwr.com/en/products/electrolysis/nh-ely0005-230.html

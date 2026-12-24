@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (8/14)
+# Rectifier Power Supply — products (8/20)
 
 ## 30 kW 300 V / 100 A Plating & Surface Finishing Rectifiers (NH-PLT300-100)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-100.html

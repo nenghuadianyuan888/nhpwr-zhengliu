@@ -1,4 +1,4 @@
-# 整流电源 — faq (1/1)
+# 整流电源 — faq (1/2)
 
 ### 军工试验为什么强调能量回馈？
 被试件制动或放电时能量若全部消耗在电阻上，试验间温度与配电容量都吃不消。能量回馈把直流侧能量逆变回电网，回收率通常可达 90% 以上，连续试验时配电容量可按 60%–70% 配置。
@@ -863,6 +863,342 @@ PCB电镀常规电流密度为 板面 2–5 A/dm²、孔内 1–2 A/dm²，输�
 ### 稀土电解该选哪种整流方式？
 按负载与质量要求取：['ELY', 'PWR', 'SCR'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
 来源: https://zhengliu.nhpwr.com/scenes/rare-earth/
+
+### 真空烧结的电流密度一般取多少？
+真空烧结常规电流密度为 按发热体功率折算，单区 20–60 kW，输出电压 10–100 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/vacuum-sintering/
+
+### 真空烧结的槽液与温度怎么控制？
+典型体系：真空度 1–10 Pa 的烧结炉，石墨发热体或钨钼发热体，硬质合金/陶瓷坯体；工艺温度 1200–2200 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/vacuum-sintering/
+
+### 真空烧结现场最常见的电源问题是什么？
+低温段发热体电阻小、合闸电流冲高，升温斜率失控。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/vacuum-sintering/
+
+### 真空烧结该选哪种整流方式？
+按负载与质量要求取：['SCR', 'PWR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/vacuum-sintering/
+
+### 热压烧结的电流密度一般取多少？
+热压烧结常规电流密度为 按模具与发热体折算，60–150 kW，输出电压 10–60 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/hot-press-sintering/
+
+### 热压烧结的槽液与温度怎么控制？
+典型体系：真空或保护气氛热压炉，石墨模具加压 20–50 MPa，陶瓷/硬质合金粉体；工艺温度 1500–2000 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/hot-press-sintering/
+
+### 热压烧结现场最常见的电源问题是什么？
+合模加压瞬间负载突变，恒功率段电流跟随慢就超温。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/hot-press-sintering/
+
+### 热压烧结该选哪种整流方式？
+按负载与质量要求取：['SCR', 'PWR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/hot-press-sintering/
+
+### 真空熔炼的电流密度一般取多少？
+真空熔炼常规电流密度为 起弧段 2000–8000 A，熔清后按电极直径折算，输出电压 30–600 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/vacuum-melting/
+
+### 真空熔炼的槽液与温度怎么控制？
+典型体系：真空度 0.01–1 Pa 的熔炼炉，自耗电极或感应坩埚，高温合金/特种钢；工艺温度 1500–1800 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/vacuum-melting/
+
+### 真空熔炼现场最常见的电源问题是什么？
+起弧与熔清阶段弧长变化大，纹波直接进铸锭成分。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/vacuum-melting/
+
+### 真空熔炼该选哪种整流方式？
+按负载与质量要求取：['SCR', 'PWR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/vacuum-melting/
+
+### 电子束熔炼的电流密度一般取多少？
+电子束熔炼常规电流密度为 束流 0.1–2 A，按熔速折算，输出电压 30–100 kV，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/electron-beam-melting/
+
+### 电子束熔炼的槽液与温度怎么控制？
+典型体系：真空 ≤1×10⁻² Pa，电子枪加速 30–100 kV，束流 0.1–2 A，钛/难熔金属；工艺温度 熔池 1700–3000 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/electron-beam-melting/
+
+### 电子束熔炼现场最常见的电源问题是什么？
+高压打火与束流漂移，一次打火就可能废掉整炉。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/electron-beam-melting/
+
+### 电子束熔炼该选哪种整流方式？
+按负载与质量要求取：['HFR', 'SCR', 'VAC'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/electron-beam-melting/
+
+### 石墨加热的电流密度一般取多少？
+石墨加热常规电流密度为 低压大电流，10–100 V 侧 1000–25000 A，输出电压 10–100 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/graphite-heating/
+
+### 石墨加热的槽液与温度怎么控制？
+典型体系：石墨发热体/石墨舟，真空或氩气保护，单晶炉、石墨化与高温实验；工艺温度 1500–2500 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/graphite-heating/
+
+### 石墨加热现场最常见的电源问题是什么？
+石墨件老化后电阻上漂，恒功率模式下电流持续爬升。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/graphite-heating/
+
+### 石墨加热该选哪种整流方式？
+按负载与质量要求取：['SCR', 'PWR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/graphite-heating/
+
+### 硅碳棒加热的电流密度一般取多少？
+硅碳棒加热常规电流密度为 按棒组串并联折算，20–100 V 侧 100–2000 A，输出电压 20–100 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/sic-heating/
+
+### 硅碳棒加热的槽液与温度怎么控制？
+典型体系：硅碳棒电阻 1–10 Ω，空气或保护气氛，1200–1500 ℃ 工业炉；工艺温度 1200–1500 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/sic-heating/
+
+### 硅碳棒加热现场最常见的电源问题是什么？
+硅碳棒老化电阻增大、三相不平衡，炉温均匀性变差。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/sic-heating/
+
+### 硅碳棒加热该选哪种整流方式？
+按负载与质量要求取：['SCR', 'PWR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/sic-heating/
+
+### 晶体生长的电流密度一般取多少？
+晶体生长常规电流密度为 按发热体折算，30–300 kW，输出电压 30–600 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/crystal-growth/
+
+### 晶体生长的槽液与温度怎么控制？
+典型体系：坩埚或加热器加热，真空/保护气氛，蓝宝石、单晶硅、碳化硅等熔体法生长；工艺温度 1450–2100 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/crystal-growth/
+
+### 晶体生长现场最常见的电源问题是什么？
+引晶、放肩、等径各段功率曲线不同，纹波影响直径控制。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/crystal-growth/
+
+### 晶体生长该选哪种整流方式？
+按负载与质量要求取：['SCR', 'HFR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/crystal-growth/
+
+### 单晶硅生长的电流密度一般取多少？
+单晶硅生长常规电流密度为 加热器 60–200 kW，30–100 V 侧 1000–3000 A，输出电压 30–100 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/mono-silicon-growth/
+
+### 单晶硅生长的槽液与温度怎么控制？
+典型体系：硅熔体 1420–1450 ℃，氩气氛，加热器 60–200 kW，可选磁场；工艺温度 1420–1450 ℃（熔体），超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/mono-silicon-growth/
+
+### 单晶硅生长现场最常见的电源问题是什么？
+引晶与放肩阶段功率缓变，纹波进直径、断棱率高。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/mono-silicon-growth/
+
+### 单晶硅生长该选哪种整流方式？
+按负载与质量要求取：['SCR', 'HFR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/mono-silicon-growth/
+
+### 多晶硅还原的电流密度一般取多少？
+多晶硅还原常规电流密度为 按硅芯对数折算，单对 1000–3000 A，输出电压 100–600 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/polysilicon-reduction/
+
+### 多晶硅还原的槽液与温度怎么控制？
+典型体系：三氯氢硅氢还原炉，硅芯自身发热，1050–1150 ℃，12 对棒以上；工艺温度 1050–1150 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/polysilicon-reduction/
+
+### 多晶硅还原现场最常见的电源问题是什么？
+硅芯击穿建流与升电流阶段负载变化剧烈，跳棒即停炉。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/polysilicon-reduction/
+
+### 多晶硅还原该选哪种整流方式？
+按负载与质量要求取：['SCR', 'PWR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/polysilicon-reduction/
+
+### 蓝宝石生长的电流密度一般取多少？
+蓝宝石生长常规电流密度为 30–150 kW 加热功率，输出电压 50–600 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/sapphire-growth/
+
+### 蓝宝石生长的槽液与温度怎么控制？
+典型体系：泡生法/热交换法，钨钼坩埚，2050–2100 ℃，高真空或氩气；工艺温度 2050–2100 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/sapphire-growth/
+
+### 蓝宝石生长现场最常见的电源问题是什么？
+引晶阶段对功率分辨率要求高，1% 波动即影响晶向。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/sapphire-growth/
+
+### 蓝宝石生长该选哪种整流方式？
+按负载与质量要求取：['HFR', 'SCR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/sapphire-growth/
+
+### 碳化硅生长的电流密度一般取多少？
+碳化硅生长常规电流密度为 30–200 kW，按坩埚尺寸折算，输出电压 30–200 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/sic-growth/
+
+### 碳化硅生长的槽液与温度怎么控制？
+典型体系：PVT 物理气相传输法，2200–2400 ℃，感应或电阻加热，石墨坩埚；工艺温度 2200–2400 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/sic-growth/
+
+### 碳化硅生长现场最常见的电源问题是什么？
+长晶周期数百小时，功率漂移直接决定缺陷密度。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/sic-growth/
+
+### 碳化硅生长该选哪种整流方式？
+按负载与质量要求取：['HFR', 'SCR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/sic-growth/
+
+### 离子镀的电流密度一般取多少？
+离子镀常规电流密度为 弧源 20–100 A，偏压 20–200 V，输出电压 80–1000 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/ion-plating/
+
+### 离子镀的槽液与温度怎么控制？
+典型体系：真空 0.1–1 Pa，弧源 20–100 A，偏压 20–200 V，TiN/CrN 硬质膜；工艺温度 200–500 ℃ 基体，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/ion-plating/
+
+### 离子镀现场最常见的电源问题是什么？
+多弧源同时起弧时电流抢占，膜层颜色不均。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/ion-plating/
+
+### 离子镀该选哪种整流方式？
+按负载与质量要求取：['HFR', 'SCR', 'VAC'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/ion-plating/
+
+### 电子枪的电流密度一般取多少？
+电子枪常规电流密度为 束流 1 mA–5 A，输出电压 1–100 kV，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/electron-gun/
+
+### 电子枪的槽液与温度怎么控制？
+典型体系：真空 ≤1×10⁻³ Pa，加速 1–100 kV，束流 1 mA–5 A，蒸发/焊接/熔炼；工艺温度 束斑 1000–3000 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/electron-gun/
+
+### 电子枪现场最常见的电源问题是什么？
+高压打火、灯丝老化后发射不稳，束斑漂移。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/electron-gun/
+
+### 电子枪该选哪种整流方式？
+按负载与质量要求取：['HFR', 'VAC', 'SCR'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/electron-gun/
+
+### 等离子切割的电流密度一般取多少？
+等离子切割常规电流密度为 切割电流 20–500 A，输出电压 100–1500 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/plasma-cutting/
+
+### 等离子切割的槽液与温度怎么控制？
+典型体系：切割电流 20–500 A，弧压 100–200 V，空气/氧/氮等离子气；工艺温度 弧柱 10000 ℃ 以上，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/plasma-cutting/
+
+### 等离子切割现场最常见的电源问题是什么？
+穿孔瞬间短路电流冲击大，引弧失败率高。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/plasma-cutting/
+
+### 等离子切割该选哪种整流方式？
+按负载与质量要求取：['HFR', 'SCR', 'PWR'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/plasma-cutting/
+
+### 等离子喷涂的电流密度一般取多少？
+等离子喷涂常规电流密度为 300–800 A，输出电压 60–800 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/plasma-spraying/
+
+### 等离子喷涂的槽液与温度怎么控制？
+典型体系：喷涂电流 300–800 A，弧压 60–80 V，Ar/H₂ 等离子气，送粉 20–80 g/min；工艺温度 焰流 8000–15000 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/plasma-spraying/
+
+### 等离子喷涂现场最常见的电源问题是什么？
+长时喷涂喷嘴烧损，弧压上漂、涂层孔隙率升高。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/plasma-spraying/
+
+### 等离子喷涂该选哪种整流方式？
+按负载与质量要求取：['HFR', 'SCR', 'PWR'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/plasma-spraying/
+
+### 静电吸附的电流密度一般取多少？
+静电吸附常规电流密度为 吸附电流 μA 级，残余吸附需可控泄放，输出电压 300–3000 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/electrostatic-chuck/
+
+### 静电吸附的槽液与温度怎么控制？
+典型体系：吸附电压 300–3000 V，晶圆/玻璃基板，真空腔内工位固定；工艺温度 23–300 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/electrostatic-chuck/
+
+### 静电吸附现场最常见的电源问题是什么？
+吸附力不足掉片、残余吸附放不下片。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/electrostatic-chuck/
+
+### 静电吸附该选哪种整流方式？
+按负载与质量要求取：['HFR', 'VAC', 'SCR'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/electrostatic-chuck/
+
+### 静电喷涂的电流密度一般取多少？
+静电喷涂常规电流密度为 喷枪 10–100 μA，输出电压 60–300 V（喷枪高压 60–100 kV），按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/powder-coating/
+
+### 静电喷涂的槽液与温度怎么控制？
+典型体系：静电电压 60–100 kV，喷枪电流 10–100 μA，粉末带电吸附；工艺温度 固化 180–200 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/powder-coating/
+
+### 静电喷涂现场最常见的电源问题是什么？
+工件挂点接地不良，上粉率低、橘皮重。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/powder-coating/
+
+### 静电喷涂该选哪种整流方式？
+按负载与质量要求取：['HFR', 'SCR', 'PLR'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/powder-coating/
+
+### 电解清洗的电流密度一般取多少？
+电解清洗常规电流密度为 5–30 A/dm²，按带速折算，输出电压 6–48 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/electrolytic-cleaning/
+
+### 电解清洗的槽液与温度怎么控制？
+典型体系：碱洗/酸洗槽，NaOH 20–60 g/L 或 H₂SO₄ 50–100 g/L，带钢/线材连续清洗；工艺温度 50–80 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/electrolytic-cleaning/
+
+### 电解清洗现场最常见的电源问题是什么？
+极板钝化后电流下降、清洗不彻底，后道镀层结合力差。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/electrolytic-cleaning/
+
+### 电解清洗该选哪种整流方式？
+按负载与质量要求取：['PLR', 'SCR', 'HFR'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/electrolytic-cleaning/
+
+### 有色金属电解的电流密度一般取多少？
+有色金属电解常规电流密度为 200–400 A/m² 阴极，输出电压 24–150 V（多槽串联），按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/nonferrous-electrolysis/
+
+### 有色金属电解的槽液与温度怎么控制？
+典型体系：硫酸盐/氯化物电解液，单槽压 2–5 V，阴极电流密度 200–400 A/m²；工艺温度 40–65 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/nonferrous-electrolysis/
+
+### 有色金属电解现场最常见的电源问题是什么？
+多槽串联后单槽电流偏差累积，阴极品位波动。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/nonferrous-electrolysis/
+
+### 有色金属电解该选哪种整流方式？
+按负载与质量要求取：['ELY', 'SCR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/nonferrous-electrolysis/
+
+### 电解（通用）的电流密度一般取多少？
+电解（通用）常规电流密度为 100–500 A/m²，输出电压 12–300 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/electrolysis-general/
+
+### 电解（通用）的槽液与温度怎么控制？
+典型体系：通用电解槽，槽压 2–8 V/槽，按工艺电流密度折算；工艺温度 30–80 ℃，超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/electrolysis-general/
+
+### 电解（通用）现场最常见的电源问题是什么？
+工艺改造后槽数变了，电源容量与调压范围不匹配。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/electrolysis-general/
+
+### 电解（通用）该选哪种整流方式？
+按负载与质量要求取：['ELY', 'SCR', 'WCS'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/electrolysis-general/
+
+### 电解臭氧的电流密度一般取多少？
+电解臭氧常规电流密度为 1–3 A/cm² 膜电极，输出电压 12–150 V，按有效面积折算额定电流后再留 15% 余量。
+来源: https://zhengliu.nhpwr.com/scenes/ozone-generation/
+
+### 电解臭氧的槽液与温度怎么控制？
+典型体系：电解式臭氧发生器，纯水电解，槽压 12–150 V，电流密度 1–3 A/cm²；工艺温度 5–25 ℃ 槽温（需冷却），超出窗口会出现镀层/膜层质量波动。
+来源: https://zhengliu.nhpwr.com/scenes/ozone-generation/
+
+### 电解臭氧现场最常见的电源问题是什么？
+膜电极怕反极与超温，一次反极即永久衰减。多数不是电源本体故障，而是容量、整流方式与工艺参数不匹配，先核负载再核电源。
+来源: https://zhengliu.nhpwr.com/scenes/ozone-generation/
+
+### 电解臭氧该选哪种整流方式？
+按负载与质量要求取：['HFR', 'SCR', 'WTR'] 系列常见，纹波与响应要求高时优先高频开关或 IGBT 方案，大电流低电压优先晶闸管相控。
+来源: https://zhengliu.nhpwr.com/scenes/ozone-generation/
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24

@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (11/14)
+# Rectifier Power Supply — products (11/20)
 
 ## 300 V 200 A pack testing rectifier (NH-ESS300-200-10)
 - URL: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-10.html

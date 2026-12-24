@@ -1,4 +1,4 @@
-# 整流电源 — products (13/14)
+# 整流电源 — products (13/20)
 
 ## 18V/2000A 36kW 硬铬电镀电源 防腐防尘结构 水冷风冷可选（NH-PLT18-2000-36）
 - 网址: https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-36.html

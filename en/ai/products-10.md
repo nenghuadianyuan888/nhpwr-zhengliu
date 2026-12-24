@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (10/14)
+# Rectifier Power Supply — products (10/20)
 
 ## 60 V 50 A lab electrolysis rectifier (NH-RSC60-50-18)
 - URL: https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-18.html

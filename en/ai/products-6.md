@@ -1,4 +1,4 @@
-# Rectifier Power Supply — products (6/14)
+# Rectifier Power Supply — products (6/20)
 
 ## 192 kW 24 V / 8000 A Metals Electrowinning Rectifiers (NH-MET24-8000-3)
 - URL: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-8000-3.html

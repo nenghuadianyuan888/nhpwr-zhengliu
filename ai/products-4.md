@@ -1,4 +1,4 @@
-# 整流电源 — products (4/14)
+# 整流电源 — products (4/20)
 
 ## 有源滤波型印染废水处理整流电源 150V/2000A 可定制（NH-WTR150-2000）
 - 网址: https://zhengliu.nhpwr.com/products/water-treatment/nh-wtr150-2000.html
