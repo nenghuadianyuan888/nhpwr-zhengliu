@@ -6,7 +6,7 @@
 公司：济南能华机电设备有限公司，地址：济南市高新区联合财富广场1号楼1506，电话：0531-68684888，邮箱：18766446695@163.com
 
 ## 产品
-- 产品总览：https://zhengliu.nhpwr.com/products/（4000 个型号，6 V–200 kV，10 mA–30 kA）
+- 产品总览：https://zhengliu.nhpwr.com/products/（7000 个型号，6 V–200 kV，10 mA–30 kA）
 - 可控硅整流电源：https://zhengliu.nhpwr.com/products/scr-rectifier/ — 晶闸管相控整流，6/12 脉波可选，过载能力强，适合电解与重载电镀
 - 高频开关整流电源：https://zhengliu.nhpwr.com/products/high-frequency/ — IGBT 软开关，纹波 ≤0.5%，效率 96%，体积小、动态响应快
 - 电解整流电源：https://zhengliu.nhpwr.com/products/electrolysis/ — 有载调压 + 相控整流，系列电流稳流精度 ±0.5%，服务铝、铜、氯碱与制氢
@@ -25,6 +25,8 @@
 - 阴极保护与防腐整流电源：https://zhengliu.nhpwr.com/products/cathodic-protection/ — 埋地管网、储罐、桥梁与海洋平台钢结构的外加电流阴极保护供电，户外型、防爆型可选
 - 交通牵引与重工电磁整流电源：https://zhengliu.nhpwr.com/products/traction-heavy/ — 机车牵引、船用岸电、航空地面保障与起重电磁铁、电磁搅拌、磁选除铁等重载场合供电
 - 科研与试验整流电源：https://zhengliu.nhpwr.com/products/research-test/ — 绝缘耐压、电缆测试、科研实验装置与核聚变实验供电，高电压、微电流、可编程
+- 电源老化与测试整流电源：https://zhengliu.nhpwr.com/products/aging-test/ — 电源、模块与整机的老化房与出厂测试供电，程控阶梯加载、能量回馈、长时间无人值守运行
+- 直流屏与操作电源：https://zhengliu.nhpwr.com/products/dc-panel/ — 变配电所直流屏、断路器操作电源与继保装置供电，充电模块 N+1、蓄电池组管理与绝缘监测
 
 ## 应用方案
 - 电解铝：https://zhengliu.nhpwr.com/solutions/aluminium/ — 电流密度 0.7–0.9 A/cm²
