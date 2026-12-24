@@ -7,7 +7,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-4.html
 - title（43）：30V大电流单晶硅生长整流电源 5000A PWM斩波｜NH-CRY30-5000-4
@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/crystal-growth/nh-cry30-15000-5.html
 - title（40）：石墨加热专用风冷整流电源 30V/15000A｜NH-CRY30-15000-5
@@ -25,7 +25,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/crystal-growth/nh-cry50-3000-5.html
 - title（43）：石墨化炉整流电源 150kW 50V3000A 数字化｜NH-CRY50-3000-5
@@ -34,7 +34,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/crystal-growth/nh-cry400-500-6.html
 - title（39）：蓝宝石生长专用可逆整流电源 400V/500A｜NH-CRY400-500-6
@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/crystal-growth/nh-cry30-500-4.html
 - title（37）：30V500A 单晶硅生长模块化并联整流电源｜NH-CRY30-500-4
@@ -52,7 +52,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-7.html
 - title（48）：石墨化炉IGBT水冷整流器 60V/30000A 可编程工艺段｜NH-CRY60-30000-7
@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：724；图片：6
 
 ## /products/crystal-growth/nh-cry30-10000.html
 - title（40）：热压烧结直流整流电源 30V10000A 风冷机型｜NH-CRY30-10000
@@ -70,7 +70,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry50-500-7.html
 - title（38）：晶体生长专用高频开关整流电源 50V/500A｜NH-CRY50-500-7
@@ -79,7 +79,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-9.html
 - title（41）：碳化硅生长直流整流电源 30V5000A 水冷机型｜NH-CRY30-5000-9
@@ -88,7 +88,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：707；图片：6
 
 ## /products/crystal-growth/nh-cry100-5000-7.html
 - title（45）：晶闸管型碳化硅生长整流电源 100V/5000A 可定制｜NH-CRY100-5000-7
@@ -97,7 +97,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/page-8.html
 - title（43）：晶体生长与高温材料整流电源（820 个型号） - 第8页 - 济南能华机电设备有限公司
@@ -106,7 +106,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1149；图片：51
+- 词数：1154；图片：51
 
 ## /products/crystal-growth/nh-cry30-3000-11.html
 - title（45）：硅碳棒加热能量回馈整流电源柜 30V3000A 成套供货｜NH-CRY30-3000-11
@@ -115,7 +115,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-3000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry20-8000-2.html
 - title（41）：20V大电流硅碳棒加热整流电源 8000A 低纹波｜NH-CRY20-8000-2
@@ -124,7 +124,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/crystal-growth/nh-cry80-200-12.html
 - title（41）：过流过压保护整流电源 多晶硅还原用 80V200A｜NH-CRY80-200-12
@@ -133,7 +133,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry200-200-2.html
 - title（40）：全封闭防腐整流电源 真空熔炼用 200V200A｜NH-CRY200-200-2
@@ -142,7 +142,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry1000-500.html
 - title（36）：单晶硅生长用1kV500A无级调压整流电源｜NH-CRY1000-500
@@ -151,7 +151,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry10-20000.html
 - title（40）：石墨加热专用自动换向整流电源 10V/20000A｜NH-CRY10-20000
@@ -160,7 +160,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/crystal-growth/nh-cry80-100-7.html
 - title（36）：碳化硅生长用80V100A远程监控整流电源｜NH-CRY80-100-7
@@ -169,7 +169,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-100-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry10-3000-3.html
 - title（44）：10V大电流硅碳棒加热整流电源 3000A 恒压恒流可调｜NH-CRY10-3000-3
@@ -178,7 +178,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-14.html
 - title（54）：80V/25000A 石墨化整流电源 IGBT水冷整流装置 过流过压保护｜NH-CRY80-25000-14
@@ -187,7 +187,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：642；图片：6
+- 词数：724；图片：6
 
 ## /products/crystal-growth/nh-cry40-1000-12.html
 - title（45）：热压烧结整流电源 40kW 40V1000A 触摸屏控制｜NH-CRY40-1000-12
@@ -196,7 +196,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry60-1000-6.html
 - title（39）：硅碳棒加热用60V1000A高精度恒流整流电源｜NH-CRY60-1000-6
@@ -205,7 +205,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：686；图片：6
 
 ## /products/crystal-growth/nh-cry20-15000-3.html
 - title（46）：高频开关型硅碳棒加热整流电源 20V/15000A 可定制｜NH-CRY20-15000-3
@@ -214,7 +214,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry20-1000-2.html
 - title（37）：可逆整流电源 石墨加热用 20V1000A｜NH-CRY20-1000-2
@@ -223,7 +223,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry600-200-7.html
 - title（42）：单晶硅生长工艺600V200A高精度恒流整流电源装置｜NH-CRY600-200-7
@@ -232,7 +232,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：684；图片：6
 
 ## /products/crystal-growth/nh-cry200-2000-5.html
 - title（41）：单晶硅生长专用风冷整流电源 200V/2000A｜NH-CRY200-2000-5
@@ -241,7 +241,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-5.html
 - title（47）：蓝宝石生长整流电源 100kW 100V1000A 能量回馈｜NH-CRY100-1000-5
@@ -250,7 +250,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry80-8000-2.html
 - title（43）：热压烧结直流整流电源 80V8000A PWM斩波机型｜NH-CRY80-8000-2
@@ -259,7 +259,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry50-1000.html
 - title（38）：50V大电流石墨加热整流电源 1000A 软启动｜NH-CRY50-1000
@@ -268,7 +268,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry10-2000-13.html
 - title（43）：10V大电流石墨加热整流电源 2000A 模块化并联｜NH-CRY10-2000-13
@@ -277,7 +277,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry30-1000-6.html
 - title（38）：数字化整流电源 晶体生长用 30V1000A｜NH-CRY30-1000-6
@@ -286,7 +286,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry60-25000-2.html
 - title（42）：宽范围输入整流电源 真空烧结用 60V25000A｜NH-CRY60-25000-2
@@ -295,7 +295,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry80-200-2.html
 - title（42）：真空熔炼PWM斩波整流电源柜 80V200A 成套供货｜NH-CRY80-200-2
@@ -304,7 +304,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-16.html
 - title（46）：石墨化炉可控硅整流器 80V/25000A 可编程工艺段｜NH-CRY80-25000-16
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：702；图片：6
 
 ## /products/crystal-growth/nh-cry60-2000-3.html
 - title（38）：60V2000A可逆整流电源 硅碳棒加热专用｜NH-CRY60-2000-3
@@ -322,7 +322,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/crystal-growth/nh-cry30-100-2.html
 - title（40）：柜式型电子束熔炼整流电源 30V/100A 可定制｜NH-CRY30-100-2
@@ -331,7 +331,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry1000-200-2.html
 - title（45）：单晶硅生长整流电源 200kW 1kV200A 有载调压｜NH-CRY1000-200-2
@@ -340,7 +340,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-18.html
 - title（47）：石墨化炉配套可控硅整流器 80V/25000A 按工况定制｜NH-CRY80-25000-18
@@ -349,7 +349,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry1000-100-13.html
 - title（47）：单晶硅生长整流电源 100kW 1kV100A 高精度恒流｜NH-CRY1000-100-13
@@ -358,7 +358,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-6.html
 - title（51）：60V/30000A 石墨化炉专用IGBT水冷整流电源 多段工艺曲线｜NH-CRY60-30000-6
@@ -367,7 +367,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：723；图片：6
 
 ## /products/crystal-growth/nh-cry30-20000-2.html
 - title（42）：石墨化炉工艺30V20000A无级调压整流电源装置｜NH-CRY30-20000-2
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/crystal-growth/nh-cry40-25000-5.html
 - title（46）：石墨加热高功率因数整流电源柜 40V25000A 成套供货｜NH-CRY40-25000-5
@@ -385,7 +385,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-25000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry60-20000-2.html
 - title（42）：60V20000APWM斩波整流电源 热压烧结专用｜NH-CRY60-20000-2
@@ -394,7 +394,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry20-8000.html
 - title（43）：硅碳棒加热整流电源 160kW 20V8000A 能量回馈｜NH-CRY20-8000
@@ -403,7 +403,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/crystal-growth/nh-cry30-1000-3.html
 - title（39）：30V1000A有源滤波整流电源 晶体生长专用｜NH-CRY30-1000-3
@@ -412,7 +412,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-13.html
 - title（43）：晶体生长工艺30V5000AIGBT逆变整流电源装置｜NH-CRY30-5000-13
@@ -421,7 +421,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-25.html
 - title（42）：真空烧结用100V20000A无级调压整流电源｜NH-CRY100-20000-25
@@ -430,7 +430,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/crystal-growth/nh-cry400-500-3.html
 - title（39）：单晶硅生长用400V500A高功率因数整流电源｜NH-CRY400-500-3
@@ -439,7 +439,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/crystal-growth/nh-cry600-3000-8.html
 - title（41）：600V3000A低纹波整流电源 多晶硅还原专用｜NH-CRY600-3000-8
@@ -448,7 +448,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：592；图片：6
+- 词数：668；图片：6
 
 ## /products/crystal-growth/nh-cry400-500-7.html
 - title（39）：单晶硅生长用400V500A高功率因数整流电源｜NH-CRY400-500-7
@@ -457,7 +457,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry100-5000-3.html
 - title（42）：多晶硅还原工艺100V5000A晶闸管整流电源装置｜NH-CRY100-5000-3
@@ -466,7 +466,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：681；图片：6
 
 ## /products/crystal-growth/nh-cry600-200-6.html
 - title（43）：自动换向型真空熔炼整流电源 600V/200A 可定制｜NH-CRY600-200-6
@@ -475,7 +475,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-200-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry40-2000.html
 - title（36）：40V2000A 硅碳棒加热高频开关整流电源｜NH-CRY40-2000
@@ -484,7 +484,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-19.html
 - title（54）：石墨化炉IGBT水冷整流柜 80V/25000A 防腐防尘结构 支持定制｜NH-CRY80-25000-19
@@ -493,7 +493,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：639；图片：6
+- 词数：726；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-3.html
 - title（48）：石墨化炉整流柜 60V/30000A 可控硅 三相380V进线｜NH-CRY60-30000-3
@@ -502,7 +502,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：702；图片：6
 
 ## /products/crystal-growth/nh-cry100-8000.html
 - title（41）：过流过压保护整流电源 真空烧结用 100V8000A｜NH-CRY100-8000
@@ -511,7 +511,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry100-2000-15.html
 - title（42）：100V2000A十二脉波整流电源 真空烧结专用｜NH-CRY100-2000-15
@@ -520,7 +520,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry400-100.html
 - title（38）：多晶硅还原专用可控硅整流电源 400V/100A｜NH-CRY400-100
@@ -529,7 +529,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-6.html
 - title（42）：电加热电源 400V/150A 60kW 可控硅机型｜NH-CRY400-150-6
@@ -538,7 +538,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/crystal-growth/nh-cry30-15000-8.html
 - title（46）：热压烧结高精度恒流整流电源柜 30V15000A 成套供货｜NH-CRY30-15000-8
@@ -547,7 +547,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-15000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry100-2000-16.html
 - title（42）：100V2000A 单晶硅生长高功率因数整流电源｜NH-CRY100-2000-16
@@ -556,7 +556,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/crystal-growth/nh-cry400-3000-10.html
 - title（46）：真空熔炼直流整流电源 400V3000A PWM斩波机型｜NH-CRY400-3000-10
@@ -565,7 +565,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/page-2.html
 - title（43）：晶体生长与高温材料整流电源（820 个型号） - 第2页 - 济南能华机电设备有限公司
@@ -574,7 +574,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1110；图片：51
+- 词数：1115；图片：51
 
 ## /products/crystal-growth/nh-cry20-15000.html
 - title（44）：高频开关型硅碳棒加热整流电源 20V/15000A 可定制｜NH-CRY20-15000
@@ -583,7 +583,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-17.html
 - title（52）：60kW 可控硅整流电源 电加热电源 400V/150A 连续满载运行｜NH-CRY400-150-17
@@ -592,7 +592,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：712；图片：6
 
 ## /products/crystal-growth/nh-cry350-200-9.html
 - title（48）：电阻加热整流电源 350V/200A 70kW IGBT水冷机型｜NH-CRY350-200-9
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：643；图片：6
+- 词数：730；图片：6
 
 ## /products/crystal-growth/nh-cry600-100-5.html
 - title（45）：PLC控制型碳化硅生长整流电源 600V/100A 可定制｜NH-CRY600-100-5
@@ -610,7 +610,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-100-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry30-2000-3.html
 - title（43）：多晶硅还原直流整流电源 30V2000A 有源滤波机型｜NH-CRY30-2000-3
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-14.html
 - title（45）：100V1000A 单晶硅生长Modbus通讯整流电源｜NH-CRY100-1000-14
@@ -628,7 +628,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-11.html
 - title（48）：石墨化炉可控硅整流器 100V/20000A 可编程工艺段｜NH-CRY100-20000-11
@@ -637,7 +637,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：702；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-7.html
 - title（43）：双极性型蓝宝石生长整流电源 30V/5000A 可定制｜NH-CRY30-5000-7
@@ -646,7 +646,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry20-2000-3.html
 - title（41）：石墨化炉专用触摸屏控制整流电源 20V/2000A｜NH-CRY20-2000-3
@@ -655,7 +655,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry100-15000-4.html
 - title（46）：双极性型热压烧结整流电源 100V/15000A 可定制｜NH-CRY100-15000-4
@@ -664,7 +664,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry50-20000-3.html
 - title（44）：石墨加热高效率整流电源柜 50V20000A 成套供货｜NH-CRY50-20000-3
@@ -673,7 +673,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry60-25000-4.html
 - title（42）：宽范围输入整流电源 真空烧结用 60V25000A｜NH-CRY60-25000-4
@@ -682,7 +682,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-25000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-9.html
 - title（49）：石墨化炉配套IGBT水冷整流器 60V/30000A 按工况定制｜NH-CRY60-30000-9
@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：719；图片：6
 
 ## /products/crystal-growth/nh-cry400-100-2.html
 - title（42）：真空熔炼整流电源 40kW 400V100A 可控硅｜NH-CRY400-100-2
@@ -700,7 +700,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry50-20000-4.html
 - title（46）：PWM斩波型石墨化炉整流电源 50V/20000A 可定制｜NH-CRY50-20000-4
@@ -709,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry80-1000-11.html
 - title（44）：真空烧结整流电源 80kW 80V1000A 能量回馈｜NH-CRY80-1000-11
@@ -718,7 +718,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-1000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/crystal-growth/nh-cry200-1000-3.html
 - title（44）：软启动型真空熔炼整流电源 200V/1000A 可定制｜NH-CRY200-1000-3
@@ -727,7 +727,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-6.html
 - title（44）：100V1000A 单晶硅生长Modbus通讯整流电源｜NH-CRY100-1000-6
@@ -736,7 +736,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry200-1000-8.html
 - title（44）：软启动型真空熔炼整流电源 200V/1000A 可定制｜NH-CRY200-1000-8
@@ -745,7 +745,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-2.html
 - title（52）：石墨化炉直流电源 60V/30000A 1800kW IGBT水冷机型｜NH-CRY60-30000-2
@@ -754,7 +754,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：643；图片：6
+- 词数：731；图片：6
 
 ## /products/crystal-growth/nh-cry400-200-2.html
 - title（42）：400V200A过流过压保护整流电源 电子束熔炼专用｜NH-CRY400-200-2
@@ -763,7 +763,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/crystal-growth/nh-cry50-5000-3.html
 - title（38）：可编程整流电源 晶体生长用 50V5000A｜NH-CRY50-5000-3
@@ -772,7 +772,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry350-200-12.html
 - title（45）：电阻加热配套可控硅整流柜 350V/200A 按工况定制｜NH-CRY350-200-12
@@ -781,7 +781,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/crystal-growth/nh-cry50-1000-12.html
 - title（41）：有载调压整流电源 蓝宝石生长用 50V1000A｜NH-CRY50-1000-12
@@ -790,7 +790,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry200-1000-2.html
 - title（42）：双反星形整流电源 单晶硅生长用 200V1000A｜NH-CRY200-1000-2
@@ -799,7 +799,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry50-1000-10.html
 - title（41）：真空烧结工艺50V1000A远程监控整流电源装置｜NH-CRY50-1000-10
@@ -808,7 +808,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：683；图片：6
 
 ## /products/crystal-growth/nh-cry50-100-4.html
 - title（40）：晶体生长直流整流电源 50V100A 智能温控机型｜NH-CRY50-100-4
@@ -817,7 +817,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry36-4000-7.html
 - title（48）：单晶炉加热IGBT水冷直流电源 36V/4000A 可编程工艺段｜NH-CRY36-4000-7
@@ -826,7 +826,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：639；图片：6
+- 词数：726；图片：6
 
 ## /products/crystal-growth/nh-cry36-4000-2.html
 - title（51）：36V/4000A 144kW 单晶炉电源 温控风冷散热 水冷风冷可选｜NH-CRY36-4000-2
@@ -835,7 +835,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：647；图片：6
+- 词数：734；图片：6
 
 ## /products/crystal-growth/nh-cry200-5000-9.html
 - title（46）：自动换向型碳化硅生长整流电源 200V/5000A 可定制｜NH-CRY200-5000-9
@@ -844,7 +844,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry10-25000-2.html
 - title（45）：热压烧结工艺10V25000A稳流稳压双闭环整流电源装置｜NH-CRY10-25000-2
@@ -853,7 +853,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：690；图片：6
 
 ## /products/crystal-growth/nh-cry1000-100-3.html
 - title（43）：单晶硅生长可控硅整流电源柜 1kV100A 成套供货｜NH-CRY1000-100-3
@@ -862,7 +862,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry100-2000-7.html
 - title（41）：100V2000A 单晶硅生长高功率因数整流电源｜NH-CRY100-2000-7
@@ -871,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/crystal-growth/nh-cry50-5000-8.html
 - title（39）：50V5000A 多晶硅还原高精度恒流整流电源｜NH-CRY50-5000-8
@@ -880,7 +880,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry600-100-2.html
 - title（45）：PLC控制型碳化硅生长整流电源 600V/100A 可定制｜NH-CRY600-100-2
@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry600-1000-7.html
 - title（46）：600V1000AModbus通讯整流电源 单晶硅生长专用｜NH-CRY600-1000-7
@@ -898,7 +898,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/crystal-growth/nh-cry200-2000-6.html
 - title（47）：单晶硅生长高功率因数整流电源柜 200V2000A 成套供货｜NH-CRY200-2000-6
@@ -907,7 +907,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/crystal-growth/nh-cry40-3000-20.html
 - title（42）：热压烧结直流整流电源 40V3000A 可编程机型｜NH-CRY40-3000-20
@@ -916,7 +916,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry400-100-4.html
 - title（42）：真空熔炼整流电源 40kW 400V100A 可控硅｜NH-CRY400-100-4
@@ -925,7 +925,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-10.html
 - title（52）：石墨化炉可控硅整流柜 60V/30000A RS485通讯 支持定制｜NH-CRY60-30000-10
@@ -934,7 +934,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry400-3000-4.html
 - title（42）：以太网通讯整流电源 真空熔炼用 400V3000A｜NH-CRY400-3000-4
@@ -943,7 +943,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry10-5000-2.html
 - title（40）：石墨化炉工艺10V5000A双反星形整流电源装置｜NH-CRY10-5000-2
@@ -952,7 +952,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：686；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-14.html
 - title（43）：蓝宝石生长工艺30V5000APLC控制整流电源装置｜NH-CRY30-5000-14
@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/crystal-growth/nh-cry80-2000-3.html
 - title（44）：碳化硅生长有源滤波整流电源柜 80V2000A 成套供货｜NH-CRY80-2000-3
@@ -970,7 +970,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry60-15000.html
 - title（41）：触摸屏控制整流电源 硅碳棒加热用 60V15000A｜NH-CRY60-15000
@@ -979,7 +979,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry50-500-3.html
 - title（40）：蓝宝石生长直流整流电源 50V500A 晶闸管机型｜NH-CRY50-500-3
@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry100-100-4.html
 - title（38）：100V100A 真空熔炼高精度恒流整流电源｜NH-CRY100-100-4
@@ -997,7 +997,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/crystal-growth/nh-cry50-3000-4.html
 - title（42）：石墨化炉整流电源 150kW 50V3000A 水冷｜NH-CRY50-3000-4
@@ -1006,7 +1006,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/crystal-growth/nh-cry100-200.html
 - title（36）：电子束熔炼用100V200A无级调压整流电源｜NH-CRY100-200
@@ -1015,7 +1015,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：681；图片：6
 
 ## /products/crystal-growth/nh-cry100-2000-13.html
 - title（44）：100V2000APLC控制整流电源 蓝宝石生长专用｜NH-CRY100-2000-13
@@ -1024,7 +1024,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：692；图片：6
 
 ## /products/crystal-growth/nh-cry600-2000-3.html
 - title（44）：单晶硅生长工艺600V2000A高功率因数整流电源装置｜NH-CRY600-2000-3
@@ -1033,7 +1033,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：684；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-15.html
 - title（48）：60kW大功率电加热电源 400V/150A 可控硅 输出稳定｜NH-CRY400-150-15
@@ -1042,7 +1042,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-13.html
 - title（53）：定制2000kW 100V/20000A 石墨化整流电源 可控硅结构｜NH-CRY100-20000-13
@@ -1051,7 +1051,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/crystal-growth/nh-cry40-3000-17.html
 - title（44）：40V/3000A 可控硅直流电源 单晶炉加热工况专用｜NH-CRY40-3000-17
@@ -1060,7 +1060,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry50-5000-4.html
 - title（39）：50V5000A 多晶硅还原高精度恒流整流电源｜NH-CRY50-5000-4
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry600-1000-5.html
 - title（44）：单晶硅生长直流整流电源 600V1000A 低纹波机型｜NH-CRY600-1000-5
@@ -1078,7 +1078,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：675；图片：6
 
 ## /products/crystal-growth/page-16.html
 - title（44）：晶体生长与高温材料整流电源（820 个型号） - 第16页 - 济南能华机电设备有限公司
@@ -1087,7 +1087,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1118；图片：51
+- 词数：1123；图片：51
 
 ## /products/crystal-growth/page-9.html
 - title（43）：晶体生长与高温材料整流电源（820 个型号） - 第9页 - 济南能华机电设备有限公司
@@ -1096,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1185；图片：51
+- 词数：1190；图片：51
 
 ## /products/crystal-growth/nh-cry600-500-2.html
 - title（42）：蓝宝石生长直流整流电源 600V500A 晶闸管机型｜NH-CRY600-500-2
@@ -1105,7 +1105,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry80-200-6.html
 - title（40）：过流过压保护整流电源 多晶硅还原用 80V200A｜NH-CRY80-200-6
@@ -1114,7 +1114,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry20-20000-3.html
 - title（40）：石墨化炉用20V20000A以太网通讯整流电源｜NH-CRY20-20000-3
@@ -1123,7 +1123,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：688；图片：6
 
 ## /products/crystal-growth/nh-cry100-5000-6.html
 - title（43）：电子束熔炼工艺100V5000A能量回馈整流电源装置｜NH-CRY100-5000-6
@@ -1132,7 +1132,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：683；图片：6
 
 ## /products/crystal-growth/nh-cry100-2000-12.html
 - title（41）：多晶硅还原用100V2000A远程监控整流电源｜NH-CRY100-2000-12
@@ -1141,7 +1141,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-4.html
 - title（49）：400V/150A 60kW 电加热电源 低纹波输出 水冷风冷可选｜NH-CRY400-150-4
@@ -1150,7 +1150,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：702；图片：6
 
 ## /products/crystal-growth/nh-cry50-2000-6.html
 - title（37）：50V2000A 真空烧结自动换向整流电源｜NH-CRY50-2000-6
@@ -1159,7 +1159,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/crystal-growth/nh-cry80-1000-7.html
 - title（44）：真空熔炼直流整流电源 80V1000A 过流过压保护机型｜NH-CRY80-1000-7
@@ -1168,7 +1168,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/page-14.html
 - title（44）：晶体生长与高温材料整流电源（820 个型号） - 第14页 - 济南能华机电设备有限公司
@@ -1177,7 +1177,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-14.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1116；图片：51
+- 词数：1121；图片：51
 
 ## /products/crystal-growth/nh-cry200-100-2.html
 - title（36）：200V100A 晶体生长双极性整流电源｜NH-CRY200-100-2
@@ -1186,7 +1186,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry600-10.html
 - title（43）：单晶硅生长工艺600V2000AModbus通讯整流电源装置｜NH-CRY600-10
@@ -1195,7 +1195,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：682；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-24.html
 - title（51）：恒压恒流可调型硅碳棒加热整流电源 100V/20000A 可定制｜NH-CRY100-20000-24
@@ -1204,7 +1204,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-11.html
 - title（49）：电阻加热可控硅直流电源 400V/150A 触摸屏操作 支持定制｜NH-CRY400-150-11
@@ -1213,7 +1213,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/crystal-growth/nh-cry10-2000-4.html
 - title（43）：能量回馈型石墨加热整流电源 10V/2000A 可定制｜NH-CRY10-2000-4
@@ -1222,7 +1222,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry36-4000-13.html
 - title（44）：36V/4000A 可控硅直流电源 单晶炉加热工况专用｜NH-CRY36-4000-13
@@ -1231,7 +1231,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry50-3000-9.html
 - title（41）：蓝宝石生长工艺50V3000A远程监控整流电源装置｜NH-CRY50-3000-9
@@ -1240,7 +1240,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry50-500-10.html
 - title（42）：真空熔炼整流电源 25kW 50V500A 远程监控｜NH-CRY50-500-10
@@ -1249,7 +1249,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-8.html
 - title（50）：60kW大功率电加热电源 400V/150A IGBT水冷 输出稳定｜NH-CRY400-150-8
@@ -1258,7 +1258,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：643；图片：6
+- 词数：725；图片：6
 
 ## /products/crystal-growth/nh-cry600-1000-3.html
 - title（44）：600V大电流真空熔炼整流电源 1000A 触摸屏控制｜NH-CRY600-1000-3
@@ -1267,7 +1267,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-12.html
 - title（44）：30V大电流单晶硅生长整流电源 5000A PWM斩波｜NH-CRY30-5000-12
@@ -1276,7 +1276,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-12.html
 - title（46）：100V大电流碳化硅生长整流电源 1000A 宽范围输入｜NH-CRY100-1000-12
@@ -1285,7 +1285,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry600-500-5.html
 - title（42）：蓝宝石生长直流整流电源 600V500A 晶闸管机型｜NH-CRY600-500-5
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry60-3000-3.html
 - title（41）：热压烧结工艺60V3000A高精度恒流整流电源装置｜NH-CRY60-3000-3
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-16.html
 - title（51）：电阻加热直流电源 400V/150A IGBT水冷 三相380V进线｜NH-CRY400-150-16
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：643；图片：6
+- 词数：730；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-8.html
 - title（57）：石墨化电源 100V/20000A 2000kW IGBT水冷 RS485通讯｜NH-CRY100-20000-8
@@ -1321,7 +1321,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：647；图片：6
+- 词数：734；图片：6
 
 ## /products/crystal-growth/nh-cry10-10000-4.html
 - title（38）：10V10000A 石墨化炉可编程整流电源｜NH-CRY10-10000-4
@@ -1330,7 +1330,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：688；图片：6
 
 ## /products/crystal-growth/nh-cry350-200-6.html
 - title（48）：350V/200A 加热整流电源 可控硅整流装置 稳压稳流精度高｜NH-CRY350-200-6
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/crystal-growth/nh-cry200-2000.html
 - title（41）：柜式型真空熔炼整流电源 200V/2000A 可定制｜NH-CRY200-2000
@@ -1348,7 +1348,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry40-20000-7.html
 - title（38）：40V20000A 石墨加热高效率整流电源｜NH-CRY40-20000-7
@@ -1357,7 +1357,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-20000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry100-5000-5.html
 - title（43）：风冷型石墨加热整流电源 100V/5000A 可定制｜NH-CRY100-5000-5
@@ -1366,7 +1366,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry10-2000-3.html
 - title（38）：10V2000A 真空烧结PWM斩波整流电源｜NH-CRY10-2000-3
@@ -1375,7 +1375,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry1000-2000-5.html
 - title（44）：晶体生长直流整流电源 1kV2000A 自动换向机型｜NH-CRY1000-2000-5
@@ -1384,7 +1384,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：692；图片：6
 
 ## /products/crystal-growth/nh-cry36-4000-4.html
 - title（50）：36V/4000A 单晶炉加热专用IGBT水冷整流器 RS485通讯｜NH-CRY36-4000-4
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：723；图片：6
 
 ## /products/crystal-growth/nh-cry30-10000-2.html
 - title（42）：热压烧结直流整流电源 30V10000A 风冷机型｜NH-CRY30-10000-2
@@ -1402,7 +1402,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-3.html
 - title（39）：80V25000A 热压烧结双反星形整流电源｜NH-CRY80-25000-3
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry100-2000-17.html
 - title（43）：模块化并联整流电源 晶体生长用 100V2000A｜NH-CRY100-2000-17
@@ -1420,7 +1420,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry80-200-7.html
 - title（37）：高效率整流电源 单晶硅生长用 80V200A｜NH-CRY80-200-7
@@ -1429,7 +1429,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry1000-200-5.html
 - title（45）：单晶硅生长整流电源 200kW 1kV200A 有载调压｜NH-CRY1000-200-5
@@ -1438,7 +1438,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry40-3000-16.html
 - title（52）：40V/3000A 120kW 单晶炉电源 多段工艺曲线 水冷风冷可选｜NH-CRY40-3000-16
@@ -1447,7 +1447,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：720；图片：6
 
 ## /products/crystal-growth/nh-cry40-8000-4.html
 - title（37）：硅碳棒加热用40V8000A可控硅整流电源｜NH-CRY40-8000-4
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry40-1000-5.html
 - title（42）：硅碳棒加热专用N+1冗余整流电源 40V/1000A｜NH-CRY40-1000-5
@@ -1465,7 +1465,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-14.html
 - title（49）：定制60kW 400V/150A 加热整流电源 IGBT水冷结构｜NH-CRY400-150-14
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：644；图片：6
+- 词数：731；图片：6
 
 ## /products/crystal-growth/nh-cry100-500.html
 - title（44）：碳化硅生长整流电源 50kW 100V500A 过流过压保护｜NH-CRY100-500
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/crystal-growth/nh-cry40-10000-3.html
 - title（43）：真空烧结直流整流电源 40V10000A 可控硅机型｜NH-CRY40-10000-3
@@ -1492,7 +1492,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry10-25000.html
 - title（40）：10V25000A高功率因数整流电源 热压烧结专用｜NH-CRY10-25000
@@ -1501,7 +1501,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-25000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/page-15.html
 - title（44）：晶体生长与高温材料整流电源（820 个型号） - 第15页 - 济南能华机电设备有限公司
@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1114；图片：51
+- 词数：1119；图片：51
 
 ## /products/crystal-growth/nh-cry60-30000.html
 - title（49）：石墨化炉整流柜 60V/30000A IGBT水冷 三相380V进线｜NH-CRY60-30000
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：642；图片：6
+- 词数：729；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-25.html
 - title（44）：柜式型真空烧结整流电源 80V/25000A 可定制｜NH-CRY80-25000-25
@@ -1528,7 +1528,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry600-1000.html
 - title（42）：单晶硅生长直流整流电源 600V1000A 低纹波机型｜NH-CRY600-1000
@@ -1537,7 +1537,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/crystal-growth/nh-cry20-3000-5.html
 - title（37）：真空烧结用20V3000A双反星形整流电源｜NH-CRY20-3000-5
@@ -1546,7 +1546,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：684；图片：6
 
 ## /products/crystal-growth/nh-cry40-25000-4.html
 - title（40）：40V25000A 硅碳棒加热多路输出整流电源｜NH-CRY40-25000-4
@@ -1555,7 +1555,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-25000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry600-2000-5.html
 - title（44）：单晶硅生长工艺600V2000A高功率因数整流电源装置｜NH-CRY600-2000-5
@@ -1564,7 +1564,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry1000-100-7.html
 - title（43）：高效率型蓝宝石生长整流电源 1kV/100A 可定制｜NH-CRY1000-100-7
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry400-5000.html
 - title（43）：电子束熔炼专用IGBT逆变整流电源 400V/5000A｜NH-CRY400-5000
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-24.html
 - title（48）：石墨化炉直流整流电源 80V25000A RS485通讯机型｜NH-CRY80-25000-24
@@ -1591,7 +1591,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry400-200-5.html
 - title（44）：晶体生长整流电源 80kW 400V200A PWM斩波｜NH-CRY400-200-5
@@ -1600,7 +1600,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-5.html
 - title（53）：石墨化电源 60V/30000A 1800kW IGBT水冷 模块化并联｜NH-CRY60-30000-5
@@ -1609,7 +1609,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：645；图片：6
+- 词数：732；图片：6
 
 ## /products/crystal-growth/nh-cry30-200-2.html
 - title（37）：远程监控整流电源 真空熔炼用 30V200A｜NH-CRY30-200-2
@@ -1618,7 +1618,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry200-10.html
 - title（43）：多晶硅还原工艺200V1000AModbus通讯整流电源装置｜NH-CRY200-10
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/crystal-growth/nh-cry80-15000-2.html
 - title（45）：真空烧结整流电源 1200kW 80V15000A 柜式｜NH-CRY80-15000-2
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry80-5000-3.html
 - title（42）：80V大电流碳化硅生长整流电源 5000A 双反星形｜NH-CRY80-5000-3
@@ -1645,7 +1645,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry60-2000-2.html
 - title（38）：真空烧结专用柜式整流电源 60V/2000A｜NH-CRY60-2000-2
@@ -1654,7 +1654,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry50-500-6.html
 - title（39）：碳化硅生长工艺50V500A能量回馈整流电源装置｜NH-CRY50-500-6
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry400-1000-11.html
 - title（48）：过流过压保护型真空熔炼整流电源 400V/1000A 可定制｜NH-CRY400-1000-11
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-1000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-9.html
 - title（51）：石墨化电源 80V/25000A 2000kW 可控硅 温控风冷散热｜NH-CRY80-25000-9
@@ -1681,7 +1681,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：713；图片：6
 
 ## /products/crystal-growth/nh-cry100-3000-6.html
 - title（44）：蓝宝石生长直流整流电源 100V3000A 软启动机型｜NH-CRY100-3000-6
@@ -1690,7 +1690,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/page-7.html
 - title（43）：晶体生长与高温材料整流电源（820 个型号） - 第7页 - 济南能华机电设备有限公司
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1119；图片：51
+- 词数：1124；图片：51
 
 ## /products/crystal-growth/nh-cry100-1000-9.html
 - title（44）：石墨加热直流整流电源 100V1000A 无级调压机型｜NH-CRY100-1000-9
@@ -1708,7 +1708,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-17.html
 - title（46）：100V/20000A 可控硅整流器 石墨化炉工况专用｜NH-CRY100-20000-17
@@ -1717,7 +1717,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/crystal-growth/nh-cry80-8000-8.html
 - title（41）：80V大电流热压烧结整流电源 8000A 十二脉波｜NH-CRY80-8000-8
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-8000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/crystal-growth/nh-cry600-200-3.html
 - title（37）：600V200A 晶体生长无级调压整流电源｜NH-CRY600-200-3
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry400-3000-5.html
 - title（45）：真空熔炼直流整流电源 400V3000A PWM斩波机型｜NH-CRY400-3000-5
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry400-3000-2.html
 - title（42）：400V大电流真空熔炼整流电源 3000A 高效率｜NH-CRY400-3000-2
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry200-1000-9.html
 - title（47）：恒压恒流可调型真空熔炼整流电源 200V/1000A 可定制｜NH-CRY200-1000-9
@@ -1762,7 +1762,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-10.html
 - title（56）：100V/20000A 石墨化整流电源 IGBT水冷整流装置 过流过压保护｜NH-CRY100-20000-10
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：641；图片：6
+- 词数：728；图片：6
 
 ## /products/crystal-growth/nh-cry40-3000-9.html
 - title（47）：单晶炉电源 40V/3000A 120kW 可控硅 低纹波输出｜NH-CRY40-3000-9
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry80-3000-2.html
 - title（45）：碳化硅生长整流电源 240kW 80V3000A 能量回馈｜NH-CRY80-3000-2
@@ -1789,7 +1789,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry40-3000-14.html
 - title（50）：单晶炉加热配套IGBT水冷直流电源 40V/3000A 按工况定制｜NH-CRY40-3000-14
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：638；图片：6
+- 词数：725；图片：6
 
 ## /products/crystal-growth/nh-cry60-20000-3.html
 - title（49）：硅碳棒加热整流电源 1200kW 60V20000A 全封闭防腐｜NH-CRY60-20000-3
@@ -1807,7 +1807,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry80-15000-3.html
 - title（48）：硅碳棒加热整流电源 1200kW 80V15000A 高频开关｜NH-CRY80-15000-3
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：714；图片：6
 
 ## /products/crystal-growth/nh-cry40-3000-6.html
 - title（47）：单晶炉加热用大功率整流柜 40V/3000A 可控硅 恒压恒流｜NH-CRY40-3000-6
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/crystal-growth/nh-cry400-3000.html
 - title（41）：PWM斩波整流电源 单晶硅生长用 400V3000A｜NH-CRY400-3000
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/crystal-growth/nh-cry200-2000-2.html
 - title（41）：单晶硅生长专用风冷整流电源 200V/2000A｜NH-CRY200-2000-2
@@ -1843,7 +1843,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry40-25000-3.html
 - title（47）：硅碳棒加热工艺40V25000AModbus通讯整流电源装置｜NH-CRY40-25000-3
@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/crystal-growth/nh-cry100-15000-2.html
 - title（46）：双极性型热压烧结整流电源 100V/15000A 可定制｜NH-CRY100-15000-2
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry100-25000-2.html
 - title（45）：100V25000A触摸屏控制整流电源 硅碳棒加热专用｜NH-CRY100-25000-2
@@ -1870,7 +1870,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/crystal-growth/nh-cry20-2000.html
 - title（39）：石墨化炉专用触摸屏控制整流电源 20V/2000A｜NH-CRY20-2000
@@ -1879,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-7.html
 - title（43）：电阻加热可控硅整流柜 400V/150A 可编程工艺段｜NH-CRY400-150-7
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry50-20000-2.html
 - title（46）：PWM斩波型石墨化炉整流电源 50V/20000A 可定制｜NH-CRY50-20000-2
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry10-2000-10.html
 - title（42）：10V2000AIGBT逆变整流电源 石墨化炉专用｜NH-CRY10-2000-10
@@ -1906,7 +1906,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/crystal-growth/nh-cry100-5000-11.html
 - title（44）：100V大电流多晶硅还原整流电源 5000A 晶闸管｜NH-CRY100-5000-11
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-14.html
 - title（47）：石墨化电源 60V/30000A 1800kW 可控硅机型｜NH-CRY60-30000-14
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry400-3000-8.html
 - title（42）：400V大电流单晶硅生长整流电源 3000A 风冷｜NH-CRY400-3000-8
@@ -1933,7 +1933,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry50-500-5.html
 - title（41）：真空熔炼整流电源 25kW 50V500A 远程监控｜NH-CRY50-500-5
@@ -1942,7 +1942,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry30-2000-8.html
 - title（43）：多晶硅还原直流整流电源 30V2000A 有源滤波机型｜NH-CRY30-2000-8
@@ -1951,7 +1951,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-2000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry600-3000.html
 - title（43）：600V大电流单晶硅生长整流电源 3000A PWM斩波｜NH-CRY600-3000
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-16.html
 - title（45）：硅碳棒加热直流整流电源 100V1000A 可控硅机型｜NH-CRY100-1000-16
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry350-200-10.html
 - title（48）：70kW大功率电加热电源 350V/200A 可控硅 输出稳定｜NH-CRY350-200-10
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：704；图片：6
 
 ## /products/crystal-growth/nh-cry30-200-3.html
 - title（39）：PWM斩波整流电源 单晶硅生长用 30V200A｜NH-CRY30-200-3
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry400-5000-2.html
 - title（44）：晶体生长晶闸管整流电源柜 400V5000A 成套供货｜NH-CRY400-5000-2
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-15.html
 - title（42）：远程监控整流电源 真空熔炼用 100V1000A｜NH-CRY100-1000-15
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry1000-200.html
 - title（43）：高功率因数型单晶硅生长整流电源 1kV/200A 可定制｜NH-CRY1000-200
@@ -2014,7 +2014,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry10-5000.html
 - title（43）：IGBT逆变型石墨加热整流电源 10V/5000A 可定制｜NH-CRY10-5000
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：704；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-11.html
 - title（48）：高精度恒流型蓝宝石生长整流电源 100V/1000A 可定制｜NH-CRY100-1000-11
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry80-8000-5.html
 - title（43）：智能温控型真空烧结整流电源 80V/8000A 可定制｜NH-CRY80-8000-5
@@ -2041,7 +2041,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry10-20000-4.html
 - title（44）：热压烧结工艺10V20000AIGBT逆变整流电源装置｜NH-CRY10-20000-4
@@ -2050,7 +2050,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry350-200-5.html
 - title（51）：70kW 可控硅整流电源 电加热电源 350V/200A 连续满载运行｜NH-CRY350-200-5
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：714；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-9.html
 - title（45）：电加热电源 400V/150A 60kW IGBT水冷机型｜NH-CRY400-150-9
@@ -2068,7 +2068,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：643；图片：6
+- 词数：731；图片：6
 
 ## /products/crystal-growth/nh-cry350-200-3.html
 - title（44）：350V/200A 电阻加热专用可控硅整流装置 高效节能｜NH-CRY350-200-3
@@ -2077,7 +2077,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry60-30000-13.html
 - title（49）：60V/30000A 石墨化炉专用可控硅整流电源 多段工艺曲线｜NH-CRY60-30000-13
@@ -2086,7 +2086,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：702；图片：6
 
 ## /products/crystal-growth/nh-cry30-3000-2.html
 - title（45）：过流过压保护型晶体生长整流电源 30V/3000A 可定制｜NH-CRY30-3000-2
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry600-200.html
 - title（41）：自动换向型真空熔炼整流电源 600V/200A 可定制｜NH-CRY600-200
@@ -2104,7 +2104,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry20-5000-6.html
 - title（42）：数字化型真空烧结整流电源 20V/5000A 可定制｜NH-CRY20-5000-6
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-5000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry50-3000-17.html
 - title（47）：硅碳棒加热整流电源 150kW 50V3000A PLC控制｜NH-CRY50-3000-17
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/crystal-growth/nh-cry20-5000-4.html
 - title（36）：20V5000A 硅碳棒加热可逆整流电源｜NH-CRY20-5000-4
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry50-3000-6.html
 - title（41）：蓝宝石生长直流整流电源 50V3000A 可逆机型｜NH-CRY50-3000-6
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/crystal-growth/nh-cry40-5000.html
 - title（40）：热压烧结工艺40V5000A过流过压保护整流电源装置｜NH-CRY40-5000
@@ -2149,7 +2149,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/crystal-growth/nh-cry20-5000-2.html
 - title（41）：20V大电流石墨加热整流电源 5000A 高频开关｜NH-CRY20-5000-2
@@ -2158,7 +2158,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/page-3.html
 - title（43）：晶体生长与高温材料整流电源（820 个型号） - 第3页 - 济南能华机电设备有限公司
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1111；图片：51
+- 词数：1116；图片：51
 
 ## /products/crystal-growth/nh-cry600-100-6.html
 - title（39）：蓝宝石生长用600V100A触摸屏控制整流电源｜NH-CRY600-100-6
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-100-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry10-5000-5.html
 - title（40）：石墨化炉工艺10V5000A双反星形整流电源装置｜NH-CRY10-5000-5
@@ -2185,7 +2185,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：687；图片：6
 
 ## /products/crystal-growth/nh-cry10-2000-9.html
 - title（38）：10V2000A 真空烧结PWM斩波整流电源｜NH-CRY10-2000-9
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry60-20000.html
 - title（47）：硅碳棒加热整流电源 1200kW 60V20000A 全封闭防腐｜NH-CRY60-20000
@@ -2203,7 +2203,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/crystal-growth/nh-cry50-100.html
 - title（37）：单晶硅生长专用智能温控整流电源 50V/100A｜NH-CRY50-100
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：690；图片：6
 
 ## /products/crystal-growth/nh-cry400-3000-6.html
 - title（43）：PWM斩波整流电源 单晶硅生长用 400V3000A｜NH-CRY400-3000-6
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/crystal-growth/nh-cry40-10.html
 - title（42）：硅碳棒加热工艺40V25000AModbus通讯整流电源装置｜NH-CRY40-10
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：688；图片：6
 
 ## /products/crystal-growth/nh-cry10-8000.html
 - title（42）：石墨加热整流电源 80kW 10V8000A PWM斩波｜NH-CRY10-8000
@@ -2239,7 +2239,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-17.html
 - title（45）：石墨加热直流整流电源 100V1000A 无级调压机型｜NH-CRY100-1000-17
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry80-100-3.html
 - title（40）：真空熔炼整流电源 8kW 80V100A 智能温控｜NH-CRY80-100-3
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry50-25000-2.html
 - title（47）：石墨加热整流电源 1250kW 50V25000A 有载调压｜NH-CRY50-25000-2
@@ -2266,7 +2266,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/crystal-growth/nh-cry50-8000.html
 - title（41）：数字化型硅碳棒加热整流电源 50V/8000A 可定制｜NH-CRY50-8000
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/
 - title（37）：晶体生长与高温材料整流电源（820 个型号） - 济南能华机电设备有限公司
@@ -2284,7 +2284,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1113；图片：51
+- 词数：1118；图片：51
 
 ## /products/crystal-growth/nh-cry1000-100-6.html
 - title（39）：1kV100A软启动整流电源 多晶硅还原专用｜NH-CRY1000-100-6
@@ -2293,7 +2293,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：693；图片：6
 
 ## /products/crystal-growth/nh-cry60-15000-2.html
 - title（41）：石墨化炉专用双极性整流电源 60V/15000A｜NH-CRY60-15000-2
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：686；图片：6
 
 ## /products/crystal-growth/nh-cry20-2000-2.html
 - title（39）：紧凑型整流电源 硅碳棒加热用 20V2000A｜NH-CRY20-2000-2
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/crystal-growth/nh-cry30-3000-8.html
 - title（41）：热压烧结整流电源 90kW 30V3000A 水冷｜NH-CRY30-3000-8
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：714；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-18.html
 - title（55）：石墨化炉直流电源 100V/20000A 2000kW IGBT水冷机型｜NH-CRY100-20000-18
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：643；图片：6
+- 词数：730；图片：6
 
 ## /products/crystal-growth/nh-cry60-1000-5.html
 - title（41）：热压烧结整流电源 60kW 60V1000A 柜式｜NH-CRY60-1000-5
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry60-1000-3.html
 - title（41）：真空烧结专用高功率因数整流电源 60V/1000A｜NH-CRY60-1000-3
@@ -2347,7 +2347,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/crystal-growth/nh-cry200-100-8.html
 - title（44）：双反星形型蓝宝石生长整流电源 200V/100A 可定制｜NH-CRY200-100-8
@@ -2356,7 +2356,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-100-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry30-3000-3.html
 - title（46）：硅碳棒加热过流过压保护整流电源柜 30V3000A 成套供货｜NH-CRY30-3000-3
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：700；图片：6
 
 ## /products/crystal-growth/nh-cry60-10000-4.html
 - title（43）：60V大电流真空烧结整流电源 10000A 有载调压｜NH-CRY60-10000-4
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/crystal-growth/nh-cry80-200-11.html
 - title（41）：碳化硅生长柜式整流电源柜 80V200A 成套供货｜NH-CRY80-200-11
@@ -2383,7 +2383,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/crystal-growth/nh-cry400-1000-7.html
 - title（38）：400V1000A 碳化硅生长柜式整流电源｜NH-CRY400-1000-7
@@ -2392,7 +2392,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：689；图片：6
 
 ## /products/crystal-growth/nh-cry600-1000-4.html
 - title（43）：单晶硅生长工艺600V1000A有载调压整流电源装置｜NH-CRY600-1000-4
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/crystal-growth/nh-cry60-2000.html
 - title（36）：60V2000A可逆整流电源 硅碳棒加热专用｜NH-CRY60-2000
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：688；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-2.html
 - title（37）：30V5000A 热压烧结双反星形整流电源｜NH-CRY30-5000-2
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：694；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-5.html
 - title（50）：石墨化炉可控硅整流柜 100V/20000A 高效节能 支持定制｜NH-CRY100-20000-5
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/crystal-growth/nh-cry600-1000-2.html
 - title（42）：晶体生长专用有载调压整流电源 600V/1000A｜NH-CRY600-1000-2
@@ -2437,7 +2437,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/crystal-growth/nh-cry60-15000-5.html
 - title（41）：石墨化炉专用双极性整流电源 60V/15000A｜NH-CRY60-15000-5
@@ -2446,7 +2446,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：692；图片：6
 
 ## /products/research-test/nh-rsc1000-2a-2.html
 - title（39）：宽范围输入整流电源 绝缘耐压试验用 1kV2A｜NH-RSC1000-2A-2
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc10000-0p05a-2.html
 - title（43）：加速器直流整流电源 10kV50mA 柜式机型｜NH-RSC10000-0.05A-2
@@ -2464,7 +2464,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-0p05a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc80000-0p01a.html
 - title（43）：80kV高压超导磁体整流电源 10mA 以太网通讯｜NH-RSC80000-0.01A
@@ -2473,7 +2473,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-0p01a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc50000-1a.html
 - title（42）：核聚变实验直流整流电源 50kV1A IGBT逆变机型｜NH-RSC50000-1A
@@ -2482,7 +2482,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc30000-0p2a-2.html
 - title（46）：氙灯触摸屏控制整流电源柜 30kV200mA 成套供货｜NH-RSC30000-0.2A-2
@@ -2491,7 +2491,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc100000-20ma.html
 - title（47）：核聚变实验整流电源 2kW 100kV20mA 高精度恒流｜NH-RSC100000-20mA
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：712；图片：6
 
 ## /products/research-test/nh-rsc1000-20ma-2.html
 - title（45）：电缆测试整流电源 0.02kW 1kV20mA 可编程｜NH-RSC1000-20mA-2
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-20ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：714；图片：6
 
 ## /products/research-test/nh-rsc1000-2000ma.html
 - title（37）：1kV2A 科研实验PWM斩波整流电源｜NH-RSC1000-2000mA
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc20000-200ma.html
 - title（43）：20kV200mA可编程整流电源 绝缘耐压试验专用｜NH-RSC20000-200mA
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc50000-1a-2.html
 - title（42）：科研实验整流电源 50kW 50kV1A 十二脉波｜NH-RSC50000-1A-2
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：717；图片：6
 
 ## /products/research-test/nh-rsc30000-1a-2.html
 - title（39）：加速器工艺30kV1A高精度恒流整流电源装置｜NH-RSC30000-1A-2
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc150000-0p5a.html
 - title（44）：软启动整流电源 绝缘耐压试验用 150kV500mA｜NH-RSC150000-0.5A
@@ -2554,7 +2554,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc1000-10.html
 - title（37）：能量回馈整流电源 绝缘耐压试验用 1kV10A｜NH-RSC1000-10
@@ -2563,7 +2563,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc200000-200ma.html
 - title（42）：风冷整流电源 科研实验用 200kV200mA｜NH-RSC200000-200mA
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc20000-0p05a-3.html
 - title（42）：氙灯工艺20kV50mA智能温控整流电源装置｜NH-RSC20000-0.05A-3
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-0p05a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：701；图片：6
 
 ## /products/research-test/nh-rsc5000-0p02a-3.html
 - title（42）：电缆测试专用自动换向整流电源 5kV/20mA｜NH-RSC5000-0.02A-3
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-0p02a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc60-50-14.html
 - title（47）：实验室电解可控硅直流电源 60V/50A 多段工艺曲线 支持定制｜NH-RSC60-50-14
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：719；图片：6
 
 ## /products/research-test/nh-rsc10000-0p1a.html
 - title（44）：氙灯工艺10kV100mAModbus通讯整流电源装置｜NH-RSC10000-0.1A
@@ -2608,7 +2608,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/research-test/nh-rsc3000-20ma.html
 - title（41）：双极性型科研实验整流电源 3kV/20mA 可定制｜NH-RSC3000-20mA
@@ -2617,7 +2617,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc60-50-22.html
 - title（41）：实验室电解可控硅整流柜 60V/50A 可编程工艺段｜NH-RSC60-50-22
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc50000-0p2a-2.html
 - title（43）：50kV200mA紧凑型整流电源 核聚变实验专用｜NH-RSC50000-0.2A-2
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc20000-3a-4.html
 - title（35）：科研实验用20kV3A低纹波整流电源｜NH-RSC20000-3A-4
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-3a-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/research-test/nh-rsc30000-0p1a.html
 - title（39）：水冷整流电源 科研实验用 30kV100mA｜NH-RSC30000-0.1A
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：716；图片：6
 
 ## /products/research-test/nh-rsc80000-0p2a.html
 - title（40）：80kV200mA远程监控整流电源 加速器专用｜NH-RSC80000-0.2A
@@ -2662,7 +2662,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc50000-0p05a-2.html
 - title（41）：加速器用50kV50mA触摸屏控制整流电源｜NH-RSC50000-0.05A-2
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p05a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/research-test/nh-rsc3000-10.html
 - title（41）：绝缘耐压试验用3kV100mAModbus通讯整流电源｜NH-RSC3000-10
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc1000-0p5a-2.html
 - title（41）：氙灯可逆整流电源柜 1kV500mA 成套供货｜NH-RSC1000-0.5A-2
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-0p5a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc5000-0p02a.html
 - title（43）：电缆测试直流整流电源 5kV20mA 模块化并联机型｜NH-RSC5000-0.02A
@@ -2698,7 +2698,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc20000-5a.html
 - title（37）：电缆测试专用十二脉波整流电源 20kV/5A｜NH-RSC20000-5A
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc10000-10-3.html
 - title（43）：无级调压型科研实验整流电源 10kV/10A 可定制｜NH-RSC10000-10-3
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc100000-10.html
 - title（42）：100kV10mAIGBT逆变整流电源 电缆测试专用｜NH-RSC100000-10
@@ -2725,7 +2725,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc10000-1a-2.html
 - title（43）：电缆测试高精度恒流整流电源柜 10kV1A 成套供货｜NH-RSC10000-1A-2
@@ -2734,7 +2734,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc5000-3000ma-2.html
 - title（43）：科研实验可控硅整流电源柜 5kV3A 成套供货｜NH-RSC5000-3000mA-2
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc200000-100ma.html
 - title（44）：风冷整流电源 绝缘耐压试验用 200kV100mA｜NH-RSC200000-100mA
@@ -2752,7 +2752,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc150000-0p01a.html
 - title（45）：加速器晶闸管整流电源柜 150kV10mA 成套供货｜NH-RSC150000-0.01A
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-0p01a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc60-50-27.html
 - title（39）：定制3kW 60V/50A 电解电源 可控硅结构｜NH-RSC60-50-27
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc20000-0p1a-3.html
 - title（44）：20kV100mA高功率因数整流电源 科研实验专用｜NH-RSC20000-0.1A-3
@@ -2779,7 +2779,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-0p1a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc50000-2a-3.html
 - title（44）：绝缘耐压试验整流电源 100kW 50kV2A 低纹波｜NH-RSC50000-2A-3
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-2a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：715；图片：6
 
 ## /products/research-test/nh-rsc20000-500ma-2.html
 - title（41）：电缆测试用20kV500mA高效率整流电源｜NH-RSC20000-500mA-2
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-500ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/research-test/nh-rsc100-800.html
 - title（38）：100V800A有源滤波整流电源 电火花加工专用｜NH-RSC100-800
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/research-test/nh-rsc50000-2000ma.html
 - title（47）：高精度恒流型绝缘耐压试验整流电源 50kV/2A 可定制｜NH-RSC50000-2000mA
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc400-300.html
 - title（39）：电火花加工专用无级调压整流电源 400V/300A｜NH-RSC400-300
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc400-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc100000-0p01a-2.html
 - title（46）：加速器整流电源 1kW 100kV10mA 晶闸管｜NH-RSC100000-0.01A-2
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-0p01a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：714；图片：6
 
 ## /products/research-test/nh-rsc1500-100ma.html
 - title（41）：科研实验工艺1.5kV100mA可逆整流电源装置｜NH-RSC1500-100mA
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/research-test/nh-rsc30000-20ma.html
 - title（44）：核聚变实验直流整流电源 30kV20mA 十二脉波机型｜NH-RSC30000-20mA
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc60-50-19.html
 - title（43）：实验室电解配套高频开关整流柜 60V/50A 按工况定制｜NH-RSC60-50-19
@@ -2860,7 +2860,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：712；图片：6
 
 ## /products/research-test/nh-rsc10000-500ma.html
 - title（40）：10kV500mA 科研实验远程监控整流电源｜NH-RSC10000-500mA
@@ -2869,7 +2869,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc30-100-4.html
 - title（44）：30V/100A 实验室电解专用模块化整流装置 模块化并联｜NH-RSC30-100-4
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：634；图片：6
+- 词数：715；图片：6
 
 ## /products/research-test/nh-rsc100000-0p02a.html
 - title（44）：可控硅型氙灯整流电源 100kV/20mA 可定制｜NH-RSC100000-0.02A
@@ -2887,7 +2887,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：703；图片：6
 
 ## /products/research-test/nh-rsc30-100-20.html
 - title（42）：定制3kW 30V/100A 电解电源 高频开关结构｜NH-RSC30-100-20
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：717；图片：6
 
 ## /products/research-test/nh-rsc30000-10ma.html
 - title（39）：电缆测试工艺30kV10mA柜式整流电源装置｜NH-RSC30000-10mA
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-10ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/research-test/nh-rsc3000-200ma.html
 - title（43）：3kV高压绝缘耐压试验整流电源 200mA 智能温控｜NH-RSC3000-200mA
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/page-5.html
 - title（39）：科研与试验整流电源（459 个型号） - 第5页 - 济南能华机电设备有限公司
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1104；图片：51
+- 词数：1109；图片：51
 
 ## /products/research-test/nh-rsc1000-2000ma-2.html
 - title（43）：宽范围输入整流电源 绝缘耐压试验用 1kV2A｜NH-RSC1000-2000mA-2
@@ -2932,7 +2932,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-2000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc200000-500ma.html
 - title（46）：远程监控整流电源 绝缘耐压试验用 200kV500mA｜NH-RSC200000-500mA
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc60-50-3.html
 - title（42）：实验室电解整流电源 60V/50A 3kW 高频开关机型｜NH-RSC60-50-3
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：718；图片：6
 
 ## /products/research-test/page-4.html
 - title（39）：科研与试验整流电源（459 个型号） - 第4页 - 济南能华机电设备有限公司
@@ -2959,7 +2959,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1171；图片：51
+- 词数：1176；图片：51
 
 ## /products/research-test/nh-rsc50000-0p2a.html
 - title（45）：远程监控型科研实验整流电源 50kV/200mA 可定制｜NH-RSC50000-0.2A
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc20000-0p2a.html
 - title（42）：20kV200mA可编程整流电源 绝缘耐压试验专用｜NH-RSC20000-0.2A
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc60-50-10.html
 - title（47）：实验室电解模块化直流电源 60V/50A 多段工艺曲线 支持定制｜NH-RSC60-50-10
@@ -2986,7 +2986,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc30000-10.html
 - title（40）：30kV1ARS485通讯整流电源 核聚变实验专用｜NH-RSC30000-10
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc3000-0p2a-2.html
 - title（44）：3kV高压绝缘耐压试验整流电源 200mA 智能温控｜NH-RSC3000-0.2A-2
@@ -3004,7 +3004,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-0p2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc1500-0p02a-4.html
 - title（41）：1.5kV20mA 加速器全封闭防腐整流电源｜NH-RSC1500-0.02A-4
@@ -3013,7 +3013,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-0p02a-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc200000-0p01a-5.html
 - title（47）：核聚变实验用200kV10mARS485通讯整流电源｜NH-RSC200000-0.01A-5
@@ -3022,7 +3022,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-0p01a-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/research-test/nh-rsc1000-5a.html
 - title（35）：以太网通讯整流电源 电缆测试用 1kV5A｜NH-RSC1000-5A
@@ -3031,7 +3031,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc1500-10-3.html
 - title（40）：PLC控制整流电源 电缆测试用 1.5kV10A｜NH-RSC1500-10-3
@@ -3040,7 +3040,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc2000-0p1a-2.html
 - title（47）：核聚变实验整流电源 0.2kW 2kV100mA 十二脉波｜NH-RSC2000-0.1A-2
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-0p1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：712；图片：6
 
 ## /products/research-test/nh-rsc5000-20ma-3.html
 - title（41）：电缆测试工艺5kV20mA远程监控整流电源装置｜NH-RSC5000-20mA-3
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-20ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc200-800.html
 - title（35）：200V800A 电火花加工可编程整流电源｜NH-RSC200-800
@@ -3067,7 +3067,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc150000-0p02a.html
 - title（46）：绝缘耐压试验工艺150kV20mA有载调压整流电源装置｜NH-RSC150000-0.02A
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/research-test/nh-rsc1500-10.html
 - title（38）：PLC控制整流电源 电缆测试用 1.5kV10A｜NH-RSC1500-10
@@ -3085,7 +3085,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc1500-3a-2.html
 - title（42）：有源滤波型科研实验整流电源 1.5kV/3A 可定制｜NH-RSC1500-3A-2
@@ -3094,7 +3094,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-3a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc10000-0p02a-2.html
 - title（42）：科研实验工艺10kV20mA风冷整流电源装置｜NH-RSC10000-0.02A-2
@@ -3103,7 +3103,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/research-test/nh-rsc30000-0p05a-2.html
 - title（44）：超导磁体专用双反星形整流电源 30kV/50mA｜NH-RSC30000-0.05A-2
@@ -3112,7 +3112,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p05a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/research-test/nh-rsc2000-0p01a.html
 - title（40）：能量回馈整流电源 核聚变实验用 2kV10mA｜NH-RSC2000-0.01A
@@ -3121,7 +3121,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-0p01a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc30-100-13.html
 - title（44）：3kW大功率实验电源 30V/100A 可控硅 输出稳定｜NH-RSC30-100-13
@@ -3130,7 +3130,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：718；图片：6
 
 ## /products/research-test/nh-rsc3000-2000ma.html
 - title（38）：科研实验专用数字化整流电源 3kV/2A｜NH-RSC3000-2000mA
@@ -3139,7 +3139,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc400-800.html
 - title（42）：电火花加工远程监控整流电源柜 400V800A 成套供货｜NH-RSC400-800
@@ -3148,7 +3148,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc400-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc1500-3000ma-2.html
 - title（48）：有载调压型绝缘耐压试验整流电源 1.5kV/3A 可定制｜NH-RSC1500-3000mA-2
@@ -3157,7 +3157,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc30000-0p02a-2.html
 - title（41）：30kV20mA有源滤波整流电源 氙灯专用｜NH-RSC30000-0.02A-2
@@ -3166,7 +3166,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc1500-2a.html
 - title（36）：氙灯工艺1.5kV2APLC控制整流电源装置｜NH-RSC1500-2A
@@ -3175,7 +3175,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/research-test/nh-rsc1500-5a-3.html
 - title（38）：1.5kV5A十二脉波整流电源 电缆测试专用｜NH-RSC1500-5A-3
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-5a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc30000-500ma-2.html
 - title（48）：Modbus通讯整流电源 电缆测试用 30kV500mA｜NH-RSC30000-500mA-2
@@ -3193,7 +3193,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-500ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc50000-0p1a-3.html
 - title（45）：50kV100mARS485通讯整流电源 加速器专用｜NH-RSC50000-0.1A-3
@@ -3202,7 +3202,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p1a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc60-50-12.html
 - title（41）：60V/50A 电解电源 模块化整流器 过流过压保护｜NH-RSC60-50-12
@@ -3211,7 +3211,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：717；图片：6
 
 ## /products/research-test/nh-rsc100000-0p1a.html
 - title（48）：超导磁体全封闭防腐整流电源柜 100kV100mA 成套供货｜NH-RSC100000-0.1A
@@ -3220,7 +3220,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc5000-200ma.html
 - title（37）：5kV200mA 科研实验高效率整流电源｜NH-RSC5000-200mA
@@ -3229,7 +3229,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/research-test/nh-rsc30000-2a.html
 - title（37）：超导磁体工艺30kV2A自动换向整流电源装置｜NH-RSC30000-2A
@@ -3238,7 +3238,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc2000-10-2.html
 - title（42）：绝缘耐压试验整流电源 20kW 2kV10A 高效率｜NH-RSC2000-10-2
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：714；图片：6
 
 ## /products/research-test/nh-rsc30000-0p2a.html
 - title（44）：核聚变实验直流整流电源 30kV200mA 双极性机型｜NH-RSC30000-0.2A
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc150000-50ma-2.html
 - title（48）：电缆测试整流电源 7.5kW 150kV50mA 晶闸管｜NH-RSC150000-50mA-2
@@ -3265,7 +3265,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-50ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：638；图片：6
+- 词数：714；图片：6
 
 ## /products/research-test/nh-rsc80000-1a.html
 - title（41）：核聚变实验直流整流电源 80kV1A PLC控制机型｜NH-RSC80000-1A
@@ -3274,7 +3274,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc30000-5a-2.html
 - title（43）：电缆测试整流电源 150kW 30kV5A 能量回馈｜NH-RSC30000-5A-2
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-5a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：634；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc50000-500ma.html
 - title（48）：IGBT逆变型科研实验整流电源 50kV/500mA 可定制｜NH-RSC50000-500mA
@@ -3292,7 +3292,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc20000-2000ma.html
 - title（42）：20kV高压电缆测试整流电源 2A PLC控制｜NH-RSC20000-2000mA
@@ -3301,7 +3301,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc80000-1a-3.html
 - title（37）：80kV1A紧凑型整流电源 超导磁体专用｜NH-RSC80000-1A-3
@@ -3310,7 +3310,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-1a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：701；图片：6
 
 ## /products/research-test/nh-rsc3000-0p2a.html
 - title（37）：加速器工艺3kV200mA水冷整流电源装置｜NH-RSC3000-0.2A
@@ -3319,7 +3319,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc200000-100ma-2.html
 - title（47）：200kV高压电缆测试整流电源 100mA 能量回馈｜NH-RSC200000-100mA-2
@@ -3328,7 +3328,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-100ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc3000-0p01a-2.html
 - title（43）：超导磁体风冷整流电源柜 3kV10mA 成套供货｜NH-RSC3000-0.01A-2
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-0p01a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：703；图片：6
 
 ## /products/research-test/nh-rsc5000-0p05a-2.html
 - title（39）：5kV50mA 超导磁体自动换向整流电源｜NH-RSC5000-0.05A-2
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-0p05a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc1500-5000ma-2.html
 - title（42）：1.5kV5A十二脉波整流电源 电缆测试专用｜NH-RSC1500-5000mA-2
@@ -3355,7 +3355,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-5000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc100000-0p5a.html
 - title（47）：100kV高压科研实验整流电源 500mA 稳流稳压双闭环｜NH-RSC100000-0.5A
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc30000-0p2a-4.html
 - title（43）：电缆测试专用软启动整流电源 30kV/200mA｜NH-RSC30000-0.2A-4
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p2a-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：697；图片：6
 
 ## /products/research-test/nh-rsc80000-1a-2.html
 - title（41）：多路输出型加速器整流电源 80kV/1A 可定制｜NH-RSC80000-1A-2
@@ -3382,7 +3382,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc2000-0p1a-3.html
 - title（39）：氙灯专用晶闸管整流电源 2kV/100mA｜NH-RSC2000-0.1A-3
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-0p1a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc5000-1a.html
 - title（32）：5kV高压氙灯整流电源 1A 高效率｜NH-RSC5000-1A
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc5000-2a.html
 - title（39）：超导磁体全封闭防腐整流电源柜 5kV2A 成套供货｜NH-RSC5000-2A
@@ -3409,7 +3409,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：702；图片：6
 
 ## /products/research-test/nh-rsc20000-3000ma-3.html
 - title（39）：科研实验用20kV3A低纹波整流电源｜NH-RSC20000-3000mA-3
@@ -3418,7 +3418,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-3000ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：702；图片：6
 
 ## /products/research-test/nh-rsc1000-3000ma.html
 - title（41）：1kV3A 核聚变实验Modbus通讯整流电源｜NH-RSC1000-3000mA
@@ -3427,7 +3427,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc1500-500-5.html
 - title（42）：1.5kV500A能量回馈整流电源 电火花加工专用｜NH-RSC1500-500-5
@@ -3436,7 +3436,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc20000-1a.html
 - title（31）：20kV1A 氙灯双极性整流电源｜NH-RSC20000-1A
@@ -3445,7 +3445,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc30000-0p5a-2.html
 - title（47）：Modbus通讯整流电源 电缆测试用 30kV500mA｜NH-RSC30000-0.5A-2
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p5a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc1500-500-3.html
 - title（41）：1.5kV500A软启动整流电源 电火花加工专用｜NH-RSC1500-500-3
@@ -3463,7 +3463,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc1500-0p02a-3.html
 - title（46）：宽范围输入整流电源 绝缘耐压试验用 1.5kV20mA｜NH-RSC1500-0.02A-3
@@ -3472,7 +3472,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-0p02a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc1500-20ma-2.html
 - title（45）：宽范围输入整流电源 绝缘耐压试验用 1.5kV20mA｜NH-RSC1500-20mA-2
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-20ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc1000-2a-4.html
 - title（40）：绝缘耐压试验整流电源 2kW 1kV2A 高效率｜NH-RSC1000-2A-4
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-2a-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc10000-1000ma.html
 - title（45）：电缆测试高精度恒流整流电源柜 10kV1A 成套供货｜NH-RSC10000-1000mA
@@ -3499,7 +3499,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc100000-50ma.html
 - title（49）：以太网通讯型绝缘耐压试验整流电源 100kV/50mA 可定制｜NH-RSC100000-50mA
@@ -3508,7 +3508,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-50ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc1000-3a.html
 - title（37）：1kV3A 核聚变实验Modbus通讯整流电源｜NH-RSC1000-3A
@@ -3517,7 +3517,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-3a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc20000-0p1a.html
 - title（39）：20kV100mA 核聚变实验可控硅整流电源｜NH-RSC20000-0.1A
@@ -3526,7 +3526,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/research-test/nh-rsc1000-1a.html
 - title（34）：加速器工艺1kV1A十二脉波整流电源装置｜NH-RSC1000-1A
@@ -3535,7 +3535,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/research-test/nh-rsc2000-100ma-2.html
 - title（48）：核聚变实验整流电源 0.2kW 2kV100mA 十二脉波｜NH-RSC2000-100mA-2
@@ -3544,7 +3544,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-100ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：718；图片：6
 
 ## /products/research-test/nh-rsc80000-10ma.html
 - title（42）：80kV10mA恒压恒流可调整流电源 科研实验专用｜NH-RSC80000-10mA
@@ -3553,7 +3553,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-10ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：702；图片：6
 
 ## /products/research-test/nh-rsc5000-5000ma.html
 - title（41）：科研实验直流整流电源 5kV5A 高频开关机型｜NH-RSC5000-5000mA
@@ -3562,7 +3562,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-5000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：712；图片：6
 
 ## /products/research-test/nh-rsc50000-1a-3.html
 - title（39）：超导磁体专用无级调压整流电源 50kV/1A｜NH-RSC50000-1A-3
@@ -3571,7 +3571,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-1a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：703；图片：6
 
 ## /products/research-test/nh-rsc100000-0p02a-3.html
 - title（47）：科研实验整流电源 2kW 100kV20mA 晶闸管｜NH-RSC100000-0.02A-3
@@ -3580,7 +3580,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-0p02a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：714；图片：6
 
 ## /products/research-test/nh-rsc150000-0p5a-2.html
 - title（46）：加速器工艺150kV500mA模块化并联整流电源装置｜NH-RSC150000-0.5A-2
@@ -3589,7 +3589,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-0p5a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/research-test/nh-rsc80-500-2.html
 - title（39）：80V500APWM斩波整流电源 电火花加工专用｜NH-RSC80-500-2
@@ -3598,7 +3598,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc20000-1a-2.html
 - title（41）：氙灯直流整流电源 20kV1A IGBT逆变机型｜NH-RSC20000-1A-2
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc150000-0p05a-2.html
 - title（49）：电缆测试整流电源 7.5kW 150kV50mA 晶闸管｜NH-RSC150000-0.05A-2
@@ -3616,7 +3616,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-0p05a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc60-50-21.html
 - title（42）：实验室电解整流电源 60V/50A 3kW 模块化机型｜NH-RSC60-50-21
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc5000-0p05a-3.html
 - title（48）：核聚变实验整流电源 0.25kW 5kV50mA 多路输出｜NH-RSC5000-0.05A-3
@@ -3634,7 +3634,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-0p05a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：714；图片：6
 
 ## /products/research-test/nh-rsc80000-0p02a.html
 - title（43）：80kV20mA 核聚变实验RS485通讯整流电源｜NH-RSC80000-0.02A
@@ -3643,7 +3643,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc800-50.html
 - title（34）：电火花加工用800V50A智能温控整流电源｜NH-RSC800-50
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc800-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc30-100-15.html
 - title（44）：30V/100A 电解电源 高频开关整流器 过流过压保护｜NH-RSC30-100-15
@@ -3661,7 +3661,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：635；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc50000-1000ma-2.html
 - title（46）：科研实验整流电源 50kW 50kV1A 十二脉波｜NH-RSC50000-1000mA-2
@@ -3670,7 +3670,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：638；图片：6
+- 词数：719；图片：6
 
 ## /products/research-test/nh-rsc5000-2a-2.html
 - title（36）：氙灯水冷整流电源柜 5kV2A 成套供货｜NH-RSC5000-2A-2
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：716；图片：6
 
 ## /products/research-test/nh-rsc60-50-9.html
 - title（41）：实验室电解高频开关整流柜 60V/50A 可编程工艺段｜NH-RSC60-50-9
@@ -3688,7 +3688,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc30-100-19.html
 - title（49）：3kW 高频开关整流电源 实验电源 30V/100A 连续满载运行｜NH-RSC30-100-19
@@ -3697,7 +3697,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：641；图片：6
+- 词数：717；图片：6
 
 ## /products/research-test/nh-rsc50000-0p02a.html
 - title（41）：氙灯工艺50kV20mAN+1冗余整流电源装置｜NH-RSC50000-0.02A
@@ -3706,7 +3706,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/research-test/nh-rsc10000-10-5.html
 - title（46）：绝缘耐压试验高精度恒流整流电源柜 10kV10A 成套供货｜NH-RSC10000-10-5
@@ -3715,7 +3715,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-10-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：712；图片：6
 
 ## /products/research-test/nh-rsc1000-0p02a.html
 - title（36）：电缆测试用1kV20mA紧凑型整流电源｜NH-RSC1000-0.02A
@@ -3724,7 +3724,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/research-test/nh-rsc10000-10-6.html
 - title（43）：无级调压型科研实验整流电源 10kV/10A 可定制｜NH-RSC10000-10-6
@@ -3733,7 +3733,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-10-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc1500-0p1a-3.html
 - title（40）：晶闸管整流电源 氙灯用 1.5kV100mA｜NH-RSC1500-0.1A-3
@@ -3742,7 +3742,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-0p1a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc1000-2000ma-4.html
 - title（44）：绝缘耐压试验整流电源 2kW 1kV2A 高效率｜NH-RSC1000-2000mA-4
@@ -3751,7 +3751,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-2000ma-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：714；图片：6
 
 ## /products/research-test/nh-rsc1500-5a.html
 - title（40）：加速器整流电源 7.5kW 1.5kV5A 能量回馈｜NH-RSC1500-5A
@@ -3760,7 +3760,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc50000-2000ma-2.html
 - title（48）：绝缘耐压试验整流电源 100kW 50kV2A 低纹波｜NH-RSC50000-2000mA-2
@@ -3769,7 +3769,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-2000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：635；图片：6
+- 词数：716；图片：6
 
 ## /products/research-test/nh-rsc5000-0p02a-2.html
 - title（46）：全封闭防腐型超导磁体整流电源 5kV/20mA 可定制｜NH-RSC5000-0.02A-2
@@ -3778,7 +3778,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/page-10.html
 - title（40）：科研与试验整流电源（459 个型号） - 第10页 - 济南能华机电设备有限公司
@@ -3787,7 +3787,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：738；图片：30
+- 词数：743；图片：30
 
 ## /products/research-test/nh-rsc10000-0p2a-2.html
 - title（47）：高频开关型超导磁体整流电源 10kV/200mA 可定制｜NH-RSC10000-0.2A-2
@@ -3796,7 +3796,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-0p2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc150000-0p02a-2.html
 - title（42）：晶闸管整流电源 氙灯用 150kV20mA｜NH-RSC150000-0.02A-2
@@ -3805,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc200000-0p05a.html
 - title（45）：加速器直流整流电源 200kV50mA 无级调压机型｜NH-RSC200000-0.05A
@@ -3814,7 +3814,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-0p05a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc100000-0p05a-2.html
 - title（48）：氙灯PLC控制整流电源柜 100kV50mA 成套供货｜NH-RSC100000-0.05A-2
@@ -3823,7 +3823,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-0p05a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc30-100.html
 - title（41）：实验电源 30V/100A 3kW 可控硅 水冷循环散热｜NH-RSC30-100
@@ -3832,7 +3832,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：644；图片：6
+- 词数：732；图片：6
 
 ## /products/research-test/nh-rsc100000-500ma.html
 - title（48）：100kV高压科研实验整流电源 500mA 稳流稳压双闭环｜NH-RSC100000-500mA
@@ -3841,7 +3841,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc30-100-26.html
 - title（46）：实验室电解用大功率整流器 30V/100A 可控硅 恒压恒流｜NH-RSC30-100-26
@@ -3850,7 +3850,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc2000-10-3.html
 - title（33）：2kV10A 加速器双极性整流电源｜NH-RSC2000-10-3
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc50000-0p1a.html
 - title（44）：加速器十二脉波整流电源柜 50kV100mA 成套供货｜NH-RSC50000-0.1A
@@ -3868,7 +3868,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc1500-0p01a-3.html
 - title（48）：可编程型绝缘耐压试验整流电源 1.5kV/10mA 可定制｜NH-RSC1500-0.01A-3
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-0p01a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc20000-3000ma-2.html
 - title（40）：科研实验用20kV3A自动换向整流电源｜NH-RSC20000-3000mA-2
@@ -3886,7 +3886,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/research-test/nh-rsc1500-0p1a-4.html
 - title（45）：1.5kV100mA全封闭防腐整流电源 核聚变实验专用｜NH-RSC1500-0.1A-4
@@ -3895,7 +3895,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-0p1a-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc20000-500ma.html
 - title（47）：多路输出型核聚变实验整流电源 20kV/500mA 可定制｜NH-RSC20000-500mA
@@ -3904,7 +3904,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc200000-0p2a.html
 - title（49）：核聚变实验工艺200kV200mAModbus通讯整流电源装置｜NH-RSC200000-0.2A
@@ -3913,7 +3913,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：696；图片：6
 
 ## /products/research-test/nh-rsc1000-0p1a.html
 - title（40）：1kV100mA全封闭防腐整流电源 超导磁体专用｜NH-RSC1000-0.1A
@@ -3922,7 +3922,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc50000-100ma.html
 - title（44）：50kV高压科研实验整流电源 100mA PLC控制｜NH-RSC50000-100mA
@@ -3931,7 +3931,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：712；图片：6
 
 ## /products/research-test/nh-rsc20000-100ma-2.html
 - title（48）：20kV高压绝缘耐压试验整流电源 100mA 以太网通讯｜NH-RSC20000-100mA-2
@@ -3940,7 +3940,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-100ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc2000-3a-2.html
 - title（36）：2kV3A远程监控整流电源 科研实验专用｜NH-RSC2000-3A-2
@@ -3949,7 +3949,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-3a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc50000-0p05a.html
 - title（46）：核聚变实验高频开关整流电源柜 50kV50mA 成套供货｜NH-RSC50000-0.05A
@@ -3958,7 +3958,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p05a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc200000-0p5a.html
 - title（45）：远程监控整流电源 绝缘耐压试验用 200kV500mA｜NH-RSC200000-0.5A
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc150000-100ma.html
 - title（51）：绝缘耐压试验PLC控制整流电源柜 150kV100mA 成套供货｜NH-RSC150000-100mA
@@ -3976,7 +3976,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc1500-0p01a.html
 - title（42）：绝缘耐压试验用1.5kV10mA全封闭防腐整流电源｜NH-RSC1500-0.01A
@@ -3985,7 +3985,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-0p01a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：690；图片：6
 
 ## /products/research-test/nh-rsc20000-3a-2.html
 - title（36）：20kV3A 科研实验高频开关整流电源｜NH-RSC20000-3A-2
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-3a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc3000-0p1a.html
 - title（43）：绝缘耐压试验用3kV100mAModbus通讯整流电源｜NH-RSC3000-0.1A
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-0p1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc20000-3a-3.html
 - title（36）：科研实验用20kV3A自动换向整流电源｜NH-RSC20000-3A-3
@@ -4012,7 +4012,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-3a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/research-test/nh-rsc20000-20ma.html
 - title（44）：Modbus通讯整流电源 科研实验用 20kV20mA｜NH-RSC20000-20mA
@@ -4021,7 +4021,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc30000-5a.html
 - title（41）：科研实验整流电源 150kW 30kV5A 十二脉波｜NH-RSC30000-5A
@@ -4030,7 +4030,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：635；图片：6
+- 词数：716；图片：6
 
 ## /products/research-test/nh-rsc30000-20ma-4.html
 - title（44）：30kV20mA无级调压整流电源 绝缘耐压试验专用｜NH-RSC30000-20mA-4
@@ -4039,7 +4039,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-20ma-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/research-test/nh-rsc1000-0p02a-3.html
 - title（41）：全封闭防腐整流电源 加速器用 1kV20mA｜NH-RSC1000-0.02A-3
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-0p02a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc1000-0p5a-3.html
 - title（39）：1kV高压氙灯整流电源 500mA 可编程｜NH-RSC1000-0.5A-3
@@ -4057,7 +4057,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-0p5a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：703；图片：6
 
 ## /products/research-test/nh-rsc30000-20ma-2.html
 - title（48）：PLC控制型核聚变实验整流电源 30kV/20mA 可定制｜NH-RSC30000-20mA-2
@@ -4066,7 +4066,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-20ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：715；图片：6
 
 ## /products/research-test/nh-rsc20000-0p02a-2.html
 - title（45）：加速器可编程整流电源柜 20kV20mA 成套供货｜NH-RSC20000-0.02A-2
@@ -4075,7 +4075,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc10000-20ma.html
 - title（39）：科研实验工艺10kV20mA风冷整流电源装置｜NH-RSC10000-20mA
@@ -4084,7 +4084,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc10000-10-7.html
 - title（41）：超导磁体专用触摸屏控制整流电源 10kV/10A｜NH-RSC10000-10-7
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-10-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc3000-10-2.html
 - title（32）：氙灯用3kV10A数字化整流电源｜NH-RSC3000-10-2
@@ -4102,7 +4102,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/research-test/nh-rsc30-100-24.html
 - title（45）：实验电源 30V/100A 3kW 高频开关 水冷循环散热｜NH-RSC30-100-24
@@ -4111,7 +4111,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：644；图片：6
+- 词数：732；图片：6
 
 ## /products/research-test/nh-rsc30-100-14.html
 - title（43）：30V/100A 电解电源 可控硅整流器 过流过压保护｜NH-RSC30-100-14
@@ -4120,7 +4120,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：717；图片：6
 
 ## /products/research-test/nh-rsc30000-100ma.html
 - title（40）：水冷整流电源 科研实验用 30kV100mA｜NH-RSC30000-100mA
@@ -4129,7 +4129,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：721；图片：6
 
 ## /products/research-test/nh-rsc10000-10-4.html
 - title（48）：电缆测试整流电源 100kW 10kV10A Modbus通讯｜NH-RSC10000-10-4
@@ -4138,7 +4138,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-10-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc10000-10.html
 - title（46）：电缆测试整流电源 100kW 10kV10A Modbus通讯｜NH-RSC10000-10
@@ -4147,7 +4147,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：713；图片：6
 
 ## /products/research-test/nh-rsc30000-20ma-3.html
 - title（48）：核聚变实验模块化并联整流电源柜 30kV20mA 成套供货｜NH-RSC30000-20mA-3
@@ -4156,7 +4156,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-20ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc60-50-15.html
 - title（41）：实验室电解模块化整流柜 60V/50A 可编程工艺段｜NH-RSC60-50-15
@@ -4165,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：634；图片：6
+- 词数：715；图片：6
 
 ## /products/research-test/nh-rsc10000-0p2a.html
 - title（44）：科研实验工艺10kV200mA过流过压保护整流电源装置｜NH-RSC10000-0.2A
@@ -4174,7 +4174,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/research-test/nh-rsc50000-200ma-2.html
 - title（44）：50kV200mA紧凑型整流电源 核聚变实验专用｜NH-RSC50000-200mA-2
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-200ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc3000-10ma.html
 - title（42）：科研实验高频开关整流电源柜 3kV10mA 成套供货｜NH-RSC3000-10mA
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-10ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc1500-0p02a-2.html
 - title（49）：核聚变实验高功率因数整流电源柜 1.5kV20mA 成套供货｜NH-RSC1500-0.02A-2
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc3000-0p02a.html
 - title（42）：双极性型科研实验整流电源 3kV/20mA 可定制｜NH-RSC3000-0.02A
@@ -4210,7 +4210,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-0p02a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：712；图片：6
 
 ## /products/research-test/nh-rsc1500-3000ma.html
 - title（44）：有源滤波型科研实验整流电源 1.5kV/3A 可定制｜NH-RSC1500-3000mA
@@ -4219,7 +4219,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/research-test/nh-rsc80000-500ma.html
 - title（48）：绝缘耐压试验整流电源 40kW 80kV500mA 有载调压｜NH-RSC80000-500mA
@@ -4228,7 +4228,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc10000-2000ma.html
 - title（38）：核聚变实验用10kV2A可控硅整流电源｜NH-RSC10000-2000mA
@@ -4237,7 +4237,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc150000-200ma.html
 - title（47）：绝缘耐压试验用150kV200mA稳流稳压双闭环整流电源｜NH-RSC150000-200mA
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc150000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/research-test/nh-rsc10000-10-8.html
 - title（43）：科研实验直流整流电源 10kV10A 全封闭防腐机型｜NH-RSC10000-10-8
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-10-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：702；图片：6
 
 ## /products/research-test/nh-rsc60-50-7.html
 - title（43）：实验室电解用大功率整流器 60V/50A 可控硅 恒压恒流｜NH-RSC60-50-7
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：718；图片：6
 
 ## /products/research-test/nh-rsc5000-200ma-2.html
 - title（43）：5kV高压科研实验整流电源 200mA 无级调压｜NH-RSC5000-200mA-2
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-200ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc1000-20ma.html
 - title（35）：电缆测试用1kV20mA紧凑型整流电源｜NH-RSC1000-20mA
@@ -4282,7 +4282,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-20ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/research-test/nh-rsc30000-0p02a-4.html
 - title（49）：核聚变实验模块化并联整流电源柜 30kV20mA 成套供货｜NH-RSC30000-0.02A-4
@@ -4291,7 +4291,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p02a-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：706；图片：6
 
 ## /products/research-test/nh-rsc100-300.html
 - title（35）：100V300A 电火花加工可控硅整流电源｜NH-RSC100-300
@@ -4300,7 +4300,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc100000-1a-2.html
 - title（44）：超导磁体智能温控整流电源柜 100kV1A 成套供货｜NH-RSC100000-1A-2
@@ -4309,7 +4309,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc100000-1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc5000-10ma.html
 - title（42）：5kV10mA恒压恒流可调整流电源 绝缘耐压试验专用｜NH-RSC5000-10mA
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-10ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/research-test/nh-rsc50000-0p02a-2.html
 - title（41）：超导磁体用50kV20mA智能温控整流电源｜NH-RSC50000-0.02A-2
@@ -4327,7 +4327,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/research-test/nh-rsc20000-0p02a-3.html
 - title（45）：无级调压型氙灯整流电源 20kV/20mA 可定制｜NH-RSC20000-0.02A-3
@@ -4336,7 +4336,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-0p02a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc2000-0p05a-4.html
 - title（37）：可逆整流电源 氙灯用 2kV50mA｜NH-RSC2000-0.05A-4
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-0p05a-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc1000-0p2a.html
 - title（39）：1kV高压加速器整流电源 200mA 远程监控｜NH-RSC1000-0.2A
@@ -4354,7 +4354,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc50000-0p05a-4.html
 - title（42）：50kV50mA十二脉波整流电源 加速器专用｜NH-RSC50000-0.05A-4
@@ -4363,7 +4363,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc50000-0p05a-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc5000-0p5a-3.html
 - title（44）：加速器直流整流电源 5kV500mA 模块化并联机型｜NH-RSC5000-0.5A-3
@@ -4372,7 +4372,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-0p5a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/research-test/nh-rsc60-50-26.html
 - title（37）：实验电源 60V/50A 3kW 可控硅机型｜NH-RSC60-50-26
@@ -4381,7 +4381,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：634；图片：6
+- 词数：716；图片：6
 
 ## /products/research-test/nh-rsc30-100-25.html
 - title（42）：30V/100A 高频开关整流柜 实验室电解工况专用｜NH-RSC30-100-25
@@ -4390,7 +4390,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30-100-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：708；图片：6
 
 ## /products/research-test/nh-rsc30000-0p02a-3.html
 - title（49）：PLC控制型核聚变实验整流电源 30kV/20mA 可定制｜NH-RSC30000-0.02A-3
@@ -4399,7 +4399,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-0p02a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：711；图片：6
 
 ## /products/research-test/nh-rsc3000-2a.html
 - title（34）：科研实验专用数字化整流电源 3kV/2A｜NH-RSC3000-2A
@@ -4408,7 +4408,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc3000-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/research-test/nh-rsc60-50-18.html
 - title（47）：3kW 高频开关整流电源 实验电源 60V/50A 连续满载运行｜NH-RSC60-50-18
@@ -4417,7 +4417,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：641；图片：6
+- 词数：723；图片：6
 
 ## /products/research-test/nh-rsc600-50-2.html
 - title（43）：电火花加工触摸屏控制整流电源柜 600V50A 成套供货｜NH-RSC600-50-2
@@ -4426,7 +4426,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc600-50-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc10000-1a.html
 - title（35）：加速器专用软启动整流电源 10kV/1A｜NH-RSC10000-1A
@@ -4435,7 +4435,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：705；图片：6
 
 ## /products/research-test/nh-rsc10000-0p2a-3.html
 - title（46）：10kV高压核聚变实验整流电源 200mA 高精度恒流｜NH-RSC10000-0.2A-3
@@ -4444,7 +4444,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-0p2a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc600-100.html
 - title（41）：电火花加工工艺600V100A恒压恒流可调整流电源装置｜NH-RSC600-100
@@ -4453,7 +4453,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc600-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/research-test/nh-rsc1500-10ma-2.html
 - title（47）：可编程型绝缘耐压试验整流电源 1.5kV/10mA 可定制｜NH-RSC1500-10mA-2
@@ -4462,7 +4462,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-10ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：709；图片：6
 
 ## /products/research-test/nh-rsc1500-0p5a.html
 - title（44）：电缆测试工艺1.5kV500mA恒压恒流可调整流电源装置｜NH-RSC1500-0.5A
@@ -4471,7 +4471,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1500-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/research-test/nh-rsc80000-1000ma.html
 - title（45）：核聚变实验直流整流电源 80kV1A PLC控制机型｜NH-RSC80000-1000mA
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：714；图片：6
 
 ## /products/research-test/nh-rsc5000-0p5a.html
 - title（40）：超导磁体工艺5kV500mA能量回馈整流电源装置｜NH-RSC5000-0.5A
@@ -4489,7 +4489,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc5000-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/research-test/nh-rsc30000-3a.html
 - title（36）：氙灯专用高功率因数整流电源 30kV/3A｜NH-RSC30000-3A
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc30000-3a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：700；图片：6
 
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25

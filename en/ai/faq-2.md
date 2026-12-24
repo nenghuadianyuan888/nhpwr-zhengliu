@@ -385,4 +385,4 @@ Series PWR, SCR, TRC are common; high-frequency or IGBT for tight ripple, thyris
 Source: https://zhengliu.nhpwr.com/en/scenes/aviation-ground-power/
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

@@ -1201,4 +1201,4 @@ Series HFR, ESS, SCR are common; high-frequency or IGBT for tight ripple, thyris
 Source: https://zhengliu.nhpwr.com/en/scenes/supercapacitor-charging/
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

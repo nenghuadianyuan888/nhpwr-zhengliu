@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1904-3267.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
+- 词数：429；图片：3
 
 ## /news/guide/guide-battery-3395-212.html
 - title（36）：22kW级直流屏操作电源整流装置：110V/200A怎么选 - 整流电源
@@ -1420,7 +1420,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-0960-1305.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：432；图片：3
+- 词数：436；图片：3
 
 ## /news/guide/guide-h2-1616-1021.html
 - title（34）：水电解制氢整流电源怎么选（功率余量（老整流柜改造）篇） - 整流电源
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1490-4033.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- 词数：433；图片：3
 
 ## /news/guide/guide-pcb-1963-9065.html
 - title（42）：PCB电镀电源工艺匹配：18V/800A IGBT水冷整流装置调试要点 - 整流电源
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1886-9503.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- 词数：433；图片：3
 
 ## /news/guide/guide-chlor-4852-9127.html
 - title（31）：24V5000A水冷整流电源 氯碱化工用高效整流 - 整流电源
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1000-2397.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
+- 词数：438；图片：3
 
 ## /news/guide/guide-ec-4571-9847.html
 - title（30）：12V150A智能整流电源 污水处理用高效整流 - 整流电源
@@ -4138,7 +4138,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1480-1021.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：432；图片：3
+- 词数：436；图片：3
 
 ## /news/guide/guide-plating-3319-6858.html
 - title（37）：合金电镀电源工艺匹配：12V/1500A 脉冲整流器调试要点 - 整流电源
@@ -4501,4 +4501,4 @@
 - 词数：415；图片：3
 
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25

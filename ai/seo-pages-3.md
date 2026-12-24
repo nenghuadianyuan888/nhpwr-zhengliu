@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/buying/buying-alu-1114-9592.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
+- 词数：431；图片：3
 
 ## /news/buying/buying-battery-4849-5948.html
 - title（31）：水冷整流电源机 24V 3000A 热处理一体机 - 整流电源
@@ -1015,7 +1015,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/buying/buying-alu-1269-6260.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：426；图片：3
+- 词数：430；图片：3
 
 ## /news/buying/buying-plating-1479-3653.html
 - title（38）：买五金电镀整流电源前，验收与老化试验（高湿酸雾车间）要写进合同 - 整流电源
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/buying/buying-alu-1264-6856.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
+- 词数：431；图片：3
 
 ## /news/buying/buying-battery-6366-4727.html
 - title（26）：充电整流电源 12V30A 储能定制款 - 整流电源
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/buying/buying-alu-0969-3856.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：426；图片：3
+- 词数：430；图片：3
 
 ## /news/buying/buying-battery-5318-3229.html
 - title（30）：三相整流电源机 220V 30A 直流屏一体机 - 整流电源
@@ -3940,7 +3940,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/buying/buying-alu-1124-901.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
+- 词数：428；图片：3
 
 ## /news/buying/buying-battery-6784-3853.html
 - title（29）：机床直流整流电源 24V 30A 整流电源柜 - 整流电源
@@ -4039,7 +4039,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/buying/buying-alu-1419-3653.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：426；图片：3
+- 词数：430；图片：3
 
 ## /news/buying/buying-battery-1394-5679.html
 - title（37）：电池化成与充放电整流电源采购：备件与售后响应（多槽并联产线） - 整流电源
@@ -4501,4 +4501,4 @@
 - 词数：465；图片：3
 
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25

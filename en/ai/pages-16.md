@@ -1001,4 +1001,4 @@
 - /news/buying/buying-battery-5048-8196.html（news）
 - /news/case/case-battery-5049-778.html（news）
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

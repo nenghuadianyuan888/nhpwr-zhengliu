@@ -7,7 +7,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-300-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc48-500.html
 - title（61）：NH-TRC48-500 24 kW 48 V / 500 A Traction &amp; Heavy-Industry
@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1096；图片：6
+- 词数：1232；图片：6
 
 ## /products/traction-heavy/nh-trc24-3000-3.html
 - title（65）：NH-TRC24-3000-3 72 kW 24 V / 3000 A Traction &amp; Heavy-Industry
@@ -25,7 +25,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1257；图片：6
 
 ## /products/traction-heavy/nh-trc315-500-2.html
 - title（66）：NH-TRC315-500-2 158 kW 315 V / 500 A Traction &amp; Heavy-Industry
@@ -34,7 +34,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc600-2000-2.html
 - title（48）：NH-TRC600-2000-2 1200 kW 600 V / 2000 A Traction
@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1095；图片：6
+- 词数：1228；图片：6
 
 ## /products/traction-heavy/nh-trc600-2000-6.html
 - title（52）：NH-TRC600-2000-6 600 V 2000 A aviation GPU rectifier
@@ -52,7 +52,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1206；图片：6
 
 ## /products/traction-heavy/nh-trc400-200-2.html
 - title（65）：NH-TRC400-200-2 80 kW 400 V / 200 A Traction &amp; Heavy-Industry
@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1245；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-11.html
 - title（58）：NH-TRC110-200-11 110 V 200 A magnetic separation rectifier
@@ -70,7 +70,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-12.html
 - title（56）：NH-TRC90-300-12 90 V 300 A magnetic separation rectifier
@@ -79,7 +79,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc500-1000-7.html
 - title（59）：NH-TRC500-1000-7 500 V 1000 A magnetic separation rectifier
@@ -88,7 +88,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1206；图片：6
 
 ## /products/traction-heavy/nh-trc110-1000-10.html
 - title（53）：NH-TRC110-1000-10 110 V 1000 A aviation GPU rectifier
@@ -97,16 +97,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/page-10.html
-- title（80）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 10 - Nenghua Power
+- title（63）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.10 |
 - description（158）：Page 10. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by po
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 10
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1775；图片：51
+- 词数：1758；图片：51
 
 ## /products/traction-heavy/nh-trc500-1000-12.html
 - title（56）：NH-TRC500-1000-12 500 V 1000 A lifting magnets rectifier
@@ -115,7 +115,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc1500-1000-3.html
 - title（54）：NH-TRC1500-1000-3 1500 V 1000 A aviation GPU rectifier
@@ -124,7 +124,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1083；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-9.html
 - title（50）：NH-TRC24-2000-9 24 V 2000 A EM vibration rectifier
@@ -133,7 +133,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc500-500-9.html
 - title（53）：NH-TRC500-500-9 500 V 500 A lifting magnets rectifier
@@ -142,7 +142,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc48-800.html
 - title（63）：NH-TRC48-800 38.4 kW 48 V / 800 A Traction &amp; Heavy-Industry
@@ -151,7 +151,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1245；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-15.html
 - title（56）：NH-TRC90-300-15 90 V 300 A magnetic separation rectifier
@@ -160,7 +160,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc750-300-4.html
 - title（66）：NH-TRC750-300-4 225 kW 750 V / 300 A Traction &amp; Heavy-Industry
@@ -169,16 +169,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc3000-500.html
-- title（67）：NH-TRC3000-500 1500 kW 3000 V / 500 A Traction &amp; Heavy-Industry
+- title（46）：NH-TRC3000-500 1500 kW 3000 V / 500 A Traction
 - description（142）：NH-TRC3000-500 1500 kW 3000 V / 500 A Traction &amp; Heavy-Industry: 1500 kW, 3000 V, 500 A, 12-pulse rectification, ripple ≤1.5%, air-cooled.
 - h1：1500 kW 3000 V / 500 A Traction &amp; Heavy-Industry Electromagnet Rectifiers (NH-TRC3000-500)
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc3000-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1230；图片：6
 
 ## /products/traction-heavy/nh-trc600-1000.html
 - title（66）：NH-TRC600-1000 600 kW 600 V / 1000 A Traction &amp; Heavy-Industry
@@ -187,7 +187,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc110-1500-8.html
 - title（59）：NH-TRC110-1500-8 110 V 1500 A magnetic separation rectifier
@@ -196,7 +196,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1217；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-11.html
 - title（54）：NH-TRC315-800-11 315 V 800 A lifting magnets rectifier
@@ -205,7 +205,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc500-500-6.html
 - title（53）：NH-TRC500-500-6 500 V 500 A lifting magnets rectifier
@@ -214,7 +214,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1209；图片：6
 
 ## /products/traction-heavy/nh-trc315-2000-10.html
 - title（56）：NH-TRC315-2000-10 315 V 2000 A lifting magnets rectifier
@@ -223,7 +223,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1230；图片：6
 
 ## /products/traction-heavy/nh-trc48-100.html
 - title（62）：NH-TRC48-100 4.8 kW 48 V / 100 A Traction &amp; Heavy-Industry
@@ -232,7 +232,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc750-300-3.html
 - title（66）：NH-TRC750-300-3 225 kW 750 V / 300 A Traction &amp; Heavy-Industry
@@ -241,7 +241,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-4.html
 - title（66）：NH-TRC315-800-4 252 kW 315 V / 800 A Traction &amp; Heavy-Industry
@@ -250,7 +250,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/nh-trc24-3000-7.html
 - title（50）：NH-TRC24-3000-7 24 V 3000 A EM vibration rectifier
@@ -259,7 +259,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc110-100-7.html
 - title（50）：NH-TRC110-100-7 110 V 100 A EM vibration rectifier
@@ -268,7 +268,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-100-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1203；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-8.html
 - title（57）：NH-TRC315-800-8 315 V 800 A magnetic separation rectifier
@@ -277,7 +277,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc110-2000-4.html
 - title（47）：NH-TRC110-2000-4 220 kW 110 V / 2000 A Traction
@@ -286,7 +286,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc500-1000-10.html
 - title（56）：NH-TRC500-1000-10 500 V 1000 A lifting magnets rectifier
@@ -295,7 +295,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc400-100-4.html
 - title（46）：NH-TRC400-100-4 400 V 100 A traction rectifier
@@ -304,7 +304,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-3.html
 - title（65）：NH-TRC110-200-3 22 kW 110 V / 200 A Traction &amp; Heavy-Industry
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc110-3000-7.html
 - title（51）：NH-TRC110-3000-7 110 V 3000 A EM stirring rectifier
@@ -322,7 +322,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc315-1000-6.html
 - title（51）：NH-TRC315-1000-6 315 V 1000 A EM stirring rectifier
@@ -331,7 +331,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1086；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc110-1000-4.html
 - title（47）：NH-TRC110-1000-4 110 kW 110 V / 1000 A Traction
@@ -340,7 +340,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc110-200.html
 - title（63）：NH-TRC110-200 22 kW 110 V / 200 A Traction &amp; Heavy-Industry
@@ -349,7 +349,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc1500-500-4.html
 - title（48）：NH-TRC1500-500-4 1500 V 500 A traction rectifier
@@ -358,7 +358,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc315-200-2.html
 - title（65）：NH-TRC315-200-2 63 kW 315 V / 200 A Traction &amp; Heavy-Industry
@@ -367,7 +367,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc500-500-8.html
 - title（57）：NH-TRC500-500-8 500 V 500 A magnetic separation rectifier
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc24-10-2.html
 - title（63）：NH-TRC24-10-2 0.24 kW 24 V / 10 A Traction &amp; Heavy-Industry
@@ -385,7 +385,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc500-500-2.html
 - title（66）：NH-TRC500-500-2 250 kW 500 V / 500 A Traction &amp; Heavy-Industry
@@ -394,7 +394,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc220-1000-7.html
 - title（55）：NH-TRC220-1000-7 220 V 1000 A lifting magnets rectifier
@@ -403,7 +403,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc315-500-7.html
 - title（57）：NH-TRC315-500-7 315 V 500 A magnetic separation rectifier
@@ -412,7 +412,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc750-500-4.html
 - title（66）：NH-TRC750-500-4 375 kW 750 V / 500 A Traction &amp; Heavy-Industry
@@ -421,7 +421,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc600-300-5.html
 - title（49）：NH-TRC600-300-5 600 V 300 A shore power rectifier
@@ -430,7 +430,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc600-500-5.html
 - title（46）：NH-TRC600-500-5 600 V 500 A traction rectifier
@@ -439,7 +439,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-13.html
 - title（49）：NH-TRC220-1500-13 220 V 1500 A traction rectifier
@@ -448,7 +448,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-17.html
 - title（58）：NH-TRC220-100-17 220 V 100 A magnetic separation rectifier
@@ -457,7 +457,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc220-500-6.html
 - title（46）：NH-TRC220-500-6 220 V 500 A traction rectifier
@@ -466,7 +466,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc750-500-8.html
 - title（47）：NH-TRC750-500-8 750 V 500 A DC drives rectifier
@@ -475,7 +475,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc24-200-2.html
 - title（55）：NH-TRC24-200-2 24 V 200 A magnetic separation rectifier
@@ -484,7 +484,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc220-200-2.html
 - title（65）：NH-TRC220-200-2 44 kW 220 V / 200 A Traction &amp; Heavy-Industry
@@ -493,7 +493,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc220-800-3.html
 - title（66）：NH-TRC220-800-3 176 kW 220 V / 800 A Traction &amp; Heavy-Industry
@@ -502,7 +502,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-800-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc3000-200-2.html
 - title（51）：NH-TRC3000-200-2 3000 V 200 A shore power rectifier
@@ -511,7 +511,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc3000-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc600-1000-4.html
 - title（48）：NH-TRC600-1000-4 600 V 1000 A traction rectifier
@@ -520,7 +520,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1083；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc1500-300-2.html
 - title（47）：NH-TRC1500-300-2 450 kW 1500 V / 300 A Traction
@@ -529,7 +529,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc110-1000-14.html
 - title（53）：NH-TRC110-1000-14 110 V 1000 A EM vibration rectifier
@@ -538,7 +538,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc315-500-8.html
 - title（50）：NH-TRC315-500-8 315 V 500 A EM vibration rectifier
@@ -547,7 +547,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc48-800-6.html
 - title（51）：NH-TRC48-800-6 48 V 800 A lifting magnets rectifier
@@ -556,7 +556,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-800-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc500-800-2.html
 - title（53）：NH-TRC500-800-2 500 V 800 A lifting magnets rectifier
@@ -565,7 +565,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc30-500-14.html
 - title（48）：NH-TRC30-500-14 30 V 500 A EM stirring rectifier
@@ -574,7 +574,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc24-800-2.html
 - title（65）：NH-TRC24-800-2 19.2 kW 24 V / 800 A Traction &amp; Heavy-Industry
@@ -583,7 +583,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1238；图片：6
 
 ## /products/traction-heavy/nh-trc24-3000-6.html
 - title（49）：NH-TRC24-3000-6 24 V 3000 A EM stirring rectifier
@@ -592,7 +592,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-5.html
 - title（57）：NH-TRC110-200-5 110 V 200 A magnetic separation rectifier
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc1000-1000-3.html
 - title（50）：NH-TRC1000-1000-3 1000 V 1000 A traction rectifier
@@ -610,7 +610,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1069；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-12.html
 - title（58）：NH-TRC110-200-12 110 V 200 A magnetic separation rectifier
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-12.html
 - title（50）：NH-TRC24-2000-12 24 V 2000 A EM stirring rectifier
@@ -628,7 +628,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1217；图片：6
 
 ## /products/traction-heavy/nh-trc400-200-5.html
 - title（65）：NH-TRC400-200-5 80 kW 400 V / 200 A Traction &amp; Heavy-Industry
@@ -637,7 +637,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc315-300-4.html
 - title（49）：NH-TRC315-300-4 315 V 300 A EM stirring rectifier
@@ -646,7 +646,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc400-2000-3.html
 - title（47）：NH-TRC400-2000-3 800 kW 400 V / 2000 A Traction
@@ -655,7 +655,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1095；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc24-100-2.html
 - title（64）：NH-TRC24-100-2 2.4 kW 24 V / 100 A Traction &amp; Heavy-Industry
@@ -664,7 +664,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc220-1000-3.html
 - title（47）：NH-TRC220-1000-3 220 kW 220 V / 1000 A Traction
@@ -673,7 +673,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc110-100-8.html
 - title（47）：NH-TRC110-100-8 110 V 100 A DC drives rectifier
@@ -682,7 +682,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-100-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc110-100-5.html
 - title（49）：NH-TRC110-100-5 110 V 100 A EM stirring rectifier
@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-100-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-9.html
 - title（57）：NH-TRC220-100-9 220 V 100 A magnetic separation rectifier
@@ -700,7 +700,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc220-500-5.html
 - title（50）：NH-TRC220-500-5 220 V 500 A EM vibration rectifier
@@ -709,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc500-1000-6.html
 - title（47）：NH-TRC500-1000-6 500 kW 500 V / 1000 A Traction
@@ -718,7 +718,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc750-300-5.html
 - title（49）：NH-TRC750-300-5 750 V 300 A shore power rectifier
@@ -727,7 +727,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-16.html
 - title（58）：NH-TRC220-100-16 220 V 100 A magnetic separation rectifier
@@ -736,7 +736,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc1500-100-5.html
 - title（51）：NH-TRC1500-100-5 1500 V 100 A shore power rectifier
@@ -745,7 +745,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-100-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc45-300-6.html
 - title（47）：NH-TRC45-300-6 45 V 300 A EM stirring rectifier
@@ -754,7 +754,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc110-800.html
 - title（63）：NH-TRC110-800 88 kW 110 V / 800 A Traction &amp; Heavy-Industry
@@ -763,7 +763,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc440-500-4.html
 - title（47）：NH-TRC440-500-4 440 V 500 A DC drives rectifier
@@ -772,7 +772,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc440-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1086；图片：6
+- 词数：1232；图片：6
 
 ## /products/traction-heavy/nh-trc400-1000-7.html
 - title（49）：NH-TRC400-1000-7 400 V 1000 A DC drives rectifier
@@ -781,7 +781,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc400-300-3.html
 - title（66）：NH-TRC400-300-3 120 kW 400 V / 300 A Traction &amp; Heavy-Industry
@@ -790,7 +790,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1240；图片：6
 
 ## /products/traction-heavy/nh-trc24-3000-9.html
 - title（57）：NH-TRC24-3000-9 24 V 3000 A magnetic separation rectifier
@@ -799,7 +799,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-3000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1218；图片：6
 
 ## /products/traction-heavy/nh-trc30-500-2.html
 - title（47）：NH-TRC30-500-2 30 V 500 A EM stirring rectifier
@@ -808,7 +808,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc48-800-2.html
 - title（65）：NH-TRC48-800-2 38.4 kW 48 V / 800 A Traction &amp; Heavy-Industry
@@ -817,7 +817,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc220-300-6.html
 - title（47）：NH-TRC220-300-6 220 V 300 A DC drives rectifier
@@ -826,7 +826,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-300-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1218；图片：6
 
 ## /products/traction-heavy/nh-trc800-500.html
 - title（64）：NH-TRC800-500 400 kW 800 V / 500 A Traction &amp; Heavy-Industry
@@ -835,7 +835,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc800-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc750-50.html
 - title（63）：NH-TRC750-50 37.5 kW 750 V / 50 A Traction &amp; Heavy-Industry
@@ -844,7 +844,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1240；图片：6
 
 ## /products/traction-heavy/nh-trc110-300-14.html
 - title（50）：NH-TRC110-300-14 110 V 300 A EM stirring rectifier
@@ -853,7 +853,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-300-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-2.html
 - title（65）：NH-TRC24-2000-2 48 kW 24 V / 2000 A Traction &amp; Heavy-Industry
@@ -862,7 +862,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc2000-300-2.html
 - title（48）：NH-TRC2000-300-2 2000 V 300 A traction rectifier
@@ -871,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc2000-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc48-1500-2.html
 - title（65）：NH-TRC48-1500-2 72 kW 48 V / 1500 A Traction &amp; Heavy-Industry
@@ -880,7 +880,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc500-1500-16.html
 - title（50）：NH-TRC500-1500-16 500 V 1500 A DC drives rectifier
@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1500-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1217；图片：6
 
 ## /products/traction-heavy/nh-trc400-1000-3.html
 - title（47）：NH-TRC400-1000-3 400 kW 400 V / 1000 A Traction
@@ -898,7 +898,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1235；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-4.html
 - title（55）：NH-TRC90-300-4 90 V 300 A magnetic separation rectifier
@@ -907,7 +907,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc24-1000-4.html
 - title（49）：NH-TRC24-1000-4 24 V 1000 A EM stirring rectifier
@@ -916,7 +916,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1083；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc45-300-5.html
 - title（47）：NH-TRC45-300-5 45 V 300 A EM stirring rectifier
@@ -925,7 +925,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc1000-500-4.html
 - title（51）：NH-TRC1000-500-4 1000 V 500 A shore power rectifier
@@ -934,7 +934,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc220-200-3.html
 - title（65）：NH-TRC220-200-3 44 kW 220 V / 200 A Traction &amp; Heavy-Industry
@@ -943,7 +943,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc500-10-4.html
 - title（62）：NH-TRC500-10-4 5 kW 500 V / 10 A Traction &amp; Heavy-Industry
@@ -952,7 +952,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-10-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc315-100-5.html
 - title（57）：NH-TRC315-100-5 315 V 100 A magnetic separation rectifier
@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-100-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc750-300.html
 - title（64）：NH-TRC750-300 225 kW 750 V / 300 A Traction &amp; Heavy-Industry
@@ -970,7 +970,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1105；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-10.html
 - title（48）：NH-TRC220-1500-10 330 kW 220 V / 1500 A Traction
@@ -979,7 +979,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1101；图片：6
+- 词数：1234；图片：6
 
 ## /products/traction-heavy/nh-trc30-500-12.html
 - title（48）：NH-TRC30-500-12 30 V 500 A EM stirring rectifier
@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc500-100-6.html
 - title（57）：NH-TRC500-100-6 500 V 100 A magnetic separation rectifier
@@ -997,7 +997,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-100-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1069；图片：6
+- 词数：1205；图片：6
 
 ## /products/traction-heavy/nh-trc30-500.html
 - title（45）：NH-TRC30-500 30 V 500 A EM stirring rectifier
@@ -1006,7 +1006,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc1000-2000.html
 - title（48）：NH-TRC1000-2000 2000 kW 1000 V / 2000 A Traction
@@ -1015,7 +1015,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1095；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc110-100-2.html
 - title（65）：NH-TRC110-100-2 11 kW 110 V / 100 A Traction &amp; Heavy-Industry
@@ -1024,7 +1024,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1096；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc110-300-4.html
 - title（65）：NH-TRC110-300-4 33 kW 110 V / 300 A Traction &amp; Heavy-Industry
@@ -1033,7 +1033,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc110-10-2.html
 - title（64）：NH-TRC110-10-2 1.1 kW 110 V / 10 A Traction &amp; Heavy-Industry
@@ -1042,7 +1042,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc48-300-8.html
 - title（51）：NH-TRC48-300-8 48 V 300 A lifting magnets rectifier
@@ -1051,7 +1051,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-300-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc600-200-4.html
 - title（50）：NH-TRC600-200-4 600 V 200 A aviation GPU rectifier
@@ -1060,7 +1060,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc315-500.html
 - title（64）：NH-TRC315-500 158 kW 315 V / 500 A Traction &amp; Heavy-Industry
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1253；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-3.html
 - title（65）：NH-TRC24-2000-3 48 kW 24 V / 2000 A Traction &amp; Heavy-Industry
@@ -1078,7 +1078,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc440-1500.html
 - title（66）：NH-TRC440-1500 660 kW 440 V / 1500 A Traction &amp; Heavy-Industry
@@ -1087,7 +1087,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc440-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc1500-500-2.html
 - title（47）：NH-TRC1500-500-2 750 kW 1500 V / 500 A Traction
@@ -1096,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc220-300.html
 - title（63）：NH-TRC220-300 66 kW 220 V / 300 A Traction &amp; Heavy-Industry
@@ -1105,7 +1105,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc48-1500-4.html
 - title（53）：NH-TRC48-1500-4 48 V 1500 A lifting magnets rectifier
@@ -1114,7 +1114,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1218；图片：6
 
 ## /products/traction-heavy/nh-trc500-100-3.html
 - title（65）：NH-TRC500-100-3 50 kW 500 V / 100 A Traction &amp; Heavy-Industry
@@ -1123,7 +1123,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc110-2000-3.html
 - title（47）：NH-TRC110-2000-3 220 kW 110 V / 2000 A Traction
@@ -1132,7 +1132,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000.html
 - title（63）：NH-TRC24-2000 48 kW 24 V / 2000 A Traction &amp; Heavy-Industry
@@ -1141,7 +1141,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-5.html
 - title（55）：NH-TRC90-300-5 90 V 300 A magnetic separation rectifier
@@ -1150,16 +1150,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc315-100-2.html
-- title（67）：NH-TRC315-100-2 31.5 kW 315 V / 100 A Traction &amp; Heavy-Industry
+- title（46）：NH-TRC315-100-2 31.5 kW 315 V / 100 A Traction
 - description（140）：NH-TRC315-100-2 31.5 kW 315 V / 100 A Traction &amp; Heavy-Industry: 31.5 kW, 315 V, 100 A, 6-pulse rectification, ripple ≤1.5%, air-cooled.
 - h1：31.5 kW 315 V / 100 A Traction &amp; Heavy-Industry Electromagnet Rectifiers (NH-TRC315-100-2)
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc110-1500-7.html
 - title（51）：NH-TRC110-1500-7 110 V 1500 A shore power rectifier
@@ -1168,7 +1168,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc400-300-5.html
 - title（66）：NH-TRC400-300-5 120 kW 400 V / 300 A Traction &amp; Heavy-Industry
@@ -1177,7 +1177,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc110-300-11.html
 - title（58）：NH-TRC110-300-11 110 V 300 A magnetic separation rectifier
@@ -1186,7 +1186,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-300-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1212；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-12.html
 - title（58）：NH-TRC315-800-12 315 V 800 A magnetic separation rectifier
@@ -1195,7 +1195,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc400-200-6.html
 - title（47）：NH-TRC400-200-6 400 V 200 A DC drives rectifier
@@ -1204,7 +1204,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-200-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1211；图片：6
 
 ## /products/traction-heavy/nh-trc45-300-9.html
 - title（47）：NH-TRC45-300-9 45 V 300 A EM stirring rectifier
@@ -1213,7 +1213,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc315-100-6.html
 - title（49）：NH-TRC315-100-6 315 V 100 A EM stirring rectifier
@@ -1222,7 +1222,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-100-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc1500-100-2.html
 - title（47）：NH-TRC1500-100-2 150 kW 1500 V / 100 A Traction
@@ -1231,7 +1231,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1245；图片：6
 
 ## /products/traction-heavy/nh-trc220-2000-5.html
 - title（49）：NH-TRC220-2000-5 220 V 2000 A DC drives rectifier
@@ -1240,7 +1240,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-10.html
 - title（58）：NH-TRC220-100-10 220 V 100 A magnetic separation rectifier
@@ -1249,7 +1249,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc500-1000-4.html
 - title（47）：NH-TRC500-1000-4 500 kW 500 V / 1000 A Traction
@@ -1258,7 +1258,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1235；图片：6
 
 ## /products/traction-heavy/nh-trc110-800-2.html
 - title（65）：NH-TRC110-800-2 88 kW 110 V / 800 A Traction &amp; Heavy-Industry
@@ -1267,7 +1267,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc500-1500-3.html
 - title（47）：NH-TRC500-1500-3 750 kW 500 V / 1500 A Traction
@@ -1276,7 +1276,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc315-500-5.html
 - title（50）：NH-TRC315-500-5 315 V 500 A EM vibration rectifier
@@ -1285,7 +1285,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc600-300-4.html
 - title（49）：NH-TRC600-300-4 600 V 300 A shore power rectifier
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1086；图片：6
+- 词数：1228；图片：6
 
 ## /products/traction-heavy/nh-trc48-200-3.html
 - title（51）：NH-TRC48-200-3 48 V 200 A lifting magnets rectifier
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc500-100-8.html
 - title（50）：NH-TRC500-100-8 500 V 100 A EM vibration rectifier
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-100-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1211；图片：6
 
 ## /products/traction-heavy/nh-trc600-200-3.html
 - title（66）：NH-TRC600-200-3 120 kW 600 V / 200 A Traction &amp; Heavy-Industry
@@ -1321,7 +1321,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1105；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc600-200-6.html
 - title（46）：NH-TRC600-200-6 600 V 200 A traction rectifier
@@ -1330,7 +1330,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-200-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-3.html
 - title（47）：NH-TRC220-1500-3 330 kW 220 V / 1500 A Traction
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc400-1000-8.html
 - title（59）：NH-TRC400-1000-8 400 V 1000 A magnetic separation rectifier
@@ -1348,7 +1348,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc110-1500-3.html
 - title（47）：NH-TRC110-1500-3 165 kW 110 V / 1500 A Traction
@@ -1357,7 +1357,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1101；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc110-1500.html
 - title（66）：NH-TRC110-1500 165 kW 110 V / 1500 A Traction &amp; Heavy-Industry
@@ -1366,7 +1366,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc1000-200.html
 - title（66）：NH-TRC1000-200 200 kW 1000 V / 200 A Traction &amp; Heavy-Industry
@@ -1375,7 +1375,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1105；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc315-2000-8.html
 - title（55）：NH-TRC315-2000-8 315 V 2000 A lifting magnets rectifier
@@ -1384,7 +1384,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-2000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc220-500.html
 - title（64）：NH-TRC220-500 110 kW 220 V / 500 A Traction &amp; Heavy-Industry
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc500-100-7.html
 - title（57）：NH-TRC500-100-7 500 V 100 A magnetic separation rectifier
@@ -1402,7 +1402,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-100-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1212；图片：6
 
 ## /products/traction-heavy/nh-trc45-300-7.html
 - title（47）：NH-TRC45-300-7 45 V 300 A EM stirring rectifier
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc110-2000.html
 - title（66）：NH-TRC110-2000 220 kW 110 V / 2000 A Traction &amp; Heavy-Industry
@@ -1420,7 +1420,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc48-1000-3.html
 - title（57）：NH-TRC48-1000-3 48 V 1000 A magnetic separation rectifier
@@ -1429,16 +1429,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/page-12.html
-- title（80）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 12 - Nenghua Power
+- title（63）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.12 |
 - description（158）：Page 12. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by po
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 12
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-12.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1772；图片：51
+- 词数：1755；图片：51
 
 ## /products/traction-heavy/nh-trc500-1500-17.html
 - title（53）：NH-TRC500-1500-17 500 V 1500 A EM vibration rectifier
@@ -1447,7 +1447,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1500-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc315-2000-7.html
 - title（52）：NH-TRC315-2000-7 315 V 2000 A EM vibration rectifier
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc220-3000-4.html
 - title（59）：NH-TRC220-3000-4 220 V 3000 A magnetic separation rectifier
@@ -1465,7 +1465,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc110-500-4.html
 - title（53）：NH-TRC110-500-4 110 V 500 A lifting magnets rectifier
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc110-500-6.html
 - title（57）：NH-TRC110-500-6 110 V 500 A magnetic separation rectifier
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1218；图片：6
 
 ## /products/traction-heavy/nh-trc400-1500-6.html
 - title（55）：NH-TRC400-1500-6 400 V 1500 A lifting magnets rectifier
@@ -1492,7 +1492,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-1500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc220-800.html
 - title（64）：NH-TRC220-800 176 kW 220 V / 800 A Traction &amp; Heavy-Industry
@@ -1501,7 +1501,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1235；图片：6
 
 ## /products/traction-heavy/nh-trc750-1500-9.html
 - title（52）：NH-TRC750-1500-9 750 V 1500 A aviation GPU rectifier
@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc45-300-8.html
 - title（47）：NH-TRC45-300-8 45 V 300 A EM stirring rectifier
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc220-3000-3.html
 - title（59）：NH-TRC220-3000-3 220 V 3000 A magnetic separation rectifier
@@ -1528,7 +1528,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc600-500.html
 - title（64）：NH-TRC600-500 300 kW 600 V / 500 A Traction &amp; Heavy-Industry
@@ -1537,7 +1537,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc440-500-3.html
 - title（47）：NH-TRC440-500-3 440 V 500 A DC drives rectifier
@@ -1546,7 +1546,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc440-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc24-100.html
 - title（62）：NH-TRC24-100 2.4 kW 24 V / 100 A Traction &amp; Heavy-Industry
@@ -1555,7 +1555,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc500-200-2.html
 - title（66）：NH-TRC500-200-2 100 kW 500 V / 200 A Traction &amp; Heavy-Industry
@@ -1564,7 +1564,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1240；图片：6
 
 ## /products/traction-heavy/nh-trc500-100-10.html
 - title（58）：NH-TRC500-100-10 500 V 100 A magnetic separation rectifier
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-100-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1211；图片：6
 
 ## /products/traction-heavy/nh-trc500-500.html
 - title（64）：NH-TRC500-500 250 kW 500 V / 500 A Traction &amp; Heavy-Industry
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1232；图片：6
 
 ## /products/traction-heavy/nh-trc45-300-10.html
 - title（48）：NH-TRC45-300-10 45 V 300 A EM stirring rectifier
@@ -1591,7 +1591,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc110-300-13.html
 - title（58）：NH-TRC110-300-13 110 V 300 A magnetic separation rectifier
@@ -1600,7 +1600,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-300-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-7.html
 - title（66）：NH-TRC315-800-7 252 kW 315 V / 800 A Traction &amp; Heavy-Industry
@@ -1609,16 +1609,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/page-6.html
-- title（79）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 6 - Nenghua Power
+- title（62）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.6 |
 - description（158）：Page 6. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by pow
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 6
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2020；图片：51
+- 词数：2003；图片：51
 
 ## /products/traction-heavy/nh-trc400-300-9.html
 - title（57）：NH-TRC400-300-9 400 V 300 A magnetic separation rectifier
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-24.html
 - title（58）：NH-TRC220-100-24 220 V 100 A magnetic separation rectifier
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc500-500-11.html
 - title（48）：NH-TRC500-500-11 500 V 500 A DC drives rectifier
@@ -1645,7 +1645,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1091；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc24-800-4.html
 - title（55）：NH-TRC24-800-4 24 V 800 A magnetic separation rectifier
@@ -1654,7 +1654,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc110-800-7.html
 - title（57）：NH-TRC110-800-7 110 V 800 A magnetic separation rectifier
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-800-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc400-2000-9.html
 - title（52）：NH-TRC400-2000-9 400 V 2000 A aviation GPU rectifier
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc315-100.html
 - title（65）：NH-TRC315-100 31.5 kW 315 V / 100 A Traction &amp; Heavy-Industry
@@ -1681,7 +1681,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1105；图片：6
+- 词数：1247；图片：6
 
 ## /products/traction-heavy/nh-trc30-500-7.html
 - title（47）：NH-TRC30-500-7 30 V 500 A EM stirring rectifier
@@ -1690,7 +1690,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc220-200-6.html
 - title（49）：NH-TRC220-200-6 220 V 200 A shore power rectifier
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-200-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-10.html
 - title（56）：NH-TRC90-300-10 90 V 300 A magnetic separation rectifier
@@ -1708,16 +1708,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc315-300-2.html
-- title（67）：NH-TRC315-300-2 94.5 kW 315 V / 300 A Traction &amp; Heavy-Industry
+- title（46）：NH-TRC315-300-2 94.5 kW 315 V / 300 A Traction
 - description（140）：NH-TRC315-300-2 94.5 kW 315 V / 300 A Traction &amp; Heavy-Industry: 94.5 kW, 315 V, 300 A, 6-pulse rectification, ripple ≤1.5%, air-cooled.
 - h1：94.5 kW 315 V / 300 A Traction &amp; Heavy-Industry Electromagnet Rectifiers (NH-TRC315-300-2)
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1247；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-8.html
 - title（57）：NH-TRC220-100-8 220 V 100 A magnetic separation rectifier
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc48-200-2.html
 - title（64）：NH-TRC48-200-2 9.6 kW 48 V / 200 A Traction &amp; Heavy-Industry
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc24-500-2.html
 - title（48）：NH-TRC24-500-2 24 V 500 A EM vibration rectifier
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1212；图片：6
 
 ## /products/traction-heavy/nh-trc220-800-2.html
 - title（66）：NH-TRC220-800-2 176 kW 220 V / 800 A Traction &amp; Heavy-Industry
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/nh-trc400-300-13.html
 - title（50）：NH-TRC400-300-13 400 V 300 A shore power rectifier
@@ -1762,16 +1762,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1212；图片：6
 
 ## /products/traction-heavy/nh-trc400-3000.html
-- title（67）：NH-TRC400-3000 1200 kW 400 V / 3000 A Traction &amp; Heavy-Industry
+- title（46）：NH-TRC400-3000 1200 kW 400 V / 3000 A Traction
 - description（142）：NH-TRC400-3000 1200 kW 400 V / 3000 A Traction &amp; Heavy-Industry: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤1.5%, air-cooled.
 - h1：1200 kW 400 V / 3000 A Traction &amp; Heavy-Industry Electromagnet Rectifiers (NH-TRC400-3000)
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc500-1500-6.html
 - title（47）：NH-TRC500-1500-6 750 kW 500 V / 1500 A Traction
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc400-800-6.html
 - title（53）：NH-TRC400-800-6 400 V 800 A lifting magnets rectifier
@@ -1789,7 +1789,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-800-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc48-3000.html
 - title（64）：NH-TRC48-3000 144 kW 48 V / 3000 A Traction &amp; Heavy-Industry
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/nh-trc315-200-4.html
 - title（65）：NH-TRC315-200-4 63 kW 315 V / 200 A Traction &amp; Heavy-Industry
@@ -1807,7 +1807,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1238；图片：6
 
 ## /products/traction-heavy/nh-trc45-300.html
 - title（45）：NH-TRC45-300 45 V 300 A EM stirring rectifier
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc400-100.html
 - title（63）：NH-TRC400-100 40 kW 400 V / 100 A Traction &amp; Heavy-Industry
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1096；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-11.html
 - title（48）：NH-TRC220-1500-11 330 kW 220 V / 1500 A Traction
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1238；图片：6
 
 ## /products/traction-heavy/nh-trc400-800-7.html
 - title（57）：NH-TRC400-800-7 400 V 800 A magnetic separation rectifier
@@ -1843,7 +1843,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-800-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1095；图片：6
+- 词数：1231；图片：6
 
 ## /products/traction-heavy/nh-trc500-1500-4.html
 - title（47）：NH-TRC500-1500-4 750 kW 500 V / 1500 A Traction
@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1238；图片：6
 
 ## /products/traction-heavy/nh-trc500-300-2.html
 - title（66）：NH-TRC500-300-2 150 kW 500 V / 300 A Traction &amp; Heavy-Industry
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1232；图片：6
 
 ## /products/traction-heavy/nh-trc110-100-3.html
 - title（65）：NH-TRC110-100-3 11 kW 110 V / 100 A Traction &amp; Heavy-Industry
@@ -1870,7 +1870,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc400-800-3.html
 - title（66）：NH-TRC400-800-3 320 kW 400 V / 800 A Traction &amp; Heavy-Industry
@@ -1879,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-800-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1091；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc400-200-8.html
 - title（49）：NH-TRC400-200-8 400 V 200 A EM stirring rectifier
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-200-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc600-2000-8.html
 - title（52）：NH-TRC600-2000-8 600 V 2000 A aviation GPU rectifier
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-2000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc1500-200-4.html
 - title（48）：NH-TRC1500-200-4 1500 V 200 A traction rectifier
@@ -1906,7 +1906,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1217；图片：6
 
 ## /products/traction-heavy/nh-trc220-100.html
 - title（63）：NH-TRC220-100 22 kW 220 V / 100 A Traction &amp; Heavy-Industry
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc110-1500-9.html
 - title（51）：NH-TRC110-1500-9 110 V 1500 A EM stirring rectifier
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc400-1000-4.html
 - title（47）：NH-TRC400-1000-4 400 kW 400 V / 1000 A Traction
@@ -1933,16 +1933,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1238；图片：6
 
 ## /products/traction-heavy/page-8.html
-- title（79）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 8 - Nenghua Power
+- title（62）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.8 |
 - description（158）：Page 8. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by pow
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 8
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1779；图片：51
+- 词数：1762；图片：51
 
 ## /products/traction-heavy/nh-trc2000-1000-2.html
 - title（50）：NH-TRC2000-1000-2 2000 kW 2000 V / 1000 A Traction
@@ -1951,7 +1951,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc2000-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1095；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc220-800-4.html
 - title（66）：NH-TRC220-800-4 176 kW 220 V / 800 A Traction &amp; Heavy-Industry
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc48-800-3.html
 - title（65）：NH-TRC48-800-3 38.4 kW 48 V / 800 A Traction &amp; Heavy-Industry
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-800-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1250；图片：6
 
 ## /products/traction-heavy/nh-trc24-300-4.html
 - title（55）：NH-TRC24-300-4 24 V 300 A magnetic separation rectifier
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc400-800-5.html
 - title（50）：NH-TRC400-800-5 400 V 800 A EM vibration rectifier
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1083；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-20.html
 - title（58）：NH-TRC220-100-20 220 V 100 A magnetic separation rectifier
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc1500-200-3.html
 - title（48）：NH-TRC1500-200-3 1500 V 200 A traction rectifier
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1218；图片：6
 
 ## /products/traction-heavy/nh-trc110-2000-2.html
 - title（47）：NH-TRC110-2000-2 220 kW 110 V / 2000 A Traction
@@ -2014,7 +2014,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1101；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-10.html
 - title（51）：NH-TRC24-2000-10 24 V 2000 A EM vibration rectifier
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc1000-500.html
 - title（66）：NH-TRC1000-500 500 kW 1000 V / 500 A Traction &amp; Heavy-Industry
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1253；图片：6
 
 ## /products/traction-heavy/nh-trc315-1000-5.html
 - title（52）：NH-TRC315-1000-5 315 V 1000 A EM vibration rectifier
@@ -2041,7 +2041,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc315-1000-7.html
 - title（59）：NH-TRC315-1000-7 315 V 1000 A magnetic separation rectifier
@@ -2050,7 +2050,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-14.html
 - title（52）：NH-TRC220-1500-14 220 V 1500 A shore power rectifier
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1209；图片：6
 
 ## /products/traction-heavy/nh-trc315-500-6.html
 - title（57）：NH-TRC315-500-6 315 V 500 A magnetic separation rectifier
@@ -2068,7 +2068,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc400-100-2.html
 - title（65）：NH-TRC400-100-2 40 kW 400 V / 100 A Traction &amp; Heavy-Industry
@@ -2077,7 +2077,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1250；图片：6
 
 ## /products/traction-heavy/nh-trc750-500-10.html
 - title（50）：NH-TRC750-500-10 750 V 500 A shore power rectifier
@@ -2086,7 +2086,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1217；图片：6
 
 ## /products/traction-heavy/nh-trc400-300-15.html
 - title（51）：NH-TRC400-300-15 400 V 300 A EM vibration rectifier
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-18.html
 - title（56）：NH-TRC90-300-18 90 V 300 A magnetic separation rectifier
@@ -2104,7 +2104,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-18.html
 - title（58）：NH-TRC110-200-18 110 V 200 A magnetic separation rectifier
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1212；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-4.html
 - title（47）：NH-TRC220-1500-4 330 kW 220 V / 1500 A Traction
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1101；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-18.html
 - title（49）：NH-TRC220-1500-18 220 V 1500 A traction rectifier
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-2.html
 - title（65）：NH-TRC220-100-2 22 kW 220 V / 100 A Traction &amp; Heavy-Industry
@@ -2140,16 +2140,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc750-1500.html
-- title（67）：NH-TRC750-1500 1125 kW 750 V / 1500 A Traction &amp; Heavy-Industry
+- title（46）：NH-TRC750-1500 1125 kW 750 V / 1500 A Traction
 - description（142）：NH-TRC750-1500 1125 kW 750 V / 1500 A Traction &amp; Heavy-Industry: 1125 kW, 750 V, 1500 A, 12-pulse rectification, ripple ≤1.5%, air-cooled.
 - h1：1125 kW 750 V / 1500 A Traction &amp; Heavy-Industry Electromagnet Rectifiers (NH-TRC750-1500)
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1247；图片：6
 
 ## /products/traction-heavy/nh-trc48-300-5.html
 - title（51）：NH-TRC48-300-5 48 V 300 A lifting magnets rectifier
@@ -2158,7 +2158,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1083；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc48-800-4.html
 - title（51）：NH-TRC48-800-4 48 V 800 A lifting magnets rectifier
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc750-50-2.html
 - title（65）：NH-TRC750-50-2 37.5 kW 750 V / 50 A Traction &amp; Heavy-Industry
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-50-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1250；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-7.html
 - title（57）：NH-TRC110-200-7 110 V 200 A magnetic separation rectifier
@@ -2185,7 +2185,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1231；图片：6
 
 ## /products/traction-heavy/nh-trc30-500-10.html
 - title（48）：NH-TRC30-500-10 30 V 500 A EM stirring rectifier
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc220-500-3.html
 - title（66）：NH-TRC220-500-3 110 kW 220 V / 500 A Traction &amp; Heavy-Industry
@@ -2203,7 +2203,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc110-1000-8.html
 - title（55）：NH-TRC110-1000-8 110 V 1000 A lifting magnets rectifier
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc750-1500-10.html
 - title（52）：NH-TRC750-1500-10 750 V 1500 A shore power rectifier
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc3000-300.html
 - title（66）：NH-TRC3000-300 900 kW 3000 V / 300 A Traction &amp; Heavy-Industry
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc3000-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc220-300-2.html
 - title（65）：NH-TRC220-300-2 66 kW 220 V / 300 A Traction &amp; Heavy-Industry
@@ -2239,7 +2239,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc750-1500-3.html
 - title（48）：NH-TRC750-1500-3 1125 kW 750 V / 1500 A Traction
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1245；图片：6
 
 ## /products/traction-heavy/nh-trc750-500-2.html
 - title（66）：NH-TRC750-500-2 375 kW 750 V / 500 A Traction &amp; Heavy-Industry
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc400-300-6.html
 - title（66）：NH-TRC400-300-6 120 kW 400 V / 300 A Traction &amp; Heavy-Industry
@@ -2266,7 +2266,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/nh-trc30-500-13.html
 - title（48）：NH-TRC30-500-13 30 V 500 A EM stirring rectifier
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc500-500-10.html
 - title（58）：NH-TRC500-500-10 500 V 500 A magnetic separation rectifier
@@ -2284,7 +2284,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc315-200-6.html
 - title（50）：NH-TRC315-200-6 315 V 200 A EM vibration rectifier
@@ -2293,7 +2293,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-200-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc600-200-5.html
 - title（49）：NH-TRC600-200-5 600 V 200 A shore power rectifier
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1217；图片：6
 
 ## /products/traction-heavy/nh-trc500-10-3.html
 - title（62）：NH-TRC500-10-3 5 kW 500 V / 10 A Traction &amp; Heavy-Industry
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc110-500-5.html
 - title（57）：NH-TRC110-500-5 110 V 500 A magnetic separation rectifier
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc220-200.html
 - title（63）：NH-TRC220-200 44 kW 220 V / 200 A Traction &amp; Heavy-Industry
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-14.html
 - title（56）：NH-TRC90-300-14 90 V 300 A magnetic separation rectifier
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1227；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-5.html
 - title（66）：NH-TRC315-800-5 252 kW 315 V / 800 A Traction &amp; Heavy-Industry
@@ -2347,16 +2347,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/page-2.html
-- title（79）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 2 - Nenghua Power
+- title（62）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.2 |
 - description（158）：Page 2. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by pow
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 2
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2019；图片：51
+- 词数：2002；图片：51
 
 ## /products/traction-heavy/nh-trc600-300.html
 - title（64）：NH-TRC600-300 180 kW 600 V / 300 A Traction &amp; Heavy-Industry
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1254；图片：6
 
 ## /products/traction-heavy/nh-trc24-3000-2.html
 - title（65）：NH-TRC24-3000-2 72 kW 24 V / 3000 A Traction &amp; Heavy-Industry
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1096；图片：6
+- 词数：1238；图片：6
 
 ## /products/traction-heavy/nh-trc500-1000-8.html
 - title（55）：NH-TRC500-1000-8 500 V 1000 A lifting magnets rectifier
@@ -2383,7 +2383,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1082；图片：6
+- 词数：1218；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-13.html
 - title（50）：NH-TRC24-2000-13 24 V 2000 A EM stirring rectifier
@@ -2392,7 +2392,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1083；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc110-500-3.html
 - title（65）：NH-TRC110-500-3 55 kW 110 V / 500 A Traction &amp; Heavy-Industry
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc110-300-5.html
 - title（65）：NH-TRC110-300-5 33 kW 110 V / 300 A Traction &amp; Heavy-Industry
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1096；图片：6
+- 词数：1229；图片：6
 
 ## /products/traction-heavy/nh-trc315-2000-5.html
 - title（47）：NH-TRC315-2000-5 630 kW 315 V / 2000 A Traction
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/nh-trc1500-100-6.html
 - title（48）：NH-TRC1500-100-6 1500 V 100 A traction rectifier
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-100-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc600-2000-5.html
 - title（52）：NH-TRC600-2000-5 600 V 2000 A aviation GPU rectifier
@@ -2437,7 +2437,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc400-500.html
 - title（64）：NH-TRC400-500 200 kW 400 V / 500 A Traction &amp; Heavy-Industry
@@ -2446,7 +2446,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/nh-trc220-10.html
 - title（62）：NH-TRC220-10 2.2 kW 220 V / 10 A Traction &amp; Heavy-Industry
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc48-1000-2.html
 - title（65）：NH-TRC48-1000-2 48 kW 48 V / 1000 A Traction &amp; Heavy-Industry
@@ -2464,7 +2464,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc600-3000-2.html
 - title（51）：NH-TRC600-3000-2 600 V 3000 A shore power rectifier
@@ -2473,7 +2473,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc110-100.html
 - title（63）：NH-TRC110-100 11 kW 110 V / 100 A Traction &amp; Heavy-Industry
@@ -2482,7 +2482,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1245；图片：6
 
 ## /products/traction-heavy/nh-trc110-1000.html
 - title（66）：NH-TRC110-1000 110 kW 110 V / 1000 A Traction &amp; Heavy-Industry
@@ -2491,7 +2491,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc24-10-3.html
 - title（63）：NH-TRC24-10-3 0.24 kW 24 V / 10 A Traction &amp; Heavy-Industry
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc750-1500-8.html
 - title（48）：NH-TRC750-1500-8 750 V 1500 A traction rectifier
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/traction-heavy/nh-trc500-300-4.html
 - title（57）：NH-TRC500-300-4 500 V 300 A magnetic separation rectifier
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc24-800.html
 - title（63）：NH-TRC24-800 19.2 kW 24 V / 800 A Traction &amp; Heavy-Industry
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-800.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1240；图片：6
 
 ## /products/traction-heavy/nh-trc315-300.html
 - title（65）：NH-TRC315-300 94.5 kW 315 V / 300 A Traction &amp; Heavy-Industry
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1096；图片：6
+- 词数：1232；图片：6
 
 ## /products/traction-heavy/nh-trc400-2000.html
 - title（66）：NH-TRC400-2000 800 kW 400 V / 2000 A Traction &amp; Heavy-Industry
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc1500-300-3.html
 - title（52）：NH-TRC1500-300-3 1500 V 300 A aviation GPU rectifier
@@ -2554,7 +2554,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc48-300.html
 - title（63）：NH-TRC48-300 14.4 kW 48 V / 300 A Traction &amp; Heavy-Industry
@@ -2563,7 +2563,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1109；图片：6
+- 词数：1251；图片：6
 
 ## /products/traction-heavy/nh-trc750-1000.html
 - title（66）：NH-TRC750-1000 750 kW 750 V / 1000 A Traction &amp; Heavy-Industry
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-4.html
 - title（57）：NH-TRC110-200-4 110 V 200 A magnetic separation rectifier
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1211；图片：6
 
 ## /products/traction-heavy/nh-trc600-2000-3.html
 - title（48）：NH-TRC600-2000-3 1200 kW 600 V / 2000 A Traction
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1235；图片：6
 
 ## /products/traction-heavy/nh-trc220-1000-2.html
 - title（47）：NH-TRC220-1000-2 220 kW 220 V / 1000 A Traction
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1238；图片：6
 
 ## /products/traction-heavy/nh-trc220-300-7.html
 - title（46）：NH-TRC220-300-7 220 V 300 A traction rectifier
@@ -2608,7 +2608,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-300-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc220-2000-4.html
 - title（48）：NH-TRC220-2000-4 220 V 2000 A traction rectifier
@@ -2617,7 +2617,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1211；图片：6
 
 ## /products/traction-heavy/nh-trc400-300-11.html
 - title（51）：NH-TRC400-300-11 400 V 300 A EM vibration rectifier
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1217；图片：6
 
 ## /products/traction-heavy/nh-trc315-200.html
 - title（63）：NH-TRC315-200 63 kW 315 V / 200 A Traction &amp; Heavy-Industry
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc24-800-7.html
 - title（47）：NH-TRC24-800-7 24 V 800 A EM stirring rectifier
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-800-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc110-1500-2.html
 - title（47）：NH-TRC110-1500-2 165 kW 110 V / 1500 A Traction
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1108；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc110-3000-3.html
 - title（47）：NH-TRC110-3000-3 330 kW 110 V / 3000 A Traction
@@ -2662,7 +2662,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc750-1500-6.html
 - title（49）：NH-TRC750-1500-6 750 V 1500 A DC drives rectifier
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc48-10-2.html
 - title（63）：NH-TRC48-10-2 0.48 kW 48 V / 10 A Traction &amp; Heavy-Industry
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc90-300.html
 - title（53）：NH-TRC90-300 90 V 300 A magnetic separation rectifier
@@ -2689,16 +2689,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/page-9.html
-- title（79）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 9 - Nenghua Power
+- title（62）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.9 |
 - description（158）：Page 9. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by pow
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 9
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1773；图片：51
+- 词数：1756；图片：51
 
 ## /products/traction-heavy/nh-trc48-1500.html
 - title（63）：NH-TRC48-1500 72 kW 48 V / 1500 A Traction &amp; Heavy-Industry
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1245；图片：6
 
 ## /products/traction-heavy/nh-trc1500-500.html
 - title（66）：NH-TRC1500-500 750 kW 1500 V / 500 A Traction &amp; Heavy-Industry
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc1000-1500.html
 - title（48）：NH-TRC1000-1500 1500 kW 1000 V / 1500 A Traction
@@ -2725,7 +2725,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc30-500-6.html
 - title（47）：NH-TRC30-500-6 30 V 500 A EM stirring rectifier
@@ -2734,7 +2734,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc24-800-5.html
 - title（51）：NH-TRC24-800-5 24 V 800 A lifting magnets rectifier
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc400-2000-8.html
 - title（52）：NH-TRC400-2000-8 400 V 2000 A EM vibration rectifier
@@ -2752,7 +2752,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-2000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1209；图片：6
 
 ## /products/traction-heavy/nh-trc750-500.html
 - title（64）：NH-TRC750-500 375 kW 750 V / 500 A Traction &amp; Heavy-Industry
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1253；图片：6
 
 ## /products/traction-heavy/nh-trc315-300-3.html
 - title（50）：NH-TRC315-300-3 315 V 300 A EM vibration rectifier
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc600-500-6.html
 - title（50）：NH-TRC600-500-6 600 V 500 A aviation GPU rectifier
@@ -2779,16 +2779,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/page-14.html
-- title（80）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 14 - Nenghua Power
+- title（63）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.14 |
 - description（158）：Page 14. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by po
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 14
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-14.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1774；图片：51
+- 词数：1757；图片：51
 
 ## /products/traction-heavy/nh-trc48-200-4.html
 - title（55）：NH-TRC48-200-4 48 V 200 A magnetic separation rectifier
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1205；图片：6
 
 ## /products/traction-heavy/nh-trc600-2000-7.html
 - title（48）：NH-TRC600-2000-7 600 V 2000 A traction rectifier
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc220-300-3.html
 - title（65）：NH-TRC220-300-3 66 kW 220 V / 300 A Traction &amp; Heavy-Industry
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1245；图片：6
 
 ## /products/traction-heavy/nh-trc48-500-3.html
 - title（48）：NH-TRC48-500-3 48 V 500 A EM vibration rectifier
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1069；图片：6
+- 词数：1202；图片：6
 
 ## /products/traction-heavy/nh-trc1500-200-2.html
 - title（47）：NH-TRC1500-200-2 300 kW 1500 V / 200 A Traction
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc24-800-3.html
 - title（65）：NH-TRC24-800-3 19.2 kW 24 V / 800 A Traction &amp; Heavy-Industry
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-800-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc315-200-3.html
 - title（65）：NH-TRC315-200-3 63 kW 315 V / 200 A Traction &amp; Heavy-Industry
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc24-10.html
 - title（61）：NH-TRC24-10 0.24 kW 24 V / 10 A Traction &amp; Heavy-Industry
@@ -2860,7 +2860,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-7.html
 - title（47）：NH-TRC220-1500-7 330 kW 220 V / 1500 A Traction
@@ -2869,7 +2869,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1101；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-8.html
 - title（47）：NH-TRC220-1500-8 330 kW 220 V / 1500 A Traction
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1101；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-7.html
 - title（49）：NH-TRC24-2000-7 24 V 2000 A EM stirring rectifier
@@ -2887,7 +2887,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1212；图片：6
 
 ## /products/traction-heavy/nh-trc48-100-2.html
 - title（48）：NH-TRC48-100-2 48 V 100 A EM vibration rectifier
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc400-300-16.html
 - title（51）：NH-TRC400-300-16 400 V 300 A aviation GPU rectifier
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1085；图片：6
+- 词数：1231；图片：6
 
 ## /products/traction-heavy/nh-trc400-200-10.html
 - title（58）：NH-TRC400-200-10 400 V 200 A magnetic separation rectifier
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-200-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc1000-300-5.html
 - title（51）：NH-TRC1000-300-5 1000 V 300 A shore power rectifier
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc48-10.html
 - title（61）：NH-TRC48-10 0.48 kW 48 V / 10 A Traction &amp; Heavy-Industry
@@ -2932,7 +2932,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc315-200-8.html
 - title（50）：NH-TRC315-200-8 315 V 200 A EM vibration rectifier
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-200-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc24-300-2.html
 - title（64）：NH-TRC24-300-2 7.2 kW 24 V / 300 A Traction &amp; Heavy-Industry
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1101；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-21.html
 - title（58）：NH-TRC220-100-21 220 V 100 A magnetic separation rectifier
@@ -2959,7 +2959,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-11.html
 - title（56）：NH-TRC90-300-11 90 V 300 A magnetic separation rectifier
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc400-200-7.html
 - title（50）：NH-TRC400-200-7 400 V 200 A aviation GPU rectifier
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-3.html
 - title（55）：NH-TRC90-300-3 90 V 300 A magnetic separation rectifier
@@ -2986,7 +2986,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc315-10.html
 - title（63）：NH-TRC315-10 3.15 kW 315 V / 10 A Traction &amp; Heavy-Industry
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-6.html
 - title（65）：NH-TRC24-2000-6 48 kW 24 V / 2000 A Traction &amp; Heavy-Industry
@@ -3004,7 +3004,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1109；图片：6
+- 词数：1255；图片：6
 
 ## /products/traction-heavy/nh-trc48-1000.html
 - title（63）：NH-TRC48-1000 48 kW 48 V / 1000 A Traction &amp; Heavy-Industry
@@ -3013,7 +3013,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc750-1000-2.html
 - title（48）：NH-TRC750-1000-2 750 V 1000 A traction rectifier
@@ -3022,7 +3022,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc315-200-5.html
 - title（49）：NH-TRC315-200-5 315 V 200 A EM stirring rectifier
@@ -3031,7 +3031,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1209；图片：6
 
 ## /products/traction-heavy/nh-trc500-300-3.html
 - title（57）：NH-TRC500-300-3 500 V 300 A magnetic separation rectifier
@@ -3040,7 +3040,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc400-300.html
 - title（64）：NH-TRC400-300 120 kW 400 V / 300 A Traction &amp; Heavy-Industry
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc48-3000-6.html
 - title（53）：NH-TRC48-3000-6 48 V 3000 A lifting magnets rectifier
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc45-300-14.html
 - title（48）：NH-TRC45-300-14 45 V 300 A EM stirring rectifier
@@ -3067,7 +3067,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc500-10.html
 - title（60）：NH-TRC500-10 5 kW 500 V / 10 A Traction &amp; Heavy-Industry
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc1000-300.html
 - title（66）：NH-TRC1000-300 300 kW 1000 V / 300 A Traction &amp; Heavy-Industry
@@ -3085,7 +3085,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc500-100-5.html
 - title（65）：NH-TRC500-100-5 50 kW 500 V / 100 A Traction &amp; Heavy-Industry
@@ -3094,7 +3094,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-100-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/nh-trc315-500-4.html
 - title（66）：NH-TRC315-500-4 158 kW 315 V / 500 A Traction &amp; Heavy-Industry
@@ -3103,16 +3103,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1253；图片：6
 
 ## /products/traction-heavy/page-15.html
-- title（80）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 15 - Nenghua Power
+- title（63）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.15 |
 - description（158）：Page 15. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by po
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 15
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：737；图片：11
+- 词数：720；图片：11
 
 ## /products/traction-heavy/nh-trc1000-100-2.html
 - title（51）：NH-TRC1000-100-2 1000 V 100 A shore power rectifier
@@ -3121,7 +3121,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc110-10.html
 - title（62）：NH-TRC110-10 1.1 kW 110 V / 10 A Traction &amp; Heavy-Industry
@@ -3130,7 +3130,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc315-1000-3.html
 - title（47）：NH-TRC315-1000-3 315 kW 315 V / 1000 A Traction
@@ -3139,7 +3139,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-11.html
 - title（58）：NH-TRC220-100-11 220 V 100 A magnetic separation rectifier
@@ -3148,7 +3148,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc315-1000-8.html
 - title（59）：NH-TRC315-1000-8 315 V 1000 A magnetic separation rectifier
@@ -3157,7 +3157,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc220-10-3.html
 - title（64）：NH-TRC220-10-3 2.2 kW 220 V / 10 A Traction &amp; Heavy-Industry
@@ -3166,7 +3166,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc500-500-5.html
 - title（66）：NH-TRC500-500-5 250 kW 500 V / 500 A Traction &amp; Heavy-Industry
@@ -3175,7 +3175,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1097；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc2000-1000.html
 - title（48）：NH-TRC2000-1000 2000 kW 2000 V / 1000 A Traction
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc2000-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc220-3000.html
 - title（66）：NH-TRC220-3000 660 kW 220 V / 3000 A Traction &amp; Heavy-Industry
@@ -3193,7 +3193,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc600-200-2.html
 - title（66）：NH-TRC600-200-2 120 kW 600 V / 200 A Traction &amp; Heavy-Industry
@@ -3202,7 +3202,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc750-50-4.html
 - title（45）：NH-TRC750-50-4 750 V 50 A DC drives rectifier
@@ -3211,7 +3211,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-50-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1209；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-25.html
 - title（52）：NH-TRC220-1500-25 220 V 1500 A EM stirring rectifier
@@ -3220,7 +3220,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc110-1000-12.html
 - title（56）：NH-TRC110-1000-12 110 V 1000 A lifting magnets rectifier
@@ -3229,7 +3229,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc48-500-2.html
 - title（63）：NH-TRC48-500-2 24 kW 48 V / 500 A Traction &amp; Heavy-Industry
@@ -3238,7 +3238,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1105；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc1000-100.html
 - title（66）：NH-TRC1000-100 100 kW 1000 V / 100 A Traction &amp; Heavy-Industry
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-12.html
 - title（48）：NH-TRC220-1500-12 330 kW 220 V / 1500 A Traction
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1239；图片：6
 
 ## /products/traction-heavy/nh-trc500-1500-10.html
 - title（50）：NH-TRC500-1500-10 500 V 1500 A DC drives rectifier
@@ -3265,16 +3265,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/page-7.html
-- title（79）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 7 - Nenghua Power
+- title（62）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.7 |
 - description（158）：Page 7. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by pow
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 7
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1815；图片：51
+- 词数：1798；图片：51
 
 ## /products/traction-heavy/nh-trc110-200-13.html
 - title（58）：NH-TRC110-200-13 110 V 200 A magnetic separation rectifier
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc500-300.html
 - title（64）：NH-TRC500-300 150 kW 500 V / 300 A Traction &amp; Heavy-Industry
@@ -3292,7 +3292,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc48-3000-8.html
 - title（49）：NH-TRC48-3000-8 48 V 3000 A EM stirring rectifier
@@ -3301,7 +3301,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc1500-100-3.html
 - title（47）：NH-TRC1500-100-3 150 kW 1500 V / 100 A Traction
@@ -3310,7 +3310,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1244；图片：6
 
 ## /products/traction-heavy/nh-trc500-500-3.html
 - title（66）：NH-TRC500-500-3 250 kW 500 V / 500 A Traction &amp; Heavy-Industry
@@ -3319,7 +3319,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-9.html
 - title（57）：NH-TRC110-200-9 110 V 200 A magnetic separation rectifier
@@ -3328,7 +3328,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-3.html
 - title（57）：NH-TRC220-100-3 220 V 100 A magnetic separation rectifier
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-6.html
 - title（47）：NH-TRC220-1500-6 330 kW 220 V / 1500 A Traction
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1238；图片：6
 
 ## /products/traction-heavy/nh-trc3000-500-2.html
 - title（48）：NH-TRC3000-500-2 3000 V 500 A traction rectifier
@@ -3355,7 +3355,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc3000-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1203；图片：6
 
 ## /products/traction-heavy/nh-trc750-500-3.html
 - title（66）：NH-TRC750-500-3 375 kW 750 V / 500 A Traction &amp; Heavy-Industry
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1099；图片：6
+- 词数：1235；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-13.html
 - title（58）：NH-TRC315-800-13 315 V 800 A magnetic separation rectifier
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1212；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-6.html
 - title（66）：NH-TRC315-800-6 252 kW 315 V / 800 A Traction &amp; Heavy-Industry
@@ -3382,7 +3382,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/traction-heavy/nh-trc315-800-10.html
 - title（51）：NH-TRC315-800-10 315 V 800 A EM vibration rectifier
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc48-1000-5.html
 - title（57）：NH-TRC48-1000-5 48 V 1000 A magnetic separation rectifier
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1218；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-23.html
 - title（48）：NH-TRC220-100-23 220 V 100 A DC drives rectifier
@@ -3409,7 +3409,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1218；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-8.html
 - title（55）：NH-TRC90-300-8 90 V 300 A magnetic separation rectifier
@@ -3418,7 +3418,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1082；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc48-2000-2.html
 - title（53）：NH-TRC48-2000-2 48 V 2000 A lifting magnets rectifier
@@ -3427,7 +3427,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc400-200-9.html
 - title（53）：NH-TRC400-200-9 400 V 200 A lifting magnets rectifier
@@ -3436,7 +3436,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-200-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc400-800-2.html
 - title（66）：NH-TRC400-800-2 320 kW 400 V / 800 A Traction &amp; Heavy-Industry
@@ -3445,7 +3445,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1105；图片：6
+- 词数：1251；图片：6
 
 ## /products/traction-heavy/nh-trc220-3000-2.html
 - title（47）：NH-TRC220-3000-2 660 kW 220 V / 3000 A Traction
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1095；图片：6
+- 词数：1237；图片：6
 
 ## /products/traction-heavy/nh-trc600-1500.html
 - title（66）：NH-TRC600-1500 900 kW 600 V / 1500 A Traction &amp; Heavy-Industry
@@ -3463,7 +3463,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1243；图片：6
 
 ## /products/traction-heavy/nh-trc400-300-14.html
 - title（54）：NH-TRC400-300-14 400 V 300 A lifting magnets rectifier
@@ -3472,7 +3472,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/traction-heavy/nh-trc48-800-5.html
 - title（51）：NH-TRC48-800-5 48 V 800 A lifting magnets rectifier
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc45-300-11.html
 - title（48）：NH-TRC45-300-11 45 V 300 A EM stirring rectifier
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc45-300-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1082；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc110-800-8.html
 - title（53）：NH-TRC110-800-8 110 V 800 A lifting magnets rectifier
@@ -3499,7 +3499,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-800-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1210；图片：6
 
 ## /products/traction-heavy/nh-trc1000-200-3.html
 - title（51）：NH-TRC1000-200-3 1000 V 200 A shore power rectifier
@@ -3508,7 +3508,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-200-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1220；图片：6
 
 ## /products/traction-heavy/nh-trc30-500-3.html
 - title（47）：NH-TRC30-500-3 30 V 500 A EM stirring rectifier
@@ -3517,7 +3517,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1211；图片：6
 
 ## /products/traction-heavy/nh-trc600-1000-2.html
 - title（47）：NH-TRC600-1000-2 600 kW 600 V / 1000 A Traction
@@ -3526,7 +3526,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1108；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc600-1500-4.html
 - title（52）：NH-TRC600-1500-4 600 V 1500 A aviation GPU rectifier
@@ -3535,7 +3535,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc48-1000-4.html
 - title（53）：NH-TRC48-1000-4 48 V 1000 A lifting magnets rectifier
@@ -3544,7 +3544,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc1000-300-4.html
 - title（48）：NH-TRC1000-300-4 1000 V 300 A traction rectifier
@@ -3553,7 +3553,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc90-300-17.html
 - title（56）：NH-TRC90-300-17 90 V 300 A magnetic separation rectifier
@@ -3562,7 +3562,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc24-300.html
 - title（62）：NH-TRC24-300 7.2 kW 24 V / 300 A Traction &amp; Heavy-Industry
@@ -3571,7 +3571,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1100；图片：6
+- 词数：1233；图片：6
 
 ## /products/traction-heavy/nh-trc1500-200.html
 - title（66）：NH-TRC1500-200 300 kW 1500 V / 200 A Traction &amp; Heavy-Industry
@@ -3580,7 +3580,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1242；图片：6
 
 ## /products/traction-heavy/nh-trc110-300-2.html
 - title（65）：NH-TRC110-300-2 33 kW 110 V / 300 A Traction &amp; Heavy-Industry
@@ -3589,7 +3589,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1109；图片：6
+- 词数：1255；图片：6
 
 ## /products/traction-heavy/nh-trc24-2000-8.html
 - title（50）：NH-TRC24-2000-8 24 V 2000 A EM vibration rectifier
@@ -3598,7 +3598,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-2000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-17.html
 - title（60）：NH-TRC220-1500-17 220 V 1500 A magnetic separation rectifier
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1227；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-17.html
 - title（54）：NH-TRC110-200-17 110 V 200 A lifting magnets rectifier
@@ -3616,7 +3616,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1211；图片：6
 
 ## /products/traction-heavy/nh-trc48-3000-5.html
 - title（49）：NH-TRC48-3000-5 48 V 3000 A EM stirring rectifier
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc315-100-4.html
 - title（49）：NH-TRC315-100-4 315 V 100 A EM stirring rectifier
@@ -3634,7 +3634,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc110-200-10.html
 - title（58）：NH-TRC110-200-10 110 V 200 A magnetic separation rectifier
@@ -3643,7 +3643,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-200-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1234；图片：6
 
 ## /products/traction-heavy/nh-trc110-300-10.html
 - title（50）：NH-TRC110-300-10 110 V 300 A EM stirring rectifier
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-300-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1214；图片：6
 
 ## /products/traction-heavy/nh-trc48-1500-3.html
 - title（65）：NH-TRC48-1500-3 72 kW 48 V / 1500 A Traction &amp; Heavy-Industry
@@ -3661,7 +3661,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc48-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1236；图片：6
 
 ## /products/traction-heavy/nh-trc400-800-4.html
 - title（53）：NH-TRC400-800-4 400 V 800 A lifting magnets rectifier
@@ -3670,7 +3670,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc110-100-9.html
 - title（57）：NH-TRC110-100-9 110 V 100 A magnetic separation rectifier
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-100-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1223；图片：6
 
 ## /products/traction-heavy/nh-trc315-2000-9.html
 - title（49）：NH-TRC315-2000-9 315 V 2000 A DC drives rectifier
@@ -3688,7 +3688,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1212；图片：6
 
 ## /products/traction-heavy/nh-trc750-500-6.html
 - title（46）：NH-TRC750-500-6 750 V 500 A traction rectifier
@@ -3697,7 +3697,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/traction-heavy/nh-trc750-1500-7.html
 - title（52）：NH-TRC750-1500-7 750 V 1500 A aviation GPU rectifier
@@ -3706,7 +3706,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1221；图片：6
 
 ## /products/traction-heavy/nh-trc24-100-4.html
 - title（48）：NH-TRC24-100-4 24 V 100 A EM vibration rectifier
@@ -3715,16 +3715,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/page-3.html
-- title（79）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 3 - Nenghua Power
+- title（62）：Traction &amp; Heavy-Industry Electromagnet Rectifiers — p.3 |
 - description（158）：Page 3. Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by pow
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers - page 3
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2020；图片：51
+- 词数：2003；图片：51
 
 ## /products/traction-heavy/nh-trc110-800-4.html
 - title（65）：NH-TRC110-800-4 88 kW 110 V / 800 A Traction &amp; Heavy-Industry
@@ -3733,7 +3733,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc220-2000.html
 - title（66）：NH-TRC220-2000 440 kW 220 V / 2000 A Traction &amp; Heavy-Industry
@@ -3742,7 +3742,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1240；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-12.html
 - title（58）：NH-TRC220-100-12 220 V 100 A magnetic separation rectifier
@@ -3751,7 +3751,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc110-800-6.html
 - title（53）：NH-TRC110-800-6 110 V 800 A lifting magnets rectifier
@@ -3760,7 +3760,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-800-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc24-3000.html
 - title（63）：NH-TRC24-3000 72 kW 24 V / 3000 A Traction &amp; Heavy-Industry
@@ -3769,16 +3769,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1104；图片：6
+- 词数：1246；图片：6
 
 ## /products/traction-heavy/
-- title（70）：Traction &amp; Heavy-Industry Electromagnet Rectifiers - Nenghua Power
+- title（54）：Traction &amp; Heavy-Industry Electromagnet Rectifiers
 - description（158）：Supply for locomotive traction, shore power, ground support and crane magnets, electromagnetic stirring and magnetic separation. Pre-configured by power and v
 - h1：Traction &amp; Heavy-Industry Electromagnet Rectifiers
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：2011；图片：51
+- 词数：1994；图片：51
 
 ## /products/traction-heavy/nh-trc400-300-4.html
 - title（66）：NH-TRC400-300-4 120 kW 400 V / 300 A Traction &amp; Heavy-Industry
@@ -3787,7 +3787,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1248；图片：6
 
 ## /products/traction-heavy/nh-trc400-1000-2.html
 - title（47）：NH-TRC400-1000-2 400 kW 400 V / 1000 A Traction
@@ -3796,7 +3796,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1235；图片：6
 
 ## /products/traction-heavy/nh-trc500-1000-13.html
 - title（52）：NH-TRC500-1000-13 500 V 1000 A EM stirring rectifier
@@ -3805,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc500-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/traction-heavy/nh-trc400-1000-5.html
 - title（51）：NH-TRC400-1000-5 400 V 1000 A EM stirring rectifier
@@ -3814,7 +3814,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-24.html
 - title（52）：NH-TRC220-1500-24 220 V 1500 A EM stirring rectifier
@@ -3823,7 +3823,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/traction-heavy/nh-trc220-1500-23.html
 - title（52）：NH-TRC220-1500-23 220 V 1500 A EM stirring rectifier
@@ -3832,7 +3832,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-1500-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1215；图片：6
 
 ## /products/traction-heavy/nh-trc220-800-8.html
 - title（49）：NH-TRC220-800-8 220 V 800 A EM stirring rectifier
@@ -3841,7 +3841,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-800-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1222；图片：6
 
 ## /products/traction-heavy/nh-trc220-100-14.html
 - title（58）：NH-TRC220-100-14 220 V 100 A magnetic separation rectifier
@@ -3850,7 +3850,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1211；图片：6
 
 ## /products/traction-heavy/nh-trc1000-1000-4.html
 - title（54）：NH-TRC1000-1000-4 1000 V 1000 A aviation GPU rectifier
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1000-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/traction-heavy/nh-trc1500-300.html
 - title（66）：NH-TRC1500-300 450 kW 1500 V / 300 A Traction &amp; Heavy-Industry
@@ -3868,7 +3868,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc1500-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1107；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc315-1000-2.html
 - title（47）：NH-TRC315-1000-2 315 kW 315 V / 1000 A Traction
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1108；图片：6
+- 词数：1250；图片：6
 
 ## /products/traction-heavy/nh-trc110-1000-3.html
 - title（47）：NH-TRC110-1000-3 110 kW 110 V / 1000 A Traction
@@ -3886,7 +3886,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1095；图片：6
+- 词数：1241；图片：6
 
 ## /products/traction-heavy/nh-trc110-500.html
 - title（63）：NH-TRC110-500 55 kW 110 V / 500 A Traction &amp; Heavy-Industry
@@ -3895,7 +3895,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1103；图片：6
+- 词数：1249；图片：6
 
 ## /products/traction-heavy/nh-trc800-500-2.html
 - title（47）：NH-TRC800-500-2 800 V 500 A DC drives rectifier
@@ -3904,7 +3904,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc800-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/crystal-growth/nh-cry10-2000-6.html
 - title（50）：NH-CRY10-2000-6 20 kW 10 V / 2000 A Crystal Growth
@@ -3913,7 +3913,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1110；图片：6
+- 词数：1246；图片：6
 
 ## /products/crystal-growth/nh-cry40-1000-11.html
 - title（54）：NH-CRY40-1000-11 40 V 1000 A SiC rod heating rectifier
@@ -3922,7 +3922,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1088；图片：6
+- 词数：1221；图片：6
 
 ## /products/crystal-growth/nh-cry50-3000-7.html
 - title（51）：NH-CRY50-3000-7 150 kW 50 V / 3000 A Crystal Growth
@@ -3931,7 +3931,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1245；图片：6
 
 ## /products/crystal-growth/nh-cry1000-1000-4.html
 - title（56）：NH-CRY1000-1000-4 1000 kW 1000 V / 1000 A Crystal Growth
@@ -3940,7 +3940,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1245；图片：6
 
 ## /products/crystal-growth/nh-cry40-3000-10.html
 - title（54）：NH-CRY40-3000-10 40 V 3000 A crystal growing rectifier
@@ -3949,7 +3949,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1225；图片：6
 
 ## /products/crystal-growth/nh-cry80-200-10.html
 - title（54）：NH-CRY80-200-10 80 V 200 A poly-Si reduction rectifier
@@ -3958,7 +3958,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1085；图片：6
+- 词数：1227；图片：6
 
 ## /products/crystal-growth/nh-cry400-2000.html
 - title（51）：NH-CRY400-2000 800 kW 400 V / 2000 A Crystal Growth
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1254；图片：6
 
 ## /products/crystal-growth/nh-cry50-1000-13.html
 - title（53）：NH-CRY50-1000-13 50 V 1000 A mono-Si growth rectifier
@@ -3976,7 +3976,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1087；图片：6
+- 词数：1223；图片：6
 
 ## /products/crystal-growth/nh-cry1000-100-15.html
 - title（58）：NH-CRY1000-100-15 1000 V 100 A poly-Si reduction rectifier
@@ -3985,7 +3985,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1088；图片：6
+- 词数：1224；图片：6
 
 ## /products/crystal-growth/nh-cry30-2000-4.html
 - title（50）：NH-CRY30-2000-4 60 kW 30 V / 2000 A Crystal Growth
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1102；图片：6
+- 词数：1244；图片：6
 
 ## /products/crystal-growth/nh-cry350-200-2.html
 - title（56）：NH-CRY350-200-2 350 V 200 A resistance heating rectifier
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1086；图片：6
+- 词数：1232；图片：6
 
 ## /products/crystal-growth/nh-cry30-15000-4.html
 - title（53）：NH-CRY30-15000-4 450 kW 30 V / 15000 A Crystal Growth
@@ -4012,7 +4012,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1113；图片：6
+- 词数：1255；图片：6
 
 ## /products/crystal-growth/nh-cry20-8000-4.html
 - title（53）：NH-CRY20-8000-4 20 V 8000 A SiC rod heating rectifier
@@ -4021,7 +4021,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1079；图片：6
+- 词数：1225；图片：6
 
 ## /products/crystal-growth/nh-cry50-1000-5.html
 - title（50）：NH-CRY50-1000-5 50 kW 50 V / 1000 A Crystal Growth
@@ -4030,16 +4030,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1110；图片：6
+- 词数：1243；图片：6
 
 ## /products/crystal-growth/page-13.html
-- title（74）：Crystal Growth &amp; High-Temperature Rectifiers - page 13 - Nenghua Power
+- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.13 | Nenghua
 - description（157）：Page 13. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
 - h1：Crystal Growth &amp; High-Temperature Rectifiers - page 13
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1795；图片：51
+- 词数：1779；图片：51
 
 ## /products/crystal-growth/nh-cry36-4000-15.html
 - title（54）：NH-CRY36-4000-15 36 V 4000 A crystal growing rectifier
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1222；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-15.html
 - title（53）：NH-CRY30-5000-15 30 V 5000 A mono-Si growth rectifier
@@ -4057,7 +4057,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1081；图片：6
+- 词数：1223；图片：6
 
 ## /products/crystal-growth/nh-cry200-500-3.html
 - title（51）：NH-CRY200-500-3 100 kW 200 V / 500 A Crystal Growth
@@ -4066,7 +4066,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1248；图片：6
 
 ## /products/crystal-growth/nh-cry100-2000.html
 - title（51）：NH-CRY100-2000 200 kW 100 V / 2000 A Crystal Growth
@@ -4075,7 +4075,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1245；图片：6
 
 ## /products/crystal-growth/nh-cry40-1000.html
 - title（48）：NH-CRY40-1000 40 kW 40 V / 1000 A Crystal Growth
@@ -4084,7 +4084,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1108；图片：6
+- 词数：1254；图片：6
 
 ## /products/crystal-growth/nh-cry30-2000-6.html
 - title（57）：NH-CRY30-2000-6 30 V 2000 A hot-press sintering rectifier
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1085；图片：6
+- 词数：1221；图片：6
 
 ## /products/crystal-growth/nh-cry36-4000-11.html
 - title（54）：NH-CRY36-4000-11 36 V 4000 A crystal growing rectifier
@@ -4102,7 +4102,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1090；图片：6
+- 词数：1234；图片：6
 
 ## /products/crystal-growth/nh-cry50-1000-2.html
 - title（50）：NH-CRY50-1000-2 50 kW 50 V / 1000 A Crystal Growth
@@ -4111,7 +4111,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1109；图片：6
+- 词数：1242；图片：6
 
 ## /products/crystal-growth/nh-cry400-3000-3.html
 - title（54）：NH-CRY400-3000-3 1200 kW 400 V / 3000 A Crystal Growth
@@ -4120,7 +4120,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1258；图片：6
 
 ## /products/crystal-growth/nh-cry40-10000-4.html
 - title（61）：NH-CRY40-10000-4 40 V 10000 A graphitising furnaces rectifier
@@ -4129,7 +4129,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1222；图片：6
 
 ## /products/crystal-growth/nh-cry80-20000-4.html
 - title（56）：NH-CRY80-20000-4 80 V 20000 A vacuum sintering rectifier
@@ -4138,7 +4138,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1090；图片：6
+- 词数：1226；图片：6
 
 ## /products/crystal-growth/nh-cry10-10.html
 - title（45）：NH-CRY10-10 0.1 kW 10 V / 10 A Crystal Growth
@@ -4147,7 +4147,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1252；图片：6
 
 ## /products/crystal-growth/nh-cry60-15000-4.html
 - title（55）：NH-CRY60-15000-4 60 V 15000 A SiC rod heating rectifier
@@ -4156,7 +4156,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1093；图片：6
+- 词数：1239；图片：6
 
 ## /products/crystal-growth/nh-cry20-5000-5.html
 - title（54）：NH-CRY20-5000-5 20 V 5000 A graphite heating rectifier
@@ -4165,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1225；图片：6
 
 ## /products/crystal-growth/nh-cry30-200.html
 - title（45）：NH-CRY30-200 6 kW 30 V / 200 A Crystal Growth
@@ -4174,7 +4174,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1106；图片：6
+- 词数：1247；图片：6
 
 ## /products/crystal-growth/nh-cry100-1000-8.html
 - title（53）：NH-CRY100-1000-8 100 kW 100 V / 1000 A Crystal Growth
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1113；图片：6
+- 词数：1246；图片：6
 
 ## /products/crystal-growth/nh-cry600-3000-5.html
 - title（54）：NH-CRY600-3000-5 1800 kW 600 V / 3000 A Crystal Growth
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1258；图片：6
 
 ## /products/crystal-growth/nh-cry20-20000-4.html
 - title（59）：NH-CRY20-20000-4 20 V 20000 A hot-press sintering rectifier
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1222；图片：6
 
 ## /products/crystal-growth/nh-cry50-500-9.html
 - title（51）：NH-CRY50-500-9 50 V 500 A sapphire growth rectifier
@@ -4210,16 +4210,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1086；图片：6
+- 词数：1219；图片：6
 
 ## /products/crystal-growth/nh-cry100-20000-9.html
-- title（63）：NH-CRY100-20000-9 100 V 20000 A graphitising furnaces rectifier
+- title（53）：NH-CRY100-20000-9 100 V 20000 A graphitising furnaces
 - description（157）：NH-CRY100-20000-9 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
 - h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-9)
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1090；图片：6
+- 词数：1233；图片：6
 
 ## /products/crystal-growth/nh-cry100-2000-10.html
 - title（56）：NH-CRY100-2000-10 100 V 2000 A SiC rod heating rectifier
@@ -4228,7 +4228,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1091；图片：6
+- 词数：1245；图片：6
 
 ## /products/crystal-growth/nh-cry30-2000-10.html
 - title（53）：NH-CRY30-2000-10 30 V 2000 A mono-Si growth rectifier
@@ -4237,7 +4237,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1086；图片：6
+- 词数：1219；图片：6
 
 ## /products/crystal-growth/nh-cry20-25000.html
 - title（51）：NH-CRY20-25000 500 kW 20 V / 25000 A Crystal Growth
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-25000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1248；图片：6
 
 ## /products/crystal-growth/nh-cry50-5000-5.html
 - title（55）：NH-CRY50-5000-5 50 V 5000 A poly-Si reduction rectifier
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1088；图片：6
+- 词数：1234；图片：6
 
 ## /products/crystal-growth/nh-cry40-25000-2.html
 - title（54）：NH-CRY40-25000-2 1000 kW 40 V / 25000 A Crystal Growth
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1113；图片：6
+- 词数：1249；图片：6
 
 ## /products/crystal-growth/nh-cry1000-500-4.html
 - title（55）：NH-CRY1000-500-4 1000 V 500 A sapphire growth rectifier
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1088；图片：6
+- 词数：1221；图片：6
 
 ## /products/crystal-growth/nh-cry400-150-3.html
 - title（56）：NH-CRY400-150-3 400 V 150 A resistance heating rectifier
@@ -4282,7 +4282,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1087；图片：6
+- 词数：1241；图片：6
 
 ## /products/crystal-growth/nh-cry80-1000-5.html
 - title（50）：NH-CRY80-1000-5 80 kW 80 V / 1000 A Crystal Growth
@@ -4291,7 +4291,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1110；图片：6
+- 词数：1256；图片：6
 
 ## /products/crystal-growth/nh-cry1000-2000-2.html
 - title（56）：NH-CRY1000-2000-2 2000 kW 1000 V / 2000 A Crystal Growth
@@ -4300,7 +4300,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1245；图片：6
 
 ## /products/crystal-growth/nh-cry80-500-5.html
 - title（46）：NH-CRY80-500-5 80 V 500 A SiC growth rectifier
@@ -4309,7 +4309,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1078；图片：6
+- 词数：1224；图片：6
 
 ## /products/crystal-growth/nh-cry1000-200-4.html
 - title（54）：NH-CRY1000-200-4 1000 V 200 A mono-Si growth rectifier
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1222；图片：6
 
 ## /products/crystal-growth/nh-cry80-3000-3.html
 - title（54）：NH-CRY80-3000-3 80 V 3000 A vacuum sintering rectifier
@@ -4327,7 +4327,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1088；图片：6
+- 词数：1234；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-2.html
 - title（54）：NH-CRY80-25000-2 2000 kW 80 V / 25000 A Crystal Growth
@@ -4336,7 +4336,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1254；图片：6
 
 ## /products/crystal-growth/nh-cry80-25000-21.html
 - title（62）：NH-CRY80-25000-21 80 V 25000 A graphitising furnaces rectifier
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1090；图片：6
+- 词数：1234；图片：6
 
 ## /products/crystal-growth/nh-cry100-3000.html
 - title（51）：NH-CRY100-3000 300 kW 100 V / 3000 A Crystal Growth
@@ -4354,7 +4354,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1113；图片：6
+- 词数：1255；图片：6
 
 ## /products/crystal-growth/nh-cry400-1000-5.html
 - title（53）：NH-CRY400-1000-5 400 kW 400 V / 1000 A Crystal Growth
@@ -4363,7 +4363,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1254；图片：6
 
 ## /products/crystal-growth/nh-cry80-1000-4.html
 - title（50）：NH-CRY80-1000-4 80 kW 80 V / 1000 A Crystal Growth
@@ -4372,7 +4372,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1110；图片：6
+- 词数：1243；图片：6
 
 ## /products/crystal-growth/nh-cry30-1000-2.html
 - title（50）：NH-CRY30-1000-2 30 kW 30 V / 1000 A Crystal Growth
@@ -4381,7 +4381,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1109；图片：6
+- 词数：1255；图片：6
 
 ## /products/crystal-growth/nh-cry100-3000-5.html
 - title（54）：NH-CRY100-3000-5 100 V 3000 A vacuum melting rectifier
@@ -4390,7 +4390,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1088；图片：6
+- 词数：1224；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-16.html
 - title（54）：NH-CRY30-5000-16 30 V 5000 A sapphire growth rectifier
@@ -4399,7 +4399,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1222；图片：6
 
 ## /products/crystal-growth/nh-cry30-15000-7.html
 - title（56）：NH-CRY30-15000-7 30 V 15000 A graphite heating rectifier
@@ -4408,7 +4408,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1090；图片：6
+- 词数：1236；图片：6
 
 ## /products/crystal-growth/nh-cry600-2000.html
 - title（52）：NH-CRY600-2000 1200 kW 600 V / 2000 A Crystal Growth
@@ -4417,7 +4417,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1112；图片：6
+- 词数：1245；图片：6
 
 ## /products/crystal-growth/nh-cry50-100-3.html
 - title（50）：NH-CRY50-100-3 50 V 100 A mono-Si growth rectifier
@@ -4426,7 +4426,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1083；图片：6
+- 词数：1229；图片：6
 
 ## /products/crystal-growth/nh-cry20-3000.html
 - title（48）：NH-CRY20-3000 60 kW 20 V / 3000 A Crystal Growth
@@ -4435,7 +4435,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1108；图片：6
+- 词数：1244；图片：6
 
 ## /products/crystal-growth/nh-cry40-10000.html
 - title（51）：NH-CRY40-10000 400 kW 40 V / 10000 A Crystal Growth
@@ -4444,7 +4444,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1113；图片：6
+- 词数：1259；图片：6
 
 ## /products/crystal-growth/nh-cry20-2000-4.html
 - title（53）：NH-CRY20-2000-4 20 V 2000 A SiC rod heating rectifier
@@ -4453,7 +4453,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1085；图片：6
+- 词数：1218；图片：6
 
 ## /products/crystal-growth/nh-cry1000-2000-4.html
 - title（57）：NH-CRY1000-2000-4 1000 V 2000 A sapphire growth rectifier
@@ -4462,7 +4462,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1083；图片：6
+- 词数：1216；图片：6
 
 ## /products/crystal-growth/nh-cry40-1000-10.html
 - title（54）：NH-CRY40-1000-10 40 V 1000 A SiC rod heating rectifier
@@ -4471,7 +4471,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1089；图片：6
+- 词数：1222；图片：6
 
 ## /products/crystal-growth/nh-cry60-10000.html
 - title（51）：NH-CRY60-10000 600 kW 60 V / 10000 A Crystal Growth
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1113；图片：6
+- 词数：1255；图片：6
 
 ## /products/crystal-growth/nh-cry30-5000-17.html
 - title（58）：NH-CRY30-5000-17 30 V 5000 A hot-press sintering rectifier
@@ -4489,7 +4489,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1088；图片：6
+- 词数：1230；图片：6
 
 ## /products/crystal-growth/nh-cry10-20000-2.html
 - title（53）：NH-CRY10-20000-2 200 kW 10 V / 20000 A Crystal Growth
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1111；图片：6
+- 词数：1247；图片：6
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

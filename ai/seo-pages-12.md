@@ -64,22 +64,22 @@
 - 词数：488；图片：3
 
 ## /news/case/case-battery-0701-6577.html
-- title（42）：锂电模组测试（新建产线首调）单槽新增的电源选型——电池化成与充放电 63 kW 算例
+- title（49）：锂电模组测试（新建产线首调）单槽新增的电源选型——电池化成与充放电 63 kW 算例 - 整流电源
 - description（87）：电池化成与充放电· 单槽新增 · 锂电模组测试（新建产线首调）：210 A / 300 V（75 kW 单柜），按 35 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：锂电模组测试（新建产线首调）单槽新增的电源选型——电池化成与充放电 63 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0701-6577.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：489；图片：3
+- 词数：491；图片：3
 
 ## /news/case/case-alu-0246-1159.html
-- title（43）：400 kA 大型预焙槽（多槽并联产线）产能爬坡的电源选型——电解铝 29 MW 算例
+- title（50）：400 kA 大型预焙槽（多槽并联产线）产能爬坡的电源选型——电解铝 29 MW 算例 - 整流电源
 - description（113）：电解铝· 产能爬坡 · 400 kA 大型预焙槽（多槽并联产线）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：400 kA 大型预焙槽（多槽并联产线）产能爬坡的电源选型——电解铝 29 MW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0246-1159.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：524；图片：3
+- 词数：533；图片：3
 
 ## /news/case/case-h2-0282-3844.html
 - title（46）：加氢站现场制氢（多槽并联产线）产能爬坡的电源选型——水电解制氢 2 MW 算例 - 整流电源
@@ -127,13 +127,13 @@
 - 词数：515；图片：3
 
 ## /news/case/case-plating-0288-1499.html
-- title（42）：五金电镀卫浴件挂镀镍铬（多槽并联产线）整线改造，为什么把整流方式改成 12 脉波整机
+- title（49）：五金电镀卫浴件挂镀镍铬（多槽并联产线）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（89）：五金电镀· 整线改造 · 卫浴件挂镀镍铬（多槽并联产线）：7,600 A / 12 V（100 kW 单柜），按 1896 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：五金电镀卫浴件挂镀镍铬（多槽并联产线）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-plating-0288-1499.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：502；图片：3
+- 词数：504；图片：3
 
 ## /news/case/page-23.html
 - title（26）：应用案例（2344 篇） - 第23页 - 能华机电
@@ -142,7 +142,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：761；图片：3
+- 词数：767；图片：3
 
 ## /news/case/case-pcb-4022-1731.html
 - title（32）：高频开关整流电源 36V 500A 线路板配套电源 - 整流电源
@@ -172,13 +172,13 @@
 - 词数：475；图片：3
 
 ## /news/case/case-anodizing-0559-6540.html
-- title（43）：硬质氧化（连续 24 h 生产）节能替换的电源选型——铝型材阳极氧化 31 kW 算例
+- title（50）：硬质氧化（连续 24 h 生产）节能替换的电源选型——铝型材阳极氧化 31 kW 算例 - 整流电源
 - description（92）：铝型材阳极氧化· 节能替换 · 硬质氧化（连续 24 h 生产）：1,700 A / 18 V（30 kW 单柜），按 1133 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：硬质氧化（连续 24 h 生产）节能替换的电源选型——铝型材阳极氧化 31 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0559-6540.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：513；图片：3
+- 词数：515；图片：3
 
 ## /news/case/case-chlor-0631-3382.html
 - title（41）：氯碱电解氯碱扩产改造（新建产线首调）节能替换：5 MW 整流电源配置 - 整流电源
@@ -253,13 +253,13 @@
 - 词数：486；图片：3
 
 ## /news/case/case-battery-0947-4396.html
-- title（45）：储能电池簇充放电（能耗与电费敏感）节能替换的电源选型——电池化成与充放电 33 kW 算例
+- title（52）：储能电池簇充放电（能耗与电费敏感）节能替换的电源选型——电池化成与充放电 33 kW 算例 - 整流电源
 - description（90）：电池化成与充放电· 节能替换 · 储能电池簇充放电（能耗与电费敏感）：110 A / 300 V（30 kW 单柜），按 29 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：储能电池簇充放电（能耗与电费敏感）节能替换的电源选型——电池化成与充放电 33 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0947-4396.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：486；图片：3
+- 词数：488；图片：3
 
 ## /news/case/case-battery-6959-8637.html
 - title（32）：直流整流电源 380V 500A 轨道交通配套电源 - 整流电源
@@ -280,13 +280,13 @@
 - 词数：495；图片：3
 
 ## /news/case/case-plating-0530-1794.html
-- title（46）：五金电镀卫浴件挂镀镍铬（连续 24 h 生产）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（53）：五金电镀卫浴件挂镀镍铬（连续 24 h 生产）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（93）：五金电镀· 产能爬坡 · 卫浴件挂镀镍铬（连续 24 h 生产）：8,100 A / 12 V（100 kW 单柜），按 2030 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：五金电镀卫浴件挂镀镍铬（连续 24 h 生产）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-plating-0530-1794.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：528；图片：3
+- 词数：530；图片：3
 
 ## /news/case/case-battery-6420-267.html
 - title（25）：48V100A充电整流电源 光伏专用 - 整流电源
@@ -343,13 +343,13 @@
 - 词数：469；图片：3
 
 ## /news/case/case-alu-0721-1633.html
-- title（46）：电解铝200 kA 预焙槽系列（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（53）：电解铝200 kA 预焙槽系列（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（114）：电解铝· 单槽新增 · 200 kA 预焙槽系列（大电流短时冲击）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝200 kA 预焙槽系列（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0721-1633.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：521；图片：3
+- 词数：530；图片：3
 
 ## /news/case/case-plating-2178-6270.html
 - title（36）：塑料电镀产线直流电源改造：18V/2000A配置与节能思路 - 整流电源
@@ -367,7 +367,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0243-9595.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：524；图片：3
+- 词数：531；图片：3
 
 ## /news/case/case-cu-3183-778.html
 - title（41）：电解镍钴扩产配套：220V/8000A IGBT水冷整流电源配置建议 - 整流电源
@@ -433,13 +433,13 @@
 - 词数：487；图片：3
 
 ## /news/case/case-ec-0331-9291.html
-- title（42）：含重金属废水处理（多槽并联产线）节能替换的电源选型——电化学水处理 78 kW 算例
+- title（49）：含重金属废水处理（多槽并联产线）节能替换的电源选型——电化学水处理 78 kW 算例 - 整流电源
 - description（92）：电化学水处理· 节能替换 · 含重金属废水处理（多槽并联产线）：1,300 A / 60 V（100 kW 单柜），按 647 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：含重金属废水处理（多槽并联产线）节能替换的电源选型——电化学水处理 78 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-ec-0331-9291.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
+- 词数：473；图片：3
 
 ## /news/case/case-plating-0169-4528.html
 - title（48）：五金电镀卫浴件挂镀镍铬（老整流柜改造）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
@@ -496,13 +496,13 @@
 - 词数：471；图片：3
 
 ## /news/case/case-plating-0529-1794.html
-- title（43）：卫浴件挂镀镍铬（连续 24 h 生产）单槽新增的电源选型——五金电镀 96 kW 算例
+- title（50）：卫浴件挂镀镍铬（连续 24 h 生产）单槽新增的电源选型——五金电镀 96 kW 算例 - 整流电源
 - description（93）：五金电镀· 单槽新增 · 卫浴件挂镀镍铬（连续 24 h 生产）：8,000 A / 12 V（100 kW 单柜），按 1993 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：卫浴件挂镀镍铬（连续 24 h 生产）单槽新增的电源选型——五金电镀 96 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-plating-0529-1794.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：525；图片：3
+- 词数：527；图片：3
 
 ## /news/case/case-plating-0888-3580.html
 - title（44）：五金电镀卫浴件挂镀镍铬（能耗与电费敏感）整线改造：28 kW 整流电源配置 - 整流电源
@@ -514,13 +514,13 @@
 - 词数：504；图片：3
 
 ## /news/case/case-cu-0740-3101.html
-- title（45）：电解铜锌电积贵金属电解精炼（大电流短时冲击）整线改造，为什么把整流方式改成 12 脉波整机
+- title（52）：电解铜锌电积贵金属电解精炼（大电流短时冲击）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（114）：电解铜锌电积· 整线改造 · 贵金属电解精炼（大电流短时冲击）：31,500 A / 200 V（单柜 1000 kW × 7 台（合计 7,000 kW）），按 100 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜锌电积贵金属电解精炼（大电流短时冲击）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-cu-0740-3101.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：496；图片：3
+- 词数：498；图片：3
 
 ## /news/case/case-plating-4574-1411.html
 - title（33）：智能整流电源 12V 200A 五金表面处理配套电源 - 整流电源
@@ -604,13 +604,13 @@
 - 词数：487；图片：3
 
 ## /news/case/case-foil-0230-844.html
-- title（44）：电解铜箔生箔锂电铜箔生箔机（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（51）：电解铜箔生箔锂电铜箔生箔机（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（89）：电解铜箔生箔· 产能爬坡 · 锂电铜箔生箔机（老整流柜改造）：4,400 A / 6 V（30 kW 单柜），按 110 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜箔生箔锂电铜箔生箔机（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0230-844.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：480；图片：3
+- 词数：482；图片：3
 
 ## /news/case/case-alu-0129-5292.html
 - title（47）：电解铝产能置换项目（老整流柜改造）单槽新增的电源选型——电解铝 36 MW 算例 - 整流电源
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0129-5292.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：504；图片：3
+- 词数：511；图片：3
 
 ## /news/case/case-chlor-0749-9283.html
 - title（48）：氯碱电解氯碱扩产改造（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
@@ -712,13 +712,13 @@
 - 词数：484；图片：3
 
 ## /news/case/case-pcb-0905-8507.html
-- title（44）：HDI 盲孔填铜（能耗与电费敏感）单槽新增的电源选型——PCB 电镀铜 49 kW 算例
+- title（51）：HDI 盲孔填铜（能耗与电费敏感）单槽新增的电源选型——PCB 电镀铜 49 kW 算例 - 整流电源
 - description（92）：PCB 电镀铜· 单槽新增 · HDI 盲孔填铜（能耗与电费敏感）：2,700 A / 18 V（50 kW 单柜），按 765 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：HDI 盲孔填铜（能耗与电费敏感）单槽新增的电源选型——PCB 电镀铜 49 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-pcb-0905-8507.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：514；图片：3
+- 词数：516；图片：3
 
 ## /news/case/case-cu-3114-128.html
 - title（41）：电解铜扩产配套：200V/10000A IGBT水冷直流电源配置建议 - 整流电源
@@ -775,13 +775,13 @@
 - 词数：471；图片：3
 
 ## /news/case/case-cu-0622-7455.html
-- title（44）：电解铜锌电积贵金属电解精炼（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（51）：电解铜锌电积贵金属电解精炼（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（112）：电解铜锌电积· 产能爬坡 · 贵金属电解精炼（新建产线首调）：23,300 A / 200 V（单柜 1000 kW × 5 台（合计 5,000 kW）），按 74 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜锌电积贵金属电解精炼（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-cu-0622-7455.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：503；图片：3
+- 词数：505；图片：3
 
 ## /news/case/case-battery-5637-1831.html
 - title（25）：48V500A稳压整流电源 机床专用 - 整流电源
@@ -820,13 +820,13 @@
 - 词数：477；图片：3
 
 ## /news/case/case-ec-0809-9375.html
-- title（45）：电化学水处理含重金属废水处理（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（52）：电化学水处理含重金属废水处理（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（94）：电化学水处理· 单槽新增 · 含重金属废水处理（大电流短时冲击）：5,500 A / 60 V（300 kW 单柜），按 2733 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电化学水处理含重金属废水处理（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-ec-0809-9375.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
+- 词数：468；图片：3
 
 ## /news/case/case-cu-5999-6017.html
 - title（29）：15V800A电解整流电源 电解生产设备配套 - 整流电源
@@ -955,13 +955,13 @@
 - 词数：498；图片：3
 
 ## /news/case/case-ec-0684-7501.html
-- title（43）：电化学水处理印染废水处理（新建产线首调）整线改造，为什么把整流方式改成 12 脉波整机
+- title（50）：电化学水处理印染废水处理（新建产线首调）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（91）：电化学水处理· 整线改造 · 印染废水处理（新建产线首调）：4,000 A / 60 V（300 kW 单柜），按 2008 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电化学水处理印染废水处理（新建产线首调）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-ec-0684-7501.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
+- 词数：468；图片：3
 
 ## /news/case/case-h2-0164-7530.html
 - title（45）：水电解制氢工业副产氢提纯配套（老整流柜改造）整线改造：2 MW 整流电源配置 - 整流电源
@@ -982,13 +982,13 @@
 - 词数：463；图片：3
 
 ## /news/case/case-anodizing-0443-199.html
-- title（43）：铝型材阳极氧化着色阳极氧化（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
+- title（50）：铝型材阳极氧化着色阳极氧化（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（90）：铝型材阳极氧化· 节能替换 · 着色阳极氧化（高湿酸雾车间）：2,600 A / 18 V（50 kW 单柜），按 1741 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：铝型材阳极氧化着色阳极氧化（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0443-199.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：487；图片：3
+- 词数：489；图片：3
 
 ## /news/case/case-cu-4824-8128.html
 - title（30）：15V3000A水冷整流电源 电解生产设备配套 - 整流电源
@@ -1009,13 +1009,13 @@
 - 词数：471；图片：3
 
 ## /news/case/case-battery-0824-6226.html
-- title（42）：电池化成与充放电储能电池簇充放电（大电流短时冲击）整线改造：93 kW 整流电源配置
+- title（49）：电池化成与充放电储能电池簇充放电（大电流短时冲击）整线改造：93 kW 整流电源配置 - 整流电源
 - description（91）：电池化成与充放电· 整线改造 · 储能电池簇充放电（大电流短时冲击）：310 A / 300 V（100 kW 单柜），按 32 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：电池化成与充放电储能电池簇充放电（大电流短时冲击）整线改造：93 kW 整流电源配置
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0824-6226.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
+- 词数：480；图片：3
 
 ## /news/case/case-battery-2823-4131.html
 - title（40）：电源老化测试扩产配套：1000V/50A 高频开关整流装置配置建议 - 整流电源
@@ -1045,13 +1045,13 @@
 - 词数：478；图片：3
 
 ## /news/case/case-chlor-0868-974.html
-- title（42）：氯碱电解氯碱扩产改造（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机
+- title（49）：氯碱电解氯碱扩产改造（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（106）：氯碱电解· 整线改造 · 氯碱扩产改造（能耗与电费敏感）：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：氯碱电解氯碱扩产改造（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-chlor-0868-974.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：490；图片：3
+- 词数：492；图片：3
 
 ## /news/case/case-battery-4762-8845.html
 - title（29）：水冷整流电源 6V 500A 石墨化配套电源 - 整流电源
@@ -1099,22 +1099,22 @@
 - 词数：509；图片：3
 
 ## /news/case/case-ec-0209-1677.html
-- title（43）：含重金属废水处理（老整流柜改造）单槽新增的电源选型——电化学水处理 474 kW 算例
+- title（50）：含重金属废水处理（老整流柜改造）单槽新增的电源选型——电化学水处理 474 kW 算例 - 整流电源
 - description（93）：电化学水处理· 单槽新增 · 含重金属废水处理（老整流柜改造）：7,900 A / 60 V（500 kW 单柜），按 3933 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：含重金属废水处理（老整流柜改造）单槽新增的电源选型——电化学水处理 474 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-ec-0209-1677.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
+- 词数：470；图片：3
 
 ## /news/case/case-anodizing-0912-248.html
-- title（45）：铝型材阳极氧化建筑型材氧化（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机
+- title（52）：铝型材阳极氧化建筑型材氧化（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（91）：铝型材阳极氧化· 整线改造 · 建筑型材氧化（能耗与电费敏感）：2,900 A / 18 V（50 kW 单柜），按 1944 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：铝型材阳极氧化建筑型材氧化（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0912-248.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：488；图片：3
+- 词数：490；图片：3
 
 ## /news/case/case-plating-0050-9214.html
 - title（35）：五金电镀卫浴件挂镀镍铬产能爬坡：91 kW 整流电源配置 - 整流电源
@@ -1198,13 +1198,13 @@
 - 词数：468；图片：3
 
 ## /news/case/case-h2-0758-4355.html
-- title（43）：水电解制氢绿氢示范项目（大电流短时冲击）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（50）：水电解制氢绿氢示范项目（大电流短时冲击）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（107）：水电解制氢· 产能爬坡 · 绿氢示范项目（大电流短时冲击）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：水电解制氢绿氢示范项目（大电流短时冲击）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-h2-0758-4355.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：492；图片：3
+- 词数：494；图片：3
 
 ## /news/case/case-h2-4550-6895.html
 - title（28）：110V5000A大功率整流电源 制氢专用 - 整流电源
@@ -1225,13 +1225,13 @@
 - 词数：472；图片：3
 
 ## /news/case/case-chlor-0513-929.html
-- title（42）：副产氢综合利用（连续 24 h 生产）单槽新增的电源选型——氯碱电解 5 MW 算例
+- title（49）：副产氢综合利用（连续 24 h 生产）单槽新增的电源选型——氯碱电解 5 MW 算例 - 整流电源
 - description（111）：氯碱电解· 单槽新增 · 副产氢综合利用（连续 24 h 生产）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：副产氢综合利用（连续 24 h 生产）单槽新增的电源选型——氯碱电解 5 MW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-chlor-0513-929.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：526；图片：3
+- 词数：528；图片：3
 
 ## /news/case/case-anodizing-6042-2800.html
 - title（32）：电解整流电源 24V 5000A 阳极氧化配套电源 - 整流电源
@@ -1252,13 +1252,13 @@
 - 词数：479；图片：3
 
 ## /news/case/case-alu-0729-8332.html
-- title（43）：电解铝电解铝产能置换项目（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（50）：电解铝电解铝产能置换项目（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（111）：电解铝· 单槽新增 · 电解铝产能置换项目（大电流短时冲击）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝电解铝产能置换项目（大电流短时冲击）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0729-8332.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：500；图片：3
+- 词数：509；图片：3
 
 ## /news/case/case-ec-4391-2301.html
 - title（28）：36V2000A大功率整流电源 电化学专用 - 整流电源
@@ -1288,13 +1288,13 @@
 - 词数：475；图片：3
 
 ## /news/case/case-battery-0463-7155.html
-- title（44）：电池化成与充放电锂电模组测试（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
+- title（51）：电池化成与充放电锂电模组测试（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（87）：电池化成与充放电· 节能替换 · 锂电模组测试（高湿酸雾车间）：120 A / 300 V（50 kW 单柜），按 25 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：电池化成与充放电锂电模组测试（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0463-7155.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：486；图片：3
+- 词数：488；图片：3
 
 ## /news/case/case-battery-5301-4522.html
 - title（30）：110V50A三相整流电源 热处理生产设备配套 - 整流电源
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-32.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：850；图片：3
+- 词数：844；图片：3
 
 ## /news/case/case-ec-0453-4451.html
 - title（48）：含油废水处理（高湿酸雾车间）单槽新增的电源选型——电化学水处理 150 kW 算例 - 整流电源
@@ -1369,13 +1369,13 @@
 - 词数：482；图片：3
 
 ## /news/case/case-cu-0501-2259.html
-- title（42）：电解铜锌电积贵金属电解精炼（连续 24 h 生产）单槽新增：12 MW 整流电源配置
+- title（49）：电解铜锌电积贵金属电解精炼（连续 24 h 生产）单槽新增：12 MW 整流电源配置 - 整流电源
 - description（119）：电解铜锌电积· 单槽新增 · 贵金属电解精炼（连续 24 h 生产）：58,900 A / 200 V（单柜 1000 kW × 12 台（合计 12,000 kW）），按 187 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜锌电积贵金属电解精炼（连续 24 h 生产）单槽新增：12 MW 整流电源配置
 - canonical：https://zhengliu.nhpwr.com/news/case/case-cu-0501-2259.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：534；图片：3
+- 词数：536；图片：3
 
 ## /news/case/case-battery-3977-8025.html
 - title（31）：12V500A高频开关整流电源 机床生产设备配套 - 整流电源
@@ -1411,16 +1411,16 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-50.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：926；图片：3
+- 词数：924；图片：3
 
 ## /news/case/case-chlor-0384-2802.html
-- title（42）：氯碱电解离子膜烧碱装置（高湿酸雾车间）整线改造，为什么把整流方式改成 12 脉波整机
+- title（49）：氯碱电解离子膜烧碱装置（高湿酸雾车间）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（106）：氯碱电解· 整线改造 · 离子膜烧碱装置（高湿酸雾车间）：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：氯碱电解离子膜烧碱装置（高湿酸雾车间）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-chlor-0384-2802.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：489；图片：3
+- 词数：491；图片：3
 
 ## /news/case/case-plating-3851-1973.html
 - title（35）：可控硅整流器护航铝箔腐蚀：20V/5000A稳定输出方案 - 整流电源
@@ -1459,13 +1459,13 @@
 - 词数：471；图片：3
 
 ## /news/case/case-h2-0883-3213.html
-- title（43）：水电解制氢加氢站现场制氢（能耗与电费敏感）节能替换，为什么把整流方式改成 6 脉波整机
+- title（50）：水电解制氢加氢站现场制氢（能耗与电费敏感）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（109）：水电解制氢· 节能替换 · 加氢站现场制氢（能耗与电费敏感）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：水电解制氢加氢站现场制氢（能耗与电费敏感）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-h2-0883-3213.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：491；图片：3
+- 词数：493；图片：3
 
 ## /news/case/case-anodizing-0677-6265.html
 - title（48）：铝型材阳极氧化硬质氧化（新建产线首调）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
@@ -1504,13 +1504,13 @@
 - 词数：464；图片：3
 
 ## /news/case/case-h2-0162-4931.html
-- title（43）：水电解制氢加氢站现场制氢（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（50）：水电解制氢加氢站现场制氢（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（107）：水电解制氢· 产能爬坡 · 加氢站现场制氢（老整流柜改造）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：水电解制氢加氢站现场制氢（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-h2-0162-4931.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：497；图片：3
+- 词数：499；图片：3
 
 ## /news/case/case-ec-6639-3646.html
 - title（31）：高压整流电源 800V 80A 阴极保护配套电源 - 整流电源
@@ -1528,7 +1528,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-12.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：764；图片：3
+- 词数：770；图片：3
 
 ## /news/case/case-plating-0409-3155.html
 - title（46）：卫浴件挂镀镍铬（高湿酸雾车间）单槽新增的电源选型——五金电镀 24 kW 算例 - 整流电源
@@ -1558,13 +1558,13 @@
 - 词数：497；图片：3
 
 ## /news/case/case-pcb-0184-257.html
-- title（43）：HDI 盲孔填铜（老整流柜改造）整线改造的电源选型——PCB 电镀铜 38 kW 算例
+- title（50）：HDI 盲孔填铜（老整流柜改造）整线改造的电源选型——PCB 电镀铜 38 kW 算例 - 整流电源
 - description（91）：PCB 电镀铜· 整线改造 · HDI 盲孔填铜（老整流柜改造）：2,100 A / 18 V（50 kW 单柜），按 608 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：HDI 盲孔填铜（老整流柜改造）整线改造的电源选型——PCB 电镀铜 38 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-pcb-0184-257.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：506；图片：3
+- 词数：508；图片：3
 
 ## /news/case/case-anodizing-4801-4200.html
 - title（28）：12V2000A水冷整流电源 阳极氧化专用 - 整流电源
@@ -1585,13 +1585,13 @@
 - 词数：473；图片：3
 
 ## /news/case/case-anodizing-0552-694.html
-- title（48）：铝型材阳极氧化建筑型材氧化（连续 24 h 生产）整线改造，为什么把整流方式改成 12 脉波整机
+- title（55）：铝型材阳极氧化建筑型材氧化（连续 24 h 生产）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（93）：铝型材阳极氧化· 整线改造 · 建筑型材氧化（连续 24 h 生产）：1,300 A / 18 V（30 kW 单柜），按 874 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：铝型材阳极氧化建筑型材氧化（连续 24 h 生产）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0552-694.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：512；图片：3
+- 词数：514；图片：3
 
 ## /news/case/case-battery-5794-2531.html
 - title（30）：24V50A脉冲整流电源 轨道交通生产设备配套 - 整流电源
@@ -1612,13 +1612,13 @@
 - 词数：504；图片：3
 
 ## /news/case/case-battery-0700-6577.html
-- title（42）：锂电模组测试（新建产线首调）整线改造的电源选型——电池化成与充放电 60 kW 算例
+- title（49）：锂电模组测试（新建产线首调）整线改造的电源选型——电池化成与充放电 60 kW 算例 - 整流电源
 - description（87）：电池化成与充放电· 整线改造 · 锂电模组测试（新建产线首调）：200 A / 300 V（75 kW 单柜），按 28 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：锂电模组测试（新建产线首调）整线改造的电源选型——电池化成与充放电 60 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0700-6577.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：485；图片：3
+- 词数：487；图片：3
 
 ## /news/case/case-plating-5557-48.html
 - title（35）：模块化整流电源 380V 500A 五金表面处理配套电源 - 整流电源
@@ -1684,13 +1684,13 @@
 - 词数：485；图片：3
 
 ## /news/case/case-anodizing-0554-694.html
-- title（48）：铝型材阳极氧化建筑型材氧化（连续 24 h 生产）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（55）：铝型材阳极氧化建筑型材氧化（连续 24 h 生产）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（93）：铝型材阳极氧化· 产能爬坡 · 建筑型材氧化（连续 24 h 生产）：1,400 A / 18 V（30 kW 单柜），按 948 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：铝型材阳极氧化建筑型材氧化（连续 24 h 生产）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0554-694.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：511；图片：3
+- 词数：513；图片：3
 
 ## /news/case/case-anodizing-2276-3309.html
 - title（39）：小件阳极氧化扩产配套：24V/2000A 高频开关整流柜配置建议 - 整流电源
@@ -1702,22 +1702,22 @@
 - 词数：473；图片：3
 
 ## /news/case/case-h2-0646-8110.html
-- title（45）：水电解制氢工业副产氢提纯配套（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（52）：水电解制氢工业副产氢提纯配套（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（109）：水电解制氢· 产能爬坡 · 工业副产氢提纯配套（新建产线首调）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：水电解制氢工业副产氢提纯配套（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-h2-0646-8110.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：493；图片：3
+- 词数：495；图片：3
 
 ## /news/case/case-pcb-0431-1992.html
-- title（45）：PCB 电镀铜柔性板卷对卷镀铜（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
+- title（52）：PCB 电镀铜柔性板卷对卷镀铜（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（91）：PCB 电镀铜· 节能替换 · 柔性板卷对卷镀铜（高湿酸雾车间）：1,400 A / 18 V（30 kW 单柜），按 387 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：PCB 电镀铜柔性板卷对卷镀铜（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-pcb-0431-1992.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：499；图片：3
+- 词数：501；图片：3
 
 ## /news/case/case-battery-4074-7457.html
 - title（29）：72V150A高频开关整流电源 轨道交通专用 - 整流电源
@@ -1756,13 +1756,13 @@
 - 词数：503；图片：3
 
 ## /news/case/case-alu-0127-2202.html
-- title（45）：电解铝400 kA 大型预焙槽（老整流柜改造）节能替换，为什么把整流方式改成 6 脉波整机
+- title（52）：电解铝400 kA 大型预焙槽（老整流柜改造）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（113）：电解铝· 节能替换 · 400 kA 大型预焙槽（老整流柜改造）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝400 kA 大型预焙槽（老整流柜改造）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0127-2202.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：517；图片：3
+- 词数：526；图片：3
 
 ## /news/case/case-battery-4722-8370.html
 - title（32）：220V150A智能整流电源 电池化成生产设备配套 - 整流电源
@@ -1780,16 +1780,16 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0122-8470.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：518；图片：3
+- 词数：525；图片：3
 
 ## /news/case/case-cu-0743-3101.html
-- title（44）：电解铜锌电积贵金属电解精炼（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机
+- title（51）：电解铜锌电积贵金属电解精炼（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（114）：电解铜锌电积· 节能替换 · 贵金属电解精炼（大电流短时冲击）：38,100 A / 200 V（单柜 1000 kW × 8 台（合计 8,000 kW）），按 121 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜锌电积贵金属电解精炼（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-cu-0743-3101.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：501；图片：3
+- 词数：503；图片：3
 
 ## /news/case/case-foil-0716-2982.html
 - title（47）：电解铜箔生箔载体箔与黑化处理（新建产线首调）整线改造：142 kW 整流电源配置 - 整流电源
@@ -1828,13 +1828,13 @@
 - 词数：476；图片：3
 
 ## /news/case/case-battery-0345-5641.html
-- title（45）：储能电池簇充放电（多槽并联产线）单槽新增的电源选型——电池化成与充放电 114 kW 算例
+- title（52）：储能电池簇充放电（多槽并联产线）单槽新增的电源选型——电池化成与充放电 114 kW 算例 - 整流电源
 - description（90）：电池化成与充放电· 单槽新增 · 储能电池簇充放电（多槽并联产线）：380 A / 300 V（150 kW 单柜），按 63 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：储能电池簇充放电（多槽并联产线）单槽新增的电源选型——电池化成与充放电 114 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0345-5641.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：492；图片：3
+- 词数：494；图片：3
 
 ## /news/case/case-battery-0703-6577.html
 - title（46）：电池化成与充放电锂电模组测试（新建产线首调）节能替换：72 kW 整流电源配置 - 整流电源
@@ -1855,13 +1855,13 @@
 - 词数：469；图片：3
 
 ## /news/case/case-alu-0126-2202.html
-- title（43）：400 kA 大型预焙槽（老整流柜改造）产能爬坡的电源选型——电解铝 29 MW 算例
+- title（50）：400 kA 大型预焙槽（老整流柜改造）产能爬坡的电源选型——电解铝 29 MW 算例 - 整流电源
 - description（113）：电解铝· 产能爬坡 · 400 kA 大型预焙槽（老整流柜改造）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：400 kA 大型预焙槽（老整流柜改造）产能爬坡的电源选型——电解铝 29 MW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0126-2202.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：524；图片：3
+- 词数：533；图片：3
 
 ## /news/case/page-45.html
 - title（26）：应用案例（2344 篇） - 第45页 - 能华机电
@@ -1870,7 +1870,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-45.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1076；图片：3
+- 词数：1060；图片：3
 
 ## /news/case/case-plating-0649-4799.html
 - title（48）：五金电镀卫浴件挂镀镍铬（新建产线首调）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
@@ -1900,13 +1900,13 @@
 - 词数：467；图片：3
 
 ## /news/case/case-alu-0842-3730.html
-- title（44）：200 kA 预焙槽系列（能耗与电费敏感）产能爬坡的电源选型——电解铝 29 MW 算例
+- title（51）：200 kA 预焙槽系列（能耗与电费敏感）产能爬坡的电源选型——电解铝 29 MW 算例 - 整流电源
 - description（114）：电解铝· 产能爬坡 · 200 kA 预焙槽系列（能耗与电费敏感）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：200 kA 预焙槽系列（能耗与电费敏感）产能爬坡的电源选型——电解铝 29 MW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0842-3730.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：518；图片：3
+- 词数：527；图片：3
 
 ## /news/case/case-battery-4127-8691.html
 - title（33）：高频开关整流电源 220V 150A 充电站配套电源 - 整流电源
@@ -1918,13 +1918,13 @@
 - 词数：479；图片：3
 
 ## /news/case/case-chlor-0744-9805.html
-- title（43）：氯碱电解离子膜烧碱装置（大电流短时冲击）整线改造，为什么把整流方式改成 12 脉波整机
+- title（50）：氯碱电解离子膜烧碱装置（大电流短时冲击）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（107）：氯碱电解· 整线改造 · 离子膜烧碱装置（大电流短时冲击）：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：氯碱电解离子膜烧碱装置（大电流短时冲击）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-chlor-0744-9805.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：489；图片：3
+- 词数：491；图片：3
 
 ## /news/case/case-pcb-1985-6331.html
 - title（39）：IGBT水冷整流装置护航PCB电镀：6V/1000A稳定输出方案 - 整流电源
@@ -1945,13 +1945,13 @@
 - 词数：474；图片：3
 
 ## /news/case/case-pcb-0551-3962.html
-- title（46）：柔性板卷对卷镀铜（连续 24 h 生产）节能替换的电源选型——PCB 电镀铜 9 kW 算例
+- title（53）：柔性板卷对卷镀铜（连续 24 h 生产）节能替换的电源选型——PCB 电镀铜 9 kW 算例 - 整流电源
 - description（93）：PCB 电镀铜· 节能替换 · 柔性板卷对卷镀铜（连续 24 h 生产）：510 A / 18 V（10 kW 单柜），按 147 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：柔性板卷对卷镀铜（连续 24 h 生产）节能替换的电源选型——PCB 电镀铜 9 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-pcb-0551-3962.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：528；图片：3
+- 词数：530；图片：3
 
 ## /news/case/case-alu-0611-2871.html
 - title（47）：电解铝产能置换项目（新建产线首调）节能替换的电源选型——电解铝 22 MW 算例 - 整流电源
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0611-2871.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：504；图片：3
+- 词数：511；图片：3
 
 ## /news/case/case-battery-3647-6499.html
 - title（36）：模块化整流装置护航蓄电池充电：48V/100A稳定输出方案 - 整流电源
@@ -1990,13 +1990,13 @@
 - 词数：480；图片：3
 
 ## /news/case/case-battery-0461-7155.html
-- title（44）：电池化成与充放电锂电模组测试（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（51）：电池化成与充放电锂电模组测试（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（88）：电池化成与充放电· 单槽新增 · 锂电模组测试（高湿酸雾车间）：390 A / 300 V（150 kW 单柜），按 83 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：电池化成与充放电锂电模组测试（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0461-7155.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：487；图片：3
+- 词数：489；图片：3
 
 ## /news/case/case-anodizing-5822-9921.html
 - title（27）：36V150A脉冲整流电源 阳极氧化专用 - 整流电源
@@ -2116,13 +2116,13 @@
 - 词数：490；图片：3
 
 ## /news/case/case-anodizing-0435-2036.html
-- title（43）：铝型材阳极氧化建筑型材氧化（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
+- title（50）：铝型材阳极氧化建筑型材氧化（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（90）：铝型材阳极氧化· 节能替换 · 建筑型材氧化（高湿酸雾车间）：2,200 A / 18 V（50 kW 单柜），按 1445 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：铝型材阳极氧化建筑型材氧化（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0435-2036.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：490；图片：3
+- 词数：492；图片：3
 
 ## /news/case/case-plating-0292-4575.html
 - title（41）：五金电镀液压杆硬铬（多槽并联产线）整线改造：98 kW 整流电源配置 - 整流电源
@@ -2143,13 +2143,13 @@
 - 词数：466；图片：3
 
 ## /news/case/case-battery-0227-2083.html
-- title（42）：电池化成与充放电储能电池簇充放电（老整流柜改造）节能替换：105 kW 整流电源配置
+- title（49）：电池化成与充放电储能电池簇充放电（老整流柜改造）节能替换：105 kW 整流电源配置 - 整流电源
 - description（90）：电池化成与充放电· 节能替换 · 储能电池簇充放电（老整流柜改造）：350 A / 300 V（100 kW 单柜），按 29 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：电池化成与充放电储能电池簇充放电（老整流柜改造）节能替换：105 kW 整流电源配置
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0227-2083.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：484；图片：3
+- 词数：486；图片：3
 
 ## /news/case/case-plating-5728-2501.html
 - title（29）：380V20A稳压整流电源 五金表面处理专用 - 整流电源
@@ -2161,13 +2161,13 @@
 - 词数：465；图片：3
 
 ## /news/case/case-alu-0726-9710.html
-- title（47）：电解铝400 kA 大型预焙槽（大电流短时冲击）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（54）：电解铝400 kA 大型预焙槽（大电流短时冲击）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（114）：电解铝· 产能爬坡 · 400 kA 大型预焙槽（大电流短时冲击）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝400 kA 大型预焙槽（大电流短时冲击）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0726-9710.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：522；图片：3
+- 词数：531；图片：3
 
 ## /news/case/case-h2-0759-4355.html
 - title（43）：水电解制氢绿氢示范项目（大电流短时冲击）节能替换：4 MW 整流电源配置 - 整流电源
@@ -2179,22 +2179,22 @@
 - 词数：492；图片：3
 
 ## /news/case/case-h2-0527-4393.html
-- title（48）：水电解制氢工业副产氢提纯配套（连续 24 h 生产）节能替换，为什么把整流方式改成 6 脉波整机
+- title（55）：水电解制氢工业副产氢提纯配套（连续 24 h 生产）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（114）：水电解制氢· 节能替换 · 工业副产氢提纯配套（连续 24 h 生产）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：水电解制氢工业副产氢提纯配套（连续 24 h 生产）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-h2-0527-4393.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：515；图片：3
+- 词数：517；图片：3
 
 ## /news/case/case-alu-0130-5292.html
-- title（43）：电解铝电解铝产能置换项目（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（50）：电解铝电解铝产能置换项目（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（110）：电解铝· 产能爬坡 · 电解铝产能置换项目（老整流柜改造）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝电解铝产能置换项目（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0130-5292.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：501；图片：3
+- 词数：510；图片：3
 
 ## /news/case/case-battery-6034-5768.html
 - title（31）：电解整流电源 24V 2000A 热处理配套电源 - 整流电源
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0847-1465.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：519；图片：3
+- 词数：526；图片：3
 
 ## /news/case/page-6.html
 - title（25）：应用案例（2344 篇） - 第6页 - 能华机电
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：787；图片：3
+- 词数：794；图片：3
 
 ## /news/case/case-battery-4536-5089.html
 - title（34）：大功率整流电源 110V 2000A 稀土冶炼配套电源 - 整流电源
@@ -2269,13 +2269,13 @@
 - 词数：489；图片：3
 
 ## /news/case/case-pcb-0911-5212.html
-- title（44）：柔性板卷对卷镀铜（能耗与电费敏感）节能替换的电源选型——PCB 电镀铜 63 kW 算例
+- title（51）：柔性板卷对卷镀铜（能耗与电费敏感）节能替换的电源选型——PCB 电镀铜 63 kW 算例 - 整流电源
 - description（92）：PCB 电镀铜· 节能替换 · 柔性板卷对卷镀铜（能耗与电费敏感）：3,500 A / 18 V（75 kW 单柜），按 987 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：柔性板卷对卷镀铜（能耗与电费敏感）节能替换的电源选型——PCB 电镀铜 63 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-pcb-0911-5212.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：501；图片：3
+- 词数：503；图片：3
 
 ## /news/case/case-plating-2963-6084.html
 - title（37）：高频开关整流电源护航电解抛光：20V/3000A稳定输出方案 - 整流电源
@@ -2314,13 +2314,13 @@
 - 词数：479；图片：3
 
 ## /news/case/case-battery-0347-5641.html
-- title（46）：电池化成与充放电储能电池簇充放电（多槽并联产线）节能替换，为什么把整流方式改成 6 脉波整机
+- title（53）：电池化成与充放电储能电池簇充放电（多槽并联产线）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（89）：电池化成与充放电· 节能替换 · 储能电池簇充放电（多槽并联产线）：110 A / 300 V（30 kW 单柜），按 77 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：电池化成与充放电储能电池簇充放电（多槽并联产线）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0347-5641.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：484；图片：3
+- 词数：486；图片：3
 
 ## /news/case/case-battery-5295-148.html
 - title（30）：110V20A三相整流电源 充电站生产设备配套 - 整流电源
@@ -2341,31 +2341,31 @@
 - 词数：490；图片：3
 
 ## /news/case/case-alu-0602-2966.html
-- title（46）：电解铝200 kA 预焙槽系列（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（53）：电解铝200 kA 预焙槽系列（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（113）：电解铝· 产能爬坡 · 200 kA 预焙槽系列（新建产线首调）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝200 kA 预焙槽系列（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0602-2966.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：516；图片：3
+- 词数：525；图片：3
 
 ## /news/case/case-foil-0954-7284.html
-- title（42）：标准铜箔生箔线（能耗与电费敏感）产能爬坡的电源选型——电解铜箔生箔 95 kW 算例
+- title（49）：标准铜箔生箔线（能耗与电费敏感）产能爬坡的电源选型——电解铜箔生箔 95 kW 算例 - 整流电源
 - description（92）：电解铜箔生箔· 产能爬坡 · 标准铜箔生箔线（能耗与电费敏感）：15,900 A / 6 V（100 kW 单柜），按 398 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：标准铜箔生箔线（能耗与电费敏感）产能爬坡的电源选型——电解铜箔生箔 95 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0954-7284.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：479；图片：3
+- 词数：481；图片：3
 
 ## /news/case/case-battery-0225-2083.html
-- title（46）：电池化成与充放电储能电池簇充放电（老整流柜改造）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（53）：电池化成与充放电储能电池簇充放电（老整流柜改造）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（90）：电池化成与充放电· 单槽新增 · 储能电池簇充放电（老整流柜改造）：320 A / 300 V（100 kW 单柜），按 87 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：电池化成与充放电储能电池簇充放电（老整流柜改造）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0225-2083.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：490；图片：3
+- 词数：492；图片：3
 
 ## /news/case/case-plating-0174-5013.html
 - title（47）：五金电镀液压杆硬铬（老整流柜改造）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-44.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1169；图片：3
+- 词数：1185；图片：3
 
 ## /news/case/case-plating-2096-66.html
 - title（37）：高频开关整流装置护航五金电镀：15V/2000A稳定输出方案 - 整流电源
@@ -2629,31 +2629,31 @@
 - 词数：482；图片：3
 
 ## /news/case/case-chlor-0634-4612.html
-- title（42）：氯碱电解副产氢综合利用（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（49）：氯碱电解副产氢综合利用（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（106）：氯碱电解· 产能爬坡 · 副产氢综合利用（新建产线首调）：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：氯碱电解副产氢综合利用（新建产线首调）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-chlor-0634-4612.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：492；图片：3
+- 词数：494；图片：3
 
 ## /news/case/case-alu-0727-9710.html
-- title（44）：400 kA 大型预焙槽（大电流短时冲击）节能替换的电源选型——电解铝 22 MW 算例
+- title（51）：400 kA 大型预焙槽（大电流短时冲击）节能替换的电源选型——电解铝 22 MW 算例 - 整流电源
 - description（114）：电解铝· 节能替换 · 400 kA 大型预焙槽（大电流短时冲击）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：400 kA 大型预焙槽（大电流短时冲击）节能替换的电源选型——电解铝 22 MW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0727-9710.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：519；图片：3
+- 词数：528；图片：3
 
 ## /news/case/case-pcb-0547-9205.html
-- title（44）：PCB 电镀铜HDI 盲孔填铜（连续 24 h 生产）节能替换：99 kW 整流电源配置
+- title（51）：PCB 电镀铜HDI 盲孔填铜（连续 24 h 生产）节能替换：99 kW 整流电源配置 - 整流电源
 - description（97）：PCB 电镀铜· 节能替换 · HDI 盲孔填铜（连续 24 h 生产）：5,500 A / 18 V（100 kW 单柜），按 1559 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：PCB 电镀铜HDI 盲孔填铜（连续 24 h 生产）节能替换：99 kW 整流电源配置
 - canonical：https://zhengliu.nhpwr.com/news/case/case-pcb-0547-9205.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：534；图片：3
+- 词数：536；图片：3
 
 ## /news/case/case-pcb-0309-7933.html
 - title（47）：PCB 电镀铜柔性板卷对卷镀铜（多槽并联产线）单槽新增：34 kW 整流电源配置 - 整流电源
@@ -2665,13 +2665,13 @@
 - 词数：505；图片：3
 
 ## /news/case/case-ec-0811-9375.html
-- title（45）：电化学水处理含重金属废水处理（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机
+- title（52）：电化学水处理含重金属废水处理（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（94）：电化学水处理· 节能替换 · 含重金属废水处理（大电流短时冲击）：5,600 A / 60 V（300 kW 单柜），按 2807 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电化学水处理含重金属废水处理（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-ec-0811-9375.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- 词数：471；图片：3
 
 ## /news/case/case-plating-4179-1233.html
 - title（34）：12V200A可控硅整流电源 五金表面处理生产设备配套 - 整流电源
@@ -2701,13 +2701,13 @@
 - 词数：503；图片：3
 
 ## /news/case/case-cu-0143-7678.html
-- title（43）：电解铜锌电积贵金属电解精炼（老整流柜改造）节能替换，为什么把整流方式改成 6 脉波整机
+- title（50）：电解铜锌电积贵金属电解精炼（老整流柜改造）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（112）：电解铜锌电积· 节能替换 · 贵金属电解精炼（老整流柜改造）：25,500 A / 200 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 81 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜锌电积贵金属电解精炼（老整流柜改造）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-cu-0143-7678.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：501；图片：3
+- 词数：503；图片：3
 
 ## /news/case/case-plating-0894-4418.html
 - title（48）：五金电镀液压杆硬铬（能耗与电费敏感）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
@@ -2800,13 +2800,13 @@
 - 词数：504；图片：3
 
 ## /news/case/case-foil-0718-2982.html
-- title（42）：载体箔与黑化处理（新建产线首调）产能爬坡的电源选型——电解铜箔生箔 40 kW 算例
+- title（49）：载体箔与黑化处理（新建产线首调）产能爬坡的电源选型——电解铜箔生箔 40 kW 算例 - 整流电源
 - description（90）：电解铜箔生箔· 产能爬坡 · 载体箔与黑化处理（新建产线首调）：6,600 A / 6 V（50 kW 单柜），按 166 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：载体箔与黑化处理（新建产线首调）产能爬坡的电源选型——电解铜箔生箔 40 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0718-2982.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：483；图片：3
+- 词数：485；图片：3
 
 ## /news/case/case-ec-2528-8811.html
 - title（38）：电催化氧化扩产配套：12V/1000A 模块化整流装置配置建议 - 整流电源
@@ -2845,13 +2845,13 @@
 - 词数：484；图片：3
 
 ## /news/case/case-ec-0450-9785.html
-- title（43）：含重金属废水处理（高湿酸雾车间）产能爬坡的电源选型——电化学水处理 138 kW 算例
+- title（50）：含重金属废水处理（高湿酸雾车间）产能爬坡的电源选型——电化学水处理 138 kW 算例 - 整流电源
 - description（93）：电化学水处理· 产能爬坡 · 含重金属废水处理（高湿酸雾车间）：2,300 A / 60 V（150 kW 单柜），按 1150 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：含重金属废水处理（高湿酸雾车间）产能爬坡的电源选型——电化学水处理 138 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-ec-0450-9785.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
+- 词数：478；图片：3
 
 ## /news/case/case-ec-0689-9464.html
 - title（47）：电化学水处理含重金属废水处理（新建产线首调）单槽新增：264 kW 整流电源配置 - 整流电源
@@ -2908,22 +2908,22 @@
 - 词数：468；图片：3
 
 ## /news/case/case-alu-0369-5460.html
-- title（42）：电解铝电解铝产能置换项目（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（49）：电解铝电解铝产能置换项目（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（110）：电解铝· 单槽新增 · 电解铝产能置换项目（高湿酸雾车间）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝电解铝产能置换项目（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0369-5460.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：500；图片：3
+- 词数：509；图片：3
 
 ## /news/case/case-alu-0484-6843.html
-- title（44）：电解铝400 kA 大型预焙槽（连续 24 h 生产）整线改造：14 MW 整流电源配置
+- title（51）：电解铝400 kA 大型预焙槽（连续 24 h 生产）整线改造：14 MW 整流电源配置 - 整流电源
 - description（117）：电解铝· 整线改造 · 400 kA 大型预焙槽（连续 24 h 生产）：16,000 A / 900 V（单柜 1000 kW × 15 台（合计 15,000 kW）），按 2 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝400 kA 大型预焙槽（连续 24 h 生产）整线改造：14 MW 整流电源配置
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0484-6843.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：538；图片：3
+- 词数：547；图片：3
 
 ## /news/case/case-anodizing-0674-4429.html
 - title（45）：铝型材阳极氧化建筑型材氧化（新建产线首调）产能爬坡：13 kW 整流电源配置 - 整流电源
@@ -2971,13 +2971,13 @@
 - 词数：505；图片：3
 
 ## /news/case/case-anodizing-0916-7614.html
-- title（43）：铝型材阳极氧化硬质氧化（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机
+- title（50）：铝型材阳极氧化硬质氧化（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（89）：铝型材阳极氧化· 整线改造 · 硬质氧化（能耗与电费敏感）：3,100 A / 18 V（75 kW 单柜），按 2092 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：铝型材阳极氧化硬质氧化（能耗与电费敏感）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0916-7614.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：486；图片：3
+- 词数：488；图片：3
 
 ## /news/case/case-plating-3698-5810.html
 - title（38）：金刚石砂轮电镀产线整流电源改造：12V/200A配置与节能思路 - 整流电源
@@ -3007,13 +3007,13 @@
 - 词数：506；图片：3
 
 ## /news/case/case-cu-0503-2259.html
-- title（44）：贵金属电解精炼（连续 24 h 生产）节能替换的电源选型——电解铜锌电积 3 MW 算例
+- title（51）：贵金属电解精炼（连续 24 h 生产）节能替换的电源选型——电解铜锌电积 3 MW 算例 - 整流电源
 - description（116）：电解铜锌电积· 节能替换 · 贵金属电解精炼（连续 24 h 生产）：12,900 A / 200 V（单柜 1000 kW × 3 台（合计 3,000 kW）），按 41 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：贵金属电解精炼（连续 24 h 生产）节能替换的电源选型——电解铜锌电积 3 MW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-cu-0503-2259.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：530；图片：3
+- 词数：532；图片：3
 
 ## /news/case/case-plating-4994-3005.html
 - title（30）：24V200A风冷整流电源 实验室生产设备配套 - 整流电源
@@ -3070,40 +3070,40 @@
 - 词数：492；图片：3
 
 ## /news/case/case-alu-0840-3730.html
-- title（44）：200 kA 预焙槽系列（能耗与电费敏感）整线改造的电源选型——电解铝 14 MW 算例
+- title（51）：200 kA 预焙槽系列（能耗与电费敏感）整线改造的电源选型——电解铝 14 MW 算例 - 整流电源
 - description（114）：电解铝· 整线改造 · 200 kA 预焙槽系列（能耗与电费敏感）：16,000 A / 900 V（单柜 1000 kW × 15 台（合计 15,000 kW）），按 2 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：200 kA 预焙槽系列（能耗与电费敏感）整线改造的电源选型——电解铝 14 MW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0840-3730.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：520；图片：3
+- 词数：529；图片：3
 
 ## /news/case/case-anodizing-0316-447.html
-- title（42）：铝型材阳极氧化硬质氧化（多槽并联产线）整线改造，为什么把整流方式改成 12 脉波整机
+- title（49）：铝型材阳极氧化硬质氧化（多槽并联产线）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（88）：铝型材阳极氧化· 整线改造 · 硬质氧化（多槽并联产线）：2,900 A / 18 V（50 kW 单柜），按 1942 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：铝型材阳极氧化硬质氧化（多槽并联产线）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0316-447.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：486；图片：3
+- 词数：488；图片：3
 
 ## /news/case/case-battery-0587-5086.html
-- title（45）：电池化成与充放电储能电池簇充放电（连续 24 h 生产）节能替换：69 kW 整流电源配置
+- title（52）：电池化成与充放电储能电池簇充放电（连续 24 h 生产）节能替换：69 kW 整流电源配置 - 整流电源
 - description（93）：电池化成与充放电· 节能替换 · 储能电池簇充放电（连续 24 h 生产）：230 A / 300 V（75 kW 单柜），按 29 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：电池化成与充放电储能电池簇充放电（连续 24 h 生产）节能替换：69 kW 整流电源配置
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0587-5086.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：508；图片：3
+- 词数：510；图片：3
 
 ## /news/case/case-alu-0486-6843.html
-- title（47）：400 kA 大型预焙槽（连续 24 h 生产）产能爬坡的电源选型——电解铝 29 MW 算例
+- title（54）：400 kA 大型预焙槽（连续 24 h 生产）产能爬坡的电源选型——电解铝 29 MW 算例 - 整流电源
 - description（117）：电解铝· 产能爬坡 · 400 kA 大型预焙槽（连续 24 h 生产）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：400 kA 大型预焙槽（连续 24 h 生产）产能爬坡的电源选型——电解铝 29 MW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0486-6843.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：551；图片：3
+- 词数：560；图片：3
 
 ## /news/case/case-plating-0776-4991.html
 - title（43）：五金电镀紧固件滚镀（大电流短时冲击）整线改造：110 kW 整流电源配置 - 整流电源
@@ -3115,13 +3115,13 @@
 - 词数：499；图片：3
 
 ## /news/case/case-foil-0350-5259.html
-- title（42）：锂电铜箔生箔机（多槽并联产线）产能爬坡的电源选型——电解铜箔生箔 132 kW 算例
+- title（49）：锂电铜箔生箔机（多槽并联产线）产能爬坡的电源选型——电解铜箔生箔 132 kW 算例 - 整流电源
 - description（91）：电解铜箔生箔· 产能爬坡 · 锂电铜箔生箔机（多槽并联产线）：22,000 A / 6 V（150 kW 单柜），按 550 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：锂电铜箔生箔机（多槽并联产线）产能爬坡的电源选型——电解铜箔生箔 132 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0350-5259.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：482；图片：3
+- 词数：484；图片：3
 
 ## /news/case/case-battery-6485-261.html
 - title（29）：110V10A充电整流电源 光伏生产设备配套 - 整流电源
@@ -3133,13 +3133,13 @@
 - 词数：471；图片：3
 
 ## /news/case/case-foil-0593-7153.html
-- title（43）：电解铜箔生箔标准铜箔生箔线（连续 24 h 生产）单槽新增：130 kW 整流电源配置
+- title（50）：电解铜箔生箔标准铜箔生箔线（连续 24 h 生产）单槽新增：130 kW 整流电源配置 - 整流电源
 - description（95）：电解铜箔生箔· 单槽新增 · 标准铜箔生箔线（连续 24 h 生产）：21,600 A / 6 V（150 kW 单柜），按 541 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜箔生箔标准铜箔生箔线（连续 24 h 生产）单槽新增：130 kW 整流电源配置
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0593-7153.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：507；图片：3
+- 词数：509；图片：3
 
 ## /news/case/case-battery-5633-7256.html
 - title（30）：48V300A稳压整流电源 热处理生产设备配套 - 整流电源
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：788；图片：3
+- 词数：789；图片：3
 
 ## /news/case/case-battery-6067-2993.html
 - title（32）：电解整流电源 36V 5000A 连续铸锭配套电源 - 整流电源
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0250-3345.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：503；图片：3
+- 词数：510；图片：3
 
 ## /news/case/case-cu-0019-1920.html
 - title（35）：电解铜锌电积锌电积车间节能替换：11 MW 整流电源配置 - 整流电源
@@ -3304,13 +3304,13 @@
 - 词数：467；图片：3
 
 ## /news/case/case-alu-0005-4739.html
-- title（39）：电解铝400 kA 大型预焙槽单槽新增：36 MW 整流电源配置 - 整流电源
+- title（58）：电解铝400 kA 大型预焙槽单槽新增：36 MW 整流电源配置 (40,000 A / 900 V) - 整流电源
 - description（105）：电解铝· 单槽新增 · 400 kA 大型预焙槽：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝400 kA 大型预焙槽单槽新增：36 MW 整流电源配置
+- h1：电解铝400 kA 大型预焙槽单槽新增：36 MW 整流电源配置 (40,000 A / 900 V)
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0005-4739.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：520；图片：3
+- 词数：537；图片：3
 
 ## /news/case/case-h2-0643-4704.html
 - title（46）：加氢站现场制氢（新建产线首调）节能替换的电源选型——水电解制氢 4 MW 算例 - 整流电源
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：809；图片：3
+- 词数：808；图片：3
 
 ## /news/case/case-ec-4170-8705.html
 - title（28）：12V100A可控硅整流电源 污水处理专用 - 整流电源
@@ -3367,13 +3367,13 @@
 - 词数：488；图片：3
 
 ## /news/case/case-ec-0213-4497.html
-- title（42）：电化学水处理含油废水处理（老整流柜改造）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（49）：电化学水处理含油废水处理（老整流柜改造）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（87）：电化学水处理· 单槽新增 · 含油废水处理（老整流柜改造）：360 A / 60 V（20 kW 单柜），按 181 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电化学水处理含油废水处理（老整流柜改造）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-ec-0213-4497.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
+- 词数：478；图片：3
 
 ## /news/case/case-anodizing-0079-624.html
 - title（40）：铝型材阳极氧化硬质氧化节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
@@ -3385,13 +3385,13 @@
 - 词数：486；图片：3
 
 ## /news/case/case-foil-0598-7599.html
-- title（43）：电解铜箔生箔载体箔与黑化处理（连续 24 h 生产）产能爬坡：54 kW 整流电源配置
+- title（50）：电解铜箔生箔载体箔与黑化处理（连续 24 h 生产）产能爬坡：54 kW 整流电源配置 - 整流电源
 - description（94）：电解铜箔生箔· 产能爬坡 · 载体箔与黑化处理（连续 24 h 生产）：9,000 A / 6 V（50 kW 单柜），按 226 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜箔生箔载体箔与黑化处理（连续 24 h 生产）产能爬坡：54 kW 整流电源配置
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0598-7599.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：508；图片：3
+- 词数：510；图片：3
 
 ## /news/case/case-cu-4036-5357.html
 - title（27）：48V200A高频开关整流电源 电解专用 - 整流电源
@@ -3430,13 +3430,13 @@
 - 词数：464；图片：3
 
 ## /news/case/case-h2-0403-9389.html
-- title（42）：水电解制氢加氢站现场制氢（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
+- title（49）：水电解制氢加氢站现场制氢（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（108）：水电解制氢· 节能替换 · 加氢站现场制氢（高湿酸雾车间）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：水电解制氢加氢站现场制氢（高湿酸雾车间）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-h2-0403-9389.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：491；图片：3
+- 词数：493；图片：3
 
 ## /news/case/case-battery-2622-4695.html
 - title（36）：模块化整流器护航电池包测试：100V/500A稳定输出方案 - 整流电源
@@ -3520,13 +3520,13 @@
 - 词数：462；图片：3
 
 ## /news/case/case-foil-0473-5336.html
-- title（43）：电解铜箔生箔标准铜箔生箔线（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（50）：电解铜箔生箔标准铜箔生箔线（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（89）：电解铜箔生箔· 单槽新增 · 标准铜箔生箔线（高湿酸雾车间）：4,000 A / 6 V（30 kW 单柜），按 101 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜箔生箔标准铜箔生箔线（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0473-5336.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：480；图片：3
+- 词数：482；图片：3
 
 ## /news/case/case-battery-5036-9662.html
 - title（29）：48V300A风冷整流电源 电缆生产设备配套 - 整流电源
@@ -3664,13 +3664,13 @@
 - 词数：476；图片：3
 
 ## /news/case/case-pcb-0787-8934.html
-- title（46）：PCB 电镀铜HDI 盲孔填铜（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机
+- title（53）：PCB 电镀铜HDI 盲孔填铜（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（93）：PCB 电镀铜· 节能替换 · HDI 盲孔填铜（大电流短时冲击）：3,800 A / 18 V（75 kW 单柜），按 1079 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：PCB 电镀铜HDI 盲孔填铜（大电流短时冲击）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-pcb-0787-8934.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：510；图片：3
+- 词数：512；图片：3
 
 ## /news/case/case-foil-3760-5880.html
 - title（40）：IGBT水冷整流装置护航铜箔电解：12V/15000A稳定输出方案 - 整流电源
@@ -3700,13 +3700,13 @@
 - 词数：471；图片：3
 
 ## /news/case/case-foil-0957-7806.html
-- title（45）：电解铜箔生箔载体箔与黑化处理（能耗与电费敏感）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（52）：电解铜箔生箔载体箔与黑化处理（能耗与电费敏感）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（93）：电解铜箔生箔· 单槽新增 · 载体箔与黑化处理（能耗与电费敏感）：20,400 A / 6 V（150 kW 单柜），按 509 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜箔生箔载体箔与黑化处理（能耗与电费敏感）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0957-7806.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：483；图片：3
+- 词数：485；图片：3
 
 ## /news/case/case-battery-6631-9209.html
 - title（26）：800V50A高压整流电源 石墨化专用 - 整流电源
@@ -3790,13 +3790,13 @@
 - 词数：468；图片：3
 
 ## /news/case/case-foil-0351-5259.html
-- title（43）：电解铜箔生箔锂电铜箔生箔机（多槽并联产线）节能替换，为什么把整流方式改成 6 脉波整机
+- title（50）：电解铜箔生箔锂电铜箔生箔机（多槽并联产线）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（91）：电解铜箔生箔· 节能替换 · 锂电铜箔生箔机（多槽并联产线）：23,500 A / 6 V（150 kW 单柜），按 587 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜箔生箔锂电铜箔生箔机（多槽并联产线）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0351-5259.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：480；图片：3
+- 词数：482；图片：3
 
 ## /news/case/case-plating-0775-2923.html
 - title（43）：五金电镀液压杆硬铬（大电流短时冲击）节能替换：109 kW 整流电源配置 - 整流电源
@@ -3808,13 +3808,13 @@
 - 词数：499；图片：3
 
 ## /news/case/case-pcb-0430-1992.html
-- title（46）：PCB 电镀铜柔性板卷对卷镀铜（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（53）：PCB 电镀铜柔性板卷对卷镀铜（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（91）：PCB 电镀铜· 产能爬坡 · 柔性板卷对卷镀铜（高湿酸雾车间）：1,200 A / 18 V（20 kW 单柜），按 350 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：PCB 电镀铜柔性板卷对卷镀铜（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-pcb-0430-1992.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：503；图片：3
+- 词数：505；图片：3
 
 ## /news/case/case-battery-5914-7934.html
 - title（30）：脉冲整流电源 110V 150A 电缆配套电源 - 整流电源
@@ -3826,13 +3826,13 @@
 - 词数：463；图片：3
 
 ## /news/case/case-alu-0370-5460.html
-- title（43）：电解铝电解铝产能置换项目（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（50）：电解铝电解铝产能置换项目（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（110）：电解铝· 产能爬坡 · 电解铝产能置换项目（高湿酸雾车间）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝电解铝产能置换项目（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0370-5460.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：501；图片：3
+- 词数：510；图片：3
 
 ## /news/case/case-plating-0411-3155.html
 - title（43）：五金电镀卫浴件挂镀镍铬（高湿酸雾车间）节能替换：28 kW 整流电源配置 - 整流电源
@@ -3889,13 +3889,13 @@
 - 词数：498；图片：3
 
 ## /news/case/case-anodizing-0558-6540.html
-- title（43）：硬质氧化（连续 24 h 生产）产能爬坡的电源选型——铝型材阳极氧化 29 kW 算例
+- title（50）：硬质氧化（连续 24 h 生产）产能爬坡的电源选型——铝型材阳极氧化 29 kW 算例 - 整流电源
 - description（92）：铝型材阳极氧化· 产能爬坡 · 硬质氧化（连续 24 h 生产）：1,600 A / 18 V（30 kW 单柜），按 1096 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：硬质氧化（连续 24 h 生产）产能爬坡的电源选型——铝型材阳极氧化 29 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0558-6540.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：521；图片：3
+- 词数：523；图片：3
 
 ## /news/case/case-battery-6507-1513.html
 - title（26）：110V100A充电整流电源 储能专用 - 整流电源
@@ -3916,13 +3916,13 @@
 - 词数：497；图片：3
 
 ## /news/case/case-chlor-0386-2802.html
-- title（42）：氯碱电解离子膜烧碱装置（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机
+- title（49）：氯碱电解离子膜烧碱装置（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（106）：氯碱电解· 产能爬坡 · 离子膜烧碱装置（高湿酸雾车间）：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：氯碱电解离子膜烧碱装置（高湿酸雾车间）产能爬坡，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-chlor-0386-2802.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：497；图片：3
+- 词数：499；图片：3
 
 ## /news/case/case-anodizing-0440-199.html
 - title（45）：铝型材阳极氧化着色阳极氧化（高湿酸雾车间）整线改造：43 kW 整流电源配置 - 整流电源
@@ -3997,13 +3997,13 @@
 - 词数：479；图片：3
 
 ## /news/case/case-foil-0592-7153.html
-- title（46）：标准铜箔生箔线（连续 24 h 生产）整线改造的电源选型——电解铜箔生箔 121 kW 算例
+- title（53）：标准铜箔生箔线（连续 24 h 生产）整线改造的电源选型——电解铜箔生箔 121 kW 算例 - 整流电源
 - description（95）：电解铜箔生箔· 整线改造 · 标准铜箔生箔线（连续 24 h 生产）：20,200 A / 6 V（150 kW 单柜），按 504 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：标准铜箔生箔线（连续 24 h 生产）整线改造的电源选型——电解铜箔生箔 121 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0592-7153.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：502；图片：3
+- 词数：504；图片：3
 
 ## /news/case/case-battery-6553-3669.html
 - title（27）：380V100A充电整流电源 电容器专用 - 整流电源
@@ -4015,13 +4015,13 @@
 - 词数：464；图片：3
 
 ## /news/case/case-foil-0239-4841.html
-- title（43）：载体箔与黑化处理（老整流柜改造）节能替换的电源选型——电解铜箔生箔 106 kW 算例
+- title（50）：载体箔与黑化处理（老整流柜改造）节能替换的电源选型——电解铜箔生箔 106 kW 算例 - 整流电源
 - description（92）：电解铜箔生箔· 节能替换 · 载体箔与黑化处理（老整流柜改造）：17,700 A / 6 V（100 kW 单柜），按 443 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：载体箔与黑化处理（老整流柜改造）节能替换的电源选型——电解铜箔生箔 106 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0239-4841.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
+- 词数：474；图片：3
 
 ## /news/case/page-29.html
 - title（26）：应用案例（2344 篇） - 第29页 - 能华机电
@@ -4030,7 +4030,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-29.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：784；图片：3
+- 词数：790；图片：3
 
 ## /news/case/case-battery-3351-4784.html
 - title（37）：电阻加热扩产配套：350V/200A 可控硅直流电源配置建议 - 整流电源
@@ -4105,13 +4105,13 @@
 - 词数：466；图片：3
 
 ## /news/case/case-foil-0712-4724.html
-- title（42）：标准铜箔生箔线（新建产线首调）整线改造的电源选型——电解铜箔生箔 107 kW 算例
+- title（49）：标准铜箔生箔线（新建产线首调）整线改造的电源选型——电解铜箔生箔 107 kW 算例 - 整流电源
 - description（91）：电解铜箔生箔· 整线改造 · 标准铜箔生箔线（新建产线首调）：17,800 A / 6 V（100 kW 单柜），按 444 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：标准铜箔生箔线（新建产线首调）整线改造的电源选型——电解铜箔生箔 107 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0712-4724.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
+- 词数：480；图片：3
 
 ## /news/case/case-plating-0413-602.html
 - title（44）：液压杆硬铬（高湿酸雾车间）单槽新增的电源选型——五金电镀 31 kW 算例 - 整流电源
@@ -4150,13 +4150,13 @@
 - 词数：469；图片：3
 
 ## /news/case/case-h2-0396-9321.html
-- title（42）：水电解制氢绿氢示范项目（高湿酸雾车间）整线改造，为什么把整流方式改成 12 脉波整机
+- title（49）：水电解制氢绿氢示范项目（高湿酸雾车间）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
 - description（106）：水电解制氢· 整线改造 · 绿氢示范项目（高湿酸雾车间）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：水电解制氢绿氢示范项目（高湿酸雾车间）整线改造，为什么把整流方式改成 12 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-h2-0396-9321.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：492；图片：3
+- 词数：494；图片：3
 
 ## /news/case/case-battery-5994-7135.html
 - title（31）：12V5000A电解整流电源 热处理生产设备配套 - 整流电源
@@ -4195,22 +4195,22 @@
 - 词数：474；图片：3
 
 ## /news/case/case-anodizing-0915-248.html
-- title（44）：铝型材阳极氧化建筑型材氧化（能耗与电费敏感）节能替换，为什么把整流方式改成 6 脉波整机
+- title（51）：铝型材阳极氧化建筑型材氧化（能耗与电费敏感）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（91）：铝型材阳极氧化· 节能替换 · 建筑型材氧化（能耗与电费敏感）：3,100 A / 18 V（75 kW 单柜），按 2055 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
 - h1：铝型材阳极氧化建筑型材氧化（能耗与电费敏感）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-anodizing-0915-248.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：490；图片：3
+- 词数：492；图片：3
 
 ## /news/case/case-foil-0591-6707.html
-- title（46）：锂电铜箔生箔机（连续 24 h 生产）节能替换的电源选型——电解铜箔生箔 112 kW 算例
+- title（53）：锂电铜箔生箔机（连续 24 h 生产）节能替换的电源选型——电解铜箔生箔 112 kW 算例 - 整流电源
 - description（95）：电解铜箔生箔· 节能替换 · 锂电铜箔生箔机（连续 24 h 生产）：18,700 A / 6 V（150 kW 单柜），按 467 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：锂电铜箔生箔机（连续 24 h 生产）节能替换的电源选型——电解铜箔生箔 112 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-foil-0591-6707.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：509；图片：3
+- 词数：511；图片：3
 
 ## /news/case/case-anodizing-0556-6540.html
 - title（47）：铝型材阳极氧化硬质氧化（连续 24 h 生产）整线改造：27 kW 整流电源配置 - 整流电源
@@ -4240,13 +4240,13 @@
 - 词数：469；图片：3
 
 ## /news/case/case-alu-0603-2966.html
-- title（45）：电解铝200 kA 预焙槽系列（新建产线首调）节能替换，为什么把整流方式改成 6 脉波整机
+- title（52）：电解铝200 kA 预焙槽系列（新建产线首调）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（113）：电解铝· 节能替换 · 200 kA 预焙槽系列（新建产线首调）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铝200 kA 预焙槽系列（新建产线首调）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0603-2966.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：522；图片：3
+- 词数：531；图片：3
 
 ## /news/case/case-battery-4606-5135.html
 - title（29）：智能整流电源 36V 20A 直流屏配套电源 - 整流电源
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/case-alu-0730-8332.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：503；图片：3
+- 词数：510；图片：3
 
 ## /news/case/case-battery-3985-5218.html
 - title（31）：高频开关整流电源 24V 30A 电容器配套电源 - 整流电源
@@ -4330,13 +4330,13 @@
 - 词数：459；图片：3
 
 ## /news/case/case-battery-0939-621.html
-- title（43）：铅酸电池化成（能耗与电费敏感）节能替换的电源选型——电池化成与充放电 93 kW 算例
+- title（50）：铅酸电池化成（能耗与电费敏感）节能替换的电源选型——电池化成与充放电 93 kW 算例 - 整流电源
 - description（89）：电池化成与充放电· 节能替换 · 铅酸电池化成（能耗与电费敏感）：310 A / 300 V（100 kW 单柜），按 45 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
 - h1：铅酸电池化成（能耗与电费敏感）节能替换的电源选型——电池化成与充放电 93 kW 算例
 - canonical：https://zhengliu.nhpwr.com/news/case/case-battery-0939-621.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：486；图片：3
+- 词数：488；图片：3
 
 ## /news/case/case-plating-2048-2212.html
 - title（35）：五金电镀产线整流器改造：24V/1500A配置与节能思路 - 整流电源
@@ -4366,13 +4366,13 @@
 - 词数：485；图片：3
 
 ## /news/case/case-cu-0623-7455.html
-- title（43）：电解铜锌电积贵金属电解精炼（新建产线首调）节能替换，为什么把整流方式改成 6 脉波整机
+- title（50）：电解铜锌电积贵金属电解精炼（新建产线首调）节能替换，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（112）：电解铜锌电积· 节能替换 · 贵金属电解精炼（新建产线首调）：25,500 A / 200 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 81 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：电解铜锌电积贵金属电解精炼（新建产线首调）节能替换，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-cu-0623-7455.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：501；图片：3
+- 词数：503；图片：3
 
 ## /news/case/case-ec-0688-9464.html
 - title（47）：电化学水处理含重金属废水处理（新建产线首调）整线改造：258 kW 整流电源配置 - 整流电源
@@ -4429,13 +4429,13 @@
 - 词数：493；图片：3
 
 ## /news/case/case-h2-0885-6582.html
-- title（45）：水电解制氢工业副产氢提纯配套（能耗与电费敏感）单槽新增，为什么把整流方式改成 6 脉波整机
+- title（52）：水电解制氢工业副产氢提纯配套（能耗与电费敏感）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
 - description（111）：水电解制氢· 单槽新增 · 工业副产氢提纯配套（能耗与电费敏感）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
 - h1：水电解制氢工业副产氢提纯配套（能耗与电费敏感）单槽新增，为什么把整流方式改成 6 脉波整机
 - canonical：https://zhengliu.nhpwr.com/news/case/case-h2-0885-6582.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：497；图片：3
+- 词数：499；图片：3
 
 ## /news/case/case-battery-2845-9581.html
 - title（36）：电磁搅拌扩产配套：30V/500A 可控硅整流电源配置建议 - 整流电源
@@ -4501,4 +4501,4 @@
 - 词数：461；图片：3
 
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25

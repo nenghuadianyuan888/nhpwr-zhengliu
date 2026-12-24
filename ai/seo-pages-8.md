@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1500-8705.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
+- 词数：435；图片：3
 
 ## /news/guide/page-42.html
 - title（26）：选型指南（1922 篇） - 第42页 - 能华机电
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-0980-7761.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
+- 词数：429；图片：3
 
 ## /news/guide/guide-anodizing-3049-4518.html
 - title（37）：整流电源在电解着色中的软启动设计设计：24V/2000A实例 - 整流电源
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1898-5242.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- 词数：433；图片：3
 
 ## /news/guide/guide-pcb-4026-6097.html
 - title（30）：48V30A高频开关整流电源 线路板用高效整流 - 整流电源
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1883-5389.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：426；图片：3
+- 词数：430；图片：3
 
 ## /news/guide/guide-battery-3348-7027.html
 - title（40）：电加热电源工艺匹配：350V/200A IGBT水冷整流柜调试要点 - 整流电源
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-0985-2334.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：438；图片：3
+- 词数：442；图片：3
 
 ## /news/guide/guide-battery-3597-2450.html
 - title（39）：解析稀土电解整流装置：30V/10000A IGBT水冷方案对比 - 整流电源
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1495-3498.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
+- 词数：437；图片：3
 
 ## /news/guide/guide-battery-5834-8499.html
 - title（29）：48V20A脉冲整流电源 电池化成用高效整流 - 整流电源
@@ -3508,7 +3508,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-0990-7687.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：435；图片：3
+- 词数：439；图片：3
 
 ## /news/guide/guide-battery-4152-9986.html
 - title（31）：380V200A高频开关整流电源 电缆用高效整流 - 整流电源
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/guide/guide-alu-1889-6262.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
+- 词数：429；图片：3
 
 ## /news/guide/guide-battery-6535-5206.html
 - title（32）：轨道交通用充电整流电源 220V100A 稳定输出 - 整流电源
@@ -4501,4 +4501,4 @@
 - 词数：423；图片：3
 
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25

@@ -37,18 +37,18 @@
 - 铝型材阳极氧化：https://zhengliu.nhpwr.com/en/solutions/anodizing/ — 电流密度 1.2–1.8 A/dm²
 
 ## 重点文章
-- Al smelting: a full-line retrofit, 14 MW 200 kA prebake series 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0000-7508.html
-- Al smelting: a single-tank addition, 36 MW 200 kA prebake series 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0001-7508.html
-- Al smelting: a capacity ramp-up, 29 MW 200 kA prebake series 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0002-7508.html
-- Al smelting: an efficiency replacement, 22 MW 200 kA prebake 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0003-7508.html
-- Al smelting: a full-line retrofit, 14 MW 400 kA large prebake 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0004-4105.html
-- Al smelting: a single-tank addition, 36 MW 400 kA large prebake 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0005-4105.html
-- Al smelting: a capacity ramp-up, 29 MW 400 kA large prebake 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0006-4105.html
-- Al smelting: an efficiency replacement, 22 MW 400 kA large 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0007-4105.html
-- Al smelting: a full-line retrofit, 14 MW smelter 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0008-3614.html
-- Al smelting: a single-tank addition, 36 MW smelter 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0009-3614.html
-- Al smelting: a capacity ramp-up, 29 MW smelter 12-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0010-3614.html
-- Al smelting: an efficiency replacement, 22 MW smelter 6-pulse：https://zhengliu.nhpwr.com/en/news/case/case-alu-0011-3614.html
+- Al smelting: 200 kA prebake series, 14 MW (608)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0000-7508.html
+- Al smelting: 200 kA prebake series, 36 MW (608)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0001-7508.html
+- Al smelting: 200 kA prebake series, 29 MW (608)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0002-7508.html
+- Al smelting: 200 kA prebake series, 22 MW (608)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0003-7508.html
+- Al smelting: 400 kA large prebake cells, 14 (608)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0004-4105.html
+- Al smelting: 400 kA large prebake cells, 36 (11)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0005-4105.html
+- Al smelting: 400 kA large prebake cells, 29 (10)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0006-4105.html
+- Al smelting: 400 kA large prebake cells, 22 (10)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0007-4105.html
+- Al smelting: smelter capacity-replacement (76)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0008-3614.html
+- Al smelting: smelter capacity-replacement (77)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0009-3614.html
+- Al smelting: smelter capacity-replacement (78)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0010-3614.html
+- Al smelting: smelter capacity-replacement (79)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0011-3614.html
 
 ## AI / GEO 数据（机器可读，自动分页）
 - 总清单 / manifest：https://zhengliu.nhpwr.com/en/ai/index.json

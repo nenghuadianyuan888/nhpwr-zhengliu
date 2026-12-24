@@ -1,6 +1,6 @@
 # 整流电源 — keywords (1/1)
 
-- 整流电源（10938）：https://zhengliu.nhpwr.com/products/military-test/nh-mil1500-3000ma.html, https://zhengliu.nhpwr.com/products/hydrogen/nh-hyd24-2000.html, https://zhengliu.nhpwr.com/products/generator-excitation/nh-exc500-50.html, https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000.html
+- 整流电源（10935）：https://zhengliu.nhpwr.com/products/military-test/nh-mil1500-3000ma.html, https://zhengliu.nhpwr.com/products/hydrogen/nh-hyd24-2000.html, https://zhengliu.nhpwr.com/products/generator-excitation/nh-exc500-50.html, https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000.html
 
 - 电解（3110）：https://zhengliu.nhpwr.com/products/hydrogen/nh-hyd24-2000.html, https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met150-1000.html, https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met48-500.html, https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met80-10.html
 
@@ -285,4 +285,4 @@
 - 湿法冶金电源（10）：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met150-8000-8.html, https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met150-8000-10.html, https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met150-8000-11.html, https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met150-8000-12.html
 
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25

@@ -7,7 +7,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1221；图片：6
 
 ## /products/metal-electrolysis/nh-met48-15000-4.html
 - title（60）：NH-MET48-15000-4 720 kW 48 V / 15000 A Metals Electrowinning
@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met100-3000-3.html
 - title（60）：NH-MET100-3000-3 300 kW 100 V / 3000 A Metals Electrowinning
@@ -25,7 +25,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-9.html
 - title（55）：NH-MET150-8000-9 150 V 8000 A hydrometallurgy rectifier
@@ -34,7 +34,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met15-15000.html
 - title（58）：NH-MET15-15000 225 kW 15 V / 15000 A Metals Electrowinning
@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-5.html
 - title（60）：NH-MET12-15000-5 180 kW 12 V / 15000 A Metals Electrowinning
@@ -52,7 +52,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met48-10000-8.html
 - title（54）：NH-MET48-10000-8 48 V 10000 A non-ferrous EW rectifier
@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-10000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-3.html
 - title（50）：NH-MET24-4000-3 24 V 4000 A foil etching rectifier
@@ -70,7 +70,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met6-20000-2.html
 - title（54）：NH-MET6-20000-2 6 V 20000 A electropolishing rectifier
@@ -79,7 +79,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met6-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000.html
 - title（52）：NH-MET400-20000 400 V 20000 A chlor-alkali rectifier
@@ -88,7 +88,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-14.html
 - title（52）：NH-MET12-15000-14 12 V 15000 A copper foil rectifier
@@ -97,7 +97,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met100-5000-5.html
 - title（60）：NH-MET100-5000-5 500 kW 100 V / 5000 A Metals Electrowinning
@@ -106,7 +106,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500-5.html
 - title（54）：NH-MET12-500-5 6 kW 12 V / 500 A Metals Electrowinning
@@ -115,7 +115,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-5.html
 - title（58）：NH-MET48-3000-5 144 kW 48 V / 3000 A Metals Electrowinning
@@ -124,7 +124,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000.html
 - title（49）：NH-MET15-20000 15 V 20000 A copper foil rectifier
@@ -133,7 +133,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met100-500-4.html
 - title（57）：NH-MET100-500-4 50 kW 100 V / 500 A Metals Electrowinning
@@ -142,7 +142,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met80-500-6.html
 - title（50）：NH-MET80-500-6 80 V 500 A non-ferrous EW rectifier
@@ -151,7 +151,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-39.html
 - title（50）：NH-MET24-1000-39 24 V 1000 A copper foil rectifier
@@ -160,7 +160,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-39.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-8.html
 - title（55）：NH-MET150-8000-8 150 V 8000 A hydrometallurgy rectifier
@@ -169,7 +169,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-5.html
 - title（56）：NH-MET250-6000-5 250 V 6000 A nickel-cobalt EW rectifier
@@ -178,7 +178,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-2.html
 - title（50）：NH-MET24-4000-2 24 V 4000 A foil etching rectifier
@@ -187,7 +187,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-6.html
 - title（57）：NH-MET60-1000-6 60 kW 60 V / 1000 A Metals Electrowinning
@@ -196,7 +196,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met36-30000-3.html
 - title（56）：NH-MET36-30000-3 36 V 30000 A electropolishing rectifier
@@ -205,7 +205,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-30000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-13.html
 - title（56）：NH-MET150-8000-13 150 V 8000 A hydrometallurgy rectifier
@@ -214,7 +214,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-12.html
 - title（52）：NH-MET200-10000-12 200 V 10000 A copper EW rectifier
@@ -223,7 +223,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-9.html
 - title（57）：NH-MET48-2000-9 96 kW 48 V / 2000 A Metals Electrowinning
@@ -232,7 +232,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met6-1500-3.html
 - title（52）：NH-MET6-1500-3 6 V 1500 A electropolishing rectifier
@@ -241,7 +241,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met6-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1048；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-13.html
 - title（55）：NH-MET280-10000-13 280 V 10000 A manganese EW rectifier
@@ -250,7 +250,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-16.html
 - title（57）：NH-MET250-6000-16 250 V 6000 A nickel-cobalt EW rectifier
@@ -259,7 +259,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met100-15000-9.html
 - title（54）：NH-MET100-15000-9 100 V 15000 A electrolysis rectifier
@@ -268,7 +268,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-15000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met36-3000-4.html
 - title（47）：NH-MET36-3000-4 36 V 3000 A copper EW rectifier
@@ -277,7 +277,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1064；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met48-10-2.html
 - title（55）：NH-MET48-10-2 0.48 kW 48 V / 10 A Metals Electrowinning
@@ -286,7 +286,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-32.html
 - title（55）：NH-MET24-1000-32 24 V 1000 A electropolishing rectifier
@@ -295,7 +295,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met100-8000-12.html
 - title（53）：NH-MET100-8000-12 100 V 8000 A chlor-alkali rectifier
@@ -304,7 +304,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-8000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-9.html
 - title（50）：NH-MET24-4000-9 24 V 4000 A foil etching rectifier
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-7.html
 - title（50）：NH-MET24-4000-7 24 V 4000 A foil etching rectifier
@@ -322,7 +322,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-12.html
 - title（57）：NH-MET220-8000-12 220 V 8000 A nickel-cobalt EW rectifier
@@ -331,7 +331,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500-11.html
 - title（51）：NH-MET12-500-11 12 V 500 A non-ferrous EW rectifier
@@ -340,7 +340,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1187；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-8.html
 - title（54）：NH-MET280-10000-8 280 V 10000 A manganese EW rectifier
@@ -349,16 +349,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met24-500.html
-- title（64）：NH-MET24-500 12 kW 24 V / 500 A Metals Electrowinning Rectifiers
+- title（53）：NH-MET24-500 12 kW 24 V / 500 A Metals Electrowinning
 - description（132）：NH-MET24-500 12 kW 24 V / 500 A Metals Electrowinning Rectifiers: 12 kW, 24 V, 500 A, 6-pulse rectification, ripple ≤2%, air-cooled.
 - h1：12 kW 24 V / 500 A Metals Electrowinning Rectifiers (NH-MET24-500)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000-12.html
 - title（52）：NH-MET18-10000-12 18 V 10000 A copper foil rectifier
@@ -367,7 +367,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-6.html
 - title（49）：NH-MET350-15000-6 350 V 15000 A zinc EW rectifier
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met36-20000-4.html
 - title（49）：NH-MET36-20000-4 36 V 20000 A copper EW rectifier
@@ -385,7 +385,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1063；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met12-1000.html
 - title（55）：NH-MET12-1000 12 kW 12 V / 1000 A Metals Electrowinning
@@ -394,7 +394,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met20-5000-5.html
 - title（50）：NH-MET20-5000-5 20 V 5000 A foil etching rectifier
@@ -403,7 +403,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-7.html
 - title（56）：NH-MET250-6000-7 250 V 6000 A nickel-cobalt EW rectifier
@@ -412,7 +412,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met24-500-2.html
 - title（48）：NH-MET24-500-2 24 V 500 A manganese EW rectifier
@@ -421,7 +421,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10000-9.html
 - title（54）：NH-MET100-10000-9 100 V 10000 A electrolysis rectifier
@@ -430,7 +430,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-3.html
 - title（51）：NH-MET15-20000-3 15 V 20000 A copper foil rectifier
@@ -439,7 +439,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000-4.html
 - title（51）：NH-MET18-10000-4 18 V 10000 A copper foil rectifier
@@ -448,7 +448,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-33.html
 - title（55）：NH-MET24-1000-33 24 V 1000 A electropolishing rectifier
@@ -457,7 +457,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-14.html
 - title（51）：NH-MET24-4000-14 24 V 4000 A foil etching rectifier
@@ -466,7 +466,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-26.html
 - title（52）：NH-MET200-10000-26 200 V 10000 A copper EW rectifier
@@ -475,7 +475,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-13.html
 - title（57）：NH-MET250-6000-13 250 V 6000 A nickel-cobalt EW rectifier
@@ -484,7 +484,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-16.html
 - title（50）：NH-MET350-15000-16 350 V 15000 A zinc EW rectifier
@@ -493,7 +493,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-18.html
 - title（55）：NH-MET20-3000-18 20 V 3000 A electropolishing rectifier
@@ -502,7 +502,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-19.html
 - title（52）：NH-MET12-15000-19 12 V 15000 A copper foil rectifier
@@ -511,7 +511,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1065；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-9.html
 - title（47）：NH-MET60-1000-9 60 V 1000 A copper EW rectifier
@@ -520,7 +520,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met12-10000-2.html
 - title（60）：NH-MET12-10000-2 120 kW 12 V / 10000 A Metals Electrowinning
@@ -529,7 +529,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-22.html
 - title（55）：NH-MET30-2000-22 30 V 2000 A electropolishing rectifier
@@ -538,7 +538,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met12-2000.html
 - title（55）：NH-MET12-2000 24 kW 12 V / 2000 A Metals Electrowinning
@@ -547,16 +547,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/page-10.html
-- title（58）：Metals Electrowinning Rectifiers - page 10 - Nenghua Power
+- title（55）：Metals Electrowinning Rectifiers — p.10 | Nenghua Power
 - description（158）：Page 10. Supply for zinc, manganese, copper and foil electrowinning plus cleaning, polishing, chlor-alkali and ozone generation at ±0.5% current stability. Pr
 - h1：Metals Electrowinning Rectifiers - page 10
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1634；图片：51
+- 词数：1619；图片：51
 
 ## /products/metal-electrolysis/nh-met400-12000-3.html
 - title（49）：NH-MET400-12000-3 400 V 12000 A zinc EW rectifier
@@ -565,7 +565,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1066；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000-10.html
 - title（52）：NH-MET18-10000-10 18 V 10000 A copper foil rectifier
@@ -574,7 +574,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-3.html
 - title（51）：NH-MET36-8000-3 36 V 8000 A rare-earth EW rectifier
@@ -583,7 +583,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500-4.html
 - title（54）：NH-MET12-500-4 6 kW 12 V / 500 A Metals Electrowinning
@@ -592,7 +592,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-7.html
 - title（50）：NH-MET48-3000-7 48 V 3000 A chlor-alkali rectifier
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met48-10000-3.html
 - title（60）：NH-MET48-10000-3 480 kW 48 V / 10000 A Metals Electrowinning
@@ -610,7 +610,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-17.html
 - title（55）：NH-MET150-15000-17 150 V 15000 A chlor-alkali rectifier
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1187；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-26.html
 - title（55）：NH-MET30-2000-26 30 V 2000 A electropolishing rectifier
@@ -628,7 +628,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-8.html
 - title（49）：NH-MET300-8000-8 300 V 8000 A copper EW rectifier
@@ -637,7 +637,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-12.html
 - title（55）：NH-MET30-2000-12 30 V 2000 A electropolishing rectifier
@@ -646,7 +646,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met100-3000.html
 - title（58）：NH-MET100-3000 300 kW 100 V / 3000 A Metals Electrowinning
@@ -655,7 +655,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met200-1000-2.html
 - title（60）：NH-MET200-1000-2 200 kW 200 V / 1000 A Metals Electrowinning
@@ -664,16 +664,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/page-22.html
-- title（58）：Metals Electrowinning Rectifiers - page 22 - Nenghua Power
+- title（55）：Metals Electrowinning Rectifiers — p.22 | Nenghua Power
 - description（158）：Page 22. Supply for zinc, manganese, copper and foil electrowinning plus cleaning, polishing, chlor-alkali and ozone generation at ±0.5% current stability. Pr
 - h1：Metals Electrowinning Rectifiers - page 22
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1666；图片：51
+- 词数：1651；图片：51
 
 ## /products/metal-electrolysis/nh-met60-2000-4.html
 - title（49）：NH-MET60-2000-4 60 V 2000 A copper foil rectifier
@@ -682,7 +682,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-18.html
 - title（55）：NH-MET24-1000-18 24 V 1000 A electropolishing rectifier
@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met150-3000-8.html
 - title（47）：NH-MET150-3000-8 150 V 3000 A zinc EW rectifier
@@ -700,7 +700,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-9.html
 - title（56）：NH-MET220-8000-9 220 V 8000 A nickel-cobalt EW rectifier
@@ -709,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-2.html
 - title（57）：NH-MET24-1000-2 24 kW 24 V / 1000 A Metals Electrowinning
@@ -718,7 +718,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000-8.html
 - title（52）：NH-MET36-15000-8 36 V 15000 A electrolysis rectifier
@@ -727,7 +727,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-12.html
 - title（53）：NH-MET300-8000-12 300 V 8000 A manganese EW rectifier
@@ -736,7 +736,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met60-15000-2.html
 - title（52）：NH-MET60-15000-2 60 V 15000 A chlor-alkali rectifier
@@ -745,7 +745,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-13.html
 - title（52）：NH-MET36-8000-13 36 V 8000 A rare-earth EW rectifier
@@ -754,7 +754,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1063；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met24-2000-4.html
 - title（57）：NH-MET24-2000-4 48 kW 24 V / 2000 A Metals Electrowinning
@@ -763,7 +763,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met200-3000-5.html
 - title（60）：NH-MET200-3000-5 600 kW 200 V / 3000 A Metals Electrowinning
@@ -772,7 +772,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000-7.html
 - title（60）：NH-MET36-15000-7 540 kW 36 V / 15000 A Metals Electrowinning
@@ -781,7 +781,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-2.html
 - title（57）：NH-MET60-1000-2 60 kW 60 V / 1000 A Metals Electrowinning
@@ -790,7 +790,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met80-20000-4.html
 - title（47）：NH-MET80-20000-4 80 V 20000 A zinc EW rectifier
@@ -799,7 +799,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-3.html
 - title（58）：NH-MET48-3000-3 144 kW 48 V / 3000 A Metals Electrowinning
@@ -808,7 +808,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-20.html
 - title（53）：NH-MET300-8000-20 300 V 8000 A manganese EW rectifier
@@ -817,7 +817,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met30-10000-6.html
 - title（53）：NH-MET30-10000-6 30 V 10000 A rare-earth EW rectifier
@@ -826,7 +826,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met24-10-3.html
 - title（55）：NH-MET24-10-3 0.24 kW 24 V / 10 A Metals Electrowinning
@@ -835,7 +835,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met48-15000-2.html
 - title（60）：NH-MET48-15000-2 720 kW 48 V / 15000 A Metals Electrowinning
@@ -844,7 +844,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met36-20000.html
 - title（58）：NH-MET36-20000 720 kW 36 V / 20000 A Metals Electrowinning
@@ -853,7 +853,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met24-3000-6.html
 - title（50）：NH-MET24-3000-6 24 V 3000 A electrolysis rectifier
@@ -862,7 +862,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-5.html
 - title（55）：NH-MET150-8000-5 150 V 8000 A hydrometallurgy rectifier
@@ -871,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-20.html
 - title（57）：NH-MET220-8000-20 220 V 8000 A nickel-cobalt EW rectifier
@@ -880,7 +880,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-6.html
 - title（50）：NH-MET24-4000-6 24 V 4000 A foil etching rectifier
@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-7.html
 - title（51）：NH-MET36-8000-7 36 V 8000 A rare-earth EW rectifier
@@ -898,7 +898,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met80-1000-3.html
 - title（57）：NH-MET80-1000-3 80 kW 80 V / 1000 A Metals Electrowinning
@@ -907,7 +907,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met12-8000-4.html
 - title（57）：NH-MET12-8000-4 96 kW 12 V / 8000 A Metals Electrowinning
@@ -916,7 +916,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met150-500.html
 - title（55）：NH-MET150-500 75 kW 150 V / 500 A Metals Electrowinning
@@ -925,7 +925,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met48-20000-2.html
 - title（60）：NH-MET48-20000-2 960 kW 48 V / 20000 A Metals Electrowinning
@@ -934,7 +934,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-16.html
 - title（55）：NH-MET20-3000-16 20 V 3000 A electropolishing rectifier
@@ -943,16 +943,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met100-15000-4.html
-- title（63）：NH-MET100-15000-4 1500 kW 100 V / 15000 A Metals Electrowinning
+- title（48）：NH-MET100-15000-4 1500 kW 100 V / 15000 A Metals
 - description（137）：NH-MET100-15000-4 1500 kW 100 V / 15000 A Metals Electrowinning: 1500 kW, 100 V, 15000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1500 kW 100 V / 15000 A Metals Electrowinning Rectifiers (NH-MET100-15000-4)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-4.html
 - title（54）：NH-MET400-20000-4 400 V 20000 A chlor-alkali rectifier
@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-3.html
 - title（55）：NH-MET150-8000-3 150 V 8000 A hydrometallurgy rectifier
@@ -970,7 +970,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-24.html
 - title（55）：NH-MET20-3000-24 20 V 3000 A electropolishing rectifier
@@ -979,7 +979,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-36.html
 - title（55）：NH-MET24-1000-36 24 V 1000 A electropolishing rectifier
@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-8.html
 - title（54）：NH-MET20-3000-8 20 V 3000 A electropolishing rectifier
@@ -997,7 +997,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1185；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-18.html
 - title（48）：NH-MET200-5000-18 200 V 5000 A zinc EW rectifier
@@ -1006,7 +1006,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1063；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met60-8000.html
 - title（56）：NH-MET60-8000 480 kW 60 V / 8000 A Metals Electrowinning
@@ -1015,7 +1015,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-6.html
 - title（54）：NH-MET400-20000-6 400 V 20000 A chlor-alkali rectifier
@@ -1024,7 +1024,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-10.html
 - title（55）：NH-MET20-3000-10 20 V 3000 A electropolishing rectifier
@@ -1033,7 +1033,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met12-20000.html
 - title（58）：NH-MET12-20000 240 kW 12 V / 20000 A Metals Electrowinning
@@ -1042,7 +1042,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met48-30000.html
 - title（59）：NH-MET48-30000 1440 kW 48 V / 30000 A Metals Electrowinning
@@ -1051,7 +1051,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-13.html
 - title（53）：NH-MET300-8000-13 300 V 8000 A manganese EW rectifier
@@ -1060,7 +1060,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-4.html
 - title（51）：NH-MET15-20000-4 15 V 20000 A copper foil rectifier
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met36-500-6.html
 - title（55）：NH-MET36-500-6 18 kW 36 V / 500 A Metals Electrowinning
@@ -1078,7 +1078,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met100-15000.html
 - title（61）：NH-MET100-15000 1500 kW 100 V / 15000 A Metals Electrowinning
@@ -1087,7 +1087,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1224；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-24.html
 - title（55）：NH-MET24-1000-24 24 V 1000 A electropolishing rectifier
@@ -1096,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-24.html
 - title（52）：NH-MET12-15000-24 12 V 15000 A copper foil rectifier
@@ -1105,7 +1105,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met100-1000-2.html
 - title（60）：NH-MET100-1000-2 100 kW 100 V / 1000 A Metals Electrowinning
@@ -1114,7 +1114,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met400-12000-4.html
 - title（49）：NH-MET400-12000-4 400 V 12000 A zinc EW rectifier
@@ -1123,7 +1123,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met80-3000-6.html
 - title（50）：NH-MET80-3000-6 80 V 3000 A chlor-alkali rectifier
@@ -1132,7 +1132,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-23.html
 - title（52）：NH-MET200-10000-23 200 V 10000 A copper EW rectifier
@@ -1141,7 +1141,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met80-10000-8.html
 - title（47）：NH-MET80-10000-8 80 V 10000 A zinc EW rectifier
@@ -1150,7 +1150,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-10000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-10.html
 - title（55）：NH-MET500-16000-10 500 V 16000 A chlor-alkali rectifier
@@ -1159,7 +1159,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met18-30000-2.html
 - title（56）：NH-MET18-30000-2 18 V 30000 A electropolishing rectifier
@@ -1168,7 +1168,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-30000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-32.html
 - title（55）：NH-MET20-3000-32 20 V 3000 A electropolishing rectifier
@@ -1177,7 +1177,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met36-1000-4.html
 - title（49）：NH-MET36-1000-4 36 V 1000 A copper foil rectifier
@@ -1186,7 +1186,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000.html
 - title（54）：NH-MET250-6000 250 V 6000 A nickel-cobalt EW rectifier
@@ -1195,7 +1195,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-2.html
 - title（54）：NH-MET400-20000-2 400 V 20000 A chlor-alkali rectifier
@@ -1204,7 +1204,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met24-10-2.html
 - title（55）：NH-MET24-10-2 0.24 kW 24 V / 10 A Metals Electrowinning
@@ -1213,7 +1213,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met60-10000-5.html
 - title（60）：NH-MET60-10000-5 600 kW 60 V / 10000 A Metals Electrowinning
@@ -1222,7 +1222,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-10000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10-2.html
 - title（54）：NH-MET100-10-2 1 kW 100 V / 10 A Metals Electrowinning
@@ -1231,7 +1231,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-19.html
 - title（50）：NH-MET350-15000-19 350 V 15000 A zinc EW rectifier
@@ -1240,7 +1240,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-34.html
 - title（55）：NH-MET24-1000-34 24 V 1000 A electropolishing rectifier
@@ -1249,7 +1249,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1182；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-4.html
 - title（60）：NH-MET12-15000-4 180 kW 12 V / 15000 A Metals Electrowinning
@@ -1258,7 +1258,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met18-8000.html
 - title（56）：NH-MET18-8000 144 kW 18 V / 8000 A Metals Electrowinning
@@ -1267,7 +1267,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-13.html
 - title（55）：NH-MET20-3000-13 20 V 3000 A electropolishing rectifier
@@ -1276,7 +1276,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-11.html
 - title（52）：NH-MET200-10000-11 200 V 10000 A copper EW rectifier
@@ -1285,7 +1285,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-15.html
 - title（46）：NH-MET48-2000-15 48 V 2000 A zinc EW rectifier
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met200-500-8.html
 - title（50）：NH-MET200-500-8 200 V 500 A manganese EW rectifier
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000-4.html
 - title（60）：NH-MET36-15000-4 540 kW 36 V / 15000 A Metals Electrowinning
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met20-5000-3.html
 - title（50）：NH-MET20-5000-3 20 V 5000 A foil etching rectifier
@@ -1321,7 +1321,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/nh-met60-2000-5.html
 - title（49）：NH-MET60-2000-5 60 V 2000 A copper foil rectifier
@@ -1330,7 +1330,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1183；图片：6
 
 ## /products/metal-electrolysis/nh-met12-10000-4.html
 - title（60）：NH-MET12-10000-4 120 kW 12 V / 10000 A Metals Electrowinning
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/nh-met100-8000-4.html
 - title（60）：NH-MET100-8000-4 800 kW 100 V / 8000 A Metals Electrowinning
@@ -1348,7 +1348,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1221；图片：6
 
 ## /products/metal-electrolysis/nh-met60-3000-8.html
 - title（50）：NH-MET60-3000-8 60 V 3000 A chlor-alkali rectifier
@@ -1357,7 +1357,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-14.html
 - title（51）：NH-MET60-1000-14 60 V 1000 A chlor-alkali rectifier
@@ -1366,7 +1366,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met12-5000-4.html
 - title（57）：NH-MET12-5000-4 60 kW 12 V / 5000 A Metals Electrowinning
@@ -1375,7 +1375,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met100-15000-10.html
 - title（55）：NH-MET100-15000-10 100 V 15000 A electrolysis rectifier
@@ -1384,7 +1384,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-15000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-27.html
 - title（50）：NH-MET200-10000-27 200 V 10000 A zinc EW rectifier
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met24-5000-7.html
 - title（50）：NH-MET24-5000-7 24 V 5000 A chlor-alkali rectifier
@@ -1402,7 +1402,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met12-3000-3.html
 - title（57）：NH-MET12-3000-3 36 kW 12 V / 3000 A Metals Electrowinning
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-12.html
 - title（51）：NH-MET60-1000-12 60 V 1000 A manganese EW rectifier
@@ -1420,7 +1420,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met60-20000-4.html
 - title（54）：NH-MET60-20000-4 60 V 20000 A non-ferrous EW rectifier
@@ -1429,7 +1429,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000-5.html
 - title（51）：NH-MET18-10000-5 18 V 10000 A copper foil rectifier
@@ -1438,7 +1438,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-5.html
 - title（54）：NH-MET24-1000-5 24 V 1000 A electropolishing rectifier
@@ -1447,7 +1447,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met80-3000-2.html
 - title（58）：NH-MET80-3000-2 240 kW 80 V / 3000 A Metals Electrowinning
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-16.html
 - title（52）：NH-MET36-8000-16 36 V 8000 A rare-earth EW rectifier
@@ -1465,7 +1465,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-15.html
 - title（55）：NH-MET500-16000-15 500 V 16000 A chlor-alkali rectifier
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-15.html
 - title（50）：NH-MET350-15000-15 350 V 15000 A zinc EW rectifier
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met200-3000-6.html
 - title（52）：NH-MET200-3000-6 200 V 3000 A manganese EW rectifier
@@ -1492,16 +1492,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met60-500.html
-- title（64）：NH-MET60-500 30 kW 60 V / 500 A Metals Electrowinning Rectifiers
+- title（53）：NH-MET60-500 30 kW 60 V / 500 A Metals Electrowinning
 - description（132）：NH-MET60-500 30 kW 60 V / 500 A Metals Electrowinning Rectifiers: 30 kW, 60 V, 500 A, 6-pulse rectification, ripple ≤2%, air-cooled.
 - h1：30 kW 60 V / 500 A Metals Electrowinning Rectifiers (NH-MET60-500)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500-3.html
 - title（54）：NH-MET12-500-3 6 kW 12 V / 500 A Metals Electrowinning
@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-13.html
 - title（56）：NH-MET200-5000-13 200 V 5000 A hydrometallurgy rectifier
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-13.html
 - title（55）：NH-MET30-2000-13 30 V 2000 A electropolishing rectifier
@@ -1528,7 +1528,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met80-2000-3.html
 - title（58）：NH-MET80-2000-3 160 kW 80 V / 2000 A Metals Electrowinning
@@ -1537,7 +1537,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-34.html
 - title（55）：NH-MET30-2000-34 30 V 2000 A electropolishing rectifier
@@ -1546,7 +1546,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1183；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-11.html
 - title（55）：NH-MET20-3000-11 20 V 3000 A electropolishing rectifier
@@ -1555,16 +1555,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1182；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-6.html
-- title（63）：NH-MET200-10000-6 2000 kW 200 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET200-10000-6 2000 kW 200 V / 10000 A Metals
 - description（137）：NH-MET200-10000-6 2000 kW 200 V / 10000 A Metals Electrowinning: 2000 kW, 200 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：2000 kW 200 V / 10000 A Metals Electrowinning Rectifiers (NH-MET200-10000-6)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000.html
 - title（54）：NH-MET220-8000 220 V 8000 A nickel-cobalt EW rectifier
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met24-8000-7.html
 - title（49）：NH-MET24-8000-7 24 V 8000 A copper foil rectifier
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-8000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-13.html
 - title（52）：NH-MET12-15000-13 12 V 15000 A copper foil rectifier
@@ -1591,7 +1591,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-9.html
 - title（55）：NH-MET200-5000-9 200 V 5000 A hydrometallurgy rectifier
@@ -1600,7 +1600,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-10.html
 - title（52）：NH-MET36-8000-10 36 V 8000 A rare-earth EW rectifier
@@ -1609,7 +1609,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met24-10000-3.html
 - title（51）：NH-MET24-10000-3 24 V 10000 A copper foil rectifier
@@ -1618,7 +1618,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-16.html
 - title（55）：NH-MET280-10000-16 280 V 10000 A manganese EW rectifier
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000-2.html
 - title（60）：NH-MET36-15000-2 540 kW 36 V / 15000 A Metals Electrowinning
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met150-20000.html
 - title（61）：NH-MET150-20000 3000 kW 150 V / 20000 A Metals Electrowinning
@@ -1645,7 +1645,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met100-1000-7.html
 - title（47）：NH-MET100-1000-7 100 V 1000 A zinc EW rectifier
@@ -1654,7 +1654,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-11.html
 - title（52）：NH-MET12-15000-11 12 V 15000 A copper foil rectifier
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met18-1000.html
 - title（55）：NH-MET18-1000 18 kW 18 V / 1000 A Metals Electrowinning
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/nh-met60-10000-4.html
 - title（60）：NH-MET60-10000-4 600 kW 60 V / 10000 A Metals Electrowinning
@@ -1681,16 +1681,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met150-20000-2.html
-- title（63）：NH-MET150-20000-2 3000 kW 150 V / 20000 A Metals Electrowinning
+- title（48）：NH-MET150-20000-2 3000 kW 150 V / 20000 A Metals
 - description（137）：NH-MET150-20000-2 3000 kW 150 V / 20000 A Metals Electrowinning: 3000 kW, 150 V, 20000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：3000 kW 150 V / 20000 A Metals Electrowinning Rectifiers (NH-MET150-20000-2)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met30-10000-11.html
 - title（54）：NH-MET30-10000-11 30 V 10000 A rare-earth EW rectifier
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-10000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-8.html
 - title（55）：NH-MET200-5000-8 200 V 5000 A hydrometallurgy rectifier
@@ -1708,7 +1708,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met200-8000-3.html
 - title（61）：NH-MET200-8000-3 1600 kW 200 V / 8000 A Metals Electrowinning
@@ -1717,7 +1717,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met100-8000-8.html
 - title（60）：NH-MET100-8000-8 800 kW 100 V / 8000 A Metals Electrowinning
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-8000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met80-2000-9.html
 - title（50）：NH-MET80-2000-9 80 V 2000 A chlor-alkali rectifier
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met24-5000-9.html
 - title（47）：NH-MET24-5000-9 24 V 5000 A copper EW rectifier
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-3.html
 - title（54）：NH-MET30-2000-3 30 V 2000 A electropolishing rectifier
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-4.html
 - title（54）：NH-MET20-3000-4 20 V 3000 A electropolishing rectifier
@@ -1762,16 +1762,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met24-10.html
-- title（64）：NH-MET24-10 0.24 kW 24 V / 10 A Metals Electrowinning Rectifiers
+- title（53）：NH-MET24-10 0.24 kW 24 V / 10 A Metals Electrowinning
 - description（133）：NH-MET24-10 0.24 kW 24 V / 10 A Metals Electrowinning Rectifiers: 0.24 kW, 24 V, 10 A, 6-pulse rectification, ripple ≤2%, air-cooled.
 - h1：0.24 kW 24 V / 10 A Metals Electrowinning Rectifiers (NH-MET24-10)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1069；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-12.html
 - title（52）：NH-MET15-20000-12 15 V 20000 A copper foil rectifier
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-4.html
 - title（54）：NH-MET280-10000-4 280 V 10000 A manganese EW rectifier
@@ -1789,7 +1789,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000.html
 - title（55）：NH-MET60-1000 60 kW 60 V / 1000 A Metals Electrowinning
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met36-3000-2.html
 - title（58）：NH-MET36-3000-2 108 kW 36 V / 3000 A Metals Electrowinning
@@ -1807,7 +1807,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1226；图片：6
 
 ## /products/metal-electrolysis/nh-met150-5000-7.html
 - title（60）：NH-MET150-5000-7 750 kW 150 V / 5000 A Metals Electrowinning
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met12-20000-5.html
 - title（60）：NH-MET12-20000-5 240 kW 12 V / 20000 A Metals Electrowinning
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-27.html
 - title（55）：NH-MET24-1000-27 24 V 1000 A electropolishing rectifier
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-5.html
 - title（51）：NH-MET36-8000-5 36 V 8000 A rare-earth EW rectifier
@@ -1843,7 +1843,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met150-1000-5.html
 - title（52）：NH-MET150-1000-5 150 V 1000 A chlor-alkali rectifier
@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met150-10.html
 - title（54）：NH-MET150-10 1.5 kW 150 V / 10 A Metals Electrowinning
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met100-1000-9.html
 - title（52）：NH-MET100-1000-9 100 V 1000 A chlor-alkali rectifier
@@ -1870,16 +1870,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10000-3.html
-- title（63）：NH-MET100-10000-3 1000 kW 100 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET100-10000-3 1000 kW 100 V / 10000 A Metals
 - description（137）：NH-MET100-10000-3 1000 kW 100 V / 10000 A Metals Electrowinning: 1000 kW, 100 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1000 kW 100 V / 10000 A Metals Electrowinning Rectifiers (NH-MET100-10000-3)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500-2.html
 - title（54）：NH-MET12-500-2 6 kW 12 V / 500 A Metals Electrowinning
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000-9.html
 - title（51）：NH-MET18-10000-9 18 V 10000 A copper foil rectifier
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-16.html
 - title（57）：NH-MET220-8000-16 220 V 8000 A nickel-cobalt EW rectifier
@@ -1906,7 +1906,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1063；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met48-500-7.html
 - title（50）：NH-MET48-500-7 48 V 500 A non-ferrous EW rectifier
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1187；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-15.html
 - title（51）：NH-MET24-4000-15 24 V 4000 A foil etching rectifier
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-7.html
 - title（51）：NH-MET12-15000-7 12 V 15000 A copper foil rectifier
@@ -1933,7 +1933,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-14.html
 - title（56）：NH-MET150-8000-14 150 V 8000 A hydrometallurgy rectifier
@@ -1942,7 +1942,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met60-3000-5.html
 - title（58）：NH-MET60-3000-5 180 kW 60 V / 3000 A Metals Electrowinning
@@ -1951,16 +1951,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/page-18.html
-- title（58）：Metals Electrowinning Rectifiers - page 18 - Nenghua Power
+- title（55）：Metals Electrowinning Rectifiers — p.18 | Nenghua Power
 - description（158）：Page 18. Supply for zinc, manganese, copper and foil electrowinning plus cleaning, polishing, chlor-alkali and ozone generation at ±0.5% current stability. Pr
 - h1：Metals Electrowinning Rectifiers - page 18
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1665；图片：51
+- 词数：1650；图片：51
 
 ## /products/metal-electrolysis/nh-met30-2000-11.html
 - title（55）：NH-MET30-2000-11 30 V 2000 A electropolishing rectifier
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met80-8000-7.html
 - title（49）：NH-MET80-8000-7 80 V 8000 A copper foil rectifier
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-8000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met60-5000-5.html
 - title（52）：NH-MET60-5000-5 60 V 5000 A non-ferrous EW rectifier
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-16.html
 - title（55）：NH-MET30-2000-16 30 V 2000 A electropolishing rectifier
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met80-20000-2.html
 - title（61）：NH-MET80-20000-2 1600 kW 80 V / 20000 A Metals Electrowinning
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met80-2000-8.html
 - title（50）：NH-MET80-2000-8 80 V 2000 A chlor-alkali rectifier
@@ -2014,7 +2014,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-2000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met400-12000-10.html
 - title（50）：NH-MET400-12000-10 400 V 12000 A zinc EW rectifier
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-9.html
 - title（54）：NH-MET500-16000-9 500 V 16000 A chlor-alkali rectifier
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-9.html
 - title（54）：NH-MET24-1000-9 24 V 1000 A electropolishing rectifier
@@ -2041,7 +2041,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000-6.html
 - title（52）：NH-MET24-20000-6 24 V 20000 A chlor-alkali rectifier
@@ -2050,7 +2050,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met60-10000-7.html
 - title（60）：NH-MET60-10000-7 600 kW 60 V / 10000 A Metals Electrowinning
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-10000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met24-3000-5.html
 - title（50）：NH-MET24-3000-5 24 V 3000 A manganese EW rectifier
@@ -2068,7 +2068,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met36-10000-9.html
 - title（52）：NH-MET36-10000-9 36 V 10000 A manganese EW rectifier
@@ -2077,7 +2077,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-10000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-5.html
 - title（51）：NH-MET15-20000-5 15 V 20000 A copper foil rectifier
@@ -2086,7 +2086,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-2.html
 - title（57）：NH-MET48-2000-2 96 kW 48 V / 2000 A Metals Electrowinning
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-17.html
 - title（51）：NH-MET48-2000-17 48 V 2000 A electrolysis rectifier
@@ -2104,7 +2104,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met48-15000-5.html
 - title（60）：NH-MET48-15000-5 720 kW 48 V / 15000 A Metals Electrowinning
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met60-5000-4.html
 - title（58）：NH-MET60-5000-4 300 kW 60 V / 5000 A Metals Electrowinning
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-15.html
 - title（55）：NH-MET24-1000-15 24 V 1000 A electropolishing rectifier
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1183；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000-3.html
 - title（51）：NH-MET18-10000-3 18 V 10000 A copper foil rectifier
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000-12.html
 - title（48）：NH-MET36-15000-12 36 V 15000 A zinc EW rectifier
@@ -2149,7 +2149,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met20-5000-8.html
 - title（50）：NH-MET20-5000-8 20 V 5000 A foil etching rectifier
@@ -2158,7 +2158,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-6.html
 - title（57）：NH-MET48-2000-6 96 kW 48 V / 2000 A Metals Electrowinning
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-14.html
 - title（57）：NH-MET250-6000-14 250 V 6000 A nickel-cobalt EW rectifier
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met12-20000-3.html
 - title（60）：NH-MET12-20000-3 240 kW 12 V / 20000 A Metals Electrowinning
@@ -2185,16 +2185,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met36-10.html
-- title（64）：NH-MET36-10 0.36 kW 36 V / 10 A Metals Electrowinning Rectifiers
+- title（53）：NH-MET36-10 0.36 kW 36 V / 10 A Metals Electrowinning
 - description（133）：NH-MET36-10 0.36 kW 36 V / 10 A Metals Electrowinning Rectifiers: 0.36 kW, 36 V, 10 A, 6-pulse rectification, ripple ≤2%, air-cooled.
 - h1：0.36 kW 36 V / 10 A Metals Electrowinning Rectifiers (NH-MET36-10)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met36-5000-5.html
 - title（50）：NH-MET36-5000-5 36 V 5000 A manganese EW rectifier
@@ -2203,7 +2203,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-5.html
 - title（57）：NH-MET48-2000-5 96 kW 48 V / 2000 A Metals Electrowinning
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-18.html
 - title（50）：NH-MET350-15000-18 350 V 15000 A zinc EW rectifier
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met80-2000-2.html
 - title（58）：NH-MET80-2000-2 160 kW 80 V / 2000 A Metals Electrowinning
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-32.html
 - title（55）：NH-MET30-2000-32 30 V 2000 A electropolishing rectifier
@@ -2239,7 +2239,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met200-15000.html
 - title（61）：NH-MET200-15000 3000 kW 200 V / 15000 A Metals Electrowinning
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1217；图片：6
 
 ## /products/metal-electrolysis/nh-met80-8000-4.html
 - title（49）：NH-MET80-8000-4 80 V 8000 A copper foil rectifier
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-15.html
 - title（55）：NH-MET400-20000-15 400 V 20000 A chlor-alkali rectifier
@@ -2266,7 +2266,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-25.html
 - title（52）：NH-MET12-15000-25 12 V 15000 A copper foil rectifier
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-18.html
 - title（53）：NH-MET300-8000-18 300 V 8000 A manganese EW rectifier
@@ -2284,7 +2284,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000.html
 - title（58）：NH-MET24-20000 480 kW 24 V / 20000 A Metals Electrowinning
@@ -2293,7 +2293,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1228；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-12.html
 - title（51）：NH-MET48-3000-12 48 V 3000 A chlor-alkali rectifier
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-16.html
 - title（52）：NH-MET15-20000-16 15 V 20000 A copper foil rectifier
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-19.html
 - title（57）：NH-MET220-8000-19 220 V 8000 A nickel-cobalt EW rectifier
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-20.html
 - title（55）：NH-MET150-15000-20 150 V 15000 A electrolysis rectifier
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met48-20000-5.html
 - title（47）：NH-MET48-20000-5 48 V 20000 A zinc EW rectifier
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met48-5000-4.html
 - title（54）：NH-MET48-5000-4 48 V 5000 A electropolishing rectifier
@@ -2347,16 +2347,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1187；图片：6
 
 ## /products/metal-electrolysis/page-23.html
-- title（58）：Metals Electrowinning Rectifiers - page 23 - Nenghua Power
+- title（55）：Metals Electrowinning Rectifiers — p.23 | Nenghua Power
 - description（158）：Page 23. Supply for zinc, manganese, copper and foil electrowinning plus cleaning, polishing, chlor-alkali and ozone generation at ±0.5% current stability. Pr
 - h1：Metals Electrowinning Rectifiers - page 23
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：931；图片：20
+- 词数：916；图片：20
 
 ## /products/metal-electrolysis/nh-met18-10000-8.html
 - title（51）：NH-MET18-10000-8 18 V 10000 A copper foil rectifier
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-4.html
 - title（55）：NH-MET200-5000-4 200 V 5000 A hydrometallurgy rectifier
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-9.html
 - title（54）：NH-MET400-20000-9 400 V 20000 A chlor-alkali rectifier
@@ -2383,16 +2383,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-3.html
-- title（63）：NH-MET150-15000-3 2250 kW 150 V / 15000 A Metals Electrowinning
+- title（48）：NH-MET150-15000-3 2250 kW 150 V / 15000 A Metals
 - description（137）：NH-MET150-15000-3 2250 kW 150 V / 15000 A Metals Electrowinning: 2250 kW, 150 V, 15000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：2250 kW 150 V / 15000 A Metals Electrowinning Rectifiers (NH-MET150-15000-3)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-17.html
 - title（52）：NH-MET36-8000-17 36 V 8000 A rare-earth EW rectifier
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met48-1500.html
 - title（55）：NH-MET48-1500 72 kW 48 V / 1500 A Metals Electrowinning
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-5.html
 - title（49）：NH-MET300-8000-5 300 V 8000 A copper EW rectifier
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-9.html
 - title（51）：NH-MET200-10000-9 200 V 10000 A copper EW rectifier
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met60-10000-2.html
 - title（60）：NH-MET60-10000-2 600 kW 60 V / 10000 A Metals Electrowinning
@@ -2437,7 +2437,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-6.html
 - title（54）：NH-MET30-2000-6 30 V 2000 A electropolishing rectifier
@@ -2446,7 +2446,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-18.html
 - title（52）：NH-MET200-10000-18 200 V 10000 A copper EW rectifier
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met12-8000-6.html
 - title（50）：NH-MET12-8000-6 12 V 8000 A electrolysis rectifier
@@ -2464,7 +2464,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met18-3000.html
 - title（55）：NH-MET18-3000 54 kW 18 V / 3000 A Metals Electrowinning
@@ -2473,7 +2473,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-16.html
 - title（56）：NH-MET200-5000-16 200 V 5000 A hydrometallurgy rectifier
@@ -2482,16 +2482,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10.html
-- title（63）：NH-MET100-10 1 kW 100 V / 10 A Metals Electrowinning Rectifiers
+- title（52）：NH-MET100-10 1 kW 100 V / 10 A Metals Electrowinning
 - description（130）：NH-MET100-10 1 kW 100 V / 10 A Metals Electrowinning Rectifiers: 1 kW, 100 V, 10 A, 6-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1 kW 100 V / 10 A Metals Electrowinning Rectifiers (NH-MET100-10)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met8-2000-4.html
 - title（52）：NH-MET8-2000-4 8 V 2000 A electropolishing rectifier
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met8-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met200-3000-3.html
 - title（60）：NH-MET200-3000-3 600 kW 200 V / 3000 A Metals Electrowinning
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met6-25000.html
 - title（56）：NH-MET6-25000 150 kW 6 V / 25000 A Metals Electrowinning
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met6-25000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-8.html
 - title（50）：NH-MET24-4000-8 24 V 4000 A foil etching rectifier
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met18-1000-2.html
 - title（57）：NH-MET18-1000-2 18 kW 18 V / 1000 A Metals Electrowinning
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1225；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-13.html
 - title（55）：NH-MET400-20000-13 400 V 20000 A chlor-alkali rectifier
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-7.html
 - title（54）：NH-MET24-1000-7 24 V 1000 A electropolishing rectifier
@@ -2554,7 +2554,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-16.html
 - title（51）：NH-MET24-4000-16 24 V 4000 A foil etching rectifier
@@ -2563,7 +2563,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met30-10000-3.html
 - title（53）：NH-MET30-10000-3 30 V 10000 A rare-earth EW rectifier
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met60-10000-10.html
 - title（53）：NH-MET60-10000-10 60 V 10000 A electrolysis rectifier
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-10000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met8-8000-2.html
 - title（52）：NH-MET8-8000-2 8 V 8000 A electropolishing rectifier
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met8-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1196；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000.html
 - title（58）：NH-MET12-15000 180 kW 12 V / 15000 A Metals Electrowinning
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-8.html
 - title（51）：NH-MET36-8000-8 36 V 8000 A rare-earth EW rectifier
@@ -2608,16 +2608,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10000-2.html
-- title（63）：NH-MET100-10000-2 1000 kW 100 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET100-10000-2 1000 kW 100 V / 10000 A Metals
 - description（137）：NH-MET100-10000-2 1000 kW 100 V / 10000 A Metals Electrowinning: 1000 kW, 100 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1000 kW 100 V / 10000 A Metals Electrowinning Rectifiers (NH-MET100-10000-2)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-4.html
 - title（55）：NH-MET150-8000-4 150 V 8000 A hydrometallurgy rectifier
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-5.html
 - title（50）：NH-MET24-4000-5 24 V 4000 A foil etching rectifier
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-13.html
 - title（51）：NH-MET48-3000-13 48 V 3000 A manganese EW rectifier
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-16.html
 - title（51）：NH-MET48-2000-16 48 V 2000 A chlor-alkali rectifier
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1044；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met24-5000.html
 - title（56）：NH-MET24-5000 120 kW 24 V / 5000 A Metals Electrowinning
@@ -2662,7 +2662,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-15.html
 - title（55）：NH-MET30-2000-15 30 V 2000 A electropolishing rectifier
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1182；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-15.html
 - title（52）：NH-MET150-15000-15 150 V 15000 A copper EW rectifier
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met80-10000-2.html
 - title（60）：NH-MET80-10000-2 800 kW 80 V / 10000 A Metals Electrowinning
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met150-2000.html
 - title（58）：NH-MET150-2000 300 kW 150 V / 2000 A Metals Electrowinning
@@ -2698,7 +2698,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-6.html
 - title（51）：NH-MET15-20000-6 15 V 20000 A copper foil rectifier
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-28.html
 - title（55）：NH-MET30-2000-28 30 V 2000 A electropolishing rectifier
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met150-10000-6.html
 - title（54）：NH-MET150-10000-6 150 V 10000 A electrolysis rectifier
@@ -2725,7 +2725,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met36-10000-3.html
 - title（60）：NH-MET36-10000-3 360 kW 36 V / 10000 A Metals Electrowinning
@@ -2734,7 +2734,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1076；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met12-3000-2.html
 - title（57）：NH-MET12-3000-2 36 kW 12 V / 3000 A Metals Electrowinning
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-15.html
 - title（55）：NH-MET280-10000-15 280 V 10000 A manganese EW rectifier
@@ -2752,7 +2752,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-14.html
 - title（52）：NH-MET15-20000-14 15 V 20000 A copper foil rectifier
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met400-12000-2.html
 - title（49）：NH-MET400-12000-2 400 V 12000 A zinc EW rectifier
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-33.html
 - title（55）：NH-MET30-2000-33 30 V 2000 A electropolishing rectifier
@@ -2779,7 +2779,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met18-30000.html
 - title（58）：NH-MET18-30000 540 kW 18 V / 30000 A Metals Electrowinning
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met18-10000.html
 - title（49）：NH-MET18-10000 18 V 10000 A copper foil rectifier
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-6.html
 - title（49）：NH-MET300-8000-6 300 V 8000 A copper EW rectifier
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met60-2000-3.html
 - title（58）：NH-MET60-2000-3 120 kW 60 V / 2000 A Metals Electrowinning
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met24-8000-4.html
 - title（58）：NH-MET24-8000-4 192 kW 24 V / 8000 A Metals Electrowinning
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-10.html
 - title（52）：NH-MET12-15000-10 12 V 15000 A copper foil rectifier
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-2.html
 - title（51）：NH-MET36-8000-2 36 V 8000 A rare-earth EW rectifier
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met100-2000-7.html
 - title（51）：NH-MET100-2000-7 100 V 2000 A copper foil rectifier
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-31.html
 - title（55）：NH-MET20-3000-31 20 V 3000 A electropolishing rectifier
@@ -2860,7 +2860,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-21.html
 - title（55）：NH-MET24-1000-21 24 V 1000 A electropolishing rectifier
@@ -2869,7 +2869,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met20-5000-12.html
 - title（51）：NH-MET20-5000-12 20 V 5000 A foil etching rectifier
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-17.html
 - title（57）：NH-MET220-8000-17 220 V 8000 A nickel-cobalt EW rectifier
@@ -2887,7 +2887,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-12.html
 - title（52）：NH-MET12-15000-12 12 V 15000 A copper foil rectifier
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met80-500-9.html
 - title（48）：NH-MET80-500-9 80 V 500 A chlor-alkali rectifier
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-37.html
 - title（55）：NH-MET24-1000-37 24 V 1000 A electropolishing rectifier
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-14.html
 - title（55）：NH-MET20-3000-14 20 V 3000 A electropolishing rectifier
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met36-3000-3.html
 - title（50）：NH-MET36-3000-3 36 V 3000 A manganese EW rectifier
@@ -2932,7 +2932,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met60-3000-9.html
 - title（50）：NH-MET60-3000-9 60 V 3000 A manganese EW rectifier
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-3000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met12-1000-4.html
 - title（57）：NH-MET12-1000-4 12 kW 12 V / 1000 A Metals Electrowinning
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-3.html
 - title（54）：NH-MET280-10000-3 280 V 10000 A manganese EW rectifier
@@ -2959,7 +2959,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met36-30000.html
 - title（59）：NH-MET36-30000 1080 kW 36 V / 30000 A Metals Electrowinning
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met15-20000-8.html
 - title（51）：NH-MET15-20000-8 15 V 20000 A copper foil rectifier
@@ -2977,16 +2977,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met15-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/page-12.html
-- title（58）：Metals Electrowinning Rectifiers - page 12 - Nenghua Power
+- title（55）：Metals Electrowinning Rectifiers — p.12 | Nenghua Power
 - description（158）：Page 12. Supply for zinc, manganese, copper and foil electrowinning plus cleaning, polishing, chlor-alkali and ozone generation at ±0.5% current stability. Pr
 - h1：Metals Electrowinning Rectifiers - page 12
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/page-12.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1663；图片：51
+- 词数：1648；图片：51
 
 ## /products/metal-electrolysis/nh-met300-8000-25.html
 - title（53）：NH-MET300-8000-25 300 V 8000 A manganese EW rectifier
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met48-500-2.html
 - title（55）：NH-MET48-500-2 24 kW 48 V / 500 A Metals Electrowinning
@@ -3004,7 +3004,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/nh-met100-20000-4.html
 - title（53）：NH-MET100-20000-4 100 V 20000 A copper foil rectifier
@@ -3013,16 +3013,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met150-10000-3.html
-- title（63）：NH-MET150-10000-3 1500 kW 150 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET150-10000-3 1500 kW 150 V / 10000 A Metals
 - description（137）：NH-MET150-10000-3 1500 kW 150 V / 10000 A Metals Electrowinning: 1500 kW, 150 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1500 kW 150 V / 10000 A Metals Electrowinning Rectifiers (NH-MET150-10000-3)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-20.html
 - title（52）：NH-MET200-10000-20 200 V 10000 A copper EW rectifier
@@ -3031,7 +3031,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met12-1000-5.html
 - title（57）：NH-MET12-1000-5 12 kW 12 V / 1000 A Metals Electrowinning
@@ -3040,7 +3040,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met18-1000-3.html
 - title（54）：NH-MET18-1000-3 18 V 1000 A electropolishing rectifier
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1187；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-12.html
 - title（52）：NH-MET150-15000-12 150 V 15000 A copper EW rectifier
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-28.html
 - title（55）：NH-MET20-3000-28 20 V 3000 A electropolishing rectifier
@@ -3067,7 +3067,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met12-20000-6.html
 - title（60）：NH-MET12-20000-6 240 kW 12 V / 20000 A Metals Electrowinning
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-20000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-3.html
 - title（61）：NH-MET200-5000-3 1000 kW 200 V / 5000 A Metals Electrowinning
@@ -3085,7 +3085,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met36-3000.html
 - title（56）：NH-MET36-3000 108 kW 36 V / 3000 A Metals Electrowinning
@@ -3094,7 +3094,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met80-2000-5.html
 - title（58）：NH-MET80-2000-5 160 kW 80 V / 2000 A Metals Electrowinning
@@ -3103,7 +3103,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-2000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1077；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met80-10000-6.html
 - title（51）：NH-MET80-10000-6 80 V 10000 A copper foil rectifier
@@ -3112,7 +3112,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000.html
 - title（56）：NH-MET48-3000 144 kW 48 V / 3000 A Metals Electrowinning
@@ -3121,7 +3121,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met48-10000-2.html
 - title（60）：NH-MET48-10000-2 480 kW 48 V / 10000 A Metals Electrowinning
@@ -3130,16 +3130,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10000-7.html
-- title（63）：NH-MET100-10000-7 1000 kW 100 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET100-10000-7 1000 kW 100 V / 10000 A Metals
 - description（137）：NH-MET100-10000-7 1000 kW 100 V / 10000 A Metals Electrowinning: 1000 kW, 100 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1000 kW 100 V / 10000 A Metals Electrowinning Rectifiers (NH-MET100-10000-7)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-14.html
 - title（52）：NH-MET36-8000-14 36 V 8000 A rare-earth EW rectifier
@@ -3148,7 +3148,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met18-8000-2.html
 - title（58）：NH-MET18-8000-2 144 kW 18 V / 8000 A Metals Electrowinning
@@ -3157,7 +3157,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met150-5000-4.html
 - title（60）：NH-MET150-5000-4 750 kW 150 V / 5000 A Metals Electrowinning
@@ -3166,7 +3166,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-18.html
 - title（55）：NH-MET400-20000-18 400 V 20000 A chlor-alkali rectifier
@@ -3175,7 +3175,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met200-500-4.html
 - title（58）：NH-MET200-500-4 100 kW 200 V / 500 A Metals Electrowinning
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met48-15000.html
 - title（58）：NH-MET48-15000 720 kW 48 V / 15000 A Metals Electrowinning
@@ -3193,7 +3193,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-15.html
 - title（53）：NH-MET300-8000-15 300 V 8000 A manganese EW rectifier
@@ -3202,7 +3202,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1205；图片：6
 
 ## /products/metal-electrolysis/nh-met200-500.html
 - title（56）：NH-MET200-500 100 kW 200 V / 500 A Metals Electrowinning
@@ -3211,25 +3211,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-7.html
-- title（63）：NH-MET200-10000-7 2000 kW 200 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET200-10000-7 2000 kW 200 V / 10000 A Metals
 - description（137）：NH-MET200-10000-7 2000 kW 200 V / 10000 A Metals Electrowinning: 2000 kW, 200 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：2000 kW 200 V / 10000 A Metals Electrowinning Rectifiers (NH-MET200-10000-7)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-4.html
-- title（63）：NH-MET200-10000-4 2000 kW 200 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET200-10000-4 2000 kW 200 V / 10000 A Metals
 - description（137）：NH-MET200-10000-4 2000 kW 200 V / 10000 A Metals Electrowinning: 2000 kW, 200 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：2000 kW 200 V / 10000 A Metals Electrowinning Rectifiers (NH-MET200-10000-4)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-35.html
 - title（55）：NH-MET24-1000-35 24 V 1000 A electropolishing rectifier
@@ -3238,7 +3238,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1183；图片：6
 
 ## /products/metal-electrolysis/nh-met100-5000-4.html
 - title（60）：NH-MET100-5000-4 500 kW 100 V / 5000 A Metals Electrowinning
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-17.html
 - title（55）：NH-MET24-1000-17 24 V 1000 A electropolishing rectifier
@@ -3256,16 +3256,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met100-20000-3.html
-- title（63）：NH-MET100-20000-3 2000 kW 100 V / 20000 A Metals Electrowinning
+- title（48）：NH-MET100-20000-3 2000 kW 100 V / 20000 A Metals
 - description（137）：NH-MET100-20000-3 2000 kW 100 V / 20000 A Metals Electrowinning: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：2000 kW 100 V / 20000 A Metals Electrowinning Rectifiers (NH-MET100-20000-3)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-20.html
 - title（51）：NH-MET24-4000-20 24 V 4000 A foil etching rectifier
@@ -3274,7 +3274,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-3.html
 - title（49）：NH-MET300-8000-3 300 V 8000 A copper EW rectifier
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-14.html
 - title（48）：NH-MET48-2000-14 48 V 2000 A copper EW rectifier
@@ -3292,16 +3292,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/page-6.html
-- title（57）：Metals Electrowinning Rectifiers - page 6 - Nenghua Power
+- title（54）：Metals Electrowinning Rectifiers — p.6 | Nenghua Power
 - description（158）：Page 6. Supply for zinc, manganese, copper and foil electrowinning plus cleaning, polishing, chlor-alkali and ozone generation at ±0.5% current stability. Pre
 - h1：Metals Electrowinning Rectifiers - page 6
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1826；图片：51
+- 词数：1811；图片：51
 
 ## /products/metal-electrolysis/nh-met220-8000-4.html
 - title（56）：NH-MET220-8000-4 220 V 8000 A nickel-cobalt EW rectifier
@@ -3310,7 +3310,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-10.html
 - title（53）：NH-MET60-1000-10 60 V 1000 A non-ferrous EW rectifier
@@ -3319,7 +3319,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met80-10000-3.html
 - title（60）：NH-MET80-10000-3 800 kW 80 V / 10000 A Metals Electrowinning
@@ -3328,7 +3328,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-12.html
 - title（55）：NH-MET400-20000-12 400 V 20000 A chlor-alkali rectifier
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met100-8000-3.html
 - title（60）：NH-MET100-8000-3 800 kW 100 V / 8000 A Metals Electrowinning
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500-10.html
 - title（49）：NH-MET12-500-10 12 V 500 A manganese EW rectifier
@@ -3355,7 +3355,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1044；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-14.html
 - title（55）：NH-MET500-16000-14 500 V 16000 A chlor-alkali rectifier
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-25.html
 - title（55）：NH-MET30-2000-25 30 V 2000 A electropolishing rectifier
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-13.html
 - title（52）：NH-MET150-15000-13 150 V 15000 A copper EW rectifier
@@ -3382,7 +3382,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-40.html
 - title（55）：NH-MET24-1000-40 24 V 1000 A electropolishing rectifier
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-8.html
 - title（56）：NH-MET250-6000-8 250 V 6000 A nickel-cobalt EW rectifier
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1065；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-5.html
 - title（54）：NH-MET20-3000-5 20 V 3000 A electropolishing rectifier
@@ -3409,7 +3409,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-31.html
 - title（55）：NH-MET30-2000-31 30 V 2000 A electropolishing rectifier
@@ -3418,7 +3418,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-6.html
 - title（54）：NH-MET500-16000-6 500 V 16000 A chlor-alkali rectifier
@@ -3427,16 +3427,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met100-15000-6.html
-- title（63）：NH-MET100-15000-6 1500 kW 100 V / 15000 A Metals Electrowinning
+- title（48）：NH-MET100-15000-6 1500 kW 100 V / 15000 A Metals
 - description（137）：NH-MET100-15000-6 1500 kW 100 V / 15000 A Metals Electrowinning: 1500 kW, 100 V, 15000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1500 kW 100 V / 15000 A Metals Electrowinning Rectifiers (NH-MET100-15000-6)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-15000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met8-2000-3.html
 - title（52）：NH-MET8-2000-3 8 V 2000 A electropolishing rectifier
@@ -3445,7 +3445,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met8-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1184；图片：6
 
 ## /products/metal-electrolysis/nh-met48-10-4.html
 - title（55）：NH-MET48-10-4 0.48 kW 48 V / 10 A Metals Electrowinning
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-10-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-2.html
 - title（49）：NH-MET350-15000-2 350 V 15000 A zinc EW rectifier
@@ -3463,7 +3463,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met12-3000-4.html
 - title（50）：NH-MET12-3000-4 12 V 3000 A electrolysis rectifier
@@ -3472,7 +3472,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-3000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met100-8000-5.html
 - title（60）：NH-MET100-8000-5 800 kW 100 V / 8000 A Metals Electrowinning
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-24.html
 - title（55）：NH-MET30-2000-24 30 V 2000 A electropolishing rectifier
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1182；图片：6
 
 ## /products/metal-electrolysis/nh-met150-2000-2.html
 - title（60）：NH-MET150-2000-2 300 kW 150 V / 2000 A Metals Electrowinning
@@ -3499,7 +3499,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-29.html
 - title（50）：NH-MET200-10000-29 200 V 10000 A zinc EW rectifier
@@ -3508,7 +3508,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-19.html
 - title（52）：NH-MET200-10000-19 200 V 10000 A copper EW rectifier
@@ -3517,7 +3517,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met12-5000-5.html
 - title（50）：NH-MET12-5000-5 12 V 5000 A manganese EW rectifier
@@ -3526,7 +3526,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met80-10000-4.html
 - title（60）：NH-MET80-10000-4 800 kW 80 V / 10000 A Metals Electrowinning
@@ -3535,7 +3535,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-2.html
 - title（60）：NH-MET12-15000-2 180 kW 12 V / 15000 A Metals Electrowinning
@@ -3544,7 +3544,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met200-1000-3.html
 - title（60）：NH-MET200-1000-3 200 kW 200 V / 1000 A Metals Electrowinning
@@ -3553,16 +3553,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met150-15000-6.html
-- title（63）：NH-MET150-15000-6 2250 kW 150 V / 15000 A Metals Electrowinning
+- title（48）：NH-MET150-15000-6 2250 kW 150 V / 15000 A Metals
 - description（137）：NH-MET150-15000-6 2250 kW 150 V / 15000 A Metals Electrowinning: 2250 kW, 150 V, 15000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：2250 kW 150 V / 15000 A Metals Electrowinning Rectifiers (NH-MET150-15000-6)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-15000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-4.html
 - title（54）：NH-MET500-16000-4 500 V 16000 A chlor-alkali rectifier
@@ -3571,7 +3571,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-4.html
 - title（51）：NH-MET36-8000-4 36 V 8000 A rare-earth EW rectifier
@@ -3580,7 +3580,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-2.html
 - title（54）：NH-MET30-2000-2 30 V 2000 A electropolishing rectifier
@@ -3589,7 +3589,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1185；图片：6
 
 ## /products/metal-electrolysis/nh-met36-30000-2.html
 - title（61）：NH-MET36-30000-2 1080 kW 36 V / 30000 A Metals Electrowinning
@@ -3598,7 +3598,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-30000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1211；图片：6
 
 ## /products/metal-electrolysis/nh-met280-10000-5.html
 - title（54）：NH-MET280-10000-5 280 V 10000 A manganese EW rectifier
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-20.html
 - title（52）：NH-MET12-15000-20 12 V 15000 A copper foil rectifier
@@ -3616,7 +3616,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met48-20000.html
 - title（58）：NH-MET48-20000 960 kW 48 V / 20000 A Metals Electrowinning
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1224；图片：6
 
 ## /products/metal-electrolysis/nh-met80-1000-2.html
 - title（57）：NH-MET80-1000-2 80 kW 80 V / 1000 A Metals Electrowinning
@@ -3634,7 +3634,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-6.html
 - title（51）：NH-MET12-15000-6 12 V 15000 A copper foil rectifier
@@ -3643,7 +3643,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-29.html
 - title（55）：NH-MET24-1000-29 24 V 1000 A electropolishing rectifier
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met60-3000-11.html
 - title（48）：NH-MET60-3000-11 60 V 3000 A copper EW rectifier
@@ -3661,7 +3661,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-3000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-2.html
 - title（58）：NH-MET48-3000-2 144 kW 48 V / 3000 A Metals Electrowinning
@@ -3670,7 +3670,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1221；图片：6
 
 ## /products/metal-electrolysis/nh-met150-3000-9.html
 - title（52）：NH-MET150-3000-9 150 V 3000 A electrolysis rectifier
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-3000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met30-10000-2.html
 - title（53）：NH-MET30-10000-2 30 V 10000 A rare-earth EW rectifier
@@ -3688,7 +3688,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met200-10000-13.html
 - title（52）：NH-MET200-10000-13 200 V 10000 A copper EW rectifier
@@ -3697,7 +3697,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-10000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met150-8000-10.html
 - title（56）：NH-MET150-8000-10 150 V 8000 A hydrometallurgy rectifier
@@ -3706,7 +3706,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-8000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met220-8000-6.html
 - title（56）：NH-MET220-8000-6 220 V 8000 A nickel-cobalt EW rectifier
@@ -3715,7 +3715,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met220-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met30-2000-8.html
 - title（54）：NH-MET30-2000-8 30 V 2000 A electropolishing rectifier
@@ -3724,7 +3724,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1182；图片：6
 
 ## /products/metal-electrolysis/nh-met48-1000-4.html
 - title（45）：NH-MET48-1000-4 48 V 1000 A zinc EW rectifier
@@ -3733,25 +3733,25 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1050；图片：6
+- 词数：1186；图片：6
 
 ## /products/metal-electrolysis/nh-met150-20000-3.html
-- title（63）：NH-MET150-20000-3 3000 kW 150 V / 20000 A Metals Electrowinning
+- title（48）：NH-MET150-20000-3 3000 kW 150 V / 20000 A Metals
 - description（137）：NH-MET150-20000-3 3000 kW 150 V / 20000 A Metals Electrowinning: 3000 kW, 150 V, 20000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：3000 kW 150 V / 20000 A Metals Electrowinning Rectifiers (NH-MET150-20000-3)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/page-8.html
-- title（57）：Metals Electrowinning Rectifiers - page 8 - Nenghua Power
+- title（54）：Metals Electrowinning Rectifiers — p.8 | Nenghua Power
 - description（158）：Page 8. Supply for zinc, manganese, copper and foil electrowinning plus cleaning, polishing, chlor-alkali and ozone generation at ±0.5% current stability. Pre
 - h1：Metals Electrowinning Rectifiers - page 8
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1806；图片：51
+- 词数：1791；图片：51
 
 ## /products/metal-electrolysis/nh-met60-5000-7.html
 - title（45）：NH-MET60-5000-7 60 V 5000 A zinc EW rectifier
@@ -3760,7 +3760,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met60-8000-6.html
 - title（52）：NH-MET60-8000-6 60 V 8000 A non-ferrous EW rectifier
@@ -3769,7 +3769,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1193；图片：6
 
 ## /products/metal-electrolysis/nh-met60-20000.html
 - title（59）：NH-MET60-20000 1200 kW 60 V / 20000 A Metals Electrowinning
@@ -3778,16 +3778,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1221；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10000-8.html
-- title（63）：NH-MET100-10000-8 1000 kW 100 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET100-10000-8 1000 kW 100 V / 10000 A Metals
 - description（137）：NH-MET100-10000-8 1000 kW 100 V / 10000 A Metals Electrowinning: 1000 kW, 100 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1000 kW 100 V / 10000 A Metals Electrowinning Rectifiers (NH-MET100-10000-8)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-5.html
 - title（55）：NH-MET200-5000-5 200 V 5000 A hydrometallurgy rectifier
@@ -3796,7 +3796,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met400-12000-9.html
 - title（49）：NH-MET400-12000-9 400 V 12000 A zinc EW rectifier
@@ -3805,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met500-16000-7.html
 - title（54）：NH-MET500-16000-7 500 V 16000 A chlor-alkali rectifier
@@ -3814,7 +3814,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1053；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met150-3000-10.html
 - title（52）：NH-MET150-3000-10 150 V 3000 A copper foil rectifier
@@ -3823,7 +3823,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-3000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met100-8000-6.html
 - title（60）：NH-MET100-8000-6 800 kW 100 V / 8000 A Metals Electrowinning
@@ -3832,7 +3832,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met60-10000-11.html
 - title（50）：NH-MET60-10000-11 60 V 10000 A copper EW rectifier
@@ -3841,7 +3841,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-10000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1209；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-4.html
 - title（50）：NH-MET24-4000-4 24 V 4000 A foil etching rectifier
@@ -3850,7 +3850,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met100-5000-3.html
 - title（60）：NH-MET100-5000-3 500 kW 100 V / 5000 A Metals Electrowinning
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met80-3000-8.html
 - title（50）：NH-MET80-3000-8 80 V 3000 A chlor-alkali rectifier
@@ -3868,7 +3868,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-16.html
 - title（53）：NH-MET300-8000-16 300 V 8000 A manganese EW rectifier
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-12.html
 - title（56）：NH-MET200-5000-12 200 V 5000 A hydrometallurgy rectifier
@@ -3886,7 +3886,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met80-20000-5.html
 - title（49）：NH-MET80-20000-5 80 V 20000 A copper EW rectifier
@@ -3895,7 +3895,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-11.html
 - title（46）：NH-MET60-1000-11 60 V 1000 A zinc EW rectifier
@@ -3904,7 +3904,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met6-10.html
 - title（62）：NH-MET6-10 0.06 kW 6 V / 10 A Metals Electrowinning Rectifiers
@@ -3913,7 +3913,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met6-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1069；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met200-15000-4.html
 - title（51）：NH-MET200-15000-4 200 V 15000 A copper EW rectifier
@@ -3922,7 +3922,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met12-20000-8.html
 - title（51）：NH-MET12-20000-8 12 V 20000 A copper foil rectifier
@@ -3931,16 +3931,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met100-20000-2.html
-- title（63）：NH-MET100-20000-2 2000 kW 100 V / 20000 A Metals Electrowinning
+- title（48）：NH-MET100-20000-2 2000 kW 100 V / 20000 A Metals
 - description（137）：NH-MET100-20000-2 2000 kW 100 V / 20000 A Metals Electrowinning: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：2000 kW 100 V / 20000 A Metals Electrowinning Rectifiers (NH-MET100-20000-2)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met200-1000.html
 - title（58）：NH-MET200-1000 200 kW 200 V / 1000 A Metals Electrowinning
@@ -3949,7 +3949,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met12-10000-6.html
 - title（56）：NH-MET12-10000-6 12 V 10000 A electropolishing rectifier
@@ -3958,7 +3958,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1047；图片：6
+- 词数：1183；图片：6
 
 ## /products/metal-electrolysis/nh-met200-8000-5.html
 - title（52）：NH-MET200-8000-5 200 V 8000 A manganese EW rectifier
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met12-8000-8.html
 - title（49）：NH-MET12-8000-8 12 V 8000 A copper foil rectifier
@@ -3976,7 +3976,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-8000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000.html
 - title（47）：NH-MET350-15000 350 V 15000 A zinc EW rectifier
@@ -3985,7 +3985,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met12-500-6.html
 - title（54）：NH-MET12-500-6 6 kW 12 V / 500 A Metals Electrowinning
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1061；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met48-10000-6.html
 - title（52）：NH-MET48-10000-6 48 V 10000 A manganese EW rectifier
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-10000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1194；图片：6
 
 ## /products/metal-electrolysis/nh-met100-500-3.html
 - title（57）：NH-MET100-500-3 50 kW 100 V / 500 A Metals Electrowinning
@@ -4012,16 +4012,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1072；图片：6
+- 词数：1218；图片：6
 
 ## /products/metal-electrolysis/nh-met150-10000-5.html
-- title（63）：NH-MET150-10000-5 1500 kW 150 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET150-10000-5 1500 kW 150 V / 10000 A Metals
 - description（137）：NH-MET150-10000-5 1500 kW 150 V / 10000 A Metals Electrowinning: 1500 kW, 150 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1500 kW 150 V / 10000 A Metals Electrowinning Rectifiers (NH-MET150-10000-5)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-10000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met100-3000-6.html
 - title（51）：NH-MET100-3000-6 100 V 3000 A copper foil rectifier
@@ -4030,7 +4030,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met150-5000-8.html
 - title（54）：NH-MET150-5000-8 150 V 5000 A non-ferrous EW rectifier
@@ -4039,7 +4039,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1057；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met12-1000-7.html
 - title（52）：NH-MET12-1000-7 12 V 1000 A non-ferrous EW rectifier
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1197；图片：6
 
 ## /products/metal-electrolysis/nh-met20-5000-7.html
 - title（50）：NH-MET20-5000-7 20 V 5000 A foil etching rectifier
@@ -4057,7 +4057,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met60-5000-2.html
 - title（58）：NH-MET60-5000-2 300 kW 60 V / 5000 A Metals Electrowinning
@@ -4066,7 +4066,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met48-2000-10.html
 - title（51）：NH-MET48-2000-10 48 V 2000 A manganese EW rectifier
@@ -4075,7 +4075,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met80-15000-5.html
 - title（51）：NH-MET80-15000-5 80 V 15000 A copper foil rectifier
@@ -4084,7 +4084,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met48-1000-3.html
 - title（57）：NH-MET48-1000-3 48 kW 48 V / 1000 A Metals Electrowinning
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met24-10000.html
 - title（58）：NH-MET24-10000 240 kW 24 V / 10000 A Metals Electrowinning
@@ -4102,7 +4102,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met48-3000-9.html
 - title（47）：NH-MET48-3000-9 48 V 3000 A copper EW rectifier
@@ -4111,7 +4111,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-3000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met300-8000-21.html
 - title（53）：NH-MET300-8000-21 300 V 8000 A manganese EW rectifier
@@ -4120,7 +4120,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met300-8000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000-5.html
 - title（60）：NH-MET24-20000-5 480 kW 24 V / 20000 A Metals Electrowinning
@@ -4129,7 +4129,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met24-4000-13.html
 - title（51）：NH-MET24-4000-13 24 V 4000 A foil etching rectifier
@@ -4138,7 +4138,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-4000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met24-20000-10.html
 - title（48）：NH-MET24-20000-10 24 V 20000 A zinc EW rectifier
@@ -4147,7 +4147,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-20000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-11.html
 - title（50）：NH-MET350-15000-11 350 V 15000 A zinc EW rectifier
@@ -4156,7 +4156,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met36-1000.html
 - title（55）：NH-MET36-1000 36 kW 36 V / 1000 A Metals Electrowinning
@@ -4165,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1212；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10000.html
 - title（61）：NH-MET100-10000 1000 kW 100 V / 10000 A Metals Electrowinning
@@ -4174,7 +4174,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1216；图片：6
 
 ## /products/metal-electrolysis/nh-met60-8000-3.html
 - title（58）：NH-MET60-8000-3 480 kW 60 V / 8000 A Metals Electrowinning
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met80-2000-6.html
 - title（58）：NH-MET80-2000-6 160 kW 80 V / 2000 A Metals Electrowinning
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1221；图片：6
 
 ## /products/metal-electrolysis/nh-met24-3000.html
 - title（55）：NH-MET24-3000 72 kW 24 V / 3000 A Metals Electrowinning
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000-5.html
 - title（60）：NH-MET36-15000-5 540 kW 36 V / 15000 A Metals Electrowinning
@@ -4210,7 +4210,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-11.html
 - title（57）：NH-MET250-6000-11 250 V 6000 A nickel-cobalt EW rectifier
@@ -4219,7 +4219,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1062；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met12-1000-8.html
 - title（49）：NH-MET12-1000-8 12 V 1000 A copper foil rectifier
@@ -4228,7 +4228,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1056；图片：6
+- 词数：1189；图片：6
 
 ## /products/metal-electrolysis/nh-met36-8000-6.html
 - title（51）：NH-MET36-8000-6 36 V 8000 A rare-earth EW rectifier
@@ -4237,16 +4237,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met12-10.html
-- title（64）：NH-MET12-10 0.12 kW 12 V / 10 A Metals Electrowinning Rectifiers
+- title（53）：NH-MET12-10 0.12 kW 12 V / 10 A Metals Electrowinning
 - description（133）：NH-MET12-10 0.12 kW 12 V / 10 A Metals Electrowinning Rectifiers: 0.12 kW, 12 V, 10 A, 6-pulse rectification, ripple ≤2%, air-cooled.
 - h1：0.12 kW 12 V / 10 A Metals Electrowinning Rectifiers (NH-MET12-10)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1069；图片：6
+- 词数：1214；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-14.html
 - title（55）：NH-MET24-1000-14 24 V 1000 A electropolishing rectifier
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1202；图片：6
 
 ## /products/metal-electrolysis/nh-met36-15000-3.html
 - title（60）：NH-MET36-15000-3 540 kW 36 V / 15000 A Metals Electrowinning
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1200；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-21.html
 - title（52）：NH-MET12-15000-21 12 V 15000 A copper foil rectifier
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met400-12000-6.html
 - title（49）：NH-MET400-12000-6 400 V 12000 A zinc EW rectifier
@@ -4282,7 +4282,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-12000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1203；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-25.html
 - title（55）：NH-MET24-1000-25 24 V 1000 A electropolishing rectifier
@@ -4291,7 +4291,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1051；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-7.html
 - title（54）：NH-MET20-3000-7 20 V 3000 A electropolishing rectifier
@@ -4300,7 +4300,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1198；图片：6
 
 ## /products/metal-electrolysis/nh-met250-6000-4.html
 - title（56）：NH-MET250-6000-4 250 V 6000 A nickel-cobalt EW rectifier
@@ -4309,7 +4309,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1059；图片：6
+- 词数：1192；图片：6
 
 ## /products/metal-electrolysis/nh-met400-20000-10.html
 - title（55）：NH-MET400-20000-10 400 V 20000 A chlor-alkali rectifier
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1195；图片：6
 
 ## /products/metal-electrolysis/nh-met100-20000.html
 - title（61）：NH-MET100-20000 2000 kW 100 V / 20000 A Metals Electrowinning
@@ -4327,16 +4327,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1074；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met150-10000-4.html
-- title（63）：NH-MET150-10000-4 1500 kW 150 V / 10000 A Metals Electrowinning
+- title（48）：NH-MET150-10000-4 1500 kW 150 V / 10000 A Metals
 - description（137）：NH-MET150-10000-4 1500 kW 150 V / 10000 A Metals Electrowinning: 1500 kW, 150 V, 10000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1500 kW 150 V / 10000 A Metals Electrowinning Rectifiers (NH-MET150-10000-4)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1067；图片：6
+- 词数：1199；图片：6
 
 ## /products/metal-electrolysis/nh-met24-1000-4.html
 - title（57）：NH-MET24-1000-4 24 kW 24 V / 1000 A Metals Electrowinning
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1207；图片：6
 
 ## /products/metal-electrolysis/nh-met150-1000-2.html
 - title（60）：NH-MET150-1000-2 150 kW 150 V / 1000 A Metals Electrowinning
@@ -4354,16 +4354,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1080；图片：6
+- 词数：1213；图片：6
 
 ## /products/metal-electrolysis/page-2.html
-- title（57）：Metals Electrowinning Rectifiers - page 2 - Nenghua Power
+- title（54）：Metals Electrowinning Rectifiers — p.2 | Nenghua Power
 - description（158）：Page 2. Supply for zinc, manganese, copper and foil electrowinning plus cleaning, polishing, chlor-alkali and ozone generation at ±0.5% current stability. Pre
 - h1：Metals Electrowinning Rectifiers - page 2
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1825；图片：51
+- 词数：1810；图片：51
 
 ## /products/metal-electrolysis/nh-met80-15000-3.html
 - title（61）：NH-MET80-15000-3 1200 kW 80 V / 15000 A Metals Electrowinning
@@ -4372,7 +4372,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-15000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1073；图片：6
+- 词数：1219；图片：6
 
 ## /products/metal-electrolysis/nh-met20-3000-17.html
 - title（55）：NH-MET20-3000-17 20 V 3000 A electropolishing rectifier
@@ -4381,7 +4381,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1049；图片：6
+- 词数：1191；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-8.html
 - title（49）：NH-MET350-15000-8 350 V 15000 A zinc EW rectifier
@@ -4390,7 +4390,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1065；图片：6
+- 词数：1215；图片：6
 
 ## /products/metal-electrolysis/nh-met48-30000-2.html
 - title（56）：NH-MET48-30000-2 48 V 30000 A electropolishing rectifier
@@ -4399,7 +4399,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-30000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met350-15000-10.html
 - title（50）：NH-MET350-15000-10 350 V 15000 A zinc EW rectifier
@@ -4408,16 +4408,16 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1201；图片：6
 
 ## /products/metal-electrolysis/nh-met100-15000-5.html
-- title（63）：NH-MET100-15000-5 1500 kW 100 V / 15000 A Metals Electrowinning
+- title（48）：NH-MET100-15000-5 1500 kW 100 V / 15000 A Metals
 - description（137）：NH-MET100-15000-5 1500 kW 100 V / 15000 A Metals Electrowinning: 1500 kW, 100 V, 15000 A, 12-pulse rectification, ripple ≤2%, air-cooled.
 - h1：1500 kW 100 V / 15000 A Metals Electrowinning Rectifiers (NH-MET100-15000-5)
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1075；图片：6
+- 词数：1220；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-18.html
 - title（52）：NH-MET12-15000-18 12 V 15000 A copper foil rectifier
@@ -4426,7 +4426,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1060；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met12-2000-2.html
 - title（57）：NH-MET12-2000-2 24 kW 12 V / 2000 A Metals Electrowinning
@@ -4435,7 +4435,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1070；图片：6
+- 词数：1206；图片：6
 
 ## /products/metal-electrolysis/nh-met12-15000-27.html
 - title（53）：NH-MET12-15000-27 12 V 15000 A chlor-alkali rectifier
@@ -4444,7 +4444,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-15000-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1048；图片：6
+- 词数：1190；图片：6
 
 ## /products/metal-electrolysis/nh-met200-5000-7.html
 - title（55）：NH-MET200-5000-7 200 V 5000 A hydrometallurgy rectifier
@@ -4453,7 +4453,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1054；图片：6
+- 词数：1208；图片：6
 
 ## /products/metal-electrolysis/nh-met36-30000-4.html
 - title（56）：NH-MET36-30000-4 36 V 30000 A electropolishing rectifier
@@ -4462,7 +4462,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-30000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1055；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met80-1000-6.html
 - title（50）：NH-MET80-1000-6 80 V 1000 A chlor-alkali rectifier
@@ -4471,7 +4471,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-1000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1052；图片：6
+- 词数：1188；图片：6
 
 ## /products/metal-electrolysis/nh-met80-8000-6.html
 - title（47）：NH-MET80-8000-6 80 V 8000 A copper EW rectifier
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met80-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1058；图片：6
+- 词数：1204；图片：6
 
 ## /products/metal-electrolysis/nh-met100-10-3.html
 - title（54）：NH-MET100-10-3 1 kW 100 V / 10 A Metals Electrowinning
@@ -4489,7 +4489,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1068；图片：6
+- 词数：1210；图片：6
 
 ## /products/metal-electrolysis/nh-met60-1000-8.html
 - title（57）：NH-MET60-1000-8 60 kW 60 V / 1000 A Metals Electrowinning
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1071；图片：6
+- 词数：1204；图片：6
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

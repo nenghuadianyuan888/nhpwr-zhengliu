@@ -1001,4 +1001,4 @@
 - /products/vacuum-coating/nh-vac600-40-4.html（products）
 - /products/vacuum-coating/nh-vac600-40-5.html（products）
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-24
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

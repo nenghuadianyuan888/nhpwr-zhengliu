@@ -497,4 +497,4 @@ X射线管常规电流密度为 管电流 1–1000 mA，输出电压 20–200 kV
 来源: https://zhengliu.nhpwr.com/scenes/aviation-ground-power/
 
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25

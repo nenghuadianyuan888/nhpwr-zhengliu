@@ -7,7 +7,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：697；图片：6
 
 ## /products/plating-finishing/nh-plt24-600-4.html
 - title（45）：24V/600A 电解电源 高频开关整流装置 稳压稳流精度高｜NH-PLT24-600-4
@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-600-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：710；图片：6
 
 ## /products/plating-finishing/nh-plt6-20000-9.html
 - title（41）：镀铬直流整流电源 6V20000A N+1冗余机型｜NH-PLT6-20000-9
@@ -25,7 +25,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-20000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-3.html
 - title（39）：15V大电流镀锌整流电源 3000A 有载调压｜NH-PLT15-3000-3
@@ -34,7 +34,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-8.html
 - title（49）：12V/1000A 12kW 电镀电源 防腐防尘结构 水冷风冷可选｜NH-PLT12-1000-8
@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt8-300-4.html
 - title（35）：镀镍直流整流电源 8V300A 数字化机型｜NH-PLT8-300-4
@@ -52,7 +52,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-300-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-18.html
 - title（52）：电泳涂装高频开关整流电源 250V/400A PLC远程控制 支持定制｜NH-PLT250-400-18
@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-84.html
 - title（45）：电解退镀配套可控硅整流柜 12V/1000A 按工况定制｜NH-PLT12-1000-84
@@ -70,7 +70,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-84.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt18-10000-3.html
 - title（39）：18V大电流镀铬整流电源 10000A 水冷｜NH-PLT18-10000-3
@@ -79,7 +79,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-38.html
 - title（48）：电镀硬铬整流装置 12V/5000A 可控硅 三相380V进线｜NH-PLT12-5000-38
@@ -88,7 +88,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-25.html
 - title（47）：6V/1000A 线路板电镀电源 可控硅整流电源 过流过压保护｜NH-PLT6-1000-25
@@ -97,7 +97,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-17.html
 - title（49）：24V/1500A 电镀整流电源 高频开关整流电源 过流过压保护｜NH-PLT24-1500-17
@@ -106,7 +106,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-13.html
 - title（44）：五金电镀脉冲整流装置 12V/1000A 可编程工艺段｜NH-PLT12-1000-13
@@ -115,7 +115,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-27.html
 - title（53）：15V/3000A 45kW 硬铬电镀电源 RS485通讯 水冷风冷可选｜NH-PLT15-3000-27
@@ -124,7 +124,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：712；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-28.html
 - title（50）：PCB电镀用大功率整流电源 12V/500A IGBT水冷 恒压恒流｜NH-PLT12-500-28
@@ -133,7 +133,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/plating-finishing/nh-plt18-500-5.html
 - title（44）：塑料电镀直流整流电源 18V500A Modbus通讯机型｜NH-PLT18-500-5
@@ -142,7 +142,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt8-1500-3.html
 - title（39）：塑料电镀专用以太网通讯整流电源 8V/1500A｜NH-PLT8-1500-3
@@ -151,7 +151,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt72-1000ma.html
 - title（37）：静电喷涂专用十二脉波整流电源 72V/1A｜NH-PLT72-1000mA
@@ -160,7 +160,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt72-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-29.html
 - title（44）：18V/3000A 高频开关整流装置 五金电镀工况专用｜NH-PLT18-3000-29
@@ -169,7 +169,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-3000-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-79.html
 - title（46）：12V/1000A 电解电源 脉冲整流装置 稳压稳流精度高｜NH-PLT12-1000-79
@@ -178,7 +178,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-79.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-4.html
 - title（52）：硬质氧化整流电源 100V/1000A IGBT水冷 三相380V进线｜NH-PLT100-1000-4
@@ -187,7 +187,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：720；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-35.html
 - title（40）：塑料电镀工艺12V1500A可编程整流电源装置｜NH-PLT12-1500-35
@@ -196,7 +196,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：672；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-24.html
 - title（48）：24V/2000A 氧化电源 高频开关整流电源 稳压稳流精度高｜NH-PLT24-2000-24
@@ -205,7 +205,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-39.html
 - title（46）：电镀电源 12V/1000A 12kW 可控硅 软启动设计｜NH-PLT12-1000-39
@@ -214,7 +214,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-39.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-17.html
 - title（48）：定制192kW 24V/8000A 氧化整流电源 高频开关结构｜NH-PLT24-8000-17
@@ -223,7 +223,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt36-1500-4.html
 - title（42）：镀锌触摸屏控制整流电源柜 36V1500A 成套供货｜NH-PLT36-1500-4
@@ -232,7 +232,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-17.html
 - title（45）：电镀电源 6V/5000A 30kW 脉冲 PLC远程控制｜NH-PLT6-5000-17
@@ -241,7 +241,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-5000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt6-2000-2.html
 - title（38）：阳极氧化专用十二脉波整流电源 6V/2000A｜NH-PLT6-2000-2
@@ -250,7 +250,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt15-5000.html
 - title（35）：15V5000A可逆整流电源 阳极氧化专用｜NH-PLT15-5000
@@ -259,7 +259,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-5000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：679；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-27.html
 - title（52）：100kW 可控硅整流装置 电泳电源 250V/400A 连续满载运行｜NH-PLT250-400-27
@@ -268,7 +268,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt12-200.html
 - title（46）：电镀电源 12V/200A 2.4kW IGBT水冷 多段工艺曲线｜NH-PLT12-200
@@ -277,7 +277,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-8.html
 - title（46）：电镀硬铬用大功率直流电源 15V/3000A 脉冲 恒压恒流｜NH-PLT15-3000-8
@@ -286,7 +286,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-7.html
 - title（46）：定制120kW 80V/1500A 高压氧化电源 可控硅结构｜NH-PLT80-1500-7
@@ -295,7 +295,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-4.html
 - title（46）：24V/2000A IGBT水冷整流器 小件阳极氧化工况专用｜NH-PLT24-2000-4
@@ -304,7 +304,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：708；图片：6
 
 ## /products/plating-finishing/nh-plt48-20000-5.html
 - title（40）：48V20000A 阴极电泳N+1冗余整流电源｜NH-PLT48-20000-5
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-19.html
 - title（46）：塑料电镀整流电源 18V/2000A 36kW 可控硅机型｜NH-PLT18-2000-19
@@ -322,7 +322,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-25.html
 - title（45）：24V/2000A 高频开关整流器 小件阳极氧化工况专用｜NH-PLT24-2000-25
@@ -331,7 +331,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-33.html
 - title（48）：电泳涂装整流电源 300V/300A 可控硅 三相380V进线｜NH-PLT300-300-33
@@ -340,7 +340,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-34.html
 - title（45）：7.5kW大功率电铸电源 15V/500A 脉冲 输出稳定｜NH-PLT15-500-34
@@ -349,7 +349,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-9.html
 - title（48）：50kW大功率微弧氧化电源 500V/100A 可控硅 输出稳定｜NH-PLT500-100-9
@@ -358,7 +358,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt500-100-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-14.html
 - title（47）：PCB电镀整流器 12V/500A 高频开关 三相380V进线｜NH-PLT12-500-14
@@ -367,7 +367,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：707；图片：6
 
 ## /products/plating-finishing/nh-plt8-300.html
 - title（37）：镀镍恒压恒流可调整流电源柜 8V300A 成套供货｜NH-PLT8-300
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-17.html
 - title（50）：15V/2000A 电镀整流电源 高频开关直流电源 稳压稳流精度高｜NH-PLT15-2000-17
@@ -385,7 +385,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-28.html
 - title（51）：9.6kW 脉冲整流电源 塑料电镀电源 12V/800A 连续满载运行｜NH-PLT12-800-28
@@ -394,7 +394,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/plating-finishing/nh-plt36-1000-5.html
 - title（41）：镀铜有源滤波整流电源柜 36V1000A 成套供货｜NH-PLT36-1000-5
@@ -403,7 +403,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-1000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-2.html
 - title（42）：硬质氧化直流整流电源 24V25000A 可逆机型｜NH-PLT24-25000-2
@@ -412,7 +412,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-58.html
 - title（47）：定制36kW 18V/2000A 电镀电源 IGBT水冷结构｜NH-PLT18-2000-58
@@ -421,7 +421,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-58.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：716；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-51.html
 - title（42）：定制6kW 12V/500A 电镀整流电源 脉冲结构｜NH-PLT12-500-51
@@ -430,7 +430,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-51.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt6-15000-9.html
 - title（36）：镀锌用6V15000A高功率因数整流电源｜NH-PLT6-15000-9
@@ -439,7 +439,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-15000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：597；图片：6
+- 词数：679；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-38.html
 - title（46）：15V/3000A 电镀电源 可控硅整流柜 稳压稳流精度高｜NH-PLT15-3000-38
@@ -448,7 +448,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-18.html
 - title（49）：微弧氧化电源 500V/100A 50kW 可控硅 过流过压保护｜NH-PLT500-100-18
@@ -457,7 +457,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt500-100-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/plating-finishing/nh-plt6-30000.html
 - title（38）：电镀工艺6V30000A过流过压保护整流电源装置｜NH-PLT6-30000
@@ -466,7 +466,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：594；图片：6
+- 词数：675；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-29.html
 - title（48）：电镀锌镍合金整流柜 12V/1500A 脉冲 三相380V进线｜NH-PLT12-1500-29
@@ -475,7 +475,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt6-15000-4.html
 - title（36）：镀锌用6V15000A高功率因数整流电源｜NH-PLT6-15000-4
@@ -484,7 +484,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：597；图片：6
+- 词数：673；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-31.html
 - title（45）：电镀硬铬配套脉冲整流电源 12V/5000A 按工况定制｜NH-PLT12-5000-31
@@ -493,7 +493,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-48.html
 - title（44）：镀铜整流电源 14.4kW 18V800A 恒压恒流可调｜NH-PLT18-800-48
@@ -502,7 +502,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-48.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-20.html
 - title（47）：硬铬电镀电源 15V/3000A 45kW IGBT水冷机型｜NH-PLT15-3000-20
@@ -511,7 +511,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-40.html
 - title（38）：自动换向整流电源 阴极电泳用 12V300A｜NH-PLT12-300-40
@@ -520,7 +520,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-8.html
 - title（48）：6V/5000A 电镀整流电源 IGBT水冷整流电源 过流过压保护｜NH-PLT6-5000-8
@@ -529,7 +529,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-12.html
 - title（46）：24V/1500A 五金电镀专用可控硅直流电源 模块化并联｜NH-PLT24-1500-12
@@ -538,7 +538,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000-23.html
 - title（51）：阳极氧化电源 22V/10000A 220kW 可控硅 低纹波输出｜NH-PLT22-10000-23
@@ -547,7 +547,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt22-10000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-2.html
 - title（50）：金刚石砂轮电镀用大功率整流柜 15V/150A IGBT水冷 恒压恒流｜NH-PLT15-150-2
@@ -556,7 +556,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-150-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt500-0p5a.html
 - title（37）：柜式整流电源 静电喷涂用 500V500mA｜NH-PLT500-0.5A
@@ -565,7 +565,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt500-0p5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-24.html
 - title（49）：五金电镀可控硅整流器 15V/2000A 水冷循环散热 支持定制｜NH-PLT15-2000-24
@@ -574,7 +574,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-28.html
 - title（50）：12V/1000A 电镀整流电源 高频开关直流电源 稳压稳流精度高｜NH-PLT12-1000-28
@@ -583,7 +583,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-12.html
 - title（42）：15V/1200A 可控硅整流柜 塑料电镀工况专用｜NH-PLT15-1200-12
@@ -592,7 +592,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1200-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt12-30000-2.html
 - title（41）：硬质氧化工艺12V30000A晶闸管整流电源装置｜NH-PLT12-30000-2
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-30000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt60-2000-12.html
 - title（52）：硬质氧化IGBT水冷整流电源 60V/2000A 功率因数高 支持定制｜NH-PLT60-2000-12
@@ -610,7 +610,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt60-2000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-30.html
 - title（44）：750V/30A IGBT水冷整流装置 微弧氧化工况专用｜NH-PLT750-30-30
@@ -619,7 +619,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-18.html
 - title（52）：100V/1000A 高压氧化电源 IGBT水冷整流柜 过流过压保护｜NH-PLT100-1000-18
@@ -628,7 +628,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-1000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt8-300-5.html
 - title（39）：镀镍恒压恒流可调整流电源柜 8V300A 成套供货｜NH-PLT8-300-5
@@ -637,7 +637,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/page-10.html
 - title（43）：电镀与表面处理整流电源（2098 个型号） - 第10页 - 济南能华机电设备有限公司
@@ -646,7 +646,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1179；图片：51
+- 词数：1184；图片：51
 
 ## /products/plating-finishing/nh-plt15-800-2.html
 - title（43）：IGBT逆变型硬质氧化整流电源 15V/800A 可定制｜NH-PLT15-800-2
@@ -655,7 +655,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-38.html
 - title（46）：18V/2000A IGBT水冷整流电源 电镀硬铬工况专用｜NH-PLT18-2000-38
@@ -664,7 +664,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-7.html
 - title（48）：电泳涂装脉冲整流电源 400V/200A 温控风冷散热 支持定制｜NH-PLT400-200-7
@@ -673,7 +673,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt400-200-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt18-5000-2.html
 - title（39）：塑料电镀工艺18V5000A软启动整流电源装置｜NH-PLT18-5000-2
@@ -682,7 +682,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：678；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-13.html
 - title（51）：24V/8000A 氧化整流电源 IGBT水冷整流柜 稳压稳流精度高｜NH-PLT24-8000-13
@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：712；图片：6
 
 ## /products/plating-finishing/nh-plt6-3000-8.html
 - title（40）：硬铬电镀可控硅整流电源柜 6V3000A 成套供货｜NH-PLT6-3000-8
@@ -700,7 +700,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-31.html
 - title（49）：塑料电镀高频开关直流电源 12V/800A 多段工艺曲线 支持定制｜NH-PLT12-800-31
@@ -709,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-32.html
 - title（46）：微弧氧化整流柜 750V/30A 22.5kW 高频开关机型｜NH-PLT750-30-32
@@ -718,7 +718,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-45.html
 - title（48）：塑料电镀整流电源 12V/800A 9.6kW IGBT水冷机型｜NH-PLT12-800-45
@@ -727,7 +727,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-45.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-25.html
 - title（43）：15V/2000A 可控硅整流装置 五金电镀工况专用｜NH-PLT15-2000-25
@@ -736,7 +736,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-14.html
 - title（45）：定制80kW 400V/200A 电泳涂装电源 脉冲结构｜NH-PLT400-200-14
@@ -745,7 +745,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt400-200-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt18-5000-5.html
 - title（38）：双极性整流电源 塑料电镀用 18V5000A｜NH-PLT18-5000-5
@@ -754,7 +754,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt80-2000.html
 - title（37）：十二脉波整流电源 电解清洗用 80V2000A｜NH-PLT80-2000
@@ -763,7 +763,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-37.html
 - title（50）：14.4kW大功率PCB电镀电源 18V/800A 可控硅 输出稳定｜NH-PLT18-800-37
@@ -772,7 +772,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-3.html
 - title（47）：80V/1500A 高压氧化电源 高频开关整流柜 过流过压保护｜NH-PLT80-1500-3
@@ -781,7 +781,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-43.html
 - title（45）：电解着色高频开关整流柜 24V/2000A 可编程工艺段｜NH-PLT24-2000-43
@@ -790,7 +790,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-43.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-29.html
 - title（50）：120kW大功率阳极氧化电源 24V/5000A 可控硅 输出稳定｜NH-PLT24-5000-29
@@ -799,7 +799,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-5.html
 - title（48）：24V/5000A IGBT水冷整流电源 铝型材阳极氧化工况专用｜NH-PLT24-5000-5
@@ -808,7 +808,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt12-30000-3.html
 - title（43）：硬铬电镀专用模块化并联整流电源 12V/30000A｜NH-PLT12-30000-3
@@ -817,7 +817,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-30000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/page-22.html
 - title（43）：电镀与表面处理整流电源（2098 个型号） - 第22页 - 济南能华机电设备有限公司
@@ -826,7 +826,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1179；图片：51
+- 词数：1184；图片：51
 
 ## /products/plating-finishing/nh-plt250-400-2.html
 - title（47）：250V/400A 电泳涂装电源 可控硅整流器 稳压稳流精度高｜NH-PLT250-400-2
@@ -835,7 +835,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-23.html
 - title（51）：100kW 脉冲整流装置 电泳电源 250V/400A 连续满载运行｜NH-PLT250-400-23
@@ -844,7 +844,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt8-300-6.html
 - title（33）：阳极氧化用8V300A无级调压整流电源｜NH-PLT8-300-6
@@ -853,7 +853,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-300-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：597；图片：6
+- 词数：679；图片：6
 
 ## /products/plating-finishing/nh-plt8-25000-3.html
 - title（40）：镀铬专用IGBT逆变整流电源 8V/25000A｜NH-PLT8-25000-3
@@ -862,7 +862,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-14.html
 - title（50）：18kW大功率合金电镀电源 12V/1500A 高频开关 输出稳定｜NH-PLT12-1500-14
@@ -871,7 +871,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：707；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-33.html
 - title（44）：250V/400A 高频开关直流电源 电泳涂装工况专用｜NH-PLT250-400-33
@@ -880,7 +880,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-4.html
 - title（51）：铝型材阳极氧化配套IGBT水冷整流电源 24V/5000A 按工况定制｜NH-PLT24-5000-4
@@ -889,7 +889,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt24-30000.html
 - title（39）：电镀直流整流电源 24V30000A 紧凑型机型｜NH-PLT24-30000
@@ -898,7 +898,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-46.html
 - title（40）：电解清洗工艺12V5000A双极性整流电源装置｜NH-PLT12-5000-46
@@ -907,7 +907,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-46.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：594；图片：6
+- 词数：675；图片：6
 
 ## /products/plating-finishing/nh-plt48-1000-3.html
 - title（41）：塑料电镀直流整流电源 48V1000A 低纹波机型｜NH-PLT48-1000-3
@@ -916,7 +916,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-13.html
 - title（46）：定制7.5kW 15V/500A 精密电铸电源 高频开关结构｜NH-PLT15-500-13
@@ -925,7 +925,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt15-150.html
 - title（48）：金刚石砂轮电镀高频开关整流电源 15V/150A 低纹波输出 支持定制｜NH-PLT15-150
@@ -934,7 +934,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-150.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：702；图片：6
 
 ## /products/plating-finishing/nh-plt18-500-6.html
 - title（37）：镀镍整流电源 9kW 18V500A 数字化｜NH-PLT18-500-6
@@ -943,7 +943,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-3.html
 - title（48）：24V/5000A 氧化整流电源 高频开关直流电源 过流过压保护｜NH-PLT24-5000-3
@@ -952,7 +952,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-35.html
 - title（40）：电铸电源 12V/300A 3.6kW 脉冲机型｜NH-PLT12-300-35
@@ -961,7 +961,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt48-1000-2.html
 - title（42）：双极性型电泳涂装整流电源 48V/1000A 可定制｜NH-PLT48-1000-2
@@ -970,7 +970,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-41.html
 - title（45）：硬铬电镀电源 15V/3000A 45kW 高频开关机型｜NH-PLT15-3000-41
@@ -979,7 +979,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-41.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：707；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-22.html
 - title（52）：硬质氧化高频开关整流电源 100V/1000A 触摸屏操作 支持定制｜NH-PLT100-1000-22
@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-1000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-69.html
 - title（49）：五金电镀用大功率整流电源 12V/500A IGBT水冷 恒压恒流｜NH-PLT12-500-69
@@ -997,7 +997,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-69.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt60-3000ma.html
 - title（33）：60V3A 静电喷涂低纹波整流电源｜NH-PLT60-3000mA
@@ -1006,7 +1006,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt60-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-14.html
 - title（49）：定制100kW 100V/1000A 高压氧化电源 可控硅结构｜NH-PLT100-1000-14
@@ -1015,7 +1015,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-1000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-28.html
 - title（44）：12V/200A 精密电镀电源 脉冲整流柜 过流过压保护｜NH-PLT12-200-28
@@ -1024,7 +1024,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-200-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-2.html
 - title（40）：电镀整流电源 45kW 15V3000A 可控硅｜NH-PLT15-3000-2
@@ -1033,7 +1033,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-9.html
 - title（44）：塑料电镀高频开关整流柜 15V/1200A 可编程工艺段｜NH-PLT15-1200-9
@@ -1042,7 +1042,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1200-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-33.html
 - title（46）：电镀锌镍合金可控硅整流器 15V/1000A 可编程工艺段｜NH-PLT15-1000-33
@@ -1051,7 +1051,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-11.html
 - title（48）：15V/1000A 电镀整流电源 脉冲整流电源 稳压稳流精度高｜NH-PLT15-1000-11
@@ -1060,7 +1060,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-13.html
 - title（48）：12V/300A 3.6kW 电铸电源 低纹波输出 水冷风冷可选｜NH-PLT12-300-13
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：715；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-53.html
 - title（47）：电解退镀直流电源 12V/1000A 脉冲 三相380V进线｜NH-PLT12-1000-53
@@ -1078,7 +1078,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-53.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-35.html
 - title（44）：PCB电镀整流柜 12V/500A 6kW 高频开关机型｜NH-PLT12-500-35
@@ -1087,7 +1087,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-8.html
 - title（42）：合金电镀电源 15V/1000A 15kW 脉冲机型｜NH-PLT15-1000-8
@@ -1096,7 +1096,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt12-15000-4.html
 - title（42）：电解清洗直流整流电源 12V15000A 风冷机型｜NH-PLT12-15000-4
@@ -1105,7 +1105,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-20.html
 - title（47）：定制15kW 15V/1000A 电镀整流电源 高频开关结构｜NH-PLT15-1000-20
@@ -1114,7 +1114,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-33.html
 - title（46）：18V/800A PCB电镀专用脉冲直流电源 PLC远程控制｜NH-PLT18-800-33
@@ -1123,7 +1123,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：697；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-31.html
 - title（43）：塑料电镀脉冲整流柜 15V/1200A 可编程工艺段｜NH-PLT15-1200-31
@@ -1132,7 +1132,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1200-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-5.html
 - title（42）：电镀电源 24V/1500A 36kW 高频开关机型｜NH-PLT24-1500-5
@@ -1141,7 +1141,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：707；图片：6
 
 ## /products/plating-finishing/nh-plt6-25000-3.html
 - title（38）：高功率因数整流电源 镀锌用 6V25000A｜NH-PLT6-25000-3
@@ -1150,7 +1150,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-63.html
 - title（46）：定制6kW 12V/500A 电镀整流电源 IGBT水冷结构｜NH-PLT12-500-63
@@ -1159,7 +1159,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-63.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-8.html
 - title（48）：15V/1200A 电镀整流器 高频开关整流装置 稳压稳流精度高｜NH-PLT15-1200-8
@@ -1168,7 +1168,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1200-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt24-600-3.html
 - title（41）：电解退镀可控硅整流柜 24V/600A 可编程工艺段｜NH-PLT24-600-3
@@ -1177,7 +1177,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-600-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-7.html
 - title（42）：定制60kW 12V/5000A 电镀电源 脉冲结构｜NH-PLT12-5000-7
@@ -1186,7 +1186,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-41.html
 - title（45）：PCB电镀电源 12V/500A 6kW 脉冲 软启动设计｜NH-PLT12-500-41
@@ -1195,7 +1195,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-41.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-19.html
 - title（47）：30V/1000A IGBT水冷整流器 小件阳极氧化工况专用｜NH-PLT30-1000-19
@@ -1204,7 +1204,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt30-1000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：716；图片：6
 
 ## /products/plating-finishing/nh-plt12-3000-6.html
 - title（40）：镀锌双极性整流电源柜 12V3000A 成套供货｜NH-PLT12-3000-6
@@ -1213,7 +1213,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-19.html
 - title（44）：定制2.2kW 15V/150A 精密电镀电源 脉冲结构｜NH-PLT15-150-19
@@ -1222,7 +1222,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-150-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-11.html
 - title（51）：120kW大功率阳极氧化电源 24V/5000A 高频开关 输出稳定｜NH-PLT24-5000-11
@@ -1231,7 +1231,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-10.html
 - title（42）：电泳电源 250V/400A 100kW 脉冲机型｜NH-PLT250-400-10
@@ -1240,7 +1240,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-17.html
 - title（46）：电泳涂装整流装置 400V/200A 80kW 可控硅机型｜NH-PLT400-200-17
@@ -1249,7 +1249,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt400-200-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：697；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-2.html
 - title（38）：软启动整流电源 硬质氧化用 18V3000A｜NH-PLT18-3000-2
@@ -1258,7 +1258,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt18-1500-12.html
 - title（41）：18V大电流镀镍整流电源 1500A PWM斩波｜NH-PLT18-1500-12
@@ -1267,7 +1267,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-1500-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-32.html
 - title（50）：五金电镀整流器 12V/1000A IGBT水冷 三相380V进线｜NH-PLT12-1000-32
@@ -1276,7 +1276,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-8.html
 - title（46）：定制36kW 24V/1500A 电镀整流电源 高频开关结构｜NH-PLT24-1500-8
@@ -1285,7 +1285,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-25.html
 - title（48）：20V/6000A 氧化整流电源 可控硅直流电源 过流过压保护｜NH-PLT20-6000-25
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt24-300-3.html
 - title（36）：24V300A 硬质氧化模块化并联整流电源｜NH-PLT24-300-3
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-7.html
 - title（37）：24V25000A柜式整流电源 镀铬专用｜NH-PLT24-25000-7
@@ -1312,7 +1312,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-25000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt48-800-5.html
 - title（39）：能量回馈型电镀整流电源 48V/800A 可定制｜NH-PLT48-800-5
@@ -1321,7 +1321,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-40.html
 - title（35）：15V500A 镀锌以太网通讯整流电源｜NH-PLT15-500-40
@@ -1330,7 +1330,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-25.html
 - title（46）：塑料电镀用大功率整流器 12V/800A 高频开关 恒压恒流｜NH-PLT12-800-25
@@ -1339,7 +1339,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-20.html
 - title（42）：6V/5000A 高频开关整流装置 五金电镀工况专用｜NH-PLT6-5000-20
@@ -1348,7 +1348,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-5000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt36-8000.html
 - title（37）：镀铜柜式整流电源柜 36V8000A 成套供货｜NH-PLT36-8000
@@ -1357,7 +1357,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-8000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-23.html
 - title（51）：60kW 脉冲整流器 硬铬电镀电源 12V/5000A 连续满载运行｜NH-PLT12-5000-23
@@ -1366,7 +1366,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-21.html
 - title（52）：小件阳极氧化整流柜 24V/2000A IGBT水冷 三相380V进线｜NH-PLT24-2000-21
@@ -1375,7 +1375,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-21.html
 - title（45）：塑料电镀整流电源 18V/2000A 36kW 脉冲机型｜NH-PLT18-2000-21
@@ -1384,7 +1384,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-4.html
 - title（39）：24V大电流镀镍整流电源 8000A 双反星形｜NH-PLT24-8000-4
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-10.html
 - title（52）：铝型材阳极氧化高频开关整流装置 24V/8000A 高效节能 支持定制｜NH-PLT24-8000-10
@@ -1402,7 +1402,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-26.html
 - title（53）：电镀锌镍合金用大功率整流装置 15V/1000A IGBT水冷 恒压恒流｜NH-PLT15-1000-26
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：716；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-54.html
 - title（43）：定制36kW 18V/2000A 电镀电源 脉冲结构｜NH-PLT18-2000-54
@@ -1420,7 +1420,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-54.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-6.html
 - title（45）：五金电镀配套可控硅整流装置 15V/2000A 按工况定制｜NH-PLT15-2000-6
@@ -1429,7 +1429,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt600-50-11.html
 - title（46）：微弧氧化整流柜 600V/50A 30kW IGBT水冷机型｜NH-PLT600-50-11
@@ -1438,7 +1438,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt600-50-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt12-3000-7.html
 - title（45）：阳极氧化整流电源 36kW 12V3000A 恒压恒流可调｜NH-PLT12-3000-7
@@ -1447,7 +1447,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-31.html
 - title（46）：250V/400A 电泳涂装电源 脉冲整流柜 过流过压保护｜NH-PLT250-400-31
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-9.html
 - title（42）：24V大电流阳极氧化整流电源 25000A 可编程｜NH-PLT24-25000-9
@@ -1465,7 +1465,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-25000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-60.html
 - title（44）：五金电镀配套可控硅整流装置 12V/500A 按工况定制｜NH-PLT12-500-60
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-60.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-16.html
 - title（49）：电镀电源 12V/1000A 12kW IGBT水冷 软启动设计｜NH-PLT12-1000-16
@@ -1483,7 +1483,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-33.html
 - title（49）：15V/3000A 电镀硬铬专用IGBT水冷整流柜 温控风冷散热｜NH-PLT15-3000-33
@@ -1492,7 +1492,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：711；图片：6
 
 ## /products/plating-finishing/nh-plt12-20000-5.html
 - title（42）：12V大电流镀铜整流电源 20000A N+1冗余｜NH-PLT12-20000-5
@@ -1501,7 +1501,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt6-300-3.html
 - title（38）：镀铬整流电源 1.8kW 6V300A 有源滤波｜NH-PLT6-300-3
@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt6-1500-3.html
 - title（41）：阴极电泳整流电源 9kW 6V1500A PWM斩波｜NH-PLT6-1500-3
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt20-3000-6.html
 - title（51）：电解着色高频开关直流电源 20V/3000A 恒压恒流双闭环 支持定制｜NH-PLT20-3000-6
@@ -1528,7 +1528,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-31.html
 - title（36）：18V3000A风冷整流电源 镀铜专用｜NH-PLT18-3000-31
@@ -1537,7 +1537,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-3000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：602；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-35.html
 - title（42）：电镀电源 24V/1500A 36kW 可控硅机型｜NH-PLT24-1500-35
@@ -1546,7 +1546,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt48-20000-4.html
 - title（37）：48V20000A 硬质氧化风冷整流电源｜NH-PLT48-20000-4
@@ -1555,7 +1555,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt36-300-8.html
 - title（41）：高频开关型硬质氧化整流电源 36V/300A 可定制｜NH-PLT36-300-8
@@ -1564,7 +1564,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-300-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-10.html
 - title（45）：定制9.6kW 12V/800A 电镀整流器 高频开关结构｜NH-PLT12-800-10
@@ -1573,7 +1573,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-2.html
 - title（37）：镀镍专用全封闭防腐整流电源 12V/300A｜NH-PLT12-300-2
@@ -1582,7 +1582,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：681；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-6.html
 - title（49）：金刚石砂轮电镀可控硅整流电源 15V/150A 低纹波输出 支持定制｜NH-PLT15-150-6
@@ -1591,7 +1591,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-150-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-9.html
 - title（43）：定制60kW 12V/5000A 电镀电源 可控硅结构｜NH-PLT12-5000-9
@@ -1600,7 +1600,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt48-20000-7.html
 - title（42）：48V20000A宽范围输入整流电源 硬铬电镀专用｜NH-PLT48-20000-7
@@ -1609,7 +1609,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-20000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-42.html
 - title（47）：6kW大功率PCB电镀电源 12V/500A 可控硅 输出稳定｜NH-PLT12-500-42
@@ -1618,7 +1618,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt80-2000-2.html
 - title（43）：电解清洗直流整流电源 80V2000A 模块化并联机型｜NH-PLT80-2000-2
@@ -1627,7 +1627,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：681；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-32.html
 - title（43）：电铸直流电源 15V/500A 7.5kW 可控硅机型｜NH-PLT15-500-32
@@ -1636,7 +1636,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-3.html
 - title（42）：以太网通讯型镀镍整流电源 15V/1000A 可定制｜NH-PLT15-1000-3
@@ -1645,7 +1645,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-6.html
 - title（45）：电铸电源 15V/500A 7.5kW 高频开关 功率因数高｜NH-PLT15-500-6
@@ -1654,7 +1654,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：712；图片：6
 
 ## /products/plating-finishing/nh-plt15-5000-7.html
 - title（34）：镀镍用15V5000A紧凑型整流电源｜NH-PLT15-5000-7
@@ -1663,7 +1663,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：595；图片：6
+- 词数：671；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-2.html
 - title（43）：300V/300A 高频开关直流电源 电泳涂装工况专用｜NH-PLT300-300-2
@@ -1672,7 +1672,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-15.html
 - title（45）：微弧氧化可控硅整流装置 500V/100A 可编程工艺段｜NH-PLT500-100-15
@@ -1681,7 +1681,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt500-100-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt6-8000-5.html
 - title（39）：能量回馈型镀铬整流电源 6V/8000A 可定制｜NH-PLT6-8000-5
@@ -1690,7 +1690,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-15.html
 - title（51）：五金电镀IGBT水冷整流器 24V/1500A 触摸屏操作 支持定制｜NH-PLT24-1500-15
@@ -1699,7 +1699,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-9.html
 - title（44）：电镀电源 15V/2000A 30kW IGBT水冷机型｜NH-PLT15-2000-9
@@ -1708,7 +1708,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：717；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-11.html
 - title（45）：塑料电镀直流整流电源 24V25000A 多路输出机型｜NH-PLT24-25000-11
@@ -1717,7 +1717,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-25000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-42.html
 - title（37）：阳极氧化用15V3000A双极性整流电源｜NH-PLT15-3000-42
@@ -1726,7 +1726,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：594；图片：6
+- 词数：675；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-4.html
 - title（48）：金刚石砂轮电镀整流电源 12V/200A 可控硅 三相380V进线｜NH-PLT12-200-4
@@ -1735,7 +1735,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-200-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt60-10000.html
 - title（38）：60V10000A 电解清洗以太网通讯整流电源｜NH-PLT60-10000
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt60-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt36-2000-7.html
 - title（40）：全封闭防腐整流电源 塑料电镀用 36V2000A｜NH-PLT36-2000-7
@@ -1753,7 +1753,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-28.html
 - title（47）：电泳涂装整流电源 250V/400A 脉冲 三相380V进线｜NH-PLT250-400-28
@@ -1762,7 +1762,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt6-10000-3.html
 - title（40）：镀铜可控硅整流电源柜 6V10000A 成套供货｜NH-PLT6-10000-3
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt6-15000-10.html
 - title（37）：6V15000A 阳极氧化可控硅整流电源｜NH-PLT6-15000-10
@@ -1780,7 +1780,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-15000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-3.html
 - title（47）：塑料电镀直流电源 18V/2000A 可控硅 三相380V进线｜NH-PLT18-2000-3
@@ -1789,7 +1789,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-2.html
 - title（44）：定制48kW 24V/2000A 氧化电源 高频开关结构｜NH-PLT24-2000-2
@@ -1798,7 +1798,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-22.html
 - title（44）：电铸可控硅整流柜 12V/300A 触摸屏操作 支持定制｜NH-PLT12-300-22
@@ -1807,7 +1807,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-24.html
 - title（43）：塑料电镀脉冲整流柜 18V/2000A 可编程工艺段｜NH-PLT18-2000-24
@@ -1816,7 +1816,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-13.html
 - title（54）：硬质氧化IGBT水冷整流电源 100V/1000A 触摸屏操作 支持定制｜NH-PLT100-1000-13
@@ -1825,7 +1825,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt48-800-2.html
 - title（35）：48V800A 阳极氧化无级调压整流电源｜NH-PLT48-800-2
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：602；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/nh-plt12-8000-6.html
 - title（40）：镀锌直流整流电源 12V8000A 有载调压机型｜NH-PLT12-8000-6
@@ -1843,7 +1843,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt18-1500-9.html
 - title（38）：塑料电镀工艺18V1500A水冷整流电源装置｜NH-PLT18-1500-9
@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-1500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：598；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-2.html
 - title（51）：铝型材阳极氧化可控硅整流装置 20V/6000A 软启动设计 支持定制｜NH-PLT20-6000-2
@@ -1861,7 +1861,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：697；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-7.html
 - title（43）：15V/3000A 高频开关整流电源 电镀硬铬工况专用｜NH-PLT15-3000-7
@@ -1870,7 +1870,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-31.html
 - title（54）：铝型材阳极氧化整流装置 20V/6000A IGBT水冷 三相380V进线｜NH-PLT20-6000-31
@@ -1879,7 +1879,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-18.html
 - title（51）：192kW大功率阳极氧化电源 24V/8000A 高频开关 输出稳定｜NH-PLT24-8000-18
@@ -1888,7 +1888,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-34.html
 - title（45）：电镀硬铬可控硅整流电源 15V/3000A 可编程工艺段｜NH-PLT15-3000-34
@@ -1897,7 +1897,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000-29.html
 - title（53）：22V/10000A 铝型材阳极氧化专用IGBT水冷整流柜 触摸屏操作｜NH-PLT22-10000-29
@@ -1906,7 +1906,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt22-10000-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt15-800-5.html
 - title（36）：塑料电镀工艺15V800A水冷整流电源装置｜NH-PLT15-800-5
@@ -1915,7 +1915,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-800-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：598；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt800-50.html
 - title（39）：静电喷涂双反星形整流电源柜 800V50A 成套供货｜NH-PLT800-50
@@ -1924,7 +1924,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt800-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-37.html
 - title（49）：36kW 脉冲整流柜 电镀电源 24V/1500A 连续满载运行｜NH-PLT24-1500-37
@@ -1933,7 +1933,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：704；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-7.html
 - title（45）：电泳电源 300V/300A 90kW 可控硅 软启动设计｜NH-PLT300-300-7
@@ -1942,7 +1942,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/plating-finishing/nh-plt48-3000-6.html
 - title（39）：48V大电流镀铜整流电源 3000A 智能温控｜NH-PLT48-3000-6
@@ -1951,7 +1951,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt72-2000ma.html
 - title（43）：静电喷涂整流电源 0.14kW 72V2A PWM斩波｜NH-PLT72-2000mA
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt72-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt8-3000-12.html
 - title（36）：8V3000A 阳极氧化能量回馈整流电源｜NH-PLT8-3000-12
@@ -1969,7 +1969,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-3000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：598；图片：6
+- 词数：679；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-61.html
 - title（43）：12V/500A 五金电镀专用脉冲直流电源 功率因数高｜NH-PLT12-500-61
@@ -1978,7 +1978,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-61.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt72-20.html
 - title（39）：静电吸附整流电源 1.44kW 72V20A 智能温控｜NH-PLT72-20
@@ -1987,7 +1987,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt72-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-3.html
 - title（42）：24V大电流阳极氧化整流电源 25000A 可编程｜NH-PLT24-25000-3
@@ -1996,7 +1996,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt24-3000-3.html
 - title（40）：硬质氧化专用智能温控整流电源 24V/3000A｜NH-PLT24-3000-3
@@ -2005,7 +2005,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：681；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-56.html
 - title（46）：电解退镀用大功率整流器 12V/1000A 脉冲 恒压恒流｜NH-PLT12-1000-56
@@ -2014,7 +2014,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-56.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-18.html
 - title（46）：微弧氧化整流器 750V/30A 高频开关 三相380V进线｜NH-PLT750-30-18
@@ -2023,7 +2023,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-32.html
 - title（45）：PCB电镀整流器 12V/500A 脉冲 三相380V进线｜NH-PLT12-500-32
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-25.html
 - title（53）：金刚石砂轮电镀高频开关整流电源 12V/200A 恒压恒流双闭环 支持定制｜NH-PLT12-200-25
@@ -2041,7 +2041,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-200-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/plating-finishing/nh-plt24-500-3.html
 - title（42）：阴极电泳整流电源 12kW 24V500A 宽范围输入｜NH-PLT24-500-3
@@ -2050,7 +2050,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt48-20000-8.html
 - title（41）：48V20000A恒压恒流可调整流电源 镀锌专用｜NH-PLT48-20000-8
@@ -2059,7 +2059,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：602；图片：6
+- 词数：678；图片：6
 
 ## /products/plating-finishing/nh-plt500-50.html
 - title（36）：静电吸附专用远程监控整流电源 500V/50A｜NH-PLT500-50
@@ -2068,7 +2068,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt500-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt12-20000.html
 - title（38）：12V20000A晶闸管整流电源 电泳涂装专用｜NH-PLT12-20000
@@ -2077,7 +2077,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-34.html
 - title（47）：9.6kW大功率塑料电镀电源 12V/800A 脉冲 输出稳定｜NH-PLT12-800-34
@@ -2086,7 +2086,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-15.html
 - title（43）：12V/800A 电镀整流器 脉冲整流器 过流过压保护｜NH-PLT12-800-15
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-29.html
 - title（42）：750V/30A 高频开关整流装置 微弧氧化工况专用｜NH-PLT750-30-29
@@ -2104,7 +2104,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-15.html
 - title（48）：45kW大功率硬铬电镀电源 15V/3000A 脉冲 输出稳定｜NH-PLT15-3000-15
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt6-300-2.html
 - title（36）：阳极氧化专用多路输出整流电源 6V/300A｜NH-PLT6-300-2
@@ -2122,7 +2122,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：681；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-38.html
 - title（46）：电铸电源 12V/300A 3.6kW 可控硅 水冷循环散热｜NH-PLT12-300-38
@@ -2131,7 +2131,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-38.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：710；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-9.html
 - title（47）：铝型材阳极氧化可控硅整流电源 24V/5000A 可编程工艺段｜NH-PLT24-5000-9
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt24-30000-3.html
 - title（45）：镀铜整流电源 720kW 24V30000A 高精度恒流｜NH-PLT24-30000-3
@@ -2149,7 +2149,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-30000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt15-1200-26.html
 - title（53）：塑料电镀IGBT水冷直流电源 15V/1200A 过流过压保护 支持定制｜NH-PLT15-1200-26
@@ -2158,7 +2158,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1200-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt36-300-2.html
 - title（38）：镀铜数字化整流电源柜 36V300A 成套供货｜NH-PLT36-300-2
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-2.html
 - title（45）：80V/1500A 硬质氧化专用可控硅整流器 多段工艺曲线｜NH-PLT80-1500-2
@@ -2176,7 +2176,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-1500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt20-3000-2.html
 - title（48）：电解着色整流电源 20V/3000A 60kW IGBT水冷机型｜NH-PLT20-3000-2
@@ -2185,7 +2185,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-3000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：717；图片：6
 
 ## /products/plating-finishing/nh-plt18-20000.html
 - title（41）：双反星形型镀铜整流电源 18V/20000A 可定制｜NH-PLT18-20000
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt24-3000-8.html
 - title（42）：镀锌整流电源 72kW 24V3000A 高精度恒流｜NH-PLT24-3000-8
@@ -2203,7 +2203,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-3000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt60-2000-26.html
 - title（50）：120kW大功率硬质氧化电源 60V/2000A 可控硅 输出稳定｜NH-PLT60-2000-26
@@ -2212,7 +2212,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt60-2000-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt60-2000-3.html
 - title（48）：60V/2000A 硬质氧化专用IGBT水冷整流器 防腐防尘结构｜NH-PLT60-2000-3
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt60-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：711；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-6.html
 - title（44）：合金电镀电源 12V/1500A 18kW 高频开关机型｜NH-PLT12-1500-6
@@ -2230,7 +2230,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：708；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-81.html
 - title（41）：退镀电源 12V/1000A 12kW 脉冲机型｜NH-PLT12-1000-81
@@ -2239,7 +2239,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-81.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-22.html
 - title（44）：6V/5000A IGBT水冷整流装置 五金电镀工况专用｜NH-PLT6-5000-22
@@ -2248,7 +2248,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-5000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-16.html
 - title（45）：电泳电源 300V/300A 90kW 脉冲 软启动设计｜NH-PLT300-300-16
@@ -2257,7 +2257,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：703；图片：6
 
 ## /products/plating-finishing/nh-plt80-100-2.html
 - title（37）：80V100A有载调压整流电源 静电喷涂专用｜NH-PLT80-100-2
@@ -2266,7 +2266,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt20-3000-24.html
 - title（46）：20V/3000A 氧化电源 高频开关整流器 过流过压保护｜NH-PLT20-3000-24
@@ -2275,7 +2275,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-3000-24.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt60-100-2.html
 - title（37）：静电喷涂专用可控硅整流电源 60V/100A｜NH-PLT60-100-2
@@ -2284,7 +2284,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt60-100-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt36-800-2.html
 - title（38）：阳极氧化工艺36V800A多路输出整流电源装置｜NH-PLT36-800-2
@@ -2293,7 +2293,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：678；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-3.html
 - title（43）：微弧氧化电源 750V/30A 22.5kW 可控硅机型｜NH-PLT750-30-3
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt24-600-12.html
 - title（44）：24V/600A 电解电源 脉冲整流装置 稳压稳流精度高｜NH-PLT24-600-12
@@ -2311,7 +2311,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-600-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt8-10000.html
 - title（38）：镀镍直流整流电源 8V10000A 自动换向机型｜NH-PLT8-10000
@@ -2320,7 +2320,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt24-800-3.html
 - title（35）：阳极氧化用24V800A无级调压整流电源｜NH-PLT24-800-3
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-800-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：595；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt6-800-6.html
 - title（36）：宽范围输入整流电源 电泳涂装用 6V800A｜NH-PLT6-800-6
@@ -2338,7 +2338,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-800-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt6-3000-5.html
 - title（35）：硬铬电镀用6V3000A十二脉波整流电源｜NH-PLT6-3000-5
@@ -2347,7 +2347,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-13.html
 - title（44）：500V/100A 高频开关整流装置 微弧氧化工况专用｜NH-PLT500-100-13
@@ -2356,7 +2356,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt500-100-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt150-500ma-2.html
 - title（43）：模块化并联整流电源 静电吸附用 150V500mA｜NH-PLT150-500mA-2
@@ -2365,7 +2365,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt150-500ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-20.html
 - title（45）：12V/300A 精密电铸电源 脉冲整流装置 过流过压保护｜NH-PLT12-300-20
@@ -2374,7 +2374,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt80-20000.html
 - title（45）：电解清洗IGBT逆变整流电源柜 80V20000A 成套供货｜NH-PLT80-20000
@@ -2383,7 +2383,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-20000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-10.html
 - title（49）：30kW大功率阳极氧化电源 30V/1000A 可控硅 输出稳定｜NH-PLT30-1000-10
@@ -2392,7 +2392,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt30-1000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt15-500.html
 - title（34）：高功率因数整流电源 镀铬用 15V500A｜NH-PLT15-500
@@ -2401,7 +2401,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-42.html
 - title（36）：镀锌专用可编程整流电源 6V/1000A｜NH-PLT6-1000-42
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：602；图片：6
+- 词数：678；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-13.html
 - title（52）：45kW大功率硬铬电镀电源 15V/3000A IGBT水冷 输出稳定｜NH-PLT15-3000-13
@@ -2419,7 +2419,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt8-15000-5.html
 - title（39）：塑料电镀工艺8V15000A软启动整流电源装置｜NH-PLT8-15000-5
@@ -2428,7 +2428,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-15000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：595；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt800-2a.html
 - title（33）：静电喷涂工艺800V2A水冷整流电源装置｜NH-PLT800-2A
@@ -2437,7 +2437,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt800-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：597；图片：6
+- 词数：679；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-69.html
 - title（43）：电解退镀脉冲整流柜 12V/1000A 可编程工艺段｜NH-PLT12-1000-69
@@ -2446,7 +2446,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-69.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-34.html
 - title（50）：3.6kW 可控硅直流电源 电铸电源 12V/300A 连续满载运行｜NH-PLT12-300-34
@@ -2455,7 +2455,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt48-8000-3.html
 - title（40）：硬质氧化直流整流电源 48V8000A 可逆机型｜NH-PLT48-8000-3
@@ -2464,7 +2464,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-8000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-19.html
 - title（46）：五金电镀整流器 12V/1000A 脉冲 三相380V进线｜NH-PLT12-1000-19
@@ -2473,7 +2473,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt15-800-7.html
 - title（41）：镀镍整流电源 12kW 15V800A 过流过压保护｜NH-PLT15-800-7
@@ -2482,7 +2482,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-800-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt8-5000-6.html
 - title（36）：硬质氧化用8V5000A宽范围输入整流电源｜NH-PLT8-5000-6
@@ -2491,7 +2491,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-5000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt48-25000-2.html
 - title（44）：宽范围输入型电镀整流电源 48V/25000A 可定制｜NH-PLT48-25000-2
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-7.html
 - title（51）：18kW 脉冲直流电源 合金电镀电源 12V/1500A 连续满载运行｜NH-PLT12-1500-7
@@ -2509,7 +2509,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt6-5000-13.html
 - title（45）：五金电镀用大功率整流电源 6V/5000A 脉冲 恒压恒流｜NH-PLT6-5000-13
@@ -2518,7 +2518,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-5000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt6-1500-7.html
 - title（39）：电泳涂装工艺6V1500APLC控制整流电源装置｜NH-PLT6-1500-7
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-13.html
 - title（53）：120kW大功率阳极氧化电源 20V/6000A IGBT水冷 输出稳定｜NH-PLT20-6000-13
@@ -2536,7 +2536,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt15-5000-2.html
 - title（41）：电镀十二脉波整流电源柜 15V5000A 成套供货｜NH-PLT15-5000-2
@@ -2545,7 +2545,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt6-1500-8.html
 - title（41）：阴极电泳整流电源 9kW 6V1500A PWM斩波｜NH-PLT6-1500-8
@@ -2554,7 +2554,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1500-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt18-500-3.html
 - title（43）：硬铬电镀直流整流电源 18V500A 稳流稳压双闭环机型｜NH-PLT18-500-3
@@ -2563,7 +2563,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-18.html
 - title（50）：定制120kW 20V/6000A 氧化整流电源 IGBT水冷结构｜NH-PLT20-6000-18
@@ -2572,7 +2572,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/plating-finishing/nh-plt15-1500.html
 - title（35）：智能温控整流电源 镀锌用 15V1500A｜NH-PLT15-1500
@@ -2581,7 +2581,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-88.html
 - title（42）：阳极氧化工艺12V1000A高功率因数整流电源装置｜NH-PLT12-1000-88
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-88.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：598；图片：6
+- 词数：674；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-48.html
 - title（47）：12V/500A 五金电镀专用IGBT水冷直流电源 功率因数高｜NH-PLT12-500-48
@@ -2599,7 +2599,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-48.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt36-25000-2.html
 - title（39）：36V25000A 塑料电镀智能温控整流电源｜NH-PLT36-25000-2
@@ -2608,7 +2608,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-29.html
 - title（46）：PCB电镀用大功率整流电源 12V/500A 脉冲 恒压恒流｜NH-PLT12-500-29
@@ -2617,7 +2617,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt6-800-8.html
 - title（36）：高功率因数整流电源 硬质氧化用 6V800A｜NH-PLT6-800-8
@@ -2626,7 +2626,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-800-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：681；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-6.html
 - title（43）：镀铜直流整流电源 24V25000A N+1冗余机型｜NH-PLT24-25000-6
@@ -2635,7 +2635,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-25000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt18-500-4.html
 - title（38）：镀镍整流电源 9kW 18V500A 双反星形｜NH-PLT18-500-4
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-30.html
 - title（51）：铝型材阳极氧化用大功率直流电源 24V/5000A 可控硅 恒压恒流｜NH-PLT24-5000-30
@@ -2653,7 +2653,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-22.html
 - title（45）：定制54kW 18V/3000A 电镀整流电源 脉冲结构｜NH-PLT18-3000-22
@@ -2662,7 +2662,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-3000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-12.html
 - title（47）：定制50kW 500V/100A 脉冲氧化电源 高频开关结构｜NH-PLT500-100-12
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt500-100-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/plating-finishing/nh-plt6-1500-9.html
 - title（34）：6V1500A 阳极氧化低纹波整流电源｜NH-PLT6-1500-9
@@ -2680,7 +2680,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1500-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt12-30000.html
 - title（38）：晶闸管整流电源 电泳涂装用 12V30000A｜NH-PLT12-30000
@@ -2689,7 +2689,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-30000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-9.html
 - title（44）：阳极氧化电源 30V/1000A 30kW 高频开关机型｜NH-PLT30-1000-9
@@ -2698,7 +2698,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt30-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt36-8000-4.html
 - title（39）：镀铜柜式整流电源柜 36V8000A 成套供货｜NH-PLT36-8000-4
@@ -2707,7 +2707,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-8000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt18-1500-11.html
 - title（42）：镀铜整流电源 27kW 18V1500A 自动换向｜NH-PLT18-1500-11
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-1500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-7.html
 - title（48）：微弧氧化IGBT水冷整流器 750V/30A 模块化并联 支持定制｜NH-PLT750-30-7
@@ -2725,7 +2725,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt36-10000-7.html
 - title（49）：Modbus通讯型塑料电镀整流电源 36V/10000A 可定制｜NH-PLT36-10000-7
@@ -2734,7 +2734,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-10000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000.html
 - title（49）：定制100kW 100V/1000A 高压氧化电源 IGBT水冷结构｜NH-PLT100-1000
@@ -2743,7 +2743,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt18-20000-8.html
 - title（35）：18V20000A 镀锌风冷整流电源｜NH-PLT18-20000-8
@@ -2752,7 +2752,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：602；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-4.html
 - title（44）：2.2kW大功率电镀电源 15V/150A 脉冲 输出稳定｜NH-PLT15-150-4
@@ -2761,7 +2761,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-150-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt15-10-2.html
 - title（40）：硬铬电镀工艺15V10000APLC控制整流电源装置｜NH-PLT15-10-2
@@ -2770,7 +2770,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt48-3000.html
 - title（37）：48V大电流镀铜整流电源 3000A 智能温控｜NH-PLT48-3000
@@ -2779,7 +2779,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt48-1500-3.html
 - title（39）：镀镍水冷整流电源柜 48V1500A 成套供货｜NH-PLT48-1500-3
@@ -2788,7 +2788,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-11.html
 - title（53）：电镀锌镍合金用大功率整流装置 12V/1500A IGBT水冷 恒压恒流｜NH-PLT12-1500-11
@@ -2797,7 +2797,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-19.html
 - title（47）：12V/800A 塑料电镀专用IGBT水冷整流装置 低纹波输出｜NH-PLT12-800-19
@@ -2806,7 +2806,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-35.html
 - title（44）：12V/5000A 高频开关整流电源 电镀硬铬工况专用｜NH-PLT12-5000-35
@@ -2815,7 +2815,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-72.html
 - title（48）：12kW大功率退镀电源 12V/1000A 高频开关 输出稳定｜NH-PLT12-1000-72
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-72.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：708；图片：6
 
 ## /products/plating-finishing/nh-plt24-600-20.html
 - title（46）：电解退镀配套IGBT水冷整流柜 24V/600A 按工况定制｜NH-PLT24-600-20
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-600-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-4.html
 - title（47）：80V/1500A 高压氧化电源 可控硅整流器 稳压稳流精度高｜NH-PLT80-1500-4
@@ -2842,7 +2842,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-1500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-6.html
 - title（51）：铝型材阳极氧化整流器 20V/6000A 120kW IGBT水冷机型｜NH-PLT20-6000-6
@@ -2851,7 +2851,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/page-18.html
 - title（43）：电镀与表面处理整流电源（2098 个型号） - 第18页 - 济南能华机电设备有限公司
@@ -2860,7 +2860,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1184；图片：51
+- 词数：1189；图片：51
 
 ## /products/plating-finishing/nh-plt24-1500-11.html
 - title（50）：电镀电源 24V/1500A 36kW IGBT水冷 水冷循环散热｜NH-PLT24-1500-11
@@ -2869,7 +2869,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：723；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-15.html
 - title（50）：90kW大功率电泳电源 300V/300A IGBT水冷 输出稳定｜NH-PLT300-300-15
@@ -2878,7 +2878,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/plating-finishing/nh-plt600-200.html
 - title（39）：IGBT逆变整流电源 静电喷涂用 600V200A｜NH-PLT600-200
@@ -2887,7 +2887,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt600-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：621；图片：6
+- 词数：703；图片：6
 
 ## /products/plating-finishing/nh-plt6-8000-6.html
 - title（44）：塑料电镀整流电源 48kW 6V8000A RS485通讯｜NH-PLT6-8000-6
@@ -2896,7 +2896,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-8000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-23.html
 - title（50）：金刚石砂轮电镀整流电源 12V/200A 高频开关 三相380V进线｜NH-PLT12-200-23
@@ -2905,7 +2905,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-200-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt6-20000-5.html
 - title（40）：6V20000A触摸屏控制整流电源 阳极氧化专用｜NH-PLT6-20000-5
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-20000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：602；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/nh-plt600-3000ma-2.html
 - title（40）：静电吸附用600V3A恒压恒流可调整流电源｜NH-PLT600-3000mA-2
@@ -2923,7 +2923,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt600-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-22.html
 - title（48）：微弧氧化整流柜 750V/30A 22.5kW IGBT水冷机型｜NH-PLT750-30-22
@@ -2932,7 +2932,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：720；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-19.html
 - title（49）：12V/500A 线路板电镀电源 高频开关直流电源 稳压稳流精度高｜NH-PLT12-500-19
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-39.html
 - title（45）：18V/2000A 电镀电源 脉冲直流电源 过流过压保护｜NH-PLT18-2000-39
@@ -2950,7 +2950,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-39.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt60-10-3.html
 - title（37）：静电喷涂专用全封闭防腐整流电源 60V/10A｜NH-PLT60-10-3
@@ -2959,7 +2959,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt60-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-10.html
 - title（48）：18V/3000A 电镀整流电源 脉冲直流电源 稳压稳流精度高｜NH-PLT18-3000-10
@@ -2968,7 +2968,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-3000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-7.html
 - title（50）：18V/800A 线路板电镀电源 IGBT水冷直流电源 稳压稳流精度高｜NH-PLT18-800-7
@@ -2977,7 +2977,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-8.html
 - title（50）：24V/5000A 氧化整流电源 IGBT水冷直流电源 过流过压保护｜NH-PLT24-5000-8
@@ -2986,7 +2986,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：713；图片：6
 
 ## /products/plating-finishing/nh-plt24-1000.html
 - title（35）：硬铬电镀用24V1000A高频开关整流电源｜NH-PLT24-1000
@@ -2995,7 +2995,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：684；图片：6
 
 ## /products/plating-finishing/nh-plt24-300-2.html
 - title（35）：镀镍工艺24V300A晶闸管整流电源装置｜NH-PLT24-300-2
@@ -3004,7 +3004,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-300-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：597；图片：6
+- 词数：678；图片：6
 
 ## /products/plating-finishing/nh-plt15-150-11.html
 - title（51）：金刚石砂轮电镀整流装置 15V/150A 2.2kW IGBT水冷机型｜NH-PLT15-150-11
@@ -3013,7 +3013,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-150-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：717；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-23.html
 - title（52）：硬质氧化电源 80V/1500A 120kW IGBT水冷 模块化并联｜NH-PLT80-1500-23
@@ -3022,7 +3022,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-1500-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：723；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-14.html
 - title（47）：小件阳极氧化高频开关整流器 24V/2000A 可编程工艺段｜NH-PLT24-2000-14
@@ -3031,7 +3031,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt12-3000-9.html
 - title（38）：以太网通讯整流电源 镀镍用 12V3000A｜NH-PLT12-3000-9
@@ -3040,7 +3040,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-3000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-20.html
 - title（52）：小件阳极氧化整流柜 30V/1000A IGBT水冷 三相380V进线｜NH-PLT30-1000-20
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt30-1000-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt600-50-6.html
 - title（44）：微弧氧化整流器 600V/50A 可控硅 三相380V进线｜NH-PLT600-50-6
@@ -3058,7 +3058,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt600-50-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt24-3000.html
 - title（37）：硬质氧化工艺24V3000A紧凑型整流电源装置｜NH-PLT24-3000
@@ -3067,7 +3067,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：593；图片：6
+- 词数：669；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-9.html
 - title（50）：12kW 高频开关整流柜 电镀电源 12V/1000A 连续满载运行｜NH-PLT12-1000-9
@@ -3076,7 +3076,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：711；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-21.html
 - title（52）：阳极氧化电源 20V/6000A 120kW IGBT水冷 触摸屏操作｜NH-PLT20-6000-21
@@ -3085,7 +3085,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：723；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-31.html
 - title（45）：6V/1000A IGBT水冷整流装置 PCB电镀工况专用｜NH-PLT6-1000-31
@@ -3094,7 +3094,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：708；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-31.html
 - title（50）：电镀锌镍合金用大功率整流装置 15V/1000A 可控硅 恒压恒流｜NH-PLT15-1000-31
@@ -3103,7 +3103,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：614；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt6-800-11.html
 - title（35）：镀锌专用远程监控整流电源 6V/800A｜NH-PLT6-800-11
@@ -3112,7 +3112,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-800-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/nh-plt24-10-4.html
 - title（37）：硬铬电镀用24V1500AIGBT逆变整流电源｜NH-PLT24-10-4
@@ -3121,7 +3121,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-10-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-48.html
 - title（48）：24V/2000A 氧化电源 IGBT水冷整流器 过流过压保护｜NH-PLT24-2000-48
@@ -3130,7 +3130,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-48.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-27.html
 - title（51）：24V/8000A 铝型材阳极氧化专用高频开关整流柜 恒压恒流双闭环｜NH-PLT24-8000-27
@@ -3139,7 +3139,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt12-3000-5.html
 - title（37）：12V3000A 阳极氧化十二脉波整流电源｜NH-PLT12-3000-5
@@ -3148,7 +3148,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt200-500ma.html
 - title（40）：有源滤波整流电源 静电吸附用 200V500mA｜NH-PLT200-500mA
@@ -3157,7 +3157,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt200-500ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-22.html
 - title（47）：定制192kW 24V/8000A 氧化整流电源 可控硅结构｜NH-PLT24-8000-22
@@ -3166,7 +3166,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-2.html
 - title（52）：30kW 可控硅直流电源 阳极氧化电源 30V/1000A 连续满载运行｜NH-PLT30-1000-2
@@ -3175,7 +3175,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt30-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt300-3000ma-2.html
 - title（42）：静电吸附可逆整流电源柜 300V3A 成套供货｜NH-PLT300-3000mA-2
@@ -3184,7 +3184,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-33.html
 - title（43）：塑料电镀工艺18V3000A过流过压保护整流电源装置｜NH-PLT18-3000-33
@@ -3193,7 +3193,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-3000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-66.html
 - title（47）：6kW大功率电镀电源 12V/500A IGBT水冷 输出稳定｜NH-PLT12-500-66
@@ -3202,7 +3202,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-66.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt15-300-3.html
 - title（43）：阳极氧化整流电源 4.5kW 15V300A 以太网通讯｜NH-PLT15-300-3
@@ -3211,7 +3211,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-300-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt150-3000ma.html
 - title（39）：静电吸附专用自动换向整流电源 150V/3A｜NH-PLT150-3000mA
@@ -3220,7 +3220,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt150-3000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：681；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-12.html
 - title（48）：合金电镀电源 15V/1000A 15kW 脉冲 过流过压保护｜NH-PLT15-1000-12
@@ -3229,7 +3229,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-43.html
 - title（47）：12V/1000A 电镀整流电源 脉冲整流电源 过流过压保护｜NH-PLT12-1000-43
@@ -3238,7 +3238,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-43.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt18-5000-6.html
 - title（41）：18V大电流硬铬电镀整流电源 5000A 智能温控｜NH-PLT18-5000-6
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-5000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-31.html
 - title（49）：24V/2000A 电解着色专用IGBT水冷整流装置 触摸屏操作｜NH-PLT24-2000-31
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：712；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-50.html
 - title（47）：电镀硬铬配套高频开关整流电源 18V/2000A 按工况定制｜NH-PLT18-2000-50
@@ -3265,7 +3265,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：702；图片：6
 
 ## /products/plating-finishing/nh-plt600-50-7.html
 - title（44）：600V/50A 微弧氧化专用高频开关直流电源 模块化并联｜NH-PLT600-50-7
@@ -3274,7 +3274,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt600-50-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-7.html
 - title（55）：120kW IGBT水冷整流器 阳极氧化电源 20V/6000A 连续满载运行｜NH-PLT20-6000-7
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：723；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-36.html
 - title（47）：电镀硬铬整流装置 15V/3000A 脉冲 三相380V进线｜NH-PLT15-3000-36
@@ -3292,7 +3292,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-34.html
 - title（44）：电泳涂装高频开关整流电源柜 24V8000A 成套供货｜NH-PLT24-8000-34
@@ -3301,7 +3301,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt8-2000-3.html
 - title（41）：阳极氧化工艺8V2000A稳流稳压双闭环整流电源装置｜NH-PLT8-2000-3
@@ -3310,7 +3310,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-2000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：595；图片：6
+- 词数：676；图片：6
 
 ## /products/plating-finishing/nh-plt6-20000-8.html
 - title（40）：镀锌紧凑型整流电源柜 6V20000A 成套供货｜NH-PLT6-20000-8
@@ -3319,7 +3319,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-20000-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt100-5a.html
 - title（41）：静电喷涂稳流稳压双闭环整流电源柜 100V5A 成套供货｜NH-PLT100-5A
@@ -3328,7 +3328,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-5a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：683；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-30.html
 - title（50）：铝型材阳极氧化整流器 24V/8000A 192kW 高频开关机型｜NH-PLT24-8000-30
@@ -3337,7 +3337,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-31.html
 - title（49）：15V/2000A 五金电镀专用IGBT水冷直流电源 功率因数高｜NH-PLT15-2000-31
@@ -3346,7 +3346,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-25.html
 - title（46）：电镀硬铬配套可控硅整流电源 12V/5000A 按工况定制｜NH-PLT12-5000-25
@@ -3355,7 +3355,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-9.html
 - title（51）：铝型材阳极氧化用大功率直流电源 20V/6000A 高频开关 恒压恒流｜NH-PLT20-6000-9
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-7.html
 - title（49）：阳极氧化电源 30V/1000A 30kW 高频开关 温控风冷散热｜NH-PLT30-1000-7
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt30-1000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：712；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-14.html
 - title（45）：15V/1000A 高频开关整流器 电镀锌镍合金工况专用｜NH-PLT15-1000-14
@@ -3382,7 +3382,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt24-15000-4.html
 - title（40）：硬铬电镀专用可逆整流电源 24V/15000A｜NH-PLT24-15000-4
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-15000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-14.html
 - title（47）：塑料电镀IGBT水冷整流柜 18V/2000A 可编程工艺段｜NH-PLT18-2000-14
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-54.html
 - title（51）：12kW 可控硅整流电源 退镀电源 12V/1000A 连续满载运行｜NH-PLT12-1000-54
@@ -3409,7 +3409,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-54.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-49.html
 - title（42）：镀铜整流电源 14.4kW 18V800A 智能温控｜NH-PLT18-800-49
@@ -3418,7 +3418,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-49.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-36.html
 - title（44）：五金电镀脉冲整流装置 24V/1500A 可编程工艺段｜NH-PLT24-1500-36
@@ -3427,7 +3427,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt8-10000-2.html
 - title（40）：8V10000A模块化并联整流电源 阴极电泳专用｜NH-PLT8-10000-2
@@ -3436,7 +3436,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-25.html
 - title（48）：12V/500A 线路板电镀电源 高频开关整流电源 过流过压保护｜NH-PLT12-500-25
@@ -3445,7 +3445,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：707；图片：6
 
 ## /products/plating-finishing/nh-plt300-3a-2.html
 - title（41）：静电喷涂整流电源 0.9kW 300V3A 有源滤波｜NH-PLT300-3A-2
@@ -3454,7 +3454,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-3a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt24-25000-10.html
 - title（45）：镀铬整流电源 600kW 24V25000A 无级调压｜NH-PLT24-25000-10
@@ -3463,7 +3463,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-25000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-14.html
 - title（49）：电镀硬铬高频开关整流装置 12V/5000A 高效节能 支持定制｜NH-PLT12-5000-14
@@ -3472,7 +3472,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：707；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-36.html
 - title（52）：18V/2000A 36kW 硬铬电镀电源 防腐防尘结构 水冷风冷可选｜NH-PLT18-2000-36
@@ -3481,7 +3481,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：710；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500.html
 - title（41）：远程监控型硬铬电镀整流电源 24V/1500A 可定制｜NH-PLT24-1500
@@ -3490,7 +3490,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt6-25000-4.html
 - title（43）：阴极电泳智能温控整流电源柜 6V25000A 成套供货｜NH-PLT6-25000-4
@@ -3499,7 +3499,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-25000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-18.html
 - title（54）：120kW 可控硅整流装置 硬质氧化电源 80V/1500A 连续满载运行｜NH-PLT80-1500-18
@@ -3508,7 +3508,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-1500-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-11.html
 - title（45）：12V/500A IGBT水冷整流装置 PCB电镀工况专用｜NH-PLT12-500-11
@@ -3517,7 +3517,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：713；图片：6
 
 ## /products/plating-finishing/nh-plt18-5000-7.html
 - title（39）：塑料电镀工艺18V5000A软启动整流电源装置｜NH-PLT18-5000-7
@@ -3526,7 +3526,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-5000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：678；图片：6
 
 ## /products/plating-finishing/nh-plt12-20000-3.html
 - title（40）：12V20000A晶闸管整流电源 电泳涂装专用｜NH-PLT12-20000-3
@@ -3535,7 +3535,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-14.html
 - title（48）：750V/30A 微弧氧化专用IGBT水冷直流电源 过流过压保护｜NH-PLT750-30-14
@@ -3544,7 +3544,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：708；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-40.html
 - title（43）：12V/800A 塑料电镀专用脉冲整流装置 低纹波输出｜NH-PLT12-800-40
@@ -3553,7 +3553,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-40.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt8-1500-2.html
 - title（36）：8V1500A 阴极电泳PLC控制整流电源｜NH-PLT8-1500-2
@@ -3562,7 +3562,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-1500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt18-20000-4.html
 - title（35）：18V20000A 镀锌风冷整流电源｜NH-PLT18-20000-4
@@ -3571,7 +3571,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-33.html
 - title（42）：15V/500A 电铸专用脉冲整流电源 过流过压保护｜NH-PLT15-500-33
@@ -3580,7 +3580,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt18-1000-3.html
 - title（44）：全封闭防腐型硬铬电镀整流电源 18V/1000A 可定制｜NH-PLT18-1000-3
@@ -3589,7 +3589,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt18-3000-14.html
 - title（46）：五金电镀整流柜 18V/3000A 54kW 高频开关机型｜NH-PLT18-3000-14
@@ -3598,7 +3598,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-3000-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-47.html
 - title（49）：硬铬电镀电源 18V/2000A 36kW 高频开关 软启动设计｜NH-PLT18-2000-47
@@ -3607,7 +3607,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-47.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
+- 词数：709；图片：6
 
 ## /products/plating-finishing/page-23.html
 - title（43）：电镀与表面处理整流电源（2098 个型号） - 第23页 - 济南能华机电设备有限公司
@@ -3616,7 +3616,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1180；图片：51
+- 词数：1185；图片：51
 
 ## /products/plating-finishing/nh-plt300-300-11.html
 - title（45）：电泳电源 300V/300A 90kW IGBT水冷机型｜NH-PLT300-300-11
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：721；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-37.html
 - title（49）：15V/500A 精密电铸电源 IGBT水冷整流装置 过流过压保护｜NH-PLT15-500-37
@@ -3634,7 +3634,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-67.html
 - title（48）：电解退镀用大功率整流器 12V/1000A 高频开关 恒压恒流｜NH-PLT12-1000-67
@@ -3643,7 +3643,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-67.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-7.html
 - title（46）：阳极氧化电源 24V/2000A 48kW IGBT水冷机型｜NH-PLT24-2000-7
@@ -3652,7 +3652,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
+- 词数：720；图片：6
 
 ## /products/plating-finishing/nh-plt250-400-19.html
 - title（50）：电泳涂装用大功率整流柜 250V/400A IGBT水冷 恒压恒流｜NH-PLT250-400-19
@@ -3661,7 +3661,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt250-400-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：630；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt18-25000-3.html
 - title（46）：电泳涂装整流电源 450kW 18V25000A 有载调压｜NH-PLT18-25000-3
@@ -3670,7 +3670,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-25000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt8-8000-5.html
 - title（43）：阴极电泳整流电源 64kW 8V8000A 过流过压保护｜NH-PLT8-8000-5
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-33.html
 - title（48）：12V/1000A 电镀整流电源 脉冲直流电源 稳压稳流精度高｜NH-PLT12-1000-33
@@ -3688,7 +3688,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-31.html
 - title（51）：金刚石砂轮电镀脉冲整流电源 12V/200A 恒压恒流双闭环 支持定制｜NH-PLT12-200-31
@@ -3697,7 +3697,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-200-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-44.html
 - title（49）：14.4kW大功率PCB电镀电源 18V/800A 脉冲 输出稳定｜NH-PLT18-800-44
@@ -3706,7 +3706,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-44.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：697；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-35.html
 - title（46）：电泳涂装用大功率整流柜 300V/300A 脉冲 恒压恒流｜NH-PLT300-300-35
@@ -3715,7 +3715,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-34.html
 - title（45）：电泳涂装整流装置 300V/300A 90kW 脉冲机型｜NH-PLT300-300-34
@@ -3724,7 +3724,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-32.html
 - title（49）：15V/1000A 电镀整流电源 高频开关整流装置 过流过压保护｜NH-PLT15-1000-32
@@ -3733,7 +3733,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：704；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-21.html
 - title（44）：15V/1000A 可控硅整流器 电镀锌镍合金工况专用｜NH-PLT15-1000-21
@@ -3742,7 +3742,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt18-25000-2.html
 - title（38）：镀铬用18V25000A全封闭防腐整流电源｜NH-PLT18-25000-2
@@ -3751,7 +3751,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：599；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-42.html
 - title（44）：电镀硬铬整流器 12V/5000A 60kW 脉冲机型｜NH-PLT12-5000-42
@@ -3760,7 +3760,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-42.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt24-3000-6.html
 - title（41）：镀铬十二脉波整流电源柜 24V3000A 成套供货｜NH-PLT24-3000-6
@@ -3769,7 +3769,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt100-1000-15.html
 - title（50）：硬质氧化IGBT水冷直流电源 100V/1000A 可编程工艺段｜NH-PLT100-1000-15
@@ -3778,7 +3778,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-1000-15.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：714；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-10.html
 - title（53）：24V/2000A 48kW 阳极氧化电源 恒压恒流双闭环 水冷风冷可选｜NH-PLT24-2000-10
@@ -3787,7 +3787,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：635；图片：6
+- 词数：717；图片：6
 
 ## /products/plating-finishing/nh-plt8-500-4.html
 - title（34）：高效率整流电源 硬质氧化用 8V500A｜NH-PLT8-500-4
@@ -3796,7 +3796,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt36-1500-3.html
 - title（44）：阴极电泳整流电源 54kW 36V1500A 模块化并联｜NH-PLT36-1500-3
@@ -3805,7 +3805,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-1500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-36.html
 - title（40）：24V大电流镀镍整流电源 8000A 双反星形｜NH-PLT24-8000-36
@@ -3814,7 +3814,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-50.html
 - title（45）：阳极氧化整流电源 48kW 24V2000A 以太网通讯｜NH-PLT24-2000-50
@@ -3823,7 +3823,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：611；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-30.html
 - title（47）：PCB电镀用大功率整流电源 6V/1000A 可控硅 恒压恒流｜NH-PLT6-1000-30
@@ -3832,7 +3832,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-30.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt24-500-4.html
 - title（39）：电镀整流电源 12kW 24V500A 智能温控｜NH-PLT24-500-4
@@ -3841,7 +3841,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：692；图片：6
 
 ## /products/plating-finishing/nh-plt36-5000-2.html
 - title（40）：36V5000A高功率因数整流电源 阴极电泳专用｜NH-PLT36-5000-2
@@ -3850,7 +3850,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-5000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：600；图片：6
+- 词数：681；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-3.html
 - title（50）：12V/5000A 60kW 硬铬电镀电源 软启动设计 水冷风冷可选｜NH-PLT12-5000-3
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：634；图片：6
+- 词数：721；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-51.html
 - title（32）：18V800A 电镀水冷整流电源｜NH-PLT18-800-51
@@ -3868,7 +3868,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-51.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：603；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-51.html
 - title（44）：硬铬电镀电源 18V/2000A 36kW 可控硅机型｜NH-PLT18-2000-51
@@ -3877,7 +3877,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-51.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-13.html
 - title（51）：五金电镀用大功率整流电源 24V/1500A IGBT水冷 恒压恒流｜NH-PLT24-1500-13
@@ -3886,7 +3886,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt36-10000-2.html
 - title（41）：镀镍工艺36V10000A高精度恒流整流电源装置｜NH-PLT36-10000-2
@@ -3895,7 +3895,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-10000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：597；图片：6
+- 词数：678；图片：6
 
 ## /products/plating-finishing/nh-plt80-3000.html
 - title（42）：N+1冗余型电解清洗整流电源 80V/3000A 可定制｜NH-PLT80-3000
@@ -3904,7 +3904,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt60-2000-4.html
 - title（47）：定制120kW 60V/2000A 高压氧化电源 高频开关结构｜NH-PLT60-2000-4
@@ -3913,7 +3913,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt60-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-50.html
 - title（41）：PLC控制型镀锌整流电源 18V/800A 可定制｜NH-PLT18-800-50
@@ -3922,7 +3922,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：689；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-20.html
 - title（48）：80kW大功率电泳电源 400V/200A 高频开关 输出稳定｜NH-PLT400-200-20
@@ -3931,7 +3931,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt400-200-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000-11.html
 - title（52）：阳极氧化电源 22V/10000A 220kW 高频开关 低纹波输出｜NH-PLT22-10000-11
@@ -3940,7 +3940,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt22-10000-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：712；图片：6
 
 ## /products/plating-finishing/nh-plt15-500-4.html
 - title（34）：可控硅整流电源 镀镍用 15V500A｜NH-PLT15-500-4
@@ -3949,7 +3949,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt80-1500-10.html
 - title（52）：80V/1500A 120kW 硬质氧化电源 触摸屏操作 水冷风冷可选｜NH-PLT80-1500-10
@@ -3958,7 +3958,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：634；图片：6
+- 词数：722；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-34.html
 - title（51）：电镀锌镍合金用大功率整流装置 15V/1000A 高频开关 恒压恒流｜NH-PLT15-1000-34
@@ -3967,7 +3967,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt24-8000-32.html
 - title（40）：24V8000A多路输出整流电源 硬质氧化专用｜NH-PLT24-8000-32
@@ -3976,7 +3976,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-8000-32.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt24-5000-23.html
 - title（50）：定制120kW 24V/5000A 氧化整流电源 IGBT水冷结构｜NH-PLT24-5000-23
@@ -3985,7 +3985,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-5000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt6-25000-5.html
 - title（43）：镀镍过流过压保护整流电源柜 6V25000A 成套供货｜NH-PLT6-25000-5
@@ -3994,7 +3994,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-25000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt15-25000-2.html
 - title（49）：阴极电泳整流电源 375kW 15V25000A RS485通讯｜NH-PLT15-25000-2
@@ -4003,7 +4003,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-25000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt30-1000-21.html
 - title（56）：30kW IGBT水冷直流电源 阳极氧化电源 30V/1000A 连续满载运行｜NH-PLT30-1000-21
@@ -4012,7 +4012,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt30-1000-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：636；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt48-25000.html
 - title（42）：宽范围输入型电镀整流电源 48V/25000A 可定制｜NH-PLT48-25000
@@ -4021,7 +4021,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-25000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：605；图片：6
+- 词数：686；图片：6
 
 ## /products/plating-finishing/nh-plt15-1000-17.html
 - title（51）：15V/1000A 电镀整流电源 IGBT水冷整流装置 过流过压保护｜NH-PLT15-1000-17
@@ -4030,7 +4030,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-26.html
 - title（53）：14.4kW 可控硅整流柜 PCB电镀电源 18V/800A 连续满载运行｜NH-PLT18-800-26
@@ -4039,7 +4039,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-22.html
 - title（52）：12V/1500A 18kW 合金电镀电源 过流过压保护 水冷风冷可选｜NH-PLT12-1500-22
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：622；图片：6
+- 词数：709；图片：6
 
 ## /products/plating-finishing/nh-plt12-800-17.html
 - title（47）：12V/800A 电镀整流器 高频开关整流装置 稳压稳流精度高｜NH-PLT12-800-17
@@ -4057,7 +4057,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-800-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-65.html
 - title（44）：电解退镀可控硅整流柜 12V/1000A 可编程工艺段｜NH-PLT12-1000-65
@@ -4066,7 +4066,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-65.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt24-10.html
 - title（33）：阳极氧化用24V300APLC控制整流电源｜NH-PLT24-10
@@ -4075,7 +4075,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：598；图片：6
+- 词数：674；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-47.html
 - title（48）：电解着色配套IGBT水冷整流柜 24V/2000A 按工况定制｜NH-PLT24-2000-47
@@ -4084,7 +4084,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-47.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：626；图片：6
+- 词数：713；图片：6
 
 ## /products/plating-finishing/nh-plt300-300-26.html
 - title（45）：300V/300A 电泳涂装专用高频开关整流器 高效节能｜NH-PLT300-300-26
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt300-300-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-13.html
 - title（49）：定制18kW 12V/1500A 电镀整流电源 IGBT水冷结构｜NH-PLT12-1500-13
@@ -4102,7 +4102,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt80-20-2.html
 - title（37）：80V20A过流过压保护整流电源 静电喷涂专用｜NH-PLT80-20-2
@@ -4111,7 +4111,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-20-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：601；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt12-1500-10.html
 - title（51）：电镀锌镍合金用大功率整流装置 12V/1500A 高频开关 恒压恒流｜NH-PLT12-1500-10
@@ -4120,7 +4120,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1500-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt36-30000-4.html
 - title（39）：能量回馈整流电源 镀铜用 36V30000A｜NH-PLT36-30000-4
@@ -4129,7 +4129,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-30000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt48-8000-5.html
 - title（40）：硬铬电镀工艺48V8000A自动换向整流电源装置｜NH-PLT48-8000-5
@@ -4138,7 +4138,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-8000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：596；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-2.html
 - title（37）：多路输出整流电源 镀镍用 12V1000A｜NH-PLT12-1000-2
@@ -4147,7 +4147,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：608；图片：6
+- 词数：690；图片：6
 
 ## /products/plating-finishing/nh-plt24-500-6.html
 - title（38）：紧凑型型镀镍整流电源 24V/500A 可定制｜NH-PLT24-500-6
@@ -4156,7 +4156,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：680；图片：6
 
 ## /products/plating-finishing/nh-plt8-1000.html
 - title（33）：镀锌工艺8V1000A晶闸管整流电源装置｜NH-PLT8-1000
@@ -4165,7 +4165,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：597；图片：6
+- 词数：673；图片：6
 
 ## /products/plating-finishing/nh-plt24-1500-16.html
 - title（46）：五金电镀整流柜 24V/1500A 36kW 高频开关机型｜NH-PLT24-1500-16
@@ -4174,7 +4174,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-1500-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt24-800-4.html
 - title（36）：电泳涂装用24V800A以太网通讯整流电源｜NH-PLT24-800-4
@@ -4183,7 +4183,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-800-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：595；图片：6
+- 词数：677；图片：6
 
 ## /products/plating-finishing/nh-plt120-2000ma.html
 - title（39）：静电吸附工艺120V2A能量回馈整流电源装置｜NH-PLT120-2000mA
@@ -4192,7 +4192,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt120-2000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：597；图片：6
+- 词数：679；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-21.html
 - title（45）：750V/30A 微弧氧化专用可控硅直流电源 过流过压保护｜NH-PLT750-30-21
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-44.html
 - title（40）：15V大电流镀锌整流电源 3000A 有载调压｜NH-PLT15-3000-44
@@ -4210,7 +4210,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-44.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt12-1000-64.html
 - title（47）：12kW大功率退镀电源 12V/1000A 可控硅 输出稳定｜NH-PLT12-1000-64
@@ -4219,7 +4219,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-1000-64.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000-4.html
 - title（47）：阳极氧化电源 22V/10000A 220kW 高频开关机型｜NH-PLT22-10000-4
@@ -4228,7 +4228,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt22-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：623；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-17.html
 - title（52）：22.5kW 可控硅整流柜 微弧氧化电源 750V/30A 连续满载运行｜NH-PLT750-30-17
@@ -4237,7 +4237,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 ## /products/plating-finishing/nh-plt48-3000-3.html
 - title（40）：PLC控制整流电源 电泳涂装用 48V3000A｜NH-PLT48-3000-3
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：607；图片：6
+- 词数：688；图片：6
 
 ## /products/plating-finishing/nh-plt6-1000-37.html
 - title（47）：PCB电镀整流器 6V/1000A 高频开关 三相380V进线｜NH-PLT6-1000-37
@@ -4255,7 +4255,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：706；图片：6
 
 ## /products/plating-finishing/nh-plt500-100-4.html
 - title（50）：500V/100A 50kW 微弧氧化电源 模块化并联 水冷风冷可选｜NH-PLT500-100-4
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt500-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：634；图片：6
+- 词数：721；图片：6
 
 ## /products/plating-finishing/nh-plt15-20000-2.html
 - title（46）：硬铬电镀直流整流电源 15V20000A 恒压恒流可调机型｜NH-PLT15-20000-2
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-20000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt8-2000.html
 - title（39）：阳极氧化工艺8V2000A稳流稳压双闭环整流电源装置｜NH-PLT8-2000
@@ -4282,7 +4282,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-2000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：595；图片：6
+- 词数：676；图片：6
 
 ## /products/plating-finishing/nh-plt12-2000-4.html
 - title（38）：镀铜专用高频开关整流电源 12V/2000A｜NH-PLT12-2000-4
@@ -4291,7 +4291,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-2000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：610；图片：6
+- 词数：691；图片：6
 
 ## /products/plating-finishing/nh-plt15-10000-9.html
 - title（44）：低纹波型阳极氧化整流电源 15V/10000A 可定制｜NH-PLT15-10000-9
@@ -4300,7 +4300,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-10000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：604；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt22-10000.html
 - title（52）：22V/10000A 220kW 阳极氧化电源 多段工艺曲线 水冷风冷可选｜NH-PLT22-10000
@@ -4309,7 +4309,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt22-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：719；图片：6
 
 ## /products/plating-finishing/nh-plt6-20000-3.html
 - title（40）：镀锌紧凑型整流电源柜 6V20000A 成套供货｜NH-PLT6-20000-3
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-20000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt18-2000-2.html
 - title（42）：塑料电镀电源 18V/2000A 36kW 脉冲机型｜NH-PLT18-2000-2
@@ -4327,7 +4327,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：619；图片：6
+- 词数：695；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-5.html
 - title（44）：定制3.6kW 12V/300A 精密电铸电源 可控硅结构｜NH-PLT12-300-5
@@ -4336,7 +4336,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
+- 词数：694；图片：6
 
 ## /products/plating-finishing/nh-plt750-30-12.html
 - title（44）：微弧氧化配套可控硅整流装置 750V/30A 按工况定制｜NH-PLT750-30-12
@@ -4345,7 +4345,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
+- 词数：685；图片：6
 
 ## /products/plating-finishing/nh-plt12-8000-2.html
 - title（40）：镀锌直流整流电源 12V8000A 有载调压机型｜NH-PLT12-8000-2
@@ -4354,7 +4354,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：687；图片：6
 
 ## /products/plating-finishing/nh-plt6-800-10.html
 - title（33）：镀镍用6V800A以太网通讯整流电源｜NH-PLT6-800-10
@@ -4363,7 +4363,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-800-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：598；图片：6
+- 词数：674；图片：6
 
 ## /products/plating-finishing/nh-plt20-6000-12.html
 - title（49）：20V/6000A IGBT水冷整流电源 铝型材阳极氧化工况专用｜NH-PLT20-6000-12
@@ -4372,7 +4372,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt20-6000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：627；图片：6
+- 词数：715；图片：6
 
 ## /products/plating-finishing/nh-plt8-800-8.html
 - title（34）：宽范围输入整流电源 镀铬用 8V800A｜NH-PLT8-800-8
@@ -4381,7 +4381,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt8-800-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：606；图片：6
+- 词数：682；图片：6
 
 ## /products/plating-finishing/nh-plt12-10000-3.html
 - title（44）：镀锌直流整流电源 12V10000A IGBT逆变机型｜NH-PLT12-10000-3
@@ -4390,7 +4390,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt36-800-3.html
 - title（39）：IGBT逆变整流电源 阳极氧化用 36V800A｜NH-PLT36-800-3
@@ -4399,7 +4399,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-800-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：700；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-6.html
 - title（52）：45kW 高频开关整流器 硬铬电镀电源 15V/3000A 连续满载运行｜NH-PLT15-3000-6
@@ -4408,7 +4408,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
+- 词数：710；图片：6
 
 ## /products/plating-finishing/nh-plt12-200-5.html
 - title（46）：金刚石砂轮电镀整流装置 12V/200A 2.4kW 脉冲机型｜NH-PLT12-200-5
@@ -4417,7 +4417,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-200-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：693；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000-12.html
 - title（43）：硬铬电镀电源 15V/3000A 45kW 脉冲机型｜NH-PLT15-3000-12
@@ -4426,7 +4426,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：618；图片：6
+- 词数：699；图片：6
 
 ## /products/plating-finishing/nh-plt12-5000-34.html
 - title（47）：电镀硬铬脉冲整流装置 12V/5000A 高效节能 支持定制｜NH-PLT12-5000-34
@@ -4435,7 +4435,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-34.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：616；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt15-2000-37.html
 - title（45）：五金电镀整流柜 15V/2000A 30kW 可控硅机型｜NH-PLT15-2000-37
@@ -4444,7 +4444,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-37.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：617；图片：6
+- 词数：698；图片：6
 
 ## /products/plating-finishing/nh-plt15-3000.html
 - title（34）：阳极氧化用15V3000A双极性整流电源｜NH-PLT15-3000
@@ -4453,7 +4453,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：594；图片：6
+- 词数：670；图片：6
 
 ## /products/plating-finishing/nh-plt18-800-41.html
 - title（50）：18V/800A 线路板电镀电源 IGBT水冷整流电源 过流过压保护｜NH-PLT18-800-41
@@ -4462,7 +4462,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-41.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
+- 词数：718；图片：6
 
 ## /products/plating-finishing/nh-plt24-2000-36.html
 - title（47）：定制48kW 24V/2000A 氧化电源 IGBT水冷结构｜NH-PLT24-2000-36
@@ -4471,7 +4471,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-2000-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：632；图片：6
+- 词数：720；图片：6
 
 ## /products/plating-finishing/nh-plt12-300-26.html
 - title（44）：电铸直流电源 12V/300A 3.6kW 高频开关机型｜NH-PLT12-300-26
@@ -4480,7 +4480,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：624；图片：6
+- 词数：705；图片：6
 
 ## /products/plating-finishing/nh-plt400-200-18.html
 - title（47）：400V/200A 电泳涂装电源 可控硅整流柜 过流过压保护｜NH-PLT400-200-18
@@ -4489,7 +4489,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt400-200-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
+- 词数：696；图片：6
 
 ## /products/plating-finishing/nh-plt12-500-36.html
 - title（46）：PCB电镀配套高频开关整流装置 12V/500A 按工况定制｜NH-PLT12-500-36
@@ -4498,7 +4498,7 @@
 - canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-36.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
+- 词数：701；图片：6
 
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-24
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25
