@@ -352,13 +352,13 @@
 - 词数：866；图片：3
 
 ## /news/buying/buying-battery-1539-6463.html
-- title（55）：battery formation rectifier: acceptance and (acid mist)
+- title（51）：battery formation rectifier: acceptance (acid mist)
 - description（150）：battery formation and cycling — acceptance and burn-in testing (humid acid-mist plant): 310 A at 300 V (100 kW single cabinet) for a 69 通道 load at 0.1
-- h1：battery formation rectifier: acceptance and (acid mist)
+- h1：battery formation rectifier: acceptance (acid mist)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1539-6463.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
+- 词数：952；图片：3
 
 ## /news/buying/buying-battery-4975-701.html
 - title（48）：12 V 200 A air-cooled rectifier for rail transit
@@ -2476,13 +2476,13 @@
 - 词数：872；图片：3
 
 ## /news/buying/buying-cu-1134-141.html
-- title（57）：Cu/Zn electrowinning rectifier: acceptance and (retrofit)
+- title（53）：Cu/Zn electrowinning rectifier: acceptance (retrofit)
 - description（150）：copper and zinc electrowinning — acceptance and burn-in testing (legacy rectifier retrofit): 43,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in tota
-- h1：Cu/Zn electrowinning rectifier: acceptance and (retrofit)
+- h1：Cu/Zn electrowinning rectifier: acceptance (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1134-141.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
+- 词数：947；图片：3
 
 ## /news/buying/buying-battery-6478-7924.html
 - title（44）：72 V 200 A battery charger for photovoltaics
@@ -3043,13 +3043,13 @@
 - 词数：864；图片：3
 
 ## /news/buying/buying-ec-1374-6079.html
-- title（57）：electrocoagulation rectifier: acceptance and (multi-tank)
+- title（53）：electrocoagulation rectifier: acceptance (multi-tank)
 - description（150）：electrochemical water treatment — acceptance and burn-in testing (multi-tank parallel line): 480 A at 60 V (30 kW single cabinet) for a 238 dm² load a
-- h1：electrocoagulation rectifier: acceptance and (multi-tank)
+- h1：electrocoagulation rectifier: acceptance (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1374-6079.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- 词数：933；图片：3
 
 ## /news/buying/buying-anodizing-6891-6454.html
 - title（62）：110 V 20 A DC rectifier for anodising - Rectifier Power Supply
@@ -3565,13 +3565,13 @@
 - 词数：855；图片：3
 
 ## /news/buying/buying-battery-1389-6079.html
-- title（56）：battery formation rectifier: acceptance and (multi-tank)
+- title（52）：battery formation rectifier: acceptance (multi-tank)
 - description（150）：battery formation and cycling — acceptance and burn-in testing (multi-tank parallel line): 160 A at 300 V (50 kW single cabinet) for a 27 通道 load at 0
-- h1：battery formation rectifier: acceptance and (multi-tank)
+- h1：battery formation rectifier: acceptance (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1389-6079.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
+- 词数：950；图片：3
 
 ## /news/buying/buying-h2-4874-638.html
 - title（57）：48 V 500 A water-cooled rectifier for hydrogen production
@@ -4096,13 +4096,13 @@
 - 词数：858；图片：3
 
 ## /news/buying/buying-ec-1224-141.html
-- title（55）：electrocoagulation rectifier: acceptance and (retrofit)
+- title（51）：electrocoagulation rectifier: acceptance (retrofit)
 - description（150）：electrochemical water treatment — acceptance and burn-in testing (legacy rectifier retrofit): 5,000 A at 60 V (300 kW single cabinet) for a 2488 dm² l
-- h1：electrocoagulation rectifier: acceptance and (retrofit)
+- h1：electrocoagulation rectifier: acceptance (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1224-141.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- 词数：933；图片：3
 
 ## /news/buying/buying-anodizing-1214-6490.html
 - title（59）：anodising rectifier: spares and service response (retrofit)

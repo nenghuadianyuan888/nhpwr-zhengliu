@@ -4,9 +4,9 @@
 
 - IGBT（1229）: https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-10.html, https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-10.html, https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-20ma.html, https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-10.html
 
-- plating（708）: https://zhengliu.nhpwr.com/en/news/case/case-plating-0048-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0049-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0050-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0051-6178.html
+- pulse（730）: https://zhengliu.nhpwr.com/en/news/case/case-h2-0156-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0157-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0158-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0159-6278.html
 
-- pulse（702）: https://zhengliu.nhpwr.com/en/news/case/case-h2-0156-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0157-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0158-6278.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0159-6278.html
+- plating（708）: https://zhengliu.nhpwr.com/en/news/case/case-plating-0048-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0049-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0050-6178.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-0051-6178.html
 
 - water-cooled（644）: https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1962-2672.html, https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1963-2672.html, https://zhengliu.nhpwr.com/en/news/process/process-pcb-1966-2672.html, https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1971-2672.html
 

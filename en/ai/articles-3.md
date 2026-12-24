@@ -1,21 +1,21 @@
 # Rectifier Power Supply — articles (3/35)
 
-## H2 electrolysis: on-site hydrogen (14)
+## H2 electrolysis: on-site hydrogen 12-pulse (5)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0400-1898.html
 - Section: Application Cases　Date: 2025-07-03
 - Summary: water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (humid acid-mist plant): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6
 
-## H2 electrolysis: on-site hydrogen (15)
+## H2 electrolysis: on-site hydrogen 6-pulse (5)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0401-1898.html
 - Section: Application Cases　Date: 2025-07-02
 - Summary: water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (humid acid-mist plant): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load a
 
-## H2 electrolysis: on-site hydrogen (16)
+## H2 electrolysis: on-site hydrogen 12-pulse (6)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0402-1898.html
 - Section: Application Cases　Date: 2025-07-01
 - Summary: water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (humid acid-mist plant): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0
 
-## H2 electrolysis: on-site hydrogen (17)
+## H2 electrolysis: on-site hydrogen 6-pulse (6)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0403-1898.html
 - Section: Application Cases　Date: 2025-06-29
 - Summary: water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (humid acid-mist plant): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² loa
@@ -600,22 +600,22 @@
 - Section: Application Cases　Date: 2025-01-24
 - Summary: water electrolysis for hydrogen an efficiency replacement — green hydrogen demonstration (24 h continuous duty): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, wi
 
-## H2 electrolysis: on-site hydrogen (18)
+## H2 electrolysis: on-site hydrogen 12-pulse (7)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0520-5075.html
 - Section: Application Cases　Date: 2025-01-22
 - Summary: water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (24 h continuous duty): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.
 
-## H2 electrolysis: on-site hydrogen (19)
+## H2 electrolysis: on-site hydrogen 6-pulse (7)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0521-5075.html
 - Section: Application Cases　Date: 2025-01-21
 - Summary: water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (24 h continuous duty): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at
 
-## H2 electrolysis: on-site hydrogen (20)
+## H2 electrolysis: on-site hydrogen 12-pulse (8)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0522-5075.html
 - Section: Application Cases　Date: 2025-01-20
 - Summary: water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (24 h continuous duty): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0,
 
-## H2 electrolysis: on-site hydrogen (21)
+## H2 electrolysis: on-site hydrogen 6-pulse (8)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0523-5075.html
 - Section: Application Cases　Date: 2025-01-18
 - Summary: water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (24 h continuous duty): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load

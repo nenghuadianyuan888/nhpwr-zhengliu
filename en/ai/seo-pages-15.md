@@ -37,13 +37,13 @@
 - 词数：973；图片：3
 
 ## /news/process/process-cu-1238-7118.html
-- title（52）：Cu/Zn electrowinning: current density and (retrofit)
+- title（48）：Cu/Zn electrowinning: current density (retrofit)
 - description（150）：copper and zinc electrowinning — current density and throughput (legacy rectifier retrofit): 20,800 A at 200 V (1000 kW × 5 cabinets (5,000 kW in tota
-- h1：Cu/Zn electrowinning: current density and (retrofit)
+- h1：Cu/Zn electrowinning: current density (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-1238-7118.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1010；图片：3
+- 词数：1008；图片：3
 
 ## /news/process/process-plating-5140-1310.html
 - title（46）：380 V 30 A air-cooled rectifier for laboratory
@@ -376,7 +376,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2211；图片：3
+- 词数：2209；图片：3
 
 ## /news/process/process-pcb-1098-9572.html
 - title（47）：PCB plating: electrode spacing and plate layout
@@ -694,13 +694,13 @@
 - 词数：877；图片：3
 
 ## /news/process/process-cu-1703-1659.html
-- title（53）：Cu/Zn electrowinning: current density and (acid mist)
+- title（49）：Cu/Zn electrowinning: current density (acid mist)
 - description（149）：copper and zinc electrowinning — current density and throughput (humid acid-mist plant): 38,100 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total))
-- h1：Cu/Zn electrowinning: current density and (acid mist)
+- h1：Cu/Zn electrowinning: current density (acid mist)
 - canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-1703-1659.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1012；图片：3
+- 词数：1010；图片：3
 
 ## /news/process/process-pcb-1795-1214.html
 - title（53）：PCB plating: bath temperature and current (acid mist)
@@ -1495,13 +1495,13 @@
 - 词数：993；图片：3
 
 ## /news/process/process-cu-1488-3096.html
-- title（54）：Cu/Zn electrowinning: current density and (multi-tank)
+- title（50）：Cu/Zn electrowinning: current density (multi-tank)
 - description（150）：copper and zinc electrowinning — current density and throughput (multi-tank parallel line): 17,600 A at 200 V (1000 kW × 4 cabinets (4,000 kW in total
-- h1：Cu/Zn electrowinning: current density and (multi-tank)
+- h1：Cu/Zn electrowinning: current density (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-1488-3096.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：992；图片：3
+- 词数：990；图片：3
 
 ## /news/process/process-anodizing-5626-610.html
 - title（44）：48 V 30 A stabilised rectifier for anodising
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-19.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2196；图片：3
+- 词数：2194；图片：3
 
 ## /news/process/process-battery-6531-7843.html
 - title（43）：220 V 50 A battery charger for rail transit
@@ -3880,13 +3880,13 @@
 - 词数：848；图片：3
 
 ## /news/process/process-cu-1503-1968.html
-- title（55）：Cu/Zn electrowinning: bath temperature and (multi-tank)
+- title（51）：Cu/Zn electrowinning: bath temperature (multi-tank)
 - description（149）：copper and zinc electrowinning — bath temperature and current efficiency (multi-tank parallel line): 50,700 A at 200 V (1000 kW × 11 cabinets (11,000
-- h1：Cu/Zn electrowinning: bath temperature and (multi-tank)
+- h1：Cu/Zn electrowinning: bath temperature (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/process/process-cu-1503-1968.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：998；图片：3
+- 词数：996；图片：3
 
 ## /news/process/process-ec-1403-7400.html
 - title（59）：electrocoagulation: bath temperature and current (retrofit)

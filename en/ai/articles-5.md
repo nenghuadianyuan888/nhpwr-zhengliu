@@ -400,22 +400,22 @@
 - Section: Application Cases　Date: 2023-09-26
 - Summary: water electrolysis for hydrogen an efficiency replacement — green hydrogen demonstration (energy cost sensitive): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, w
 
-## H2 electrolysis: on-site hydrogen (30)
+## H2 electrolysis: on-site hydrogen 12-pulse (13)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0880-4808.html
 - Section: Application Cases　Date: 2023-09-24
 - Summary: water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (energy cost sensitive): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6
 
-## H2 electrolysis: on-site hydrogen (31)
+## H2 electrolysis: on-site hydrogen 6-pulse (13)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0881-4808.html
 - Section: Application Cases　Date: 2023-09-23
 - Summary: water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (energy cost sensitive): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load a
 
-## H2 electrolysis: on-site hydrogen (32)
+## H2 electrolysis: on-site hydrogen 12-pulse (14)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0882-4808.html
 - Section: Application Cases　Date: 2023-09-22
 - Summary: water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (energy cost sensitive): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0
 
-## H2 electrolysis: on-site hydrogen (33)
+## H2 electrolysis: on-site hydrogen 6-pulse (14)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0883-4808.html
 - Section: Application Cases　Date: 2023-09-20
 - Summary: water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (energy cost sensitive): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² loa

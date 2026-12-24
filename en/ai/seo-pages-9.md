@@ -988,7 +988,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-47.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1941；图片：3
+- 词数：1939；图片：3
 
 ## /news/guide/guide-battery-3580-8220.html
 - title（43）：25 A 800 V modular for magnetron sputtering
@@ -1747,13 +1747,13 @@
 - 词数：928；图片：3
 
 ## /news/guide/guide-ec-1768-7001.html
-- title（57）：electrocoagulation rectifier: pulse number and (retrofit)
+- title（53）：electrocoagulation rectifier: pulse number (retrofit)
 - description（149）：electrochemical water treatment — pulse number and ripple (legacy rectifier retrofit): 6,200 A at 60 V (500 kW single cabinet) for a 3116 dm² load at
-- h1：electrocoagulation rectifier: pulse number and (retrofit)
+- h1：electrocoagulation rectifier: pulse number (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-1768-7001.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- 词数：925；图片：3
 
 ## /news/guide/guide-battery-3458-8026.html
 - title（58）：10 A 1000 V modular for vacuum coating: rating and reserve
@@ -4273,7 +4273,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-40.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2147；图片：3
+- 词数：2143；图片：3
 
 ## /news/case/case-chlor-0387-8337.html
 - title（62）：chlor-alkali: membrane caustic plant, 5 MW 6-pulse (acid mist)

@@ -511,7 +511,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-36.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2045；图片：3
+- 词数：2042；图片：3
 
 ## /news/case/case-battery-3655-7107.html
 - title（59）：100 A 48 V high-frequency switching for battery charging #5
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1650；图片：3
+- 词数：1647；图片：3
 
 ## /news/case/case-pcb-0907-1097.html
 - title（61）：PCB plating: HDI blind-via fill, 52 kW 6-pulse(energy saving)
@@ -1909,13 +1909,13 @@
 - 词数：851；图片：3
 
 ## /news/case/case-h2-0880-4808.html
-- title（60）：H2 electrolysis: on-site hydrogen at 12-pulse(energy saving)
+- title（57）：H2 electrolysis: on-site hydrogen 12-pulse(energy saving)
 - description（149）：water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (energy cost sensitive): 6,000 A at 300 V (1000 kW × 2
-- h1：H2 electrolysis: on-site hydrogen at 12-pulse(energy saving)
+- h1：H2 electrolysis: on-site hydrogen 12-pulse(energy saving)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0880-4808.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1089；图片：3
+- 词数：1087；图片：3
 
 ## /news/case/case-plating-2243-9476.html
 - title（49）：100 A 30 V SCR phase-control for lab electrolysis
@@ -3859,7 +3859,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-49.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2187；图片：3
+- 词数：2183；图片：3
 
 ## /news/case/case-anodizing-5569-5693.html
 - title（45）：12 V 100 A stabilised rectifier for anodising
@@ -4300,7 +4300,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-54.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2145；图片：3
+- 词数：2141；图片：3
 
 ## /news/case/case-chlor-0394-8589.html
 - title（54）：chlor-alkali: by-product hydrogen 12-pulse (acid mist)
@@ -4366,13 +4366,13 @@
 - 词数：1071；图片：3
 
 ## /news/case/case-h2-0402-1898.html
-- title（57）：H2 electrolysis: on-site hydrogen at 12-pulse (acid mist)
+- title（54）：H2 electrolysis: on-site hydrogen 12-pulse (acid mist)
 - description（150）：water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (humid acid-mist plant): 6,000 A at 300 V (1000 kW × 2 ca
-- h1：H2 electrolysis: on-site hydrogen at 12-pulse (acid mist)
+- h1：H2 electrolysis: on-site hydrogen 12-pulse (acid mist)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0402-1898.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1100；图片：3
+- 词数：1098；图片：3
 
 ## /news/case/case-plating-2124-9835.html
 - title（53）：1000 A 12 V IGBT water-cooled for hardware plating #2

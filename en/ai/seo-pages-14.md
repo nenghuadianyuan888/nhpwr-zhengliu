@@ -127,13 +127,13 @@
 - 词数：855；图片：3
 
 ## /news/case/case-h2-0283-1901.html
-- title（57）：H2 electrolysis: on-site hydrogen at 6-pulse (multi-tank)
+- title（54）：H2 electrolysis: on-site hydrogen 6-pulse (multi-tank)
 - description（150）：water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (multi-tank parallel line): 12,000 A at 300 V (100
-- h1：H2 electrolysis: on-site hydrogen at 6-pulse (multi-tank)
+- h1：H2 electrolysis: on-site hydrogen 6-pulse (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0283-1901.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1101；图片：3
+- 词数：1099；图片：3
 
 ## /news/case/case-pcb-5706-321.html
 - title（53）：220 V 20 A stabilised rectifier for PCB manufacturing
@@ -2167,7 +2167,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-17.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2189；图片：3
+- 词数：2188；图片：3
 
 ## /news/process/process-battery-2171-7608.html
 - title（52）：3000 A 40 V IGBT water-cooled for crystal growing #2
@@ -3430,13 +3430,13 @@
 - 词数：935；图片：3
 
 ## /news/process/process-ec-1623-3096.html
-- title（52）：electrocoagulation: current density and (multi-tank)
+- title（48）：electrocoagulation: current density (multi-tank)
 - description（150）：electrochemical water treatment — current density and throughput (multi-tank parallel line): 3,300 A at 60 V (200 kW single cabinet) for a 1651 dm² lo
-- h1：electrocoagulation: current density and (multi-tank)
+- h1：electrocoagulation: current density (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-1623-3096.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
+- 词数：958；图片：3
 
 ## /news/process/process-battery-4066-1590.html
 - title（56）：72 V 20 A high-frequency rectifier for induction heating

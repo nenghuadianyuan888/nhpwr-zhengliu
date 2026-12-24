@@ -120,7 +120,7 @@
 - Section: Process & Standards　Date: 2022-06-18
 - Summary: aluminium smelting — electrode spacing and plate layout (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with process window, setting
 
-## electrocoagulation rectifier: acceptance and (5,000 A / 60 V)
+## electrocoagulation rectifier: acceptance (5,000 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1224-141.html
 - Section: Buying Guides　Date: 2022-06-17
 - Summary: electrochemical water treatment — acceptance and burn-in testing (legacy rectifier retrofit): 5,000 A at 60 V (300 kW single cabinet) for a 2488 dm² load at 20.0, with process window, settings and acc
@@ -190,7 +190,7 @@
 - Section: Fault & Maintenance　Date: 2022-05-31
 - Summary: aluminium anodising — low DC voltage with rising ripple: 2,600 A at 18 V (50 kW single cabinet) for a 1719 dm² load at 1.5, with process window, settings and acceptance criteria.
 
-## Cu/Zn electrowinning: current density and (20,800 A / 200 V)
+## Cu/Zn electrowinning: current density (20,800 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-1238-7118.html
 - Section: Process & Standards　Date: 2022-05-29
 - Summary: copper and zinc electrowinning — current density and throughput (legacy rectifier retrofit): 20,800 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 66 m² load at 315.0, with process window
@@ -445,7 +445,7 @@
 - Section: Process & Standards　Date: 2022-03-23
 - Summary: water electrolysis for hydrogen — current density and throughput (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, s
 
-## Cu/Zn electrowinning rectifier: spares and (32,400 A / 200 V)
+## Cu/Zn electrowinning rectifier: spares (32,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1289-2920.html
 - Section: Buying Guides　Date: 2022-03-21
 - Summary: copper and zinc electrowinning — spares and service response (multi-tank parallel line): 32,400 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) for a 103 m² load at 315.0, with process window, s
@@ -870,7 +870,7 @@
 - Section: Process & Standards　Date: 2021-11-28
 - Summary: aluminium anodising — electrode spacing and plate layout (legacy rectifier retrofit): 2,800 A at 18 V (50 kW single cabinet) for a 1851 dm² load at 1.5, with process window, settings and acceptance cr
 
-## electrocoagulation rectifier: acceptance and (480 A / 60 V)
+## electrocoagulation rectifier: acceptance (480 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1374-6079.html
 - Section: Buying Guides　Date: 2021-11-27
 - Summary: electrochemical water treatment — acceptance and burn-in testing (multi-tank parallel line): 480 A at 60 V (30 kW single cabinet) for a 238 dm² load at 20.0, with process window, settings and acceptan
@@ -945,7 +945,7 @@
 - Section: Process & Standards　Date: 2021-11-08
 - Summary: electrochemical water treatment — current density and throughput (legacy rectifier retrofit): 1,500 A at 60 V (100 kW single cabinet) for a 756 dm² load at 20.0, with process window, settings and acce
 
-## battery formation rectifier: acceptance and (160 A / 300 V)
+## battery formation rectifier: acceptance (2)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1389-6079.html
 - Section: Buying Guides　Date: 2021-11-06
 - Summary: battery formation and cycling — acceptance and burn-in testing (multi-tank parallel line): 160 A at 300 V (50 kW single cabinet) for a 27 通道 load at 0.1, with process window, settings and acceptance c

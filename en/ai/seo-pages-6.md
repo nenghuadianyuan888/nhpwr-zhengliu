@@ -1852,7 +1852,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-48.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2092；图片：3
+- 词数：2090；图片：3
 
 ## /news/guide/guide-battery-4642-827.html
 - title（44）：48 V 150 A smart rectifier for machine tools
@@ -2683,13 +2683,13 @@
 - 词数：940；图片：3
 
 ## /news/guide/guide-cu-1937-1361.html
-- title（59）：Cu/Zn electrowinning rectifier: efficiency and (multi-tank)
+- title（55）：Cu/Zn electrowinning rectifier: efficiency (multi-tank)
 - description（150）：copper and zinc electrowinning — efficiency and power factor (multi-tank parallel line): 50,100 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)
-- h1：Cu/Zn electrowinning rectifier: efficiency and (multi-tank)
+- h1：Cu/Zn electrowinning rectifier: efficiency (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1937-1361.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
+- 词数：958；图片：3
 
 ## /news/guide/guide-battery-5628-2122.html
 - title（52）：48 V 50 A stabilised rectifier for charging stations

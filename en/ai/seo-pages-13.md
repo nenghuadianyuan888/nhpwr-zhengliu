@@ -181,13 +181,13 @@
 - 词数：1069；图片：3
 
 ## /news/case/case-h2-0400-1898.html
-- title（56）：H2 electrolysis: on-site hydrogen at 12-pulse(acid mist)
+- title（53）：H2 electrolysis: on-site hydrogen 12-pulse(acid mist)
 - description（149）：water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (humid acid-mist plant): 6,000 A at 300 V (1000 kW × 2
-- h1：H2 electrolysis: on-site hydrogen at 12-pulse(acid mist)
+- h1：H2 electrolysis: on-site hydrogen 12-pulse(acid mist)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0400-1898.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1089；图片：3
+- 词数：1087；图片：3
 
 ## /news/case/case-foil-0475-7184.html
 - title（62）：copper foil: standard copper foil lines, 42 6-pulse(acid mist)
@@ -586,13 +586,13 @@
 - 词数：1107；图片：3
 
 ## /news/case/case-h2-0281-1901.html
-- title（56）：H2 electrolysis: on-site hydrogen at 6-pulse(multi-tank)
+- title（53）：H2 electrolysis: on-site hydrogen 6-pulse(multi-tank)
 - description（150）：water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (multi-tank parallel line): 12,000 A at 300 V (1000 k
-- h1：H2 electrolysis: on-site hydrogen at 6-pulse(multi-tank)
+- h1：H2 electrolysis: on-site hydrogen 6-pulse(multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0281-1901.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1125；图片：3
+- 词数：1123；图片：3
 
 ## /news/case/case-ec-6757-1013.html
 - title（53）：2,000V 80A high-voltage rectifier for electrochemical
@@ -604,13 +604,13 @@
 - 词数：839；图片：3
 
 ## /news/case/case-h2-0761-7533.html
-- title（56）：H2 electrolysis: on-site hydrogen at 6-pulse(shock load)
+- title（53）：H2 electrolysis: on-site hydrogen 6-pulse(shock load)
 - description（150）：water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (high-current shock loads): 12,000 A at 300 V (1000 k
-- h1：H2 electrolysis: on-site hydrogen at 6-pulse(shock load)
+- h1：H2 electrolysis: on-site hydrogen 6-pulse(shock load)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0761-7533.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1127；图片：3
+- 词数：1125；图片：3
 
 ## /news/case/case-battery-3992-3636.html
 - title（52）：24 V 150 A high-frequency rectifier for rail transit
@@ -1117,13 +1117,13 @@
 - 词数：1055；图片：3
 
 ## /news/case/case-h2-0640-272.html
-- title（55）：H2 electrolysis: on-site hydrogen at 12-pulse(new line)
+- title（52）：H2 electrolysis: on-site hydrogen 12-pulse(new line)
 - description（150）：water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (first commissioning of a new line): 6,000 A at 300 V (
-- h1：H2 electrolysis: on-site hydrogen at 12-pulse(new line)
+- h1：H2 electrolysis: on-site hydrogen 12-pulse(new line)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0640-272.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1104；图片：3
+- 词数：1102；图片：3
 
 ## /news/case/case-battery-5488-8977.html
 - title（42）：72 V 50 A modular rectifier for capacitors
@@ -1411,7 +1411,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-21.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1588；图片：3
+- 词数：1587；图片：3
 
 ## /news/case/case-foil-0955-7255.html
 - title（57）：copper foil: standard copper foil 6-pulse (energy saving)
@@ -1423,13 +1423,13 @@
 - 词数：1092；图片：3
 
 ## /news/case/case-h2-0280-1901.html
-- title（57）：H2 electrolysis: on-site hydrogen at 12-pulse(multi-tank)
+- title（54）：H2 electrolysis: on-site hydrogen 12-pulse(multi-tank)
 - description（150）：water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (multi-tank parallel line): 6,000 A at 300 V (1000 kW ×
-- h1：H2 electrolysis: on-site hydrogen at 12-pulse(multi-tank)
+- h1：H2 electrolysis: on-site hydrogen 12-pulse(multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0280-1901.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1087；图片：3
+- 词数：1085；图片：3
 
 ## /news/case/case-battery-5730-2689.html
 - title（48）：380 V 20 A stabilised rectifier for rail transit
@@ -1918,13 +1918,13 @@
 - 词数：1052；图片：3
 
 ## /news/case/case-h2-0881-4808.html
-- title（59）：H2 electrolysis: on-site hydrogen at 6-pulse(energy saving)
+- title（56）：H2 electrolysis: on-site hydrogen 6-pulse(energy saving)
 - description（150）：water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (energy cost sensitive): 12,000 A at 300 V (1000 kW ×
-- h1：H2 electrolysis: on-site hydrogen at 6-pulse(energy saving)
+- h1：H2 electrolysis: on-site hydrogen 6-pulse(energy saving)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0881-4808.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1127；图片：3
+- 词数：1125；图片：3
 
 ## /news/case/case-alu-0363-92.html
 - title（60）：Al smelting: 200 kA prebake series, 22 MW 6-pulse(acid mist)
@@ -2080,13 +2080,13 @@
 - 词数：1965；图片：3
 
 ## /news/case/case-h2-0160-5369.html
-- title（55）：H2 electrolysis: on-site hydrogen at 12-pulse(retrofit)
+- title（52）：H2 electrolysis: on-site hydrogen 12-pulse(retrofit)
 - description（149）：water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW
-- h1：H2 electrolysis: on-site hydrogen at 12-pulse(retrofit)
+- h1：H2 electrolysis: on-site hydrogen 12-pulse(retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0160-5369.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1087；图片：3
+- 词数：1085；图片：3
 
 ## /news/case/case-battery-6664-9847.html
 - title（55）：1,000 V 80 A high-voltage rectifier for electrodialysis
@@ -2098,13 +2098,13 @@
 - 词数：857；图片：3
 
 ## /news/case/case-h2-0523-5075.html
-- title（56）：H2 electrolysis: on-site hydrogen at 6-pulse (24/7 duty)
+- title（53）：H2 electrolysis: on-site hydrogen 6-pulse (24/7 duty)
 - description（150）：water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (24 h continuous duty): 12,000 A at 300 V (1000 kW
-- h1：H2 electrolysis: on-site hydrogen at 6-pulse (24/7 duty)
+- h1：H2 electrolysis: on-site hydrogen 6-pulse (24/7 duty)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0523-5075.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1109；图片：3
+- 词数：1107；图片：3
 
 ## /news/case/case-h2-0038-2590.html
 - title（49）：H2 electrolysis: green hydrogen (6,000 A / 300 V)
@@ -2953,13 +2953,13 @@
 - 词数：1121；图片：3
 
 ## /news/case/case-h2-0763-7533.html
-- title（57）：H2 electrolysis: on-site hydrogen at 6-pulse (shock load)
+- title（54）：H2 electrolysis: on-site hydrogen 6-pulse (shock load)
 - description（150）：water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (high-current shock loads): 12,000 A at 300 V (100
-- h1：H2 electrolysis: on-site hydrogen at 6-pulse (shock load)
+- h1：H2 electrolysis: on-site hydrogen 6-pulse (shock load)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0763-7533.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1103；图片：3
+- 词数：1101；图片：3
 
 ## /news/case/case-battery-4257-6210.html
 - title（48）：60 V 100 A thyristor rectifier for machine tools
@@ -3070,13 +3070,13 @@
 - 词数：1079；图片：3
 
 ## /news/case/case-h2-0882-4808.html
-- title（61）：H2 electrolysis: on-site hydrogen at 12-pulse (energy saving)
+- title（58）：H2 electrolysis: on-site hydrogen 12-pulse (energy saving)
 - description（150）：water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (energy cost sensitive): 6,000 A at 300 V (1000 kW × 2 ca
-- h1：H2 electrolysis: on-site hydrogen at 12-pulse (energy saving)
+- h1：H2 electrolysis: on-site hydrogen 12-pulse (energy saving)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0882-4808.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1100；图片：3
+- 词数：1098；图片：3
 
 ## /news/case/case-plating-5471-6303.html
 - title（47）：60 V 300 A modular rectifier for electroplating
@@ -3394,13 +3394,13 @@
 - 词数：866；图片：3
 
 ## /news/case/case-h2-0403-1898.html
-- title（56）：H2 electrolysis: on-site hydrogen at 6-pulse (acid mist)
+- title（53）：H2 electrolysis: on-site hydrogen 6-pulse (acid mist)
 - description（150）：water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (humid acid-mist plant): 12,000 A at 300 V (1000 k
-- h1：H2 electrolysis: on-site hydrogen at 6-pulse (acid mist)
+- h1：H2 electrolysis: on-site hydrogen 6-pulse (acid mist)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0403-1898.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1103；图片：3
+- 词数：1101；图片：3
 
 ## /news/case/case-battery-6116-8696.html
 - title（59）：60 V 3,000 A electrolysis rectifier for rare earth smelting
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-35.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1960；图片：3
+- 词数：1959；图片：3
 
 ## /news/case/case-anodizing-4389-6087.html
 - title（53）：36V 1,500A high-power rectifier for aluminium profile
@@ -4294,13 +4294,13 @@
 - 词数：2053；图片：3
 
 ## /news/case/case-h2-0522-5075.html
-- title（57）：H2 electrolysis: on-site hydrogen at 12-pulse (24/7 duty)
+- title（54）：H2 electrolysis: on-site hydrogen 12-pulse (24/7 duty)
 - description（150）：water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (24 h continuous duty): 6,000 A at 300 V (1000 kW × 2 cab
-- h1：H2 electrolysis: on-site hydrogen at 12-pulse (24/7 duty)
+- h1：H2 electrolysis: on-site hydrogen 12-pulse (24/7 duty)
 - canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0522-5075.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1105；图片：3
+- 词数：1103；图片：3
 
 ## /news/case/case-anodizing-0920-6928.html
 - title（58）：anodising: colour anodising, 61 kW 12-pulse(energy saving)

@@ -115,7 +115,7 @@
 - Section: Fault & Maintenance　Date: 2020-12-27
 - Summary: PCB copper plating — output current will not rise (legacy rectifier retrofit): 2,700 A at 18 V (50 kW single cabinet) for a 774 dm² load at 3.5, with process window, settings and acceptance criteria.
 
-## electrocoagulation: current density and (3,300 A / 60 V)
+## electrocoagulation: current density (3,300 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-1623-3096.html
 - Section: Process & Standards　Date: 2020-12-25
 - Summary: electrochemical water treatment — current density and throughput (multi-tank parallel line): 3,300 A at 60 V (200 kW single cabinet) for a 1651 dm² load at 20.0, with process window, settings and acce
@@ -210,7 +210,7 @@
 - Section: Technical Q&A　Date: 2020-12-01
 - Summary: electrochemical water treatment — on-load tap changer or not (legacy rectifier retrofit): 4,600 A at 60 V (300 kW single cabinet) for a 2317 dm² load at 20.0, with process window, settings and accepta
 
-## PCB plating: current display disagrees with (5,300 A / 18 V)
+## PCB plating: current display disagrees (5,300 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1642-451.html
 - Section: Fault & Maintenance　Date: 2020-11-30
 - Summary: PCB copper plating — current display disagrees with measurement (legacy rectifier retrofit): 5,300 A at 18 V (100 kW single cabinet) for a 1514 dm² load at 3.5, with process window, settings and accep
@@ -390,7 +390,7 @@
 - Section: Technical Q&A　Date: 2020-10-14
 - Summary: battery formation and cycling — capacity margin over load current (legacy rectifier retrofit): 300 A at 300 V (100 kW single cabinet) for a 27 通道 load at 0.1, with process window, settings and accepta
 
-## anodising: current display disagrees with (1,300 A / 18 V)
+## anodising: current display disagrees (1,300 A / 18 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1678-451.html
 - Section: Fault & Maintenance　Date: 2020-10-12
 - Summary: aluminium anodising — current display disagrees with measurement (legacy rectifier retrofit): 1,300 A at 18 V (30 kW single cabinet) for a 886 dm² load at 1.5, with process window, settings and accept
@@ -515,7 +515,7 @@
 - Section: Fault & Maintenance　Date: 2020-09-10
 - Summary: electrochemical water treatment — thyristor failure and blown fuses (legacy rectifier retrofit): 1,300 A at 60 V (100 kW single cabinet) for a 674 dm² load at 20.0, with process window, settings and a
 
-## Cu/Zn electrowinning: current density and (38,100 A / 200 V)
+## Cu/Zn electrowinning: current density (38,100 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-1703-1659.html
 - Section: Process & Standards　Date: 2020-09-08
 - Summary: copper and zinc electrowinning — current density and throughput (humid acid-mist plant): 38,100 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for a 121 m² load at 315.0, with process window, s
@@ -590,7 +590,7 @@
 - Section: Technical Q&A　Date: 2020-08-21
 - Summary: copper foil electrodeposition — how to accept current stability (legacy rectifier retrofit): 5,200 A at 6 V (30 kW single cabinet) for a 129 dm² load at 40.0, with process window, settings and accepta
 
-## electrocoagulation: reversing faults and (2,500 A / 60 V)
+## electrocoagulation: reversing faults (2,500 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1718-1174.html
 - Section: Fault & Maintenance　Date: 2020-08-19
 - Summary: electrochemical water treatment — reversing faults and shoot-through alarms (legacy rectifier retrofit): 2,500 A at 60 V (150 kW single cabinet) for a 1266 dm² load at 20.0, with process window, setti
@@ -770,7 +770,7 @@
 - Section: Technical Q&A　Date: 2020-07-03
 - Summary: copper and zinc electrowinning — rectifier versus switching supply (multi-tank parallel line): 47,600 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) for a 151 m² load at 315.0, with process w
 
-## battery formation: reversing faults and (100 A / 300 V)
+## battery formation: reversing faults (100 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1754-1174.html
 - Section: Fault & Maintenance　Date: 2020-07-02
 - Summary: battery formation and cycling — reversing faults and shoot-through alarms (legacy rectifier retrofit): 100 A at 300 V (30 kW single cabinet) for a 62 通道 load at 0.1, with process window, settings and 
@@ -930,7 +930,7 @@
 - Section: Technical Q&A　Date: 2020-05-21
 - Summary: chlor-alkali electrolysis — rectifier versus switching supply (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, sett
 
-## copper foil: current display disagrees with (7,300 A / 6 V)
+## copper foil: current display disagrees (7,300 A / 6 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1786-451.html
 - Section: Fault & Maintenance　Date: 2020-05-19
 - Summary: copper foil electrodeposition — current display disagrees with measurement (legacy rectifier retrofit): 7,300 A at 6 V (50 kW single cabinet) for a 182 dm² load at 40.0, with process window, settings 

@@ -40,7 +40,7 @@
 - Section: Process & Standards　Date: 2020-04-21
 - Summary: aluminium anodising — cell voltage breakdown (humid acid-mist plant): 1,100 A at 18 V (20 kW single cabinet) for a 759 dm² load at 1.5, with process window, settings and acceptance criteria.
 
-## battery formation rectifier: pulse number and (200 A / 300 V)
+## battery formation rectifier: pulse number (200 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1808-7001.html
 - Section: Selection Guides　Date: 2020-04-20
 - Summary: battery formation and cycling — pulse number and ripple (legacy rectifier retrofit): 200 A at 300 V (75 kW single cabinet) for a 80 通道 load at 0.1, with process window, settings and acceptance criteri
@@ -110,7 +110,7 @@
 - Section: Technical Q&A　Date: 2020-04-02
 - Summary: water electrolysis for hydrogen — 6-pulse versus 12-pulse (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process window, settings
 
-## Al smelting: current display disagrees with (32,000 A / 900 V)
+## Al smelting: current display disagrees (32,000 A / 900 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1822-6414.html
 - Section: Fault & Maintenance　Date: 2020-04-01
 - Summary: aluminium smelting — current display disagrees with measurement (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process window, 
@@ -310,7 +310,7 @@
 - Section: Technical Q&A　Date: 2020-02-08
 - Summary: hardware electroplating — water cooling versus air cooling (multi-tank parallel line): 5,200 A at 12 V (75 kW single cabinet) for a 1297 dm² load at 4.0, with process window, settings and acceptance c
 
-## Cu/Zn electrowinning: reversing faults and (35,900 A / 200 V)
+## Cu/Zn electrowinning: reversing faults (35,900 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1862-9682.html
 - Section: Fault & Maintenance　Date: 2020-02-07
 - Summary: copper and zinc electrowinning — reversing faults and shoot-through alarms (multi-tank parallel line): 35,900 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for a 114 m² load at 315.0, with pro
@@ -330,7 +330,7 @@
 - Section: Technical Q&A　Date: 2020-02-03
 - Summary: hardware electroplating — on-load tap changer or not (multi-tank parallel line): 5,800 A at 12 V (75 kW single cabinet) for a 1445 dm² load at 4.0, with process window, settings and acceptance criteri
 
-## Cu/Zn electrowinning: low power factor and (44,700 A / 200 V)
+## Cu/Zn electrowinning: low power factor (44,700 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1866-4857.html
 - Section: Fault & Maintenance　Date: 2020-02-01
 - Summary: copper and zinc electrowinning — low power factor and harmonic limits (multi-tank parallel line): 44,700 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 142 m² load at 315.0, with process 
@@ -605,7 +605,7 @@
 - Section: Technical Q&A　Date: 2019-11-20
 - Summary: aluminium anodising — capacity margin over load current (multi-tank parallel line): 3,700 A at 18 V (75 kW single cabinet) for a 2490 dm² load at 1.5, with process window, settings and acceptance crit
 
-## H2 electrolysis: reversing faults and (12,000 A / 300 V)
+## H2 electrolysis: reversing faults (2)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1921-9682.html
 - Section: Fault & Maintenance　Date: 2019-11-19
 - Summary: water electrolysis for hydrogen — reversing faults and shoot-through alarms (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with proces
@@ -725,7 +725,7 @@
 - Section: Technical Q&A　Date: 2019-10-19
 - Summary: electrochemical water treatment — capacity margin over load current (multi-tank parallel line): 3,700 A at 60 V (300 kW single cabinet) for a 1828 dm² load at 20.0, with process window, settings and a
 
-## plating: current display disagrees with (5,900 A / 12 V)
+## plating: current display disagrees (5,900 A / 12 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1945-6414.html
 - Section: Fault & Maintenance　Date: 2019-10-18
 - Summary: hardware electroplating — current display disagrees with measurement (multi-tank parallel line): 5,900 A at 12 V (75 kW single cabinet) for a 1465 dm² load at 4.0, with process window, settings and ac

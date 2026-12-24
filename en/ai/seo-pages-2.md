@@ -2728,13 +2728,13 @@
 - 词数：842；图片：3
 
 ## /news/buying/buying-cu-1284-6079.html
-- title（59）：Cu/Zn electrowinning rectifier: acceptance and (multi-tank)
+- title（55）：Cu/Zn electrowinning rectifier: acceptance (multi-tank)
 - description（150）：copper and zinc electrowinning — acceptance and burn-in testing (multi-tank parallel line): 21,400 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total
-- h1：Cu/Zn electrowinning rectifier: acceptance and (multi-tank)
+- h1：Cu/Zn electrowinning rectifier: acceptance (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1284-6079.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
+- 词数：947；图片：3
 
 ## /news/buying/buying-ec-6562-8175.html
 - title（58）：600 V 10 A high-voltage rectifier for wastewater treatment
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-27.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2087；图片：3
+- 词数：2084；图片：3
 
 ## /news/buying/buying-ec-1369-4665.html
 - title（62）：electrocoagulation rectifier: technical agreement (multi-tank)
@@ -2971,13 +2971,13 @@
 - 词数：846；图片：3
 
 ## /news/buying/buying-cu-1289-2920.html
-- title（55）：Cu/Zn electrowinning rectifier: spares and (multi-tank)
+- title（51）：Cu/Zn electrowinning rectifier: spares (multi-tank)
 - description（149）：copper and zinc electrowinning — spares and service response (multi-tank parallel line): 32,400 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total))
-- h1：Cu/Zn electrowinning rectifier: spares and (multi-tank)
+- h1：Cu/Zn electrowinning rectifier: spares (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1289-2920.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：958；图片：3
+- 词数：956；图片：3
 
 ## /news/buying/buying-ec-4455-3171.html
 - title（53）：60 V 2,000 A high-power rectifier for electrochemical
@@ -2998,13 +2998,13 @@
 - 词数：881；图片：3
 
 ## /news/buying/buying-cu-1434-6463.html
-- title（58）：Cu/Zn electrowinning rectifier: acceptance and (acid mist)
+- title（54）：Cu/Zn electrowinning rectifier: acceptance (acid mist)
 - description（150）：copper and zinc electrowinning — acceptance and burn-in testing (humid acid-mist plant): 49,800 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)
-- h1：Cu/Zn electrowinning rectifier: acceptance and (acid mist)
+- h1：Cu/Zn electrowinning rectifier: acceptance (acid mist)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1434-6463.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
+- 词数：949；图片：3
 
 ## /news/buying/buying-anodizing-4548-1803.html
 - title（48）：110 V 3,000 A high-power rectifier for anodising
@@ -3283,7 +3283,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2070；图片：3
+- 词数：2065；图片：3
 
 ## /news/buying/buying-ec-6731-3096.html
 - title（61）：1,500 V 80 A high-voltage rectifier for seawater desalination
@@ -3664,13 +3664,13 @@
 - 词数：844；图片：3
 
 ## /news/buying/buying-ec-1524-6463.html
-- title（56）：electrocoagulation rectifier: acceptance and (acid mist)
+- title（52）：electrocoagulation rectifier: acceptance (acid mist)
 - description（149）：electrochemical water treatment — acceptance and burn-in testing (humid acid-mist plant): 3,800 A at 60 V (300 kW single cabinet) for a 1888 dm² load
-- h1：electrocoagulation rectifier: acceptance and (acid mist)
+- h1：electrocoagulation rectifier: acceptance (acid mist)
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1524-6463.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：935；图片：3
 
 ## /news/buying/buying-anodizing-6787-5823.html
 - title（61）：24 V 50 A DC rectifier for anodising - Rectifier Power Supply
@@ -4246,7 +4246,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-26.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2047；图片：3
+- 词数：2046；图片：3
 
 ## /news/buying/buying-plating-4222-451.html
 - title（58）：36 V 300 A thyristor rectifier for metal surface finishing

@@ -800,22 +800,22 @@
 - Section: Application Cases　Date: 2026-05-25
 - Summary: water electrolysis for hydrogen an efficiency replacement — green hydrogen demonstration (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.
 
-## H2 electrolysis: on-site hydrogen (6)
+## H2 electrolysis: on-site hydrogen 12-pulse (6,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0160-5369.html
 - Section: Application Cases　Date: 2026-05-23
 - Summary: water electrolysis for hydrogen a full-line retrofit — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load 
 
-## H2 electrolysis: on-site hydrogen (7)
+## H2 electrolysis: on-site hydrogen 6-pulse (12,000 A / 300 V)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0161-5369.html
 - Section: Application Cases　Date: 2026-05-22
 - Summary: water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² lo
 
-## H2 electrolysis: on-site hydrogen (8)
+## H2 electrolysis: on-site hydrogen 12-pulse (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0162-5369.html
 - Section: Application Cases　Date: 2026-05-21
 - Summary: water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at
 
-## H2 electrolysis: on-site hydrogen (9)
+## H2 electrolysis: on-site hydrogen 6-pulse (2)
 - URL: https://zhengliu.nhpwr.com/en/news/case/case-h2-0163-5369.html
 - Section: Application Cases　Date: 2026-05-19
 - Summary: water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m²

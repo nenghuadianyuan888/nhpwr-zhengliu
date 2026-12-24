@@ -46,22 +46,22 @@
 - 词数：897；图片：3
 
 ## /news/maint/maint-cu-1866-4857.html
-- title（55）：Cu/Zn electrowinning: low power factor and (multi-tank)
+- title（51）：Cu/Zn electrowinning: low power factor (multi-tank)
 - description（150）：copper and zinc electrowinning — low power factor and harmonic limits (multi-tank parallel line): 44,700 A at 200 V (1000 kW × 9 cabinets (9,000 kW in
-- h1：Cu/Zn electrowinning: low power factor and (multi-tank)
+- h1：Cu/Zn electrowinning: low power factor (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1866-4857.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- 词数：953；图片：3
 
 ## /news/maint/maint-chlor-1527-451.html
-- title（55）：chlor-alkali: current display disagrees with (retrofit)
+- title（50）：chlor-alkali: current display disagrees (retrofit)
 - description（149）：chlor-alkali electrolysis — current display disagrees with measurement (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW
-- h1：chlor-alkali: current display disagrees with (retrofit)
+- h1：chlor-alkali: current display disagrees (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1527-451.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：926；图片：3
 
 ## /news/maint/maint-cu-2451-5336.html
 - title（53）：8000 A 150 V SCR phase-control for hydrometallurgy #9
@@ -190,22 +190,22 @@
 - 词数：946；图片：3
 
 ## /news/maint/maint-battery-1750-451.html
-- title（60）：battery formation: current display disagrees with (retrofit)
+- title（55）：battery formation: current display disagrees (retrofit)
 - description（150）：battery formation and cycling — current display disagrees with measurement (legacy rectifier retrofit): 350 A at 300 V (100 kW single cabinet) for a 3
-- h1：battery formation: current display disagrees with (retrofit)
+- h1：battery formation: current display disagrees (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1750-451.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- 词数：944；图片：3
 
 ## /news/maint/maint-cu-1472-6591.html
-- title（60）：Cu/Zn electrowinning: cabinet over-temperature or (retrofit)
+- title（57）：Cu/Zn electrowinning: cabinet over-temperature (retrofit)
 - description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 32,800 A at 200 V (1000 kW × 7 cabine
-- h1：Cu/Zn electrowinning: cabinet over-temperature or (retrofit)
+- h1：Cu/Zn electrowinning: cabinet over-temperature (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1472-6591.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- 词数：940；图片：3
 
 ## /news/maint/maint-battery-1327-7257.html
 - title（52）：battery formation: low DC voltage with rising ripple
@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2355；图片：3
+- 词数：2348；图片：3
 
 ## /news/maint/maint-plating-2185-2420.html
 - title（50）：2000 A 18 V IGBT water-cooled for plastics plating
@@ -433,13 +433,13 @@
 - 词数：946；图片：3
 
 ## /news/maint/maint-cu-1487-1174.html
-- title（53）：Cu/Zn electrowinning: reversing faults and (retrofit)
+- title（49）：Cu/Zn electrowinning: reversing faults (retrofit)
 - description（149）：copper and zinc electrowinning — reversing faults and shoot-through alarms (legacy rectifier retrofit): 15,400 A at 200 V (800 kW × 4 cabinets (3,200
-- h1：Cu/Zn electrowinning: reversing faults and (retrofit)
+- h1：Cu/Zn electrowinning: reversing faults (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1487-1174.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：935；图片：3
 
 ## /news/maint/maint-foil-3746-7546.html
 - title（62）：20000 A 15 V SCR phase-control for copper foil (8,100 A / 6 V)
@@ -955,13 +955,13 @@
 - 词数：933；图片：3
 
 ## /news/maint/maint-pcb-1642-451.html
-- title（54）：PCB plating: current display disagrees with (retrofit)
+- title（49）：PCB plating: current display disagrees (retrofit)
 - description（150）：PCB copper plating — current display disagrees with measurement (legacy rectifier retrofit): 5,300 A at 18 V (100 kW single cabinet) for a 1514 dm² lo
-- h1：PCB plating: current display disagrees with (retrofit)
+- h1：PCB plating: current display disagrees (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1642-451.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：935；图片：3
 
 ## /news/maint/maint-foil-1798-3059.html
 - title（51）：copper foil: fan noise and dust build-up (retrofit)
@@ -1474,7 +1474,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2320；图片：3
+- 词数：2316；图片：3
 
 ## /news/maint/maint-foil-3214-6764.html
 - title（54）：500 A 15 V SCR phase-control for electroforming: fault
@@ -1504,13 +1504,13 @@
 - 词数：937；图片：3
 
 ## /news/maint/maint-alu-1822-6414.html
-- title（56）：Al smelting: current display disagrees with (multi-tank)
+- title（51）：Al smelting: current display disagrees (multi-tank)
 - description（150）：aluminium smelting — current display disagrees with measurement (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in tot
-- h1：Al smelting: current display disagrees with (multi-tank)
+- h1：Al smelting: current display disagrees (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1822-6414.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：932；图片：3
 
 ## /news/maint/maint-plating-1142-4339.html
 - title（62）：plating: output current will not rise - Rectifier Power Supply
@@ -1693,13 +1693,13 @@
 - 词数：914；图片：3
 
 ## /news/maint/maint-alu-1437-451.html
-- title（54）：Al smelting: current display disagrees with (retrofit)
+- title（49）：Al smelting: current display disagrees (retrofit)
 - description（150）：aluminium smelting — current display disagrees with measurement (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in to
-- h1：Al smelting: current display disagrees with (retrofit)
+- h1：Al smelting: current display disagrees (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1437-451.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：942；图片：3
 
 ## /news/maint/maint-plating-3252-6541.html
 - title（62）：5000 A 12 V IGBT water-cooled for hard chrome: fault checklist
@@ -1720,13 +1720,13 @@
 - 词数：1894；图片：3
 
 ## /news/maint/maint-h2-1921-9682.html
-- title（50）：H2 electrolysis: reversing faults and (multi-tank)
+- title（46）：H2 electrolysis: reversing faults (multi-tank)
 - description（150）：water electrolysis for hydrogen — reversing faults and shoot-through alarms (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000
-- h1：H2 electrolysis: reversing faults and (multi-tank)
+- h1：H2 electrolysis: reversing faults (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1921-9682.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- 词数：933；图片：3
 
 ## /news/maint/maint-alu-1452-3059.html
 - title（51）：Al smelting: fan noise and dust build-up (retrofit)
@@ -1747,13 +1747,13 @@
 - 词数：913；图片：3
 
 ## /news/maint/maint-plating-1945-6414.html
-- title（52）：plating: current display disagrees with (multi-tank)
+- title（47）：plating: current display disagrees (multi-tank)
 - description（150）：hardware electroplating — current display disagrees with measurement (multi-tank parallel line): 5,900 A at 12 V (75 kW single cabinet) for a 1465 dm²
-- h1：plating: current display disagrees with (multi-tank)
+- h1：plating: current display disagrees (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1945-6414.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：931；图片：3
 
 ## /news/maint/maint-ec-3525-6428.html
 - title（48）：1500 A 80 V SCR phase-control for hard anodising
@@ -1960,7 +1960,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2176；图片：3
+- 词数：2168；图片：3
 
 ## /news/maint/maint-foil-1782-7921.html
 - title（61）：copper foil: poor current sharing between parallel (retrofit)
@@ -2008,13 +2008,13 @@
 - 词数：937；图片：3
 
 ## /news/maint/maint-battery-1754-1174.html
-- title（50）：battery formation: reversing faults and (retrofit)
+- title（46）：battery formation: reversing faults (retrofit)
 - description（149）：battery formation and cycling — reversing faults and shoot-through alarms (legacy rectifier retrofit): 100 A at 300 V (30 kW single cabinet) for a 62
-- h1：battery formation: reversing faults and (retrofit)
+- h1：battery formation: reversing faults (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1754-1174.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- 词数：942；图片：3
 
 ## /news/maint/maint-foil-1367-4339.html
 - title（41）：copper foil: output current will not rise
@@ -2206,13 +2206,13 @@
 - 词数：933；图片：3
 
 ## /news/maint/maint-cu-1032-9016.html
-- title（52）：Cu/Zn electrowinning: current display disagrees with
+- title（47）：Cu/Zn electrowinning: current display disagrees
 - description（149）：copper and zinc electrowinning — current display disagrees with measurement: 20,200 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 64 m²
-- h1：Cu/Zn electrowinning: current display disagrees with
+- h1：Cu/Zn electrowinning: current display disagrees
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1032-9016.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：931；图片：3
 
 ## /news/maint/maint-plating-3322-7664.html
 - title（53）：1500 A 12 V high-frequency switching (6,100 A / 12 V)
@@ -2302,7 +2302,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2112；图片：3
+- 词数：2111；图片：3
 
 ## /news/maint/maint-anodizing-1658-3148.html
 - title（50）：anodising: output current will not rise (retrofit)
@@ -2341,13 +2341,13 @@
 - 词数：936；图片：3
 
 ## /news/maint/maint-cu-1850-1281.html
-- title（62）：Cu/Zn electrowinning: cabinet over-temperature or (multi-tank)
+- title（59）：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
 - description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature (multi-tank parallel line): 59,800 A at 200 V (1000 kW × 12 cabine
-- h1：Cu/Zn electrowinning: cabinet over-temperature or (multi-tank)
+- h1：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1850-1281.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- 词数：940；图片：3
 
 ## /news/maint/maint-cu-1858-6414.html
 - title（60）：Cu/Zn electrowinning: current display disagrees (multi-tank)
@@ -2503,13 +2503,13 @@
 - 词数：944；图片：3
 
 ## /news/maint/maint-cu-1862-9682.html
-- title（55）：Cu/Zn electrowinning: reversing faults and (multi-tank)
+- title（51）：Cu/Zn electrowinning: reversing faults (multi-tank)
 - description（149）：copper and zinc electrowinning — reversing faults and shoot-through alarms (multi-tank parallel line): 35,900 A at 200 V (1000 kW × 8 cabinets (8,000
-- h1：Cu/Zn electrowinning: reversing faults and (multi-tank)
+- h1：Cu/Zn electrowinning: reversing faults (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1862-9682.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：935；图片：3
 
 ## /news/maint/page-3.html
 - title（48）：Fault &amp; Maintenance - page 3 - Nenghua Power
@@ -2944,13 +2944,13 @@
 - 词数：929；图片：3
 
 ## /news/guide/guide-battery-1808-7001.html
-- title（56）：battery formation rectifier: pulse number and (retrofit)
+- title（52）：battery formation rectifier: pulse number (retrofit)
 - description（150）：battery formation and cycling — pulse number and ripple (legacy rectifier retrofit): 200 A at 300 V (75 kW single cabinet) for a 80 通道 load at 0.1, wi
-- h1：battery formation rectifier: pulse number and (retrofit)
+- h1：battery formation rectifier: pulse number (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1808-7001.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：959；图片：3
+- 词数：957；图片：3
 
 ## /news/guide/guide-ec-3510-8873.html
 - title（62）：2000 A 60 V SCR phase-control for hard anodising: sizing notes
@@ -3562,7 +3562,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-46.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2135；图片：3
+- 词数：2133；图片：3
 
 ## /news/guide/guide-pcb-1969-7593.html
 - title（54）：800 A 18 V high-frequency switching for PCB plating #3

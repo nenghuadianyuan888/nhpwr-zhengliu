@@ -4276,13 +4276,13 @@
 - 词数：921；图片：3
 
 ## /news/guide/guide-cu-1916-6064.html
-- title（61）：Cu/Zn electrowinning rectifier: pulse number and (multi-tank)
+- title（57）：Cu/Zn electrowinning rectifier: pulse number (multi-tank)
 - description（150）：copper and zinc electrowinning — pulse number and ripple (multi-tank parallel line): 54,200 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) fo
-- h1：Cu/Zn electrowinning rectifier: pulse number and (multi-tank)
+- h1：Cu/Zn electrowinning rectifier: pulse number (multi-tank)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1916-6064.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
+- 词数：960；图片：3
 
 ## /news/guide/guide-anodizing-3841-1856.html
 - title（54）：5000 A 24 V IGBT water-cooled for profile anodising #6

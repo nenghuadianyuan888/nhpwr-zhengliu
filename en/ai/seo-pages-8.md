@@ -46,13 +46,13 @@
 - 词数：944；图片：3
 
 ## /news/guide/guide-cu-1520-7001.html
-- title（59）：Cu/Zn electrowinning rectifier: pulse number and (retrofit)
+- title（55）：Cu/Zn electrowinning rectifier: pulse number (retrofit)
 - description（150）：copper and zinc electrowinning — pulse number and ripple (legacy rectifier retrofit): 37,800 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for
-- h1：Cu/Zn electrowinning rectifier: pulse number and (retrofit)
+- h1：Cu/Zn electrowinning rectifier: pulse number (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1520-7001.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
+- 词数：960；图片：3
 
 ## /news/guide/guide-pcb-1230-3792.html
 - title（60）：PCB plating rectifier: power margin - Rectifier Power Supply
@@ -1711,13 +1711,13 @@
 - 词数：932；图片：3
 
 ## /news/guide/guide-cu-1555-8455.html
-- title（57）：Cu/Zn electrowinning rectifier: efficiency and (retrofit)
+- title（53）：Cu/Zn electrowinning rectifier: efficiency (retrofit)
 - description（150）：copper and zinc electrowinning — efficiency and power factor (legacy rectifier retrofit): 14,200 A at 200 V (1000 kW × 3 cabinets (3,000 kW in total))
-- h1：Cu/Zn electrowinning rectifier: efficiency and (retrofit)
+- h1：Cu/Zn electrowinning rectifier: efficiency (retrofit)
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1555-8455.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- 词数：953；图片：3
 
 ## /news/guide/guide-battery-6472-7757.html
 - title（44）：72 V 150 A battery charger for photovoltaics

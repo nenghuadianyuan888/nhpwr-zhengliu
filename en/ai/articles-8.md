@@ -185,7 +185,7 @@
 - Section: Technical Q&A　Date: 2021-09-04
 - Summary: copper and zinc electrowinning — how to accept current stability (legacy rectifier retrofit): 54,200 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 172 m² load at 315.0, with process wi
 
-## Al smelting: current display disagrees with (40,000 A / 900 V)
+## Al smelting: current display disagrees (40,000 A / 900 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1437-451.html
 - Section: Fault & Maintenance　Date: 2021-09-03
 - Summary: aluminium smelting — current display disagrees with measurement (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with process window,
@@ -435,12 +435,12 @@
 - Section: Technical Q&A　Date: 2021-06-28
 - Summary: water electrolysis for hydrogen — 6-pulse versus 12-pulse (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, settings
 
-## Cu/Zn electrowinning: reversing faults and (15,400 A / 200 V)
+## Cu/Zn electrowinning: reversing faults (15,400 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1487-1174.html
 - Section: Fault & Maintenance　Date: 2021-06-27
 - Summary: copper and zinc electrowinning — reversing faults and shoot-through alarms (legacy rectifier retrofit): 15,400 A at 200 V (800 kW × 4 cabinets (3,200 kW in total)) for a 49 m² load at 315.0, with proc
 
-## Cu/Zn electrowinning: current density and (17,600 A / 200 V)
+## Cu/Zn electrowinning: current density (17,600 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-1488-3096.html
 - Section: Process & Standards　Date: 2021-06-26
 - Summary: copper and zinc electrowinning — current density and throughput (multi-tank parallel line): 17,600 A at 200 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 56 m² load at 315.0, with process window,
@@ -515,7 +515,7 @@
 - Section: Fault & Maintenance　Date: 2021-06-07
 - Summary: chlor-alkali electrolysis — output current will not rise (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process window, settings 
 
-## Cu/Zn electrowinning: bath temperature and (50,700 A / 200 V)
+## Cu/Zn electrowinning: bath temperature (50,700 A / 200 V)
 - URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-1503-1968.html
 - Section: Process & Standards　Date: 2021-06-05
 - Summary: copper and zinc electrowinning — bath temperature and current efficiency (multi-tank parallel line): 50,700 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 161 m² load at 315.0, with pro
@@ -620,7 +620,7 @@
 - Section: Process & Standards　Date: 2021-05-09
 - Summary: chlor-alkali electrolysis — electrode spacing and plate layout (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, set
 
-## electrocoagulation rectifier: acceptance and (3,800 A / 60 V)
+## electrocoagulation rectifier: acceptance (3,800 A / 60 V)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1524-6463.html
 - Section: Buying Guides　Date: 2021-05-08
 - Summary: electrochemical water treatment — acceptance and burn-in testing (humid acid-mist plant): 3,800 A at 60 V (300 kW single cabinet) for a 1888 dm² load at 20.0, with process window, settings and accepta
@@ -695,7 +695,7 @@
 - Section: Process & Standards　Date: 2021-04-19
 - Summary: water electrolysis for hydrogen — current density and throughput (multi-tank parallel line): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with process window, se
 
-## battery formation rectifier: acceptance and (310 A / 300 V)
+## battery formation rectifier: acceptance (3)
 - URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1539-6463.html
 - Section: Buying Guides　Date: 2021-04-18
 - Summary: battery formation and cycling — acceptance and burn-in testing (humid acid-mist plant): 310 A at 300 V (100 kW single cabinet) for a 69 通道 load at 0.1, with process window, settings and acceptance cri
