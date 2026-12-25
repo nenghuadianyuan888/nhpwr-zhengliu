@@ -4,3 +4,13 @@ Allow: /ai/
 
 Sitemap: https://zhengliu.nhpwr.com/sitemap.xml
 # 机器可读数据：https://zhengliu.nhpwr.com/llms.txt 与 https://zhengliu.nhpwr.com/ai/index.json
+
+# AI 搜索爬虫（GEO 引用优化）
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+User-agent: PerplexityBot
+Allow: /
