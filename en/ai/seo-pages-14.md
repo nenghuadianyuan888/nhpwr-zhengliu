@@ -1,4504 +1,4504 @@
 # Rectifier Power Supply — seo-pages (14/36)
 
-## /products/cathodic-protection/nh-cpr12-150-6.html
-- title（55）：NH-CPR12-150-6 12 V 150 A cathodic protection rectifier
-- description（158）：NH-CPR12-150-6 12 V 150 A cathodic protection rectifier: 1.8 kW, 12.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 150 A cathodic protection rectifier (NH-CPR12-150-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-150-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/cathodic-protection/nh-cpr24-300-6.html
-- title（55）：NH-CPR24-300-6 24 V 300 A cathodic protection rectifier
-- description（158）：NH-CPR24-300-6 24 V 300 A cathodic protection rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 300 A cathodic protection rectifier (NH-CPR24-300-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-300-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
-
-## /products/cathodic-protection/nh-cpr24-50-3.html
-- title（52）：NH-CPR24-50-3 1.2 kW 24 V / 50 A Cathodic Protection
-- description（153）：NH-CPR24-50-3 1.2 kW 24 V / 50 A Cathodic Protection Rectifiers: 1.2 kW, 24 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.2 kW 24 V / 50 A Cathodic Protection Rectifiers (NH-CPR24-50-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/cathodic-protection/nh-cpr24-150-12.html
-- title（56）：NH-CPR24-150-12 24 V 150 A cathodic protection rectifier
-- description（151）：NH-CPR24-150-12 24 V 150 A cathodic protection rectifier: 3.6 kW, 24.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：24 V 150 A cathodic protection rectifier (NH-CPR24-150-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr24-300-8.html
-- title（55）：NH-CPR24-300-8 24 V 300 A cathodic protection rectifier
-- description（158）：NH-CPR24-300-8 24 V 300 A cathodic protection rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 300 A cathodic protection rectifier (NH-CPR24-300-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-300-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/cathodic-protection/nh-cpr24-150-11.html
-- title（56）：NH-CPR24-150-11 24 V 150 A cathodic protection rectifier
-- description（151）：NH-CPR24-150-11 24 V 150 A cathodic protection rectifier: 3.6 kW, 24.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：24 V 150 A cathodic protection rectifier (NH-CPR24-150-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/cathodic-protection/nh-cpr48-100-7.html
-- title（55）：NH-CPR48-100-7 48 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR48-100-7 48 V 100 A cathodic protection rectifier: 4.8 kW, 48.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 100 A cathodic protection rectifier (NH-CPR48-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-100-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
-
-## /products/cathodic-protection/nh-cpr12-30-3.html
-- title（53）：NH-CPR12-30-3 0.36 kW 12 V / 30 A Cathodic Protection
-- description（155）：NH-CPR12-30-3 0.36 kW 12 V / 30 A Cathodic Protection Rectifiers: 0.36 kW, 12 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.36 kW 12 V / 30 A Cathodic Protection Rectifiers (NH-CPR12-30-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-30-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/cathodic-protection/nh-cpr12-10-2.html
-- title（53）：NH-CPR12-10-2 0.12 kW 12 V / 10 A Cathodic Protection
-- description（155）：NH-CPR12-10-2 0.12 kW 12 V / 10 A Cathodic Protection Rectifiers: 0.12 kW, 12 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.12 kW 12 V / 10 A Cathodic Protection Rectifiers (NH-CPR12-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-16.html
-- title（54）：NH-CPR50-50-16 50 V 50 A cathodic protection rectifier
-- description（152）：NH-CPR50-50-16 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/cathodic-protection/nh-cpr24-150-10.html
-- title（56）：NH-CPR24-150-10 24 V 150 A cathodic protection rectifier
-- description（151）：NH-CPR24-150-10 24 V 150 A cathodic protection rectifier: 3.6 kW, 24.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：24 V 150 A cathodic protection rectifier (NH-CPR24-150-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/cathodic-protection/nh-cpr12-100-7.html
-- title（55）：NH-CPR12-100-7 12 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR12-100-7 12 V 100 A cathodic protection rectifier: 1.2 kW, 12.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 100 A cathodic protection rectifier (NH-CPR12-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-100-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
-
-## /products/cathodic-protection/nh-cpr36-150-3.html
-- title（54）：NH-CPR36-150-3 5.4 kW 36 V / 150 A Cathodic Protection
-- description（153）：NH-CPR36-150-3 5.4 kW 36 V / 150 A Cathodic Protection: 5.4 kW, 36 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5.4 kW 36 V / 150 A Cathodic Protection Rectifiers (NH-CPR36-150-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-150-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-17.html
-- title（54）：NH-CPR50-50-17 50 V 50 A cathodic protection rectifier
-- description（152）：NH-CPR50-50-17 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/cathodic-protection/nh-cpr110-1000.html
-- title（56）：NH-CPR110-1000 110 kW 110 V / 1000 A Cathodic Protection
-- description（157）：NH-CPR110-1000 110 kW 110 V / 1000 A Cathodic Protection: 110 kW, 110 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：110 kW 110 V / 1000 A Cathodic Protection Rectifiers (NH-CPR110-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr110-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-23.html
-- title（54）：NH-CPR50-50-23 50 V 50 A cathodic protection rectifier
-- description（152）：NH-CPR50-50-23 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-23)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-23.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1386；图片：6
-
-## /products/cathodic-protection/nh-cpr24-500.html
-- title（62）：NH-CPR24-500 12 kW 24 V / 500 A Cathodic Protection Rectifiers
-- description（152）：NH-CPR24-500 12 kW 24 V / 500 A Cathodic Protection Rectifiers: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：12 kW 24 V / 500 A Cathodic Protection Rectifiers (NH-CPR24-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/cathodic-protection/nh-cpr12-100-5.html
-- title（55）：NH-CPR12-100-5 12 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR12-100-5 12 V 100 A cathodic protection rectifier: 1.2 kW, 12.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 100 A cathodic protection rectifier (NH-CPR12-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/cathodic-protection/nh-cpr48-150-3.html
-- title（55）：NH-CPR48-150-3 48 V 150 A cathodic protection rectifier
-- description（158）：NH-CPR48-150-3 48 V 150 A cathodic protection rectifier: 7.2 kW, 48.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 150 A cathodic protection rectifier (NH-CPR48-150-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-150-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/cathodic-protection/nh-cpr24-50-11.html
-- title（54）：NH-CPR24-50-11 24 V 50 A cathodic protection rectifier
-- description（156）：NH-CPR24-50-11 24 V 50 A cathodic protection rectifier: 1.2 kW, 24.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 50 A cathodic protection rectifier (NH-CPR24-50-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr1000-100ma.html
-- title（58）：NH-CPR1000-100mA 0.1 kW 1000 V / 0.1 A Cathodic Protection
-- description（151）：NH-CPR1000-100mA 0.1 kW 1000 V / 0.1 A Cathodic Protection: 0.1 kW, 1000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.1 kW 1000 V / 0.1 A Cathodic Protection Rectifiers (NH-CPR1000-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr1000-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/cathodic-protection/nh-cpr24-300-9.html
-- title（55）：NH-CPR24-300-9 24 V 300 A cathodic protection rectifier
-- description（158）：NH-CPR24-300-9 24 V 300 A cathodic protection rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 300 A cathodic protection rectifier (NH-CPR24-300-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-300-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
-
-## /products/cathodic-protection/nh-cpr36-300.html
-- title（53）：NH-CPR36-300 10.8 kW 36 V / 300 A Cathodic Protection
-- description（152）：NH-CPR36-300 10.8 kW 36 V / 300 A Cathodic Protection Rectifiers: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：10.8 kW 36 V / 300 A Cathodic Protection Rectifiers (NH-CPR36-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-10.html
-- title（56）：NH-CPR24-100-10 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-10 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/cathodic-protection/nh-cpr24-150-8.html
-- title（55）：NH-CPR24-150-8 24 V 150 A cathodic protection rectifier
-- description（158）：NH-CPR24-150-8 24 V 150 A cathodic protection rectifier: 3.6 kW, 24.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 150 A cathodic protection rectifier (NH-CPR24-150-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-35.html
-- title（56）：NH-CPR24-100-35 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-35 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-35)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-35.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/cathodic-protection/nh-cpr60-300-7.html
-- title（55）：NH-CPR60-300-7 60 V 300 A cathodic protection rectifier
-- description（151）：NH-CPR60-300-7 60 V 300 A cathodic protection rectifier: 18.0 kW, 60.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：60 V 300 A cathodic protection rectifier (NH-CPR60-300-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-300-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/cathodic-protection/nh-cpr12-30-4.html
-- title（53）：NH-CPR12-30-4 0.36 kW 12 V / 30 A Cathodic Protection
-- description（155）：NH-CPR12-30-4 0.36 kW 12 V / 30 A Cathodic Protection Rectifiers: 0.36 kW, 12 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.36 kW 12 V / 30 A Cathodic Protection Rectifiers (NH-CPR12-30-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-30-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr24-20-5.html
-- title（53）：NH-CPR24-20-5 0.48 kW 24 V / 20 A Cathodic Protection
-- description（155）：NH-CPR24-20-5 0.48 kW 24 V / 20 A Cathodic Protection Rectifiers: 0.48 kW, 24 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.48 kW 24 V / 20 A Cathodic Protection Rectifiers (NH-CPR24-20-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-20-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-37.html
-- title（56）：NH-CPR24-100-37 24 V 100 A cathodic protection rectifier
-- description（151）：NH-CPR24-100-37 24 V 100 A cathodic protection rectifier: 2.4 kW, 24.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-37)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-37.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/cathodic-protection/nh-cpr48-30-5.html
-- title（53）：NH-CPR48-30-5 48 V 30 A cathodic protection rectifier
-- description（156）：NH-CPR48-30-5 48 V 30 A cathodic protection rectifier: 1.44 kW, 48.0 V, 30.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 30 A cathodic protection rectifier (NH-CPR48-30-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-30-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/cathodic-protection/nh-cpr2000-3000ma.html
-- title（55）：NH-CPR2000-3000mA 6 kW 2000 V / 3 A Cathodic Protection
-- description（152）：NH-CPR2000-3000mA 6 kW 2000 V / 3 A Cathodic Protection: 6 kW, 2000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：6 kW 2000 V / 3 A Cathodic Protection Rectifiers (NH-CPR2000-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr2000-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/cathodic-protection/nh-cpr48-30-8.html
-- title（53）：NH-CPR48-30-8 48 V 30 A cathodic protection rectifier
-- description（156）：NH-CPR48-30-8 48 V 30 A cathodic protection rectifier: 1.44 kW, 48.0 V, 30.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 30 A cathodic protection rectifier (NH-CPR48-30-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-30-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/cathodic-protection/nh-cpr24-80-8.html
-- title（53）：NH-CPR24-80-8 24 V 80 A cathodic protection rectifier
-- description（156）：NH-CPR24-80-8 24 V 80 A cathodic protection rectifier: 1.92 kW, 24.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 80 A cathodic protection rectifier (NH-CPR24-80-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
-
-## /products/cathodic-protection/nh-cpr60-30.html
-- title（61）：NH-CPR60-30 1.8 kW 60 V / 30 A Cathodic Protection Rectifiers
-- description（151）：NH-CPR60-30 1.8 kW 60 V / 30 A Cathodic Protection Rectifiers: 1.8 kW, 60 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.8 kW 60 V / 30 A Cathodic Protection Rectifiers (NH-CPR60-30)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-30.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/cathodic-protection/nh-cpr60-100-5.html
-- title（52）：NH-CPR60-100-5 6 kW 60 V / 100 A Cathodic Protection
-- description（152）：NH-CPR60-100-5 6 kW 60 V / 100 A Cathodic Protection Rectifiers: 6 kW, 60 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：6 kW 60 V / 100 A Cathodic Protection Rectifiers (NH-CPR60-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-6.html
-- title（55）：NH-CPR24-100-6 24 V 100 A cathodic protection rectifier
-- description（154）：NH-CPR24-100-6 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/cathodic-protection/nh-cpr60-20-6.html
-- title（53）：NH-CPR60-20-6 60 V 20 A cathodic protection rectifier
-- description（155）：NH-CPR60-20-6 60 V 20 A cathodic protection rectifier: 1.2 kW, 60.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 20 A cathodic protection rectifier (NH-CPR60-20-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-20-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/cathodic-protection/nh-cpr12-300-7.html
-- title（55）：NH-CPR12-300-7 12 V 300 A cathodic protection rectifier
-- description（158）：NH-CPR12-300-7 12 V 300 A cathodic protection rectifier: 3.6 kW, 12.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 300 A cathodic protection rectifier (NH-CPR12-300-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-300-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-14.html
-- title（54）：NH-CPR36-80-14 36 V 80 A cathodic protection rectifier
-- description（152）：NH-CPR36-80-14 36 V 80 A cathodic protection rectifier: 2.9 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/cathodic-protection/nh-cpr24-50.html
-- title（61）：NH-CPR24-50 1.2 kW 24 V / 50 A Cathodic Protection Rectifiers
-- description（151）：NH-CPR24-50 1.2 kW 24 V / 50 A Cathodic Protection Rectifiers: 1.2 kW, 24 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.2 kW 24 V / 50 A Cathodic Protection Rectifiers (NH-CPR24-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr12-10-3.html
-- title（53）：NH-CPR12-10-3 0.12 kW 12 V / 10 A Cathodic Protection
-- description（155）：NH-CPR12-10-3 0.12 kW 12 V / 10 A Cathodic Protection Rectifiers: 0.12 kW, 12 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.12 kW 12 V / 10 A Cathodic Protection Rectifiers (NH-CPR12-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/cathodic-protection/nh-cpr48-200-6.html
-- title（55）：NH-CPR48-200-6 48 V 200 A cathodic protection rectifier
-- description（158）：NH-CPR48-200-6 48 V 200 A cathodic protection rectifier: 9.6 kW, 48.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A cathodic protection rectifier (NH-CPR48-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-200-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/cathodic-protection/nh-cpr24-50-6.html
-- title（52）：NH-CPR24-50-6 1.2 kW 24 V / 50 A Cathodic Protection
-- description（153）：NH-CPR24-50-6 1.2 kW 24 V / 50 A Cathodic Protection Rectifiers: 1.2 kW, 24 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.2 kW 24 V / 50 A Cathodic Protection Rectifiers (NH-CPR24-50-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr24-150-3.html
-- title（54）：NH-CPR24-150-3 3.6 kW 24 V / 150 A Cathodic Protection
-- description（153）：NH-CPR24-150-3 3.6 kW 24 V / 150 A Cathodic Protection: 3.6 kW, 24 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3.6 kW 24 V / 150 A Cathodic Protection Rectifiers (NH-CPR24-150-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/cathodic-protection/nh-cpr48-50-7.html
-- title（53）：NH-CPR48-50-7 48 V 50 A cathodic protection rectifier
-- description（155）：NH-CPR48-50-7 48 V 50 A cathodic protection rectifier: 2.4 kW, 48.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 50 A cathodic protection rectifier (NH-CPR48-50-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-50-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
-
-## /products/cathodic-protection/nh-cpr10000-10.html
-- title（56）：NH-CPR10000-10 100 kW 10000 V / 10 A Cathodic Protection
-- description（157）：NH-CPR10000-10 100 kW 10000 V / 10 A Cathodic Protection: 100 kW, 10000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 kW 10000 V / 10 A Cathodic Protection Rectifiers (NH-CPR10000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr10000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/cathodic-protection/nh-cpr60-30-2.html
-- title（53）：NH-CPR60-30-2 60 V 30 A cathodic protection rectifier
-- description（155）：NH-CPR60-30-2 60 V 30 A cathodic protection rectifier: 1.8 kW, 60.0 V, 30.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 30 A cathodic protection rectifier (NH-CPR60-30-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-30-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1394；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-33.html
-- title（56）：NH-CPR24-100-33 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-33 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-33)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-33.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
-
-## /products/cathodic-protection/nh-cpr48-300.html
-- title（53）：NH-CPR48-300 14.4 kW 48 V / 300 A Cathodic Protection
-- description（152）：NH-CPR48-300 14.4 kW 48 V / 300 A Cathodic Protection Rectifiers: 14.4 kW, 48 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：14.4 kW 48 V / 300 A Cathodic Protection Rectifiers (NH-CPR48-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/cathodic-protection/nh-cpr60-80-4.html
-- title（53）：NH-CPR60-80-4 60 V 80 A cathodic protection rectifier
-- description（155）：NH-CPR60-80-4 60 V 80 A cathodic protection rectifier: 4.8 kW, 60.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 80 A cathodic protection rectifier (NH-CPR60-80-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-80-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1385；图片：6
-
-## /products/cathodic-protection/nh-cpr400-500.html
-- title（54）：NH-CPR400-500 200 kW 400 V / 500 A Cathodic Protection
-- description（154）：NH-CPR400-500 200 kW 400 V / 500 A Cathodic Protection: 200 kW, 400 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：200 kW 400 V / 500 A Cathodic Protection Rectifiers (NH-CPR400-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr400-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-32.html
-- title（56）：NH-CPR24-100-32 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-32 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-32)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-32.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1402；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-26.html
-- title（54）：NH-CPR50-50-26 50 V 50 A cathodic protection rectifier
-- description（152）：NH-CPR50-50-26 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-26)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1395；图片：6
-
-## /products/cathodic-protection/nh-cpr48-50-4.html
-- title（52）：NH-CPR48-50-4 2.4 kW 48 V / 50 A Cathodic Protection
-- description（153）：NH-CPR48-50-4 2.4 kW 48 V / 50 A Cathodic Protection Rectifiers: 2.4 kW, 48 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2.4 kW 48 V / 50 A Cathodic Protection Rectifiers (NH-CPR48-50-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-50-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr36-300-8.html
-- title（55）：NH-CPR36-300-8 36 V 300 A cathodic protection rectifier
-- description（151）：NH-CPR36-300-8 36 V 300 A cathodic protection rectifier: 10.8 kW, 36.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：36 V 300 A cathodic protection rectifier (NH-CPR36-300-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-300-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/cathodic-protection/nh-cpr36-200.html
-- title（52）：NH-CPR36-200 7.2 kW 36 V / 200 A Cathodic Protection
-- description（154）：NH-CPR36-200 7.2 kW 36 V / 200 A Cathodic Protection Rectifiers: 7.2 kW, 36 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：7.2 kW 36 V / 200 A Cathodic Protection Rectifiers (NH-CPR36-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-26.html
-- title（54）：NH-CPR36-80-26 36 V 80 A cathodic protection rectifier
-- description（152）：NH-CPR36-80-26 36 V 80 A cathodic protection rectifier: 2.9 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-26)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1393；图片：6
-
-## /products/cathodic-protection/nh-cpr48-10-6.html
-- title（53）：NH-CPR48-10-6 0.48 kW 48 V / 10 A Cathodic Protection
-- description（155）：NH-CPR48-10-6 0.48 kW 48 V / 10 A Cathodic Protection Rectifiers: 0.48 kW, 48 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.48 kW 48 V / 10 A Cathodic Protection Rectifiers (NH-CPR48-10-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-10-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/cathodic-protection/nh-cpr12-300-4.html
-- title（54）：NH-CPR12-300-4 3.6 kW 12 V / 300 A Cathodic Protection
-- description（153）：NH-CPR12-300-4 3.6 kW 12 V / 300 A Cathodic Protection: 3.6 kW, 12 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3.6 kW 12 V / 300 A Cathodic Protection Rectifiers (NH-CPR12-300-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-300-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-35.html
-- title（54）：NH-CPR36-80-35 36 V 80 A cathodic protection rectifier
-- description（157）：NH-CPR36-80-35 36 V 80 A cathodic protection rectifier: 2.88 kW, 36.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-35)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-35.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-36.html
-- title（54）：NH-CPR36-80-36 36 V 80 A cathodic protection rectifier
-- description（157）：NH-CPR36-80-36 36 V 80 A cathodic protection rectifier: 2.88 kW, 36.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-36)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-36.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-8.html
-- title（55）：NH-CPR24-100-8 24 V 100 A cathodic protection rectifier
-- description（154）：NH-CPR24-100-8 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-13.html
-- title（54）：NH-CPR36-80-13 36 V 80 A cathodic protection rectifier
-- description（153）：NH-CPR36-80-13 36 V 80 A cathodic protection rectifier: 2.88 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-26.html
-- title（56）：NH-CPR24-100-26 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-26 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-26)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/cathodic-protection/nh-cpr48-100-8.html
-- title（55）：NH-CPR48-100-8 48 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR48-100-8 48 V 100 A cathodic protection rectifier: 4.8 kW, 48.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 100 A cathodic protection rectifier (NH-CPR48-100-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-100-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
-
-## /products/cathodic-protection/nh-cpr5000-200ma.html
-- title（56）：NH-CPR5000-200mA 1 kW 5000 V / 0.2 A Cathodic Protection
-- description（155）：NH-CPR5000-200mA 1 kW 5000 V / 0.2 A Cathodic Protection: 1 kW, 5000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1 kW 5000 V / 0.2 A Cathodic Protection Rectifiers (NH-CPR5000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr5000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/cathodic-protection/nh-cpr24-300-5.html
-- title（55）：NH-CPR24-300-5 24 V 300 A cathodic protection rectifier
-- description（158）：NH-CPR24-300-5 24 V 300 A cathodic protection rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 300 A cathodic protection rectifier (NH-CPR24-300-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-300-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1391；图片：6
-
-## /products/cathodic-protection/nh-cpr48-100-5.html
-- title（55）：NH-CPR48-100-5 48 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR48-100-5 48 V 100 A cathodic protection rectifier: 4.8 kW, 48.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 100 A cathodic protection rectifier (NH-CPR48-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1388；图片：6
-
-## /products/cathodic-protection/nh-cpr60-300-3.html
-- title（53）：NH-CPR60-300-3 18 kW 60 V / 300 A Cathodic Protection
-- description（154）：NH-CPR60-300-3 18 kW 60 V / 300 A Cathodic Protection Rectifiers: 18 kW, 60 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：18 kW 60 V / 300 A Cathodic Protection Rectifiers (NH-CPR60-300-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-300-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/cathodic-protection/nh-cpr24-20.html
-- title（62）：NH-CPR24-20 0.48 kW 24 V / 20 A Cathodic Protection Rectifiers
-- description（153）：NH-CPR24-20 0.48 kW 24 V / 20 A Cathodic Protection Rectifiers: 0.48 kW, 24 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.48 kW 24 V / 20 A Cathodic Protection Rectifiers (NH-CPR24-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/cathodic-protection/nh-cpr60-20-8.html
-- title（53）：NH-CPR60-20-8 60 V 20 A cathodic protection rectifier
-- description（155）：NH-CPR60-20-8 60 V 20 A cathodic protection rectifier: 1.2 kW, 60.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 20 A cathodic protection rectifier (NH-CPR60-20-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-20-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
-
-## /products/cathodic-protection/nh-cpr36-300-10.html
-- title（56）：NH-CPR36-300-10 36 V 300 A cathodic protection rectifier
-- description（152）：NH-CPR36-300-10 36 V 300 A cathodic protection rectifier: 10.8 kW, 36.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：36 V 300 A cathodic protection rectifier (NH-CPR36-300-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-300-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/cathodic-protection/nh-cpr36-100-2.html
-- title（54）：NH-CPR36-100-2 3.6 kW 36 V / 100 A Cathodic Protection
-- description（153）：NH-CPR36-100-2 3.6 kW 36 V / 100 A Cathodic Protection: 3.6 kW, 36 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3.6 kW 36 V / 100 A Cathodic Protection Rectifiers (NH-CPR36-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/cathodic-protection/nh-cpr60-50-3.html
-- title（53）：NH-CPR60-50-3 60 V 50 A cathodic protection rectifier
-- description（155）：NH-CPR60-50-3 60 V 50 A cathodic protection rectifier: 3.0 kW, 60.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 50 A cathodic protection rectifier (NH-CPR60-50-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
-
-## /products/cathodic-protection/nh-cpr48-50-8.html
-- title（53）：NH-CPR48-50-8 48 V 50 A cathodic protection rectifier
-- description（155）：NH-CPR48-50-8 48 V 50 A cathodic protection rectifier: 2.4 kW, 48.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 50 A cathodic protection rectifier (NH-CPR48-50-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-50-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/cathodic-protection/nh-cpr36-200-4.html
-- title（55）：NH-CPR36-200-4 36 V 200 A cathodic protection rectifier
-- description（158）：NH-CPR36-200-4 36 V 200 A cathodic protection rectifier: 7.2 kW, 36.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 200 A cathodic protection rectifier (NH-CPR36-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-200-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/cathodic-protection/nh-cpr36-150-2.html
-- title（54）：NH-CPR36-150-2 5.4 kW 36 V / 150 A Cathodic Protection
-- description（153）：NH-CPR36-150-2 5.4 kW 36 V / 150 A Cathodic Protection: 5.4 kW, 36 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5.4 kW 36 V / 150 A Cathodic Protection Rectifiers (NH-CPR36-150-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-150-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/cathodic-protection/nh-cpr24-50-13.html
-- title（54）：NH-CPR24-50-13 24 V 50 A cathodic protection rectifier
-- description（156）：NH-CPR24-50-13 24 V 50 A cathodic protection rectifier: 1.2 kW, 24.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 50 A cathodic protection rectifier (NH-CPR24-50-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr12-30-2.html
-- title（53）：NH-CPR12-30-2 0.36 kW 12 V / 30 A Cathodic Protection
-- description（155）：NH-CPR12-30-2 0.36 kW 12 V / 30 A Cathodic Protection Rectifiers: 0.36 kW, 12 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.36 kW 12 V / 30 A Cathodic Protection Rectifiers (NH-CPR12-30-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-30-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/cathodic-protection/nh-cpr60-10.html
-- title（61）：NH-CPR60-10 0.6 kW 60 V / 10 A Cathodic Protection Rectifiers
-- description（151）：NH-CPR60-10 0.6 kW 60 V / 10 A Cathodic Protection Rectifiers: 0.6 kW, 60 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.6 kW 60 V / 10 A Cathodic Protection Rectifiers (NH-CPR60-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/cathodic-protection/nh-cpr12-50-7.html
-- title（53）：NH-CPR12-50-7 12 V 50 A cathodic protection rectifier
-- description（155）：NH-CPR12-50-7 12 V 50 A cathodic protection rectifier: 0.6 kW, 12.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 50 A cathodic protection rectifier (NH-CPR12-50-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-50-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-9.html
-- title（53）：NH-CPR50-50-9 50 V 50 A cathodic protection rectifier
-- description（151）：NH-CPR50-50-9 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1400；图片：6
-
-## /products/cathodic-protection/nh-cpr24-80-12.html
-- title（54）：NH-CPR24-80-12 24 V 80 A cathodic protection rectifier
-- description（157）：NH-CPR24-80-12 24 V 80 A cathodic protection rectifier: 1.92 kW, 24.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 80 A cathodic protection rectifier (NH-CPR24-80-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
-
-## /products/cathodic-protection/nh-cpr60-200.html
-- title（62）：NH-CPR60-200 12 kW 60 V / 200 A Cathodic Protection Rectifiers
-- description（152）：NH-CPR60-200 12 kW 60 V / 200 A Cathodic Protection Rectifiers: 12 kW, 60 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：12 kW 60 V / 200 A Cathodic Protection Rectifiers (NH-CPR60-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/cathodic-protection/nh-cpr12-30-9.html
-- title（53）：NH-CPR12-30-9 12 V 30 A cathodic protection rectifier
-- description（156）：NH-CPR12-30-9 12 V 30 A cathodic protection rectifier: 0.36 kW, 12.0 V, 30.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 30 A cathodic protection rectifier (NH-CPR12-30-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-30-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/cathodic-protection/nh-cpr5000-2000ma.html
-- title（56）：NH-CPR5000-2000mA 10 kW 5000 V / 2 A Cathodic Protection
-- description（154）：NH-CPR5000-2000mA 10 kW 5000 V / 2 A Cathodic Protection: 10 kW, 5000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10 kW 5000 V / 2 A Cathodic Protection Rectifiers (NH-CPR5000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr5000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-21.html
-- title（56）：NH-CPR24-100-21 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-21 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1391；图片：6
-
-## /products/cathodic-protection/nh-cpr48-10-5.html
-- title（53）：NH-CPR48-10-5 0.48 kW 48 V / 10 A Cathodic Protection
-- description（155）：NH-CPR48-10-5 0.48 kW 48 V / 10 A Cathodic Protection Rectifiers: 0.48 kW, 48 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.48 kW 48 V / 10 A Cathodic Protection Rectifiers (NH-CPR48-10-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-10-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/cathodic-protection/nh-cpr24-80.html
-- title（62）：NH-CPR24-80 1.92 kW 24 V / 80 A Cathodic Protection Rectifiers
-- description（153）：NH-CPR24-80 1.92 kW 24 V / 80 A Cathodic Protection Rectifiers: 1.92 kW, 24 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.92 kW 24 V / 80 A Cathodic Protection Rectifiers (NH-CPR24-80)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/cathodic-protection/nh-cpr36-200-3.html
-- title（55）：NH-CPR36-200-3 36 V 200 A cathodic protection rectifier
-- description（158）：NH-CPR36-200-3 36 V 200 A cathodic protection rectifier: 7.2 kW, 36.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 200 A cathodic protection rectifier (NH-CPR36-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/cathodic-protection/nh-cpr12-50-3.html
-- title（52）：NH-CPR12-50-3 0.6 kW 12 V / 50 A Cathodic Protection
-- description（153）：NH-CPR12-50-3 0.6 kW 12 V / 50 A Cathodic Protection Rectifiers: 0.6 kW, 12 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.6 kW 12 V / 50 A Cathodic Protection Rectifiers (NH-CPR12-50-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-9.html
-- title（55）：NH-CPR24-100-9 24 V 100 A cathodic protection rectifier
-- description（154）：NH-CPR24-100-9 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
-
-## /products/cathodic-protection/nh-cpr24-80-3.html
-- title（53）：NH-CPR24-80-3 1.92 kW 24 V / 80 A Cathodic Protection
-- description（155）：NH-CPR24-80-3 1.92 kW 24 V / 80 A Cathodic Protection Rectifiers: 1.92 kW, 24 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.92 kW 24 V / 80 A Cathodic Protection Rectifiers (NH-CPR24-80-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/cathodic-protection/nh-cpr60-100.html
-- title（61）：NH-CPR60-100 6 kW 60 V / 100 A Cathodic Protection Rectifiers
-- description（158）：NH-CPR60-100 6 kW 60 V / 100 A Cathodic Protection Rectifiers: 6 kW, 60 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：6 kW 60 V / 100 A Cathodic Protection Rectifiers (NH-CPR60-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/cathodic-protection/nh-cpr12-20-2.html
-- title（53）：NH-CPR12-20-2 0.24 kW 12 V / 20 A Cathodic Protection
-- description（155）：NH-CPR12-20-2 0.24 kW 12 V / 20 A Cathodic Protection Rectifiers: 0.24 kW, 12 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.24 kW 12 V / 20 A Cathodic Protection Rectifiers (NH-CPR12-20-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-20-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr36-100.html
-- title（52）：NH-CPR36-100 3.6 kW 36 V / 100 A Cathodic Protection
-- description（154）：NH-CPR36-100 3.6 kW 36 V / 100 A Cathodic Protection Rectifiers: 3.6 kW, 36 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：3.6 kW 36 V / 100 A Cathodic Protection Rectifiers (NH-CPR36-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1402；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-28.html
-- title（56）：NH-CPR24-100-28 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-28 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-28)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-28.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/cathodic-protection/nh-cpr60-20-5.html
-- title（53）：NH-CPR60-20-5 60 V 20 A cathodic protection rectifier
-- description（155）：NH-CPR60-20-5 60 V 20 A cathodic protection rectifier: 1.2 kW, 60.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 20 A cathodic protection rectifier (NH-CPR60-20-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-20-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1393；图片：6
-
-## /products/cathodic-protection/nh-cpr48-30-6.html
-- title（53）：NH-CPR48-30-6 48 V 30 A cathodic protection rectifier
-- description（156）：NH-CPR48-30-6 48 V 30 A cathodic protection rectifier: 1.44 kW, 48.0 V, 30.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 30 A cathodic protection rectifier (NH-CPR48-30-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-30-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-12.html
-- title（54）：NH-CPR50-50-12 50 V 50 A cathodic protection rectifier
-- description（152）：NH-CPR50-50-12 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr48-30-3.html
-- title（53）：NH-CPR48-30-3 1.44 kW 48 V / 30 A Cathodic Protection
-- description（155）：NH-CPR48-30-3 1.44 kW 48 V / 30 A Cathodic Protection Rectifiers: 1.44 kW, 48 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.44 kW 48 V / 30 A Cathodic Protection Rectifiers (NH-CPR48-30-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-30-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-22.html
-- title（54）：NH-CPR50-50-22 50 V 50 A cathodic protection rectifier
-- description（152）：NH-CPR50-50-22 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/cathodic-protection/nh-cpr12-100-4.html
-- title（54）：NH-CPR12-100-4 1.2 kW 12 V / 100 A Cathodic Protection
-- description（153）：NH-CPR12-100-4 1.2 kW 12 V / 100 A Cathodic Protection: 1.2 kW, 12 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1.2 kW 12 V / 100 A Cathodic Protection Rectifiers (NH-CPR12-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr60-50-2.html
-- title（61）：NH-CPR60-50-2 3 kW 60 V / 50 A Cathodic Protection Rectifiers
-- description（157）：NH-CPR60-50-2 3 kW 60 V / 50 A Cathodic Protection Rectifiers: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3 kW 60 V / 50 A Cathodic Protection Rectifiers (NH-CPR60-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-50-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-7.html
-- title（53）：NH-CPR36-80-7 36 V 80 A cathodic protection rectifier
-- description（151）：NH-CPR36-80-7 36 V 80 A cathodic protection rectifier: 2.9 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1386；图片：6
-
-## /products/cathodic-protection/nh-cpr12-300-5.html
-- title（55）：NH-CPR12-300-5 12 V 300 A cathodic protection rectifier
-- description（158）：NH-CPR12-300-5 12 V 300 A cathodic protection rectifier: 3.6 kW, 12.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 300 A cathodic protection rectifier (NH-CPR12-300-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-300-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-2.html
-- title（53）：NH-CPR36-80-2 2.88 kW 36 V / 80 A Cathodic Protection
-- description（155）：NH-CPR36-80-2 2.88 kW 36 V / 80 A Cathodic Protection Rectifiers: 2.88 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2.88 kW 36 V / 80 A Cathodic Protection Rectifiers (NH-CPR36-80-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/cathodic-protection/nh-cpr12-200-4.html
-- title（54）：NH-CPR12-200-4 2.4 kW 12 V / 200 A Cathodic Protection
-- description（153）：NH-CPR12-200-4 2.4 kW 12 V / 200 A Cathodic Protection: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：2.4 kW 12 V / 200 A Cathodic Protection Rectifiers (NH-CPR12-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-200-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr48-150-2.html
-- title（54）：NH-CPR48-150-2 7.2 kW 48 V / 150 A Cathodic Protection
-- description（153）：NH-CPR48-150-2 7.2 kW 48 V / 150 A Cathodic Protection: 7.2 kW, 48 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：7.2 kW 48 V / 150 A Cathodic Protection Rectifiers (NH-CPR48-150-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-150-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr48-50-6.html
-- title（53）：NH-CPR48-50-6 48 V 50 A cathodic protection rectifier
-- description（155）：NH-CPR48-50-6 48 V 50 A cathodic protection rectifier: 2.4 kW, 48.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 50 A cathodic protection rectifier (NH-CPR48-50-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-50-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-15.html
-- title（54）：NH-CPR36-80-15 36 V 80 A cathodic protection rectifier
-- description（153）：NH-CPR36-80-15 36 V 80 A cathodic protection rectifier: 2.88 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/cathodic-protection/nh-cpr48-200-3.html
-- title（54）：NH-CPR48-200-3 9.6 kW 48 V / 200 A Cathodic Protection
-- description（153）：NH-CPR48-200-3 9.6 kW 48 V / 200 A Cathodic Protection: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：9.6 kW 48 V / 200 A Cathodic Protection Rectifiers (NH-CPR48-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/cathodic-protection/nh-cpr110-100.html
-- title（53）：NH-CPR110-100 11 kW 110 V / 100 A Cathodic Protection
-- description（155）：NH-CPR110-100 11 kW 110 V / 100 A Cathodic Protection Rectifiers: 11 kW, 110 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：11 kW 110 V / 100 A Cathodic Protection Rectifiers (NH-CPR110-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr110-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/cathodic-protection/nh-cpr48-20-6.html
-- title（53）：NH-CPR48-20-6 48 V 20 A cathodic protection rectifier
-- description（156）：NH-CPR48-20-6 48 V 20 A cathodic protection rectifier: 0.96 kW, 48.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 20 A cathodic protection rectifier (NH-CPR48-20-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-20-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1395；图片：6
-
-## /products/cathodic-protection/nh-cpr60-80.html
-- title（61）：NH-CPR60-80 4.8 kW 60 V / 80 A Cathodic Protection Rectifiers
-- description（151）：NH-CPR60-80 4.8 kW 60 V / 80 A Cathodic Protection Rectifiers: 4.8 kW, 60 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：4.8 kW 60 V / 80 A Cathodic Protection Rectifiers (NH-CPR60-80)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-80.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/cathodic-protection/nh-cpr48-80-2.html
-- title（53）：NH-CPR48-80-2 3.84 kW 48 V / 80 A Cathodic Protection
-- description（155）：NH-CPR48-80-2 3.84 kW 48 V / 80 A Cathodic Protection Rectifiers: 3.84 kW, 48 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：3.84 kW 48 V / 80 A Cathodic Protection Rectifiers (NH-CPR48-80-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-80-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/cathodic-protection/nh-cpr12-10-5.html
-- title（53）：NH-CPR12-10-5 0.12 kW 12 V / 10 A Cathodic Protection
-- description（155）：NH-CPR12-10-5 0.12 kW 12 V / 10 A Cathodic Protection Rectifiers: 0.12 kW, 12 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.12 kW 12 V / 10 A Cathodic Protection Rectifiers (NH-CPR12-10-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-10-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/cathodic-protection/nh-cpr60-10-2.html
-- title（52）：NH-CPR60-10-2 0.6 kW 60 V / 10 A Cathodic Protection
-- description（153）：NH-CPR60-10-2 0.6 kW 60 V / 10 A Cathodic Protection Rectifiers: 0.6 kW, 60 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.6 kW 60 V / 10 A Cathodic Protection Rectifiers (NH-CPR60-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/cathodic-protection/nh-cpr36-300-11.html
-- title（56）：NH-CPR36-300-11 36 V 300 A cathodic protection rectifier
-- description（152）：NH-CPR36-300-11 36 V 300 A cathodic protection rectifier: 10.8 kW, 36.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：36 V 300 A cathodic protection rectifier (NH-CPR36-300-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-300-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-5.html
-- title（55）：NH-CPR24-100-5 24 V 100 A cathodic protection rectifier
-- description（154）：NH-CPR24-100-5 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1384；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-21.html
-- title（54）：NH-CPR36-80-21 36 V 80 A cathodic protection rectifier
-- description（153）：NH-CPR36-80-21 36 V 80 A cathodic protection rectifier: 2.88 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/cathodic-protection/nh-cpr24-20-8.html
-- title（53）：NH-CPR24-20-8 24 V 20 A cathodic protection rectifier
-- description（156）：NH-CPR24-20-8 24 V 20 A cathodic protection rectifier: 0.48 kW, 24.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 20 A cathodic protection rectifier (NH-CPR24-20-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-20-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/cathodic-protection/nh-cpr60-300.html
-- title（62）：NH-CPR60-300 18 kW 60 V / 300 A Cathodic Protection Rectifiers
-- description（152）：NH-CPR60-300 18 kW 60 V / 300 A Cathodic Protection Rectifiers: 18 kW, 60 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：18 kW 60 V / 300 A Cathodic Protection Rectifiers (NH-CPR60-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/cathodic-protection/nh-cpr36-200-2.html
-- title（54）：NH-CPR36-200-2 7.2 kW 36 V / 200 A Cathodic Protection
-- description（153）：NH-CPR36-200-2 7.2 kW 36 V / 200 A Cathodic Protection: 7.2 kW, 36 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：7.2 kW 36 V / 200 A Cathodic Protection Rectifiers (NH-CPR36-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr12-150-9.html
-- title（55）：NH-CPR12-150-9 12 V 150 A cathodic protection rectifier
-- description（158）：NH-CPR12-150-9 12 V 150 A cathodic protection rectifier: 1.8 kW, 12.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 150 A cathodic protection rectifier (NH-CPR12-150-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-150-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-2.html
-- title（53）：NH-CPR50-50-2 50 V 50 A cathodic protection rectifier
-- description（151）：NH-CPR50-50-2 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/cathodic-protection/nh-cpr36-20-2.html
-- title（53）：NH-CPR36-20-2 0.72 kW 36 V / 20 A Cathodic Protection
-- description（155）：NH-CPR36-20-2 0.72 kW 36 V / 20 A Cathodic Protection Rectifiers: 0.72 kW, 36 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.72 kW 36 V / 20 A Cathodic Protection Rectifiers (NH-CPR36-20-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-20-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/cathodic-protection/nh-cpr60-150.html
-- title（61）：NH-CPR60-150 9 kW 60 V / 150 A Cathodic Protection Rectifiers
-- description（158）：NH-CPR60-150 9 kW 60 V / 150 A Cathodic Protection Rectifiers: 9 kW, 60 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：9 kW 60 V / 150 A Cathodic Protection Rectifiers (NH-CPR60-150)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-150.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr60-200-4.html
-- title（55）：NH-CPR60-200-4 60 V 200 A cathodic protection rectifier
-- description（151）：NH-CPR60-200-4 60 V 200 A cathodic protection rectifier: 12.0 kW, 60.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：60 V 200 A cathodic protection rectifier (NH-CPR60-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-200-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1397；图片：6
-
-## /products/cathodic-protection/nh-cpr12-150-8.html
-- title（55）：NH-CPR12-150-8 12 V 150 A cathodic protection rectifier
-- description（158）：NH-CPR12-150-8 12 V 150 A cathodic protection rectifier: 1.8 kW, 12.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 150 A cathodic protection rectifier (NH-CPR12-150-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-150-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/cathodic-protection/nh-cpr1500-1000.html
-- title（59）：NH-CPR1500-1000 1500 kW 1500 V / 1000 A Cathodic Protection
-- description（154）：NH-CPR1500-1000 1500 kW 1500 V / 1000 A Cathodic Protection: 1500 kW, 1500 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1500 kW 1500 V / 1000 A Cathodic Protection Rectifiers (NH-CPR1500-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr1500-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/cathodic-protection/nh-cpr12-200-2.html
-- title（54）：NH-CPR12-200-2 2.4 kW 12 V / 200 A Cathodic Protection
-- description（153）：NH-CPR12-200-2 2.4 kW 12 V / 200 A Cathodic Protection: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：2.4 kW 12 V / 200 A Cathodic Protection Rectifiers (NH-CPR12-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/cathodic-protection/nh-cpr24-50-12.html
-- title（54）：NH-CPR24-50-12 24 V 50 A cathodic protection rectifier
-- description（156）：NH-CPR24-50-12 24 V 50 A cathodic protection rectifier: 1.2 kW, 24.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 50 A cathodic protection rectifier (NH-CPR24-50-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
-
-## /products/cathodic-protection/nh-cpr36-30-2.html
-- title（53）：NH-CPR36-30-2 36 V 30 A cathodic protection rectifier
-- description（156）：NH-CPR36-30-2 36 V 30 A cathodic protection rectifier: 1.08 kW, 36.0 V, 30.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 30 A cathodic protection rectifier (NH-CPR36-30-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-30-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-4.html
-- title（55）：NH-CPR24-100-4 24 V 100 A cathodic protection rectifier
-- description（154）：NH-CPR24-100-4 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/cathodic-protection/nh-cpr48-150-4.html
-- title（55）：NH-CPR48-150-4 48 V 150 A cathodic protection rectifier
-- description（158）：NH-CPR48-150-4 48 V 150 A cathodic protection rectifier: 7.2 kW, 48.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 150 A cathodic protection rectifier (NH-CPR48-150-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-150-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/cathodic-protection/nh-cpr48-50.html
-- title（61）：NH-CPR48-50 2.4 kW 48 V / 50 A Cathodic Protection Rectifiers
-- description（151）：NH-CPR48-50 2.4 kW 48 V / 50 A Cathodic Protection Rectifiers: 2.4 kW, 48 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2.4 kW 48 V / 50 A Cathodic Protection Rectifiers (NH-CPR48-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/cathodic-protection/nh-cpr12-20-12.html
-- title（54）：NH-CPR12-20-12 12 V 20 A cathodic protection rectifier
-- description（157）：NH-CPR12-20-12 12 V 20 A cathodic protection rectifier: 0.24 kW, 12.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 20 A cathodic protection rectifier (NH-CPR12-20-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-20-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr24-150-7.html
-- title（55）：NH-CPR24-150-7 24 V 150 A cathodic protection rectifier
-- description（158）：NH-CPR24-150-7 24 V 150 A cathodic protection rectifier: 3.6 kW, 24.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 150 A cathodic protection rectifier (NH-CPR24-150-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/cathodic-protection/nh-cpr36-300-6.html
-- title（55）：NH-CPR36-300-6 10.8 kW 36 V / 300 A Cathodic Protection
-- description（155）：NH-CPR36-300-6 10.8 kW 36 V / 300 A Cathodic Protection: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10.8 kW 36 V / 300 A Cathodic Protection Rectifiers (NH-CPR36-300-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-300-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-29.html
-- title（56）：NH-CPR24-100-29 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-29 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-29)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-29.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
-
-## /products/cathodic-protection/nh-cpr36-10.html
-- title（62）：NH-CPR36-10 0.36 kW 36 V / 10 A Cathodic Protection Rectifiers
-- description（153）：NH-CPR36-10 0.36 kW 36 V / 10 A Cathodic Protection Rectifiers: 0.36 kW, 36 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.36 kW 36 V / 10 A Cathodic Protection Rectifiers (NH-CPR36-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/cathodic-protection/nh-cpr36-50.html
-- title（61）：NH-CPR36-50 1.8 kW 36 V / 50 A Cathodic Protection Rectifiers
-- description（151）：NH-CPR36-50 1.8 kW 36 V / 50 A Cathodic Protection Rectifiers: 1.8 kW, 36 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.8 kW 36 V / 50 A Cathodic Protection Rectifiers (NH-CPR36-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/cathodic-protection/nh-cpr24-20-7.html
-- title（53）：NH-CPR24-20-7 24 V 20 A cathodic protection rectifier
-- description（156）：NH-CPR24-20-7 24 V 20 A cathodic protection rectifier: 0.48 kW, 24.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 20 A cathodic protection rectifier (NH-CPR24-20-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-20-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1379；图片：6
-
-## /products/cathodic-protection/nh-cpr12-300-2.html
-- title（54）：NH-CPR12-300-2 3.6 kW 12 V / 300 A Cathodic Protection
-- description（153）：NH-CPR12-300-2 3.6 kW 12 V / 300 A Cathodic Protection: 3.6 kW, 12 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3.6 kW 12 V / 300 A Cathodic Protection Rectifiers (NH-CPR12-300-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-300-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/cathodic-protection/nh-cpr24-150.html
-- title（52）：NH-CPR24-150 3.6 kW 24 V / 150 A Cathodic Protection
-- description（154）：NH-CPR24-150 3.6 kW 24 V / 150 A Cathodic Protection Rectifiers: 3.6 kW, 24 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：3.6 kW 24 V / 150 A Cathodic Protection Rectifiers (NH-CPR24-150)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/cathodic-protection/nh-cpr60-10-4.html
-- title（52）：NH-CPR60-10-4 0.6 kW 60 V / 10 A Cathodic Protection
-- description（153）：NH-CPR60-10-4 0.6 kW 60 V / 10 A Cathodic Protection Rectifiers: 0.6 kW, 60 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.6 kW 60 V / 10 A Cathodic Protection Rectifiers (NH-CPR60-10-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-10-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/cathodic-protection/nh-cpr48-300-4.html
-- title（55）：NH-CPR48-300-4 48 V 300 A cathodic protection rectifier
-- description（151）：NH-CPR48-300-4 48 V 300 A cathodic protection rectifier: 14.4 kW, 48.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：48 V 300 A cathodic protection rectifier (NH-CPR48-300-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-300-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/page-8.html
-- title（52）：Cathodic Protection Rectifiers — p.8 | Nenghua Power
-- description（158）：Page 8. Impressed-current cathodic protection for buried pipelines, tanks, bridges and offshore structures, outdoor and explosion-proof versions. Pre-configur
-- h1：Cathodic Protection Rectifiers - page 8
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/page-8.html
+## /news/guide/guide-battery-2151-5402.html
+- title（57）：4000 A 36 V IGBT water-cooled for crystal growing: sizing
+- description（130）：single-crystal furnace heating: 4000 A 36 V IGBT water-cooled for crystal growing: sizing notes. 180 A at 300 V DC (50 kW cabinet)
+- h1：4000 A 36 V IGBT water-cooled for crystal growing: sizing
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2151-5402.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/guide/guide-anodizing-1280-3792.html
+- title（58）：anodising rectifier: power margin - Rectifier Power Supply
+- description（150）：aluminium anodising — power margin: 1,300 A at 18 V (30 kW single cabinet) for a 860 dm² load at 1.5, with process window, settings and acceptance cri
+- h1：anodising rectifier: power margin
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1280-3792.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：903；图片：3
+
+## /news/guide/guide-h2-2937-1317.html
+- title（42）：4000 A 75 V IGBT water-cooled for hydrogen
+- description（129）：hydrogen electrolysis: 4000 A 75 V IGBT water-cooled for hydrogen. 12,000 A at 300 V DC (1000 kW x 4 units), sized at 2–10 kA/m².
+- h1：4000 A 75 V IGBT water-cooled for hydrogen
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2937-1317.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
+
+## /news/guide/guide-battery-5546-5441.html
+- title（47）：380 V 150 A modular rectifier for photovoltaics
+- description（108）：380 V 150 A modular rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 150 A modular rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5546-5441.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/guide/guide-battery-5193-9664.html
+- title（50）：24 V 200 A three-phase rectifier for photovoltaics
+- description（111）：24 V 200 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 200 A three-phase rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5193-9664.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：872；图片：3
+
+## /news/guide/guide-cu-1545-6596.html
+- title（55）：Cu/Zn electrowinning rectifier: shared tanks (retrofit)
+- description（150）：copper and zinc electrowinning — shared tanks (legacy rectifier retrofit): 42,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 135 m² l
+- h1：Cu/Zn electrowinning rectifier: shared tanks (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1545-6596.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/guide/guide-anodizing-4140-6236.html
+- title（49）：380 V 20 A high-frequency rectifier for anodising
+- description（110）：380 V 20 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 20 A high-frequency rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-4140-6236.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/guide/guide-cu-1535-4110.html
+- title（57）：Cu/Zn electrowinning rectifier: cooling method (retrofit)
+- description（149）：copper and zinc electrowinning — cooling method (legacy rectifier retrofit): 20,500 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 65 m²
+- h1：Cu/Zn electrowinning rectifier: cooling method (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1535-4110.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/guide/guide-ec-5693-6565.html
+- title（57）：110 V 150 A stabilised rectifier for wastewater treatment
+- description（118）：110 V 150 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 150 A stabilised rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5693-6565.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
+## /news/guide/guide-cu-5037-9622.html
+- title（48）：48 V 300 A air-cooled rectifier for electrolysis
+- description（109）：48 V 300 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 300 A air-cooled rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5037-9622.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/guide/guide-ec-1776-8165.html
+- title（53）：electrocoagulation rectifier: power margin (retrofit)
+- description（149）：electrochemical water treatment — power margin (legacy rectifier retrofit): 6,800 A at 60 V (500 kW single cabinet) for a 3412 dm² load at 20.0, with
+- h1：electrocoagulation rectifier: power margin (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-1776-8165.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
+
+## /news/guide/guide-battery-3363-8005.html
+- title（55）：150 A 400 V SCR phase-control for resistance heating #4
+- description（141）：resistance heating: 150 A 400 V SCR phase-control for resistance heating #4. 340 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
+- h1：150 A 400 V SCR phase-control for resistance heating #4
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3363-8005.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：914；图片：3
+
+## /news/qa/page-10.html
+- title（43）：Technical Q&amp;A - page 10 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 10, newest first. 372 articles with parameter tables, worked examples and accep
+- h1：Technical Q&amp;A — page 10
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1659；图片：51
+- 词数：819；图片：3
 
-## /products/cathodic-protection/nh-cpr36-80-3.html
-- title（53）：NH-CPR36-80-3 2.88 kW 36 V / 80 A Cathodic Protection
-- description（155）：NH-CPR36-80-3 2.88 kW 36 V / 80 A Cathodic Protection Rectifiers: 2.88 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2.88 kW 36 V / 80 A Cathodic Protection Rectifiers (NH-CPR36-80-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-3.html
+## /news/qa/qa-battery-2538-4569.html
+- title（60）：500 A 200 V modular for machine excitation: common questions
+- description（127）：motor and generator excitation: 500 A 200 V modular for machine excitation: common questions. 110 A at 300 V DC (30 kW cabinet)
+- h1：500 A 200 V modular for machine excitation: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2538-4569.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
 
-## /products/cathodic-protection/nh-cpr60-100-7.html
-- title（55）：NH-CPR60-100-7 60 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR60-100-7 60 V 100 A cathodic protection rectifier: 6.0 kW, 60.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 100 A cathodic protection rectifier (NH-CPR60-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-100-7.html
+## /news/qa/qa-battery-3640-7107.html
+- title（56）：100 A 48 V high-frequency switching for battery charging
+- description（131）：battery charging: 100 A 48 V high-frequency switching for battery charging. 340 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
+- h1：100 A 48 V high-frequency switching for battery charging
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3640-7107.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
 
-## /products/cathodic-protection/nh-cpr12-10-11.html
-- title（54）：NH-CPR12-10-11 12 V 10 A cathodic protection rectifier
-- description（157）：NH-CPR12-10-11 12 V 10 A cathodic protection rectifier: 0.12 kW, 12.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 10 A cathodic protection rectifier (NH-CPR12-10-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-10-11.html
+## /news/qa/qa-h2-1829-747.html
+- title（62）：H2 electrolysis: water cooling versus air cooling (multi-tank)
+- description（150）：water electrolysis for hydrogen — water cooling versus air cooling (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in to
+- h1：H2 electrolysis: water cooling versus air cooling (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1829-747.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1409；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
 
-## /products/cathodic-protection/nh-cpr48-200-2.html
-- title（54）：NH-CPR48-200-2 9.6 kW 48 V / 200 A Cathodic Protection
-- description（153）：NH-CPR48-200-2 9.6 kW 48 V / 200 A Cathodic Protection: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：9.6 kW 48 V / 200 A Cathodic Protection Rectifiers (NH-CPR48-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-200-2.html
+## /news/qa/qa-battery-3384-4198.html
+- title（54）：200 A 220 V SCR phase-control for station DC panels #3
+- description（149）：station DC panels: 200 A 220 V SCR phase-control for station DC panels #3. 310 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
+- h1：200 A 220 V SCR phase-control for station DC panels #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3384-4198.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：960；图片：3
 
-## /products/cathodic-protection/nh-cpr12-100-9.html
-- title（55）：NH-CPR12-100-9 12 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR12-100-9 12 V 100 A cathodic protection rectifier: 1.2 kW, 12.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 100 A cathodic protection rectifier (NH-CPR12-100-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-100-9.html
+## /news/qa/qa-foil-1705-2510.html
+- title（50）：copper foil: on-load tap changer or not (retrofit)
+- description（150）：copper foil electrodeposition — on-load tap changer or not (legacy rectifier retrofit): 7,400 A at 6 V (50 kW single cabinet) for a 185 dm² load at 40
+- h1：copper foil: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1705-2510.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
 
-## /products/cathodic-protection/nh-cpr12-150.html
-- title（52）：NH-CPR12-150 1.8 kW 12 V / 150 A Cathodic Protection
-- description（154）：NH-CPR12-150 1.8 kW 12 V / 150 A Cathodic Protection Rectifiers: 1.8 kW, 12 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.8 kW 12 V / 150 A Cathodic Protection Rectifiers (NH-CPR12-150)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-150.html
+## /news/qa/qa-pcb-1896-2350.html
+- title（59）：PCB plating: capacity margin over load current (multi-tank)
+- description（150）：PCB copper plating — capacity margin over load current (multi-tank parallel line): 5,400 A at 18 V (100 kW single cabinet) for a 1552 dm² load at 3.5,
+- h1：PCB plating: capacity margin over load current (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1896-2350.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
 
-## /products/cathodic-protection/nh-cpr36-100-4.html
-- title（55）：NH-CPR36-100-4 36 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR36-100-4 36 V 100 A cathodic protection rectifier: 3.6 kW, 36.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 100 A cathodic protection rectifier (NH-CPR36-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-100-4.html
+## /news/qa/qa-battery-3664-4290.html
+- title（49）：200 A 12 V SCR phase-control for battery charging
+- description（124）：battery charging: 200 A 12 V SCR phase-control for battery charging. 350 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
+- h1：200 A 12 V SCR phase-control for battery charging
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3664-4290.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：902；图片：3
 
-## /products/cathodic-protection/nh-cpr24-100-34.html
-- title（56）：NH-CPR24-100-34 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-34 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-34)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-34.html
+## /news/qa/qa-anodizing-1211-1420.html
+- title（49）：anodising: ripple target - Rectifier Power Supply
+- description（150）：aluminium anodising — ripple target: 1,100 A at 18 V (20 kW single cabinet) for a 757 dm² load at 1.5, with process window, settings and acceptance cr
+- h1：anodising: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1211-1420.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：892；图片：3
 
-## /products/cathodic-protection/nh-cpr24-10.html
-- title（62）：NH-CPR24-10 0.24 kW 24 V / 10 A Cathodic Protection Rectifiers
-- description（153）：NH-CPR24-10 0.24 kW 24 V / 10 A Cathodic Protection Rectifiers: 0.24 kW, 24 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.24 kW 24 V / 10 A Cathodic Protection Rectifiers (NH-CPR24-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-10.html
+## /news/qa/qa-pcb-1171-1420.html
+- title（51）：PCB plating: ripple target - Rectifier Power Supply
+- description（150）：PCB copper plating — ripple target: 4,400 A at 18 V (100 kW single cabinet) for a 1247 dm² load at 3.5, with process window, settings and acceptance c
+- h1：PCB plating: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1171-1420.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
 
-## /products/cathodic-protection/nh-cpr24-100-17.html
-- title（56）：NH-CPR24-100-17 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-17 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-17.html
+## /news/qa/qa-pcb-1962-2672.html
+- title（62）：800 A 18 V IGBT water-cooled for PCB plating: common questions
+- description（150）：PCB plating: 800 A 18 V IGBT water-cooled for PCB plating: common questions. 400 A at 18 V DC (10 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² i
+- h1：800 A 18 V IGBT water-cooled for PCB plating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1962-2672.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：941；图片：3
 
-## /products/cathodic-protection/nh-cpr60-20-3.html
-- title（52）：NH-CPR60-20-3 1.2 kW 60 V / 20 A Cathodic Protection
-- description（153）：NH-CPR60-20-3 1.2 kW 60 V / 20 A Cathodic Protection Rectifiers: 1.2 kW, 60 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.2 kW 60 V / 20 A Cathodic Protection Rectifiers (NH-CPR60-20-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-20-3.html
+## /news/qa/qa-battery-3636-528.html
+- title（58）：50 A 1000 V high-frequency switching for plasma systems #3
+- description（143）：plasma applications: 50 A 1000 V high-frequency switching for plasma systems #3. 290 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
+- h1：50 A 1000 V high-frequency switching for plasma systems #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3636-528.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
 
-## /products/cathodic-protection/nh-cpr12-10.html
-- title（62）：NH-CPR12-10 0.12 kW 12 V / 10 A Cathodic Protection Rectifiers
-- description（153）：NH-CPR12-10 0.12 kW 12 V / 10 A Cathodic Protection Rectifiers: 0.12 kW, 12 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.12 kW 12 V / 10 A Cathodic Protection Rectifiers (NH-CPR12-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-10.html
+## /news/qa/qa-battery-2308-7032.html
+- title（56）：100 A 500 V SCR phase-control for micro-arc oxidation #4
+- description（134）：micro-arc oxidation: 100 A 500 V SCR phase-control for micro-arc oxidation #4. 120 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
+- h1：100 A 500 V SCR phase-control for micro-arc oxidation #4
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2308-7032.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
 
-## /products/cathodic-protection/nh-cpr24-150-2.html
-- title（54）：NH-CPR24-150-2 3.6 kW 24 V / 150 A Cathodic Protection
-- description（153）：NH-CPR24-150-2 3.6 kW 24 V / 150 A Cathodic Protection: 3.6 kW, 24 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3.6 kW 24 V / 150 A Cathodic Protection Rectifiers (NH-CPR24-150-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-2.html
+## /news/qa/qa-h2-1516-5840.html
+- title（59）：H2 electrolysis: how to accept current stability (retrofit)
+- description（150）：water electrolysis for hydrogen — how to accept current stability (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in tot
+- h1：H2 electrolysis: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1516-5840.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
 
-## /products/cathodic-protection/nh-cpr24-10-2.html
-- title（53）：NH-CPR24-10-2 0.24 kW 24 V / 10 A Cathodic Protection
-- description（155）：NH-CPR24-10-2 0.24 kW 24 V / 10 A Cathodic Protection Rectifiers: 0.24 kW, 24 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.24 kW 24 V / 10 A Cathodic Protection Rectifiers (NH-CPR24-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-10-2.html
+## /news/qa/qa-h2-1817-2693.html
+- title（56）：H2 electrolysis: rectifier versus switching (multi-tank)
+- description（150）：water electrolysis for hydrogen — rectifier versus switching supply (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in t
+- h1：H2 electrolysis: rectifier versus switching (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1817-2693.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
 
-## /products/cathodic-protection/nh-cpr24-50-10.html
-- title（54）：NH-CPR24-50-10 24 V 50 A cathodic protection rectifier
-- description（156）：NH-CPR24-50-10 24 V 50 A cathodic protection rectifier: 1.2 kW, 24.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 50 A cathodic protection rectifier (NH-CPR24-50-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-10.html
+## /news/qa/qa-battery-2602-5635.html
+- title（54）：200 A 300 V SCR phase-control for pack testing: common
+- description（122）：battery pack testing: 200 A 300 V SCR phase-control for pack testing: common questions. 350 A at 300 V DC (100 kW cabinet)
+- h1：200 A 300 V SCR phase-control for pack testing: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2602-5635.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：942；图片：3
 
-## /products/cathodic-protection/nh-cpr36-80-34.html
-- title（54）：NH-CPR36-80-34 36 V 80 A cathodic protection rectifier
-- description（157）：NH-CPR36-80-34 36 V 80 A cathodic protection rectifier: 2.88 kW, 36.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-34)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-34.html
+## /news/qa/qa-cu-1036-1094.html
+- title（53）：Cu/Zn electrowinning: how to accept current stability
+- description（150）：copper and zinc electrowinning — how to accept current stability: 29,000 A at 200 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 92 m² load at 315
+- h1：Cu/Zn electrowinning: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1036-1094.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
 
-## /products/cathodic-protection/nh-cpr12-20-14.html
-- title（54）：NH-CPR12-20-14 12 V 20 A cathodic protection rectifier
-- description（157）：NH-CPR12-20-14 12 V 20 A cathodic protection rectifier: 0.24 kW, 12.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 20 A cathodic protection rectifier (NH-CPR12-20-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-20-14.html
+## /news/qa/qa-foil-3234-5623.html
+- title（47）：300 A 12 V IGBT water-cooled for electroforming
+- description（120）：electroforming: 300 A 12 V IGBT water-cooled for electroforming. 1,400 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
+- h1：300 A 12 V IGBT water-cooled for electroforming
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3234-5623.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：905；图片：3
 
-## /products/cathodic-protection/nh-cpr24-20-3.html
-- title（53）：NH-CPR24-20-3 0.48 kW 24 V / 20 A Cathodic Protection
-- description（155）：NH-CPR24-20-3 0.48 kW 24 V / 20 A Cathodic Protection Rectifiers: 0.48 kW, 24 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.48 kW 24 V / 20 A Cathodic Protection Rectifiers (NH-CPR24-20-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-20-3.html
+## /news/qa/qa-ec-1941-6628.html
+- title（59）：electrocoagulation: on-load tap changer or not (multi-tank)
+- description（150）：electrochemical water treatment — on-load tap changer or not (multi-tank parallel line): 3,400 A at 60 V (200 kW single cabinet) for a 1717 dm² load a
+- h1：electrocoagulation: on-load tap changer or not (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1941-6628.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
 
-## /products/cathodic-protection/nh-cpr24-80-2.html
-- title（53）：NH-CPR24-80-2 1.92 kW 24 V / 80 A Cathodic Protection
-- description（155）：NH-CPR24-80-2 1.92 kW 24 V / 80 A Cathodic Protection Rectifiers: 1.92 kW, 24 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.92 kW 24 V / 80 A Cathodic Protection Rectifiers (NH-CPR24-80-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-2.html
+## /news/qa/qa-plating-3854-1952.html
+- title（54）：5000 A 20 V IGBT water-cooled for foil etching: common
+- description（126）：aluminium foil etching: 5000 A 20 V IGBT water-cooled for foil etching: common questions. 31,500 A at 12 V DC (500 kW cabinet)
+- h1：5000 A 20 V IGBT water-cooled for foil etching: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3854-1952.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：912；图片：3
 
-## /products/cathodic-protection/nh-cpr36-80-16.html
-- title（54）：NH-CPR36-80-16 36 V 80 A cathodic protection rectifier
-- description（153）：NH-CPR36-80-16 36 V 80 A cathodic protection rectifier: 2.88 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-16.html
+## /news/qa/qa-anodizing-1617-3363.html
+- title（57）：anodising: sharing one rectifier between tanks (retrofit)
+- description（150）：aluminium anodising — sharing one rectifier between tanks (legacy rectifier retrofit): 1,600 A at 18 V (30 kW single cabinet) for a 1079 dm² load at 1
+- h1：anodising: sharing one rectifier between tanks (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1617-3363.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
 
-## /products/cathodic-protection/nh-cpr12-80-4.html
-- title（53）：NH-CPR12-80-4 0.96 kW 12 V / 80 A Cathodic Protection
-- description（155）：NH-CPR12-80-4 0.96 kW 12 V / 80 A Cathodic Protection Rectifiers: 0.96 kW, 12 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.96 kW 12 V / 80 A Cathodic Protection Rectifiers (NH-CPR12-80-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-80-4.html
+## /news/qa/qa-h2-1101-9380.html
+- title（43）：H2 electrolysis: on-load tap changer or not
+- description（150）：water electrolysis for hydrogen — on-load tap changer or not: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, wit
+- h1：H2 electrolysis: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1101-9380.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
 
-## /products/cathodic-protection/nh-cpr48-20-2.html
-- title（53）：NH-CPR48-20-2 0.96 kW 48 V / 20 A Cathodic Protection
-- description（155）：NH-CPR48-20-2 0.96 kW 48 V / 20 A Cathodic Protection Rectifiers: 0.96 kW, 48 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.96 kW 48 V / 20 A Cathodic Protection Rectifiers (NH-CPR48-20-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-20-2.html
+## /news/qa/qa-anodizing-1914-747.html
+- title（56）：anodising: water cooling versus air cooling (multi-tank)
+- description（149）：aluminium anodising — water cooling versus air cooling (multi-tank parallel line): 3,400 A at 18 V (75 kW single cabinet) for a 2268 dm² load at 1.5,
+- h1：anodising: water cooling versus air cooling (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1914-747.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
 
-## /products/cathodic-protection/nh-cpr12-50.html
-- title（61）：NH-CPR12-50 0.6 kW 12 V / 50 A Cathodic Protection Rectifiers
-- description（151）：NH-CPR12-50 0.6 kW 12 V / 50 A Cathodic Protection Rectifiers: 0.6 kW, 12 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.6 kW 12 V / 50 A Cathodic Protection Rectifiers (NH-CPR12-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-50.html
+## /news/qa/qa-foil-3238-7666.html
+- title（57）：300 A 12 V high-frequency switching for electroforming #2
+- description（130）：electroforming: 300 A 12 V high-frequency switching for electroforming #2. 2,300 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
+- h1：300 A 12 V high-frequency switching for electroforming #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3238-7666.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：906；图片：3
 
-## /products/cathodic-protection/nh-cpr24-100-24.html
-- title（56）：NH-CPR24-100-24 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-24 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-24.html
+## /news/qa/qa-h2-1496-3043.html
+- title（60）：H2 electrolysis: water cooling versus air cooling (retrofit)
+- description（150）：water electrolysis for hydrogen — water cooling versus air cooling (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in to
+- h1：H2 electrolysis: water cooling versus air cooling (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1496-3043.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：955；图片：3
 
-## /products/cathodic-protection/page-4.html
-- title（52）：Cathodic Protection Rectifiers — p.4 | Nenghua Power
-- description（158）：Page 4. Impressed-current cathodic protection for buried pipelines, tanks, bridges and offshore structures, outdoor and explosion-proof versions. Pre-configur
-- h1：Cathodic Protection Rectifiers - page 4
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/page-4.html
+## /news/qa/qa-cu-1753-2693.html
+- title（61）：Cu/Zn electrowinning: rectifier versus switching (multi-tank)
+- description（149）：copper and zinc electrowinning — rectifier versus switching supply (multi-tank parallel line): 47,600 A at 200 V (1000 kW × 10 cabinets (10,000 kW in
+- h1：Cu/Zn electrowinning: rectifier versus switching (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1753-2693.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：953；图片：3
+
+## /news/qa/qa-h2-1491-8.html
+- title（41）：H2 electrolysis: ripple target (retrofit)
+- description（150）：water electrolysis for hydrogen — ripple target (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² l
+- h1：H2 electrolysis: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1491-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-ec-2896-3416.html
+- title（59）：300 A 36 V modular for electrocoagulation: common questions
+- description（127）：electrocoagulation wastewater: 300 A 36 V modular for electrocoagulation: common questions. 7,100 A at 60 V DC (500 kW cabinet)
+- h1：300 A 36 V modular for electrocoagulation: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2896-3416.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/qa/qa-ec-1251-1420.html
+- title（58）：electrocoagulation: ripple target - Rectifier Power Supply
+- description（150）：electrochemical water treatment — ripple target: 7,000 A at 60 V (500 kW single cabinet) for a 3487 dm² load at 20.0, with process window, settings an
+- h1：electrocoagulation: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1251-1420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/qa/qa-anodizing-3032-6044.html
+- title（53）：3000 A 20 V IGBT water-cooled for colour anodising #4
+- description（135）：electrolytic colouring: 3000 A 20 V IGBT water-cooled for colour anodising #4. 310 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
+- h1：3000 A 20 V IGBT water-cooled for colour anodising #4
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3032-6044.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
+
+## /news/qa/qa-battery-2547-4233.html
+- title（62）：500 A 200 V high-frequency switching for machine excitation #3
+- description（129）：motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #3. 230 A at 300 V DC (75 kW cabinet)
+- h1：500 A 200 V high-frequency switching for machine excitation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2547-4233.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
+
+## /news/qa/qa-plating-1536-3043.html
+- title（52）：plating: water cooling versus air cooling (retrofit)
+- description（149）：hardware electroplating — water cooling versus air cooling (legacy rectifier retrofit): 4,100 A at 12 V (50 kW single cabinet) for a 1032 dm² load at
+- h1：plating: water cooling versus air cooling (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1536-3043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
+
+## /news/qa/qa-ec-1246-7976.html
+- title（43）：electrocoagulation: 6-pulse versus 12-pulse
+- description（150）：electrochemical water treatment — 6-pulse versus 12-pulse: 6,600 A at 60 V (500 kW single cabinet) for a 3302 dm² load at 20.0, with process window, s
+- h1：electrocoagulation: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1246-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
+
+## /news/qa/qa-anodizing-1613-7736.html
+- title（55）：anodising: capacity margin over load current (retrofit)
+- description（150）：aluminium anodising — capacity margin over load current (legacy rectifier retrofit): 1,400 A at 18 V (30 kW single cabinet) for a 931 dm² load at 1.5,
+- h1：anodising: capacity margin over load current (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1613-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
+
+## /news/qa/qa-cu-2441-5336.html
+- title（53）：8000 A 150 V SCR phase-control for hydrometallurgy #3
+- description（136）：hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #3. 14,100 A at 200 V DC (1000 kW x 3 units), sized at 250–350 A/m².
+- h1：8000 A 150 V SCR phase-control for hydrometallurgy #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2441-5336.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-cu-1426-7736.html
+- title（58）：Cu/Zn electrowinning: capacity margin over load (retrofit)
+- description（150）：copper and zinc electrowinning — capacity margin over load current (legacy rectifier retrofit): 32,100 A at 200 V (1000 kW × 7 cabinets (7,000 kW in t
+- h1：Cu/Zn electrowinning: capacity margin over load (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1426-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/qa/qa-alu-1733-747.html
+- title（58）：Al smelting: water cooling versus air cooling (multi-tank)
+- description（150）：aluminium smelting — water cooling versus air cooling (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a
+- h1：Al smelting: water cooling versus air cooling (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1733-747.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：941；图片：3
+
+## /news/qa/qa-plating-1156-1094.html
+- title（40）：plating: how to accept current stability
+- description（150）：hardware electroplating — how to accept current stability: 6,700 A at 12 V (100 kW single cabinet) for a 1672 dm² load at 4.0, with process window, se
+- h1：plating: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1156-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
+
+## /news/qa/qa-battery-1306-7733.html
+- title（52）：battery formation: capacity margin over load current
+- description（150）：battery formation and cycling — capacity margin over load current: 280 A at 300 V (100 kW single cabinet) for a 94 通道 load at 0.1, with process window
+- h1：battery formation: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1306-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-ec-1653-5840.html
+- title（62）：electrocoagulation: how to accept current stability (retrofit)
+- description（149）：electrochemical water treatment — how to accept current stability (legacy rectifier retrofit): 5,500 A at 60 V (300 kW single cabinet) for a 2761 dm²
+- h1：electrocoagulation: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1653-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
+
+## /news/qa/qa-plating-3055-5927.html
+- title（48）：600 A 24 V SCR phase-control for metal stripping
+- description（132）：electrolytic stripping: 600 A 24 V SCR phase-control for metal stripping. 15,300 A at 12 V DC (200 kW cabinet), sized at 3–10 A/dm².
+- h1：600 A 24 V SCR phase-control for metal stripping
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3055-5927.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/qa-pcb-1569-8.html
+- title（62）：PCB plating: ripple target (retrofit) - Rectifier Power Supply
+- description（150）：PCB copper plating — ripple target (legacy rectifier retrofit): 1,300 A at 18 V (30 kW single cabinet) for a 373 dm² load at 3.5, with process window,
+- h1：PCB plating: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1569-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-alu-1725-5118.html
+- title（49）：Al smelting: 6-pulse versus 12-pulse (multi-tank)
+- description（150）：aluminium smelting — 6-pulse versus 12-pulse (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² loa
+- h1：Al smelting: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1725-5118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/qa/qa-plating-2208-7531.html
+- title（53）：1200 A 15 V IGBT water-cooled for plastics plating #5
+- description（150）：plating on plastics: 1200 A 15 V IGBT water-cooled for plastics plating #5. 830 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm
+- h1：1200 A 15 V IGBT water-cooled for plastics plating #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2208-7531.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：944；图片：3
+
+## /news/qa/qa-alu-1729-3284.html
+- title（39）：Al smelting: ripple target (multi-tank)
+- description（149）：aluminium smelting — ripple target (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8,
+- h1：Al smelting: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1729-3284.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/qa/qa-battery-3566-9940.html
+- title（59）：25 A 800 V pulse for magnetron sputtering: common questions
+- description（147）：magnetron sputtering: 25 A 800 V pulse for magnetron sputtering: common questions. 280 A at 300 V DC (100 kW cabinet), sized at 5–100 A per target.
+- h1：25 A 800 V pulse for magnetron sputtering: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3566-9940.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：915；图片：3
+
+## /news/qa/qa-plating-3321-8563.html
+- title（59）：1500 A 12 V pulse for zinc-nickel plating: common questions
+- description（137）：zinc-nickel plating: 1500 A 12 V pulse for zinc-nickel plating: common questions. 1,100 A at 12 V DC (15 kW cabinet), sized at 1–4 A/dm².
+- h1：1500 A 12 V pulse for zinc-nickel plating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3321-8563.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-chlor-2432-6237.html
+- title（51）：16000 A 500 V IGBT water-cooled for chlor-alkali #2
+- description（140）：chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali #2. 9,000 A at 400 V DC (1000 kW x 4 units), sized at 3–6 kA/m².
+- h1：16000 A 500 V IGBT water-cooled for chlor-alkali #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-2432-6237.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/qa-battery-3427-497.html
+- title（53）：30 A 600 V pulse for vacuum coating: common questions
+- description（136）：vacuum coating: 30 A 600 V pulse for vacuum coating: common questions. 270 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
+- h1：30 A 600 V pulse for vacuum coating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3427-497.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/qa/qa-plating-1146-7733.html
+- title（42）：plating: capacity margin over load current
+- description（150）：hardware electroplating — capacity margin over load current: 5,200 A at 12 V (75 kW single cabinet) for a 1302 dm² load at 4.0, with process window, s
+- h1：plating: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1146-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/qa/qa-plating-2960-6903.html
+- title（53）：3000 A 20 V IGBT water-cooled for electropolishing #2
+- description（132）：electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing #2. 49,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
+- h1：3000 A 20 V IGBT water-cooled for electropolishing #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2960-6903.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/qa/qa-ec-1256-6815.html
+- title（52）：electrocoagulation: water cooling versus air cooling
+- description（149）：electrochemical water treatment — water cooling versus air cooling: 7,300 A at 60 V (500 kW single cabinet) for a 3672 dm² load at 20.0, with process
+- h1：electrocoagulation: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1256-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/qa/qa-battery-3460-1154.html
+- title（58）：10 A 1000 V high-frequency switching for vacuum coating #5
+- description（140）：vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #5. 100 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
+- h1：10 A 1000 V high-frequency switching for vacuum coating #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3460-1154.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/qa/qa-cu-1001-8624.html
+- title（55）：Cu/Zn electrowinning: rectifier versus switching supply
+- description（150）：copper and zinc electrowinning — rectifier versus switching supply: 52,600 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 167 m² load a
+- h1：Cu/Zn electrowinning: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1001-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/qa/qa-pcb-1581-7736.html
+- title（57）：PCB plating: capacity margin over load current (retrofit)
+- description（149）：PCB copper plating — capacity margin over load current (legacy rectifier retrofit): 2,900 A at 18 V (50 kW single cabinet) for a 817 dm² load at 3.5,
+- h1：PCB plating: capacity margin over load current (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1581-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/qa/qa-plating-1541-2510.html
+- title（46）：plating: on-load tap changer or not (retrofit)
+- description（150）：hardware electroplating — on-load tap changer or not (legacy rectifier retrofit): 4,900 A at 12 V (75 kW single cabinet) for a 1217 dm² load at 4.0, w
+- h1：plating: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1541-2510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：957；图片：3
+
+## /news/qa/qa-plating-3340-5742.html
+- title（59）：1000 A 15 V pulse for zinc-nickel plating: common questions
+- description（137）：zinc-nickel plating: 1000 A 15 V pulse for zinc-nickel plating: common questions. 2,800 A at 12 V DC (30 kW cabinet), sized at 1–4 A/dm².
+- h1：1000 A 15 V pulse for zinc-nickel plating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3340-5742.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/qa/page-8.html
+- title（42）：Technical Q&amp;A - page 8 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 8, newest first. 372 articles with parameter tables, worked examples and accept
+- h1：Technical Q&amp;A — page 8
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1785；图片：51
+- 词数：2147；图片：3
 
-## /products/cathodic-protection/page-3.html
-- title（52）：Cathodic Protection Rectifiers — p.3 | Nenghua Power
-- description（158）：Page 3. Impressed-current cathodic protection for buried pipelines, tanks, bridges and offshore structures, outdoor and explosion-proof versions. Pre-configur
-- h1：Cathodic Protection Rectifiers - page 3
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/page-3.html
+## /news/qa/qa-chlor-1476-5840.html
+- title（56）：chlor-alkali: how to accept current stability (retrofit)
+- description（150）：chlor-alkali electrolysis — how to accept current stability (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) f
+- h1：chlor-alkali: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1476-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/qa/qa-battery-2400-6066.html
+- title（48）：150 A 30 V SCR phase-control for xenon UV curing
+- description（128）：xenon and UV curing: 150 A 30 V SCR phase-control for xenon UV curing. 120 A at 300 V DC (50 kW cabinet), sized at 20–150 A arc.
+- h1：150 A 30 V SCR phase-control for xenon UV curing
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2400-6066.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：947；图片：3
+
+## /news/qa/qa-battery-2843-8057.html
+- title（62）：500 A 30 V IGBT water-cooled for EM stirring: common questions
+- description（123）：electromagnetic stirring: 500 A 30 V IGBT water-cooled for EM stirring: common questions. 180 A at 300 V DC (50 kW cabinet)
+- h1：500 A 30 V IGBT water-cooled for EM stirring: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2843-8057.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
+
+## /news/qa/qa-battery-1316-1094.html
+- title（50）：battery formation: how to accept current stability
+- description（150）：battery formation and cycling — how to accept current stability: 110 A at 300 V (30 kW single cabinet) for a 92 通道 load at 0.1, with process window, s
+- h1：battery formation: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1316-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-pcb-1881-2693.html
+- title（59）：PCB plating: rectifier versus switching supply (multi-tank)
+- description（150）：PCB copper plating — rectifier versus switching supply (multi-tank parallel line): 3,500 A at 18 V (75 kW single cabinet) for a 997 dm² load at 3.5, w
+- h1：PCB plating: rectifier versus switching supply (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1881-2693.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-battery-1956-5118.html
+- title（55）：battery formation: 6-pulse versus 12-pulse (multi-tank)
+- description（150）：battery formation and cycling — 6-pulse versus 12-pulse (multi-tank parallel line): 330 A at 300 V (100 kW single cabinet) for a 36 通道 load at 0.1, wi
+- h1：battery formation: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1956-5118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：942；图片：3
+
+## /news/qa/qa-cu-3126-7314.html
+- title（61）：15000 A 350 V IGBT water-cooled for zinc EW: common questions
+- description（124）：zinc electrowinning: 15000 A 350 V IGBT water-cooled for zinc EW: common questions. 18,900 A at 200 V DC (1000 kW x 4 units)
+- h1：15000 A 350 V IGBT water-cooled for zinc EW: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3126-7314.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：918；图片：3
+
+## /news/qa/qa-plating-2973-1190.html
+- title（60）：3000 A 20 V high-frequency switching for electropolishing #5
+- description（139）：electropolishing: 3000 A 20 V high-frequency switching for electropolishing #5. 62,200 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
+- h1：3000 A 20 V high-frequency switching for electropolishing #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2973-1190.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/qa/qa-h2-1841-393.html
+- title（59）：H2 electrolysis: sharing one rectifier between (multi-tank)
+- description（150）：water electrolysis for hydrogen — sharing one rectifier between tanks (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in
+- h1：H2 electrolysis: sharing one rectifier between (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1841-393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-battery-3948-9033.html
+- title（56）：100 A 220 V SCR phase-control for magnetic separation #3
+- description（147）：electromagnetic separation: 100 A 220 V SCR phase-control for magnetic separation #3. 140 A at 300 V DC (50 kW cabinet), sized at 200–2,000 A coil.
+- h1：100 A 220 V SCR phase-control for magnetic separation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3948-9033.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/qa/qa-foil-1701-3043.html
+- title（56）：copper foil: water cooling versus air cooling (retrofit)
+- description（150）：copper foil electrodeposition — water cooling versus air cooling (legacy rectifier retrofit): 21,500 A at 6 V (150 kW single cabinet) for a 537 dm² lo
+- h1：copper foil: water cooling versus air cooling (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1701-3043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：963；图片：3
+
+## /news/qa/qa-plating-1136-6815.html
+- title（41）：plating: water cooling versus air cooling
+- description（150）：hardware electroplating — water cooling versus air cooling: 3,700 A at 12 V (50 kW single cabinet) for a 932 dm² load at 4.0, with process window, set
+- h1：plating: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1136-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-battery-1669-3043.html
+- title（62）：battery formation: water cooling versus air cooling (retrofit)
+- description（150）：battery formation and cycling — water cooling versus air cooling (legacy rectifier retrofit): 200 A at 300 V (75 kW single cabinet) for a 43 通道 load a
+- h1：battery formation: water cooling versus air cooling (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1669-3043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
+
+## /news/qa/qa-plating-1126-7976.html
+- title（57）：plating: 6-pulse versus 12-pulse - Rectifier Power Supply
+- description（150）：hardware electroplating — 6-pulse versus 12-pulse: 2,200 A at 12 V (30 kW single cabinet) for a 562 dm² load at 4.0, with process window, settings and
+- h1：plating: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1126-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-h2-1511-3363.html
+- title（57）：H2 electrolysis: sharing one rectifier between (retrofit)
+- description（150）：water electrolysis for hydrogen — sharing one rectifier between tanks (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW i
+- h1：H2 electrolysis: sharing one rectifier between (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1511-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：947；图片：3
+
+## /news/qa/qa-alu-1749-3825.html
+- title（57）：Al smelting: how to accept current stability (multi-tank)
+- description（149）：aluminium smelting — how to accept current stability (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a
+- h1：Al smelting: how to accept current stability (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1749-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：953；图片：3
+
+## /news/qa/qa-pcb-1166-7976.html
+- title（61）：PCB plating: 6-pulse versus 12-pulse - Rectifier Power Supply
+- description（150）：PCB copper plating — 6-pulse versus 12-pulse: 3,700 A at 18 V (75 kW single cabinet) for a 1062 dm² load at 3.5, with process window, settings and acc
+- h1：PCB plating: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1166-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-alu-1737-6628.html
+- title（52）：Al smelting: on-load tap changer or not (multi-tank)
+- description（149）：aluminium smelting — on-load tap changer or not (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m²
+- h1：Al smelting: on-load tap changer or not (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1737-6628.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：953；图片：3
+
+## /news/qa/qa-pcb-1893-6628.html
+- title（52）：PCB plating: on-load tap changer or not (multi-tank)
+- description（150）：PCB copper plating — on-load tap changer or not (multi-tank parallel line): 5,000 A at 18 V (100 kW single cabinet) for a 1441 dm² load at 3.5, with p
+- h1：PCB plating: on-load tap changer or not (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1893-6628.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：952；图片：3
+
+## /news/qa/qa-battery-3350-1509.html
+- title（55）：200 A 350 V SCR phase-control for resistance heating #2
+- description（140）：resistance heating: 200 A 350 V SCR phase-control for resistance heating #2. 170 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
+- h1：200 A 350 V SCR phase-control for resistance heating #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3350-1509.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-ec-2511-7191.html
+- title（60）：800 A 24 V high-frequency switching for electro-oxidation #3
+- description（126）：electro-catalytic oxidation: 800 A 24 V high-frequency switching for electro-oxidation #3. 3,000 A at 60 V DC (200 kW cabinet)
+- h1：800 A 24 V high-frequency switching for electro-oxidation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2511-7191.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/qa/qa-chlor-1801-6628.html
+- title（53）：chlor-alkali: on-load tap changer or not (multi-tank)
+- description（149）：chlor-alkali electrolysis — on-load tap changer or not (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a
+- h1：chlor-alkali: on-load tap changer or not (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1801-6628.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/qa/qa-h2-1096-6815.html
+- title（49）：H2 electrolysis: water cooling versus air cooling
+- description（150）：water electrolysis for hydrogen — water cooling versus air cooling: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0
+- h1：H2 electrolysis: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1096-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：941；图片：3
+
+## /news/qa/qa-anodizing-3822-7477.html
+- title（61）：6000 A 20 V high-frequency switching for profile anodising #4
+- description（124）：aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising #4. 520 A at 18 V DC (10 kW cabinet)
+- h1：6000 A 20 V high-frequency switching for profile anodising #4
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3822-7477.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：896；图片：3
+
+## /news/qa/qa-plating-2125-2215.html
+- title（53）：1000 A 12 V SCR phase-control for hardware plating #7
+- description（150）：hardware plating: 1000 A 12 V SCR phase-control for hardware plating #7. 1,100 A at 12 V DC (15 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² ch
+- h1：1000 A 12 V SCR phase-control for hardware plating #7
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2125-2215.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：944；图片：3
+
+## /news/qa/qa-foil-1689-8582.html
+- title（57）：copper foil: rectifier versus switching supply (retrofit)
+- description（150）：copper foil electrodeposition — rectifier versus switching supply (legacy rectifier retrofit): 23,700 A at 6 V (150 kW single cabinet) for a 593 dm² l
+- h1：copper foil: rectifier versus switching supply (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1689-8582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-battery-3564-6079.html
+- title（59）：40 A 600 V pulse for magnetron sputtering: common questions
+- description（146）：magnetron sputtering: 40 A 600 V pulse for magnetron sputtering: common questions. 250 A at 300 V DC (75 kW cabinet), sized at 5–100 A per target.
+- h1：40 A 600 V pulse for magnetron sputtering: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3564-6079.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/qa/qa-battery-2156-6683.html
+- title（52）：4000 A 36 V SCR phase-control for crystal growing #2
+- description（150）：single-crystal furnace heating: 4000 A 36 V SCR phase-control for crystal growing #2. 250 A at 300 V DC (75 kW cabinet), sized at 1,000–6,000 A heater
+- h1：4000 A 36 V SCR phase-control for crystal growing #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2156-6683.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/qa/qa-ec-1633-8.html
+- title（44）：electrocoagulation: ripple target (retrofit)
+- description（150）：electrochemical water treatment — ripple target (legacy rectifier retrofit): 4,000 A at 60 V (300 kW single cabinet) for a 2021 dm² load at 20.0, with
+- h1：electrocoagulation: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1633-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/qa-foil-1356-1094.html
+- title（44）：copper foil: how to accept current stability
+- description（150）：copper foil electrodeposition — how to accept current stability: 10,900 A at 6 V (75 kW single cabinet) for a 272 dm² load at 40.0, with process windo
+- h1：copper foil: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1356-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-h2-1106-7733.html
+- title（50）：H2 electrolysis: capacity margin over load current
+- description（150）：water electrolysis for hydrogen — capacity margin over load current: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.
+- h1：H2 electrolysis: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1106-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/page-6.html
+- title（42）：Technical Q&amp;A - page 6 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 6, newest first. 372 articles with parameter tables, worked examples and accept
+- h1：Technical Q&amp;A — page 6
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1803；图片：51
-
-## /products/cathodic-protection/nh-cpr36-80-25.html
-- title（54）：NH-CPR36-80-25 36 V 80 A cathodic protection rectifier
-- description（152）：NH-CPR36-80-25 36 V 80 A cathodic protection rectifier: 2.9 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/cathodic-protection/nh-cpr48-150.html
-- title（52）：NH-CPR48-150 7.2 kW 48 V / 150 A Cathodic Protection
-- description（154）：NH-CPR48-150 7.2 kW 48 V / 150 A Cathodic Protection Rectifiers: 7.2 kW, 48 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：7.2 kW 48 V / 150 A Cathodic Protection Rectifiers (NH-CPR48-150)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-150.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-23.html
-- title（56）：NH-CPR24-100-23 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-23 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-23)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-23.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1400；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-30.html
-- title（54）：NH-CPR36-80-30 36 V 80 A cathodic protection rectifier
-- description（152）：NH-CPR36-80-30 36 V 80 A cathodic protection rectifier: 2.9 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-30)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-30.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-19.html
-- title（56）：NH-CPR24-100-19 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-19 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
-
-## /products/cathodic-protection/nh-cpr24-300-7.html
-- title（55）：NH-CPR24-300-7 24 V 300 A cathodic protection rectifier
-- description（158）：NH-CPR24-300-7 24 V 300 A cathodic protection rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 300 A cathodic protection rectifier (NH-CPR24-300-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-300-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
-
-## /products/cathodic-protection/nh-cpr36-80-11.html
-- title（54）：NH-CPR36-80-11 36 V 80 A cathodic protection rectifier
-- description（152）：NH-CPR36-80-11 36 V 80 A cathodic protection rectifier: 2.9 kW, 36 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 V 80 A cathodic protection rectifier (NH-CPR36-80-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1397；图片：6
-
-## /products/cathodic-protection/nh-cpr24-20-9.html
-- title（53）：NH-CPR24-20-9 24 V 20 A cathodic protection rectifier
-- description（156）：NH-CPR24-20-9 24 V 20 A cathodic protection rectifier: 0.48 kW, 24.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 20 A cathodic protection rectifier (NH-CPR24-20-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-20-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1394；图片：6
-
-## /products/cathodic-protection/nh-cpr24-50-2.html
-- title（52）：NH-CPR24-50-2 1.2 kW 24 V / 50 A Cathodic Protection
-- description（153）：NH-CPR24-50-2 1.2 kW 24 V / 50 A Cathodic Protection Rectifiers: 1.2 kW, 24 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.2 kW 24 V / 50 A Cathodic Protection Rectifiers (NH-CPR24-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/cathodic-protection/nh-cpr24-80-7.html
-- title（53）：NH-CPR24-80-7 24 V 80 A cathodic protection rectifier
-- description（156）：NH-CPR24-80-7 24 V 80 A cathodic protection rectifier: 1.92 kW, 24.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 80 A cathodic protection rectifier (NH-CPR24-80-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1378；图片：6
-
-## /products/cathodic-protection/nh-cpr12-300-6.html
-- title（55）：NH-CPR12-300-6 12 V 300 A cathodic protection rectifier
-- description（158）：NH-CPR12-300-6 12 V 300 A cathodic protection rectifier: 3.6 kW, 12.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 300 A cathodic protection rectifier (NH-CPR12-300-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-300-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/cathodic-protection/nh-cpr60-100-8.html
-- title（55）：NH-CPR60-100-8 60 V 100 A cathodic protection rectifier
-- description（158）：NH-CPR60-100-8 60 V 100 A cathodic protection rectifier: 6.0 kW, 60.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 100 A cathodic protection rectifier (NH-CPR60-100-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-100-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-27.html
-- title（56）：NH-CPR24-100-27 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-27 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-27)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-27.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
-
-## /products/cathodic-protection/nh-cpr12-200-3.html
-- title（54）：NH-CPR12-200-3 2.4 kW 12 V / 200 A Cathodic Protection
-- description（153）：NH-CPR12-200-3 2.4 kW 12 V / 200 A Cathodic Protection: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：2.4 kW 12 V / 200 A Cathodic Protection Rectifiers (NH-CPR12-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/cathodic-protection/nh-cpr12-10-6.html
-- title（53）：NH-CPR12-10-6 0.12 kW 12 V / 10 A Cathodic Protection
-- description（155）：NH-CPR12-10-6 0.12 kW 12 V / 10 A Cathodic Protection Rectifiers: 0.12 kW, 12 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.12 kW 12 V / 10 A Cathodic Protection Rectifiers (NH-CPR12-10-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-10-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/cathodic-protection/nh-cpr12-200-6.html
-- title（55）：NH-CPR12-200-6 12 V 200 A cathodic protection rectifier
-- description（158）：NH-CPR12-200-6 12 V 200 A cathodic protection rectifier: 2.4 kW, 12.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：12 V 200 A cathodic protection rectifier (NH-CPR12-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr12-200-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/cathodic-protection/nh-cpr50-50-24.html
-- title（54）：NH-CPR50-50-24 50 V 50 A cathodic protection rectifier
-- description（152）：NH-CPR50-50-24 50 V 50 A cathodic protection rectifier: 2.5 kW, 50 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 50 A cathodic protection rectifier (NH-CPR50-50-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr50-50-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/cathodic-protection/nh-cpr36-300-13.html
-- title（56）：NH-CPR36-300-13 36 V 300 A cathodic protection rectifier
-- description（152）：NH-CPR36-300-13 36 V 300 A cathodic protection rectifier: 10.8 kW, 36.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：36 V 300 A cathodic protection rectifier (NH-CPR36-300-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-300-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
-
-## /products/cathodic-protection/nh-cpr24-10-3.html
-- title（53）：NH-CPR24-10-3 0.24 kW 24 V / 10 A Cathodic Protection
-- description（155）：NH-CPR24-10-3 0.24 kW 24 V / 10 A Cathodic Protection Rectifiers: 0.24 kW, 24 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.24 kW 24 V / 10 A Cathodic Protection Rectifiers (NH-CPR24-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr60-10-7.html
-- title（53）：NH-CPR60-10-7 60 V 10 A cathodic protection rectifier
-- description（155）：NH-CPR60-10-7 60 V 10 A cathodic protection rectifier: 0.6 kW, 60.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 10 A cathodic protection rectifier (NH-CPR60-10-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-10-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/cathodic-protection/nh-cpr24-10-4.html
-- title（53）：NH-CPR24-10-4 24 V 10 A cathodic protection rectifier
-- description（156）：NH-CPR24-10-4 24 V 10 A cathodic protection rectifier: 0.24 kW, 24.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 10 A cathodic protection rectifier (NH-CPR24-10-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-10-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1394；图片：6
-
-## /products/cathodic-protection/nh-cpr24-100-16.html
-- title（56）：NH-CPR24-100-16 24 V 100 A cathodic protection rectifier
-- description（155）：NH-CPR24-100-16 24 V 100 A cathodic protection rectifier: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 100 A cathodic protection rectifier (NH-CPR24-100-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-100-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1393；图片：6
-
-## /products/cathodic-protection/nh-cpr220-100.html
-- title（53）：NH-CPR220-100 22 kW 220 V / 100 A Cathodic Protection
-- description（155）：NH-CPR220-100 22 kW 220 V / 100 A Cathodic Protection Rectifiers: 22 kW, 220 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：22 kW 220 V / 100 A Cathodic Protection Rectifiers (NH-CPR220-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr220-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/plating/nh-plr0002-32.html
-- title（46）：NH-PLR0002-32 2kW/32V Electroplating Rectifier
-- description（102）：NH-PLR0002-32 Electroplating Rectifier: 2 kW, 32 V, 62 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 32 V Electroplating Rectifier (62 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-32.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0002-114.html
-- title（48）：NH-PLR0002-114 2kW/114V Electroplating Rectifier
-- description（104）：NH-PLR0002-114 Electroplating Rectifier: 2 kW, 114 V, 18 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 114 V Electroplating Rectifier (18 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-114.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/plating/nh-plr0001-145.html
-- title（48）：NH-PLR0001-145 1kW/145V Electroplating Rectifier
-- description（103）：NH-PLR0001-145 Electroplating Rectifier: 1 kW, 145 V, 7 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 145 V Electroplating Rectifier (7 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-145.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/plating/nh-plr0002-38.html
-- title（46）：NH-PLR0002-38 2kW/38V Electroplating Rectifier
-- description（102）：NH-PLR0002-38 Electroplating Rectifier: 2 kW, 38 V, 53 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 38 V Electroplating Rectifier (53 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-38.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/plating/nh-plr0001-24.html
-- title（46）：NH-PLR0001-24 1kW/24V Electroplating Rectifier
-- description（102）：NH-PLR0001-24 Electroplating Rectifier: 1 kW, 24 V, 42 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 24 V Electroplating Rectifier (42 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/plating/nh-plr0001-185.html
-- title（48）：NH-PLR0001-185 1kW/185V Electroplating Rectifier
-- description（103）：NH-PLR0001-185 Electroplating Rectifier: 1 kW, 185 V, 5 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 185 V Electroplating Rectifier (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-185.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/plating/nh-plr0002-62.html
-- title（46）：NH-PLR0002-62 2kW/62V Electroplating Rectifier
-- description（102）：NH-PLR0002-62 Electroplating Rectifier: 2 kW, 62 V, 32 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 62 V Electroplating Rectifier (32 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-62.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/plating/nh-plr0002-110.html
-- title（48）：NH-PLR0002-110 2kW/110V Electroplating Rectifier
-- description（104）：NH-PLR0002-110 Electroplating Rectifier: 2 kW, 110 V, 18 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 110 V Electroplating Rectifier (18 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-110.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0001-60.html
-- title（46）：NH-PLR0001-60 1kW/60V Electroplating Rectifier
-- description（102）：NH-PLR0001-60 Electroplating Rectifier: 1 kW, 60 V, 17 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 60 V Electroplating Rectifier (17 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-60.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/plating/nh-plr0002-46.html
-- title（46）：NH-PLR0002-46 2kW/46V Electroplating Rectifier
-- description（102）：NH-PLR0002-46 Electroplating Rectifier: 2 kW, 46 V, 43 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 46 V Electroplating Rectifier (43 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-46.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/plating/nh-plr0002-150.html
-- title（48）：NH-PLR0002-150 2kW/150V Electroplating Rectifier
-- description（104）：NH-PLR0002-150 Electroplating Rectifier: 2 kW, 150 V, 13 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 150 V Electroplating Rectifier (13 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-150.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0001-195.html
-- title（48）：NH-PLR0001-195 1kW/195V Electroplating Rectifier
-- description（103）：NH-PLR0001-195 Electroplating Rectifier: 1 kW, 195 V, 5 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 195 V Electroplating Rectifier (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-195.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/plating/nh-plr0001-16.html
-- title（46）：NH-PLR0001-16 1kW/16V Electroplating Rectifier
-- description（102）：NH-PLR0001-16 Electroplating Rectifier: 1 kW, 16 V, 62 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 16 V Electroplating Rectifier (62 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1471；图片：6
-
-## /products/plating/nh-plr0001-56.html
-- title（46）：NH-PLR0001-56 1kW/56V Electroplating Rectifier
-- description（102）：NH-PLR0001-56 Electroplating Rectifier: 1 kW, 56 V, 18 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 56 V Electroplating Rectifier (18 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-56.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/plating/nh-plr0002-10.html
-- title（46）：NH-PLR0002-10 2kW/10V Electroplating Rectifier
-- description（103）：NH-PLR0002-10 Electroplating Rectifier: 2 kW, 10 V, 200 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 10 V Electroplating Rectifier (200 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/plating/nh-plr0002-80.html
-- title（46）：NH-PLR0002-80 2kW/80V Electroplating Rectifier
-- description（102）：NH-PLR0002-80 Electroplating Rectifier: 2 kW, 80 V, 25 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 80 V Electroplating Rectifier (25 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-80.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/plating/nh-plr0002-30.html
-- title（46）：NH-PLR0002-30 2kW/30V Electroplating Rectifier
-- description（102）：NH-PLR0002-30 Electroplating Rectifier: 2 kW, 30 V, 67 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 30 V Electroplating Rectifier (67 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-30.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/plating/nh-plr0002-50.html
-- title（46）：NH-PLR0002-50 2kW/50V Electroplating Rectifier
-- description（102）：NH-PLR0002-50 Electroplating Rectifier: 2 kW, 50 V, 40 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 50 V Electroplating Rectifier (40 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/plating/nh-plr0002-28.html
-- title（46）：NH-PLR0002-28 2kW/28V Electroplating Rectifier
-- description（102）：NH-PLR0002-28 Electroplating Rectifier: 2 kW, 28 V, 71 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 28 V Electroplating Rectifier (71 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-28.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/plating/nh-plr0001-74.html
-- title（46）：NH-PLR0001-74 1kW/74V Electroplating Rectifier
-- description（102）：NH-PLR0001-74 Electroplating Rectifier: 1 kW, 74 V, 14 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 74 V Electroplating Rectifier (14 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-74.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/plating/
-- title（41）：Electroplating Rectifiers - Nenghua Power
-- description（158）：6–48 V low-voltage high-current units with reversing bridge and ampere-hour meter for rack, barrel and anodising lines. Pre-configured by power and voltage, w
-- h1：Electroplating Rectifiers
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1603；图片：51
-
-## /products/plating/nh-plr0001-64.html
-- title（46）：NH-PLR0001-64 1kW/64V Electroplating Rectifier
-- description（102）：NH-PLR0001-64 Electroplating Rectifier: 1 kW, 64 V, 16 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 64 V Electroplating Rectifier (16 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-64.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/plating/nh-plr0001-78.html
-- title（46）：NH-PLR0001-78 1kW/78V Electroplating Rectifier
-- description（102）：NH-PLR0001-78 Electroplating Rectifier: 1 kW, 78 V, 13 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 78 V Electroplating Rectifier (13 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-78.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/plating/nh-plr0002-44.html
-- title（46）：NH-PLR0002-44 2kW/44V Electroplating Rectifier
-- description（102）：NH-PLR0002-44 Electroplating Rectifier: 2 kW, 44 V, 45 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 44 V Electroplating Rectifier (45 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-44.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/plating/nh-plr0001-30.html
-- title（46）：NH-PLR0001-30 1kW/30V Electroplating Rectifier
-- description（102）：NH-PLR0001-30 Electroplating Rectifier: 1 kW, 30 V, 33 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 30 V Electroplating Rectifier (33 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-30.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/plating/nh-plr0001-102.html
-- title（48）：NH-PLR0001-102 1kW/102V Electroplating Rectifier
-- description（104）：NH-PLR0001-102 Electroplating Rectifier: 1 kW, 102 V, 10 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 102 V Electroplating Rectifier (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-102.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/plating/nh-plr0001-225.html
-- title（48）：NH-PLR0001-225 1kW/225V Electroplating Rectifier
-- description（103）：NH-PLR0001-225 Electroplating Rectifier: 1 kW, 225 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 225 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-225.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/plating/nh-plr0001-50.html
-- title（46）：NH-PLR0001-50 1kW/50V Electroplating Rectifier
-- description（102）：NH-PLR0001-50 Electroplating Rectifier: 1 kW, 50 V, 20 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 50 V Electroplating Rectifier (20 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1480；图片：6
-
-## /products/plating/nh-plr0002-54.html
-- title（46）：NH-PLR0002-54 2kW/54V Electroplating Rectifier
-- description（102）：NH-PLR0002-54 Electroplating Rectifier: 2 kW, 54 V, 37 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 54 V Electroplating Rectifier (37 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-54.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/plating/nh-plr0001-42.html
-- title（46）：NH-PLR0001-42 1kW/42V Electroplating Rectifier
-- description（102）：NH-PLR0001-42 Electroplating Rectifier: 1 kW, 42 V, 24 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 42 V Electroplating Rectifier (24 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-42.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/plating/nh-plr0001-255.html
-- title（48）：NH-PLR0001-255 1kW/255V Electroplating Rectifier
-- description（103）：NH-PLR0001-255 Electroplating Rectifier: 1 kW, 255 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 255 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-255.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/plating/nh-plr0001-116.html
-- title（48）：NH-PLR0001-116 1kW/116V Electroplating Rectifier
-- description（103）：NH-PLR0001-116 Electroplating Rectifier: 1 kW, 116 V, 9 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 116 V Electroplating Rectifier (9 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/plating/nh-plr0002-66.html
-- title（46）：NH-PLR0002-66 2kW/66V Electroplating Rectifier
-- description（102）：NH-PLR0002-66 Electroplating Rectifier: 2 kW, 66 V, 30 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 66 V Electroplating Rectifier (30 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-66.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/plating/nh-plr0001-46.html
-- title（46）：NH-PLR0001-46 1kW/46V Electroplating Rectifier
-- description（102）：NH-PLR0001-46 Electroplating Rectifier: 1 kW, 46 V, 22 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 46 V Electroplating Rectifier (22 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-46.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/plating/nh-plr0002-135.html
-- title（48）：NH-PLR0002-135 2kW/135V Electroplating Rectifier
-- description（104）：NH-PLR0002-135 Electroplating Rectifier: 2 kW, 135 V, 15 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 135 V Electroplating Rectifier (15 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-135.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/plating/nh-plr0002-106.html
-- title（48）：NH-PLR0002-106 2kW/106V Electroplating Rectifier
-- description（104）：NH-PLR0002-106 Electroplating Rectifier: 2 kW, 106 V, 19 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 106 V Electroplating Rectifier (19 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-106.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/plating/nh-plr0001-88.html
-- title（46）：NH-PLR0001-88 1kW/88V Electroplating Rectifier
-- description（102）：NH-PLR0001-88 Electroplating Rectifier: 1 kW, 88 V, 11 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 88 V Electroplating Rectifier (11 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-88.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/plating/nh-plr0001-190.html
-- title（48）：NH-PLR0001-190 1kW/190V Electroplating Rectifier
-- description（103）：NH-PLR0001-190 Electroplating Rectifier: 1 kW, 190 V, 5 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 190 V Electroplating Rectifier (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-190.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0001-12.html
-- title（46）：NH-PLR0001-12 1kW/12V Electroplating Rectifier
-- description（102）：NH-PLR0001-12 Electroplating Rectifier: 1 kW, 12 V, 83 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 12 V Electroplating Rectifier (83 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/plating/nh-plr0002-86.html
-- title（46）：NH-PLR0002-86 2kW/86V Electroplating Rectifier
-- description（102）：NH-PLR0002-86 Electroplating Rectifier: 2 kW, 86 V, 23 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 86 V Electroplating Rectifier (23 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-86.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/plating/nh-plr0001-235.html
-- title（48）：NH-PLR0001-235 1kW/235V Electroplating Rectifier
-- description（103）：NH-PLR0001-235 Electroplating Rectifier: 1 kW, 235 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 235 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-235.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/plating/nh-plr0001-112.html
-- title（48）：NH-PLR0001-112 1kW/112V Electroplating Rectifier
-- description（103）：NH-PLR0001-112 Electroplating Rectifier: 1 kW, 112 V, 9 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 112 V Electroplating Rectifier (9 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-112.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0002-104.html
-- title（48）：NH-PLR0002-104 2kW/104V Electroplating Rectifier
-- description（104）：NH-PLR0002-104 Electroplating Rectifier: 2 kW, 104 V, 19 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 104 V Electroplating Rectifier (19 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-104.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/plating/nh-plr0001-275.html
-- title（48）：NH-PLR0001-275 1kW/275V Electroplating Rectifier
-- description（103）：NH-PLR0001-275 Electroplating Rectifier: 1 kW, 275 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 275 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-275.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/plating/nh-plr0001-150.html
-- title（48）：NH-PLR0001-150 1kW/150V Electroplating Rectifier
-- description（103）：NH-PLR0001-150 Electroplating Rectifier: 1 kW, 150 V, 7 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 150 V Electroplating Rectifier (7 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-150.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/plating/nh-plr0002-64.html
-- title（46）：NH-PLR0002-64 2kW/64V Electroplating Rectifier
-- description（102）：NH-PLR0002-64 Electroplating Rectifier: 2 kW, 64 V, 31 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 64 V Electroplating Rectifier (31 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-64.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0001-62.html
-- title（46）：NH-PLR0001-62 1kW/62V Electroplating Rectifier
-- description（102）：NH-PLR0001-62 Electroplating Rectifier: 1 kW, 62 V, 16 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 62 V Electroplating Rectifier (16 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-62.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/plating/nh-plr0001-48.html
-- title（46）：NH-PLR0001-48 1kW/48V Electroplating Rectifier
-- description（102）：NH-PLR0001-48 Electroplating Rectifier: 1 kW, 48 V, 21 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 48 V Electroplating Rectifier (21 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-48.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/plating/nh-plr0002-96.html
-- title（46）：NH-PLR0002-96 2kW/96V Electroplating Rectifier
-- description（102）：NH-PLR0002-96 Electroplating Rectifier: 2 kW, 96 V, 21 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 96 V Electroplating Rectifier (21 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-96.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0001-200.html
-- title（48）：NH-PLR0001-200 1kW/200V Electroplating Rectifier
-- description（103）：NH-PLR0001-200 Electroplating Rectifier: 1 kW, 200 V, 5 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 200 V Electroplating Rectifier (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0002-84.html
-- title（46）：NH-PLR0002-84 2kW/84V Electroplating Rectifier
-- description（102）：NH-PLR0002-84 Electroplating Rectifier: 2 kW, 84 V, 24 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 84 V Electroplating Rectifier (24 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-84.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0001-8.html
-- title（44）：NH-PLR0001-8 1kW/8V Electroplating Rectifier
-- description（101）：NH-PLR0001-8 Electroplating Rectifier: 1 kW, 8 V, 120 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 8 V Electroplating Rectifier (120 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/plating/nh-plr0001-280.html
-- title（48）：NH-PLR0001-280 1kW/280V Electroplating Rectifier
-- description（103）：NH-PLR0001-280 Electroplating Rectifier: 1 kW, 280 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 280 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-280.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/plating/nh-plr0001-240.html
-- title（48）：NH-PLR0001-240 1kW/240V Electroplating Rectifier
-- description（103）：NH-PLR0001-240 Electroplating Rectifier: 1 kW, 240 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 240 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-240.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0001-290.html
-- title（48）：NH-PLR0001-290 1kW/290V Electroplating Rectifier
-- description（103）：NH-PLR0001-290 Electroplating Rectifier: 1 kW, 290 V, 3 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 290 V Electroplating Rectifier (3 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-290.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/plating/nh-plr0002-112.html
-- title（48）：NH-PLR0002-112 2kW/112V Electroplating Rectifier
-- description（104）：NH-PLR0002-112 Electroplating Rectifier: 2 kW, 112 V, 18 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 112 V Electroplating Rectifier (18 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-112.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/plating/nh-plr0002-120.html
-- title（48）：NH-PLR0002-120 2kW/120V Electroplating Rectifier
-- description（104）：NH-PLR0002-120 Electroplating Rectifier: 2 kW, 120 V, 17 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 120 V Electroplating Rectifier (17 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-120.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0002-48.html
-- title（46）：NH-PLR0002-48 2kW/48V Electroplating Rectifier
-- description（102）：NH-PLR0002-48 Electroplating Rectifier: 2 kW, 48 V, 42 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 48 V Electroplating Rectifier (42 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-48.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/plating/nh-plr0001-120.html
-- title（48）：NH-PLR0001-120 1kW/120V Electroplating Rectifier
-- description（103）：NH-PLR0001-120 Electroplating Rectifier: 1 kW, 120 V, 8 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 120 V Electroplating Rectifier (8 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-120.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/plating/nh-plr0002-118.html
-- title（48）：NH-PLR0002-118 2kW/118V Electroplating Rectifier
-- description（104）：NH-PLR0002-118 Electroplating Rectifier: 2 kW, 118 V, 17 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 118 V Electroplating Rectifier (17 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/plating/nh-plr0001-205.html
-- title（48）：NH-PLR0001-205 1kW/205V Electroplating Rectifier
-- description（103）：NH-PLR0001-205 Electroplating Rectifier: 1 kW, 205 V, 5 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 205 V Electroplating Rectifier (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-205.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/plating/nh-plr0001-160.html
-- title（48）：NH-PLR0001-160 1kW/160V Electroplating Rectifier
-- description（103）：NH-PLR0001-160 Electroplating Rectifier: 1 kW, 160 V, 6 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 160 V Electroplating Rectifier (6 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-160.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/plating/nh-plr0001-210.html
-- title（48）：NH-PLR0001-210 1kW/210V Electroplating Rectifier
-- description（103）：NH-PLR0001-210 Electroplating Rectifier: 1 kW, 210 V, 5 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 210 V Electroplating Rectifier (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-210.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0002-82.html
-- title（46）：NH-PLR0002-82 2kW/82V Electroplating Rectifier
-- description（102）：NH-PLR0002-82 Electroplating Rectifier: 2 kW, 82 V, 24 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 82 V Electroplating Rectifier (24 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-82.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/plating/nh-plr0001-54.html
-- title（46）：NH-PLR0001-54 1kW/54V Electroplating Rectifier
-- description（102）：NH-PLR0001-54 Electroplating Rectifier: 1 kW, 54 V, 19 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 54 V Electroplating Rectifier (19 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-54.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/plating/nh-plr0002-98.html
-- title（46）：NH-PLR0002-98 2kW/98V Electroplating Rectifier
-- description（102）：NH-PLR0002-98 Electroplating Rectifier: 2 kW, 98 V, 20 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 98 V Electroplating Rectifier (20 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-98.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0001-245.html
-- title（48）：NH-PLR0001-245 1kW/245V Electroplating Rectifier
-- description（103）：NH-PLR0001-245 Electroplating Rectifier: 1 kW, 245 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 245 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-245.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/plating/nh-plr0001-84.html
-- title（46）：NH-PLR0001-84 1kW/84V Electroplating Rectifier
-- description（102）：NH-PLR0001-84 Electroplating Rectifier: 1 kW, 84 V, 12 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 84 V Electroplating Rectifier (12 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-84.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/plating/nh-plr0002-88.html
-- title（46）：NH-PLR0002-88 2kW/88V Electroplating Rectifier
-- description（102）：NH-PLR0002-88 Electroplating Rectifier: 2 kW, 88 V, 23 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 88 V Electroplating Rectifier (23 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-88.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0001-28.html
-- title（46）：NH-PLR0001-28 1kW/28V Electroplating Rectifier
-- description（102）：NH-PLR0001-28 Electroplating Rectifier: 1 kW, 28 V, 36 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 28 V Electroplating Rectifier (36 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-28.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/plating/page-2.html
-- title（47）：Electroplating Rectifiers — p.2 | Nenghua Power
-- description（158）：Page 2. 6–48 V low-voltage high-current units with reversing bridge and ampere-hour meter for rack, barrel and anodising lines. Pre-configured by power and vo
-- h1：Electroplating Rectifiers - page 2
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/page-2.html
+- 词数：2055；图片：3
+
+## /news/qa/qa-cu-1769-6628.html
+- title（61）：Cu/Zn electrowinning: on-load tap changer or not (multi-tank)
+- description（150）：copper and zinc electrowinning — on-load tap changer or not (multi-tank parallel line): 32,400 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) f
+- h1：Cu/Zn electrowinning: on-load tap changer or not (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1769-6628.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：966；图片：3
+
+## /news/qa/qa-anodizing-1621-5840.html
+- title（53）：anodising: how to accept current stability (retrofit)
+- description（149）：aluminium anodising — how to accept current stability (legacy rectifier retrofit): 1,800 A at 18 V (30 kW single cabinet) for a 1227 dm² load at 1.5,
+- h1：anodising: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1621-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/qa/qa-chlor-1461-2510.html
+- title（51）：chlor-alkali: on-load tap changer or not (retrofit)
+- description（150）：chlor-alkali electrolysis — on-load tap changer or not (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a
+- h1：chlor-alkali: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1461-2510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：940；图片：3
+
+## /news/qa/qa-chlor-1805-2350.html
+- title（60）：chlor-alkali: capacity margin over load current (multi-tank)
+- description（150）：chlor-alkali electrolysis — capacity margin over load current (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total))
+- h1：chlor-alkali: capacity margin over load current (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1805-2350.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-battery-1281-8624.html
+- title（52）：battery formation: rectifier versus switching supply
+- description（150）：battery formation and cycling — rectifier versus switching supply: 250 A at 300 V (75 kW single cabinet) for a 63 通道 load at 0.1, with process window,
+- h1：battery formation: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1281-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
+
+## /news/qa/qa-foil-3744-5652.html
+- title（54）：20000 A 15 V IGBT water-cooled for copper foil: common
+- description（130）：copper foil electrodeposition: 20000 A 15 V IGBT water-cooled for copper foil: common questions. 4,300 A at 6 V DC (30 kW cabinet)
+- h1：20000 A 15 V IGBT water-cooled for copper foil: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3744-5652.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-ec-3545-8033.html
+- title（49）：1000 A 100 V SCR phase-control for hard anodising
+- description（122）：hard anodising: 1000 A 100 V SCR phase-control for hard anodising. 690 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
+- h1：1000 A 100 V SCR phase-control for hard anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3545-8033.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/qa/qa-cu-1406-2697.html
+- title（56）：Cu/Zn electrowinning: 6-pulse versus 12-pulse (retrofit)
+- description（150）：copper and zinc electrowinning — 6-pulse versus 12-pulse (legacy rectifier retrofit): 38,400 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for
+- h1：Cu/Zn electrowinning: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1406-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/qa/qa-chlor-1466-7736.html
+- title（58）：chlor-alkali: capacity margin over load current (retrofit)
+- description（150）：chlor-alkali electrolysis — capacity margin over load current (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：chlor-alkali: capacity margin over load current (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1466-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-anodizing-2265-5974.html
+- title（54）：2000 A 24 V SCR phase-control for small-part anodising
+- description（137）：small-part anodising: 2000 A 24 V SCR phase-control for small-part anodising. 1,800 A at 18 V DC (30 kW cabinet), sized at 1.0–1.5 A/dm².
+- h1：2000 A 24 V SCR phase-control for small-part anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-2265-5974.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：902；图片：3
+
+## /news/qa/qa-anodizing-1206-7976.html
+- title（59）：anodising: 6-pulse versus 12-pulse - Rectifier Power Supply
+- description（150）：aluminium anodising — 6-pulse versus 12-pulse: 860 A at 18 V (20 kW single cabinet) for a 572 dm² load at 1.5, with process window, settings and accep
+- h1：anodising: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1206-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：906；图片：3
+
+## /news/qa/qa-ec-1649-3363.html
+- title（60）：electrocoagulation: sharing one rectifier between (retrofit)
+- description（149）：electrochemical water treatment — sharing one rectifier between tanks (legacy rectifier retrofit): 5,200 A at 60 V (300 kW single cabinet) for a 2613
+- h1：electrocoagulation: sharing one rectifier between (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1649-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-battery-2805-3610.html
+- title（57）：200 A 300 V modular for burn-in testing: common questions
+- description（140）：burn-in testing: 200 A 300 V modular for burn-in testing: common questions. 280 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
+- h1：200 A 300 V modular for burn-in testing: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2805-3610.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-pcb-1176-6815.html
+- title（45）：PCB plating: water cooling versus air cooling
+- description（150）：PCB copper plating — water cooling versus air cooling: 5,000 A at 18 V (100 kW single cabinet) for a 1432 dm² load at 3.5, with process window, settin
+- h1：PCB plating: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1176-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-ec-1261-9380.html
+- title（46）：electrocoagulation: on-load tap changer or not
+- description（150）：electrochemical water treatment — on-load tap changer or not: 7,700 A at 60 V (500 kW single cabinet) for a 3857 dm² load at 20.0, with process window
+- h1：electrocoagulation: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1261-9380.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/qa/qa-pcb-1890-747.html
+- title（58）：PCB plating: water cooling versus air cooling (multi-tank)
+- description（149）：PCB copper plating — water cooling versus air cooling (multi-tank parallel line): 4,700 A at 18 V (100 kW single cabinet) for a 1330 dm² load at 3.5,
+- h1：PCB plating: water cooling versus air cooling (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1890-747.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：940；图片：3
+
+## /news/qa/qa-foil-3763-9894.html
+- title（54）：10000 A 18 V IGBT water-cooled for copper foil: common
+- description（131）：copper foil electrodeposition: 10000 A 18 V IGBT water-cooled for copper foil: common questions. 12,400 A at 6 V DC (75 kW cabinet)
+- h1：10000 A 18 V IGBT water-cooled for copper foil: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3763-9894.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/qa-h2-1091-1420.html
+- title（55）：H2 electrolysis: ripple target - Rectifier Power Supply
+- description（150）：water electrolysis for hydrogen — ripple target: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process win
+- h1：H2 electrolysis: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1091-1420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：907；图片：3
+
+## /news/qa/qa-ec-3917-7033.html
+- title（60）：100 A 24 V modular for cathodic protection: common questions
+- description（149）：cathodic protection: 100 A 24 V modular for cathodic protection: common questions. 280 A at 60 V DC (20 kW cabinet), sized at 0.5–2 mA/cm² protection
+- h1：100 A 24 V modular for cathodic protection: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3917-7033.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-cu-1436-5840.html
+- title（54）：Cu/Zn electrowinning: how to accept current (retrofit)
+- description（150）：copper and zinc electrowinning — how to accept current stability (legacy rectifier retrofit): 54,200 A at 200 V (1000 kW × 11 cabinets (11,000 kW in t
+- h1：Cu/Zn electrowinning: how to accept current (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1436-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
+
+## /news/qa/qa-alu-1721-2693.html
+- title（59）：Al smelting: rectifier versus switching supply (multi-tank)
+- description（149）：aluminium smelting — rectifier versus switching supply (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
+- h1：Al smelting: rectifier versus switching supply (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1721-2693.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
+
+## /news/qa/qa-ec-2532-3860.html
+- title（57）：1000 A 12 V pulse for electro-oxidation: common questions
+- description（123）：electro-catalytic oxidation: 1000 A 12 V pulse for electro-oxidation: common questions. 5,300 A at 60 V DC (300 kW cabinet)
+- h1：1000 A 12 V pulse for electro-oxidation: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2532-3860.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：907；图片：3
+
+## /news/qa/qa-cu-2442-3854.html
+- title（53）：8000 A 150 V IGBT water-cooled for hydrometallurgy #2
+- description（136）：hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy #2. 16,200 A at 200 V DC (1000 kW x 4 units), sized at 250–350 A/m².
+- h1：8000 A 150 V IGBT water-cooled for hydrometallurgy #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2442-3854.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/qa/qa-foil-1709-7736.html
+- title（57）：copper foil: capacity margin over load current (retrofit)
+- description（150）：copper foil electrodeposition — capacity margin over load current (legacy rectifier retrofit): 13,300 A at 6 V (100 kW single cabinet) for a 333 dm² l
+- h1：copper foil: capacity margin over load current (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1709-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/qa/qa-chlor-1446-2697.html
+- title（48）：chlor-alkali: 6-pulse versus 12-pulse (retrofit)
+- description（150）：chlor-alkali electrolysis — 6-pulse versus 12-pulse (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m
+- h1：chlor-alkali: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1446-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/qa/qa-battery-2674-1209.html
+- title（56）：100 A 5 V high-frequency switching for cell formation #3
+- description（133）：battery formation: 100 A 5 V high-frequency switching for cell formation #3. 380 A at 300 V DC (150 kW cabinet), sized at 0.05–0.2 C.
+- h1：100 A 5 V high-frequency switching for cell formation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2674-1209.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：912；图片：3
+
+## /news/qa/qa-alu-1376-3043.html
+- title（56）：Al smelting: water cooling versus air cooling (retrofit)
+- description（149）：aluminium smelting — water cooling versus air cooling (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for
+- h1：Al smelting: water cooling versus air cooling (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1376-3043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
+
+## /news/qa/qa-alu-1386-7736.html
+- title（57）：Al smelting: capacity margin over load current (retrofit)
+- description（150）：aluminium smelting — capacity margin over load current (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for
+- h1：Al smelting: capacity margin over load current (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1386-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：953；图片：3
+
+## /news/qa/qa-cu-2456-8680.html
+- title（53）：5000 A 200 V SCR phase-control for hydrometallurgy #2
+- description（137）：hydrometallurgy: 5000 A 200 V SCR phase-control for hydrometallurgy #2. 45,600 A at 200 V DC (1000 kW x 10 units), sized at 250–350 A/m².
+- h1：5000 A 200 V SCR phase-control for hydrometallurgy #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2456-8680.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：905；图片：3
+
+## /news/qa/qa-h2-1086-7976.html
+- title（40）：H2 electrolysis: 6-pulse versus 12-pulse
+- description（150）：water electrolysis for hydrogen — 6-pulse versus 12-pulse: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with pr
+- h1：H2 electrolysis: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1086-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
+
+## /news/qa/qa-chlor-1041-8624.html
+- title（47）：chlor-alkali: rectifier versus switching supply
+- description（150）：chlor-alkali electrolysis — rectifier versus switching supply: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, wi
+- h1：chlor-alkali: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1041-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/qa-ec-2912-8342.html
+- title（59）：200 A 48 V modular for electrocoagulation: common questions
+- description（124）：electrocoagulation wastewater: 200 A 48 V modular for electrocoagulation: common questions. 450 A at 60 V DC (30 kW cabinet)
+- h1：200 A 48 V modular for electrocoagulation: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2912-8342.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：901；图片：3
+
+## /news/qa/qa-foil-1697-8.html
+- title（62）：copper foil: ripple target (retrofit) - Rectifier Power Supply
+- description（150）：copper foil electrodeposition — ripple target (legacy rectifier retrofit): 15,600 A at 6 V (100 kW single cabinet) for a 389 dm² load at 40.0, with pr
+- h1：copper foil: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1697-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-ec-3527-7853.html
+- title（51）：1500 A 80 V IGBT water-cooled for hard anodising #3
+- description（127）：hard anodising: 1500 A 80 V IGBT water-cooled for hard anodising #3. 9,700 A at 60 V DC (800 kW cabinet), sized at 2–3.5 A/dm².
+- h1：1500 A 80 V IGBT water-cooled for hard anodising #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3527-7853.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：898；图片：3
+
+## /news/qa/qa-battery-3416-8017.html
+- title（59）：100 A 220 V modular for station DC panels: common questions
+- description（150）：station DC panels: 100 A 220 V modular for station DC panels: common questions. 130 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C flo
+- h1：100 A 220 V modular for station DC panels: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3416-8017.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
+
+## /news/qa/qa-alu-0996-1094.html
+- title（44）：Al smelting: how to accept current stability
+- description（150）：aluminium smelting — how to accept current stability: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with proc
+- h1：Al smelting: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0996-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-anodizing-1221-9380.html
+- title（62）：anodising: on-load tap changer or not - Rectifier Power Supply
+- description（150）：aluminium anodising — on-load tap changer or not: 1,700 A at 18 V (30 kW single cabinet) for a 1127 dm² load at 1.5, with process window, settings and
+- h1：anodising: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1221-9380.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/qa/qa-anodizing-1917-6628.html
+- title（50）：anodising: on-load tap changer or not (multi-tank)
+- description（150）：aluminium anodising — on-load tap changer or not (multi-tank parallel line): 3,600 A at 18 V (75 kW single cabinet) for a 2379 dm² load at 1.5, with p
+- h1：anodising: on-load tap changer or not (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1917-6628.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
+
+## /news/qa/qa-battery-2313-9464.html
+- title（56）：100 A 500 V IGBT water-cooled for micro-arc oxidation #5
+- description（134）：micro-arc oxidation: 100 A 500 V IGBT water-cooled for micro-arc oxidation #5. 190 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
+- h1：100 A 500 V IGBT water-cooled for micro-arc oxidation #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2313-9464.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
+
+## /news/qa/qa-cu-1026-7733.html
+- title（55）：Cu/Zn electrowinning: capacity margin over load current
+- description（150）：copper and zinc electrowinning — capacity margin over load current: 57,300 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 182 m² load a
+- h1：Cu/Zn electrowinning: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1026-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
+
+## /news/qa/qa-battery-2470-1480.html
+- title（58）：20 A 1000 V high-frequency switching for laser supplies #2
+- description（136）：laser power supply: 20 A 1000 V high-frequency switching for laser supplies #2. 130 A at 300 V DC (50 kW cabinet), sized at 5–60 A pump.
+- h1：20 A 1000 V high-frequency switching for laser supplies #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2470-1480.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/qa/qa-anodizing-3043-9768.html
+- title（60）：2000 A 24 V high-frequency switching for colour anodising #2
+- description（143）：electrolytic colouring: 2000 A 24 V high-frequency switching for colour anodising #2. 550 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
+- h1：2000 A 24 V high-frequency switching for colour anodising #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3043-9768.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：898；图片：3
+
+## /news/qa/qa-h2-1837-2350.html
+- title（55）：H2 electrolysis: capacity margin over load (multi-tank)
+- description（150）：water electrolysis for hydrogen — capacity margin over load current (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in t
+- h1：H2 electrolysis: capacity margin over load (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1837-2350.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
+
+## /news/qa/qa-plating-2356-6047.html
+- title（54）：2000 A 12 V modular for hypochlorite: common questions
+- description（125）：sodium hypochlorite generation: 2000 A 12 V modular for hypochlorite: common questions. 66,400 A at 12 V DC (1000 kW cabinet)
+- h1：2000 A 12 V modular for hypochlorite: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2356-6047.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/qa/qa-battery-3468-586.html
+- title（54）：10 A 1000 V pulse for vacuum coating: common questions
+- description（136）：vacuum coating: 10 A 1000 V pulse for vacuum coating: common questions. 200 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
+- h1：10 A 1000 V pulse for vacuum coating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3468-586.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
+
+## /news/qa/qa-battery-1673-2510.html
+- title（56）：battery formation: on-load tap changer or not (retrofit)
+- description（150）：battery formation and cycling — on-load tap changer or not (legacy rectifier retrofit): 250 A at 300 V (75 kW single cabinet) for a 71 通道 load at 0.1,
+- h1：battery formation: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1673-2510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：949；图片：3
+
+## /news/qa/qa-pcb-1902-3825.html
+- title（57）：PCB plating: how to accept current stability (multi-tank)
+- description（149）：PCB copper plating — how to accept current stability (multi-tank parallel line): 750 A at 18 V (15 kW single cabinet) for a 214 dm² load at 3.5, with
+- h1：PCB plating: how to accept current stability (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1902-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
+
+## /news/qa/qa-chlor-1793-3284.html
+- title（40）：chlor-alkali: ripple target (multi-tank)
+- description（149）：chlor-alkali electrolysis — ripple target (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at
+- h1：chlor-alkali: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1793-3284.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：909；图片：3
+
+## /news/qa/qa-anodizing-1905-2693.html
+- title（57）：anodising: rectifier versus switching supply (multi-tank)
+- description（150）：aluminium anodising — rectifier versus switching supply (multi-tank parallel line): 2,900 A at 18 V (50 kW single cabinet) for a 1935 dm² load at 1.5,
+- h1：anodising: rectifier versus switching supply (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1905-2693.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：918；图片：3
+
+## /news/qa/qa-h2-1481-8582.html
+- title（61）：H2 electrolysis: rectifier versus switching supply (retrofit)
+- description（149）：water electrolysis for hydrogen — rectifier versus switching supply (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in
+- h1：H2 electrolysis: rectifier versus switching supply (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1481-8582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
+
+## /news/qa/qa-battery-1953-2693.html
+- title（58）：battery formation: rectifier versus switching (multi-tank)
+- description（149）：battery formation and cycling — rectifier versus switching supply (multi-tank parallel line): 290 A at 300 V (100 kW single cabinet) for a 87 通道 load
+- h1：battery formation: rectifier versus switching (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1953-2693.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
+
+## /news/qa/qa-plating-1556-5840.html
+- title（51）：plating: how to accept current stability (retrofit)
+- description（149）：hardware electroplating — how to accept current stability (legacy rectifier retrofit): 7,100 A at 12 V (100 kW single cabinet) for a 1772 dm² load at
+- h1：plating: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1556-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/qa/qa-plating-3280-4170.html
+- title（55）：3000 A 15 V high-frequency switching for hard chrome #2
+- description（139）：hard chrome plating: 3000 A 15 V high-frequency switching for hard chrome #2. 83,700 A at 12 V DC (500 kW x 2 units), sized at 30–60 A/dm².
+- h1：3000 A 15 V high-frequency switching for hard chrome #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3280-4170.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：905；图片：3
+
+## /news/qa/qa-pcb-1161-8624.html
+- title（46）：PCB plating: rectifier versus switching supply
+- description（150）：PCB copper plating — rectifier versus switching supply: 3,100 A at 18 V (75 kW single cabinet) for a 877 dm² load at 3.5, with process window, setting
+- h1：PCB plating: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1161-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/qa-plating-2354-3299.html
+- title（56）：2000 A 12 V high-frequency switching for hypochlorite #5
+- description（126）：sodium hypochlorite generation: 2000 A 12 V high-frequency switching for hypochlorite #5. 64,800 A at 12 V DC (800 kW cabinet)
+- h1：2000 A 12 V high-frequency switching for hypochlorite #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2354-3299.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/qa/qa-plating-1551-3363.html
+- title（55）：plating: sharing one rectifier between tanks (retrofit)
+- description（149）：hardware electroplating — sharing one rectifier between tanks (legacy rectifier retrofit): 6,300 A at 12 V (75 kW single cabinet) for a 1587 dm² load
+- h1：plating: sharing one rectifier between tanks (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1551-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：942；图片：3
+
+## /news/qa/qa-ec-1637-3043.html
+- title（55）：electrocoagulation: water cooling versus air (retrofit)
+- description（150）：electrochemical water treatment — water cooling versus air cooling (legacy rectifier retrofit): 4,300 A at 60 V (300 kW single cabinet) for a 2169 dm²
+- h1：electrocoagulation: water cooling versus air (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1637-3043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-anodizing-1605-3043.html
+- title（54）：anodising: water cooling versus air cooling (retrofit)
+- description（150）：aluminium anodising — water cooling versus air cooling (legacy rectifier retrofit): 950 A at 18 V (20 kW single cabinet) for a 635 dm² load at 1.5, wi
+- h1：anodising: water cooling versus air cooling (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1605-3043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
+
+## /news/qa/qa-battery-2868-9332.html
+- title（62）：300 A 45 V SCR phase-control for EM stirring: common questions
+- description（123）：electromagnetic stirring: 300 A 45 V SCR phase-control for EM stirring: common questions. 200 A at 300 V DC (75 kW cabinet)
+- h1：300 A 45 V SCR phase-control for EM stirring: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2868-9332.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：947；图片：3
+
+## /news/qa/qa-anodizing-3045-7394.html
+- title（53）：2000 A 24 V SCR phase-control for colour anodising #5
+- description（136）：electrolytic colouring: 2000 A 24 V SCR phase-control for colour anodising #5. 600 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
+- h1：2000 A 24 V SCR phase-control for colour anodising #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3045-7394.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/qa-plating-1849-2693.html
+- title（55）：plating: rectifier versus switching supply (multi-tank)
+- description（150）：hardware electroplating — rectifier versus switching supply (multi-tank parallel line): 3,400 A at 12 V (50 kW single cabinet) for a 853 dm² load at 4
+- h1：plating: rectifier versus switching supply (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1849-2693.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
+
+## /news/qa/qa-foil-1321-8624.html
+- title（46）：copper foil: rectifier versus switching supply
+- description（150）：copper foil electrodeposition — rectifier versus switching supply: 19,100 A at 6 V (150 kW single cabinet) for a 477 dm² load at 40.0, with process wi
+- h1：copper foil: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1321-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：915；图片：3
+
+## /news/qa/qa-plating-1861-747.html
+- title（54）：plating: water cooling versus air cooling (multi-tank)
+- description（150）：hardware electroplating — water cooling versus air cooling (multi-tank parallel line): 5,200 A at 12 V (75 kW single cabinet) for a 1297 dm² load at 4
+- h1：plating: water cooling versus air cooling (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1861-747.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：965；图片：3
+
+## /news/qa/qa-ec-3901-1200.html
+- title（59）：50 A 50 V modular for cathodic protection: common questions
+- description（150）：cathodic protection: 50 A 50 V modular for cathodic protection: common questions. 210 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protection c
+- h1：50 A 50 V modular for cathodic protection: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3901-1200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/qa/qa-foil-1326-7976.html
+- title（61）：copper foil: 6-pulse versus 12-pulse - Rectifier Power Supply
+- description（150）：copper foil electrodeposition — 6-pulse versus 12-pulse: 6,500 A at 6 V (50 kW single cabinet) for a 162 dm² load at 40.0, with process window, settin
+- h1：copper foil: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1326-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
+
+## /news/qa/qa-plating-1873-393.html
+- title（57）：plating: sharing one rectifier between tanks (multi-tank)
+- description（149）：hardware electroplating — sharing one rectifier between tanks (multi-tank parallel line): 7,000 A at 12 V (100 kW single cabinet) for a 1741 dm² load
+- h1：plating: sharing one rectifier between tanks (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1873-393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/qa/qa-h2-2930-3898.html
+- title（60）：4000 A 75 V SCR phase-control for hydrogen: common questions
+- description（124）：hydrogen electrolysis: 4000 A 75 V SCR phase-control for hydrogen: common questions. 6,000 A at 300 V DC (1000 kW x 2 units)
+- h1：4000 A 75 V SCR phase-control for hydrogen: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2930-3898.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
+
+## /news/qa/qa-cu-1021-9380.html
+- title（48）：Cu/Zn electrowinning: on-load tap changer or not
+- description（150）：copper and zinc electrowinning — on-load tap changer or not: 46,300 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) for a 147 m² load at 315.0
+- h1：Cu/Zn electrowinning: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1021-9380.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：941；图片：3
+
+## /news/qa/qa-h2-2949-459.html
+- title（61）：3000 A 100 V IGBT water-cooled for hydrogen: common questions
+- description（126）：hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: common questions. 12,000 A at 300 V DC (1000 kW x 4 units)
+- h1：3000 A 100 V IGBT water-cooled for hydrogen: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2949-459.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
+
+## /news/qa/qa-cu-1031-1740.html
+- title（57）：Cu/Zn electrowinning: sharing one rectifier between tanks
+- description（150）：copper and zinc electrowinning — sharing one rectifier between tanks: 18,000 A at 200 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 57 m² load at
+- h1：Cu/Zn electrowinning: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1031-1740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-battery-2337-3646.html
+- title（55）：30 A 750 V IGBT water-cooled for micro-arc oxidation #3
+- description（133）：micro-arc oxidation: 30 A 750 V IGBT water-cooled for micro-arc oxidation #3. 200 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
+- h1：30 A 750 V IGBT water-cooled for micro-arc oxidation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2337-3646.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：915；图片：3
+
+## /news/qa/qa-chlor-1456-3043.html
+- title（57）：chlor-alkali: water cooling versus air cooling (retrofit)
+- description（149）：chlor-alkali electrolysis — water cooling versus air cooling (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：chlor-alkali: water cooling versus air cooling (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1456-3043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/qa/qa-plating-1877-3825.html
+- title（53）：plating: how to accept current stability (multi-tank)
+- description（150）：hardware electroplating — how to accept current stability (multi-tank parallel line): 7,600 A at 12 V (100 kW single cabinet) for a 1889 dm² load at 4
+- h1：plating: how to accept current stability (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1877-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/qa/qa-pcb-2004-4159.html
+- title（54）：500 A 12 V high-frequency switching for PCB plating #2
+- description（149）：PCB plating: 500 A 12 V high-frequency switching for PCB plating #2. 380 A at 18 V DC (10 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole.
+- h1：500 A 12 V high-frequency switching for PCB plating #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-2004-4159.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/qa/qa-cu-1431-3363.html
+- title（62）：Cu/Zn electrowinning: sharing one rectifier between (retrofit)
+- description（150）：copper and zinc electrowinning — sharing one rectifier between tanks (legacy rectifier retrofit): 43,200 A at 200 V (1000 kW × 9 cabinets (9,000 kW in
+- h1：Cu/Zn electrowinning: sharing one rectifier between (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1431-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
+
+## /news/qa/qa-cu-1401-8582.html
+- title（59）：Cu/Zn electrowinning: rectifier versus switching (retrofit)
+- description（150）：copper and zinc electrowinning — rectifier versus switching supply (legacy rectifier retrofit): 27,400 A at 200 V (1000 kW × 6 cabinets (6,000 kW in t
+- h1：Cu/Zn electrowinning: rectifier versus switching (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1401-8582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：961；图片：3
+
+## /news/qa/page-4.html
+- title（42）：Technical Q&amp;A - page 4 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 4, newest first. 372 articles with parameter tables, worked examples and accept
+- h1：Technical Q&amp;A — page 4
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1610；图片：51
-
-## /products/plating/nh-plr0002-34.html
-- title（46）：NH-PLR0002-34 2kW/34V Electroplating Rectifier
-- description（102）：NH-PLR0002-34 Electroplating Rectifier: 2 kW, 34 V, 59 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 34 V Electroplating Rectifier (59 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-34.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/plating/nh-plr0002-90.html
-- title（46）：NH-PLR0002-90 2kW/90V Electroplating Rectifier
-- description（102）：NH-PLR0002-90 Electroplating Rectifier: 2 kW, 90 V, 22 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 90 V Electroplating Rectifier (22 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-90.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/plating/nh-plr0002-185.html
-- title（48）：NH-PLR0002-185 2kW/185V Electroplating Rectifier
-- description（104）：NH-PLR0002-185 Electroplating Rectifier: 2 kW, 185 V, 11 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 185 V Electroplating Rectifier (11 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-185.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/plating/nh-plr0001-18.html
-- title（46）：NH-PLR0001-18 1kW/18V Electroplating Rectifier
-- description（102）：NH-PLR0001-18 Electroplating Rectifier: 1 kW, 18 V, 56 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 18 V Electroplating Rectifier (56 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/plating/nh-plr0001-170.html
-- title（48）：NH-PLR0001-170 1kW/170V Electroplating Rectifier
-- description（103）：NH-PLR0001-170 Electroplating Rectifier: 1 kW, 170 V, 6 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 170 V Electroplating Rectifier (6 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-170.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/plating/nh-plr0002-42.html
-- title（46）：NH-PLR0002-42 2kW/42V Electroplating Rectifier
-- description（102）：NH-PLR0002-42 Electroplating Rectifier: 2 kW, 42 V, 48 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 42 V Electroplating Rectifier (48 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-42.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/plating/nh-plr0001-108.html
-- title（48）：NH-PLR0001-108 1kW/108V Electroplating Rectifier
-- description（103）：NH-PLR0001-108 Electroplating Rectifier: 1 kW, 108 V, 9 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 108 V Electroplating Rectifier (9 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-108.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/plating/nh-plr0001-58.html
-- title（46）：NH-PLR0001-58 1kW/58V Electroplating Rectifier
-- description（102）：NH-PLR0001-58 Electroplating Rectifier: 1 kW, 58 V, 17 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 58 V Electroplating Rectifier (17 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-58.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/plating/nh-plr0002-36.html
-- title（46）：NH-PLR0002-36 2kW/36V Electroplating Rectifier
-- description（102）：NH-PLR0002-36 Electroplating Rectifier: 2 kW, 36 V, 56 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 36 V Electroplating Rectifier (56 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-36.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/plating/nh-plr0002-16.html
-- title（46）：NH-PLR0002-16 2kW/16V Electroplating Rectifier
-- description（103）：NH-PLR0002-16 Electroplating Rectifier: 2 kW, 16 V, 120 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 16 V Electroplating Rectifier (120 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/plating/nh-plr0002-140.html
-- title（48）：NH-PLR0002-140 2kW/140V Electroplating Rectifier
-- description（104）：NH-PLR0002-140 Electroplating Rectifier: 2 kW, 140 V, 14 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 140 V Electroplating Rectifier (14 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-140.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/plating/nh-plr0001-40.html
-- title（46）：NH-PLR0001-40 1kW/40V Electroplating Rectifier
-- description（102）：NH-PLR0001-40 Electroplating Rectifier: 1 kW, 40 V, 25 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 40 V Electroplating Rectifier (25 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-40.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/plating/nh-plr0001-270.html
-- title（48）：NH-PLR0001-270 1kW/270V Electroplating Rectifier
-- description（103）：NH-PLR0001-270 Electroplating Rectifier: 1 kW, 270 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 270 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-270.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/plating/nh-plr0002-125.html
-- title（48）：NH-PLR0002-125 2kW/125V Electroplating Rectifier
-- description（104）：NH-PLR0002-125 Electroplating Rectifier: 2 kW, 125 V, 16 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 125 V Electroplating Rectifier (16 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-125.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/plating/nh-plr0001-118.html
-- title（48）：NH-PLR0001-118 1kW/118V Electroplating Rectifier
-- description（103）：NH-PLR0001-118 Electroplating Rectifier: 1 kW, 118 V, 8 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 118 V Electroplating Rectifier (8 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/plating/nh-plr0001-230.html
-- title（48）：NH-PLR0001-230 1kW/230V Electroplating Rectifier
-- description（103）：NH-PLR0001-230 Electroplating Rectifier: 1 kW, 230 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 230 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-230.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/plating/nh-plr0001-22.html
-- title（46）：NH-PLR0001-22 1kW/22V Electroplating Rectifier
-- description（102）：NH-PLR0001-22 Electroplating Rectifier: 1 kW, 22 V, 45 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 22 V Electroplating Rectifier (45 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/plating/nh-plr0001-86.html
-- title（46）：NH-PLR0001-86 1kW/86V Electroplating Rectifier
-- description（102）：NH-PLR0001-86 Electroplating Rectifier: 1 kW, 86 V, 12 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 86 V Electroplating Rectifier (12 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-86.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/plating/nh-plr0001-180.html
-- title（48）：NH-PLR0001-180 1kW/180V Electroplating Rectifier
-- description（103）：NH-PLR0001-180 Electroplating Rectifier: 1 kW, 180 V, 6 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 180 V Electroplating Rectifier (6 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-180.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/plating/nh-plr0001-94.html
-- title（46）：NH-PLR0001-94 1kW/94V Electroplating Rectifier
-- description（102）：NH-PLR0001-94 Electroplating Rectifier: 1 kW, 94 V, 11 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 94 V Electroplating Rectifier (11 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-94.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/plating/nh-plr0002-40.html
-- title（46）：NH-PLR0002-40 2kW/40V Electroplating Rectifier
-- description（102）：NH-PLR0002-40 Electroplating Rectifier: 2 kW, 40 V, 50 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 40 V Electroplating Rectifier (50 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-40.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/plating/nh-plr0002-74.html
-- title（46）：NH-PLR0002-74 2kW/74V Electroplating Rectifier
-- description（102）：NH-PLR0002-74 Electroplating Rectifier: 2 kW, 74 V, 27 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 74 V Electroplating Rectifier (27 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-74.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/plating/nh-plr0002-165.html
-- title（48）：NH-PLR0002-165 2kW/165V Electroplating Rectifier
-- description（104）：NH-PLR0002-165 Electroplating Rectifier: 2 kW, 165 V, 12 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 165 V Electroplating Rectifier (12 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-165.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0002-100.html
-- title（48）：NH-PLR0002-100 2kW/100V Electroplating Rectifier
-- description（104）：NH-PLR0002-100 Electroplating Rectifier: 2 kW, 100 V, 20 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 100 V Electroplating Rectifier (20 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/plating/nh-plr0002-116.html
-- title（48）：NH-PLR0002-116 2kW/116V Electroplating Rectifier
-- description（104）：NH-PLR0002-116 Electroplating Rectifier: 2 kW, 116 V, 17 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 116 V Electroplating Rectifier (17 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0002-180.html
-- title（48）：NH-PLR0002-180 2kW/180V Electroplating Rectifier
-- description（104）：NH-PLR0002-180 Electroplating Rectifier: 2 kW, 180 V, 11 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 180 V Electroplating Rectifier (11 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-180.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/plating/nh-plr0001-72.html
-- title（46）：NH-PLR0001-72 1kW/72V Electroplating Rectifier
-- description（102）：NH-PLR0001-72 Electroplating Rectifier: 1 kW, 72 V, 14 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 72 V Electroplating Rectifier (14 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-72.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/plating/nh-plr0001-106.html
-- title（48）：NH-PLR0001-106 1kW/106V Electroplating Rectifier
-- description（103）：NH-PLR0001-106 Electroplating Rectifier: 1 kW, 106 V, 9 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 106 V Electroplating Rectifier (9 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-106.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/plating/nh-plr0001-130.html
-- title（48）：NH-PLR0001-130 1kW/130V Electroplating Rectifier
-- description（103）：NH-PLR0001-130 Electroplating Rectifier: 1 kW, 130 V, 8 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 130 V Electroplating Rectifier (8 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-130.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/plating/nh-plr0001-125.html
-- title（48）：NH-PLR0001-125 1kW/125V Electroplating Rectifier
-- description（103）：NH-PLR0001-125 Electroplating Rectifier: 1 kW, 125 V, 8 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 125 V Electroplating Rectifier (8 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-125.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/plating/nh-plr0002-8.html
-- title（44）：NH-PLR0002-8 2kW/8V Electroplating Rectifier
-- description（101）：NH-PLR0002-8 Electroplating Rectifier: 2 kW, 8 V, 250 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 8 V Electroplating Rectifier (250 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/plating/nh-plr0001-68.html
-- title（46）：NH-PLR0001-68 1kW/68V Electroplating Rectifier
-- description（102）：NH-PLR0001-68 Electroplating Rectifier: 1 kW, 68 V, 15 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 68 V Electroplating Rectifier (15 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-68.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/plating/nh-plr0002-155.html
-- title（48）：NH-PLR0002-155 2kW/155V Electroplating Rectifier
-- description（104）：NH-PLR0002-155 Electroplating Rectifier: 2 kW, 155 V, 13 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 155 V Electroplating Rectifier (13 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-155.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/plating/nh-plr0001-52.html
-- title（46）：NH-PLR0001-52 1kW/52V Electroplating Rectifier
-- description（102）：NH-PLR0001-52 Electroplating Rectifier: 1 kW, 52 V, 19 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 52 V Electroplating Rectifier (19 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-52.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/plating/nh-plr0001-140.html
-- title（48）：NH-PLR0001-140 1kW/140V Electroplating Rectifier
-- description（103）：NH-PLR0001-140 Electroplating Rectifier: 1 kW, 140 V, 7 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 140 V Electroplating Rectifier (7 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-140.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/plating/nh-plr0001-26.html
-- title（46）：NH-PLR0001-26 1kW/26V Electroplating Rectifier
-- description（102）：NH-PLR0001-26 Electroplating Rectifier: 1 kW, 26 V, 38 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 26 V Electroplating Rectifier (38 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/plating/nh-plr0001-285.html
-- title（48）：NH-PLR0001-285 1kW/285V Electroplating Rectifier
-- description（103）：NH-PLR0001-285 Electroplating Rectifier: 1 kW, 285 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 285 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-285.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/plating/nh-plr0001-165.html
-- title（48）：NH-PLR0001-165 1kW/165V Electroplating Rectifier
-- description（103）：NH-PLR0001-165 Electroplating Rectifier: 1 kW, 165 V, 6 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 165 V Electroplating Rectifier (6 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-165.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/plating/nh-plr0001-295.html
-- title（48）：NH-PLR0001-295 1kW/295V Electroplating Rectifier
-- description（103）：NH-PLR0001-295 Electroplating Rectifier: 1 kW, 295 V, 3 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 295 V Electroplating Rectifier (3 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-295.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/plating/nh-plr0001-220.html
-- title（48）：NH-PLR0001-220 1kW/220V Electroplating Rectifier
-- description（103）：NH-PLR0001-220 Electroplating Rectifier: 1 kW, 220 V, 5 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 220 V Electroplating Rectifier (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/plating/nh-plr0001-215.html
-- title（48）：NH-PLR0001-215 1kW/215V Electroplating Rectifier
-- description（103）：NH-PLR0001-215 Electroplating Rectifier: 1 kW, 215 V, 5 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 215 V Electroplating Rectifier (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-215.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/plating/nh-plr0001-34.html
-- title（46）：NH-PLR0001-34 1kW/34V Electroplating Rectifier
-- description（102）：NH-PLR0001-34 Electroplating Rectifier: 1 kW, 34 V, 29 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 34 V Electroplating Rectifier (29 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-34.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/plating/nh-plr0001-265.html
-- title（48）：NH-PLR0001-265 1kW/265V Electroplating Rectifier
-- description（103）：NH-PLR0001-265 Electroplating Rectifier: 1 kW, 265 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 265 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-265.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/plating/nh-plr0001-90.html
-- title（46）：NH-PLR0001-90 1kW/90V Electroplating Rectifier
-- description（102）：NH-PLR0001-90 Electroplating Rectifier: 1 kW, 90 V, 11 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 90 V Electroplating Rectifier (11 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-90.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/plating/nh-plr0001-36.html
-- title（46）：NH-PLR0001-36 1kW/36V Electroplating Rectifier
-- description（102）：NH-PLR0001-36 Electroplating Rectifier: 1 kW, 36 V, 28 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 36 V Electroplating Rectifier (28 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-36.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/plating/nh-plr0002-72.html
-- title（46）：NH-PLR0002-72 2kW/72V Electroplating Rectifier
-- description（102）：NH-PLR0002-72 Electroplating Rectifier: 2 kW, 72 V, 28 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 72 V Electroplating Rectifier (28 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-72.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/plating/nh-plr0001-114.html
-- title（48）：NH-PLR0001-114 1kW/114V Electroplating Rectifier
-- description（103）：NH-PLR0001-114 Electroplating Rectifier: 1 kW, 114 V, 9 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 114 V Electroplating Rectifier (9 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-114.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/plating/nh-plr0001-38.html
-- title（46）：NH-PLR0001-38 1kW/38V Electroplating Rectifier
-- description（102）：NH-PLR0001-38 Electroplating Rectifier: 1 kW, 38 V, 26 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 38 V Electroplating Rectifier (26 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-38.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/plating/nh-plr0001-66.html
-- title（46）：NH-PLR0001-66 1kW/66V Electroplating Rectifier
-- description（102）：NH-PLR0001-66 Electroplating Rectifier: 1 kW, 66 V, 15 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 66 V Electroplating Rectifier (15 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-66.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/plating/nh-plr0002-108.html
-- title（48）：NH-PLR0002-108 2kW/108V Electroplating Rectifier
-- description（104）：NH-PLR0002-108 Electroplating Rectifier: 2 kW, 108 V, 19 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 108 V Electroplating Rectifier (19 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-108.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0002-26.html
-- title（46）：NH-PLR0002-26 2kW/26V Electroplating Rectifier
-- description（102）：NH-PLR0002-26 Electroplating Rectifier: 2 kW, 26 V, 77 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 26 V Electroplating Rectifier (77 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/plating/nh-plr0001-10.html
-- title（46）：NH-PLR0001-10 1kW/10V Electroplating Rectifier
-- description（103）：NH-PLR0001-10 Electroplating Rectifier: 1 kW, 10 V, 100 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 10 V Electroplating Rectifier (100 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/plating/nh-plr0002-175.html
-- title（48）：NH-PLR0002-175 2kW/175V Electroplating Rectifier
-- description（104）：NH-PLR0002-175 Electroplating Rectifier: 2 kW, 175 V, 11 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 175 V Electroplating Rectifier (11 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-175.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/plating/nh-plr0001-250.html
-- title（48）：NH-PLR0001-250 1kW/250V Electroplating Rectifier
-- description（103）：NH-PLR0001-250 Electroplating Rectifier: 1 kW, 250 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 250 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-250.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1478；图片：6
-
-## /products/plating/nh-plr0002-14.html
-- title（46）：NH-PLR0002-14 2kW/14V Electroplating Rectifier
-- description（103）：NH-PLR0002-14 Electroplating Rectifier: 2 kW, 14 V, 140 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 14 V Electroplating Rectifier (140 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/plating/nh-plr0002-22.html
-- title（46）：NH-PLR0002-22 2kW/22V Electroplating Rectifier
-- description（102）：NH-PLR0002-22 Electroplating Rectifier: 2 kW, 22 V, 91 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 22 V Electroplating Rectifier (91 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/plating/nh-plr0001-80.html
-- title（46）：NH-PLR0001-80 1kW/80V Electroplating Rectifier
-- description（102）：NH-PLR0001-80 Electroplating Rectifier: 1 kW, 80 V, 12 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 80 V Electroplating Rectifier (12 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-80.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/plating/nh-plr0002-20.html
-- title（46）：NH-PLR0002-20 2kW/20V Electroplating Rectifier
-- description（103）：NH-PLR0002-20 Electroplating Rectifier: 2 kW, 20 V, 100 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 20 V Electroplating Rectifier (100 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/plating/nh-plr0002-60.html
-- title（46）：NH-PLR0002-60 2kW/60V Electroplating Rectifier
-- description（102）：NH-PLR0002-60 Electroplating Rectifier: 2 kW, 60 V, 33 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 60 V Electroplating Rectifier (33 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-60.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/plating/nh-plr0002-130.html
-- title（48）：NH-PLR0002-130 2kW/130V Electroplating Rectifier
-- description（104）：NH-PLR0002-130 Electroplating Rectifier: 2 kW, 130 V, 15 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 130 V Electroplating Rectifier (15 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-130.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/plating/nh-plr0001-20.html
-- title（46）：NH-PLR0001-20 1kW/20V Electroplating Rectifier
-- description（102）：NH-PLR0001-20 Electroplating Rectifier: 1 kW, 20 V, 50 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 20 V Electroplating Rectifier (50 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/plating/nh-plr0001-135.html
-- title（48）：NH-PLR0001-135 1kW/135V Electroplating Rectifier
-- description（103）：NH-PLR0001-135 Electroplating Rectifier: 1 kW, 135 V, 7 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 135 V Electroplating Rectifier (7 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-135.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/plating/nh-plr0002-160.html
-- title（48）：NH-PLR0002-160 2kW/160V Electroplating Rectifier
-- description（104）：NH-PLR0002-160 Electroplating Rectifier: 2 kW, 160 V, 12 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 160 V Electroplating Rectifier (12 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-160.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/plating/nh-plr0001-98.html
-- title（46）：NH-PLR0001-98 1kW/98V Electroplating Rectifier
-- description（102）：NH-PLR0001-98 Electroplating Rectifier: 1 kW, 98 V, 10 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 98 V Electroplating Rectifier (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-98.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/plating/nh-plr0001-70.html
-- title（46）：NH-PLR0001-70 1kW/70V Electroplating Rectifier
-- description（102）：NH-PLR0001-70 Electroplating Rectifier: 1 kW, 70 V, 14 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 70 V Electroplating Rectifier (14 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-70.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/plating/nh-plr0001-100.html
-- title（48）：NH-PLR0001-100 1kW/100V Electroplating Rectifier
-- description（104）：NH-PLR0001-100 Electroplating Rectifier: 1 kW, 100 V, 10 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 100 V Electroplating Rectifier (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/plating/nh-plr0002-76.html
-- title（46）：NH-PLR0002-76 2kW/76V Electroplating Rectifier
-- description（102）：NH-PLR0002-76 Electroplating Rectifier: 2 kW, 76 V, 26 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 76 V Electroplating Rectifier (26 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-76.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/plating/nh-plr0001-110.html
-- title（48）：NH-PLR0001-110 1kW/110V Electroplating Rectifier
-- description（103）：NH-PLR0001-110 Electroplating Rectifier: 1 kW, 110 V, 9 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 110 V Electroplating Rectifier (9 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-110.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/plating/nh-plr0002-145.html
-- title（48）：NH-PLR0002-145 2kW/145V Electroplating Rectifier
-- description（104）：NH-PLR0002-145 Electroplating Rectifier: 2 kW, 145 V, 14 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 145 V Electroplating Rectifier (14 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-145.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/plating/nh-plr0002-94.html
-- title（46）：NH-PLR0002-94 2kW/94V Electroplating Rectifier
-- description（102）：NH-PLR0002-94 Electroplating Rectifier: 2 kW, 94 V, 21 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 94 V Electroplating Rectifier (21 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-94.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/plating/nh-plr0001-32.html
-- title（46）：NH-PLR0001-32 1kW/32V Electroplating Rectifier
-- description（102）：NH-PLR0001-32 Electroplating Rectifier: 1 kW, 32 V, 31 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 32 V Electroplating Rectifier (31 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-32.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/plating/nh-plr0002-18.html
-- title（46）：NH-PLR0002-18 2kW/18V Electroplating Rectifier
-- description（103）：NH-PLR0002-18 Electroplating Rectifier: 2 kW, 18 V, 110 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 18 V Electroplating Rectifier (110 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/plating/nh-plr0002-78.html
-- title（46）：NH-PLR0002-78 2kW/78V Electroplating Rectifier
-- description（102）：NH-PLR0002-78 Electroplating Rectifier: 2 kW, 78 V, 26 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 78 V Electroplating Rectifier (26 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-78.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/plating/nh-plr0002-70.html
-- title（46）：NH-PLR0002-70 2kW/70V Electroplating Rectifier
-- description（102）：NH-PLR0002-70 Electroplating Rectifier: 2 kW, 70 V, 29 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 70 V Electroplating Rectifier (29 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-70.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/plating/nh-plr0001-92.html
-- title（46）：NH-PLR0001-92 1kW/92V Electroplating Rectifier
-- description（102）：NH-PLR0001-92 Electroplating Rectifier: 1 kW, 92 V, 11 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 92 V Electroplating Rectifier (11 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-92.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/plating/nh-plr0001-104.html
-- title（48）：NH-PLR0001-104 1kW/104V Electroplating Rectifier
-- description（104）：NH-PLR0001-104 Electroplating Rectifier: 1 kW, 104 V, 10 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 104 V Electroplating Rectifier (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-104.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/plating/nh-plr0002-190.html
-- title（48）：NH-PLR0002-190 2kW/190V Electroplating Rectifier
-- description（104）：NH-PLR0002-190 Electroplating Rectifier: 2 kW, 190 V, 11 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 190 V Electroplating Rectifier (11 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-190.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/plating/nh-plr0001-82.html
-- title（46）：NH-PLR0001-82 1kW/82V Electroplating Rectifier
-- description（102）：NH-PLR0001-82 Electroplating Rectifier: 1 kW, 82 V, 12 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 82 V Electroplating Rectifier (12 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-82.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/plating/nh-plr0001-155.html
-- title（48）：NH-PLR0001-155 1kW/155V Electroplating Rectifier
-- description（103）：NH-PLR0001-155 Electroplating Rectifier: 1 kW, 155 V, 6 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 155 V Electroplating Rectifier (6 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-155.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/plating/nh-plr0002-12.html
-- title（46）：NH-PLR0002-12 2kW/12V Electroplating Rectifier
-- description（103）：NH-PLR0002-12 Electroplating Rectifier: 2 kW, 12 V, 170 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 12 V Electroplating Rectifier (170 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/plating/nh-plr0002-24.html
-- title（46）：NH-PLR0002-24 2kW/24V Electroplating Rectifier
-- description（102）：NH-PLR0002-24 Electroplating Rectifier: 2 kW, 24 V, 83 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 24 V Electroplating Rectifier (83 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/plating/nh-plr0002-56.html
-- title（46）：NH-PLR0002-56 2kW/56V Electroplating Rectifier
-- description（102）：NH-PLR0002-56 Electroplating Rectifier: 2 kW, 56 V, 36 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 56 V Electroplating Rectifier (36 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-56.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/plating/nh-plr0002-170.html
-- title（48）：NH-PLR0002-170 2kW/170V Electroplating Rectifier
-- description（104）：NH-PLR0002-170 Electroplating Rectifier: 2 kW, 170 V, 12 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 170 V Electroplating Rectifier (12 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-170.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/plating/nh-plr0001-175.html
-- title（48）：NH-PLR0001-175 1kW/175V Electroplating Rectifier
-- description（103）：NH-PLR0001-175 Electroplating Rectifier: 1 kW, 175 V, 6 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 175 V Electroplating Rectifier (6 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-175.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/plating/nh-plr0002-52.html
-- title（46）：NH-PLR0002-52 2kW/52V Electroplating Rectifier
-- description（102）：NH-PLR0002-52 Electroplating Rectifier: 2 kW, 52 V, 38 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 52 V Electroplating Rectifier (38 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-52.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/plating/page-4.html
-- title（47）：Electroplating Rectifiers — p.4 | Nenghua Power
-- description（158）：Page 4. 6–48 V low-voltage high-current units with reversing bridge and ampere-hour meter for rack, barrel and anodising lines. Pre-configured by power and vo
-- h1：Electroplating Rectifiers - page 4
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/page-4.html
+- 词数：2019；图片：3
+
+## /news/qa/qa-plating-2988-5636.html
+- title（53）：2000 A 30 V IGBT water-cooled for electropolishing #3
+- description（133）：electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing #3. 77,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
+- h1：2000 A 30 V IGBT water-cooled for electropolishing #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2988-5636.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：904；图片：3
+
+## /news/qa/qa-plating-1121-8624.html
+- title（42）：plating: rectifier versus switching supply
+- description（150）：hardware electroplating — rectifier versus switching supply: 1,500 A at 12 V (20 kW single cabinet) for a 377 dm² load at 4.0, with process window, se
+- h1：plating: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1121-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
+
+## /news/qa/qa-plating-3330-4542.html
+- title（60）：1000 A 15 V high-frequency switching for zinc-nickel plating
+- description（138）：zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating. 1,900 A at 12 V DC (30 kW cabinet), sized at 1–4 A/dm².
+- h1：1000 A 15 V high-frequency switching for zinc-nickel plating
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3330-4542.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/qa/qa-cu-1773-2350.html
+- title（60）：Cu/Zn electrowinning: capacity margin over load (multi-tank)
+- description（150）：copper and zinc electrowinning — capacity margin over load current (multi-tank parallel line): 41,300 A at 200 V (1000 kW × 9 cabinets (9,000 kW in to
+- h1：Cu/Zn electrowinning: capacity margin over load (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1773-2350.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：954；图片：3
+
+## /news/qa/qa-battery-2556-3790.html
+- title（60）：300 A 300 V modular for machine excitation: common questions
+- description（128）：motor and generator excitation: 300 A 300 V modular for machine excitation: common questions. 350 A at 300 V DC (100 kW cabinet)
+- h1：300 A 300 V modular for machine excitation: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2556-3790.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
+
+## /news/qa/qa-anodizing-1911-3284.html
+- title（62）：anodising: ripple target (multi-tank) - Rectifier Power Supply
+- description（150）：aluminium anodising — ripple target (multi-tank parallel line): 3,200 A at 18 V (75 kW single cabinet) for a 2157 dm² load at 1.5, with process window
+- h1：anodising: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1911-3284.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：906；图片：3
+
+## /news/qa/qa-battery-3402-5311.html
+- title（61）：200 A 110 V high-frequency switching for station DC panels #5
+- description（150）：station DC panels: 200 A 110 V high-frequency switching for station DC panels #5. 250 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C f
+- h1：200 A 110 V high-frequency switching for station DC panels #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3402-5311.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：958；图片：3
+
+## /news/qa/qa-battery-1685-5840.html
+- title（61）：battery formation: how to accept current stability (retrofit)
+- description（150）：battery formation and cycling — how to accept current stability (legacy rectifier retrofit): 100 A at 300 V (30 kW single cabinet) for a 83 通道 load at
+- h1：battery formation: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1685-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：962；图片：3
+
+## /news/qa/qa-battery-2666-5507.html
+- title（57）：100 A 5 V modular for battery formation: common questions
+- description（134）：battery formation: 100 A 5 V modular for battery formation: common questions. 280 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
+- h1：100 A 5 V modular for battery formation: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2666-5507.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：914；图片：3
+
+## /news/qa/page-5.html
+- title（42）：Technical Q&amp;A - page 5 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 5, newest first. 372 articles with parameter tables, worked examples and accept
+- h1：Technical Q&amp;A — page 5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1033；图片：26
+- 词数：1975；图片：3
 
-## /products/plating/page-3.html
-- title（47）：Electroplating Rectifiers — p.3 | Nenghua Power
-- description（158）：Page 3. 6–48 V low-voltage high-current units with reversing bridge and ampere-hour meter for rack, barrel and anodising lines. Pre-configured by power and vo
-- h1：Electroplating Rectifiers - page 3
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/page-3.html
+## /news/qa/qa-plating-2179-7549.html
+- title（59）：2000 A 18 V pulse for plating on plastics: common questions
+- description（149）：plating on plastics: 2000 A 18 V pulse for plating on plastics: common questions. 4,600 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm² electroless,
+- h1：2000 A 18 V pulse for plating on plastics: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2179-7549.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：952；图片：3
+
+## /news/qa/qa-chlor-1809-393.html
+- title（62）：chlor-alkali: sharing one rectifier between tanks (multi-tank)
+- description（150）：chlor-alkali electrolysis — sharing one rectifier between tanks (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total
+- h1：chlor-alkali: sharing one rectifier between tanks (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1809-393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/qa/qa-anodizing-1926-3825.html
+- title（55）：anodising: how to accept current stability (multi-tank)
+- description（150）：aluminium anodising — how to accept current stability (multi-tank parallel line): 390 A at 18 V (10 kW single cabinet) for a 262 dm² load at 1.5, with
+- h1：anodising: how to accept current stability (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1926-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/qa/qa-plating-2130-4159.html
+- title（56）：500 A 12 V high-frequency switching for hardware plating
+- description（150）：hardware plating: 500 A 12 V high-frequency switching for hardware plating. 1,900 A at 12 V DC (30 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm²
+- h1：500 A 12 V high-frequency switching for hardware plating
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2130-4159.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
+
+## /news/qa/qa-anodizing-1201-8624.html
+- title（44）：anodising: rectifier versus switching supply
+- description（150）：aluminium anodising — rectifier versus switching supply: 580 A at 18 V (10 kW single cabinet) for a 387 dm² load at 1.5, with process window, settings
+- h1：anodising: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1201-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/qa/qa-battery-1311-1740.html
+- title（54）：battery formation: sharing one rectifier between tanks
+- description（150）：battery formation and cycling — sharing one rectifier between tanks: 340 A at 300 V (100 kW single cabinet) for a 57 通道 load at 0.1, with process wind
+- h1：battery formation: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1311-1740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/qa/qa-pcb-1972-9485.html
+- title（62）：800 A 18 V SCR phase-control for PCB plating: common questions
+- description（150）：PCB plating: 800 A 18 V SCR phase-control for PCB plating: common questions. 1,700 A at 18 V DC (30 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm²
+- h1：800 A 18 V SCR phase-control for PCB plating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1972-9485.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/qa/qa-cu-1421-2510.html
+- title（59）：Cu/Zn electrowinning: on-load tap changer or not (retrofit)
+- description（149）：copper and zinc electrowinning — on-load tap changer or not (legacy rectifier retrofit): 21,100 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total))
+- h1：Cu/Zn electrowinning: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1421-2510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：953；图片：3
+
+## /news/qa/qa-alu-1371-8.html
+- title（62）：Al smelting: ripple target (retrofit) - Rectifier Power Supply
+- description（150）：aluminium smelting — ripple target (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8,
+- h1：Al smelting: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1371-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/qa/qa-battery-1661-2697.html
+- title（53）：battery formation: 6-pulse versus 12-pulse (retrofit)
+- description（150）：battery formation and cycling — 6-pulse versus 12-pulse (legacy rectifier retrofit): 390 A at 300 V (150 kW single cabinet) for a 59 通道 load at 0.1, w
+- h1：battery formation: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1661-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/qa/qa-anodizing-1593-8582.html
+- title（55）：anodising: rectifier versus switching supply (retrofit)
+- description（150）：aluminium anodising — rectifier versus switching supply (legacy rectifier retrofit): 290 A at 18 V (5 kW single cabinet) for a 191 dm² load at 1.5, wi
+- h1：anodising: rectifier versus switching supply (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1593-8582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
+
+## /news/qa/qa-alu-0971-1420.html
+- title（51）：Al smelting: ripple target - Rectifier Power Supply
+- description（150）：aluminium smelting — ripple target: 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with process window, settin
+- h1：Al smelting: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0971-1420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/page-2.html
+- title（42）：Technical Q&amp;A - page 2 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 2, newest first. 372 articles with parameter tables, worked examples and accept
+- h1：Technical Q&amp;A — page 2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1610；图片：51
+- 词数：1742；图片：3
 
-## /products/plating/nh-plr0002-92.html
-- title（46）：NH-PLR0002-92 2kW/92V Electroplating Rectifier
-- description（102）：NH-PLR0002-92 Electroplating Rectifier: 2 kW, 92 V, 22 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 92 V Electroplating Rectifier (22 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-92.html
+## /news/qa/qa-anodizing-1609-2510.html
+- title（48）：anodising: on-load tap changer or not (retrofit)
+- description（150）：aluminium anodising — on-load tap changer or not (legacy rectifier retrofit): 1,200 A at 18 V (20 kW single cabinet) for a 783 dm² load at 1.5, with p
+- h1：anodising: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1609-2510.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：947；图片：3
 
-## /products/plating/nh-plr0002-195.html
-- title（48）：NH-PLR0002-195 2kW/195V Electroplating Rectifier
-- description（104）：NH-PLR0002-195 Electroplating Rectifier: 2 kW, 195 V, 10 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 195 V Electroplating Rectifier (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-195.html
+## /news/qa/qa-battery-2702-1097.html
+- title（54）：400 A 250 V SCR phase-control for e-coat lines: common
+- description（124）：electrophoretic coating: 400 A 250 V SCR phase-control for e-coat lines: common questions. 150 A at 300 V DC (50 kW cabinet)
+- h1：400 A 250 V SCR phase-control for e-coat lines: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2702-1097.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
 
-## /products/plating/nh-plr0002-68.html
-- title（46）：NH-PLR0002-68 2kW/68V Electroplating Rectifier
-- description（102）：NH-PLR0002-68 Electroplating Rectifier: 2 kW, 68 V, 29 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 68 V Electroplating Rectifier (29 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-68.html
+## /news/qa/qa-chlor-1071-1740.html
+- title（49）：chlor-alkali: sharing one rectifier between tanks
+- description（149）：chlor-alkali electrolysis — sharing one rectifier between tanks: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5,
+- h1：chlor-alkali: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1071-1740.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
 
-## /products/plating/nh-plr0001-14.html
-- title（46）：NH-PLR0001-14 1kW/14V Electroplating Rectifier
-- description（102）：NH-PLR0001-14 Electroplating Rectifier: 1 kW, 14 V, 71 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 14 V Electroplating Rectifier (71 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-14.html
+## /news/qa/qa-cu-1006-7976.html
+- title（45）：Cu/Zn electrowinning: 6-pulse versus 12-pulse
+- description（150）：copper and zinc electrowinning — 6-pulse versus 12-pulse: 13,200 A at 200 V (1000 kW × 3 cabinets (3,000 kW in total)) for a 42 m² load at 315.0, with
+- h1：Cu/Zn electrowinning: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1006-7976.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
 
-## /products/plating/nh-plr0001-6.html
-- title（44）：NH-PLR0001-6 1kW/6V Electroplating Rectifier
-- description（101）：NH-PLR0001-6 Electroplating Rectifier: 1 kW, 6 V, 170 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 6 V Electroplating Rectifier (170 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-6.html
+## /news/qa/qa-chlor-1441-8582.html
+- title（58）：chlor-alkali: rectifier versus switching supply (retrofit)
+- description（150）：chlor-alkali electrolysis — rectifier versus switching supply (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)
+- h1：chlor-alkali: rectifier versus switching supply (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1441-8582.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
 
-## /products/plating/nh-plr0001-300.html
-- title（48）：NH-PLR0001-300 1kW/300V Electroplating Rectifier
-- description（103）：NH-PLR0001-300 Electroplating Rectifier: 1 kW, 300 V, 3 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 300 V Electroplating Rectifier (3 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-300.html
+## /news/qa/qa-plating-3008-472.html
+- title（56）：1000 A 24 V pulse for electropolishing: common questions
+- description（135）：electropolishing: 1000 A 24 V pulse for electropolishing: common questions. 16,900 A at 12 V DC (200 kW cabinet), sized at 15–40 A/dm².
+- h1：1000 A 24 V pulse for electropolishing: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3008-472.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：898；图片：3
 
-## /products/plating/nh-plr0001-44.html
-- title（46）：NH-PLR0001-44 1kW/44V Electroplating Rectifier
-- description（102）：NH-PLR0001-44 Electroplating Rectifier: 1 kW, 44 V, 23 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 44 V Electroplating Rectifier (23 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-44.html
+## /news/qa/qa-ec-2893-761.html
+- title（61）：300 A 36 V high-frequency switching for electrocoagulation #2
+- description（129）：electrocoagulation wastewater: 300 A 36 V high-frequency switching for electrocoagulation #2. 6,800 A at 60 V DC (500 kW cabinet)
+- h1：300 A 36 V high-frequency switching for electrocoagulation #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2893-761.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
 
-## /products/plating/nh-plr0001-96.html
-- title（46）：NH-PLR0001-96 1kW/96V Electroplating Rectifier
-- description（102）：NH-PLR0001-96 Electroplating Rectifier: 1 kW, 96 V, 10 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 96 V Electroplating Rectifier (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-96.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/plating/nh-plr0001-76.html
-- title（46）：NH-PLR0001-76 1kW/76V Electroplating Rectifier
-- description（102）：NH-PLR0001-76 Electroplating Rectifier: 1 kW, 76 V, 13 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 76 V Electroplating Rectifier (13 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-76.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/plating/nh-plr0002-102.html
-- title（48）：NH-PLR0002-102 2kW/102V Electroplating Rectifier
-- description（104）：NH-PLR0002-102 Electroplating Rectifier: 2 kW, 102 V, 20 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 102 V Electroplating Rectifier (20 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-102.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/plating/nh-plr0002-58.html
-- title（46）：NH-PLR0002-58 2kW/58V Electroplating Rectifier
-- description（102）：NH-PLR0002-58 Electroplating Rectifier: 2 kW, 58 V, 34 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 58 V Electroplating Rectifier (34 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-58.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/plating/nh-plr0002-6.html
-- title（44）：NH-PLR0002-6 2kW/6V Electroplating Rectifier
-- description（101）：NH-PLR0002-6 Electroplating Rectifier: 2 kW, 6 V, 330 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：2 kW / 6 V Electroplating Rectifier (330 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0002-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/plating/nh-plr0001-260.html
-- title（48）：NH-PLR0001-260 1kW/260V Electroplating Rectifier
-- description（103）：NH-PLR0001-260 Electroplating Rectifier: 1 kW, 260 V, 4 A, 6 脉波 rectification, ripple ≤5%, air cooling.
-- h1：1 kW / 260 V Electroplating Rectifier (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating/nh-plr0001-260.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/hydrogen/nh-hyd100-8000.html
-- title（55）：NH-HYD100-8000 800 kW 100 V / 8000 A Water Electrolysis
-- description（128）：NH-HYD100-8000 800 kW 100 V / 8000 A Water Electrolysis: 800 kW, 100 V, 8000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：800 kW 100 V / 8000 A Water Electrolysis Rectifiers (NH-HYD100-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1388；图片：6
-
-## /products/hydrogen/nh-hyd100-10.html
-- title（60）：NH-HYD100-10 1 kW 100 V / 10 A Water Electrolysis Rectifiers
-- description（128）：NH-HYD100-10 1 kW 100 V / 10 A Water Electrolysis Rectifiers: 1 kW, 100 V, 10 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：1 kW 100 V / 10 A Water Electrolysis Rectifiers (NH-HYD100-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1402；图片：6
-
-## /products/hydrogen/nh-hyd100-20000-3.html
-- title（50）：NH-HYD100-20000-3 100 V 20000 A hydrogen rectifier
-- description（131）：NH-HYD100-20000-3 100 V 20000 A hydrogen rectifier: 2000.0 kW, 100.0 V, 20000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 20000 A hydrogen rectifier (NH-HYD100-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-20000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1385；图片：6
-
-## /products/hydrogen/nh-hyd100-15000.html
-- title（48）：NH-HYD100-15000 100 V 15000 A hydrogen rectifier
-- description（129）：NH-HYD100-15000 100 V 15000 A hydrogen rectifier: 1500.0 kW, 100.0 V, 15000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 15000 A hydrogen rectifier (NH-HYD100-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1390；图片：6
-
-## /products/hydrogen/nh-hyd12-2000-2.html
-- title（46）：NH-HYD12-2000-2 12 V 2000 A hydrogen rectifier
-- description（123）：NH-HYD12-2000-2 12 V 2000 A hydrogen rectifier: 24.0 kW, 12.0 V, 2000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：12 V 2000 A hydrogen rectifier (NH-HYD12-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/hydrogen/nh-hyd36-2000-2.html
-- title（46）：NH-HYD36-2000-2 36 V 2000 A hydrogen rectifier
-- description（123）：NH-HYD36-2000-2 36 V 2000 A hydrogen rectifier: 72.0 kW, 36.0 V, 2000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：36 V 2000 A hydrogen rectifier (NH-HYD36-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/hydrogen/nh-hyd12-10000.html
-- title（55）：NH-HYD12-10000 120 kW 12 V / 10000 A Water Electrolysis
-- description（127）：NH-HYD12-10000 120 kW 12 V / 10000 A Water Electrolysis: 120 kW, 12 V, 10000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：120 kW 12 V / 10000 A Water Electrolysis Rectifiers (NH-HYD12-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-10000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/hydrogen/nh-hyd60-20000-4.html
-- title（48）：NH-HYD60-20000-4 60 V 20000 A hydrogen rectifier
-- description（128）：NH-HYD60-20000-4 60 V 20000 A hydrogen rectifier: 1200.0 kW, 60.0 V, 20000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 20000 A hydrogen rectifier (NH-HYD60-20000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-20000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1394；图片：6
-
-## /products/hydrogen/nh-hyd150-3000-2.html
-- title（57）：NH-HYD150-3000-2 450 kW 150 V / 3000 A Water Electrolysis
-- description（130）：NH-HYD150-3000-2 450 kW 150 V / 3000 A Water Electrolysis: 450 kW, 150 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：450 kW 150 V / 3000 A Water Electrolysis Rectifiers (NH-HYD150-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/hydrogen/nh-hyd200-8000.html
-- title（56）：NH-HYD200-8000 1600 kW 200 V / 8000 A Water Electrolysis
-- description（130）：NH-HYD200-8000 1600 kW 200 V / 8000 A Water Electrolysis: 1600 kW, 200 V, 8000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：1600 kW 200 V / 8000 A Water Electrolysis Rectifiers (NH-HYD200-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd200-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-17.html
-- title（49）：NH-HYD100-3000-17 100 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD100-3000-17 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-13.html
-- title（49）：NH-HYD100-3000-13 100 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD100-3000-13 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/hydrogen/
-- title（45）：Water Electrolysis Rectifiers - Nenghua Power
-- description（158）：Series supply for electrolysers with wide load following and low ripple, matched to alkaline and PEM stack start-stop and ramping. Pre-configured by power and
-- h1：Water Electrolysis Rectifiers
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1765；图片：51
-
-## /products/hydrogen/nh-hyd80-500-2.html
-- title（44）：NH-HYD80-500-2 80 V 500 A hydrogen rectifier
-- description（120）：NH-HYD80-500-2 80 V 500 A hydrogen rectifier: 40.0 kW, 80.0 V, 500.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：80 V 500 A hydrogen rectifier (NH-HYD80-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1378；图片：6
-
-## /products/hydrogen/nh-hyd80-1000-4.html
-- title（46）：NH-HYD80-1000-4 80 V 1000 A hydrogen rectifier
-- description（122）：NH-HYD80-1000-4 80 V 1000 A hydrogen rectifier: 80.0 kW, 80.0 V, 1000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：80 V 1000 A hydrogen rectifier (NH-HYD80-1000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-1000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1376；图片：6
-
-## /products/hydrogen/nh-hyd36-10000.html
-- title（55）：NH-HYD36-10000 360 kW 36 V / 10000 A Water Electrolysis
-- description（128）：NH-HYD36-10000 360 kW 36 V / 10000 A Water Electrolysis: 360 kW, 36 V, 10000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：360 kW 36 V / 10000 A Water Electrolysis Rectifiers (NH-HYD36-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-10000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/hydrogen/nh-hyd80-8000.html
-- title（44）：NH-HYD80-8000 80 V 8000 A hydrogen rectifier
-- description（122）：NH-HYD80-8000 80 V 8000 A hydrogen rectifier: 640.0 kW, 80.0 V, 8000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：80 V 8000 A hydrogen rectifier (NH-HYD80-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/hydrogen/nh-hyd150-3000.html
-- title（55）：NH-HYD150-3000 450 kW 150 V / 3000 A Water Electrolysis
-- description（128）：NH-HYD150-3000 450 kW 150 V / 3000 A Water Electrolysis: 450 kW, 150 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：450 kW 150 V / 3000 A Water Electrolysis Rectifiers (NH-HYD150-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/hydrogen/nh-hyd80-2000-2.html
-- title（46）：NH-HYD80-2000-2 80 V 2000 A hydrogen rectifier
-- description（123）：NH-HYD80-2000-2 80 V 2000 A hydrogen rectifier: 160.0 kW, 80.0 V, 2000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：80 V 2000 A hydrogen rectifier (NH-HYD80-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1386；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-6.html
-- title（46）：NH-HYD60-5000-6 60 V 5000 A hydrogen rectifier
-- description（118）：NH-HYD60-5000-6 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/hydrogen/nh-hyd60-2000.html
-- title（53）：NH-HYD60-2000 120 kW 60 V / 2000 A Water Electrolysis
-- description（135）：NH-HYD60-2000 120 kW 60 V / 2000 A Water Electrolysis Rectifiers: 120 kW, 60 V, 2000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：120 kW 60 V / 2000 A Water Electrolysis Rectifiers (NH-HYD60-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/hydrogen/nh-hyd100-8000-2.html
-- title（57）：NH-HYD100-8000-2 800 kW 100 V / 8000 A Water Electrolysis
-- description（130）：NH-HYD100-8000-2 800 kW 100 V / 8000 A Water Electrolysis: 800 kW, 100 V, 8000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：800 kW 100 V / 8000 A Water Electrolysis Rectifiers (NH-HYD100-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/hydrogen/nh-hyd200-3000-2.html
-- title（48）：NH-HYD200-3000-2 200 V 3000 A hydrogen rectifier
-- description（127）：NH-HYD200-3000-2 200 V 3000 A hydrogen rectifier: 600.0 kW, 200.0 V, 3000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：200 V 3000 A hydrogen rectifier (NH-HYD200-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd200-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1389；图片：6
-
-## /products/hydrogen/nh-hyd24-15000-2.html
-- title（57）：NH-HYD24-15000-2 360 kW 24 V / 15000 A Water Electrolysis
-- description（130）：NH-HYD24-15000-2 360 kW 24 V / 15000 A Water Electrolysis: 360 kW, 24 V, 15000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：360 kW 24 V / 15000 A Water Electrolysis Rectifiers (NH-HYD24-15000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/hydrogen/nh-hyd36-8000-2.html
-- title（46）：NH-HYD36-8000-2 36 V 8000 A hydrogen rectifier
-- description（124）：NH-HYD36-8000-2 36 V 8000 A hydrogen rectifier: 288.0 kW, 36.0 V, 8000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：36 V 8000 A hydrogen rectifier (NH-HYD36-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-9.html
-- title（46）：NH-HYD60-5000-9 60 V 5000 A hydrogen rectifier
-- description（118）：NH-HYD60-5000-9 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/hydrogen/nh-hyd100-8000-4.html
-- title（48）：NH-HYD100-8000-4 100 V 8000 A hydrogen rectifier
-- description（127）：NH-HYD100-8000-4 100 V 8000 A hydrogen rectifier: 800.0 kW, 100.0 V, 8000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 8000 A hydrogen rectifier (NH-HYD100-8000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-8000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1388；图片：6
-
-## /products/hydrogen/nh-hyd24-15000-4.html
-- title（48）：NH-HYD24-15000-4 24 V 15000 A hydrogen rectifier
-- description（127）：NH-HYD24-15000-4 24 V 15000 A hydrogen rectifier: 360.0 kW, 24.0 V, 15000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 V 15000 A hydrogen rectifier (NH-HYD24-15000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
-
-## /products/hydrogen/nh-hyd48-5000-2.html
-- title（46）：NH-HYD48-5000-2 48 V 5000 A hydrogen rectifier
-- description（124）：NH-HYD48-5000-2 48 V 5000 A hydrogen rectifier: 240.0 kW, 48.0 V, 5000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：48 V 5000 A hydrogen rectifier (NH-HYD48-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd48-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1385；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-11.html
-- title（47）：NH-HYD60-5000-11 60 V 5000 A hydrogen rectifier
-- description（119）：NH-HYD60-5000-11 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1380；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-5.html
-- title（46）：NH-HYD75-4000-5 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-5 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/hydrogen/nh-hyd12-10000-2.html
-- title（48）：NH-HYD12-10000-2 12 V 10000 A hydrogen rectifier
-- description（126）：NH-HYD12-10000-2 12 V 10000 A hydrogen rectifier: 120.0 kW, 12.0 V, 10000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：12 V 10000 A hydrogen rectifier (NH-HYD12-10000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-10000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
-
-## /products/hydrogen/nh-hyd24-20000.html
-- title（55）：NH-HYD24-20000 480 kW 24 V / 20000 A Water Electrolysis
-- description（128）：NH-HYD24-20000 480 kW 24 V / 20000 A Water Electrolysis: 480 kW, 24 V, 20000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：480 kW 24 V / 20000 A Water Electrolysis Rectifiers (NH-HYD24-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/hydrogen/nh-hyd150-3000-3.html
-- title（48）：NH-HYD150-3000-3 150 V 3000 A hydrogen rectifier
-- description（127）：NH-HYD150-3000-3 150 V 3000 A hydrogen rectifier: 450.0 kW, 150.0 V, 3000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：150 V 3000 A hydrogen rectifier (NH-HYD150-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-3.html
-- title（46）：NH-HYD60-5000-3 60 V 5000 A hydrogen rectifier
-- description（118）：NH-HYD60-5000-3 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/hydrogen/nh-hyd80-1000-2.html
-- title（54）：NH-HYD80-1000-2 80 kW 80 V / 1000 A Water Electrolysis
-- description（124）：NH-HYD80-1000-2 80 kW 80 V / 1000 A Water Electrolysis: 80 kW, 80 V, 1000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：80 kW 80 V / 1000 A Water Electrolysis Rectifiers (NH-HYD80-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/hydrogen/nh-hyd24-15000.html
-- title（55）：NH-HYD24-15000 360 kW 24 V / 15000 A Water Electrolysis
-- description（128）：NH-HYD24-15000 360 kW 24 V / 15000 A Water Electrolysis: 360 kW, 24 V, 15000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：360 kW 24 V / 15000 A Water Electrolysis Rectifiers (NH-HYD24-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/hydrogen/nh-hyd36-2000.html
-- title（52）：NH-HYD36-2000 72 kW 36 V / 2000 A Water Electrolysis
-- description（134）：NH-HYD36-2000 72 kW 36 V / 2000 A Water Electrolysis Rectifiers: 72 kW, 36 V, 2000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：72 kW 36 V / 2000 A Water Electrolysis Rectifiers (NH-HYD36-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/hydrogen/nh-hyd100-8000-3.html
-- title（48）：NH-HYD100-8000-3 100 V 8000 A hydrogen rectifier
-- description（127）：NH-HYD100-8000-3 100 V 8000 A hydrogen rectifier: 800.0 kW, 100.0 V, 8000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 8000 A hydrogen rectifier (NH-HYD100-8000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-8000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-11.html
-- title（49）：NH-HYD100-3000-11 100 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD100-3000-11 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-16.html
-- title（49）：NH-HYD100-3000-16 100 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD100-3000-16 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1389；图片：6
-
-## /products/hydrogen/page-2.html
-- title（51）：Water Electrolysis Rectifiers — p.2 | Nenghua Power
-- description（158）：Page 2. Series supply for electrolysers with wide load following and low ripple, matched to alkaline and PEM stack start-stop and ramping. Pre-configured by p
-- h1：Water Electrolysis Rectifiers - page 2
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/page-2.html
+## /news/qa/
+- title（33）：Technical Q&amp;A - Nenghua Power
+- description（154）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. 372 articles with parameter tables, worked examples and acceptance criteria.
+- h1：Technical Q&amp;A
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1619；图片：51
-
-## /products/hydrogen/nh-hyd100-20000-4.html
-- title（50）：NH-HYD100-20000-4 100 V 20000 A hydrogen rectifier
-- description（139）：NH-HYD100-20000-4 100 V 20000 A hydrogen rectifier: 2000.0 kW, 100.0 V, 20000.0 A, 12-pulse rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：100 V 20000 A hydrogen rectifier (NH-HYD100-20000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-20000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/hydrogen/nh-hyd24-2000.html
-- title（52）：NH-HYD24-2000 48 kW 24 V / 2000 A Water Electrolysis
-- description（133）：NH-HYD24-2000 48 kW 24 V / 2000 A Water Electrolysis Rectifiers: 48 kW, 24 V, 2000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：48 kW 24 V / 2000 A Water Electrolysis Rectifiers (NH-HYD24-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/hydrogen/nh-hyd60-20000-3.html
-- title（48）：NH-HYD60-20000-3 60 V 20000 A hydrogen rectifier
-- description（128）：NH-HYD60-20000-3 60 V 20000 A hydrogen rectifier: 1200.0 kW, 60.0 V, 20000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 20000 A hydrogen rectifier (NH-HYD60-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-20000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-7.html
-- title（46）：NH-HYD60-5000-7 60 V 5000 A hydrogen rectifier
-- description（118）：NH-HYD60-5000-7 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/hydrogen/nh-hyd48-20000-2.html
-- title（48）：NH-HYD48-20000-2 48 V 20000 A hydrogen rectifier
-- description（127）：NH-HYD48-20000-2 48 V 20000 A hydrogen rectifier: 960.0 kW, 48.0 V, 20000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：48 V 20000 A hydrogen rectifier (NH-HYD48-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd48-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
-
-## /products/hydrogen/nh-hyd100-20000-2.html
-- title（60）：NH-HYD100-20000-2 2000 kW 100 V / 20000 A Water Electrolysis
-- description（143）：NH-HYD100-20000-2 2000 kW 100 V / 20000 A Water Electrolysis: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：2000 kW 100 V / 20000 A Water Electrolysis Rectifiers (NH-HYD100-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-9.html
-- title（48）：NH-HYD100-3000-9 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-9 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1389；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-14.html
-- title（47）：NH-HYD75-4000-14 75 V 4000 A hydrogen rectifier
-- description（119）：NH-HYD75-4000-14 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1394；图片：6
-
-## /products/hydrogen/nh-hyd12-2000.html
-- title（52）：NH-HYD12-2000 24 kW 12 V / 2000 A Water Electrolysis
-- description（134）：NH-HYD12-2000 24 kW 12 V / 2000 A Water Electrolysis Rectifiers: 24 kW, 12 V, 2000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 kW 12 V / 2000 A Water Electrolysis Rectifiers (NH-HYD12-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-5.html
-- title（48）：NH-HYD100-3000-5 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-5 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-6.html
-- title（48）：NH-HYD100-3000-6 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-6 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-7.html
-- title（46）：NH-HYD75-4000-7 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-7 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-15.html
-- title（47）：NH-HYD75-4000-15 75 V 4000 A hydrogen rectifier
-- description（119）：NH-HYD75-4000-15 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-2.html
-- title（46）：NH-HYD75-4000-2 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-2 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1390；图片：6
-
-## /products/hydrogen/nh-hyd100-3000.html
-- title（55）：NH-HYD100-3000 300 kW 100 V / 3000 A Water Electrolysis
-- description（128）：NH-HYD100-3000 300 kW 100 V / 3000 A Water Electrolysis: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：300 kW 100 V / 3000 A Water Electrolysis Rectifiers (NH-HYD100-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-11.html
-- title（47）：NH-HYD75-4000-11 75 V 4000 A hydrogen rectifier
-- description（119）：NH-HYD75-4000-11 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-5.html
-- title（46）：NH-HYD60-5000-5 60 V 5000 A hydrogen rectifier
-- description（118）：NH-HYD60-5000-5 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1391；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-10.html
-- title（49）：NH-HYD100-3000-10 100 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD100-3000-10 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1394；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-3.html
-- title（48）：NH-HYD100-3000-3 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-3 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/hydrogen/nh-hyd36-3000.html
-- title（53）：NH-HYD36-3000 108 kW 36 V / 3000 A Water Electrolysis
-- description（135）：NH-HYD36-3000 108 kW 36 V / 3000 A Water Electrolysis Rectifiers: 108 kW, 36 V, 3000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：108 kW 36 V / 3000 A Water Electrolysis Rectifiers (NH-HYD36-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1409；图片：6
-
-## /products/hydrogen/nh-hyd12-3000.html
-- title（52）：NH-HYD12-3000 36 kW 12 V / 3000 A Water Electrolysis
-- description（133）：NH-HYD12-3000 36 kW 12 V / 3000 A Water Electrolysis Rectifiers: 36 kW, 12 V, 3000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：36 kW 12 V / 3000 A Water Electrolysis Rectifiers (NH-HYD12-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-2.html
-- title（46）：NH-HYD60-5000-2 60 V 5000 A hydrogen rectifier
-- description（118）：NH-HYD60-5000-2 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-4.html
-- title（46）：NH-HYD75-4000-4 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-4 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-3.html
-- title（46）：NH-HYD75-4000-3 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-3 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1381；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-10.html
-- title（47）：NH-HYD75-4000-10 75 V 4000 A hydrogen rectifier
-- description（119）：NH-HYD75-4000-10 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1390；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-8.html
-- title（48）：NH-HYD100-3000-8 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-8 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1382；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-2.html
-- title（48）：NH-HYD100-3000-2 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-2 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/hydrogen/nh-hyd60-20000-2.html
-- title（58）：NH-HYD60-20000-2 1200 kW 60 V / 20000 A Water Electrolysis
-- description（132）：NH-HYD60-20000-2 1200 kW 60 V / 20000 A Water Electrolysis: 1200 kW, 60 V, 20000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：1200 kW 60 V / 20000 A Water Electrolysis Rectifiers (NH-HYD60-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/hydrogen/nh-hyd24-500.html
-- title（61）：NH-HYD24-500 12 kW 24 V / 500 A Water Electrolysis Rectifiers
-- description（130）：NH-HYD24-500 12 kW 24 V / 500 A Water Electrolysis Rectifiers: 12 kW, 24 V, 500 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：12 kW 24 V / 500 A Water Electrolysis Rectifiers (NH-HYD24-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/hydrogen/nh-hyd24-15000-3.html
-- title（57）：NH-HYD24-15000-3 360 kW 24 V / 15000 A Water Electrolysis
-- description（130）：NH-HYD24-15000-3 360 kW 24 V / 15000 A Water Electrolysis: 360 kW, 24 V, 15000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：360 kW 24 V / 15000 A Water Electrolysis Rectifiers (NH-HYD24-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/hydrogen/nh-hyd200-8000-2.html
-- title（48）：NH-HYD200-8000-2 200 V 8000 A hydrogen rectifier
-- description（128）：NH-HYD200-8000-2 200 V 8000 A hydrogen rectifier: 1600.0 kW, 200.0 V, 8000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：200 V 8000 A hydrogen rectifier (NH-HYD200-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd200-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1386；图片：6
-
-## /products/hydrogen/nh-hyd75-4000.html
-- title（44）：NH-HYD75-4000 75 V 4000 A hydrogen rectifier
-- description（116）：NH-HYD75-4000 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/hydrogen/nh-hyd150-10000.html
-- title（58）：NH-HYD150-10000 1500 kW 150 V / 10000 A Water Electrolysis
-- description（133）：NH-HYD150-10000 1500 kW 150 V / 10000 A Water Electrolysis: 1500 kW, 150 V, 10000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：1500 kW 150 V / 10000 A Water Electrolysis Rectifiers (NH-HYD150-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-10000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/hydrogen/nh-hyd36-8000.html
-- title（53）：NH-HYD36-8000 288 kW 36 V / 8000 A Water Electrolysis
-- description（136）：NH-HYD36-8000 288 kW 36 V / 8000 A Water Electrolysis Rectifiers: 288 kW, 36 V, 8000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：288 kW 36 V / 8000 A Water Electrolysis Rectifiers (NH-HYD36-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1379；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-4.html
-- title（48）：NH-HYD100-3000-4 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-4 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/hydrogen/nh-hyd60-20000.html
-- title（56）：NH-HYD60-20000 1200 kW 60 V / 20000 A Water Electrolysis
-- description（130）：NH-HYD60-20000 1200 kW 60 V / 20000 A Water Electrolysis: 1200 kW, 60 V, 20000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：1200 kW 60 V / 20000 A Water Electrolysis Rectifiers (NH-HYD60-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/hydrogen/nh-hyd200-3000.html
-- title（55）：NH-HYD200-3000 600 kW 200 V / 3000 A Water Electrolysis
-- description（128）：NH-HYD200-3000 600 kW 200 V / 3000 A Water Electrolysis: 600 kW, 200 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：600 kW 200 V / 3000 A Water Electrolysis Rectifiers (NH-HYD200-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd200-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-14.html
-- title（49）：NH-HYD100-3000-14 100 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD100-3000-14 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/hydrogen/nh-hyd36-3000-2.html
-- title（46）：NH-HYD36-3000-2 36 V 3000 A hydrogen rectifier
-- description（123）：NH-HYD36-3000-2 36 V 3000 A hydrogen rectifier: 108.0 kW, 36.0 V, 3000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：36 V 3000 A hydrogen rectifier (NH-HYD36-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/hydrogen/nh-hyd60-5000.html
-- title（44）：NH-HYD60-5000 60 V 5000 A hydrogen rectifier
-- description（116）：NH-HYD60-5000 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/hydrogen/nh-hyd24-2000-2.html
-- title（46）：NH-HYD24-2000-2 24 V 2000 A hydrogen rectifier
-- description（122）：NH-HYD24-2000-2 24 V 2000 A hydrogen rectifier: 48.0 kW, 24.0 V, 2000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 V 2000 A hydrogen rectifier (NH-HYD24-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1377；图片：6
-
-## /products/hydrogen/nh-hyd36-1000.html
-- title（52）：NH-HYD36-1000 36 kW 36 V / 1000 A Water Electrolysis
-- description（133）：NH-HYD36-1000 36 kW 36 V / 1000 A Water Electrolysis Rectifiers: 36 kW, 36 V, 1000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：36 kW 36 V / 1000 A Water Electrolysis Rectifiers (NH-HYD36-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/hydrogen/nh-hyd100-20000.html
-- title（58）：NH-HYD100-20000 2000 kW 100 V / 20000 A Water Electrolysis
-- description（133）：NH-HYD100-20000 2000 kW 100 V / 20000 A Water Electrolysis: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：2000 kW 100 V / 20000 A Water Electrolysis Rectifiers (NH-HYD100-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/hydrogen/nh-hyd80-500.html
-- title（61）：NH-HYD80-500 40 kW 80 V / 500 A Water Electrolysis Rectifiers
-- description（131）：NH-HYD80-500 40 kW 80 V / 500 A Water Electrolysis Rectifiers: 40 kW, 80 V, 500 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：40 kW 80 V / 500 A Water Electrolysis Rectifiers (NH-HYD80-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/hydrogen/nh-hyd24-500-2.html
-- title（44）：NH-HYD24-500-2 24 V 500 A hydrogen rectifier
-- description（119）：NH-HYD24-500-2 24 V 500 A hydrogen rectifier: 12.0 kW, 24.0 V, 500.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 V 500 A hydrogen rectifier (NH-HYD24-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1381；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-12.html
-- title（47）：NH-HYD75-4000-12 75 V 4000 A hydrogen rectifier
-- description（119）：NH-HYD75-4000-12 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1402；图片：6
-
-## /products/hydrogen/nh-hyd36-1000-2.html
-- title（46）：NH-HYD36-1000-2 36 V 1000 A hydrogen rectifier
-- description（122）：NH-HYD36-1000-2 36 V 1000 A hydrogen rectifier: 36.0 kW, 36.0 V, 1000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：36 V 1000 A hydrogen rectifier (NH-HYD36-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1384；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-9.html
-- title（46）：NH-HYD75-4000-9 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-9 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/hydrogen/nh-hyd48-20000.html
-- title（55）：NH-HYD48-20000 960 kW 48 V / 20000 A Water Electrolysis
-- description（128）：NH-HYD48-20000 960 kW 48 V / 20000 A Water Electrolysis: 960 kW, 48 V, 20000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：960 kW 48 V / 20000 A Water Electrolysis Rectifiers (NH-HYD48-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd48-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
-
-## /products/hydrogen/nh-hyd24-15000-6.html
-- title（48）：NH-HYD24-15000-6 24 V 15000 A hydrogen rectifier
-- description（127）：NH-HYD24-15000-6 24 V 15000 A hydrogen rectifier: 360.0 kW, 24.0 V, 15000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 V 15000 A hydrogen rectifier (NH-HYD24-15000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1366；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-12.html
-- title（49）：NH-HYD100-3000-12 100 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD100-3000-12 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-8.html
-- title（46）：NH-HYD75-4000-8 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-8 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/hydrogen/nh-hyd24-20000-2.html
-- title（48）：NH-HYD24-20000-2 24 V 20000 A hydrogen rectifier
-- description（127）：NH-HYD24-20000-2 24 V 20000 A hydrogen rectifier: 480.0 kW, 24.0 V, 20000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 V 20000 A hydrogen rectifier (NH-HYD24-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/hydrogen/nh-hyd80-1000-3.html
-- title（46）：NH-HYD80-1000-3 80 V 1000 A hydrogen rectifier
-- description（122）：NH-HYD80-1000-3 80 V 1000 A hydrogen rectifier: 80.0 kW, 80.0 V, 1000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：80 V 1000 A hydrogen rectifier (NH-HYD80-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1386；图片：6
-
-## /products/hydrogen/nh-hyd12-20000-2.html
-- title（48）：NH-HYD12-20000-2 12 V 20000 A hydrogen rectifier
-- description（127）：NH-HYD12-20000-2 12 V 20000 A hydrogen rectifier: 240.0 kW, 12.0 V, 20000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：12 V 20000 A hydrogen rectifier (NH-HYD12-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1381；图片：6
-
-## /products/hydrogen/nh-hyd36-10000-2.html
-- title（48）：NH-HYD36-10000-2 36 V 10000 A hydrogen rectifier
-- description（127）：NH-HYD36-10000-2 36 V 10000 A hydrogen rectifier: 360.0 kW, 36.0 V, 10000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：36 V 10000 A hydrogen rectifier (NH-HYD36-10000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-10000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1384；图片：6
-
-## /products/hydrogen/nh-hyd80-10.html
-- title（60）：NH-HYD80-10 0.8 kW 80 V / 10 A Water Electrolysis Rectifiers
-- description（129）：NH-HYD80-10 0.8 kW 80 V / 10 A Water Electrolysis Rectifiers: 0.8 kW, 80 V, 10 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：0.8 kW 80 V / 10 A Water Electrolysis Rectifiers (NH-HYD80-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/hydrogen/nh-hyd48-5000.html
-- title（53）：NH-HYD48-5000 240 kW 48 V / 5000 A Water Electrolysis
-- description（136）：NH-HYD48-5000 240 kW 48 V / 5000 A Water Electrolysis Rectifiers: 240 kW, 48 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：240 kW 48 V / 5000 A Water Electrolysis Rectifiers (NH-HYD48-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd48-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
-
-## /products/hydrogen/nh-hyd24-15000-5.html
-- title（48）：NH-HYD24-15000-5 24 V 15000 A hydrogen rectifier
-- description（127）：NH-HYD24-15000-5 24 V 15000 A hydrogen rectifier: 360.0 kW, 24.0 V, 15000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 V 15000 A hydrogen rectifier (NH-HYD24-15000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/hydrogen/nh-hyd80-1000.html
-- title（52）：NH-HYD80-1000 80 kW 80 V / 1000 A Water Electrolysis
-- description（133）：NH-HYD80-1000 80 kW 80 V / 1000 A Water Electrolysis Rectifiers: 80 kW, 80 V, 1000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：80 kW 80 V / 1000 A Water Electrolysis Rectifiers (NH-HYD80-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-4.html
-- title（46）：NH-HYD60-5000-4 60 V 5000 A hydrogen rectifier
-- description（118）：NH-HYD60-5000-4 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1392；图片：6
-
-## /products/hydrogen/nh-hyd150-2000-2.html
-- title（48）：NH-HYD150-2000-2 150 V 2000 A hydrogen rectifier
-- description（127）：NH-HYD150-2000-2 150 V 2000 A hydrogen rectifier: 300.0 kW, 150.0 V, 2000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：150 V 2000 A hydrogen rectifier (NH-HYD150-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
-
-## /products/hydrogen/nh-hyd60-5000-8.html
-- title（46）：NH-HYD60-5000-8 60 V 5000 A hydrogen rectifier
-- description（118）：NH-HYD60-5000-8 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/hydrogen/nh-hyd150-20000.html
-- title（58）：NH-HYD150-20000 3000 kW 150 V / 20000 A Water Electrolysis
-- description（133）：NH-HYD150-20000 3000 kW 150 V / 20000 A Water Electrolysis: 3000 kW, 150 V, 20000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：3000 kW 150 V / 20000 A Water Electrolysis Rectifiers (NH-HYD150-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/hydrogen/page-3.html
-- title（51）：Water Electrolysis Rectifiers — p.3 | Nenghua Power
-- description（158）：Page 3. Series supply for electrolysers with wide load following and low ripple, matched to alkaline and PEM stack start-stop and ramping. Pre-configured by p
-- h1：Water Electrolysis Rectifiers - page 3
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/page-3.html
+- 词数：1855；图片：3
+
+## /news/qa/qa-plating-3073-2517.html
+- title（56）：1000 A 12 V SCR phase-control for electrolytic stripping
+- description（135）：electrolytic stripping: 1000 A 12 V SCR phase-control for electrolytic stripping. 530 A at 12 V DC (5 kW cabinet), sized at 3–10 A/dm².
+- h1：1000 A 12 V SCR phase-control for electrolytic stripping
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3073-2517.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-ec-1241-8624.html
+- title（53）：electrocoagulation: rectifier versus switching supply
+- description（150）：electrochemical water treatment — rectifier versus switching supply: 6,200 A at 60 V (500 kW single cabinet) for a 3117 dm² load at 20.0, with process
+- h1：electrocoagulation: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1241-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：909；图片：3
+
+## /news/qa/qa-battery-2736-6176.html
+- title（54）：200 A 400 V SCR phase-control for e-coat lines: common
+- description（125）：electrophoretic coating: 200 A 400 V SCR phase-control for e-coat lines: common questions. 290 A at 300 V DC (100 kW cabinet)
+- h1：200 A 400 V SCR phase-control for e-coat lines: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2736-6176.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：903；图片：3
+
+## /news/qa/qa-battery-3445-6435.html
+- title（57）：20 A 800 V high-frequency switching for vacuum coating #5
+- description（139）：vacuum coating: 20 A 800 V high-frequency switching for vacuum coating #5. 200 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
+- h1：20 A 800 V high-frequency switching for vacuum coating #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3445-6435.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-cu-1777-393.html
+- title（56）：Cu/Zn electrowinning: sharing one rectifier (multi-tank)
+- description（150）：copper and zinc electrowinning — sharing one rectifier between tanks (multi-tank parallel line): 50,100 A at 200 V (1000 kW × 11 cabinets (11,000 kW i
+- h1：Cu/Zn electrowinning: sharing one rectifier (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1777-393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：962；图片：3
+
+## /news/qa/qa-alu-1391-3363.html
+- title（59）：Al smelting: sharing one rectifier between tanks (retrofit)
+- description（150）：aluminium smelting — sharing one rectifier between tanks (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) f
+- h1：Al smelting: sharing one rectifier between tanks (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1391-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：956；图片：3
+
+## /news/qa/qa-ec-1266-7733.html
+- title（53）：electrocoagulation: capacity margin over load current
+- description（150）：electrochemical water treatment — capacity margin over load current: 280 A at 60 V (20 kW single cabinet) for a 142 dm² load at 20.0, with process win
+- h1：electrocoagulation: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1266-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/qa/qa-h2-1833-6628.html
+- title（56）：H2 electrolysis: on-load tap changer or not (multi-tank)
+- description（149）：water electrolysis for hydrogen — on-load tap changer or not (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：H2 electrolysis: on-load tap changer or not (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1833-6628.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/qa/qa-foil-1717-5840.html
+- title（55）：copper foil: how to accept current stability (retrofit)
+- description（149）：copper foil electrodeposition — how to accept current stability (legacy rectifier retrofit): 5,200 A at 6 V (30 kW single cabinet) for a 129 dm² load
+- h1：copper foil: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1717-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-foil-1713-3363.html
+- title（59）：copper foil: sharing one rectifier between tanks (retrofit)
+- description（150）：copper foil electrodeposition — sharing one rectifier between tanks (legacy rectifier retrofit): 19,200 A at 6 V (150 kW single cabinet) for a 481 dm²
+- h1：copper foil: sharing one rectifier between tanks (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1713-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：963；图片：3
+
+## /news/qa/qa-battery-3426-8025.html
+- title（57）：30 A 600 V high-frequency switching for vacuum coating #2
+- description（140）：vacuum coating: 30 A 600 V high-frequency switching for vacuum coating #2. 260 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
+- h1：30 A 600 V high-frequency switching for vacuum coating #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3426-8025.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/qa/qa-anodizing-2280-8966.html
+- title（57）：2000 A 24 V IGBT water-cooled for small-part anodising #4
+- description（140）：small-part anodising: 2000 A 24 V IGBT water-cooled for small-part anodising #4. 2,500 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
+- h1：2000 A 24 V IGBT water-cooled for small-part anodising #4
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-2280-8966.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/qa/qa-alu-1741-2350.html
+- title（59）：Al smelting: capacity margin over load current (multi-tank)
+- description（149）：aluminium smelting — capacity margin over load current (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
+- h1：Al smelting: capacity margin over load current (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1741-2350.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：955；图片：3
+
+## /news/qa/qa-chlor-1046-7976.html
+- title（62）：chlor-alkali: 6-pulse versus 12-pulse - Rectifier Power Supply
+- description（149）：chlor-alkali electrolysis — 6-pulse versus 12-pulse: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process
+- h1：chlor-alkali: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1046-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：905；图片：3
+
+## /news/qa/qa-chlor-1076-1094.html
+- title（45）：chlor-alkali: how to accept current stability
+- description（149）：chlor-alkali electrolysis — how to accept current stability: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with
+- h1：chlor-alkali: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1076-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-plating-1141-9380.html
+- title（60）：plating: on-load tap changer or not - Rectifier Power Supply
+- description（150）：hardware electroplating — on-load tap changer or not: 4,500 A at 12 V (50 kW single cabinet) for a 1117 dm² load at 4.0, with process window, settings
+- h1：plating: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1141-9380.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/qa/qa-foil-1693-2697.html
+- title（47）：copper foil: 6-pulse versus 12-pulse (retrofit)
+- description（150）：copper foil electrodeposition — 6-pulse versus 12-pulse (legacy rectifier retrofit): 9,600 A at 6 V (75 kW single cabinet) for a 241 dm² load at 40.0,
+- h1：copper foil: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1693-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/qa/qa-foil-3213-686.html
+- title（47）：500 A 15 V IGBT water-cooled for electroforming
+- description（120）：electroforming: 500 A 15 V IGBT water-cooled for electroforming. 2,800 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
+- h1：500 A 15 V IGBT water-cooled for electroforming
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3213-686.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/qa-h2-1825-3284.html
+- title（43）：H2 electrolysis: ripple target (multi-tank)
+- description（150）：water electrolysis for hydrogen — ripple target (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² lo
+- h1：H2 electrolysis: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1825-3284.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：940；图片：3
+
+## /news/qa/qa-pcb-1884-5118.html
+- title（49）：PCB plating: 6-pulse versus 12-pulse (multi-tank)
+- description（150）：PCB copper plating — 6-pulse versus 12-pulse (multi-tank parallel line): 3,900 A at 18 V (75 kW single cabinet) for a 1108 dm² load at 3.5, with proce
+- h1：PCB plating: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1884-5118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
+
+## /news/qa/qa-alu-1361-8582.html
+- title（57）：Al smelting: rectifier versus switching supply (retrofit)
+- description（150）：aluminium smelting — rectifier versus switching supply (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
+- h1：Al smelting: rectifier versus switching supply (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1361-8582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：940；图片：3
+
+## /news/qa/qa-battery-2655-9393.html
+- title（56）：200 A 3 V high-frequency switching for cell formation #3
+- description（132）：battery formation: 200 A 3 V high-frequency switching for cell formation #3. 140 A at 300 V DC (50 kW cabinet), sized at 0.05–0.2 C.
+- h1：200 A 3 V high-frequency switching for cell formation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2655-9393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：914；图片：3
+
+## /news/qa/qa-battery-2623-1103.html
+- title（62）：500 A 100 V modular for battery pack testing: common questions
+- description（120）：battery pack testing: 500 A 100 V modular for battery pack testing: common questions. 320 A at 300 V DC (100 kW cabinet)
+- h1：500 A 100 V modular for battery pack testing: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2623-1103.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-foil-1336-6815.html
+- title（45）：copper foil: water cooling versus air cooling
+- description（150）：copper foil electrodeposition — water cooling versus air cooling: 21,300 A at 6 V (150 kW single cabinet) for a 532 dm² load at 40.0, with process win
+- h1：copper foil: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1336-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
+
+## /news/qa/qa-plating-2363-2356.html
+- title（52）：1500 A 15 V pulse for hypochlorite: common questions
+- description（120）：sodium hypochlorite generation: 1500 A 15 V pulse for hypochlorite: common questions. 6,100 A at 12 V DC (75 kW cabinet)
+- h1：1500 A 15 V pulse for hypochlorite: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2363-2356.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
+
+## /news/qa/qa-cu-3145-4248.html
+- title（61）：12000 A 400 V IGBT water-cooled for zinc EW: common questions
+- description（125）：zinc electrowinning: 12000 A 400 V IGBT water-cooled for zinc EW: common questions. 78,800 A at 200 V DC (1000 kW x 16 units)
+- h1：12000 A 400 V IGBT water-cooled for zinc EW: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3145-4248.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/qa-cu-3171-9079.html
+- title（50）：8000 A 300 V IGBT water-cooled for manganese EW #2
+- description（143）：manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW #2. 78,800 A at 200 V DC (1000 kW x 16 units), sized at 350–450 A/m².
+- h1：8000 A 300 V IGBT water-cooled for manganese EW #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3171-9079.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-plating-2042-9101.html
+- title（53）：3000 A 18 V IGBT water-cooled for hardware plating #3
+- description（150）：hardware plating: 3000 A 18 V IGBT water-cooled for hardware plating #3. 620 A at 12 V DC (10 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chro
+- h1：3000 A 18 V IGBT water-cooled for hardware plating #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2042-9101.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：944；图片：3
+
+## /news/qa/qa-battery-3680-6696.html
+- title（48）：500 A 2 V SCR phase-control for battery charging
+- description（123）：battery charging: 500 A 2 V SCR phase-control for battery charging. 260 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
+- h1：500 A 2 V SCR phase-control for battery charging
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3680-6696.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/qa/qa-alu-0986-7733.html
+- title（46）：Al smelting: capacity margin over load current
+- description（150）：aluminium smelting — capacity margin over load current: 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with pr
+- h1：Al smelting: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0986-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-anodizing-1216-6815.html
+- title（43）：anodising: water cooling versus air cooling
+- description（150）：aluminium anodising — water cooling versus air cooling: 1,400 A at 18 V (30 kW single cabinet) for a 942 dm² load at 1.5, with process window, setting
+- h1：anodising: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1216-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/qa-cu-1411-8.html
+- title（46）：Cu/Zn electrowinning: ripple target (retrofit)
+- description（150）：copper and zinc electrowinning — ripple target (legacy rectifier retrofit): 49,500 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) for a 157 m
+- h1：Cu/Zn electrowinning: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1411-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-anodizing-1236-1094.html
+- title（42）：anodising: how to accept current stability
+- description（150）：aluminium anodising — how to accept current stability: 2,500 A at 18 V (50 kW single cabinet) for a 1682 dm² load at 1.5, with process window, setting
+- h1：anodising: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1236-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/qa-battery-2169-5164.html
+- title（52）：3000 A 40 V SCR phase-control for crystal growing #2
+- description（150）：single-crystal furnace heating: 3000 A 40 V SCR phase-control for crystal growing #2. 120 A at 300 V DC (50 kW cabinet), sized at 1,000–6,000 A heater
+- h1：3000 A 40 V SCR phase-control for crystal growing #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2169-5164.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/qa/qa-ec-1932-5118.html
+- title（56）：electrocoagulation: 6-pulse versus 12-pulse (multi-tank)
+- description（150）：electrochemical water treatment — 6-pulse versus 12-pulse (multi-tank parallel line): 2,800 A at 60 V (200 kW single cabinet) for a 1384 dm² load at 2
+- h1：electrocoagulation: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1932-5118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
+
+## /news/qa/qa-battery-3943-6600.html
+- title（56）：200 A 110 V SCR phase-control for magnetic separation #7
+- description（120）：electromagnetic separation: 200 A 110 V SCR phase-control for magnetic separation #7. 380 A at 300 V DC (150 kW cabinet)
+- h1：200 A 110 V SCR phase-control for magnetic separation #7
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3943-6600.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
+
+## /news/qa/qa-cu-3156-7769.html
+- title（60）：10000 A 280 V IGBT water-cooled for manganese electrowinning
+- description（128）：manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese electrowinning. 36,800 A at 200 V DC (1000 kW x 8 units)
+- h1：10000 A 280 V IGBT water-cooled for manganese electrowinning
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3156-7769.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：914；图片：3
+
+## /news/qa/qa-pcb-1589-5840.html
+- title（55）：PCB plating: how to accept current stability (retrofit)
+- description（150）：PCB copper plating — how to accept current stability (legacy rectifier retrofit): 3,900 A at 18 V (75 kW single cabinet) for a 1113 dm² load at 3.5, w
+- h1：PCB plating: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1589-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/qa-ec-1271-1740.html
+- title（55）：electrocoagulation: sharing one rectifier between tanks
+- description（150）：electrochemical water treatment — sharing one rectifier between tanks: 650 A at 60 V (50 kW single cabinet) for a 327 dm² load at 20.0, with process w
+- h1：electrocoagulation: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1271-1740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/qa-battery-2326-4851.html
+- title（55）：50 A 600 V IGBT water-cooled for micro-arc oxidation #5
+- description（134）：micro-arc oxidation: 50 A 600 V IGBT water-cooled for micro-arc oxidation #5. 360 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
+- h1：50 A 600 V IGBT water-cooled for micro-arc oxidation #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2326-4851.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-plating-2235-6701.html
+- title（59）：800 A 12 V high-frequency switching for plastics plating #3
+- description（149）：plating on plastics: 800 A 12 V high-frequency switching for plastics plating #3. 2,800 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless,
+- h1：800 A 12 V high-frequency switching for plastics plating #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2235-6701.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
+
+## /news/qa/qa-cu-1416-3043.html
+- title（57）：Cu/Zn electrowinning: water cooling versus air (retrofit)
+- description（149）：copper and zinc electrowinning — water cooling versus air cooling (legacy rectifier retrofit): 60,500 A at 200 V (1000 kW × 13 cabinets (13,000 kW in
+- h1：Cu/Zn electrowinning: water cooling versus air (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1416-3043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/qa/qa-ec-1947-393.html
+- title（62）：electrocoagulation: sharing one rectifier between (multi-tank)
+- description（150）：electrochemical water treatment — sharing one rectifier between tanks (multi-tank parallel line): 3,900 A at 60 V (300 kW single cabinet) for a 1939 d
+- h1：electrocoagulation: sharing one rectifier between (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1947-393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：941；图片：3
+
+## /news/qa/qa-h2-2942-8963.html
+- title（61）：3000 A 100 V SCR phase-control for hydrogen: common questions
+- description（125）：hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: common questions. 6,000 A at 300 V DC (1000 kW x 2 units)
+- h1：3000 A 100 V SCR phase-control for hydrogen: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2942-8963.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
+
+## /news/qa/qa-plating-2214-635.html
+- title（59）：1200 A 15 V pulse for plating on plastics: common questions
+- description（149）：plating on plastics: 1200 A 15 V pulse for plating on plastics: common questions. 1,300 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm² electroless,
+- h1：1200 A 15 V pulse for plating on plastics: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2214-635.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：974；图片：3
+
+## /news/qa/qa-chlor-1051-1420.html
+- title（52）：chlor-alkali: ripple target - Rectifier Power Supply
+- description（150）：chlor-alkali electrolysis — ripple target: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, s
+- h1：chlor-alkali: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1051-1420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：897；图片：3
+
+## /news/qa/qa-plating-2253-4571.html
+- title（62）：50 A 60 V high-frequency switching for laboratory electrolysis
+- description（125）：laboratory electrolysis: 50 A 60 V high-frequency switching for laboratory electrolysis. 10,400 A at 12 V DC (150 kW cabinet)
+- h1：50 A 60 V high-frequency switching for laboratory electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2253-4571.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：901；图片：3
+
+## /news/qa/qa-h2-1506-7736.html
+- title（61）：H2 electrolysis: capacity margin over load current (retrofit)
+- description（150）：water electrolysis for hydrogen — capacity margin over load current (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in t
+- h1：H2 electrolysis: capacity margin over load current (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1506-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：960；图片：3
+
+## /news/qa/qa-battery-2735-4764.html
+- title（53）：200 A 400 V high-frequency switching for e-coat lines
+- description（150）：electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines. 280 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
+- h1：200 A 400 V high-frequency switching for e-coat lines
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2735-4764.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：906；图片：3
+
+## /news/qa/qa-h2-1821-5118.html
+- title（53）：H2 electrolysis: 6-pulse versus 12-pulse (multi-tank)
+- description（150）：water electrolysis for hydrogen — 6-pulse versus 12-pulse (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for
+- h1：H2 electrolysis: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1821-5118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/qa/qa-battery-1665-8.html
+- title（43）：battery formation: ripple target (retrofit)
+- description（150）：battery formation and cycling — ripple target (legacy rectifier retrofit): 140 A at 300 V (50 kW single cabinet) for a 87 通道 load at 0.1, with process
+- h1：battery formation: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1665-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：940；图片：3
+
+## /news/qa/qa-battery-2855-8724.html
+- title（62）：500 A 30 V SCR phase-control for EM stirring: common questions
+- description（124）：electromagnetic stirring: 500 A 30 V SCR phase-control for EM stirring: common questions. 340 A at 300 V DC (100 kW cabinet)
+- h1：500 A 30 V SCR phase-control for EM stirring: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2855-8724.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/qa/qa-plating-1521-8582.html
+- title（53）：plating: rectifier versus switching supply (retrofit)
+- description（149）：hardware electroplating — rectifier versus switching supply (legacy rectifier retrofit): 1,900 A at 12 V (30 kW single cabinet) for a 477 dm² load at
+- h1：plating: rectifier versus switching supply (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1521-8582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
+
+## /news/qa/qa-h2-1845-3825.html
+- title（61）：H2 electrolysis: how to accept current stability (multi-tank)
+- description（150）：water electrolysis for hydrogen — how to accept current stability (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in tot
+- h1：H2 electrolysis: how to accept current stability (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1845-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：960；图片：3
+
+## /news/qa/qa-pcb-1561-8582.html
+- title（57）：PCB plating: rectifier versus switching supply (retrofit)
+- description（150）：PCB copper plating — rectifier versus switching supply (legacy rectifier retrofit): 270 A at 18 V (5 kW single cabinet) for a 77 dm² load at 3.5, with
+- h1：PCB plating: rectifier versus switching supply (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1561-8582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-chlor-1789-5118.html
+- title（50）：chlor-alkali: 6-pulse versus 12-pulse (multi-tank)
+- description（150）：chlor-alkali electrolysis — 6-pulse versus 12-pulse (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m
+- h1：chlor-alkali: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1789-5118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/qa/qa-ec-1629-2697.html
+- title（54）：electrocoagulation: 6-pulse versus 12-pulse (retrofit)
+- description（149）：electrochemical water treatment — 6-pulse versus 12-pulse (legacy rectifier retrofit): 3,700 A at 60 V (300 kW single cabinet) for a 1873 dm² load at
+- h1：electrocoagulation: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1629-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-battery-1301-9380.html
+- title（45）：battery formation: on-load tap changer or not
+- description（150）：battery formation and cycling — on-load tap changer or not: 210 A at 300 V (75 kW single cabinet) for a 59 通道 load at 0.1, with process window, settin
+- h1：battery formation: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1301-9380.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-battery-3360-4790.html
+- title（55）：150 A 400 V IGBT water-cooled for resistance heating #4
+- description（141）：resistance heating: 150 A 400 V IGBT water-cooled for resistance heating #4. 300 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
+- h1：150 A 400 V IGBT water-cooled for resistance heating #4
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3360-4790.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/qa/qa-plating-2968-5993.html
+- title（56）：3000 A 20 V pulse for electropolishing: common questions
+- description（135）：electropolishing: 3000 A 20 V pulse for electropolishing: common questions. 57,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
+- h1：3000 A 20 V pulse for electropolishing: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2968-5993.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：896；图片：3
+
+## /news/qa/qa-battery-3394-4140.html
+- title（54）：200 A 110 V SCR phase-control for station DC panels #2
+- description（148）：station DC panels: 200 A 110 V SCR phase-control for station DC panels #2. 140 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
+- h1：200 A 110 V SCR phase-control for station DC panels #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3394-4140.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
+
+## /news/qa/qa-anodizing-1226-7733.html
+- title（44）：anodising: capacity margin over load current
+- description（150）：aluminium anodising — capacity margin over load current: 2,000 A at 18 V (50 kW single cabinet) for a 1312 dm² load at 1.5, with process window, setti
+- h1：anodising: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1226-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-pcb-1887-3284.html
+- title（39）：PCB plating: ripple target (multi-tank)
+- description（150）：PCB copper plating — ripple target (multi-tank parallel line): 4,300 A at 18 V (100 kW single cabinet) for a 1219 dm² load at 3.5, with process window
+- h1：PCB plating: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1887-3284.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/qa/qa-pcb-1585-3363.html
+- title（59）：PCB plating: sharing one rectifier between tanks (retrofit)
+- description（150）：PCB copper plating — sharing one rectifier between tanks (legacy rectifier retrofit): 3,400 A at 18 V (75 kW single cabinet) for a 965 dm² load at 3.5
+- h1：PCB plating: sharing one rectifier between tanks (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1585-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：942；图片：3
+
+## /news/qa/qa-battery-3437-9156.html
+- title（53）：20 A 800 V pulse for vacuum coating: common questions
+- description（135）：vacuum coating: 20 A 800 V pulse for vacuum coating: common questions. 100 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
+- h1：20 A 800 V pulse for vacuum coating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3437-9156.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/qa-chlor-1066-7733.html
+- title（47）：chlor-alkali: capacity margin over load current
+- description（150）：chlor-alkali electrolysis — capacity margin over load current: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, wit
+- h1：chlor-alkali: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1066-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-cu-2465-8157.html
+- title（53）：5000 A 200 V IGBT water-cooled for hydrometallurgy #7
+- description（136）：hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #7. 16,500 A at 200 V DC (1000 kW x 4 units), sized at 250–350 A/m².
+- h1：5000 A 200 V IGBT water-cooled for hydrometallurgy #7
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2465-8157.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
+
+## /news/qa/qa-plating-1131-1420.html
+- title（47）：plating: ripple target - Rectifier Power Supply
+- description（150）：hardware electroplating — ripple target: 3,000 A at 12 V (50 kW single cabinet) for a 747 dm² load at 4.0, with process window, settings and acceptanc
+- h1：plating: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1131-1420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/qa/qa-battery-1296-6815.html
+- title（51）：battery formation: water cooling versus air cooling
+- description（149）：battery formation and cycling — water cooling versus air cooling: 150 A at 300 V (50 kW single cabinet) for a 24 通道 load at 0.1, with process window,
+- h1：battery formation: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1296-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：941；图片：3
+
+## /news/qa/qa-anodizing-1231-1740.html
+- title（46）：anodising: sharing one rectifier between tanks
+- description（150）：aluminium anodising — sharing one rectifier between tanks: 2,200 A at 18 V (50 kW single cabinet) for a 1497 dm² load at 1.5, with process window, set
+- h1：anodising: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1231-1740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/qa/qa-battery-2152-5402.html
+- title（52）：4000 A 36 V IGBT water-cooled for crystal growing #2
+- description（150）：single-crystal furnace heating: 4000 A 36 V IGBT water-cooled for crystal growing #2. 200 A at 300 V DC (75 kW cabinet), sized at 1,000–6,000 A heater
+- h1：4000 A 36 V IGBT water-cooled for crystal growing #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2152-5402.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/qa-chlor-1785-2693.html
+- title（60）：chlor-alkali: rectifier versus switching supply (multi-tank)
+- description（150）：chlor-alkali electrolysis — rectifier versus switching supply (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total))
+- h1：chlor-alkali: rectifier versus switching supply (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1785-2693.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
+
+## /news/qa/qa-battery-3489-2343.html
+- title（60）：20000 A 100 V IGBT water-cooled for graphitising furnaces #2
+- description（149）：graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #2. 180 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
+- h1：20000 A 100 V IGBT water-cooled for graphitising furnaces #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3489-2343.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/qa/qa-alu-1381-2510.html
+- title（50）：Al smelting: on-load tap changer or not (retrofit)
+- description（150）：aluminium smelting — on-load tap changer or not (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m²
+- h1：Al smelting: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1381-2510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：944；图片：3
+
+## /news/qa/qa-alu-0961-8624.html
+- title（46）：Al smelting: rectifier versus switching supply
+- description（150）：aluminium smelting — rectifier versus switching supply: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with pr
+- h1：Al smelting: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0961-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/qa/qa-pcb-2010-3608.html
+- title（50）：500 A 12 V pulse for PCB plating: common questions
+- description（147）：PCB plating: 500 A 12 V pulse for PCB plating: common questions. 1,200 A at 18 V DC (20 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole.
+- h1：500 A 12 V pulse for PCB plating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-2010-3608.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/qa/qa-chlor-1056-6815.html
+- title（46）：chlor-alkali: water cooling versus air cooling
+- description（150）：chlor-alkali electrolysis — water cooling versus air cooling: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with
+- h1：chlor-alkali: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1056-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/qa/qa-anodizing-3019-2739.html
+- title（50）：3000 A 20 V SCR phase-control for colour anodising
+- description（135）：electrolytic colouring: 3000 A 20 V SCR phase-control for colour anodising. 1,500 A at 18 V DC (30 kW cabinet), sized at 0.2–1.0 A/dm².
+- h1：3000 A 20 V SCR phase-control for colour anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3019-2739.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/qa/qa-battery-2492-2393.html
+- title（57）：200 A 48 V high-frequency switching for laser supplies #3
+- description（135）：laser power supply: 200 A 48 V high-frequency switching for laser supplies #3. 120 A at 300 V DC (50 kW cabinet), sized at 5–60 A pump.
+- h1：200 A 48 V high-frequency switching for laser supplies #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2492-2393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-plating-2080-6029.html
+- title（59）：5000 A 6 V high-frequency switching for hardware plating #3
+- description（150）：hardware plating: 5000 A 6 V high-frequency switching for hardware plating #3. 6,200 A at 12 V DC (75 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/
+- h1：5000 A 6 V high-frequency switching for hardware plating #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2080-6029.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/qa/qa-cu-1011-1420.html
+- title（60）：Cu/Zn electrowinning: ripple target - Rectifier Power Supply
+- description（150）：copper and zinc electrowinning — ripple target: 24,300 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 77 m² load at 315.0, with process w
+- h1：Cu/Zn electrowinning: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1011-1420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
+
+## /news/qa/qa-ec-1276-1094.html
+- title（51）：electrocoagulation: how to accept current stability
+- description（150）：electrochemical water treatment — how to accept current stability: 1,000 A at 60 V (75 kW single cabinet) for a 512 dm² load at 20.0, with process win
+- h1：electrocoagulation: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1276-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/qa/qa-ec-1944-2350.html
+- title（58）：electrocoagulation: capacity margin over load (multi-tank)
+- description（150）：electrochemical water treatment — capacity margin over load current (multi-tank parallel line): 3,700 A at 60 V (300 kW single cabinet) for a 1828 dm²
+- h1：electrocoagulation: capacity margin over load (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1944-2350.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/qa/qa-anodizing-1923-393.html
+- title（59）：anodising: sharing one rectifier between tanks (multi-tank)
+- description（150）：aluminium anodising — sharing one rectifier between tanks (multi-tank parallel line): 230 A at 18 V (5 kW single cabinet) for a 151 dm² load at 1.5, w
+- h1：anodising: sharing one rectifier between tanks (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1923-393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/qa/qa-foil-1341-9380.html
+- title（39）：copper foil: on-load tap changer or not
+- description（150）：copper foil electrodeposition — on-load tap changer or not: 8,700 A at 6 V (50 kW single cabinet) for a 217 dm² load at 40.0, with process window, set
+- h1：copper foil: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1341-9380.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/qa/qa-anodizing-1601-8.html
+- title（60）：anodising: ripple target (retrofit) - Rectifier Power Supply
+- description（149）：aluminium anodising — ripple target (legacy rectifier retrofit): 730 A at 18 V (15 kW single cabinet) for a 487 dm² load at 1.5, with process window,
+- h1：anodising: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1601-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
+
+## /news/qa/qa-battery-2869-863.html
+- title（62）：300 A 45 V IGBT water-cooled for EM stirring: common questions
+- description（123）：electromagnetic stirring: 300 A 45 V IGBT water-cooled for EM stirring: common questions. 220 A at 300 V DC (75 kW cabinet)
+- h1：300 A 45 V IGBT water-cooled for EM stirring: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2869-863.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/qa/qa-plating-2063-4160.html
+- title（53）：1500 A 24 V IGBT water-cooled for hardware plating #5
+- description（150）：hardware plating: 1500 A 24 V IGBT water-cooled for hardware plating #5. 3,700 A at 12 V DC (50 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² ch
+- h1：1500 A 24 V IGBT water-cooled for hardware plating #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2063-4160.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/qa/qa-battery-2834-1378.html
+- title（54）：50 A 1000 V SCR phase-control for burn-in test: common
+- description（147）：burn-in testing: 50 A 1000 V SCR phase-control for burn-in test: common questions. 360 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
+- h1：50 A 1000 V SCR phase-control for burn-in test: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2834-1378.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：912；图片：3
+
+## /news/qa/qa-h2-1116-1094.html
+- title（48）：H2 electrolysis: how to accept current stability
+- description（150）：water electrolysis for hydrogen — how to accept current stability: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0,
+- h1：H2 electrolysis: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1116-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
+
+## /news/qa/qa-plating-2969-698.html
+- title（53）：3000 A 20 V SCR phase-control for electropolishing #2
+- description（132）：electropolishing: 3000 A 20 V SCR phase-control for electropolishing #2. 58,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
+- h1：3000 A 20 V SCR phase-control for electropolishing #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2969-698.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
+## /news/qa/qa-battery-2699-270.html
+- title（54）：400 A 250 V IGBT water-cooled for e-coat lines: common
+- description（124）：electrophoretic coating: 400 A 250 V IGBT water-cooled for e-coat lines: common questions. 110 A at 300 V DC (30 kW cabinet)
+- h1：400 A 250 V IGBT water-cooled for e-coat lines: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2699-270.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：901；图片：3
+
+## /news/qa/qa-ec-1641-2510.html
+- title（57）：electrocoagulation: on-load tap changer or not (retrofit)
+- description（149）：electrochemical water treatment — on-load tap changer or not (legacy rectifier retrofit): 4,600 A at 60 V (300 kW single cabinet) for a 2317 dm² load
+- h1：electrocoagulation: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1641-2510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
+
+## /news/qa/qa-battery-1657-8582.html
+- title（56）：battery formation: rectifier versus switching (retrofit)
+- description（150）：battery formation and cycling — rectifier versus switching supply (legacy rectifier retrofit): 340 A at 300 V (100 kW single cabinet) for a 31 通道 load
+- h1：battery formation: rectifier versus switching (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1657-8582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：955；图片：3
+
+## /news/qa/qa-plating-2143-4824.html
+- title（52）：500 A 12 V SCR phase-control for hardware plating #5
+- description（150）：hardware plating: 500 A 12 V SCR phase-control for hardware plating #5. 3,800 A at 12 V DC (50 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chr
+- h1：500 A 12 V SCR phase-control for hardware plating #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2143-4824.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/qa/qa-plating-2037-39.html
+- title（60）：3000 A 18 V high-frequency switching for hardware plating #5
+- description（150）：hardware plating: 3000 A 18 V high-frequency switching for hardware plating #5. 11,600 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60
+- h1：3000 A 18 V high-frequency switching for hardware plating #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2037-39.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
+
+## /news/qa/qa-pcb-1191-1740.html
+- title（48）：PCB plating: sharing one rectifier between tanks
+- description（150）：PCB copper plating — sharing one rectifier between tanks: 1,500 A at 18 V (30 kW single cabinet) for a 427 dm² load at 3.5, with process window, setti
+- h1：PCB plating: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1191-1740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-foil-1331-1420.html
+- title（51）：copper foil: ripple target - Rectifier Power Supply
+- description（150）：copper foil electrodeposition — ripple target: 13,900 A at 6 V (100 kW single cabinet) for a 347 dm² load at 40.0, with process window, settings and a
+- h1：copper foil: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1331-1420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-cu-3167-3317.html
+- title（59）：8000 A 300 V SCR phase-control for manganese electrowinning
+- description（128）：manganese electrowinning: 8000 A 300 V SCR phase-control for manganese electrowinning. 67,600 A at 200 V DC (1000 kW x 14 units)
+- h1：8000 A 300 V SCR phase-control for manganese electrowinning
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3167-3317.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/qa/page-3.html
+- title（42）：Technical Q&amp;A - page 3 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 3, newest first. 372 articles with parameter tables, worked examples and accept
+- h1：Technical Q&amp;A — page 3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1020；图片：25
+- 词数：1780；图片：3
 
-## /products/hydrogen/nh-hyd100-3000-15.html
-- title（49）：NH-HYD100-3000-15 100 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD100-3000-15 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-15.html
+## /news/qa/qa-plating-3012-6911.html
+- title（50）：1000 A 24 V SCR phase-control for electropolishing
+- description（129）：electropolishing: 1000 A 24 V SCR phase-control for electropolishing. 21,000 A at 12 V DC (300 kW cabinet), sized at 15–40 A/dm².
+- h1：1000 A 24 V SCR phase-control for electropolishing
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3012-6911.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1395；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
 
-## /products/hydrogen/nh-hyd75-4000-13.html
-- title（47）：NH-HYD75-4000-13 75 V 4000 A hydrogen rectifier
-- description（119）：NH-HYD75-4000-13 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-13.html
+## /news/qa/qa-foil-1346-7733.html
+- title（46）：copper foil: capacity margin over load current
+- description（150）：copper foil electrodeposition — capacity margin over load current: 16,100 A at 6 V (100 kW single cabinet) for a 402 dm² load at 40.0, with process wi
+- h1：copper foil: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1346-7733.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
 
-## /products/hydrogen/nh-hyd60-2000-2.html
-- title（46）：NH-HYD60-2000-2 60 V 2000 A hydrogen rectifier
-- description（123）：NH-HYD60-2000-2 60 V 2000 A hydrogen rectifier: 120.0 kW, 60.0 V, 2000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 2000 A hydrogen rectifier (NH-HYD60-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-2000-2.html
+## /news/qa/qa-pcb-1181-9380.html
+- title（39）：PCB plating: on-load tap changer or not
+- description（150）：PCB copper plating — on-load tap changer or not: 200 A at 18 V (5 kW single cabinet) for a 57 dm² load at 3.5, with process window, settings and accep
+- h1：PCB plating: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1181-9380.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1397；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：918；图片：3
 
-## /products/hydrogen/nh-hyd75-4000-6.html
-- title（46）：NH-HYD75-4000-6 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-6 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-6.html
+## /news/qa/qa-ec-1625-8582.html
+- title（57）：electrocoagulation: rectifier versus switching (retrofit)
+- description（150）：electrochemical water treatment — rectifier versus switching supply (legacy rectifier retrofit): 3,400 A at 60 V (200 kW single cabinet) for a 1725 dm
+- h1：electrocoagulation: rectifier versus switching (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1625-8582.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1371；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
 
-## /products/hydrogen/nh-hyd150-2000.html
-- title（55）：NH-HYD150-2000 300 kW 150 V / 2000 A Water Electrolysis
-- description（128）：NH-HYD150-2000 300 kW 150 V / 2000 A Water Electrolysis: 300 kW, 150 V, 2000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：300 kW 150 V / 2000 A Water Electrolysis Rectifiers (NH-HYD150-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-2000.html
+## /news/qa/qa-battery-2762-8721.html
+- title（59）：100 A 200 V high-frequency switching for electrodialysis #3
+- description（139）：electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #3. 330 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
+- h1：100 A 200 V high-frequency switching for electrodialysis #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2762-8721.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
 
-## /products/hydrogen/nh-hyd150-3000-4.html
-- title（48）：NH-HYD150-3000-4 150 V 3000 A hydrogen rectifier
-- description（127）：NH-HYD150-3000-4 150 V 3000 A hydrogen rectifier: 450.0 kW, 150.0 V, 3000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：150 V 3000 A hydrogen rectifier (NH-HYD150-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-3000-4.html
+## /news/qa/qa-battery-2794-5293.html
+- title（56）：200 A 300 V high-frequency switching for burn-in testing
+- description（138）：burn-in testing: 200 A 300 V high-frequency switching for burn-in testing. 140 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
+- h1：200 A 300 V high-frequency switching for burn-in testing
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2794-5293.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：905；图片：3
 
-## /products/hydrogen/nh-hyd100-3000-7.html
-- title（48）：NH-HYD100-3000-7 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-7 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-7.html
+## /news/qa/qa-cu-1761-3284.html
+- title（48）：Cu/Zn electrowinning: ripple target (multi-tank)
+- description（150）：copper and zinc electrowinning — ripple target (multi-tank parallel line): 14,800 A at 200 V (1000 kW × 3 cabinets (3,000 kW in total)) for a 47 m² lo
+- h1：Cu/Zn electrowinning: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1761-3284.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
 
-## /products/hydrogen/nh-hyd150-10000-2.html
-- title（50）：NH-HYD150-10000-2 150 V 10000 A hydrogen rectifier
-- description（131）：NH-HYD150-10000-2 150 V 10000 A hydrogen rectifier: 1500.0 kW, 150.0 V, 10000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：150 V 10000 A hydrogen rectifier (NH-HYD150-10000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-10000-2.html
+## /news/qa/qa-ec-3911-6358.html
+- title（55）：100 A 24 V SCR phase-control for cathodic protection #2
+- description（150）：cathodic protection: 100 A 24 V SCR phase-control for cathodic protection #2. 250 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protection curre
+- h1：100 A 24 V SCR phase-control for cathodic protection #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3911-6358.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1374；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
 
-## /products/hydrogen/nh-hyd12-20000.html
-- title（55）：NH-HYD12-20000 240 kW 12 V / 20000 A Water Electrolysis
-- description（128）：NH-HYD12-20000 240 kW 12 V / 20000 A Water Electrolysis: 240 kW, 12 V, 20000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：240 kW 12 V / 20000 A Water Electrolysis Rectifiers (NH-HYD12-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-20000.html
+## /news/qa/qa-plating-1853-5118.html
+- title（45）：plating: 6-pulse versus 12-pulse (multi-tank)
+- description（149）：hardware electroplating — 6-pulse versus 12-pulse (multi-tank parallel line): 4,000 A at 12 V (50 kW single cabinet) for a 1001 dm² load at 4.0, with
+- h1：plating: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1853-5118.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
 
-## /products/hydrogen/nh-hyd80-2000.html
-- title（53）：NH-HYD80-2000 160 kW 80 V / 2000 A Water Electrolysis
-- description（135）：NH-HYD80-2000 160 kW 80 V / 2000 A Water Electrolysis Rectifiers: 160 kW, 80 V, 2000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：160 kW 80 V / 2000 A Water Electrolysis Rectifiers (NH-HYD80-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd80-2000.html
+## /news/qa/qa-chlor-1797-747.html
+- title（59）：chlor-alkali: water cooling versus air cooling (multi-tank)
+- description（149）：chlor-alkali electrolysis — water cooling versus air cooling (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total))
+- h1：chlor-alkali: water cooling versus air cooling (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1797-747.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
 
-## /products/hydrogen/nh-hyd12-3000-2.html
-- title（46）：NH-HYD12-3000-2 12 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD12-3000-2 12 V 3000 A hydrogen rectifier: 36.0 kW, 12.0 V, 3000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：12 V 3000 A hydrogen rectifier (NH-HYD12-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-3000-2.html
+## /news/qa/qa-pcb-1573-3043.html
+- title（56）：PCB plating: water cooling versus air cooling (retrofit)
+- description（150）：PCB copper plating — water cooling versus air cooling (legacy rectifier retrofit): 1,800 A at 18 V (30 kW single cabinet) for a 521 dm² load at 3.5, w
+- h1：PCB plating: water cooling versus air cooling (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1573-3043.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1374；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
 
-## /products/hydrogen/nh-hyd100-3000-18.html
-- title（49）：NH-HYD100-3000-18 100 V 3000 A hydrogen rectifier
-- description（128）：NH-HYD100-3000-18 100 V 3000 A hydrogen rectifier: 300.0 kW, 100.0 V, 3000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-18.html
+## /news/qa/qa-plating-1151-1740.html
+- title（44）：plating: sharing one rectifier between tanks
+- description（150）：hardware electroplating — sharing one rectifier between tanks: 5,900 A at 12 V (75 kW single cabinet) for a 1487 dm² load at 4.0, with process window,
+- h1：plating: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1151-1740.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1380；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
 
-## /products/hydrogen/nh-hyd60-5000-10.html
-- title（47）：NH-HYD60-5000-10 60 V 5000 A hydrogen rectifier
-- description（119）：NH-HYD60-5000-10 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-10.html
+## /news/qa/qa-ec-2882-2801.html
+- title（59）：500 A 24 V modular for electrocoagulation: common questions
+- description（127）：electrocoagulation wastewater: 500 A 24 V modular for electrocoagulation: common questions. 6,000 A at 60 V DC (500 kW cabinet)
+- h1：500 A 24 V modular for electrocoagulation: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2882-2801.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：896；图片：3
 
-## /products/hydrogen/nh-hyd150-20000-2.html
-- title（50）：NH-HYD150-20000-2 150 V 20000 A hydrogen rectifier
-- description（131）：NH-HYD150-20000-2 150 V 20000 A hydrogen rectifier: 3000.0 kW, 150.0 V, 20000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：150 V 20000 A hydrogen rectifier (NH-HYD150-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd150-20000-2.html
+## /news/qa/qa-battery-3660-408.html
+- title（53）：100 A 48 V SCR phase-control for battery charging #11
+- description（128）：battery charging: 100 A 48 V SCR phase-control for battery charging #11. 300 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
+- h1：100 A 48 V SCR phase-control for battery charging #11
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3660-408.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1380；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
 
-## /products/aging-test/nh-age600-100-15.html
-- title（51）：NH-AGE600-100-15 600 V 100 A burn-in test rectifier
-- description（150）：NH-AGE600-100-15 600 V 100 A burn-in test rectifier: 60 kW, 600 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 100 A burn-in test rectifier (NH-AGE600-100-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age600-100-15.html
+## /news/qa/qa-pcb-1983-7775.html
+- title（62）：1000 A 6 V SCR phase-control for PCB plating: common questions
+- description（150）：PCB plating: 1000 A 6 V SCR phase-control for PCB plating: common questions. 3,100 A at 18 V DC (75 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm²
+- h1：1000 A 6 V SCR phase-control for PCB plating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1983-7775.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
 
-## /products/aging-test/nh-age1000-50-18.html
-- title（51）：NH-AGE1000-50-18 1000 V 50 A burn-in test rectifier
-- description（150）：NH-AGE1000-50-18 1000 V 50 A burn-in test rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A burn-in test rectifier (NH-AGE1000-50-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age1000-50-18.html
+## /news/qa/qa-pcb-1899-393.html
+- title（61）：PCB plating: sharing one rectifier between tanks (multi-tank)
+- description（150）：PCB copper plating — sharing one rectifier between tanks (multi-tank parallel line): 360 A at 18 V (5 kW single cabinet) for a 103 dm² load at 3.5, wi
+- h1：PCB plating: sharing one rectifier between tanks (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1899-393.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：949；图片：3
 
-## /products/aging-test/nh-age300-200-14.html
-- title（51）：NH-AGE300-200-14 300 V 200 A burn-in test rectifier
-- description（150）：NH-AGE300-200-14 300 V 200 A burn-in test rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：300 V 200 A burn-in test rectifier (NH-AGE300-200-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age300-200-14.html
+## /news/qa/qa-plating-3259-9350.html
+- title（52）：5000 A 12 V high-frequency switching for hard chrome
+- description（134）：hard chrome plating: 5000 A 12 V high-frequency switching for hard chrome. 48,700 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
+- h1：5000 A 12 V high-frequency switching for hard chrome
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3259-9350.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：909；图片：3
 
-## /products/aging-test/nh-age1000-50-9.html
-- title（50）：NH-AGE1000-50-9 1000 V 50 A burn-in test rectifier
-- description（149）：NH-AGE1000-50-9 1000 V 50 A burn-in test rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A burn-in test rectifier (NH-AGE1000-50-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age1000-50-9.html
+## /news/qa/qa-battery-1677-7736.html
+- title（55）：battery formation: capacity margin over load (retrofit)
+- description（150）：battery formation and cycling — capacity margin over load current (legacy rectifier retrofit): 300 A at 300 V (100 kW single cabinet) for a 27 通道 load
+- h1：battery formation: capacity margin over load (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1677-7736.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：966；图片：3
 
-## /products/aging-test/nh-age1000-50-16.html
-- title（51）：NH-AGE1000-50-16 1000 V 50 A burn-in test rectifier
-- description（150）：NH-AGE1000-50-16 1000 V 50 A burn-in test rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A burn-in test rectifier (NH-AGE1000-50-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age1000-50-16.html
+## /news/qa/qa-battery-2595-5293.html
+- title（56）：200 A 300 V high-frequency switching for pack testing #3
+- description（150）：battery pack testing: 200 A 300 V high-frequency switching for pack testing #3. 260 A at 300 V DC (100 kW cabinet), sized at 0.5–2 C charge and discha
+- h1：200 A 300 V high-frequency switching for pack testing #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2595-5293.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
 
-## /products/aging-test/nh-age1000-50-6.html
-- title（50）：NH-AGE1000-50-6 1000 V 50 A burn-in test rectifier
-- description（149）：NH-AGE1000-50-6 1000 V 50 A burn-in test rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A burn-in test rectifier (NH-AGE1000-50-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age1000-50-6.html
+## /news/qa/qa-battery-2714-7197.html
+- title（56）：300 A 300 V high-frequency switching for e-coat lines #2
+- description（150）：electrophoretic coating: 300 A 300 V high-frequency switching for e-coat lines #2. 300 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivale
+- h1：300 A 300 V high-frequency switching for e-coat lines #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2714-7197.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
 
-## /products/aging-test/nh-age600-100-16.html
-- title（51）：NH-AGE600-100-16 600 V 100 A burn-in test rectifier
-- description（150）：NH-AGE600-100-16 600 V 100 A burn-in test rectifier: 60 kW, 600 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 100 A burn-in test rectifier (NH-AGE600-100-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age600-100-16.html
+## /news/qa/qa-plating-3702-5074.html
+- title（47）：200 A 12 V SCR phase-control for diamond wheels
+- description（127）：diamond wheel plating: 200 A 12 V SCR phase-control for diamond wheels. 5,500 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm².
+- h1：200 A 12 V SCR phase-control for diamond wheels
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3702-5074.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
 
-## /products/aging-test/nh-age600-100-4.html
-- title（50）：NH-AGE600-100-4 600 V 100 A burn-in test rectifier
-- description（149）：NH-AGE600-100-4 600 V 100 A burn-in test rectifier: 60 kW, 600 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 100 A burn-in test rectifier (NH-AGE600-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age600-100-4.html
+## /news/qa/qa-anodizing-1908-5118.html
+- title（47）：anodising: 6-pulse versus 12-pulse (multi-tank)
+- description（150）：aluminium anodising — 6-pulse versus 12-pulse (multi-tank parallel line): 3,100 A at 18 V (75 kW single cabinet) for a 2046 dm² load at 1.5, with proc
+- h1：anodising: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1908-5118.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
 
-## /products/aging-test/nh-age1000-50-22.html
-- title（51）：NH-AGE1000-50-22 1000 V 50 A burn-in test rectifier
-- description（150）：NH-AGE1000-50-22 1000 V 50 A burn-in test rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A burn-in test rectifier (NH-AGE1000-50-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/aging-test/nh-age1000-50-22.html
+## /news/qa/qa-cu-1016-6815.html
+- title（54）：Cu/Zn electrowinning: water cooling versus air cooling
+- description（150）：copper and zinc electrowinning — water cooling versus air cooling: 35,300 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for a 112 m² load at 3
+- h1：Cu/Zn electrowinning: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1016-6815.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/qa/qa-plating-2261-7674.html
+- title（53）：50 A 60 V modular for laboratory electrolysis: common
+- description（126）：laboratory electrolysis: 50 A 60 V modular for laboratory electrolysis: common questions. 11,900 A at 12 V DC (150 kW cabinet)
+- h1：50 A 60 V modular for laboratory electrolysis: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2261-7674.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：914；图片：3
+
+## /news/qa/qa-anodizing-1920-2350.html
+- title（57）：anodising: capacity margin over load current (multi-tank)
+- description（150）：aluminium anodising — capacity margin over load current (multi-tank parallel line): 3,700 A at 18 V (75 kW single cabinet) for a 2490 dm² load at 1.5,
+- h1：anodising: capacity margin over load current (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1920-2350.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/qa/qa-alu-1366-2697.html
+- title（47）：Al smelting: 6-pulse versus 12-pulse (retrofit)
+- description（150）：aluminium smelting — 6-pulse versus 12-pulse (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² lo
+- h1：Al smelting: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1366-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
+
+## /news/qa/qa-plating-1546-7736.html
+- title（53）：plating: capacity margin over load current (retrofit)
+- description（150）：hardware electroplating — capacity margin over load current (legacy rectifier retrofit): 5,600 A at 12 V (75 kW single cabinet) for a 1402 dm² load at
+- h1：plating: capacity margin over load current (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1546-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/qa/qa-plating-2244-9476.html
+- title（52）：100 A 30 V SCR phase-control for lab electrolysis #2
+- description（140）：laboratory electrolysis: 100 A 30 V SCR phase-control for lab electrolysis #2. 8,700 A at 12 V DC (100 kW cabinet), sized at 0.1–100 mA/cm².
+- h1：100 A 30 V SCR phase-control for lab electrolysis #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2244-9476.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：912；图片：3
+
+## /news/qa/qa-plating-1531-8.html
+- title（58）：plating: ripple target (retrofit) - Rectifier Power Supply
+- description（150）：hardware electroplating — ripple target (legacy rectifier retrofit): 3,400 A at 12 V (50 kW single cabinet) for a 847 dm² load at 4.0, with process wi
+- h1：plating: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1531-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：940；图片：3
+
+## /news/qa/qa-ec-1929-2693.html
+- title（59）：electrocoagulation: rectifier versus switching (multi-tank)
+- description（150）：electrochemical water treatment — rectifier versus switching supply (multi-tank parallel line): 2,500 A at 60 V (150 kW single cabinet) for a 1273 dm²
+- h1：electrocoagulation: rectifier versus switching (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1929-2693.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/qa/page-9.html
+- title（42）：Technical Q&amp;A - page 9 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 9, newest first. 372 articles with parameter tables, worked examples and accept
+- h1：Technical Q&amp;A — page 9
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-9.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2130；图片：3
+
+## /news/qa/qa-foil-3221-6764.html
+- title（50）：500 A 15 V SCR phase-control for electroforming #2
+- description（123）：electroforming: 500 A 15 V SCR phase-control for electroforming #2. 1,500 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
+- h1：500 A 15 V SCR phase-control for electroforming #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3221-6764.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/qa/qa-battery-2582-4791.html
+- title（62）：800 A 110 V high-frequency switching for machine excitation #5
+- description（130）：motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #5. 390 A at 300 V DC (150 kW cabinet)
+- h1：800 A 110 V high-frequency switching for machine excitation #5
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2582-4791.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/qa/qa-chlor-1471-3363.html
+- title（60）：chlor-alkali: sharing one rectifier between tanks (retrofit)
+- description（150）：chlor-alkali electrolysis — sharing one rectifier between tanks (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in tota
+- h1：chlor-alkali: sharing one rectifier between tanks (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1471-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/qa/qa-battery-2319-2882.html
+- title（62）：50 A 600 V high-frequency switching for micro-arc oxidation #3
+- description（141）：micro-arc oxidation: 50 A 600 V high-frequency switching for micro-arc oxidation #3. 270 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
+- h1：50 A 600 V high-frequency switching for micro-arc oxidation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2319-2882.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：902；图片：3
+
+## /news/qa/qa-ec-1645-7736.html
+- title（56）：electrocoagulation: capacity margin over load (retrofit)
+- description（150）：electrochemical water treatment — capacity margin over load current (legacy rectifier retrofit): 4,900 A at 60 V (300 kW single cabinet) for a 2465 dm
+- h1：electrocoagulation: capacity margin over load (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1645-7736.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/qa/qa-pcb-1565-2697.html
+- title（47）：PCB plating: 6-pulse versus 12-pulse (retrofit)
+- description（150）：PCB copper plating — 6-pulse versus 12-pulse (legacy rectifier retrofit): 790 A at 18 V (15 kW single cabinet) for a 225 dm² load at 3.5, with process
+- h1：PCB plating: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1565-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
+
+## /news/qa/qa-chlor-1451-8.html
+- title（38）：chlor-alkali: ripple target (retrofit)
+- description（150）：chlor-alkali electrolysis — ripple target (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at
+- h1：chlor-alkali: ripple target (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1451-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/qa/qa-anodizing-3826-9062.html
+- title（54）：6000 A 20 V SCR phase-control for profile anodising #4
+- description（142）：aluminium profile anodising: 6000 A 20 V SCR phase-control for profile anodising #4. 740 A at 18 V DC (15 kW cabinet), sized at 1.2–1.8 A/dm².
+- h1：6000 A 20 V SCR phase-control for profile anodising #4
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3826-9062.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：906；图片：3
+
+## /news/qa/qa-h2-1081-8624.html
+- title（50）：H2 electrolysis: rectifier versus switching supply
+- description（150）：water electrolysis for hydrogen — rectifier versus switching supply: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6
+- h1：H2 electrolysis: rectifier versus switching supply
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1081-8624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/qa/qa-h2-1501-2510.html
+- title（54）：H2 electrolysis: on-load tap changer or not (retrofit)
+- description（150）：water electrolysis for hydrogen — on-load tap changer or not (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：H2 electrolysis: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1501-2510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/qa/qa-battery-1291-1420.html
+- title（57）：battery formation: ripple target - Rectifier Power Supply
+- description（150）：battery formation and cycling — ripple target: 380 A at 300 V (150 kW single cabinet) for a 61 通道 load at 0.1, with process window, settings and accep
+- h1：battery formation: ripple target
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1291-1420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-battery-1959-3284.html
+- title（45）：battery formation: ripple target (multi-tank)
+- description（150）：battery formation and cycling — ripple target (multi-tank parallel line): 370 A at 300 V (150 kW single cabinet) for a 57 通道 load at 0.1, with process
+- h1：battery formation: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1959-3284.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：948；图片：3
+
+## /news/qa/qa-ec-1950-3825.html
+- title（54）：electrocoagulation: how to accept current (multi-tank)
+- description（150）：electrochemical water treatment — how to accept current stability (multi-tank parallel line): 4,100 A at 60 V (300 kW single cabinet) for a 2050 dm² l
+- h1：electrocoagulation: how to accept current (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1950-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/qa/qa-pcb-1196-1094.html
+- title（44）：PCB plating: how to accept current stability
+- description（149）：PCB copper plating — how to accept current stability: 2,100 A at 18 V (50 kW single cabinet) for a 612 dm² load at 3.5, with process window, settings
+- h1：PCB plating: how to accept current stability
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1196-1094.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-alu-1745-393.html
+- title（61）：Al smelting: sharing one rectifier between tanks (multi-tank)
+- description（150）：aluminium smelting — sharing one rectifier between tanks (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) fo
+- h1：Al smelting: sharing one rectifier between tanks (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1745-393.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/qa/qa-battery-1286-7976.html
+- title（42）：battery formation: 6-pulse versus 12-pulse
+- description（150）：battery formation and cycling — 6-pulse versus 12-pulse: 320 A at 300 V (100 kW single cabinet) for a 26 通道 load at 0.1, with process window, settings
+- h1：battery formation: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1286-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
+
+## /news/qa/qa-alu-0976-6815.html
+- title（45）：Al smelting: water cooling versus air cooling
+- description（150）：aluminium smelting — water cooling versus air cooling: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with pro
+- h1：Al smelting: water cooling versus air cooling
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0976-6815.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
+
+## /news/qa/qa-battery-2819-4279.html
+- title（57）：100 A 600 V modular for burn-in testing: common questions
+- description（139）：burn-in testing: 100 A 600 V modular for burn-in testing: common questions. 170 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
+- h1：100 A 600 V modular for burn-in testing: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2819-4279.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/qa/qa-foil-1351-1740.html
+- title（48）：copper foil: sharing one rectifier between tanks
+- description（149）：copper foil electrodeposition — sharing one rectifier between tanks: 23,500 A at 6 V (150 kW single cabinet) for a 587 dm² load at 40.0, with process
+- h1：copper foil: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1351-1740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/qa/qa-battery-2708-5449.html
+- title（53）：300 A 300 V pulse for electrophoretic coating: common
+- description（123）：electrophoretic coating: 300 A 300 V pulse for electrophoretic coating: common questions. 220 A at 300 V DC (75 kW cabinet)
+- h1：300 A 300 V pulse for electrophoretic coating: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2708-5449.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：904；图片：3
+
+## /news/qa/qa-plating-1865-6628.html
+- title（48）：plating: on-load tap changer or not (multi-tank)
+- description（150）：hardware electroplating — on-load tap changer or not (multi-tank parallel line): 5,800 A at 12 V (75 kW single cabinet) for a 1445 dm² load at 4.0, wi
+- h1：plating: on-load tap changer or not (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1865-6628.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/qa/qa-cu-1781-3825.html
+- title（56）：Cu/Zn electrowinning: how to accept current (multi-tank)
+- description（150）：copper and zinc electrowinning — how to accept current stability (multi-tank parallel line): 58,900 A at 200 V (1000 kW × 12 cabinets (12,000 kW in to
+- h1：Cu/Zn electrowinning: how to accept current (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1781-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：961；图片：3
+
+## /news/qa/qa-chlor-1813-3825.html
+- title（58）：chlor-alkali: how to accept current stability (multi-tank)
+- description（150）：chlor-alkali electrolysis — how to accept current stability (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) f
+- h1：chlor-alkali: how to accept current stability (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1813-3825.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/qa/qa-cu-1757-5118.html
+- title（58）：Cu/Zn electrowinning: 6-pulse versus 12-pulse (multi-tank)
+- description（150）：copper and zinc electrowinning — 6-pulse versus 12-pulse (multi-tank parallel line): 56,400 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) fo
+- h1：Cu/Zn electrowinning: 6-pulse versus 12-pulse (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1757-5118.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/qa/qa-plating-2991-2450.html
+- title（53）：2000 A 30 V SCR phase-control for electropolishing #2
+- description（133）：electropolishing: 2000 A 30 V SCR phase-control for electropolishing #2. 80,500 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
+- h1：2000 A 30 V SCR phase-control for electropolishing #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2991-2450.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：904；图片：3
+
+## /news/qa/qa-h2-1111-1740.html
+- title（52）：H2 electrolysis: sharing one rectifier between tanks
+- description（150）：water electrolysis for hydrogen — sharing one rectifier between tanks: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at
+- h1：H2 electrolysis: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1111-1740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
+
+## /news/qa/qa-battery-2817-7602.html
+- title（56）：100 A 600 V high-frequency switching for burn-in test #3
+- description（138）：burn-in testing: 100 A 600 V high-frequency switching for burn-in test #3. 140 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
+- h1：100 A 600 V high-frequency switching for burn-in test #3
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2817-7602.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：909；图片：3
+
+## /news/qa/qa-plating-1869-2350.html
+- title（55）：plating: capacity margin over load current (multi-tank)
+- description（150）：hardware electroplating — capacity margin over load current (multi-tank parallel line): 6,400 A at 12 V (100 kW single cabinet) for a 1593 dm² load at
+- h1：plating: capacity margin over load current (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1869-2350.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：960；图片：3
+
+## /news/qa/qa-battery-2665-3294.html
+- title（54）：200 A 3 V SCR phase-control for cell formation: common
+- description（141）：battery formation: 200 A 3 V SCR phase-control for cell formation: common questions. 260 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
+- h1：200 A 3 V SCR phase-control for cell formation: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2665-3294.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/qa-battery-1681-3363.html
+- title（59）：battery formation: sharing one rectifier between (retrofit)
+- description（150）：battery formation and cycling — sharing one rectifier between tanks (legacy rectifier retrofit): 350 A at 300 V (100 kW single cabinet) for a 55 通道 lo
+- h1：battery formation: sharing one rectifier between (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1681-3363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：960；图片：3
+
+## /news/qa/qa-ec-1938-747.html
+- title（57）：electrocoagulation: water cooling versus air (multi-tank)
+- description（149）：electrochemical water treatment — water cooling versus air cooling (multi-tank parallel line): 3,200 A at 60 V (200 kW single cabinet) for a 1606 dm²
+- h1：electrocoagulation: water cooling versus air (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1938-747.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/qa/qa-chlor-1061-9380.html
+- title（40）：chlor-alkali: on-load tap changer or not
+- description（150）：chlor-alkali electrolysis — on-load tap changer or not: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with proc
+- h1：chlor-alkali: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1061-9380.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：912；图片：3
+
+## /news/qa/qa-plating-3717-3987.html
+- title（54）：150 A 15 V high-frequency switching for diamond wheels
+- description（132）：diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels. 780 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm².
+- h1：150 A 15 V high-frequency switching for diamond wheels
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3717-3987.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：909；图片：3
+
+## /news/qa/qa-alu-0991-1740.html
+- title（48）：Al smelting: sharing one rectifier between tanks
+- description（149）：aluminium smelting — sharing one rectifier between tanks: 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with
+- h1：Al smelting: sharing one rectifier between tanks
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0991-1740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/qa/qa-h2-1486-2697.html
+- title（51）：H2 electrolysis: 6-pulse versus 12-pulse (retrofit)
+- description（150）：water electrolysis for hydrogen — 6-pulse versus 12-pulse (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for
+- h1：H2 electrolysis: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1486-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/qa/qa-battery-3592-251.html
+- title（51）：10000 A 30 V SCR phase-control for rare-earth EW #2
+- description（141）：rare-earth electrolysis: 10000 A 30 V SCR phase-control for rare-earth EW #2. 320 A at 300 V DC (100 kW cabinet), sized at 20–60 kA per cell.
+- h1：10000 A 30 V SCR phase-control for rare-earth EW #2
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3592-251.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/qa/qa-plating-2366-2490.html
+- title（54）：1500 A 15 V modular for hypochlorite: common questions
+- description（123）：sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: common questions. 8,600 A at 12 V DC (100 kW cabinet)
+- h1：1500 A 15 V modular for hypochlorite: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2366-2490.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：903；图片：3
+
+## /news/qa/qa-plating-3291-4513.html
+- title（59）：2000 A 18 V pulse for hard chrome plating: common questions
+- description（121）：hard chrome plating: 2000 A 18 V pulse for hard chrome plating: common questions. 102,000 A at 12 V DC (800 kW x 2 units)
+- h1：2000 A 18 V pulse for hard chrome plating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3291-4513.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/qa/qa-pcb-1186-7733.html
+- title（46）：PCB plating: capacity margin over load current
+- description（149）：PCB copper plating — capacity margin over load current: 850 A at 18 V (20 kW single cabinet) for a 242 dm² load at 3.5, with process window, settings
+- h1：PCB plating: capacity margin over load current
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1186-7733.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/qa/qa-plating-1526-2697.html
+- title（43）：plating: 6-pulse versus 12-pulse (retrofit)
+- description（149）：hardware electroplating — 6-pulse versus 12-pulse (legacy rectifier retrofit): 2,600 A at 12 V (30 kW single cabinet) for a 662 dm² load at 4.0, with
+- h1：plating: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1526-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/qa/qa-cu-1765-747.html
+- title（59）：Cu/Zn electrowinning: water cooling versus air (multi-tank)
+- description（150）：copper and zinc electrowinning — water cooling versus air cooling (multi-tank parallel line): 23,600 A at 200 V (1000 kW × 5 cabinets (5,000 kW in tot
+- h1：Cu/Zn electrowinning: water cooling versus air (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1765-747.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：960；图片：3
+
+## /news/qa/qa-ec-1935-3284.html
+- title（46）：electrocoagulation: ripple target (multi-tank)
+- description（149）：electrochemical water treatment — ripple target (multi-tank parallel line): 3,000 A at 60 V (200 kW single cabinet) for a 1495 dm² load at 20.0, with
+- h1：electrocoagulation: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1935-3284.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：927；图片：3
+
+## /news/qa/qa-battery-3429-9154.html
+- title（55）：30 A 600 V modular for vacuum coating: common questions
+- description（138）：vacuum coating: 30 A 600 V modular for vacuum coating: common questions. 300 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
+- h1：30 A 600 V modular for vacuum coating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3429-9154.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/qa/qa-plating-1857-3284.html
+- title（60）：plating: ripple target (multi-tank) - Rectifier Power Supply
+- description（150）：hardware electroplating — ripple target (multi-tank parallel line): 4,600 A at 12 V (75 kW single cabinet) for a 1149 dm² load at 4.0, with process wi
+- h1：plating: ripple target (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1857-3284.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/qa/qa-battery-3481-3625.html
+- title（59）：25000 A 80 V IGBT water-cooled for graphitising furnaces #4
+- description（149）：graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #4. 370 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
+- h1：25000 A 80 V IGBT water-cooled for graphitising furnaces #4
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3481-3625.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/qa/page-7.html
+- title（42）：Technical Q&amp;A - page 7 - Nenghua Power
+- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 7, newest first. 372 articles with parameter tables, worked examples and accept
+- h1：Technical Q&amp;A — page 7
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-7.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2133；图片：3
+
+## /news/qa/qa-alu-0981-9380.html
+- title（39）：Al smelting: on-load tap changer or not
+- description（150）：aluminium smelting — on-load tap changer or not: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with process w
+- h1：Al smelting: on-load tap changer or not
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0981-9380.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/qa/qa-plating-3859-8984.html
+- title（54）：4000 A 24 V IGBT water-cooled for foil etching: common
+- description（126）：aluminium foil etching: 4000 A 24 V IGBT water-cooled for foil etching: common questions. 33,800 A at 12 V DC (500 kW cabinet)
+- h1：4000 A 24 V IGBT water-cooled for foil etching: common
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3859-8984.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：901；图片：3
+
+## /news/qa/qa-alu-0966-7976.html
+- title（61）：Al smelting: 6-pulse versus 12-pulse - Rectifier Power Supply
+- description（150）：aluminium smelting — 6-pulse versus 12-pulse: 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process wind
+- h1：Al smelting: 6-pulse versus 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0966-7976.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
+
+## /news/qa/qa-anodizing-1597-2697.html
+- title（45）：anodising: 6-pulse versus 12-pulse (retrofit)
+- description（150）：aluminium anodising — 6-pulse versus 12-pulse (legacy rectifier retrofit): 510 A at 18 V (10 kW single cabinet) for a 339 dm² load at 1.5, with proces
+- h1：anodising: 6-pulse versus 12-pulse (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1597-2697.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：914；图片：3
+
+## /news/qa/qa-plating-2099-3916.html
+- title（56）：2000 A 15 V pulse for hardware plating: common questions
+- description（150）：hardware plating: 2000 A 15 V pulse for hardware plating: common questions. 9,100 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm
+- h1：2000 A 15 V pulse for hardware plating: common questions
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2099-3916.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：947；图片：3
+
+## /news/qa/qa-pcb-1577-2510.html
+- title（50）：PCB plating: on-load tap changer or not (retrofit)
+- description（150）：PCB copper plating — on-load tap changer or not (legacy rectifier retrofit): 2,300 A at 18 V (50 kW single cabinet) for a 669 dm² load at 3.5, with pr
+- h1：PCB plating: on-load tap changer or not (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1577-2510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/qa/qa-alu-1396-5840.html
+- title（55）：Al smelting: how to accept current stability (retrofit)
+- description（150）：aluminium smelting — how to accept current stability (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a
+- h1：Al smelting: how to accept current stability (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1396-5840.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：962；图片：3
+
+## /news/maint/maint-pcb-1989-7775.html
+- title（61）：1000 A 6 V SCR phase-control for PCB plating: fault checklist
+- description（149）：PCB plating: 1000 A 6 V SCR phase-control for PCB plating: fault checklist. 3,900 A at 18 V DC (75 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm²
+- h1：1000 A 6 V SCR phase-control for PCB plating: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1989-7775.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：954；图片：3
+
+## /news/maint/page-10.html
+- title（49）：Fault &amp; Maintenance - page 10 - Nenghua Power
+- description（162）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 10, newest first. 408 articles with parameter tables, worked examples and
+- h1：Fault &amp; Maintenance — page 10
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-10.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2348；图片：3
+
+## /news/maint/maint-cu-1487-1174.html
+- title（49）：Cu/Zn electrowinning: reversing faults (retrofit)
+- description（149）：copper and zinc electrowinning — reversing faults and shoot-through alarms (legacy rectifier retrofit): 15,400 A at 200 V (800 kW × 4 cabinets (3,200
+- h1：Cu/Zn electrowinning: reversing faults (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1487-1174.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/maint/maint-cu-1027-1368.html
+- title（59）：Cu/Zn electrowinning: poor current sharing between parallel
+- description（149）：copper and zinc electrowinning — poor current sharing between parallel cabinets: 59,500 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a
+- h1：Cu/Zn electrowinning: poor current sharing between parallel
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1027-1368.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/maint/maint-battery-3596-251.html
+- title（51）：10000 A 30 V SCR phase-control for rare-earth EW #3
+- description（141）：rare-earth electrolysis: 10000 A 30 V SCR phase-control for rare-earth EW #3. 370 A at 300 V DC (150 kW cabinet), sized at 20–60 kA per cell.
+- h1：10000 A 30 V SCR phase-control for rare-earth EW #3
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3596-251.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：918；图片：3
+
+## /news/maint/maint-foil-1397-340.html
+- title（54）：copper foil: reversing faults and shoot-through alarms
+- description（150）：copper foil electrodeposition — reversing faults and shoot-through alarms: 11,600 A at 6 V (75 kW single cabinet) for a 289 dm² load at 40.0, with pro
+- h1：copper foil: reversing faults and shoot-through alarms
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1397-340.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：909；图片：3
+
+## /news/maint/maint-cu-3148-8841.html
+- title（43）：12000 A 400 V SCR phase-control for zinc EW
+- description（131）：zinc electrowinning: 12000 A 400 V SCR phase-control for zinc EW. 88,200 A at 200 V DC (1000 kW x 18 units), sized at 400–500 A/m².
+- h1：12000 A 400 V SCR phase-control for zinc EW
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3148-8841.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/maint/maint-ec-1317-9177.html
+- title（47）：electrocoagulation: fan noise and dust build-up
+- description（150）：electrochemical water treatment — fan noise and dust build-up: 4,100 A at 60 V (300 kW single cabinet) for a 2029 dm² load at 20.0, with process windo
+- h1：electrocoagulation: fan noise and dust build-up
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1317-9177.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
+
+## /news/maint/maint-plating-1162-1368.html
+- title（55）：plating: poor current sharing between parallel cabinets
+- description（150）：hardware electroplating — poor current sharing between parallel cabinets: 7,600 A at 12 V (100 kW single cabinet) for a 1894 dm² load at 4.0, with pro
+- h1：plating: poor current sharing between parallel cabinets
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1162-1368.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
+
+## /news/maint/maint-plating-1930-4681.html
+- title（50）：plating: output current will not rise (multi-tank)
+- description（150）：hardware electroplating — output current will not rise (multi-tank parallel line): 3,600 A at 12 V (50 kW single cabinet) for a 910 dm² load at 4.0, w
+- h1：plating: output current will not rise (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1930-4681.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/maint/maint-chlor-1077-9016.html
+- title（56）：chlor-alkali: current display disagrees with measurement
+- description（150）：chlor-alkali electrolysis — current display disagrees with measurement: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load a
+- h1：chlor-alkali: current display disagrees with measurement
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1077-9016.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/maint/maint-anodizing-3814-3495.html
+- title（61）：6000 A 20 V SCR phase-control for aluminium profile anodising
+- description（126）：aluminium profile anodising: 6000 A 20 V SCR phase-control for aluminium profile anodising. 3,700 A at 18 V DC (75 kW cabinet)
+- h1：6000 A 20 V SCR phase-control for aluminium profile anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3814-3495.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
+
+## /news/maint/maint-battery-3939-746.html
+- title（56）：200 A 110 V IGBT water-cooled for magnetic separation #3
+- description（120）：electromagnetic separation: 200 A 110 V IGBT water-cooled for magnetic separation #3. 330 A at 300 V DC (100 kW cabinet)
+- h1：200 A 110 V IGBT water-cooled for magnetic separation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3939-746.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
+
+## /news/maint/maint-battery-1347-9016.html
+- title（61）：battery formation: current display disagrees with measurement
+- description（150）：battery formation and cycling — current display disagrees with measurement: 210 A at 300 V (75 kW single cabinet) for a 93 通道 load at 0.1, with proces
+- h1：battery formation: current display disagrees with measurement
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1347-9016.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/maint/maint-pcb-1187-4339.html
+- title（41）：PCB plating: output current will not rise
+- description（150）：PCB copper plating — output current will not rise: 980 A at 18 V (20 kW single cabinet) for a 279 dm² load at 3.5, with process window, settings and a
+- h1：PCB plating: output current will not rise
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1187-4339.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/maint/maint-h2-2939-3898.html
+- title（59）：4000 A 75 V SCR phase-control for hydrogen: fault checklist
+- description（124）：hydrogen electrolysis: 4000 A 75 V SCR phase-control for hydrogen: fault checklist. 12,000 A at 300 V DC (1000 kW x 4 units)
+- h1：4000 A 75 V SCR phase-control for hydrogen: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2939-3898.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：907；图片：3
+
+## /news/maint/maint-plating-2361-9557.html
+- title（53）：1500 A 15 V modular for hypochlorite: fault checklist
+- description（121）：sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: fault checklist. 4,400 A at 12 V DC (50 kW cabinet)
+- h1：1500 A 15 V modular for hypochlorite: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2361-9557.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：903；图片：3
+
+## /news/maint/maint-chlor-1512-5106.html
+- title（58）：chlor-alkali: thyristor failure and blown fuses (retrofit)
+- description（150）：chlor-alkali electrolysis — thyristor failure and blown fuses (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：chlor-alkali: thyristor failure and blown fuses (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1512-5106.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/maint/maint-plating-2207-7531.html
+- title（53）：1200 A 15 V IGBT water-cooled for plastics plating #4
+- description（150）：plating on plastics: 1200 A 15 V IGBT water-cooled for plastics plating #4. 760 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm
+- h1：1200 A 15 V IGBT water-cooled for plastics plating #4
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2207-7531.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/maint/maint-battery-1758-3657.html
+- title（59）：battery formation: low power factor and harmonic (retrofit)
+- description（150）：battery formation and cycling — low power factor and harmonic limits (legacy rectifier retrofit): 150 A at 300 V (50 kW single cabinet) for a 90 通道 lo
+- h1：battery formation: low power factor and harmonic (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1758-3657.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：965；图片：3
+
+## /news/maint/maint-alu-0997-6674.html
+- title（49）：Al smelting: low power factor and harmonic limits
+- description（150）：aluminium smelting — low power factor and harmonic limits: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with
+- h1：Al smelting: low power factor and harmonic limits
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0997-6674.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/maint/maint-plating-3331-4542.html
+- title（53）：1000 A 15 V high-frequency switching (6,900 A / 12 V)
+- description（120）：zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating #2. 2,000 A at 12 V DC (30 kW cabinet)
+- h1：1000 A 15 V high-frequency switching (6,900 A / 12 V)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3331-4542.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/maint/maint-cu-1477-7921.html
+- title（61）：Cu/Zn electrowinning: poor current sharing between (retrofit)
+- description（150）：copper and zinc electrowinning — poor current sharing between parallel cabinets (legacy rectifier retrofit): 43,800 A at 200 V (1000 kW × 9 cabinets (
+- h1：Cu/Zn electrowinning: poor current sharing between (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1477-7921.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/maint/maint-battery-1327-7257.html
+- title（52）：battery formation: low DC voltage with rising ripple
+- description（150）：battery formation and cycling — low DC voltage with rising ripple: 250 A at 300 V (75 kW single cabinet) for a 25 通道 load at 0.1, with process window,
+- h1：battery formation: low DC voltage with rising ripple
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1327-7257.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：949；图片：3
+
+## /news/maint/maint-ec-2918-8342.html
+- title（58）：200 A 48 V modular for electrocoagulation: fault checklist
+- description（123）：electrocoagulation wastewater: 200 A 48 V modular for electrocoagulation: fault checklist. 890 A at 60 V DC (50 kW cabinet)
+- h1：200 A 48 V modular for electrocoagulation: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2918-8342.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
+## /news/maint/maint-plating-2117-2215.html
+- title（53）：1000 A 12 V SCR phase-control for hardware plating #5
+- description（149）：hardware plating: 1000 A 12 V SCR phase-control for hardware plating #5. 11,700 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm²
+- h1：1000 A 12 V SCR phase-control for hardware plating #5
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2117-2215.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：941；图片：3
+
+## /news/maint/maint-battery-2545-7238.html
+- title（55）：500 A 200 V SCR phase-control for machine excitation #3
+- description（122）：motor and generator excitation: 500 A 200 V SCR phase-control for machine excitation #3. 200 A at 300 V DC (75 kW cabinet)
+- h1：500 A 200 V SCR phase-control for machine excitation #3
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2545-7238.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/maint/maint-battery-3396-4140.html
+- title（54）：200 A 110 V SCR phase-control for station DC panels #4
+- description（148）：station DC panels: 200 A 110 V SCR phase-control for station DC panels #4. 170 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
+- h1：200 A 110 V SCR phase-control for station DC panels #4
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3396-4140.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/maint/maint-pcb-1638-7921.html
+- title（61）：PCB plating: poor current sharing between parallel (retrofit)
+- description（150）：PCB copper plating — poor current sharing between parallel cabinets (legacy rectifier retrofit): 4,800 A at 18 V (100 kW single cabinet) for a 1366 dm
+- h1：PCB plating: poor current sharing between parallel (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1638-7921.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：947；图片：3
+
+## /news/maint/maint-battery-2395-7652.html
+- title（59）：150 A 30 V modular for xenon and UV curing: fault checklist
+- description（140）：xenon and UV curing: 150 A 30 V modular for xenon and UV curing: fault checklist. 360 A at 300 V DC (100 kW cabinet), sized at 20–150 A arc.
+- h1：150 A 30 V modular for xenon and UV curing: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2395-7652.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/maint/maint-plating-2252-2471.html
+- title（55）：50 A 60 V SCR phase-control for laboratory electrolysis
+- description（144）：laboratory electrolysis: 50 A 60 V SCR phase-control for laboratory electrolysis. 10,200 A at 12 V DC (150 kW cabinet), sized at 0.1–100 mA/cm².
+- h1：50 A 60 V SCR phase-control for laboratory electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2252-2471.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
+
+## /news/maint/maint-chlor-2425-6237.html
+- title（61）：16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis
+- description（130）：chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis. 13,500 A at 400 V DC (1000 kW x 6 units)
+- h1：16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-2425-6237.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
+
+## /news/maint/maint-alu-1830-4857.html
+- title（62）：Al smelting: low power factor and harmonic limits (multi-tank)
+- description（150）：aluminium smelting — low power factor and harmonic limits (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) f
+- h1：Al smelting: low power factor and harmonic limits (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1830-4857.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：964；图片：3
+
+## /news/maint/maint-anodizing-1674-7921.html
+- title（59）：anodising: poor current sharing between parallel (retrofit)
+- description（150）：aluminium anodising — poor current sharing between parallel cabinets (legacy rectifier retrofit): 1,100 A at 18 V (20 kW single cabinet) for a 738 dm²
+- h1：anodising: poor current sharing between parallel (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1674-7921.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/maint/maint-ec-1718-1174.html
+- title（47）：electrocoagulation: reversing faults (retrofit)
+- description（150）：electrochemical water treatment — reversing faults and shoot-through alarms (legacy rectifier retrofit): 2,500 A at 60 V (150 kW single cabinet) for a
+- h1：electrocoagulation: reversing faults (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1718-1174.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/maint/maint-pcb-1654-3059.html
+- title（51）：PCB plating: fan noise and dust build-up (retrofit)
+- description（150）：PCB copper plating — fan noise and dust build-up (legacy rectifier retrofit): 1,400 A at 18 V (30 kW single cabinet) for a 398 dm² load at 3.5, with p
+- h1：PCB plating: fan noise and dust build-up (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1654-3059.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：923；图片：3
+
+## /news/maint/maint-foil-3746-7546.html
+- title（62）：20000 A 15 V SCR phase-control for copper foil (8,100 A / 6 V)
+- description（135）：copper foil electrodeposition: 20000 A 15 V SCR phase-control for copper foil. 7,300 A at 6 V DC (50 kW cabinet), sized at 30–50 A/dm².
+- h1：20000 A 15 V SCR phase-control for copper foil (8,100 A / 6 V)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3746-7546.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：912；图片：3
+
+## /news/maint/maint-h2-1921-9682.html
+- title（46）：H2 electrolysis: reversing faults (multi-tank)
+- description（150）：water electrolysis for hydrogen — reversing faults and shoot-through alarms (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000
+- h1：H2 electrolysis: reversing faults (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1921-9682.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：913；图片：3
+
+## /news/maint/maint-battery-2669-1209.html
+- title（53）：100 A 5 V high-frequency switching for cell formation
+- description（130）：battery formation: 100 A 5 V high-frequency switching for cell formation. 320 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
+- h1：100 A 5 V high-frequency switching for cell formation
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2669-1209.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/maint/maint-plating-3710-3571.html
+- title（59）：200 A 12 V pulse for diamond wheel plating: fault checklist
+- description（136）：diamond wheel plating: 200 A 12 V pulse for diamond wheel plating: fault checklist. 260 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm².
+- h1：200 A 12 V pulse for diamond wheel plating: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3710-3571.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/maint/maint-plating-2224-4842.html
+- title（49）：800 A 12 V SCR phase-control for plastics plating
+- description（149）：plating on plastics: 800 A 12 V SCR phase-control for plastics plating. 2,000 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm²
+- h1：800 A 12 V SCR phase-control for plastics plating
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2224-4842.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
+
+## /news/maint/maint-alu-0972-3242.html
+- title（46）：Al smelting: thyristor failure and blown fuses
+- description（150）：aluminium smelting — thyristor failure and blown fuses: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with pr
+- h1：Al smelting: thyristor failure and blown fuses
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0972-3242.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：944；图片：3
+
+## /news/maint/maint-chlor-1882-2016.html
+- title（60）：chlor-alkali: thyristor failure and blown fuses (multi-tank)
+- description（149）：chlor-alkali electrolysis — thyristor failure and blown fuses (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：chlor-alkali: thyristor failure and blown fuses (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1882-2016.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
+
+## /news/maint/maint-plating-1951-4857.html
+- title（58）：plating: low power factor and harmonic limits (multi-tank)
+- description（150）：hardware electroplating — low power factor and harmonic limits (multi-tank parallel line): 6,700 A at 12 V (100 kW single cabinet) for a 1687 dm² load
+- h1：plating: low power factor and harmonic limits (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1951-4857.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
+
+## /news/maint/maint-chlor-1878-3097.html
+- title（60）：chlor-alkali: low DC voltage with rising ripple (multi-tank)
+- description（149）：chlor-alkali electrolysis — low DC voltage with rising ripple (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：chlor-alkali: low DC voltage with rising ripple (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1878-3097.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：942；图片：3
+
+## /news/maint/maint-chlor-1891-6414.html
+- title（52）：chlor-alkali: current display disagrees (multi-tank)
+- description（150）：chlor-alkali electrolysis — current display disagrees with measurement (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW i
+- h1：chlor-alkali: current display disagrees (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1891-6414.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：904；图片：3
+
+## /news/maint/maint-alu-1826-9682.html
+- title（60）：Al smelting: reversing faults and shoot-through (multi-tank)
+- description（150）：aluminium smelting — reversing faults and shoot-through alarms (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in tota
+- h1：Al smelting: reversing faults and shoot-through (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1826-9682.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/maint/maint-plating-1172-340.html
+- title（50）：plating: reversing faults and shoot-through alarms
+- description（149）：hardware electroplating — reversing faults and shoot-through alarms: 9,100 A at 12 V (150 kW single cabinet) for a 2264 dm² load at 4.0, with process
+- h1：plating: reversing faults and shoot-through alarms
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1172-340.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/maint/maint-foil-3757-5907.html
+- title（53）：15000 A 12 V SCR phase-control for copper foil: fault
+- description（131）：copper foil electrodeposition: 15000 A 12 V SCR phase-control for copper foil: fault checklist. 23,600 A at 6 V DC (150 kW cabinet)
+- h1：15000 A 12 V SCR phase-control for copper foil: fault
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3757-5907.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
+
+## /news/maint/maint-cu-3100-1804.html
+- title（61）：8000 A 300 V IGBT water-cooled for copper EW: fault checklist
+- description（127）：copper electrowinning: 8000 A 300 V IGBT water-cooled for copper EW: fault checklist. 56,700 A at 200 V DC (1000 kW x 12 units)
+- h1：8000 A 300 V IGBT water-cooled for copper EW: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3100-1804.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：914；图片：3
+
+## /news/maint/maint-alu-1432-7921.html
+- title（61）：Al smelting: poor current sharing between parallel (retrofit)
+- description（150）：aluminium smelting — poor current sharing between parallel cabinets (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW i
+- h1：Al smelting: poor current sharing between parallel (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1432-7921.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：947；图片：3
+
+## /news/maint/maint-ec-1297-1368.html
+- title（57）：electrocoagulation: poor current sharing between parallel
+- description（150）：electrochemical water treatment — poor current sharing between parallel cabinets: 2,600 A at 60 V (200 kW single cabinet) for a 1289 dm² load at 20.0,
+- h1：electrocoagulation: poor current sharing between parallel
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1297-1368.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
+
+## /news/maint/maint-battery-2793-5507.html
+- title（53）：200 A 300 V SCR phase-control for burn-in test: fault
+- description（145）：burn-in testing: 200 A 300 V SCR phase-control for burn-in test: fault checklist. 130 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
+- h1：200 A 300 V SCR phase-control for burn-in test: fault
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2793-5507.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/maint/maint-pcb-1642-451.html
+- title（49）：PCB plating: current display disagrees (retrofit)
+- description（150）：PCB copper plating — current display disagrees with measurement (legacy rectifier retrofit): 5,300 A at 18 V (100 kW single cabinet) for a 1514 dm² lo
+- h1：PCB plating: current display disagrees (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1642-451.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/maint/maint-anodizing-2267-5974.html
+- title（57）：2000 A 24 V SCR phase-control for small-part anodising #2
+- description（140）：small-part anodising: 2000 A 24 V SCR phase-control for small-part anodising #2. 1,900 A at 18 V DC (30 kW cabinet), sized at 1.0–1.5 A/dm².
+- h1：2000 A 24 V SCR phase-control for small-part anodising #2
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-2267-5974.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：909；图片：3
+
+## /news/maint/maint-battery-3620-3175.html
+- title（57）：80 A 800 V high-frequency switching for plasma systems #4
+- description（142）：plasma applications: 80 A 800 V high-frequency switching for plasma systems #4. 380 A at 300 V DC (150 kW cabinet), sized at 1–20 A discharge.
+- h1：80 A 800 V high-frequency switching for plasma systems #4
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3620-3175.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：904；图片：3
+
+## /news/maint/maint-plating-1590-7078.html
+- title（53）：plating: low DC voltage with rising ripple (retrofit)
+- description（150）：hardware electroplating — low DC voltage with rising ripple (legacy rectifier retrofit): 360 A at 12 V (5 kW single cabinet) for a 90 dm² load at 4.0,
+- h1：plating: low DC voltage with rising ripple (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1590-7078.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：955；图片：3
+
+## /news/maint/maint-battery-3466-3777.html
+- title（53）：10 A 1000 V pulse for vacuum coating: fault checklist
+- description（135）：vacuum coating: 10 A 1000 V pulse for vacuum coating: fault checklist. 180 A at 300 V DC (50 kW cabinet), sized at 10–200 A per target.
+- h1：10 A 1000 V pulse for vacuum coating: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3466-3777.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/maint/maint-plating-3322-7664.html
+- title（53）：1500 A 12 V high-frequency switching (6,100 A / 12 V)
+- description（120）：zinc-nickel plating: 1500 A 12 V high-frequency switching for zinc-nickel plating #3. 1,200 A at 12 V DC (15 kW cabinet)
+- h1：1500 A 12 V high-frequency switching (6,100 A / 12 V)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3322-7664.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/maint/maint-anodizing-1232-4339.html
+- title（39）：anodising: output current will not rise
+- description（150）：aluminium anodising — output current will not rise: 2,300 A at 18 V (50 kW single cabinet) for a 1534 dm² load at 1.5, with process window, settings a
+- h1：anodising: output current will not rise
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1232-4339.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/maint/maint-foil-3240-3882.html
+- title（54）：300 A 12 V SCR phase-control for electroforming: fault
+- description（137）：electroforming: 300 A 12 V SCR phase-control for electroforming: fault checklist. 2,800 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
+- h1：300 A 12 V SCR phase-control for electroforming: fault
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3240-3882.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
+
+## /news/maint/maint-alu-1806-3097.html
+- title（59）：Al smelting: low DC voltage with rising ripple (multi-tank)
+- description（149）：aluminium smelting — low DC voltage with rising ripple (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for
+- h1：Al smelting: low DC voltage with rising ripple (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1806-3097.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：942；图片：3
+
+## /news/maint/maint-foil-1387-1368.html
+- title（59）：copper foil: poor current sharing between parallel cabinets
+- description（150）：copper foil electrodeposition — poor current sharing between parallel cabinets: 16,800 A at 6 V (100 kW single cabinet) for a 419 dm² load at 40.0, wi
+- h1：copper foil: poor current sharing between parallel cabinets
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1387-1368.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：949；图片：3
+
+## /news/maint/maint-plating-3060-9492.html
+- title（48）：600 A 24 V IGBT water-cooled for metal stripping
+- description（132）：electrolytic stripping: 600 A 24 V IGBT water-cooled for metal stripping. 16,500 A at 12 V DC (200 kW cabinet), sized at 3–10 A/dm².
+- h1：600 A 24 V IGBT water-cooled for metal stripping
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3060-9492.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：915；图片：3
+
+## /news/maint/maint-battery-1750-451.html
+- title（55）：battery formation: current display disagrees (retrofit)
+- description（150）：battery formation and cycling — current display disagrees with measurement (legacy rectifier retrofit): 350 A at 300 V (100 kW single cabinet) for a 3
+- h1：battery formation: current display disagrees (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1750-451.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
+
+## /news/maint/maint-battery-2814-6167.html
+- title（53）：100 A 600 V SCR phase-control for burn-in test: fault
+- description（145）：burn-in testing: 100 A 600 V SCR phase-control for burn-in test: fault checklist. 100 A at 300 V DC (30 kW cabinet), sized at 5–50 A per channel.
+- h1：100 A 600 V SCR phase-control for burn-in test: fault
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2814-6167.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/maint/maint-foil-1367-4339.html
+- title（41）：copper foil: output current will not rise
+- description（150）：copper foil electrodeposition — output current will not rise: 7,200 A at 6 V (50 kW single cabinet) for a 179 dm² load at 40.0, with process window, s
+- h1：copper foil: output current will not rise
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1367-4339.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/maint/maint-plating-2217-2456.html
+- title（57）：800 A 12 V pulse for plating on plastics: fault checklist
+- description（150）：plating on plastics: 800 A 12 V pulse for plating on plastics: fault checklist. 1,500 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm² electroless, 2–
+- h1：800 A 12 V pulse for plating on plastics: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2217-2456.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：951；图片：3
+
+## /news/maint/maint-h2-1906-3097.html
+- title（56）：H2 electrolysis: low DC voltage with rising (multi-tank)
+- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple (multi-tank parallel line): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in to
+- h1：H2 electrolysis: low DC voltage with rising (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1906-3097.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+## /news/maint/maint-chlor-1900-6624.html
+- title（54）：chlor-alkali: fan noise and dust build-up (multi-tank)
+- description（149）：chlor-alkali electrolysis — fan noise and dust build-up (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a
+- h1：chlor-alkali: fan noise and dust build-up (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1900-6624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/maint/maint-battery-3639-2484.html
+- title（55）：50 A 1000 V modular for plasma systems: fault checklist
+- description（140）：plasma applications: 50 A 1000 V modular for plasma systems: fault checklist. 330 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
+- h1：50 A 1000 V modular for plasma systems: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3639-2484.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/maint/maint-alu-0977-105.html
+- title（51）：Al smelting: cabinet over-temperature or high water
+- description（150）：aluminium smelting — cabinet over-temperature or high water temperature: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² loa
+- h1：Al smelting: cabinet over-temperature or high water
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0977-105.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/maint/maint-ec-1694-3148.html
+- title（59）：electrocoagulation: output current will not rise (retrofit)
+- description（150）：electrochemical water treatment — output current will not rise (legacy rectifier retrofit): 760 A at 60 V (50 kW single cabinet) for a 378 dm² load at
+- h1：electrocoagulation: output current will not rise (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1694-3148.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/maint/maint-ec-3544-1773.html
+- title（59）：1000 A 100 V high-frequency switching for hard anodising #2
+- description（132）：hard anodising: 1000 A 100 V high-frequency switching for hard anodising #2. 580 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
+- h1：1000 A 100 V high-frequency switching for hard anodising #2
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3544-1773.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/maint/maint-foil-1786-451.html
+- title（49）：copper foil: current display disagrees (retrofit)
+- description（150）：copper foil electrodeposition — current display disagrees with measurement (legacy rectifier retrofit): 7,300 A at 6 V (50 kW single cabinet) for a 18
+- h1：copper foil: current display disagrees (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1786-451.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/maint/maint-anodizing-1252-1368.html
+- title（57）：anodising: poor current sharing between parallel cabinets
+- description（149）：aluminium anodising — poor current sharing between parallel cabinets: 3,400 A at 18 V (75 kW single cabinet) for a 2274 dm² load at 1.5, with process
+- h1：anodising: poor current sharing between parallel cabinets
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1252-1368.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/maint/maint-battery-2642-4734.html
+- title（62）：50 A 600 V SCR phase-control for pack testing: fault checklist
+- description（120）：battery pack testing: 50 A 600 V SCR phase-control for pack testing: fault checklist. 270 A at 300 V DC (100 kW cabinet)
+- h1：50 A 600 V SCR phase-control for pack testing: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2642-4734.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/maint/maint-battery-3413-183.html
+- title（54）：100 A 220 V SCR phase-control for station DC panels #5
+- description（149）：station DC panels: 100 A 220 V SCR phase-control for station DC panels #5. 390 A at 300 V DC (150 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
+- h1：100 A 220 V SCR phase-control for station DC panels #5
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3413-183.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
+
+## /news/maint/maint-anodizing-3042-7394.html
+- title（53）：2000 A 24 V SCR phase-control for colour anodising #3
+- description（136）：electrolytic colouring: 2000 A 24 V SCR phase-control for colour anodising #3. 530 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
+- h1：2000 A 24 V SCR phase-control for colour anodising #3
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3042-7394.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：915；图片：3
+
+## /news/maint/maint-pcb-1634-6591.html
+- title（62）：PCB plating: cabinet over-temperature or high water (retrofit)
+- description（150）：PCB copper plating — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 4,300 A at 18 V (100 kW single cabinet) for a 121
+- h1：PCB plating: cabinet over-temperature or high water (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1634-6591.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：954；图片：3
+
+## /news/maint/maint-h2-2953-459.html
+- title（60）：3000 A 100 V IGBT water-cooled for hydrogen: fault checklist
+- description（125）：hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: fault checklist. 12,000 A at 300 V DC (1000 kW x 4 units)
+- h1：3000 A 100 V IGBT water-cooled for hydrogen: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2953-459.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：904；图片：3
+
+## /news/maint/maint-cu-1467-5106.html
+- title（60）：Cu/Zn electrowinning: thyristor failure and blown (retrofit)
+- description（150）：copper and zinc electrowinning — thyristor failure and blown fuses (legacy rectifier retrofit): 21,700 A at 200 V (1000 kW × 5 cabinets (5,000 kW in t
+- h1：Cu/Zn electrowinning: thyristor failure and blown (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1467-5106.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
+
+## /news/maint/page-8.html
+- title（48）：Fault &amp; Maintenance - page 8 - Nenghua Power
+- description（161）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 8, newest first. 408 articles with parameter tables, worked examples and
+- h1：Fault &amp; Maintenance — page 8
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-8.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2316；图片：3
+
+## /news/maint/maint-anodizing-3014-6903.html
+- title（56）：3000 A 20 V IGBT water-cooled for electrolytic colouring
+- description（141）：electrolytic colouring: 3000 A 20 V IGBT water-cooled for electrolytic colouring. 1,400 A at 18 V DC (30 kW cabinet), sized at 0.2–1.0 A/dm².
+- h1：3000 A 20 V IGBT water-cooled for electrolytic colouring
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3014-6903.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/maint/maint-h2-1552-7078.html
+- title（61）：H2 electrolysis: low DC voltage with rising ripple (retrofit)
+- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in t
+- h1：H2 electrolysis: low DC voltage with rising ripple (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1552-7078.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：956；图片：3
+
+## /news/maint/maint-plating-2132-8871.html
+- title（54）：500 A 12 V pulse for hardware plating: fault checklist
+- description（150）：hardware plating: 500 A 12 V pulse for hardware plating: fault checklist. 2,200 A at 12 V DC (30 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² c
+- h1：500 A 12 V pulse for hardware plating: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2132-8871.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/maint/maint-ec-2534-3987.html
+- title（61）：1000 A 12 V high-frequency switching for electro-oxidation #5
+- description（127）：electro-catalytic oxidation: 1000 A 12 V high-frequency switching for electro-oxidation #5. 5,500 A at 60 V DC (300 kW cabinet)
+- h1：1000 A 12 V high-frequency switching for electro-oxidation #5
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2534-3987.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：895；图片：3
+
+## /news/maint/maint-ec-2874-2801.html
+- title（58）：500 A 24 V modular for electrocoagulation: fault checklist
+- description（126）：electrocoagulation wastewater: 500 A 24 V modular for electrocoagulation: fault checklist. 5,400 A at 60 V DC (300 kW cabinet)
+- h1：500 A 24 V modular for electrocoagulation: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2874-2801.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/maint/maint-cu-1870-6624.html
+- title（62）：Cu/Zn electrowinning: fan noise and dust build-up (multi-tank)
+- description（150）：copper and zinc electrowinning — fan noise and dust build-up (multi-tank parallel line): 53,600 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)
+- h1：Cu/Zn electrowinning: fan noise and dust build-up (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1870-6624.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：940；图片：3
+
+## /news/maint/maint-ec-2533-7267.html
+- title（58）：1000 A 12 V modular for electro-oxidation: fault checklist
+- description（124）：electro-catalytic oxidation: 1000 A 12 V modular for electro-oxidation: fault checklist. 5,400 A at 60 V DC (300 kW cabinet)
+- h1：1000 A 12 V modular for electro-oxidation: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2533-7267.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/maint/maint-cu-3134-7314.html
+- title（60）：15000 A 350 V IGBT water-cooled for zinc EW: fault checklist
+- description（123）：zinc electrowinning: 15000 A 350 V IGBT water-cooled for zinc EW: fault checklist. 44,100 A at 200 V DC (1000 kW x 9 units)
+- h1：15000 A 350 V IGBT water-cooled for zinc EW: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3134-7314.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/maint/maint-pcb-2009-4159.html
+- title（54）：500 A 12 V high-frequency switching for PCB plating #5
+- description（150）：PCB plating: 500 A 12 V high-frequency switching for PCB plating #5. 1,000 A at 18 V DC (20 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole
+- h1：500 A 12 V high-frequency switching for PCB plating #5
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-2009-4159.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
+
+## /news/maint/maint-h2-1102-7257.html
+- title（50）：H2 electrolysis: low DC voltage with rising ripple
+- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.
+- h1：H2 electrolysis: low DC voltage with rising ripple
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1102-7257.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/maint/maint-plating-3856-7924.html
+- title（53）：5000 A 20 V SCR phase-control for foil etching: fault
+- description（125）：aluminium foil etching: 5000 A 20 V SCR phase-control for foil etching: fault checklist. 32,400 A at 12 V DC (500 kW cabinet)
+- h1：5000 A 20 V SCR phase-control for foil etching: fault
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3856-7924.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：914；图片：3
+
+## /news/maint/maint-plating-3272-2243.html
+- title（62）：3000 A 15 V SCR phase-control for hard chrome: fault checklist
+- description（122）：hard chrome plating: 3000 A 15 V SCR phase-control for hard chrome: fault checklist. 70,400 A at 12 V DC (1000 kW cabinet)
+- h1：3000 A 15 V SCR phase-control for hard chrome: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3272-2243.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：918；图片：3
+
+## /news/maint/maint-plating-1606-451.html
+- title（62）：plating: current display disagrees with measurement (retrofit)
+- description（150）：hardware electroplating — current display disagrees with measurement (legacy rectifier retrofit): 2,700 A at 12 V (30 kW single cabinet) for a 682 dm²
+- h1：plating: current display disagrees with measurement (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1606-451.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/maint/maint-battery-3606-3288.html
+- title（47）：8000 A 36 V IGBT water-cooled for rare-earth EW
+- description（136）：rare-earth electrolysis: 8000 A 36 V IGBT water-cooled for rare-earth EW. 200 A at 300 V DC (75 kW cabinet), sized at 20–60 kA per cell.
+- h1：8000 A 36 V IGBT water-cooled for rare-earth EW
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3606-3288.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：926；图片：3
+
+## /news/maint/maint-alu-1417-7078.html
+- title（57）：Al smelting: low DC voltage with rising ripple (retrofit)
+- description（150）：aluminium smelting — low DC voltage with rising ripple (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
+- h1：Al smelting: low DC voltage with rising ripple (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1417-7078.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/maint/maint-ec-3879-5928.html
+- title（58）：80 A 36 V modular for cathodic protection: fault checklist
+- description（150）：cathodic protection: 80 A 36 V modular for cathodic protection: fault checklist. 110 A at 60 V DC (10 kW cabinet), sized at 0.5–2 mA/cm² protection cu
+- h1：80 A 36 V modular for cathodic protection: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3879-5928.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：930；图片：3
+
+## /news/maint/maint-cu-3142-8841.html
+- title（60）：12000 A 400 V SCR phase-control for zinc EW: fault checklist
+- description（124）：zinc electrowinning: 12000 A 400 V SCR phase-control for zinc EW: fault checklist. 69,300 A at 200 V DC (1000 kW x 14 units)
+- h1：12000 A 400 V SCR phase-control for zinc EW: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3142-8841.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：907；图片：3
+
+## /news/maint/maint-cu-1850-1281.html
+- title（59）：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
+- description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature (multi-tank parallel line): 59,800 A at 200 V (1000 kW × 12 cabine
+- h1：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1850-1281.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
+
+## /news/maint/maint-foil-1770-7078.html
+- title（57）：copper foil: low DC voltage with rising ripple (retrofit)
+- description（150）：copper foil electrodeposition — low DC voltage with rising ripple (legacy rectifier retrofit): 23,600 A at 6 V (150 kW single cabinet) for a 590 dm² l
+- h1：copper foil: low DC voltage with rising ripple (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1770-7078.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：955；图片：3
+
+## /news/maint/maint-plating-1177-6674.html
+- title（45）：plating: low power factor and harmonic limits
+- description（150）：hardware electroplating — low power factor and harmonic limits: 9,800 A at 12 V (150 kW single cabinet) for a 2449 dm² load at 4.0, with process windo
+- h1：plating: low power factor and harmonic limits
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1177-6674.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/maint/maint-h2-1566-7921.html
+- title（56）：H2 electrolysis: poor current sharing between (retrofit)
+- description（150）：water electrolysis for hydrogen — poor current sharing between parallel cabinets (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (
+- h1：H2 electrolysis: poor current sharing between (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1566-7921.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/maint/maint-chlor-1888-6171.html
+- title（55）：chlor-alkali: poor current sharing between (multi-tank)
+- description（150）：chlor-alkali electrolysis — poor current sharing between parallel cabinets (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 k
+- h1：chlor-alkali: poor current sharing between (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1888-6171.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：918；图片：3
+
+## /news/maint/maint-plating-3076-8540.html
+- title（61）：1000 A 12 V pulse for electrolytic stripping: fault checklist
+- description（121）：electrolytic stripping: 1000 A 12 V pulse for electrolytic stripping: fault checklist. 1,200 A at 12 V DC (15 kW cabinet)
+- h1：1000 A 12 V pulse for electrolytic stripping: fault checklist
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3076-8540.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

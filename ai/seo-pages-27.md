@@ -1,4504 +1,4504 @@
 # 整流电源 — seo-pages (27/36)
 
-## /news/guide/guide-pcb-1979-241.html
-- title（35）：大功率PCB电镀整流柜技术解析：18V/800A方案设计 - 整流电源
-- description（120）：PCB电镀·大功率PCB电镀整流柜技术解析：18V/800A方案设计：2,600 A / 18 V（50 kW 单柜），按 743 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：大功率PCB电镀整流柜技术解析：18V/800A方案设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-1979-241.html
+## /products/crystal-growth/nh-cry80-10000-3.html
+- title（45）：真空烧结整流电源 800kW 80V10000A 数字化｜NH-CRY80-10000-3
+- description（139）：真空烧结整流电源 800kW 80V10000A 数字化：NH-CRY80-10000-3，800.0 kW / 80.0 V / 10000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结整流电源 800kW 80V10000A 数字化（NH-CRY80-10000-3，10000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-10000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
 
-## /news/process/process-ec-6332-3572.html
-- title（30）：72V3000A大功率电镀整流电源 电化学工况 - 整流电源
-- description（65）：72V3000A大功率电镀整流电源 电化学工况：72 V / 3,000 A，标称 216 kW，含工艺窗口、容量核算与验收要点。
-- h1：72V3000A大功率电镀整流电源 电化学工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6332-3572.html
+## /products/crystal-growth/nh-cry50-8000-4.html
+- title（42）：石墨加热软启动整流电源柜 50V8000A 成套供货｜NH-CRY50-8000-4
+- description（135）：石墨加热软启动整流电源柜 50V8000A 成套供货：NH-CRY50-8000-4，400.0 kW / 50.0 V / 8000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热软启动整流电源柜 50V8000A 成套供货（NH-CRY50-8000-4，8000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-8000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
 
-## /news/process/process-anodizing-6095-8777.html
-- title（34）：工业级电解整流电源 48V 3000A 铝型材氧化适用 - 整流电源
-- description（69）：工业级电解整流电源 48V 3000A 铝型材氧化适用：48 V / 3,000 A，标称 144 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 48V 3000A 铝型材氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-6095-8777.html
+## /products/crystal-growth/nh-cry200-100-6.html
+- title（44）：远程监控型蓝宝石生长整流电源 200V/100A 可定制｜NH-CRY200-100-6
+- description（135）：远程监控型蓝宝石生长整流电源 200V/100A 可定制：NH-CRY200-100-6，20.0 kW / 200.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：远程监控型蓝宝石生长整流电源 200V/100A 可定制（NH-CRY200-100-6，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-100-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：650；图片：6
 
-## /news/process/process-plating-4906-2889.html
-- title（35）：工业级水冷整流电源 60V 1500A 五金表面处理适用 - 整流电源
-- description（69）：工业级水冷整流电源 60V 1500A 五金表面处理适用：60 V / 1,500 A，标称 90 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 60V 1500A 五金表面处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-4906-2889.html
+## /products/crystal-growth/nh-cry36-4000-9.html
+- title（50）：36V/4000A 加热整流电源 IGBT水冷整流器 稳压稳流精度高｜NH-CRY36-4000-9
+- description（150）：36V/4000A 加热整流电源 IGBT水冷整流器 稳压稳流精度高：NH-CRY36-4000-9，144 kW / 36 V / 4000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V/4000A 加热整流电源 IGBT水冷整流器 稳压稳流精度高（NH-CRY36-4000-9，4000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-9.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：695；图片：6
 
-## /news/process/process-battery-4776-140.html
-- title（32）：工业级水冷整流电源 6V 1500A 连续铸锭适用 - 整流电源
-- description（64）：工业级水冷整流电源 6V 1500A 连续铸锭适用：6 V / 1,500 A，标称 9 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 6V 1500A 连续铸锭适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4776-140.html
+## /products/crystal-growth/nh-cry10-3000.html
+- title（41）：热压烧结双反星形整流电源柜 10V3000A 成套供货｜NH-CRY10-3000
+- description（126）：热压烧结双反星形整流电源柜 10V3000A 成套供货：NH-CRY10-3000，30 kW / 10 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结双反星形整流电源柜 10V3000A 成套供货（NH-CRY10-3000，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-3000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
 
-## /news/process/process-foil-1871-359.html
-- title（37）：极距与极板布置（高湿酸雾车间）对电解铜箔生箔的影响与参数设定 - 整流电源
-- description（85）：电解铜箔生箔 · 极距与极板布置（高湿酸雾车间）：13,100 A / 6 V（100 kW 单柜），按 327 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（高湿酸雾车间）对电解铜箔生箔的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1871-359.html
+## /products/crystal-growth/nh-cry30-5000.html
+- title（39）：碳化硅生长直流整流电源 30V5000A 水冷机型｜NH-CRY30-5000
+- description（125）：碳化硅生长直流整流电源 30V5000A 水冷机型：NH-CRY30-5000，150 kW / 30 V / 5000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长直流整流电源 30V5000A 水冷机型（NH-CRY30-5000，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
 
-## /news/process/process-battery-5863-2145.html
-- title（31）：工业级脉冲整流电源 60V 30A 轨道交通适用 - 整流电源
-- description（64）：工业级脉冲整流电源 60V 30A 轨道交通适用：60 V / 30 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 60V 30A 轨道交通适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5863-2145.html
+## /products/crystal-growth/nh-cry80-25000-23.html
+- title（55）：2000kW大功率石墨化电源 80V/25000A IGBT水冷 输出稳定｜NH-CRY80-25000-23
+- description（157）：2000kW大功率石墨化电源 80V/25000A IGBT水冷 输出稳定：NH-CRY80-25000-23，2000 kW / 80 V / 25000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：2000kW大功率石墨化电源 80V/25000A IGBT水冷 输出稳定（NH-CRY80-25000-23，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-23.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
 
-## /news/process/process-plating-2044-9980.html
-- title（37）：18V/3000A IGBT水冷直流电源在五金电镀的能效表现 - 整流电源
-- description（119）：五金电镀·18V/3000A IGBT水冷直流电源在五金电镀的能效表现：910 A / 12 V（15 kW 单柜），按 228 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/3000A IGBT水冷直流电源在五金电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2044-9980.html
+## /products/crystal-growth/nh-cry40-1000-2.html
+- title（42）：40V大电流真空烧结整流电源 1000A 高功率因数｜NH-CRY40-1000-2
+- description（127）：40V大电流真空烧结整流电源 1000A 高功率因数：NH-CRY40-1000-2，40 kW / 40 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V大电流真空烧结整流电源 1000A 高功率因数（NH-CRY40-1000-2，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-1000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
 
-## /news/process/process-pcb-4969-569.html
-- title（31）：工业级风冷整流电源 12V 100A 线路板适用 - 整流电源
-- description（65）：工业级风冷整流电源 12V 100A 线路板适用：12 V / 100 A，标称 1.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 12V 100A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-4969-569.html
+## /products/crystal-growth/nh-cry200-1000-8.html
+- title（44）：软启动型真空熔炼整流电源 200V/1000A 可定制｜NH-CRY200-1000-8
+- description（138）：软启动型真空熔炼整流电源 200V/1000A 可定制：NH-CRY200-1000-8，200.0 kW / 200.0 V / 1000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：软启动型真空熔炼整流电源 200V/1000A 可定制（NH-CRY200-1000-8，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：480；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
 
-## /news/process/process-battery-5540-835.html
-- title（31）：工业级模块化整流电源 380V 50A 机床适用 - 整流电源
-- description（63）：工业级模块化整流电源 380V 50A 机床适用：380 V / 50 A，标称 19 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 380V 50A 机床适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5540-835.html
+## /products/crystal-growth/nh-cry10-10000.html
+- title（44）：模块化并联型石墨化炉整流电源 10V/10000A 可定制｜NH-CRY10-10000
+- description（131）：模块化并联型石墨化炉整流电源 10V/10000A 可定制：NH-CRY10-10000，100 kW / 10 V / 10000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：模块化并联型石墨化炉整流电源 10V/10000A 可定制（NH-CRY10-10000，10000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-10000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
 
-## /news/process/process-chlor-1523-3833.html
-- title（35）：极距与极板布置（多槽并联产线）对氯碱电解的影响与参数设定 - 整流电源
-- description（101）：氯碱电解 · 极距与极板布置（多槽并联产线）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（多槽并联产线）对氯碱电解的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1523-3833.html
+## /products/crystal-growth/nh-cry50-2000-7.html
+- title（43）：真空熔炼直流整流电源 50V2000A 高功率因数机型｜NH-CRY50-2000-7
+- description（135）：真空熔炼直流整流电源 50V2000A 高功率因数机型：NH-CRY50-2000-7，100.0 kW / 50.0 V / 2000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼直流整流电源 50V2000A 高功率因数机型（NH-CRY50-2000-7，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-2000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
 
-## /news/process/process-cu-3141-887.html
-- title（31）：400V/12000A直流电源如何降低电解锌电耗 - 整流电源
-- description（111）：电解锌·400V/12000A直流电源如何降低电解锌电耗：66,200 A / 200 V（单柜 1000 kW × 14 台），按 147 m²、电流密度 400–500 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/12000A直流电源如何降低电解锌电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-3141-887.html
+## /products/crystal-growth/nh-cry20-8000-4.html
+- title（41）：20V大电流硅碳棒加热整流电源 8000A 低纹波｜NH-CRY20-8000-4
+- description（122）：20V大电流硅碳棒加热整流电源 8000A 低纹波：NH-CRY20-8000-4，160.0 kW / 20.0 V / 8000.0 A，6 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：20V大电流硅碳棒加热整流电源 8000A 低纹波（NH-CRY20-8000-4，8000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-8000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：623；图片：6
 
-## /news/process/process-cu-6136-7666.html
-- title（31）：工业级电解整流电源 72V 3000A 电解适用 - 整流电源
-- description（66）：工业级电解整流电源 72V 3000A 电解适用：72 V / 3,000 A，标称 216 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 72V 3000A 电解适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-6136-7666.html
+## /products/crystal-growth/nh-cry80-1000-11.html
+- title（44）：真空烧结整流电源 80kW 80V1000A 能量回馈｜NH-CRY80-1000-11
+- description（135）：真空烧结整流电源 80kW 80V1000A 能量回馈：NH-CRY80-1000-11，80.0 kW / 80.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结整流电源 80kW 80V1000A 能量回馈（NH-CRY80-1000-11，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-1000-11.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
 
-## /news/process/process-battery-4192-4295.html
-- title（32）：工业级可控硅整流电源 24V 20A 轨道交通适用 - 整流电源
-- description（65）：工业级可控硅整流电源 24V 20A 轨道交通适用：24 V / 20 A，标称 0.48 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 24V 20A 轨道交通适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4192-4295.html
+## /products/crystal-growth/nh-cry30-15000-7.html
+- title（48）：石墨加热稳流稳压双闭环整流电源柜 30V15000A 成套供货｜NH-CRY30-15000-7
+- description（142）：石墨加热稳流稳压双闭环整流电源柜 30V15000A 成套供货：NH-CRY30-15000-7，450.0 kW / 30.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热稳流稳压双闭环整流电源柜 30V15000A 成套供货（NH-CRY30-15000-7，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-15000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
 
-## /news/process/process-battery-6547-2697.html
-- title（30）：工业级充电整流电源 380V 30A 光伏适用 - 整流电源
-- description（65）：工业级充电整流电源 380V 30A 光伏适用：380 V / 30 A，标称 11.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 380V 30A 光伏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6547-2697.html
+## /products/crystal-growth/nh-cry80-500-4.html
+- title（35）：真空熔炼用80V500A有载调压整流电源｜NH-CRY80-500-4
+- description（125）：真空熔炼用80V500A有载调压整流电源：NH-CRY80-500-4，40.0 kW / 80.0 V / 500.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼用80V500A有载调压整流电源（NH-CRY80-500-4，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-500-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：634；图片：6
 
-## /news/process/process-ec-2509-8416.html
-- title（30）：24V/800A直流电源如何降低电催化氧化电耗 - 整流电源
-- description（103）：电催化氧化·24V/800A直流电源如何降低电催化氧化电耗：2,700 A / 60 V（200 kW 单柜），按 913 dm²、电流密度 10–50 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/800A直流电源如何降低电催化氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2509-8416.html
+## /products/crystal-growth/nh-cry40-20000.html
+- title（39）：40V20000A远程监控整流电源 石墨加热专用｜NH-CRY40-20000
+- description（127）：40V20000A远程监控整流电源 石墨加热专用：NH-CRY40-20000，800 kW / 40 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V20000A远程监控整流电源 石墨加热专用（NH-CRY40-20000，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-20000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-plating-1073-1753.html
-- title（27）：极距与极板布置对五金电镀的影响与参数设定 - 整流电源
-- description（74）：五金电镀 · 极距与极板布置：6,200 A / 12 V（75 kW 单柜），按 1541 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置对五金电镀的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1073-1753.html
+## /products/crystal-growth/nh-cry40-25000.html
+- title（38）：40V25000A 硅碳棒加热多路输出整流电源｜NH-CRY40-25000
+- description（127）：40V25000A 硅碳棒加热多路输出整流电源：NH-CRY40-25000，1000 kW / 40 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V25000A 硅碳棒加热多路输出整流电源（NH-CRY40-25000，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-25000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：453；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：644；图片：6
 
-## /news/process/process-anodizing-5766-749.html
-- title（31）：工业级脉冲整流电源 12V 30A 阳极氧化适用 - 整流电源
-- description（64）：工业级脉冲整流电源 12V 30A 阳极氧化适用：12 V / 30 A，标称 0.36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 12V 30A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-5766-749.html
+## /products/crystal-growth/nh-cry50-25000-5.html
+- title（47）：石墨加热整流电源 1250kW 50V25000A 有载调压｜NH-CRY50-25000-5
+- description（142）：石墨加热整流电源 1250kW 50V25000A 有载调压：NH-CRY50-25000-5，1250.0 kW / 50.0 V / 25000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热整流电源 1250kW 50V25000A 有载调压（NH-CRY50-25000-5，25000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-25000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
 
-## /news/process/process-pcb-1960-4416.html
-- title（30）：18V/800A整流电源如何降低PCB电镀电耗 - 整流电源
-- description（111）：PCB电镀·18V/800A整流电源如何降低PCB电镀电耗：140 A / 18 V（5 kW 单柜），按 40 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/800A整流电源如何降低PCB电镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1960-4416.html
+## /products/crystal-growth/nh-cry30-200.html
+- title（38）：电子束熔炼水冷整流电源柜 30V200A 成套供货｜NH-CRY30-200
+- description（121）：电子束熔炼水冷整流电源柜 30V200A 成套供货：NH-CRY30-200，6 kW / 30 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电子束熔炼水冷整流电源柜 30V200A 成套供货（NH-CRY30-200，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-200.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：445；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
 
-## /news/process/process-anodizing-4547-7233.html
-- title（36）：工业级大功率整流电源 110V 3000A 铝型材氧化适用 - 整流电源
-- description（72）：工业级大功率整流电源 110V 3000A 铝型材氧化适用：110 V / 3,000 A，标称 330 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 110V 3000A 铝型材氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4547-7233.html
+## /products/crystal-growth/nh-cry30-500-4.html
+- title（37）：30V500A 单晶硅生长模块化并联整流电源｜NH-CRY30-500-4
+- description（121）：30V500A 单晶硅生长模块化并联整流电源：NH-CRY30-500-4，15 kW / 30 V / 500 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：30V500A 单晶硅生长模块化并联整流电源（NH-CRY30-500-4，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-500-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：477；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-battery-5631-5037.html
-- title（32）：工业级稳压整流电源 48V 150A 感应加热适用 - 整流电源
-- description（66）：工业级稳压整流电源 48V 150A 感应加热适用：48 V / 150 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 48V 150A 感应加热适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5631-5037.html
+## /products/crystal-growth/nh-cry30-25000.html
+- title（40）：以太网通讯整流电源 石墨加热用 30V25000A｜NH-CRY30-25000
+- description（128）：以太网通讯整流电源 石墨加热用 30V25000A：NH-CRY30-25000，750 kW / 30 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：以太网通讯整流电源 石墨加热用 30V25000A（NH-CRY30-25000，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-25000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
 
-## /news/process/process-h2-1543-2532.html
-- title（44）：水电解制氢中的槽电压构成与压降分配（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（105）：水电解制氢 · 槽电压构成与压降分配（多槽并联产线）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢中的槽电压构成与压降分配（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1543-2532.html
+## /products/crystal-growth/nh-cry100-1000-11.html
+- title（48）：高精度恒流型蓝宝石生长整流电源 100V/1000A 可定制｜NH-CRY100-1000-11
+- description（141）：高精度恒流型蓝宝石生长整流电源 100V/1000A 可定制：NH-CRY100-1000-11，100.0 kW / 100.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：高精度恒流型蓝宝石生长整流电源 100V/1000A 可定制（NH-CRY100-1000-11，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-11.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
 
-## /news/process/process-plating-4703-4371.html
-- title（35）：工业级智能整流电源 110V 150A 五金表面处理适用 - 整流电源
-- description（71）：工业级智能整流电源 110V 150A 五金表面处理适用：110 V / 150 A，标称 16.50 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 110V 150A 五金表面处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-4703-4371.html
+## /products/crystal-growth/nh-cry80-25000-5.html
+- title（54）：80V/25000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高｜NH-CRY80-25000-5
+- description（156）：80V/25000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高：NH-CRY80-25000-5，2000 kW / 80 V / 25000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80V/25000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高（NH-CRY80-25000-5，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：712；图片：6
 
-## /news/process/process-plating-3088-447.html
-- title（33）：12V/1000A 脉冲整流装置在电解退镀的能效表现 - 整流电源
-- description（102）：电解退镀·12V/1000A 脉冲整流装置在电解退镀的能效表现：4,100 A / 12 V（50 kW 单柜），按 636 dm²、电流密度 3–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/1000A 脉冲整流装置在电解退镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3088-447.html
+## /products/crystal-growth/nh-cry600-200-8.html
+- title（37）：600V200A 晶体生长无级调压整流电源｜NH-CRY600-200-8
+- description（129）：600V200A 晶体生长无级调压整流电源：NH-CRY600-200-8，120.0 kW / 600.0 V / 200.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：600V200A 晶体生长无级调压整流电源（NH-CRY600-200-8，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-200-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
 
-## /news/process/process-pcb-4342-1038.html
-- title（32）：工业级可控硅整流电源 380V 50A 线路板适用 - 整流电源
-- description（64）：工业级可控硅整流电源 380V 50A 线路板适用：380 V / 50 A，标称 19 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 380V 50A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-4342-1038.html
+## /products/crystal-growth/nh-cry80-500-5.html
+- title（38）：80V500A 碳化硅生长过流过压保护整流电源｜NH-CRY80-500-5
+- description（128）：80V500A 碳化硅生长过流过压保护整流电源：NH-CRY80-500-5，40.0 kW / 80.0 V / 500.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80V500A 碳化硅生长过流过压保护整流电源（NH-CRY80-500-5，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-500-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：641；图片：6
 
-## /news/process/process-battery-6376-140.html
-- title（31）：工业级充电整流电源 12V 100A 充电站适用 - 整流电源
-- description（65）：工业级充电整流电源 12V 100A 充电站适用：12 V / 100 A，标称 1.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 12V 100A 充电站适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6376-140.html
+## /products/crystal-growth/nh-cry200-5000.html
+- title（39）：200V5000A 多晶硅还原以太网通讯整流电源｜NH-CRY200-5000
+- description（128）：200V5000A 多晶硅还原以太网通讯整流电源：NH-CRY200-5000，1000 kW / 200 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：200V5000A 多晶硅还原以太网通讯整流电源（NH-CRY200-5000，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-5000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
 
-## /news/process/page-11.html
-- title（26）：工艺与标准（795 篇） - 第11页 - 能华机电
-- description（79）：按行业整理的工艺与标准，含参数表与验收指标。 第 11 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 11 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-11.html
+## /products/crystal-growth/nh-cry100-15000.html
+- title（47）：恒压恒流可调型石墨加热整流电源 100V/15000A 可定制｜NH-CRY100-15000
+- description（137）：恒压恒流可调型石墨加热整流电源 100V/15000A 可定制：NH-CRY100-15000，1500 kW / 100 V / 15000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：恒压恒流可调型石墨加热整流电源 100V/15000A 可定制（NH-CRY100-15000，15000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-17.html
+- title（56）：1800kW 可控硅直流电源 石墨化电源 60V/30000A 连续满载运行｜NH-CRY60-30000-17
+- description（145）：1800kW 可控硅直流电源 石墨化电源 60V/30000A 连续满载运行：NH-CRY60-30000-17，1800 kW / 60 V / 30000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1800kW 可控硅直流电源 石墨化电源 60V/30000A 连续满载运行（NH-CRY60-30000-17，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-25.html
+- title（44）：柜式型真空烧结整流电源 80V/25000A 可定制｜NH-CRY80-25000-25
+- description（139）：柜式型真空烧结整流电源 80V/25000A 可定制：NH-CRY80-25000-25，2000.0 kW / 80.0 V / 25000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：柜式型真空烧结整流电源 80V/25000A 可定制（NH-CRY80-25000-25，25000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：632；图片：6
+
+## /products/crystal-growth/nh-cry50-3000-12.html
+- title（42）：多晶硅还原专用远程监控整流电源 50V/3000A｜NH-CRY50-3000-12
+- description（134）：多晶硅还原专用远程监控整流电源 50V/3000A：NH-CRY50-3000-12，150.0 kW / 50.0 V / 3000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原专用远程监控整流电源 50V/3000A（NH-CRY50-3000-12，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：631；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-14.html
+- title（47）：石墨化电源 60V/30000A 1800kW 可控硅机型｜NH-CRY60-30000-14
+- description（136）：石墨化电源 60V/30000A 1800kW 可控硅机型：NH-CRY60-30000-14，1800 kW / 60 V / 30000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化电源 60V/30000A 1800kW 可控硅机型（NH-CRY60-30000-14，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
+
+## /products/crystal-growth/nh-cry600-3000-2.html
+- title（49）：蓝宝石生长整流电源 1800kW 600V3000A 高功率因数｜NH-CRY600-3000-2
+- description（138）：蓝宝石生长整流电源 1800kW 600V3000A 高功率因数：NH-CRY600-3000-2，1800 kW / 600 V / 3000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长整流电源 1800kW 600V3000A 高功率因数（NH-CRY600-3000-2，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
+
+## /products/crystal-growth/nh-cry400-1000-11.html
+- title（48）：过流过压保护型真空熔炼整流电源 400V/1000A 可定制｜NH-CRY400-1000-11
+- description（142）：过流过压保护型真空熔炼整流电源 400V/1000A 可定制：NH-CRY400-1000-11，400.0 kW / 400.0 V / 1000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：过流过压保护型真空熔炼整流电源 400V/1000A 可定制（NH-CRY400-1000-11，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-1000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/crystal-growth/nh-cry80-100-4.html
+- title（36）：碳化硅生长用80V100A远程监控整流电源｜NH-CRY80-100-4
+- description（119）：碳化硅生长用80V100A远程监控整流电源：NH-CRY80-100-4，8 kW / 80 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长用80V100A远程监控整流电源（NH-CRY80-100-4，100A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：642；图片：6
+
+## /products/crystal-growth/nh-cry600-100-5.html
+- title（45）：PLC控制型碳化硅生长整流电源 600V/100A 可定制｜NH-CRY600-100-5
+- description（136）：PLC控制型碳化硅生长整流电源 600V/100A 可定制：NH-CRY600-100-5，60.0 kW / 600.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：PLC控制型碳化硅生长整流电源 600V/100A 可定制（NH-CRY600-100-5，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/crystal-growth/nh-cry40-20000-5.html
+- title（45）：40V20000AModbus通讯整流电源 真空烧结专用｜NH-CRY40-20000-5
+- description（139）：40V20000AModbus通讯整流电源 真空烧结专用：NH-CRY40-20000-5，800.0 kW / 40.0 V / 20000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V20000AModbus通讯整流电源 真空烧结专用（NH-CRY40-20000-5，20000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-20000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：628；图片：6
+
+## /products/crystal-growth/nh-cry400-500-3.html
+- title（39）：单晶硅生长用400V500A高功率因数整流电源｜NH-CRY400-500-3
+- description（126）：单晶硅生长用400V500A高功率因数整流电源：NH-CRY400-500-3，200 kW / 400 V / 500 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长用400V500A高功率因数整流电源（NH-CRY400-500-3，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：642；图片：6
+
+## /products/crystal-growth/nh-cry80-200-6.html
+- title（40）：过流过压保护整流电源 多晶硅还原用 80V200A｜NH-CRY80-200-6
+- description（124）：过流过压保护整流电源 多晶硅还原用 80V200A：NH-CRY80-200-6，16 kW / 80 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：过流过压保护整流电源 多晶硅还原用 80V200A（NH-CRY80-200-6，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
+
+## /products/crystal-growth/nh-cry400-3000-8.html
+- title（42）：400V大电流单晶硅生长整流电源 3000A 风冷｜NH-CRY400-3000-8
+- description（137）：400V大电流单晶硅生长整流电源 3000A 风冷：NH-CRY400-3000-8，1200.0 kW / 400.0 V / 3000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V大电流单晶硅生长整流电源 3000A 风冷（NH-CRY400-3000-8，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-6.html
+- title（39）：1kV100A软启动整流电源 多晶硅还原专用｜NH-CRY1000-100-6
+- description（126）：1kV100A软启动整流电源 多晶硅还原专用：NH-CRY1000-100-6，100 kW / 1000 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1kV100A软启动整流电源 多晶硅还原专用（NH-CRY1000-100-6，100A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/crystal-growth/nh-cry400-1000-2.html
+- title（45）：400V大电流电子束熔炼整流电源 1000A 触摸屏控制｜NH-CRY400-1000-2
+- description（133）：400V大电流电子束熔炼整流电源 1000A 触摸屏控制：NH-CRY400-1000-2，400 kW / 400 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V大电流电子束熔炼整流电源 1000A 触摸屏控制（NH-CRY400-1000-2，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
+
+## /products/crystal-growth/nh-cry400-150-16.html
+- title（51）：电阻加热直流电源 400V/150A IGBT水冷 三相380V进线｜NH-CRY400-150-16
+- description（150）：电阻加热直流电源 400V/150A IGBT水冷 三相380V进线：NH-CRY400-150-16，60 kW / 400 V / 150 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电阻加热直流电源 400V/150A IGBT水冷 三相380V进线（NH-CRY400-150-16，150A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：698；图片：6
+
+## /products/crystal-growth/nh-cry36-4000-2.html
+- title（51）：36V/4000A 144kW 单晶炉电源 温控风冷散热 水冷风冷可选｜NH-CRY36-4000-2
+- description（151）：36V/4000A 144kW 单晶炉电源 温控风冷散热 水冷风冷可选：NH-CRY36-4000-2，144 kW / 36 V / 4000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V/4000A 144kW 单晶炉电源 温控风冷散热 水冷风冷可选（NH-CRY36-4000-2，4000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：694；图片：6
+
+## /products/crystal-growth/nh-cry1000-2000-4.html
+- title（45）：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货｜NH-CRY1000-2000-4
+- description（141）：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货：NH-CRY1000-2000-4，2000.0 kW / 1000.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货（NH-CRY1000-2000-4，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-18.html
+- title（39）：软启动整流电源 真空熔炼用 1kV100A｜NH-CRY1000-100-18
+- description（132）：软启动整流电源 真空熔炼用 1kV100A：NH-CRY1000-100-18，100.0 kW / 1000.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：软启动整流电源 真空熔炼用 1kV100A（NH-CRY1000-100-18，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：644；图片：6
+
+## /products/crystal-growth/nh-cry40-5000-5.html
+- title（39）：40V大电流石墨化炉整流电源 5000A 可逆｜NH-CRY40-5000-5
+- description（132）：40V大电流石墨化炉整流电源 5000A 可逆：NH-CRY40-5000-5，200.0 kW / 40.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V大电流石墨化炉整流电源 5000A 可逆（NH-CRY40-5000-5，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-5000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/crystal-growth/nh-cry1000-1000-3.html
+- title（42）：1kV1000A自动换向整流电源 蓝宝石生长专用｜NH-CRY1000-1000-3
+- description（132）：1kV1000A自动换向整流电源 蓝宝石生长专用：NH-CRY1000-1000-3，1000 kW / 1000 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1kV1000A自动换向整流电源 蓝宝石生长专用（NH-CRY1000-1000-3，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：638；图片：6
+
+## /products/crystal-growth/nh-cry200-2000-2.html
+- title（41）：单晶硅生长专用风冷整流电源 200V/2000A｜NH-CRY200-2000-2
+- description（129）：单晶硅生长专用风冷整流电源 200V/2000A：NH-CRY200-2000-2，400 kW / 200 V / 2000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长专用风冷整流电源 200V/2000A（NH-CRY200-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：650；图片：6
+
+## /products/crystal-growth/nh-cry100-20000-7.html
+- title（56）：100V/20000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高｜NH-CRY100-20000-7
+- description（159）：100V/20000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高：NH-CRY100-20000-7，2000 kW / 100 V / 20000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V/20000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高（NH-CRY100-20000-7，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：688；图片：6
+
+## /products/crystal-growth/nh-cry30-500-3.html
+- title（41）：远程监控型晶体生长整流电源 30V/500A 可定制｜NH-CRY30-500-3
+- description（125）：远程监控型晶体生长整流电源 30V/500A 可定制：NH-CRY30-500-3，15 kW / 30 V / 500 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：远程监控型晶体生长整流电源 30V/500A 可定制（NH-CRY30-500-3，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/crystal-growth/nh-cry400-150-15.html
+- title（48）：60kW大功率电加热电源 400V/150A 可控硅 输出稳定｜NH-CRY400-150-15
+- description（133）：60kW大功率电加热电源 400V/150A 可控硅 输出稳定：NH-CRY400-150-15，60 kW / 400 V / 150 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：60kW大功率电加热电源 400V/150A 可控硅 输出稳定（NH-CRY400-150-15，150A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/crystal-growth/nh-cry40-15000-3.html
+- title（45）：真空烧结直流整流电源 40V15000A 全封闭防腐机型｜NH-CRY40-15000-3
+- description（139）：真空烧结直流整流电源 40V15000A 全封闭防腐机型：NH-CRY40-15000-3，600.0 kW / 40.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结直流整流电源 40V15000A 全封闭防腐机型（NH-CRY40-15000-3，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-15000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/crystal-growth/nh-cry50-1000-14.html
+- title（43）：真空熔炼整流电源 50kW 50V1000A 可控硅｜NH-CRY50-1000-14
+- description（134）：真空熔炼整流电源 50kW 50V1000A 可控硅：NH-CRY50-1000-14，50.0 kW / 50.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼整流电源 50kW 50V1000A 可控硅（NH-CRY50-1000-14，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/crystal-growth/nh-cry60-2000-2.html
+- title（38）：真空烧结专用柜式整流电源 60V/2000A｜NH-CRY60-2000-2
+- description（124）：真空烧结专用柜式整流电源 60V/2000A：NH-CRY60-2000-2，120 kW / 60 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结专用柜式整流电源 60V/2000A（NH-CRY60-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-3.html
+- title（48）：石墨化炉整流柜 60V/30000A 可控硅 三相380V进线｜NH-CRY60-30000-3
+- description（137）：石墨化炉整流柜 60V/30000A 可控硅 三相380V进线：NH-CRY60-30000-3，1800 kW / 60 V / 30000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉整流柜 60V/30000A 可控硅 三相380V进线（NH-CRY60-30000-3，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：666；图片：6
+
+## /products/crystal-growth/nh-cry30-2000-6.html
+- title（40）：热压烧结工艺30V2000A多路输出整流电源装置｜NH-CRY30-2000-6
+- description（131）：热压烧结工艺30V2000A多路输出整流电源装置：NH-CRY30-2000-6，60.0 kW / 30.0 V / 2000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结工艺30V2000A多路输出整流电源装置（NH-CRY30-2000-6，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：644；图片：6
+
+## /products/crystal-growth/nh-cry20-3000-4.html
+- title（42）：真空烧结数字化整流电源柜 20V3000A 成套供货｜NH-CRY20-3000-4
+- description（127）：真空烧结数字化整流电源柜 20V3000A 成套供货：NH-CRY20-3000-4，60 kW / 20 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结数字化整流电源柜 20V3000A 成套供货（NH-CRY20-3000-4，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-3000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/crystal-growth/nh-cry10-2000-11.html
+- title（44）：能量回馈型石墨加热整流电源 10V/2000A 可定制｜NH-CRY10-2000-11
+- description（135）：能量回馈型石墨加热整流电源 10V/2000A 可定制：NH-CRY10-2000-11，20.0 kW / 10.0 V / 2000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：能量回馈型石墨加热整流电源 10V/2000A 可定制（NH-CRY10-2000-11，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
+
+## /products/crystal-growth/nh-cry1000-500.html
+- title（36）：单晶硅生长用1kV500A无级调压整流电源｜NH-CRY1000-500
+- description（124）：单晶硅生长用1kV500A无级调压整流电源：NH-CRY1000-500，500 kW / 1000 V / 500 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长用1kV500A无级调压整流电源（NH-CRY1000-500，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：640；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-2.html
+- title（43）：柜式型真空烧结整流电源 80V/25000A 可定制｜NH-CRY80-25000-2
+- description（132）：柜式型真空烧结整流电源 80V/25000A 可定制：NH-CRY80-25000-2，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：柜式型真空烧结整流电源 80V/25000A 可定制（NH-CRY80-25000-2，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
+
+## /products/crystal-growth/nh-cry400-200.html
+- title（36）：水冷整流电源 碳化硅生长用 400V200A｜NH-CRY400-200
+- description（121）：水冷整流电源 碳化硅生长用 400V200A：NH-CRY400-200，80 kW / 400 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：水冷整流电源 碳化硅生长用 400V200A（NH-CRY400-200，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
+
+## /products/crystal-growth/nh-cry50-5000-5.html
+- title（42）：多晶硅还原工艺50V5000AN+1冗余整流电源装置｜NH-CRY50-5000-5
+- description（135）：多晶硅还原工艺50V5000AN+1冗余整流电源装置：NH-CRY50-5000-5，250.0 kW / 50.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原工艺50V5000AN+1冗余整流电源装置（NH-CRY50-5000-5，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：628；图片：6
+
+## /products/crystal-growth/nh-cry30-15000-8.html
+- title（46）：热压烧结高精度恒流整流电源柜 30V15000A 成套供货｜NH-CRY30-15000-8
+- description（140）：热压烧结高精度恒流整流电源柜 30V15000A 成套供货：NH-CRY30-15000-8，450.0 kW / 30.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结高精度恒流整流电源柜 30V15000A 成套供货（NH-CRY30-15000-8，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-15000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/crystal-growth/nh-cry60-3000.html
+- title（39）：热压烧结工艺60V3000A高精度恒流整流电源装置｜NH-CRY60-3000
+- description（125）：热压烧结工艺60V3000A高精度恒流整流电源装置：NH-CRY60-3000，180 kW / 60 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结工艺60V3000A高精度恒流整流电源装置（NH-CRY60-3000，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：639；图片：6
+
+## /products/crystal-growth/nh-cry80-1000-9.html
+- title（42）：蓝宝石生长专用高精度恒流整流电源 80V/1000A｜NH-CRY80-1000-9
+- description（133）：蓝宝石生长专用高精度恒流整流电源 80V/1000A：NH-CRY80-1000-9，80.0 kW / 80.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长专用高精度恒流整流电源 80V/1000A（NH-CRY80-1000-9，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-1000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：641；图片：6
+
+## /products/crystal-growth/nh-cry10-10-3.html
+- title（39）：10V2000AIGBT逆变整流电源 石墨化炉专用｜NH-CRY10-10-3
+- description（137）：10V2000AIGBT逆变整流电源 石墨化炉专用：NH-CRY10-10-3，0.1 kW / 10 V / 10 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V2000AIGBT逆变整流电源 石墨化炉专用（NH-CRY10-10-3，10A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/crystal-growth/nh-cry50-3000-17.html
+- title（47）：硅碳棒加热整流电源 150kW 50V3000A PLC控制｜NH-CRY50-3000-17
+- description（139）：硅碳棒加热整流电源 150kW 50V3000A PLC控制：NH-CRY50-3000-17，150.0 kW / 50.0 V / 3000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热整流电源 150kW 50V3000A PLC控制（NH-CRY50-3000-17，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/crystal-growth/nh-cry80-8000-6.html
+- title（43）：热压烧结直流整流电源 80V8000A PWM斩波机型｜NH-CRY80-8000-6
+- description（136）：热压烧结直流整流电源 80V8000A PWM斩波机型：NH-CRY80-8000-6，640.0 kW / 80.0 V / 8000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结直流整流电源 80V8000A PWM斩波机型（NH-CRY80-8000-6，8000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-8000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/crystal-growth/nh-cry60-10.html
+- title（37）：60V20000APWM斩波整流电源 热压烧结专用｜NH-CRY60-10
+- description（121）：60V20000APWM斩波整流电源 热压烧结专用：NH-CRY60-10，0.6 kW / 60 V / 10 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：60V20000APWM斩波整流电源 热压烧结专用（NH-CRY60-10，10A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：640；图片：6
+
+## /products/crystal-growth/nh-cry30-3000-6.html
+- title（44）：30V大电流热压烧结整流电源 3000A RS485通讯｜NH-CRY30-3000-6
+- description（129）：30V大电流热压烧结整流电源 3000A RS485通讯：NH-CRY30-3000-6，90 kW / 30 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：30V大电流热压烧结整流电源 3000A RS485通讯（NH-CRY30-3000-6，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-3000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：666；图片：6
+
+## /products/crystal-growth/nh-cry200-5000-4.html
+- title（46）：自动换向型碳化硅生长整流电源 200V/5000A 可定制｜NH-CRY200-5000-4
+- description（135）：自动换向型碳化硅生长整流电源 200V/5000A 可定制：NH-CRY200-5000-4，1000 kW / 200 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：自动换向型碳化硅生长整流电源 200V/5000A 可定制（NH-CRY200-5000-4，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-5000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：654；图片：6
+
+## /products/crystal-growth/nh-cry400-2000-2.html
+- title（44）：400V大电流晶体生长整流电源 2000A 宽范围输入｜NH-CRY400-2000-2
+- description（132）：400V大电流晶体生长整流电源 2000A 宽范围输入：NH-CRY400-2000-2，800 kW / 400 V / 2000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V大电流晶体生长整流电源 2000A 宽范围输入（NH-CRY400-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
+
+## /products/crystal-growth/nh-cry600-10-2.html
+- title（44）：600V1000AModbus通讯整流电源 单晶硅生长专用｜NH-CRY600-10-2
+- description（127）：600V1000AModbus通讯整流电源 单晶硅生长专用：NH-CRY600-10-2，6 kW / 600 V / 10 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：600V1000AModbus通讯整流电源 单晶硅生长专用（NH-CRY600-10-2，10A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
+
+## /products/crystal-growth/nh-cry40-15000-4.html
+- title（39）：石墨加热用40V15000A远程监控整流电源｜NH-CRY40-15000-4
+- description（133）：石墨加热用40V15000A远程监控整流电源：NH-CRY40-15000-4，600.0 kW / 40.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热用40V15000A远程监控整流电源（NH-CRY40-15000-4，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-15000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/crystal-growth/nh-cry1000-1000-2.html
+- title（44）：电子束熔炼专用宽范围输入整流电源 1kV/1000A｜NH-CRY1000-1000-2
+- description（134）：电子束熔炼专用宽范围输入整流电源 1kV/1000A：NH-CRY1000-1000-2，1000 kW / 1000 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电子束熔炼专用宽范围输入整流电源 1kV/1000A（NH-CRY1000-1000-2，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：641；图片：6
+
+## /products/crystal-growth/nh-cry40-10-2.html
+- title（42）：40V20000AModbus通讯整流电源 真空烧结专用｜NH-CRY40-10-2
+- description（126）：40V20000AModbus通讯整流电源 真空烧结专用：NH-CRY40-10-2，0.4 kW / 40 V / 10 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V20000AModbus通讯整流电源 真空烧结专用（NH-CRY40-10-2，10A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/crystal-growth/nh-cry20-10000-2.html
+- title（45）：热压烧结智能温控整流电源柜 20V10000A 成套供货｜NH-CRY20-10000-2
+- description（139）：热压烧结智能温控整流电源柜 20V10000A 成套供货：NH-CRY20-10000-2，200.0 kW / 20.0 V / 10000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结智能温控整流电源柜 20V10000A 成套供货（NH-CRY20-10000-2，10000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-10000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
+
+## /products/crystal-growth/nh-cry100-8000-4.html
+- title（43）：过流过压保护整流电源 真空烧结用 100V8000A｜NH-CRY100-8000-4
+- description（137）：过流过压保护整流电源 真空烧结用 100V8000A：NH-CRY100-8000-4，800.0 kW / 100.0 V / 8000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：过流过压保护整流电源 真空烧结用 100V8000A（NH-CRY100-8000-4，8000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-8000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/crystal-growth/nh-cry400-500-7.html
+- title（39）：单晶硅生长用400V500A高功率因数整流电源｜NH-CRY400-500-7
+- description（132）：单晶硅生长用400V500A高功率因数整流电源：NH-CRY400-500-7，200.0 kW / 400.0 V / 500.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长用400V500A高功率因数整流电源（NH-CRY400-500-7，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
+
+## /products/crystal-growth/nh-cry10-3000-3.html
+- title（44）：10V大电流硅碳棒加热整流电源 3000A 恒压恒流可调｜NH-CRY10-3000-3
+- description（129）：10V大电流硅碳棒加热整流电源 3000A 恒压恒流可调：NH-CRY10-3000-3，30 kW / 10 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V大电流硅碳棒加热整流电源 3000A 恒压恒流可调（NH-CRY10-3000-3，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
+## /products/crystal-growth/nh-cry50-5000-6.html
+- title（40）：硅碳棒加热专用可编程整流电源 50V/5000A｜NH-CRY50-5000-6
+- description（133）：硅碳棒加热专用可编程整流电源 50V/5000A：NH-CRY50-5000-6，250.0 kW / 50.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热专用可编程整流电源 50V/5000A（NH-CRY50-5000-6，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
+
+## /products/crystal-growth/nh-cry30-5000-16.html
+- title（44）：双极性型蓝宝石生长整流电源 30V/5000A 可定制｜NH-CRY30-5000-16
+- description（136）：双极性型蓝宝石生长整流电源 30V/5000A 可定制：NH-CRY30-5000-16，150.0 kW / 30.0 V / 5000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：双极性型蓝宝石生长整流电源 30V/5000A 可定制（NH-CRY30-5000-16，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/crystal-growth/page-3.html
+- title（43）：晶体生长与高温材料整流电源（820 个型号） - 第3页 - 济南能华机电设备有限公司
+- description（123）：第 3 页。单晶硅、多晶硅、蓝宝石、碳化硅生长与石墨化、烧结、熔炼等高温工艺供电，低纹波、高可靠。整流电源按功率与电压档预配置，参数逐台标注。 共 820 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：晶体生长与高温材料整流电源（820 个型号）（第 3 页）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：830；图片：3
+- 词数：1116；图片：51
 
-## /news/process/process-anodizing-3816-9645.html
-- title（33）：20V/6000A直流电源如何降低铝型材阳极氧化电耗 - 整流电源
-- description（105）：铝型材阳极氧化·20V/6000A直流电源如何降低铝型材阳极氧化电耗：180 A / 18 V（5 kW 单柜），按 122 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：20V/6000A直流电源如何降低铝型材阳极氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3816-9645.html
+## /products/crystal-growth/nh-cry80-200-4.html
+- title（42）：远程监控型多晶硅还原整流电源 80V/200A 可定制｜NH-CRY80-200-4
+- description（126）：远程监控型多晶硅还原整流电源 80V/200A 可定制：NH-CRY80-200-4，16 kW / 80 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：远程监控型多晶硅还原整流电源 80V/200A 可定制（NH-CRY80-200-4，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
 
-## /news/process/process-plating-1068-2457.html
-- title（35）：五金电镀中的槽电压构成与压降分配：工艺窗口与电源参数匹配 - 整流电源
-- description（77）：五金电镀 · 槽电压构成与压降分配：5,400 A / 12 V（75 kW 单柜），按 1356 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：五金电镀中的槽电压构成与压降分配：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1068-2457.html
+## /products/crystal-growth/nh-cry100-500-2.html
+- title（44）：多晶硅还原整流电源 50kW 100V500A 智能温控｜NH-CRY100-500-2
+- description（129）：多晶硅还原整流电源 50kW 100V500A 智能温控：NH-CRY100-500-2，50 kW / 100 V / 500 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原整流电源 50kW 100V500A 智能温控（NH-CRY100-500-2，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-500-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：454；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
 
-## /news/process/process-plating-5165-3201.html
-- title（29）：工业级三相整流电源 12V 30A 电镀适用 - 整流电源
-- description（62）：工业级三相整流电源 12V 30A 电镀适用：12 V / 30 A，标称 0.36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 12V 30A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5165-3201.html
+## /products/crystal-growth/nh-cry200-200-2.html
+- title（40）：全封闭防腐整流电源 真空熔炼用 200V200A｜NH-CRY200-200-2
+- description（125）：全封闭防腐整流电源 真空熔炼用 200V200A：NH-CRY200-200-2，40 kW / 200 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：全封闭防腐整流电源 真空熔炼用 200V200A（NH-CRY200-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-200-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：465；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
 
-## /news/process/process-foil-3752-6704.html
-- title（31）：12V/15000A整流电源如何降低铜箔电解电耗 - 整流电源
-- description（102）：铜箔电解·12V/15000A整流电源如何降低铜箔电解电耗：16,200 A / 6 V（100 kW 单柜），按 404 dm²、电流密度 30–50 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/15000A整流电源如何降低铜箔电解电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-3752-6704.html
+## /products/crystal-growth/nh-cry36-4000-7.html
+- title（48）：单晶炉加热IGBT水冷直流电源 36V/4000A 可编程工艺段｜NH-CRY36-4000-7
+- description（148）：单晶炉加热IGBT水冷直流电源 36V/4000A 可编程工艺段：NH-CRY36-4000-7，144 kW / 36 V / 4000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶炉加热IGBT水冷直流电源 36V/4000A 可编程工艺段（NH-CRY36-4000-7，4000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：684；图片：6
 
-## /news/process/process-battery-1659-4726.html
-- title（41）：整流余量与电网谐波（多槽并联产线）对电池化成与充放电的影响与参数设定 - 整流电源
-- description（85）：电池化成与充放电 · 整流余量与电网谐波（多槽并联产线）：370 A / 300 V（150 kW 单柜），按 45 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波（多槽并联产线）对电池化成与充放电的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1659-4726.html
+## /products/crystal-growth/nh-cry40-5000-2.html
+- title（39）：40V大电流石墨化炉整流电源 5000A 可逆｜NH-CRY40-5000-2
+- description（126）：40V大电流石墨化炉整流电源 5000A 可逆：NH-CRY40-5000-2，200 kW / 40 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V大电流石墨化炉整流电源 5000A 可逆（NH-CRY40-5000-2，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-5000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
 
-## /news/process/process-battery-5043-2139.html
-- title（30）：工业级风冷整流电源 60V 30A 直流屏适用 - 整流电源
-- description（63）：工业级风冷整流电源 60V 30A 直流屏适用：60 V / 30 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 60V 30A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5043-2139.html
+## /products/crystal-growth/nh-cry100-2000-11.html
+- title（47）：双反星形型碳化硅生长整流电源 100V/2000A 可定制｜NH-CRY100-2000-11
+- description（141）：双反星形型碳化硅生长整流电源 100V/2000A 可定制：NH-CRY100-2000-11，200.0 kW / 100.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：双反星形型碳化硅生长整流电源 100V/2000A 可定制（NH-CRY100-2000-11，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-11.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：482；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
 
-## /news/process/process-anodizing-1811-359.html
-- title（43）：铝型材阳极氧化中的极距与极板布置（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（84）：铝型材阳极氧化 · 极距与极板布置（高湿酸雾车间）：1,400 A / 18 V（30 kW 单柜），按 907 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝型材阳极氧化中的极距与极板布置（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1811-359.html
+## /products/crystal-growth/nh-cry100-20000-10.html
+- title（56）：100V/20000A 石墨化整流电源 IGBT水冷整流装置 过流过压保护｜NH-CRY100-20000-10
+- description（159）：100V/20000A 石墨化整流电源 IGBT水冷整流装置 过流过压保护：NH-CRY100-20000-10，2000 kW / 100 V / 20000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V/20000A 石墨化整流电源 IGBT水冷整流装置 过流过压保护（NH-CRY100-20000-10，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：697；图片：6
 
-## /news/process/process-foil-1443-9439.html
-- title（40）：槽电压构成与压降分配（老整流柜改造）对电解铜箔生箔的影响与参数设定 - 整流电源
-- description（88）：电解铜箔生箔 · 槽电压构成与压降分配（老整流柜改造）：19,600 A / 6 V（150 kW 单柜），按 491 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配（老整流柜改造）对电解铜箔生箔的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1443-9439.html
+## /products/crystal-growth/nh-cry400-1000-5.html
+- title（39）：400V1000A 真空熔炼远程监控整流电源｜NH-CRY400-1000-5
+- description（127）：400V1000A 真空熔炼远程监控整流电源：NH-CRY400-1000-5，400 kW / 400 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V1000A 真空熔炼远程监控整流电源（NH-CRY400-1000-5，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-1000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
 
-## /news/process/process-chlor-4432-9596.html
-- title（34）：工业级大功率整流电源 48V 3000A 氯碱化工适用 - 整流电源
-- description（69）：工业级大功率整流电源 48V 3000A 氯碱化工适用：48 V / 3,000 A，标称 144 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 48V 3000A 氯碱化工适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-4432-9596.html
+## /products/crystal-growth/nh-cry50-3000-9.html
+- title（41）：蓝宝石生长工艺50V3000A远程监控整流电源装置｜NH-CRY50-3000-9
+- description（127）：蓝宝石生长工艺50V3000A远程监控整流电源装置：NH-CRY50-3000-9，150 kW / 50 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长工艺50V3000A远程监控整流电源装置（NH-CRY50-3000-9，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-9.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：480；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-plating-2191-5187.html
-- title（37）：18V/2000A IGBT水冷整流装置在塑料电镀的能效表现 - 整流电源
-- description（123）：塑料电镀·18V/2000A IGBT水冷整流装置在塑料电镀的能效表现：5,500 A / 12 V（75 kW 单柜），按 2727 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/2000A IGBT水冷整流装置在塑料电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2191-5187.html
+## /products/crystal-growth/nh-cry80-200.html
+- title（35）：高效率整流电源 单晶硅生长用 80V200A｜NH-CRY80-200
+- description（119）：高效率整流电源 单晶硅生长用 80V200A：NH-CRY80-200，16 kW / 80 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：高效率整流电源 单晶硅生长用 80V200A（NH-CRY80-200，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：454；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
 
-## /news/process/process-battery-4268-3543.html
-- title（33）：工业级可控硅整流电源 60V 500A 电池化成适用 - 整流电源
-- description（65）：工业级可控硅整流电源 60V 500A 电池化成适用：60 V / 500 A，标称 30 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 60V 500A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4268-3543.html
+## /products/crystal-growth/nh-cry80-20000-3.html
+- title（40）：风冷整流电源 硅碳棒加热用 80V20000A｜NH-CRY80-20000-3
+- description（129）：风冷整流电源 硅碳棒加热用 80V20000A：NH-CRY80-20000-3，1600 kW / 80 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：风冷整流电源 硅碳棒加热用 80V20000A（NH-CRY80-20000-3，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-20000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
 
-## /news/process/process-battery-6371-4358.html
-- title（29）：工业级充电整流电源 12V 50A 储能适用 - 整流电源
-- description（62）：工业级充电整流电源 12V 50A 储能适用：12 V / 50 A，标称 0.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 12V 50A 储能适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6371-4358.html
+## /products/crystal-growth/nh-cry600-100-2.html
+- title（45）：PLC控制型碳化硅生长整流电源 600V/100A 可定制｜NH-CRY600-100-2
+- description（130）：PLC控制型碳化硅生长整流电源 600V/100A 可定制：NH-CRY600-100-2，60 kW / 600 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：PLC控制型碳化硅生长整流电源 600V/100A 可定制（NH-CRY600-100-2，100A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-100-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：639；图片：6
 
-## /news/process/process-foil-1663-8959.html
-- title（44）：电解铜箔生箔中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（85）：电解铜箔生箔 · 电流密度与产量关系（多槽并联产线）：5,200 A / 6 V（30 kW 单柜），按 131 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1663-8959.html
+## /products/crystal-growth/nh-cry10-8000-4.html
+- title（39）：远程监控整流电源 石墨加热用 10V8000A｜NH-CRY10-8000-4
+- description（130）：远程监控整流电源 石墨加热用 10V8000A：NH-CRY10-8000-4，80.0 kW / 10.0 V / 8000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：远程监控整流电源 石墨加热用 10V8000A（NH-CRY10-8000-4，8000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-8000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：639；图片：6
 
-## /news/process/process-battery-3685-7466.html
-- title（33）：2V/500A 可控硅直流电源在蓄电池充电的能效表现 - 整流电源
-- description（98）：蓄电池充电·2V/500A 可控硅直流电源在蓄电池充电的能效表现：320 A / 300 V（100 kW 单柜），按 75 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：2V/500A 可控硅直流电源在蓄电池充电的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3685-7466.html
+## /products/crystal-growth/nh-cry100-500.html
+- title（44）：碳化硅生长整流电源 50kW 100V500A 过流过压保护｜NH-CRY100-500
+- description（129）：碳化硅生长整流电源 50kW 100V500A 过流过压保护：NH-CRY100-500，50 kW / 100 V / 500 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长整流电源 50kW 100V500A 过流过压保护（NH-CRY100-500，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-500.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
 
-## /news/process/process-foil-4472-3122.html
-- title（34）：工业级大功率整流电源 60V 5000A 铜箔生产适用 - 整流电源
-- description（69）：工业级大功率整流电源 60V 5000A 铜箔生产适用：60 V / 5,000 A，标称 300 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 60V 5000A 铜箔生产适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-4472-3122.html
+## /products/crystal-growth/nh-cry60-30000-7.html
+- title（48）：石墨化炉IGBT水冷整流器 60V/30000A 可编程工艺段｜NH-CRY60-30000-7
+- description（150）：石墨化炉IGBT水冷整流器 60V/30000A 可编程工艺段：NH-CRY60-30000-7，1800 kW / 60 V / 30000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉IGBT水冷整流器 60V/30000A 可编程工艺段（NH-CRY60-30000-7，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：475；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：694；图片：6
 
-## /news/process/process-plating-3862-5670.html
-- title（34）：24V/4000A 可控硅整流电源在铝箔腐蚀的能效表现 - 整流电源
-- description（106）：铝箔腐蚀·24V/4000A 可控硅整流电源在铝箔腐蚀的能效表现：35,200 A / 12 V（500 kW 单柜），按 2814 dm²、电流密度 5–20 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/4000A 可控硅整流电源在铝箔腐蚀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3862-5670.html
+## /products/crystal-growth/nh-cry60-15000-5.html
+- title（41）：石墨化炉专用双极性整流电源 60V/15000A｜NH-CRY60-15000-5
+- description（135）：石墨化炉专用双极性整流电源 60V/15000A：NH-CRY60-15000-5，900.0 kW / 60.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉专用双极性整流电源 60V/15000A（NH-CRY60-15000-5，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-15000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
 
-## /news/process/process-plating-2094-7801.html
-- title（30）：15V/2000A整流电源如何降低五金电镀电耗 - 整流电源
-- description（116）：五金电镀·15V/2000A整流电源如何降低五金电镀电耗：8,300 A / 12 V（100 kW 单柜），按 2078 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/2000A整流电源如何降低五金电镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2094-7801.html
+## /products/crystal-growth/nh-cry600-100.html
+- title（35）：单晶硅生长用600V100A软启动整流电源｜NH-CRY600-100
+- description（120）：单晶硅生长用600V100A软启动整流电源：NH-CRY600-100，60 kW / 600 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长用600V100A软启动整流电源（NH-CRY600-100，100A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-100.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：482；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
 
-## /news/process/process-battery-4194-2203.html
-- title（31）：工业级可控硅整流电源 24V 30A 直流屏适用 - 整流电源
-- description（64）：工业级可控硅整流电源 24V 30A 直流屏适用：24 V / 30 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 24V 30A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4194-2203.html
+## /products/crystal-growth/nh-cry350-200-3.html
+- title（44）：350V/200A 电阻加热专用可控硅整流装置 高效节能｜NH-CRY350-200-3
+- description（129）：350V/200A 电阻加热专用可控硅整流装置 高效节能：NH-CRY350-200-3，70 kW / 350 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：350V/200A 电阻加热专用可控硅整流装置 高效节能（NH-CRY350-200-3，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：483；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
 
-## /news/process/process-chlor-1513-8959.html
-- title（37）：电流密度与产量关系（多槽并联产线）对氯碱电解的影响与参数设定 - 整流电源
-- description（103）：氯碱电解 · 电流密度与产量关系（多槽并联产线）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系（多槽并联产线）对氯碱电解的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1513-8959.html
+## /products/crystal-growth/nh-cry400-3000-10.html
+- title（46）：真空熔炼直流整流电源 400V3000A PWM斩波机型｜NH-CRY400-3000-10
+- description（141）：真空熔炼直流整流电源 400V3000A PWM斩波机型：NH-CRY400-3000-10，1200.0 kW / 400.0 V / 3000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼直流整流电源 400V3000A PWM斩波机型（NH-CRY400-3000-10，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：666；图片：6
 
-## /news/process/process-foil-3228-2295.html
-- title（30）：12V/300A 脉冲整流电源在电铸的能效表现 - 整流电源
-- description（96）：电铸·12V/300A 脉冲整流电源在电铸的能效表现：3,100 A / 6 V（20 kW 单柜），按 516 dm²、电流密度 2–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/300A 脉冲整流电源在电铸的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-3228-2295.html
+## /products/crystal-growth/nh-cry10-25000-3.html
+- title（42）：10V25000A高功率因数整流电源 热压烧结专用｜NH-CRY10-25000-3
+- description（136）：10V25000A高功率因数整流电源 热压烧结专用：NH-CRY10-25000-3，250.0 kW / 10.0 V / 25000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V25000A高功率因数整流电源 热压烧结专用（NH-CRY10-25000-3，25000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-25000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：432；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
 
-## /news/process/process-pcb-1964-3983.html
-- title（35）：18V/800A 高频开关直流电源在PCB电镀的能效表现 - 整流电源
-- description（118）：PCB电镀·18V/800A 高频开关直流电源在PCB电镀的能效表现：660 A / 18 V（15 kW 单柜），按 188 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/800A 高频开关直流电源在PCB电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1964-3983.html
+## /products/crystal-growth/nh-cry400-1000-6.html
+- title（44）：可逆型电子束熔炼整流电源 400V/1000A 可定制｜NH-CRY400-1000-6
+- description（132）：可逆型电子束熔炼整流电源 400V/1000A 可定制：NH-CRY400-1000-6，400 kW / 400 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可逆型电子束熔炼整流电源 400V/1000A 可定制（NH-CRY400-1000-6，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-1000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：437；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
 
-## /news/process/process-battery-2483-1704.html
-- title（35）：48V/200A 高频开关直流电源在激光器供电的能效表现 - 整流电源
-- description（100）：激光器供电·48V/200A 高频开关直流电源在激光器供电的能效表现：300 A / 300 V（100 kW 单柜），按 85 路负载、泵浦 5–60 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：48V/200A 高频开关直流电源在激光器供电的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2483-1704.html
+## /products/crystal-growth/nh-cry20-2000.html
+- title（39）：石墨化炉专用触摸屏控制整流电源 20V/2000A｜NH-CRY20-2000
+- description（124）：石墨化炉专用触摸屏控制整流电源 20V/2000A：NH-CRY20-2000，40 kW / 20 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉专用触摸屏控制整流电源 20V/2000A（NH-CRY20-2000，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-2000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：415；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
 
-## /news/process/process-battery-5233-8224.html
-- title（30）：工业级三相整流电源 48V 100A 电缆适用 - 整流电源
-- description（64）：工业级三相整流电源 48V 100A 电缆适用：48 V / 100 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 48V 100A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5233-8224.html
+## /products/crystal-growth/nh-cry20-25000.html
+- title（35）：石墨化炉用20V25000A可逆整流电源｜NH-CRY20-25000
+- description（123）：石墨化炉用20V25000A可逆整流电源：NH-CRY20-25000，500 kW / 20 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉用20V25000A可逆整流电源（NH-CRY20-25000，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-25000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：454；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
 
-## /news/process/process-pcb-1783-3848.html
-- title（40）：电流密度与产量关系（高湿酸雾车间）对PCB 电镀铜的影响与参数设定 - 整流电源
-- description（86）：PCB 电镀铜 · 电流密度与产量关系（高湿酸雾车间）：1,700 A / 18 V（30 kW 单柜），按 491 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系（高湿酸雾车间）对PCB 电镀铜的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1783-3848.html
+## /products/crystal-growth/nh-cry50-8000.html
+- title（41）：数字化型硅碳棒加热整流电源 50V/8000A 可定制｜NH-CRY50-8000
+- description（128）：数字化型硅碳棒加热整流电源 50V/8000A 可定制：NH-CRY50-8000，400 kW / 50 V / 8000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：数字化型硅碳棒加热整流电源 50V/8000A 可定制（NH-CRY50-8000，8000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-8000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：445；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：654；图片：6
 
-## /news/process/process-battery-4914-4870.html
-- title（32）：工业级水冷整流电源 60V 3000A 石墨化适用 - 整流电源
-- description（67）：工业级水冷整流电源 60V 3000A 石墨化适用：60 V / 3,000 A，标称 180 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 60V 3000A 石墨化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4914-4870.html
+## /products/crystal-growth/nh-cry40-3000-14.html
+- title（50）：单晶炉加热配套IGBT水冷直流电源 40V/3000A 按工况定制｜NH-CRY40-3000-14
+- description（150）：单晶炉加热配套IGBT水冷直流电源 40V/3000A 按工况定制：NH-CRY40-3000-14，120 kW / 40 V / 3000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶炉加热配套IGBT水冷直流电源 40V/3000A 按工况定制（NH-CRY40-3000-14，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-14.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：477；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：680；图片：6
 
-## /news/process/process-alu-0963-7632.html
-- title（28）：电流密度与产量关系对电解铝的影响与参数设定 - 整流电源
-- description（96）：电解铝 · 电流密度与产量关系：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系对电解铝的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-0963-7632.html
+## /products/crystal-growth/nh-cry20-5000-6.html
+- title（42）：数字化型真空烧结整流电源 20V/5000A 可定制｜NH-CRY20-5000-6
+- description（134）：数字化型真空烧结整流电源 20V/5000A 可定制：NH-CRY20-5000-6，100.0 kW / 20.0 V / 5000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：数字化型真空烧结整流电源 20V/5000A 可定制（NH-CRY20-5000-6，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-5000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
 
-## /news/process/process-chlor-4528-5865.html
-- title（35）：工业级大功率整流电源 110V 1500A 氯碱化工适用 - 整流电源
-- description（71）：工业级大功率整流电源 110V 1500A 氯碱化工适用：110 V / 1,500 A，标称 165 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 110V 1500A 氯碱化工适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-4528-5865.html
+## /products/crystal-growth/nh-cry600-2000-2.html
+- title（45）：可编程型电子束熔炼整流电源 600V/2000A 可定制｜NH-CRY600-2000-2
+- description（134）：可编程型电子束熔炼整流电源 600V/2000A 可定制：NH-CRY600-2000-2，1200 kW / 600 V / 2000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可编程型电子束熔炼整流电源 600V/2000A 可定制（NH-CRY600-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-2000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：477；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：642；图片：6
 
-## /news/process/process-battery-3397-3724.html
-- title（37）：110V/200A 可控硅整流电源在直流屏操作电源的能效表现 - 整流电源
-- description（114）：直流屏操作电源·110V/200A 可控硅整流电源在直流屏操作电源的能效表现：180 A / 300 V（50 kW 单柜），按 75 路负载、0.1 C 均充 / 0.01 C 浮充 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：110V/200A 可控硅整流电源在直流屏操作电源的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3397-3724.html
+## /products/crystal-growth/nh-cry30-100-4.html
+- title（42）：碳化硅生长整流电源 3kW 30V100A 模块化并联｜NH-CRY30-100-4
+- description（131）：碳化硅生长整流电源 3kW 30V100A 模块化并联：NH-CRY30-100-4，3.0 kW / 30.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长整流电源 3kW 30V100A 模块化并联（NH-CRY30-100-4，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-100-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：457；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：640；图片：6
 
-## /news/process/process-battery-1643-8959.html
-- title（46）：电池化成与充放电中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（84）：电池化成与充放电 · 电流密度与产量关系（多槽并联产线）：160 A / 300 V（50 kW 单柜），按 77 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1643-8959.html
+## /products/crystal-growth/nh-cry400-150-4.html
+- title（49）：400V/150A 60kW 电加热电源 低纹波输出 水冷风冷可选｜NH-CRY400-150-4
+- description（123）：400V/150A 60kW 电加热电源 低纹波输出 水冷风冷可选：NH-CRY400-150-4，60 kW / 400 V / 150 A，6 脉波整流，纹波 ≤0.5%（RMS），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V/150A 60kW 电加热电源 低纹波输出 水冷风冷可选（NH-CRY400-150-4，150A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
 
-## /news/process/process-anodizing-1128-7344.html
-- title（32）：槽液温度与电流效率对铝型材阳极氧化的影响与参数设定 - 整流电源
-- description（75）：铝型材阳极氧化 · 槽液温度与电流效率：200 A / 18 V（5 kW 单柜），按 136 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率对铝型材阳极氧化的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1128-7344.html
+## /products/crystal-growth/nh-cry30-3000-14.html
+- title（42）：多晶硅还原专用有源滤波整流电源 30V/3000A｜NH-CRY30-3000-14
+- description（133）：多晶硅还原专用有源滤波整流电源 30V/3000A：NH-CRY30-3000-14，90.0 kW / 30.0 V / 3000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原专用有源滤波整流电源 30V/3000A（NH-CRY30-3000-14，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-3000-14.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
 
-## /news/process/process-battery-6955-5970.html
-- title（33）：工业级直流整流电源 380V 300A 感应加热适用 - 整流电源
-- description（67）：工业级直流整流电源 380V 300A 感应加热适用：380 V / 300 A，标称 114 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 380V 300A 感应加热适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6955-5970.html
+## /products/crystal-growth/nh-cry50-15000-2.html
+- title（43）：风冷型石墨化炉整流电源 50V/15000A 可定制｜NH-CRY50-15000-2
+- description（137）：风冷型石墨化炉整流电源 50V/15000A 可定制：NH-CRY50-15000-2，750.0 kW / 50.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：风冷型石墨化炉整流电源 50V/15000A 可定制（NH-CRY50-15000-2，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-15000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
 
-## /news/process/process-pcb-5922-5278.html
-- title（32）：工业级脉冲整流电源 110V 300A 线路板适用 - 整流电源
-- description（65）：工业级脉冲整流电源 110V 300A 线路板适用：110 V / 300 A，标称 33 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 110V 300A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-5922-5278.html
+## /products/crystal-growth/nh-cry60-30000-13.html
+- title（49）：60V/30000A 石墨化炉专用可控硅整流电源 多段工艺曲线｜NH-CRY60-30000-13
+- description（138）：60V/30000A 石墨化炉专用可控硅整流电源 多段工艺曲线：NH-CRY60-30000-13，1800 kW / 60 V / 30000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：60V/30000A 石墨化炉专用可控硅整流电源 多段工艺曲线（NH-CRY60-30000-13，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
 
-## /news/process/process-anodizing-1368-9439.html
-- title（41）：槽电压构成与压降分配（老整流柜改造）对铝型材阳极氧化的影响与参数设定 - 整流电源
-- description（88）：铝型材阳极氧化 · 槽电压构成与压降分配（老整流柜改造）：2,500 A / 18 V（50 kW 单柜），按 1666 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配（老整流柜改造）对铝型材阳极氧化的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1368-9439.html
+## /products/crystal-growth/nh-cry100-1000-17.html
+- title（45）：石墨加热直流整流电源 100V1000A 无级调压机型｜NH-CRY100-1000-17
+- description（138）：石墨加热直流整流电源 100V1000A 无级调压机型：NH-CRY100-1000-17，100.0 kW / 100.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热直流整流电源 100V1000A 无级调压机型（NH-CRY100-1000-17，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-17.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
 
-## /news/process/process-battery-5029-5148.html
-- title（32）：工业级风冷整流电源 48V 150A 电池化成适用 - 整流电源
-- description（66）：工业级风冷整流电源 48V 150A 电池化成适用：48 V / 150 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 48V 150A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5029-5148.html
+## /products/crystal-growth/nh-cry10-10000-2.html
+- title（38）：10V10000A 石墨化炉可编程整流电源｜NH-CRY10-10000-2
+- description（125）：10V10000A 石墨化炉可编程整流电源：NH-CRY10-10000-2，100 kW / 10 V / 10000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V10000A 石墨化炉可编程整流电源（NH-CRY10-10000-2，10000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-10000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：638；图片：6
 
-## /news/process/process-battery-5181-3496.html
-- title（32）：工业级三相整流电源 12V 500A 轨道交通适用 - 整流电源
-- description（63）：工业级三相整流电源 12V 500A 轨道交通适用：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 12V 500A 轨道交通适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5181-3496.html
+## /products/crystal-growth/nh-cry50-1000-6.html
+- title（40）：单晶硅生长专用可控硅整流电源 50V/1000A｜NH-CRY50-1000-6
+- description（125）：单晶硅生长专用可控硅整流电源 50V/1000A：NH-CRY50-1000-6，50 kW / 50 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长专用可控硅整流电源 50V/1000A（NH-CRY50-1000-6，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：474；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
 
-## /news/process/process-battery-1859-8597.html
-- title（46）：电池化成与充放电中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（85）：电池化成与充放电 · 整流余量与电网谐波（高湿酸雾车间）：270 A / 300 V（100 kW 单柜），按 77 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1859-8597.html
+## /products/crystal-growth/nh-cry100-20000-4.html
+- title（43）：100V20000A有载调压整流电源 石墨化炉专用｜NH-CRY100-20000-4
+- description（133）：100V20000A有载调压整流电源 石墨化炉专用：NH-CRY100-20000-4，2000 kW / 100 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V20000A有载调压整流电源 石墨化炉专用（NH-CRY100-20000-4，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：666；图片：6
 
-## /news/process/process-battery-6701-2417.html
-- title（31）：工业级高压整流电源 1200V 80A 电缆适用 - 整流电源
-- description（65）：工业级高压整流电源 1200V 80A 电缆适用：1,200 V / 80 A，标称 96 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1200V 80A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6701-2417.html
+## /products/crystal-growth/nh-cry80-3000-2.html
+- title（45）：碳化硅生长整流电源 240kW 80V3000A 能量回馈｜NH-CRY80-3000-2
+- description（132）：碳化硅生长整流电源 240kW 80V3000A 能量回馈：NH-CRY80-3000-2，240 kW / 80 V / 3000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长整流电源 240kW 80V3000A 能量回馈（NH-CRY80-3000-2，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-3000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：654；图片：6
 
-## /news/process/process-battery-1418-9439.html
-- title（47）：电池化成与充放电中的槽电压构成与压降分配（老整流柜改造）：工艺窗口与电源参数匹配 - 整流电源
-- description（85）：电池化成与充放电 · 槽电压构成与压降分配（老整流柜改造）：230 A / 300 V（75 kW 单柜），按 86 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电中的槽电压构成与压降分配（老整流柜改造）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1418-9439.html
+## /products/crystal-growth/nh-cry20-3000-5.html
+- title（37）：真空烧结用20V3000A双反星形整流电源｜NH-CRY20-3000-5
+- description（122）：真空烧结用20V3000A双反星形整流电源：NH-CRY20-3000-5，60 kW / 20 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结用20V3000A双反星形整流电源（NH-CRY20-3000-5，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-3000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
 
-## /news/process/page-10.html
-- title（26）：工艺与标准（795 篇） - 第10页 - 能华机电
-- description（79）：按行业整理的工艺与标准，含参数表与验收指标。 第 10 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 10 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-10.html
+## /products/crystal-growth/nh-cry50-3000-13.html
+- title（43）：石墨化炉整流电源 150kW 50V3000A 水冷｜NH-CRY50-3000-13
+- description（135）：石墨化炉整流电源 150kW 50V3000A 水冷：NH-CRY50-3000-13，150.0 kW / 50.0 V / 3000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉整流电源 150kW 50V3000A 水冷（NH-CRY50-3000-13，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
+
+## /products/crystal-growth/nh-cry30-1000-4.html
+- title（41）：30V1000A高精度恒流整流电源 蓝宝石生长专用｜NH-CRY30-1000-4
+- description（126）：30V1000A高精度恒流整流电源 蓝宝石生长专用：NH-CRY30-1000-4，30 kW / 30 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：30V1000A高精度恒流整流电源 蓝宝石生长专用（NH-CRY30-1000-4，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
+
+## /products/crystal-growth/nh-cry40-20000-6.html
+- title（41）：40V20000A远程监控整流电源 石墨加热专用｜NH-CRY40-20000-6
+- description（135）：40V20000A远程监控整流电源 石墨加热专用：NH-CRY40-20000-6，800.0 kW / 40.0 V / 20000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V20000A远程监控整流电源 石墨加热专用（NH-CRY40-20000-6，20000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-20000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
+
+## /products/crystal-growth/nh-cry100-20000-11.html
+- title（48）：石墨化炉可控硅整流器 100V/20000A 可编程工艺段｜NH-CRY100-20000-11
+- description（138）：石墨化炉可控硅整流器 100V/20000A 可编程工艺段：NH-CRY100-20000-11，2000 kW / 100 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉可控硅整流器 100V/20000A 可编程工艺段（NH-CRY100-20000-11，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-8.html
+- title（42）：真空熔炼工艺1kV100A恒压恒流可调整流电源装置｜NH-CRY1000-100-8
+- description（129）：真空熔炼工艺1kV100A恒压恒流可调整流电源装置：NH-CRY1000-100-8，100 kW / 1000 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼工艺1kV100A恒压恒流可调整流电源装置（NH-CRY1000-100-8，100A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
+
+## /products/crystal-growth/nh-cry400-150-11.html
+- title（49）：电阻加热可控硅直流电源 400V/150A 触摸屏操作 支持定制｜NH-CRY400-150-11
+- description（134）：电阻加热可控硅直流电源 400V/150A 触摸屏操作 支持定制：NH-CRY400-150-11，60 kW / 400 V / 150 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电阻加热可控硅直流电源 400V/150A 触摸屏操作 支持定制（NH-CRY400-150-11，150A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
+
+## /products/crystal-growth/nh-cry40-3000-18.html
+- title（49）：单晶炉加热IGBT水冷直流电源 40V/3000A 可编程工艺段｜NH-CRY40-3000-18
+- description（149）：单晶炉加热IGBT水冷直流电源 40V/3000A 可编程工艺段：NH-CRY40-3000-18，120 kW / 40 V / 3000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶炉加热IGBT水冷直流电源 40V/3000A 可编程工艺段（NH-CRY40-3000-18，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：696；图片：6
+
+## /products/crystal-growth/nh-cry600-200-4.html
+- title（41）：真空熔炼直流整流电源 600V200A 数字化机型｜NH-CRY600-200-4
+- description（127）：真空熔炼直流整流电源 600V200A 数字化机型：NH-CRY600-200-4，120 kW / 600 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼直流整流电源 600V200A 数字化机型（NH-CRY600-200-4，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
+
+## /products/crystal-growth/nh-cry60-10000-2.html
+- title（42）：真空烧结专用有载调压整流电源 60V/10000A｜NH-CRY60-10000-2
+- description（130）：真空烧结专用有载调压整流电源 60V/10000A：NH-CRY60-10000-2，600 kW / 60 V / 10000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结专用有载调压整流电源 60V/10000A（NH-CRY60-10000-2，10000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-10000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
+## /products/crystal-growth/nh-cry10-3000-4.html
+- title（39）：热压烧结专用低纹波整流电源 10V/3000A｜NH-CRY10-3000-4
+- description（113）：热压烧结专用低纹波整流电源 10V/3000A：NH-CRY10-3000-4，30 kW / 10 V / 3000 A，6 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结专用低纹波整流电源 10V/3000A（NH-CRY10-3000-4，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-3000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：626；图片：6
+
+## /products/crystal-growth/nh-cry30-200-2.html
+- title（37）：远程监控整流电源 真空熔炼用 30V200A｜NH-CRY30-200-2
+- description（120）：远程监控整流电源 真空熔炼用 30V200A：NH-CRY30-200-2，6 kW / 30 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：远程监控整流电源 真空熔炼用 30V200A（NH-CRY30-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/crystal-growth/nh-cry40-20000-7.html
+- title（38）：40V20000A 石墨加热高效率整流电源｜NH-CRY40-20000-7
+- description（132）：40V20000A 石墨加热高效率整流电源：NH-CRY40-20000-7，800.0 kW / 40.0 V / 20000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V20000A 石墨加热高效率整流电源（NH-CRY40-20000-7，20000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-20000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/crystal-growth/nh-cry50-500.html
+- title（36）：晶体生长专用高频开关整流电源 50V/500A｜NH-CRY50-500
+- description（134）：晶体生长专用高频开关整流电源 50V/500A：NH-CRY50-500，25 kW / 50 V / 500 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：晶体生长专用高频开关整流电源 50V/500A（NH-CRY50-500，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/crystal-growth/nh-cry200-1000-6.html
+- title（39）：多晶硅还原用200V1000A可编程整流电源｜NH-CRY200-1000-6
+- description（133）：多晶硅还原用200V1000A可编程整流电源：NH-CRY200-1000-6，200.0 kW / 200.0 V / 1000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原用200V1000A可编程整流电源（NH-CRY200-1000-6，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：635；图片：6
+
+## /products/crystal-growth/nh-cry30-5000-12.html
+- title（44）：30V大电流单晶硅生长整流电源 5000A PWM斩波｜NH-CRY30-5000-12
+- description（136）：30V大电流单晶硅生长整流电源 5000A PWM斩波：NH-CRY30-5000-12，150.0 kW / 30.0 V / 5000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：30V大电流单晶硅生长整流电源 5000A PWM斩波（NH-CRY30-5000-12，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
+## /products/crystal-growth/nh-cry60-10000-4.html
+- title（43）：60V大电流真空烧结整流电源 10000A 有载调压｜NH-CRY60-10000-4
+- description（137）：60V大电流真空烧结整流电源 10000A 有载调压：NH-CRY60-10000-4，600.0 kW / 60.0 V / 10000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：60V大电流真空烧结整流电源 10000A 有载调压（NH-CRY60-10000-4，10000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-10000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：634；图片：6
+
+## /products/crystal-growth/nh-cry80-2000-2.html
+- title（39）：80V大电流石墨加热整流电源 2000A 可逆｜NH-CRY80-2000-2
+- description（125）：80V大电流石墨加热整流电源 2000A 可逆：NH-CRY80-2000-2，160 kW / 80 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80V大电流石墨加热整流电源 2000A 可逆（NH-CRY80-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
+
+## /products/crystal-growth/nh-cry20-15000-3.html
+- title（46）：高频开关型硅碳棒加热整流电源 20V/15000A 可定制｜NH-CRY20-15000-3
+- description（153）：高频开关型硅碳棒加热整流电源 20V/15000A 可定制：NH-CRY20-15000-3，300.0 kW / 20.0 V / 15000.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：高频开关型硅碳棒加热整流电源 20V/15000A 可定制（NH-CRY20-15000-3，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-15000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-8.html
+- title（51）：60V/30000A 石墨化整流电源 可控硅整流电源 稳压稳流精度高｜NH-CRY60-30000-8
+- description（140）：60V/30000A 石墨化整流电源 可控硅整流电源 稳压稳流精度高：NH-CRY60-30000-8，1800 kW / 60 V / 30000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：60V/30000A 石墨化整流电源 可控硅整流电源 稳压稳流精度高（NH-CRY60-30000-8，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/crystal-growth/nh-cry600-200-5.html
+- title（41）：宽范围输入整流电源 单晶硅生长用 600V200A｜NH-CRY600-200-5
+- description（127）：宽范围输入整流电源 单晶硅生长用 600V200A：NH-CRY600-200-5，120 kW / 600 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：宽范围输入整流电源 单晶硅生长用 600V200A（NH-CRY600-200-5，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
+
+## /products/crystal-growth/nh-cry40-25000-3.html
+- title（47）：硅碳棒加热工艺40V25000AModbus通讯整流电源装置｜NH-CRY40-25000-3
+- description（142）：硅碳棒加热工艺40V25000AModbus通讯整流电源装置：NH-CRY40-25000-3，1000.0 kW / 40.0 V / 25000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热工艺40V25000AModbus通讯整流电源装置（NH-CRY40-25000-3，25000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-25000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：640；图片：6
+
+## /products/crystal-growth/nh-cry80-8000-2.html
+- title（43）：热压烧结直流整流电源 80V8000A PWM斩波机型｜NH-CRY80-8000-2
+- description（130）：热压烧结直流整流电源 80V8000A PWM斩波机型：NH-CRY80-8000-2，640 kW / 80 V / 8000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结直流整流电源 80V8000A PWM斩波机型（NH-CRY80-8000-2，8000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-8000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
+
+## /products/crystal-growth/nh-cry400-500-6.html
+- title（39）：蓝宝石生长专用可逆整流电源 400V/500A｜NH-CRY400-500-6
+- description（132）：蓝宝石生长专用可逆整流电源 400V/500A：NH-CRY400-500-6，200.0 kW / 400.0 V / 500.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长专用可逆整流电源 400V/500A（NH-CRY400-500-6，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
+
+## /products/crystal-growth/nh-cry50-3000-11.html
+- title（45）：全封闭防腐型晶体生长整流电源 50V/3000A 可定制｜NH-CRY50-3000-11
+- description（137）：全封闭防腐型晶体生长整流电源 50V/3000A 可定制：NH-CRY50-3000-11，150.0 kW / 50.0 V / 3000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：全封闭防腐型晶体生长整流电源 50V/3000A 可定制（NH-CRY50-3000-11，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/crystal-growth/nh-cry400-3000-2.html
+- title（42）：400V大电流真空熔炼整流电源 3000A 高效率｜NH-CRY400-3000-2
+- description（131）：400V大电流真空熔炼整流电源 3000A 高效率：NH-CRY400-3000-2，1200 kW / 400 V / 3000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V大电流真空熔炼整流电源 3000A 高效率（NH-CRY400-3000-2，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/crystal-growth/nh-cry100-20000-20.html
+- title（56）：100V/20000A 2000kW 石墨化电源 软启动设计 水冷风冷可选｜NH-CRY100-20000-20
+- description（146）：100V/20000A 2000kW 石墨化电源 软启动设计 水冷风冷可选：NH-CRY100-20000-20，2000 kW / 100 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V/20000A 2000kW 石墨化电源 软启动设计 水冷风冷可选（NH-CRY100-20000-20，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
+
+## /products/crystal-growth/nh-cry20-20000-2.html
+- title（42）：20V大电流热压烧结整流电源 20000A 晶闸管｜NH-CRY20-20000-2
+- description（130）：20V大电流热压烧结整流电源 20000A 晶闸管：NH-CRY20-20000-2，400 kW / 20 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：20V大电流热压烧结整流电源 20000A 晶闸管（NH-CRY20-20000-2，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-20000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-5.html
+- title（42）：蓝宝石生长直流整流电源 1kV100A 高效率机型｜NH-CRY1000-100-5
+- description（129）：蓝宝石生长直流整流电源 1kV100A 高效率机型：NH-CRY1000-100-5，100 kW / 1000 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长直流整流电源 1kV100A 高效率机型（NH-CRY1000-100-5，100A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
+
+## /products/crystal-growth/nh-cry50-3000.html
+- title（36）：50V3000A 石墨加热PWM斩波整流电源｜NH-CRY50-3000
+- description（122）：50V3000A 石墨加热PWM斩波整流电源：NH-CRY50-3000，150 kW / 50 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：50V3000A 石墨加热PWM斩波整流电源（NH-CRY50-3000，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
+
+## /products/crystal-growth/nh-cry600-2000-4.html
+- title（47）：单晶硅生长工艺600V2000AModbus通讯整流电源装置｜NH-CRY600-2000-4
+- description（142）：单晶硅生长工艺600V2000AModbus通讯整流电源装置：NH-CRY600-2000-4，1200.0 kW / 600.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长工艺600V2000AModbus通讯整流电源装置（NH-CRY600-2000-4，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：635；图片：6
+
+## /products/crystal-growth/nh-cry100-2000-7.html
+- title（41）：100V2000A 单晶硅生长高功率因数整流电源｜NH-CRY100-2000-7
+- description（129）：100V2000A 单晶硅生长高功率因数整流电源：NH-CRY100-2000-7，200 kW / 100 V / 2000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V2000A 单晶硅生长高功率因数整流电源（NH-CRY100-2000-7，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/crystal-growth/nh-cry30-2000-8.html
+- title（43）：多晶硅还原直流整流电源 30V2000A 有源滤波机型｜NH-CRY30-2000-8
+- description（134）：多晶硅还原直流整流电源 30V2000A 有源滤波机型：NH-CRY30-2000-8，60.0 kW / 30.0 V / 2000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原直流整流电源 30V2000A 有源滤波机型（NH-CRY30-2000-8，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-2000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/crystal-growth/nh-cry30-15000-2.html
+- title（41）：30V15000A能量回馈整流电源 石墨加热专用｜NH-CRY30-15000-2
+- description（129）：30V15000A能量回馈整流电源 石墨加热专用：NH-CRY30-15000-2，450 kW / 30 V / 15000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：30V15000A能量回馈整流电源 石墨加热专用（NH-CRY30-15000-2，15000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-15000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
+
+## /products/crystal-growth/nh-cry10-15000-2.html
+- title（39）：10V15000A 石墨加热十二脉波整流电源｜NH-CRY10-15000-2
+- description（127）：10V15000A 石墨加热十二脉波整流电源：NH-CRY10-15000-2，150 kW / 10 V / 15000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V15000A 石墨加热十二脉波整流电源（NH-CRY10-15000-2，15000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-15000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
+
+## /products/crystal-growth/nh-cry40-1000-4.html
+- title（39）：40V1000A 硅碳棒加热高精度恒流整流电源｜NH-CRY40-1000-4
+- description（124）：40V1000A 硅碳棒加热高精度恒流整流电源：NH-CRY40-1000-4，40 kW / 40 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V1000A 硅碳棒加热高精度恒流整流电源（NH-CRY40-1000-4，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/crystal-growth/nh-cry100-15000-4.html
+- title（46）：双极性型热压烧结整流电源 100V/15000A 可定制｜NH-CRY100-15000-4
+- description（142）：双极性型热压烧结整流电源 100V/15000A 可定制：NH-CRY100-15000-4，1500.0 kW / 100.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：双极性型热压烧结整流电源 100V/15000A 可定制（NH-CRY100-15000-4，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-15000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-6.html
+- title（51）：60V/30000A 石墨化炉专用IGBT水冷整流电源 多段工艺曲线｜NH-CRY60-30000-6
+- description（153）：60V/30000A 石墨化炉专用IGBT水冷整流电源 多段工艺曲线：NH-CRY60-30000-6，1800 kW / 60 V / 30000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：60V/30000A 石墨化炉专用IGBT水冷整流电源 多段工艺曲线（NH-CRY60-30000-6，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
+
+## /products/crystal-growth/page-15.html
+- title（44）：晶体生长与高温材料整流电源（820 个型号） - 第15页 - 济南能华机电设备有限公司
+- description（124）：第 15 页。单晶硅、多晶硅、蓝宝石、碳化硅生长与石墨化、烧结、熔炼等高温工艺供电，低纹波、高可靠。整流电源按功率与电压档预配置，参数逐台标注。 共 820 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：晶体生长与高温材料整流电源（820 个型号）（第 15 页）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：868；图片：3
+- 词数：1119；图片：51
 
-## /news/process/process-battery-4198-3349.html
-- title（31）：工业级可控硅整流电源 24V 50A 直流屏适用 - 整流电源
-- description（64）：工业级可控硅整流电源 24V 50A 直流屏适用：24 V / 50 A，标称 1.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 24V 50A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4198-3349.html
+## /products/crystal-growth/nh-cry30-100-5.html
+- title（40）：真空熔炼直流整流电源 30V100A 远程监控机型｜NH-CRY30-100-5
+- description（129）：真空熔炼直流整流电源 30V100A 远程监控机型：NH-CRY30-100-5，3.0 kW / 30.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼直流整流电源 30V100A 远程监控机型（NH-CRY30-100-5，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-100-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：480；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
 
-## /news/process/process-anodizing-1607-2532.html
-- title（46）：铝型材阳极氧化中的槽电压构成与压降分配（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（87）：铝型材阳极氧化 · 槽电压构成与压降分配（多槽并联产线）：1,100 A / 18 V（20 kW 单柜），按 709 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝型材阳极氧化中的槽电压构成与压降分配（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1607-2532.html
+## /products/crystal-growth/nh-cry40-5000-6.html
+- title（37）：石墨加热用40V5000A有源滤波整流电源｜NH-CRY40-5000-6
+- description（130）：石墨加热用40V5000A有源滤波整流电源：NH-CRY40-5000-6，200.0 kW / 40.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热用40V5000A有源滤波整流电源（NH-CRY40-5000-6，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-5000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
 
-## /news/process/process-battery-1413-1949.html
-- title（41）：电流密度与产量关系（老整流柜改造）对电池化成与充放电的影响与参数设定 - 整流电源
-- description（84）：电池化成与充放电 · 电流密度与产量关系（老整流柜改造）：170 A / 300 V（50 kW 单柜），按 51 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系（老整流柜改造）对电池化成与充放电的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1413-1949.html
+## /products/crystal-growth/nh-cry80-5000-2.html
+- title（39）：可编程整流电源 碳化硅生长用 80V5000A｜NH-CRY80-5000-2
+- description（126）：可编程整流电源 碳化硅生长用 80V5000A：NH-CRY80-5000-2，400 kW / 80 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可编程整流电源 碳化硅生长用 80V5000A（NH-CRY80-5000-2，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-5000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
 
-## /news/process/process-battery-4038-5501.html
-- title（33）：工业级高频开关整流电源 48V 300A 电容器适用 - 整流电源
-- description（68）：工业级高频开关整流电源 48V 300A 电容器适用：48 V / 300 A，标称 14.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 48V 300A 电容器适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4038-5501.html
+## /products/crystal-growth/nh-cry200-1000-7.html
+- title（42）：双反星形整流电源 单晶硅生长用 200V1000A｜NH-CRY200-1000-7
+- description（136）：双反星形整流电源 单晶硅生长用 200V1000A：NH-CRY200-1000-7，200.0 kW / 200.0 V / 1000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：双反星形整流电源 单晶硅生长用 200V1000A（NH-CRY200-1000-7，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
 
-## /news/process/process-pcb-5326-2075.html
-- title（32）：工业级三相整流电源 220V 150A 线路板适用 - 整流电源
-- description（65）：工业级三相整流电源 220V 150A 线路板适用：220 V / 150 A，标称 33 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 220V 150A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-5326-2075.html
+## /products/crystal-growth/nh-cry10-20000-5.html
+- title（43）：10V大电流热压烧结整流电源 20000A 十二脉波｜NH-CRY10-20000-5
+- description（137）：10V大电流热压烧结整流电源 20000A 十二脉波：NH-CRY10-20000-5，200.0 kW / 10.0 V / 20000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V大电流热压烧结整流电源 20000A 十二脉波（NH-CRY10-20000-5，20000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-20000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
 
-## /news/process/process-plating-6048-4914.html
-- title（31）：工业级电解整流电源 36V 1000A 电镀适用 - 整流电源
-- description（65）：工业级电解整流电源 36V 1000A 电镀适用：36 V / 1,000 A，标称 36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 36V 1000A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6048-4914.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-plating-5549-868.html
-- title（30）：380V150A大功率模块化整流电源 电镀工况 - 整流电源
-- description（63）：380V150A大功率模块化整流电源 电镀工况：380 V / 150 A，标称 57 kW，含工艺窗口、容量核算与验收要点。
-- h1：380V150A大功率模块化整流电源 电镀工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5549-868.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-battery-3578-5265.html
-- title（28）：800V/25A整流器如何降低磁控溅射电耗 - 整流电源
-- description（92）：磁控溅射·800V/25A整流器如何降低磁控溅射电耗：130 A / 300 V（50 kW 单柜），按 46 路负载、单靶 5–100 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：800V/25A整流器如何降低磁控溅射电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3578-5265.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/process/process-foil-3215-3266.html
-- title（27）：15V/500A整流装置如何降低电铸电耗 - 整流电源
-- description（93）：电铸·15V/500A整流装置如何降低电铸电耗：3,200 A / 6 V（20 kW 单柜），按 535 dm²、电流密度 2–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/500A整流装置如何降低电铸电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-3215-3266.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/process/process-battery-5009-5582.html
-- title（31）：工业级风冷整流电源 36V 100A 热处理适用 - 整流电源
-- description（65）：工业级风冷整流电源 36V 100A 热处理适用：36 V / 100 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 36V 100A 热处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5009-5582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-battery-5118-8749.html
-- title（31）：工业级风冷整流电源 220V 100A 电缆适用 - 整流电源
-- description（64）：工业级风冷整流电源 220V 100A 电缆适用：220 V / 100 A，标称 22 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 220V 100A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5118-8749.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：465；图片：3
-
-## /news/process/process-ec-1398-1351.html
-- title（42）：电化学水处理中的极距与极板布置（老整流柜改造）：工艺窗口与电源参数匹配 - 整流电源
-- description（86）：电化学水处理 · 极距与极板布置（老整流柜改造）：2,300 A / 60 V（150 kW 单柜），按 1126 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的极距与极板布置（老整流柜改造）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1398-1351.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/process/process-battery-6777-4894.html
-- title（30）：工业级直流整流电源 12V 300A 光伏适用 - 整流电源
-- description（64）：工业级直流整流电源 12V 300A 光伏适用：12 V / 300 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 12V 300A 光伏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6777-4894.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-anodizing-4071-529.html
-- title（33）：工业级高频开关整流电源 72V 30A 阳极氧化适用 - 整流电源
-- description（66）：工业级高频开关整流电源 72V 30A 阳极氧化适用：72 V / 30 A，标称 2.16 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 72V 30A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4071-529.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-plating-4854-9713.html
-- title（29）：24V5000A大功率水冷整流电源 电镀工况 - 整流电源
-- description（64）：24V5000A大功率水冷整流电源 电镀工况：24 V / 5,000 A，标称 120 kW，含工艺窗口、容量核算与验收要点。
-- h1：24V5000A大功率水冷整流电源 电镀工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-4854-9713.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-plating-6797-5695.html
-- title（30）：工业级直流整流电源 24V 200A 电镀适用 - 整流电源
-- description（64）：工业级直流整流电源 24V 200A 电镀适用：24 V / 200 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 24V 200A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6797-5695.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-alu-0968-2457.html
-- title（34）：电解铝中的槽电压构成与压降分配：工艺窗口与电源参数匹配 - 整流电源
-- description（97）：电解铝 · 槽电压构成与压降分配：16,000 A / 900 V（单柜 1000 kW × 15 台（合计 15,000 kW）），按 2 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝中的槽电压构成与压降分配：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-0968-2457.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/process/process-battery-5871-7715.html
-- title（32）：工业级脉冲整流电源 60V 300A 电池化成适用 - 整流电源
-- description（64）：工业级脉冲整流电源 60V 300A 电池化成适用：60 V / 300 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 60V 300A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5871-7715.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-plating-2970-6366.html
-- title（30）：20V/3000A直流电源如何降低电解抛光电耗 - 整流电源
-- description（103）：电解抛光·20V/3000A直流电源如何降低电解抛光电耗：59,100 A / 12 V（800 kW 单柜），按 2150 dm²、电流密度 15–40 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：20V/3000A直流电源如何降低电解抛光电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2970-6366.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
-
-## /news/process/process-anodizing-6292-183.html
-- title（31）：60V1500A大功率电镀整流电源 阳极氧化工况 - 整流电源
-- description（65）：60V1500A大功率电镀整流电源 阳极氧化工况：60 V / 1,500 A，标称 90 kW，含工艺窗口、容量核算与验收要点。
-- h1：60V1500A大功率电镀整流电源 阳极氧化工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-6292-183.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-plating-4588-3350.html
-- title（29）：工业级智能整流电源 24V 20A 电镀适用 - 整流电源
-- description（62）：工业级智能整流电源 24V 20A 电镀适用：24 V / 20 A，标称 0.48 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 24V 20A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-4588-3350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-anodizing-5510-4677.html
-- title（34）：工业级模块化整流电源 110V 100A 阳极氧化适用 - 整流电源
-- description（67）：工业级模块化整流电源 110V 100A 阳极氧化适用：110 V / 100 A，标称 11 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 110V 100A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-5510-4677.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-cu-1498-3833.html
-- title（42）：电解铜锌电积中的极距与极板布置（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（107）：电解铜锌电积 · 极距与极板布置（多槽并联产线）：39,700 A / 200 V（单柜 1000 kW × 8 台（合计 8,000 kW）），按 126 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积中的极距与极板布置（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1498-3833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：445；图片：3
-
-## /news/process/process-plating-3311-2556.html
-- title（32）：12V/1500A整流装置如何降低电镀锌镍合金电耗 - 整流电源
-- description（98）：电镀锌镍合金·12V/1500A整流装置如何降低电镀锌镍合金电耗：170 A / 12 V（5 kW 单柜），按 67 dm²、电流密度 1–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/1500A整流装置如何降低电镀锌镍合金电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3311-2556.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/process/process-cu-4081-1164.html
-- title（32）：工业级高频开关整流电源 72V 300A 电解适用 - 整流电源
-- description（67）：工业级高频开关整流电源 72V 300A 电解适用：72 V / 300 A，标称 21.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 72V 300A 电解适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-4081-1164.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/process/process-battery-4751-2663.html
-- title（31）：380V200A大功率智能整流电源 电池化成工况 - 整流电源
-- description（64）：380V200A大功率智能整流电源 电池化成工况：380 V / 200 A，标称 76 kW，含工艺窗口、容量核算与验收要点。
-- h1：380V200A大功率智能整流电源 电池化成工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4751-2663.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-h2-1298-1351.html
-- title（41）：水电解制氢中的极距与极板布置（老整流柜改造）：工艺窗口与电源参数匹配 - 整流电源
-- description（101）：水电解制氢 · 极距与极板布置（老整流柜改造）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢中的极距与极板布置（老整流柜改造）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1298-1351.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/process/process-battery-6393-7586.html
-- title（31）：工业级充电整流电源 24V 30A 电池化成适用 - 整流电源
-- description（64）：工业级充电整流电源 24V 30A 电池化成适用：24 V / 30 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 24V 30A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6393-7586.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-plating-4778-8831.html
-- title（30）：工业级水冷整流电源 6V 3000A 电镀适用 - 整流电源
-- description（63）：工业级水冷整流电源 6V 3000A 电镀适用：6 V / 3,000 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 6V 3000A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-4778-8831.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：484；图片：3
-
-## /news/process/process-cu-1508-4726.html
-- title（44）：电解铜锌电积中的整流余量与电网谐波（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（111）：电解铜锌电积 · 整流余量与电网谐波（多槽并联产线）：61,700 A / 200 V（单柜 1000 kW × 13 台（合计 13,000 kW）），按 196 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积中的整流余量与电网谐波（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1508-4726.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：440；图片：3
-
-## /news/process/process-battery-6928-6189.html
-- title（31）：工业级直流整流电源 220V 300A 光伏适用 - 整流电源
-- description（64）：工业级直流整流电源 220V 300A 光伏适用：220 V / 300 A，标称 66 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 220V 300A 光伏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6928-6189.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/process/process-plating-6503-2940.html
-- title（31）：工业级充电整流电源 110V 50A 实验室适用 - 整流电源
-- description（65）：工业级充电整流电源 110V 50A 实验室适用：110 V / 50 A，标称 5.50 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 110V 50A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6503-2940.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-h2-1053-7344.html
-- title（35）：水电解制氢中的槽液温度与电流效率：工艺窗口与电源参数匹配 - 整流电源
-- description（96）：水电解制氢 · 槽液温度与电流效率：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢中的槽液温度与电流效率：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1053-7344.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/process/process-plating-1318-9439.html
-- title（38）：槽电压构成与压降分配（老整流柜改造）对五金电镀的影响与参数设定 - 整流电源
-- description（86）：五金电镀 · 槽电压构成与压降分配（老整流柜改造）：7,100 A / 12 V（100 kW 单柜），按 1786 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配（老整流柜改造）对五金电镀的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1318-9439.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-alu-1228-3095.html
-- title（36）：槽液温度与电流效率（老整流柜改造）对电解铝的影响与参数设定 - 整流电源
-- description（104）：电解铝 · 槽液温度与电流效率（老整流柜改造）：16,000 A / 900 V（单柜 1000 kW × 15 台（合计 15,000 kW）），按 2 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（老整流柜改造）对电解铝的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1228-3095.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/process/process-pcb-4741-1973.html
-- title（31）：工业级智能整流电源 380V 30A 线路板适用 - 整流电源
-- description（66）：工业级智能整流电源 380V 30A 线路板适用：380 V / 30 A，标称 11.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 380V 30A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-4741-1973.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：484；图片：3
-
-## /news/process/
-- title（27）：工艺与标准（795 篇） - 济南能华机电设备有限公司
-- description（63）：按行业整理的工艺与标准，含参数表与验收指标。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）
-- canonical：https://zhengliu.nhpwr.com/news/process/
+## /products/crystal-growth/page-9.html
+- title（43）：晶体生长与高温材料整流电源（820 个型号） - 第9页 - 济南能华机电设备有限公司
+- description（123）：第 9 页。单晶硅、多晶硅、蓝宝石、碳化硅生长与石墨化、烧结、熔炼等高温工艺供电，低纹波、高可靠。整流电源按功率与电压档预配置，参数逐台标注。 共 820 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：晶体生长与高温材料整流电源（820 个型号）（第 9 页）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：815；图片：3
+- 词数：1190；图片：51
 
-## /news/process/process-battery-2721-187.html
-- title（36）：300V/300A IGBT水冷整流器在电泳涂装的能效表现 - 整流电源
-- description（111）：电泳涂装·300V/300A IGBT水冷整流器在电泳涂装的能效表现：390 A / 300 V（150 kW 单柜），按 95 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：300V/300A IGBT水冷整流器在电泳涂装的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2721-187.html
+## /products/crystal-growth/nh-cry50-1000-10.html
+- title（41）：真空烧结工艺50V1000A远程监控整流电源装置｜NH-CRY50-1000-10
+- description（132）：真空烧结工艺50V1000A远程监控整流电源装置：NH-CRY50-1000-10，50.0 kW / 50.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结工艺50V1000A远程监控整流电源装置（NH-CRY50-1000-10，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：415；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：628；图片：6
 
-## /news/process/process-chlor-1023-1753.html
-- title（27）：极距与极板布置对氯碱电解的影响与参数设定 - 整流电源
-- description（93）：氯碱电解 · 极距与极板布置：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置对氯碱电解的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1023-1753.html
+## /products/crystal-growth/nh-cry50-1000-4.html
+- title（42）：数字化型真空烧结整流电源 50V/1000A 可定制｜NH-CRY50-1000-4
+- description（127）：数字化型真空烧结整流电源 50V/1000A 可定制：NH-CRY50-1000-4，50 kW / 50 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：数字化型真空烧结整流电源 50V/1000A 可定制（NH-CRY50-1000-4，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
 
-## /news/process/process-battery-5753-6878.html
-- title（32）：工业级稳压整流电源 380V 300A 充电站适用 - 整流电源
-- description（66）：工业级稳压整流电源 380V 300A 充电站适用：380 V / 300 A，标称 114 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 380V 300A 充电站适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5753-6878.html
+## /products/crystal-growth/nh-cry80-5000.html
+- title（40）：80V大电流碳化硅生长整流电源 5000A 双反星形｜NH-CRY80-5000
+- description（127）：80V大电流碳化硅生长整流电源 5000A 双反星形：NH-CRY80-5000，400 kW / 80 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80V大电流碳化硅生长整流电源 5000A 双反星形（NH-CRY80-5000，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-5000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
 
-## /news/process/process-ec-1403-3095.html
-- title（39）：槽液温度与电流效率（老整流柜改造）对电化学水处理的影响与参数设定 - 整流电源
-- description（88）：电化学水处理 · 槽液温度与电流效率（老整流柜改造）：2,600 A / 60 V（200 kW 单柜），按 1311 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（老整流柜改造）对电化学水处理的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1403-3095.html
+## /products/crystal-growth/nh-cry200-200.html
+- title（39）：单晶硅生长专用有载调压整流电源 200V/200A｜NH-CRY200-200
+- description（124）：单晶硅生长专用有载调压整流电源 200V/200A：NH-CRY200-200，40 kW / 200 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长专用有载调压整流电源 200V/200A（NH-CRY200-200，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-200.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：406；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-battery-2687-187.html
-- title（36）：250V/400A IGBT水冷整流器在电泳涂装的能效表现 - 整流电源
-- description（110）：电泳涂装·250V/400A IGBT水冷整流器在电泳涂装的能效表现：250 A / 300 V（75 kW 单柜），按 73 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：250V/400A IGBT水冷整流器在电泳涂装的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2687-187.html
+## /products/crystal-growth/nh-cry100-2000-13.html
+- title（44）：100V2000APLC控制整流电源 蓝宝石生长专用｜NH-CRY100-2000-13
+- description（138）：100V2000APLC控制整流电源 蓝宝石生长专用：NH-CRY100-2000-13，200.0 kW / 100.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V2000APLC控制整流电源 蓝宝石生长专用（NH-CRY100-2000-13，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
 
-## /news/process/process-plating-2129-5306.html
-- title（33）：12V/500A 可控硅直流电源在五金电镀的能效表现 - 整流电源
-- description（117）：五金电镀·12V/500A 可控硅直流电源在五金电镀的能效表现：1,700 A / 12 V（20 kW 单柜），按 433 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/500A 可控硅直流电源在五金电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2129-5306.html
+## /products/crystal-growth/nh-cry10-5000-5.html
+- title（40）：石墨化炉工艺10V5000A双反星形整流电源装置｜NH-CRY10-5000-5
+- description（131）：石墨化炉工艺10V5000A双反星形整流电源装置：NH-CRY10-5000-5，50.0 kW / 10.0 V / 5000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉工艺10V5000A双反星形整流电源装置（NH-CRY10-5000-5，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-5000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：641；图片：6
 
-## /news/process/process-battery-3618-5123.html
-- title（31）：800V/80A直流电源如何降低等离子体应用电耗 - 整流电源
-- description（97）：等离子体应用·800V/80A直流电源如何降低等离子体应用电耗：350 A / 300 V（100 kW 单柜），按 38 路负载、放电 1–20 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：800V/80A直流电源如何降低等离子体应用电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3618-5123.html
+## /products/crystal-growth/nh-cry30-5000-3.html
+- title（40）：触摸屏控制整流电源 石墨加热用 30V5000A｜NH-CRY30-5000-3
+- description（126）：触摸屏控制整流电源 石墨加热用 30V5000A：NH-CRY30-5000-3，150 kW / 30 V / 5000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：触摸屏控制整流电源 石墨加热用 30V5000A（NH-CRY30-5000-3，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
 
-## /news/process/process-plating-3270-5455.html
-- title（32）：15V/3000A 脉冲整流柜在电镀硬铬的能效表现 - 整流电源
-- description（106）：电镀硬铬·15V/3000A 脉冲整流柜在电镀硬铬的能效表现：67,000 A / 12 V（1000 kW 单柜），按 1490 dm²、电流密度 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/3000A 脉冲整流柜在电镀硬铬的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3270-5455.html
+## /products/crystal-growth/nh-cry600-3000-4.html
+- title（47）：PLC控制型电子束熔炼整流电源 600V/3000A 可定制｜NH-CRY600-3000-4
+- description（136）：PLC控制型电子束熔炼整流电源 600V/3000A 可定制：NH-CRY600-3000-4，1800 kW / 600 V / 3000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：PLC控制型电子束熔炼整流电源 600V/3000A 可定制（NH-CRY600-3000-4，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-3000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：678；图片：6
 
-## /news/process/process-ec-6609-5212.html
-- title（31）：工业级高压整流电源 800V 20A 电化学适用 - 整流电源
-- description（63）：工业级高压整流电源 800V 20A 电化学适用：800 V / 20 A，标称 16 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 800V 20A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6609-5212.html
+## /products/crystal-growth/nh-cry200-1000.html
+- title（37）：多晶硅还原用200V1000A可编程整流电源｜NH-CRY200-1000
+- description（125）：多晶硅还原用200V1000A可编程整流电源：NH-CRY200-1000，200 kW / 200 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原用200V1000A可编程整流电源（NH-CRY200-1000，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：634；图片：6
 
-## /news/process/process-battery-6081-1416.html
-- title（30）：48V1500A大功率电解整流电源 热处理工况 - 整流电源
-- description（64）：48V1500A大功率电解整流电源 热处理工况：48 V / 1,500 A，标称 72 kW，含工艺窗口、容量核算与验收要点。
-- h1：48V1500A大功率电解整流电源 热处理工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6081-1416.html
+## /products/crystal-growth/nh-cry80-8000.html
+- title（41）：智能温控型真空烧结整流电源 80V/8000A 可定制｜NH-CRY80-8000
+- description（128）：智能温控型真空烧结整流电源 80V/8000A 可定制：NH-CRY80-8000，640 kW / 80 V / 8000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：智能温控型真空烧结整流电源 80V/8000A 可定制（NH-CRY80-8000，8000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-8000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
 
-## /news/process/process-battery-6397-9362.html
-- title（31）：工业级充电整流电源 24V 50A 电池化成适用 - 整流电源
-- description（64）：工业级充电整流电源 24V 50A 电池化成适用：24 V / 50 A，标称 1.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 24V 50A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6397-9362.html
+## /products/crystal-growth/nh-cry60-15000-6.html
+- title（46）：石墨化炉宽范围输入整流电源柜 60V15000A 成套供货｜NH-CRY60-15000-6
+- description（140）：石墨化炉宽范围输入整流电源柜 60V15000A 成套供货：NH-CRY60-15000-6，900.0 kW / 60.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉宽范围输入整流电源柜 60V15000A 成套供货（NH-CRY60-15000-6，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-15000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
 
-## /news/process/process-battery-3403-6834.html
-- title（37）：110V/200A 模块化整流电源在直流屏操作电源的能效表现 - 整流电源
-- description（115）：直流屏操作电源·110V/200A 模块化整流电源在直流屏操作电源的能效表现：260 A / 300 V（100 kW 单柜），按 45 路负载、0.1 C 均充 / 0.01 C 浮充 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：110V/200A 模块化整流电源在直流屏操作电源的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3403-6834.html
+## /products/crystal-growth/nh-cry20-15000-2.html
+- title（44）：20V大电流硅碳棒加热整流电源 15000A 远程监控｜NH-CRY20-15000-2
+- description（132）：20V大电流硅碳棒加热整流电源 15000A 远程监控：NH-CRY20-15000-2，300 kW / 20 V / 15000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：20V大电流硅碳棒加热整流电源 15000A 远程监控（NH-CRY20-15000-2，15000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-15000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
 
-## /news/process/process-plating-2228-5187.html
-- title（36）：12V/800A IGBT水冷整流装置在塑料电镀的能效表现 - 整流电源
-- description（122）：塑料电镀·12V/800A IGBT水冷整流装置在塑料电镀的能效表现：2,300 A / 12 V（30 kW 单柜），按 1156 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/800A IGBT水冷整流装置在塑料电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2228-5187.html
+## /products/crystal-growth/nh-cry10-25000.html
+- title（40）：10V25000A高功率因数整流电源 热压烧结专用｜NH-CRY10-25000
+- description（128）：10V25000A高功率因数整流电源 热压烧结专用：NH-CRY10-25000，250 kW / 10 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V25000A高功率因数整流电源 热压烧结专用（NH-CRY10-25000，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-25000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：448；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：666；图片：6
 
-## /news/process/process-battery-6433-550.html
-- title（31）：工业级充电整流电源 60V 10A 轨道交通适用 - 整流电源
-- description（64）：工业级充电整流电源 60V 10A 轨道交通适用：60 V / 10 A，标称 0.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 60V 10A 轨道交通适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6433-550.html
+## /products/crystal-growth/nh-cry50-500-11.html
+- title（40）：碳化硅生长工艺50V500A能量回馈整流电源装置｜NH-CRY50-500-11
+- description（130）：碳化硅生长工艺50V500A能量回馈整流电源装置：NH-CRY50-500-11，25.0 kW / 50.0 V / 500.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长工艺50V500A能量回馈整流电源装置（NH-CRY50-500-11，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-500-11.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
 
-## /news/process/process-battery-1168-2457.html
-- title（34）：槽电压构成与压降分配对电池化成与充放电的影响与参数设定 - 整流电源
-- description（78）：电池化成与充放电 · 槽电压构成与压降分配：280 A / 300 V（100 kW 单柜），按 64 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配对电池化成与充放电的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1168-2457.html
+## /products/crystal-growth/nh-cry60-1000.html
+- title（39）：热压烧结整流电源 60kW 60V1000A 柜式｜NH-CRY60-1000
+- description（124）：热压烧结整流电源 60kW 60V1000A 柜式：NH-CRY60-1000，60 kW / 60 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结整流电源 60kW 60V1000A 柜式（NH-CRY60-1000，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-1000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：423；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
 
-## /news/process/process-plating-2052-9980.html
-- title（37）：24V/1500A IGBT水冷直流电源在五金电镀的能效表现 - 整流电源
-- description（121）：五金电镀·24V/1500A IGBT水冷直流电源在五金电镀的能效表现：2,100 A / 12 V（30 kW 单柜），按 524 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/1500A IGBT水冷直流电源在五金电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2052-9980.html
+## /products/crystal-growth/nh-cry100-500-3.html
+- title（46）：碳化硅生长整流电源 50kW 100V500A 过流过压保护｜NH-CRY100-500-3
+- description（137）：碳化硅生长整流电源 50kW 100V500A 过流过压保护：NH-CRY100-500-3，50.0 kW / 100.0 V / 500.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长整流电源 50kW 100V500A 过流过压保护（NH-CRY100-500-3，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-500-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
 
-## /news/process/process-anodizing-4283-7549.html
-- title（33）：工业级可控硅整流电源 72V 300A 阳极氧化适用 - 整流电源
-- description（68）：工业级可控硅整流电源 72V 300A 阳极氧化适用：72 V / 300 A，标称 21.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 72V 300A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4283-7549.html
+## /products/crystal-growth/nh-cry30-5000-5.html
+- title（43）：紧凑型型单晶硅生长整流电源 30V/5000A 可定制｜NH-CRY30-5000-5
+- description（129）：紧凑型型单晶硅生长整流电源 30V/5000A 可定制：NH-CRY30-5000-5，150 kW / 30 V / 5000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：紧凑型型单晶硅生长整流电源 30V/5000A 可定制（NH-CRY30-5000-5，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
 
-## /news/process/process-foil-1203-7344.html
-- title（36）：电解铜箔生箔中的槽液温度与电流效率：工艺窗口与电源参数匹配 - 整流电源
-- description（77）：电解铜箔生箔 · 槽液温度与电流效率：4,400 A / 6 V（30 kW 单柜），按 111 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔中的槽液温度与电流效率：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1203-7344.html
+## /products/crystal-growth/nh-cry100-20000-15.html
+- title（54）：石墨化炉整流柜 100V/20000A IGBT水冷 三相380V进线｜NH-CRY100-20000-15
+- description（157）：石墨化炉整流柜 100V/20000A IGBT水冷 三相380V进线：NH-CRY100-20000-15，2000 kW / 100 V / 20000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉整流柜 100V/20000A IGBT水冷 三相380V进线（NH-CRY100-20000-15，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-15.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
 
-## /news/process/process-plating-2341-4932.html
-- title（39）：12V/2000A 高频开关整流电源在次氯酸钠电解消毒的能效表现 - 整流电源
-- description（116）：次氯酸钠电解消毒·12V/2000A 高频开关整流电源在次氯酸钠电解消毒的能效表现：53,900 A / 12 V（800 kW 单柜），按 2397 dm²、电流密度 15–30 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/2000A 高频开关整流电源在次氯酸钠电解消毒的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2341-4932.html
+## /products/crystal-growth/nh-cry100-3000-5.html
+- title（41）：真空熔炼工艺100V3000A双极性整流电源装置｜NH-CRY100-3000-5
+- description（135）：真空熔炼工艺100V3000A双极性整流电源装置：NH-CRY100-3000-5，300.0 kW / 100.0 V / 3000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼工艺100V3000A双极性整流电源装置（NH-CRY100-3000-5，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-3000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
 
-## /news/process/process-battery-2159-7974.html
-- title（37）：36V/4000A IGBT水冷整流器在单晶炉加热的能效表现 - 整流电源
-- description（109）：单晶炉加热·36V/4000A IGBT水冷整流器在单晶炉加热的能效表现：290 A / 300 V（100 kW 单柜），按 49 路负载、加热 1,000–6,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：36V/4000A IGBT水冷整流器在单晶炉加热的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2159-7974.html
+## /products/crystal-growth/nh-cry50-25000-4.html
+- title（43）：石墨化炉工艺50V25000A触摸屏控制整流电源装置｜NH-CRY50-25000-4
+- description（138）：石墨化炉工艺50V25000A触摸屏控制整流电源装置：NH-CRY50-25000-4，1250.0 kW / 50.0 V / 25000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉工艺50V25000A触摸屏控制整流电源装置（NH-CRY50-25000-4，25000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-25000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
 
-## /news/process/process-cu-3112-2602.html
-- title（38）：150V/15000A IGBT水冷整流装置在电解铜的能效表现 - 整流电源
-- description（117）：电解铜·150V/15000A IGBT水冷整流装置在电解铜的能效表现：32,800 A / 200 V（单柜 1000 kW × 7 台），按 104 m²、电流密度 280–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：150V/15000A IGBT水冷整流装置在电解铜的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-3112-2602.html
+## /products/crystal-growth/nh-cry200-5000-7.html
+- title（40）：200V5000A 多晶硅还原自动换向整流电源｜NH-CRY200-5000-7
+- description（135）：200V5000A 多晶硅还原自动换向整流电源：NH-CRY200-5000-7，1000.0 kW / 200.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：200V5000A 多晶硅还原自动换向整流电源（NH-CRY200-5000-7，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-5000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
 
-## /news/process/process-battery-3356-6417.html
-- title（29）：400V/150A整流器如何降低电阻加热电耗 - 整流电源
-- description（97）：电阻加热·400V/150A整流器如何降低电阻加热电耗：250 A / 300 V（75 kW 单柜），按 76 路负载、加热 500–5,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/150A整流器如何降低电阻加热电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3356-6417.html
+## /products/crystal-growth/nh-cry20-5000-3.html
+- title（42）：数字化型真空烧结整流电源 20V/5000A 可定制｜NH-CRY20-5000-3
+- description（128）：数字化型真空烧结整流电源 20V/5000A 可定制：NH-CRY20-5000-3，100 kW / 20 V / 5000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：数字化型真空烧结整流电源 20V/5000A 可定制（NH-CRY20-5000-3，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-5000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
 
-## /news/process/process-plating-5723-4710.html
-- title（33）：220V300A大功率稳压整流电源 五金表面处理工况 - 整流电源
-- description（66）：220V300A大功率稳压整流电源 五金表面处理工况：220 V / 300 A，标称 66 kW，含工艺窗口、容量核算与验收要点。
-- h1：220V300A大功率稳压整流电源 五金表面处理工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5723-4710.html
+## /products/crystal-growth/nh-cry20-20000-3.html
+- title（40）：石墨化炉用20V20000A以太网通讯整流电源｜NH-CRY20-20000-3
+- description（134）：石墨化炉用20V20000A以太网通讯整流电源：NH-CRY20-20000-3，400.0 kW / 20.0 V / 20000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉用20V20000A以太网通讯整流电源（NH-CRY20-20000-3，20000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-20000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
 
-## /news/process/process-chlor-6106-4023.html
-- title（33）：工业级电解整流电源 60V 1500A 氯碱化工适用 - 整流电源
-- description（67）：工业级电解整流电源 60V 1500A 氯碱化工适用：60 V / 1,500 A，标称 90 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 60V 1500A 氯碱化工适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-6106-4023.html
+## /products/crystal-growth/nh-cry350-200.html
+- title（47）：350V/200A 加热整流电源 IGBT水冷整流器 过流过压保护｜NH-CRY350-200
+- description（146）：350V/200A 加热整流电源 IGBT水冷整流器 过流过压保护：NH-CRY350-200，70 kW / 350 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：350V/200A 加热整流电源 IGBT水冷整流器 过流过压保护（NH-CRY350-200，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：689；图片：6
 
-## /news/process/process-h2-2940-5674.html
-- title（29）：75V/4000A整流柜如何降低电解制氢电耗 - 整流电源
-- description（104）：电解制氢·75V/4000A整流柜如何降低电解制氢电耗：6,000 A / 300 V（单柜 1000 kW × 2 台），按 1 m²、电流密度 2–10 kA/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：75V/4000A整流柜如何降低电解制氢电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-2940-5674.html
+## /products/crystal-growth/nh-cry30-3000-4.html
+- title（44）：硅碳棒加热能量回馈整流电源柜 30V3000A 成套供货｜NH-CRY30-3000-4
+- description（129）：硅碳棒加热能量回馈整流电源柜 30V3000A 成套供货：NH-CRY30-3000-4，90 kW / 30 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热能量回馈整流电源柜 30V3000A 成套供货（NH-CRY30-3000-4，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-3000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
 
-## /news/process/process-foil-4848-4997.html
-- title（33）：工业级水冷整流电源 24V 2000A 铜箔生产适用 - 整流电源
-- description（67）：工业级水冷整流电源 24V 2000A 铜箔生产适用：24 V / 2,000 A，标称 48 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 24V 2000A 铜箔生产适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-4848-4997.html
+## /products/crystal-growth/nh-cry600-1000-7.html
+- title（46）：600V1000AModbus通讯整流电源 单晶硅生长专用｜NH-CRY600-1000-7
+- description（140）：600V1000AModbus通讯整流电源 单晶硅生长专用：NH-CRY600-1000-7，600.0 kW / 600.0 V / 1000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：600V1000AModbus通讯整流电源 单晶硅生长专用（NH-CRY600-1000-7，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
 
-## /news/process/process-ec-3540-8956.html
-- title（30）：100V/1000A整流柜如何降低硬质氧化电耗 - 整流电源
-- description（103）：硬质氧化·100V/1000A整流柜如何降低硬质氧化电耗：11,100 A / 60 V（800 kW 单柜），按 3960 dm²、电流密度 2–3.5 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：100V/1000A整流柜如何降低硬质氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-3540-8956.html
+## /products/crystal-growth/nh-cry30-500-2.html
+- title（41）：晶体生长远程监控整流电源柜 30V500A 成套供货｜NH-CRY30-500-2
+- description（125）：晶体生长远程监控整流电源柜 30V500A 成套供货：NH-CRY30-500-2，15 kW / 30 V / 500 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：晶体生长远程监控整流电源柜 30V500A 成套供货（NH-CRY30-500-2，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-500-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
 
-## /news/process/process-plating-2088-9980.html
-- title（37）：15V/2000A IGBT水冷直流电源在五金电镀的能效表现 - 整流电源
-- description（123）：五金电镀·15V/2000A IGBT水冷直流电源在五金电镀的能效表现：7,400 A / 12 V（100 kW 单柜），按 1856 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/2000A IGBT水冷直流电源在五金电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2088-9980.html
+## /products/crystal-growth/nh-cry30-2000-2.html
+- title（44）：单晶硅生长有载调压整流电源柜 30V2000A 成套供货｜NH-CRY30-2000-2
+- description（129）：单晶硅生长有载调压整流电源柜 30V2000A 成套供货：NH-CRY30-2000-2，60 kW / 30 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长有载调压整流电源柜 30V2000A 成套供货（NH-CRY30-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-2000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
 
-## /news/process/process-battery-6930-2132.html
-- title（30）：220V300A大功率直流整流电源 电容器工况 - 整流电源
-- description（63）：220V300A大功率直流整流电源 电容器工况：220 V / 300 A，标称 66 kW，含工艺窗口、容量核算与验收要点。
-- h1：220V300A大功率直流整流电源 电容器工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6930-2132.html
+## /products/crystal-growth/nh-cry30-1000-2.html
+- title（38）：数字化整流电源 晶体生长用 30V1000A｜NH-CRY30-1000-2
+- description（123）：数字化整流电源 晶体生长用 30V1000A：NH-CRY30-1000-2，30 kW / 30 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：数字化整流电源 晶体生长用 30V1000A（NH-CRY30-1000-2，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-1000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
 
-## /news/process/process-plating-5364-1528.html
-- title（31）：工业级模块化整流电源 12V 50A 实验室适用 - 整流电源
-- description（64）：工业级模块化整流电源 12V 50A 实验室适用：12 V / 50 A，标称 0.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 12V 50A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5364-1528.html
+## /products/crystal-growth/nh-cry20-8000.html
+- title（43）：硅碳棒加热整流电源 160kW 20V8000A 能量回馈｜NH-CRY20-8000
+- description（129）：硅碳棒加热整流电源 160kW 20V8000A 能量回馈：NH-CRY20-8000，160 kW / 20 V / 8000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热整流电源 160kW 20V8000A 能量回馈（NH-CRY20-8000，8000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-8000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：455；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-ec-1148-1753.html
-- title（34）：电化学水处理中的极距与极板布置：工艺窗口与电源参数匹配 - 整流电源
-- description（78）：电化学水处理 · 极距与极板布置：7,200 A / 60 V（500 kW 单柜），按 3576 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的极距与极板布置：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1148-1753.html
+## /products/crystal-growth/nh-cry60-30000.html
+- title（49）：石墨化炉整流柜 60V/30000A IGBT水冷 三相380V进线｜NH-CRY60-30000
+- description（151）：石墨化炉整流柜 60V/30000A IGBT水冷 三相380V进线：NH-CRY60-30000，1800 kW / 60 V / 30000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉整流柜 60V/30000A IGBT水冷 三相380V进线（NH-CRY60-30000，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：408；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：690；图片：6
 
-## /news/process/process-foil-1448-1351.html
-- title（37）：极距与极板布置（老整流柜改造）对电解铜箔生箔的影响与参数设定 - 整流电源
-- description（83）：电解铜箔生箔 · 极距与极板布置（老整流柜改造）：7,000 A / 6 V（50 kW 单柜），按 176 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（老整流柜改造）对电解铜箔生箔的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1448-1351.html
+## /products/crystal-growth/nh-cry50-5000-4.html
+- title（39）：50V5000A 多晶硅还原高精度恒流整流电源｜NH-CRY50-5000-4
+- description（126）：50V5000A 多晶硅还原高精度恒流整流电源：NH-CRY50-5000-4，250 kW / 50 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：50V5000A 多晶硅还原高精度恒流整流电源（NH-CRY50-5000-4，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：416；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
 
-## /news/process/process-foil-4916-5329.html
-- title（31）：60V3000A大功率水冷整流电源 铜箔生产工况 - 整流电源
-- description（66）：60V3000A大功率水冷整流电源 铜箔生产工况：60 V / 3,000 A，标称 180 kW，含工艺窗口、容量核算与验收要点。
-- h1：60V3000A大功率水冷整流电源 铜箔生产工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-4916-5329.html
+## /products/crystal-growth/nh-cry30-5000-8.html
+- title（37）：热压烧结用30V5000A双反星形整流电源｜NH-CRY30-5000-8
+- description（123）：热压烧结用30V5000A双反星形整流电源：NH-CRY30-5000-8，150 kW / 30 V / 5000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结用30V5000A双反星形整流电源（NH-CRY30-5000-8，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
 
-## /news/process/process-battery-3574-6382.html
-- title（32）：800V/25A 脉冲整流装置在磁控溅射的能效表现 - 整流电源
-- description（97）：磁控溅射·800V/25A 脉冲整流装置在磁控溅射的能效表现：380 A / 300 V（150 kW 单柜），按 90 路负载、单靶 5–100 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：800V/25A 脉冲整流装置在磁控溅射的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3574-6382.html
+## /products/crystal-growth/nh-cry40-10000-2.html
+- title（45）：石墨化炉智能温控整流电源柜 40V10000A 成套供货｜NH-CRY40-10000-2
+- description（133）：石墨化炉智能温控整流电源柜 40V10000A 成套供货：NH-CRY40-10000-2，400 kW / 40 V / 10000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉智能温控整流电源柜 40V10000A 成套供货（NH-CRY40-10000-2，10000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-10000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-plating-1763-3848.html
-- title（42）：五金电镀中的电流密度与产量关系（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（83）：五金电镀 · 电流密度与产量关系（高湿酸雾车间）：2,400 A / 12 V（30 kW 单柜），按 611 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：五金电镀中的电流密度与产量关系（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1763-3848.html
+## /products/crystal-growth/nh-cry60-3000-4.html
+- title（42）：热压烧结可编程整流电源柜 60V3000A 成套供货｜NH-CRY60-3000-4
+- description（134）：热压烧结可编程整流电源柜 60V3000A 成套供货：NH-CRY60-3000-4，180.0 kW / 60.0 V / 3000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结可编程整流电源柜 60V3000A 成套供货（NH-CRY60-3000-4，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-3000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：451；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
 
-## /news/process/process-cu-3150-9745.html
-- title（35）：280V/10000A 可控硅整流电源在电解锰的能效表现 - 整流电源
-- description（113）：电解锰·280V/10000A 可控硅整流电源在电解锰的能效表现：20,000 A / 200 V（单柜 1000 kW × 4 台），按 50 m²、电流密度 350–450 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：280V/10000A 可控硅整流电源在电解锰的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-3150-9745.html
+## /products/crystal-growth/nh-cry100-8000-6.html
+- title（41）：石墨化炉工艺100V8000A软启动整流电源装置｜NH-CRY100-8000-6
+- description（135）：石墨化炉工艺100V8000A软启动整流电源装置：NH-CRY100-8000-6，800.0 kW / 100.0 V / 8000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉工艺100V8000A软启动整流电源装置（NH-CRY100-8000-6，8000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-8000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：441；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
 
-## /news/process/process-battery-2551-3261.html
-- title（34）：200V/500A 高频开关整流柜在电机励磁的能效表现 - 整流电源
-- description（108）：电机励磁·200V/500A 高频开关整流柜在电机励磁的能效表现：280 A / 300 V（100 kW 单柜），按 57 路负载、转子 300–1,200 A（按机型） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：200V/500A 高频开关整流柜在电机励磁的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2551-3261.html
+## /products/crystal-growth/nh-cry20-20000.html
+- title（38）：石墨化炉用20V20000A以太网通讯整流电源｜NH-CRY20-20000
+- description（126）：石墨化炉用20V20000A以太网通讯整流电源：NH-CRY20-20000，400 kW / 20 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉用20V20000A以太网通讯整流电源（NH-CRY20-20000，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-20000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：440；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
 
-## /news/process/process-cu-0998-1753.html
-- title（34）：电解铜锌电积中的极距与极板布置：工艺窗口与电源参数匹配 - 整流电源
-- description（101）：电解铜锌电积 · 极距与极板布置：46,000 A / 200 V（单柜 1000 kW × 10 台（合计 10,000 kW）），按 146 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积中的极距与极板布置：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-0998-1753.html
+## /products/crystal-growth/nh-cry30-5000-13.html
+- title（43）：晶体生长工艺30V5000AIGBT逆变整流电源装置｜NH-CRY30-5000-13
+- description（149）：晶体生长工艺30V5000AIGBT逆变整流电源装置：NH-CRY30-5000-13，150.0 kW / 30.0 V / 5000.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：晶体生长工艺30V5000AIGBT逆变整流电源装置（NH-CRY30-5000-13，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：448；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
 
-## /news/process/process-battery-5698-6999.html
-- title（32）：工业级稳压整流电源 110V 200A 热处理适用 - 整流电源
-- description（65）：工业级稳压整流电源 110V 200A 热处理适用：110 V / 200 A，标称 22 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 110V 200A 热处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5698-6999.html
+## /products/crystal-growth/nh-cry200-5000-6.html
+- title（41）：200V5000A 多晶硅还原以太网通讯整流电源｜NH-CRY200-5000-6
+- description（136）：200V5000A 多晶硅还原以太网通讯整流电源：NH-CRY200-5000-6，1000.0 kW / 200.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：200V5000A 多晶硅还原以太网通讯整流电源（NH-CRY200-5000-6，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-5000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
 
-## /news/process/page-16.html
-- title（26）：工艺与标准（795 篇） - 第16页 - 能华机电
-- description（79）：按行业整理的工艺与标准，含参数表与验收指标。 第 16 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 16 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-16.html
+## /products/crystal-growth/nh-cry36-4000-8.html
+- title（47）：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高｜NH-CRY36-4000-8
+- description（133）：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高：NH-CRY36-4000-8，144 kW / 36 V / 4000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高（NH-CRY36-4000-8，4000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
+
+## /products/crystal-growth/nh-cry100-2000-12.html
+- title（41）：多晶硅还原用100V2000A远程监控整流电源｜NH-CRY100-2000-12
+- description（135）：多晶硅还原用100V2000A远程监控整流电源：NH-CRY100-2000-12，200.0 kW / 100.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原用100V2000A远程监控整流电源（NH-CRY100-2000-12，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：639；图片：6
+
+## /products/crystal-growth/nh-cry60-10000-5.html
+- title（42）：真空烧结专用有载调压整流电源 60V/10000A｜NH-CRY60-10000-5
+- description（136）：真空烧结专用有载调压整流电源 60V/10000A：NH-CRY60-10000-5，600.0 kW / 60.0 V / 10000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结专用有载调压整流电源 60V/10000A（NH-CRY60-10000-5，10000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-10000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/crystal-growth/nh-cry200-1000-5.html
+- title（41）：200V1000A智能温控整流电源 真空熔炼专用｜NH-CRY200-1000-5
+- description（129）：200V1000A智能温控整流电源 真空熔炼专用：NH-CRY200-1000-5，200 kW / 200 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：200V1000A智能温控整流电源 真空熔炼专用（NH-CRY200-1000-5，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
+## /products/crystal-growth/nh-cry100-5000-3.html
+- title（42）：多晶硅还原工艺100V5000A晶闸管整流电源装置｜NH-CRY100-5000-3
+- description（130）：多晶硅还原工艺100V5000A晶闸管整流电源装置：NH-CRY100-5000-3，500 kW / 100 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原工艺100V5000A晶闸管整流电源装置（NH-CRY100-5000-3，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：640；图片：6
+
+## /products/crystal-growth/nh-cry30-500-5.html
+- title（35）：蓝宝石生长用30V500A可编程整流电源｜NH-CRY30-500-5
+- description（125）：蓝宝石生长用30V500A可编程整流电源：NH-CRY30-500-5，15.0 kW / 30.0 V / 500.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长用30V500A可编程整流电源（NH-CRY30-500-5，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/crystal-growth/nh-cry200-500-2.html
+- title（39）：真空熔炼专用晶闸管整流电源 200V/500A｜NH-CRY200-500-2
+- description（125）：真空熔炼专用晶闸管整流电源 200V/500A：NH-CRY200-500-2，100 kW / 200 V / 500 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼专用晶闸管整流电源 200V/500A（NH-CRY200-500-2，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：650；图片：6
+
+## /products/crystal-growth/nh-cry40-3000-11.html
+- title（50）：定制120kW 40V/3000A 加热整流电源 IGBT水冷结构｜NH-CRY40-3000-11
+- description（150）：定制120kW 40V/3000A 加热整流电源 IGBT水冷结构：NH-CRY40-3000-11，120 kW / 40 V / 3000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制120kW 40V/3000A 加热整流电源 IGBT水冷结构（NH-CRY40-3000-11，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
+
+## /products/crystal-growth/nh-cry80-2000-6.html
+- title（39）：80V大电流石墨加热整流电源 2000A 可逆｜NH-CRY80-2000-6
+- description（131）：80V大电流石墨加热整流电源 2000A 可逆：NH-CRY80-2000-6，160.0 kW / 80.0 V / 2000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80V大电流石墨加热整流电源 2000A 可逆（NH-CRY80-2000-6，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
+
+## /products/crystal-growth/nh-cry600-500-5.html
+- title（42）：蓝宝石生长直流整流电源 600V500A 晶闸管机型｜NH-CRY600-500-5
+- description（135）：蓝宝石生长直流整流电源 600V500A 晶闸管机型：NH-CRY600-500-5，300.0 kW / 600.0 V / 500.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长直流整流电源 600V500A 晶闸管机型（NH-CRY600-500-5，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
+
+## /products/crystal-growth/nh-cry60-15000-4.html
+- title（43）：触摸屏控制整流电源 硅碳棒加热用 60V15000A｜NH-CRY60-15000-4
+- description（137）：触摸屏控制整流电源 硅碳棒加热用 60V15000A：NH-CRY60-15000-4，900.0 kW / 60.0 V / 15000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：触摸屏控制整流电源 硅碳棒加热用 60V15000A（NH-CRY60-15000-4，15000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-15000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/crystal-growth/nh-cry600-3000-5.html
+- title（42）：600V3000A 碳化硅生长IGBT逆变整流电源｜NH-CRY600-3000-5
+- description（144）：600V3000A 碳化硅生长IGBT逆变整流电源：NH-CRY600-3000-5，1800 kW / 600 V / 3000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：600V3000A 碳化硅生长IGBT逆变整流电源（NH-CRY600-3000-5，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-3000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：681；图片：6
+
+## /products/crystal-growth/nh-cry80-1000-6.html
+- title（43）：真空烧结整流电源 80kW 80V1000A 能量回馈｜NH-CRY80-1000-6
+- description（128）：真空烧结整流电源 80kW 80V1000A 能量回馈：NH-CRY80-1000-6，80 kW / 80 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结整流电源 80kW 80V1000A 能量回馈（NH-CRY80-1000-6，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/crystal-growth/nh-cry30-15000.html
+- title（38）：石墨加热专用风冷整流电源 30V/15000A｜NH-CRY30-15000
+- description（126）：石墨加热专用风冷整流电源 30V/15000A：NH-CRY30-15000，450 kW / 30 V / 15000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热专用风冷整流电源 30V/15000A（NH-CRY30-15000，15000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/crystal-growth/nh-cry600-1000-2.html
+- title（42）：晶体生长专用有载调压整流电源 600V/1000A｜NH-CRY600-1000-2
+- description（130）：晶体生长专用有载调压整流电源 600V/1000A：NH-CRY600-1000-2，600 kW / 600 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：晶体生长专用有载调压整流电源 600V/1000A（NH-CRY600-1000-2，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/crystal-growth/nh-cry40-8000.html
+- title（43）：硅碳棒加热专用Modbus通讯整流电源 40V/8000A｜NH-CRY40-8000
+- description（130）：硅碳棒加热专用Modbus通讯整流电源 40V/8000A：NH-CRY40-8000，320 kW / 40 V / 8000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热专用Modbus通讯整流电源 40V/8000A（NH-CRY40-8000，8000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-8000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：642；图片：6
+
+## /products/crystal-growth/nh-cry100-5000-8.html
+- title（45）：软启动型单晶硅生长整流电源 100V/5000A 可定制｜NH-CRY100-5000-8
+- description（139）：软启动型单晶硅生长整流电源 100V/5000A 可定制：NH-CRY100-5000-8，500.0 kW / 100.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：软启动型单晶硅生长整流电源 100V/5000A 可定制（NH-CRY100-5000-8，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/crystal-growth/nh-cry30-500-6.html
+- title（41）：晶体生长远程监控整流电源柜 30V500A 成套供货｜NH-CRY30-500-6
+- description（131）：晶体生长远程监控整流电源柜 30V500A 成套供货：NH-CRY30-500-6，15.0 kW / 30.0 V / 500.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：晶体生长远程监控整流电源柜 30V500A 成套供货（NH-CRY30-500-6，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
+
+## /products/crystal-growth/nh-cry40-5000-4.html
+- title（42）：热压烧结工艺40V5000A过流过压保护整流电源装置｜NH-CRY40-5000-4
+- description（135）：热压烧结工艺40V5000A过流过压保护整流电源装置：NH-CRY40-5000-4，200.0 kW / 40.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结工艺40V5000A过流过压保护整流电源装置（NH-CRY40-5000-4，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-5000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/crystal-growth/nh-cry50-2000-3.html
+- title（37）：50V2000A 真空烧结自动换向整流电源｜NH-CRY50-2000-3
+- description（123）：50V2000A 真空烧结自动换向整流电源：NH-CRY50-2000-3，100 kW / 50 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：50V2000A 真空烧结自动换向整流电源（NH-CRY50-2000-3，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/crystal-growth/nh-cry20-2000-2.html
+- title（39）：紧凑型整流电源 硅碳棒加热用 20V2000A｜NH-CRY20-2000-2
+- description（124）：紧凑型整流电源 硅碳棒加热用 20V2000A：NH-CRY20-2000-2，40 kW / 20 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：紧凑型整流电源 硅碳棒加热用 20V2000A（NH-CRY20-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/crystal-growth/nh-cry40-3000-20.html
+- title（42）：热压烧结直流整流电源 40V3000A 可编程机型｜NH-CRY40-3000-20
+- description（134）：热压烧结直流整流电源 40V3000A 可编程机型：NH-CRY40-3000-20，120.0 kW / 40.0 V / 3000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结直流整流电源 40V3000A 可编程机型（NH-CRY40-3000-20，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/crystal-growth/nh-cry100-5000-11.html
+- title（44）：100V大电流多晶硅还原整流电源 5000A 晶闸管｜NH-CRY100-5000-11
+- description（138）：100V大电流多晶硅还原整流电源 5000A 晶闸管：NH-CRY100-5000-11，500.0 kW / 100.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V大电流多晶硅还原整流电源 5000A 晶闸管（NH-CRY100-5000-11，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/crystal-growth/nh-cry80-500-3.html
+- title（42）：N+1冗余型真空熔炼整流电源 80V/500A 可定制｜NH-CRY80-500-3
+- description（126）：N+1冗余型真空熔炼整流电源 80V/500A 可定制：NH-CRY80-500-3，40 kW / 80 V / 500 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：N+1冗余型真空熔炼整流电源 80V/500A 可定制（NH-CRY80-500-3，500A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/crystal-growth/nh-cry1000-1000-6.html
+- title（46）：碳化硅生长智能温控整流电源柜 1kV1000A 成套供货｜NH-CRY1000-1000-6
+- description（136）：碳化硅生长智能温控整流电源柜 1kV1000A 成套供货：NH-CRY1000-1000-6，1000 kW / 1000 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长智能温控整流电源柜 1kV1000A 成套供货（NH-CRY1000-1000-6，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/crystal-growth/nh-cry600-2000-3.html
+- title（44）：单晶硅生长工艺600V2000A高功率因数整流电源装置｜NH-CRY600-2000-3
+- description（133）：单晶硅生长工艺600V2000A高功率因数整流电源装置：NH-CRY600-2000-3，1200 kW / 600 V / 2000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长工艺600V2000A高功率因数整流电源装置（NH-CRY600-2000-3，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：625；图片：6
+
+## /products/crystal-growth/nh-cry80-100-3.html
+- title（40）：真空熔炼整流电源 8kW 80V100A 智能温控｜NH-CRY80-100-3
+- description（123）：真空熔炼整流电源 8kW 80V100A 智能温控：NH-CRY80-100-3，8 kW / 80 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼整流电源 8kW 80V100A 智能温控（NH-CRY80-100-3，100A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
+
+## /products/crystal-growth/nh-cry50-2000-2.html
+- title（40）：能量回馈整流电源 电子束熔炼用 50V2000A｜NH-CRY50-2000-2
+- description（126）：能量回馈整流电源 电子束熔炼用 50V2000A：NH-CRY50-2000-2，100 kW / 50 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：能量回馈整流电源 电子束熔炼用 50V2000A（NH-CRY50-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/crystal-growth/nh-cry30-5000-14.html
+- title（43）：蓝宝石生长工艺30V5000APLC控制整流电源装置｜NH-CRY30-5000-14
+- description（135）：蓝宝石生长工艺30V5000APLC控制整流电源装置：NH-CRY30-5000-14，150.0 kW / 30.0 V / 5000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长工艺30V5000APLC控制整流电源装置（NH-CRY30-5000-14，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：644；图片：6
+
+## /products/crystal-growth/nh-cry100-2000-6.html
+- title（41）：100V2000A十二脉波整流电源 真空烧结专用｜NH-CRY100-2000-6
+- description（129）：100V2000A十二脉波整流电源 真空烧结专用：NH-CRY100-2000-6，200 kW / 100 V / 2000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V2000A十二脉波整流电源 真空烧结专用（NH-CRY100-2000-6，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：632；图片：6
+
+## /products/crystal-growth/nh-cry350-200-5.html
+- title（51）：70kW 可控硅整流电源 电加热电源 350V/200A 连续满载运行｜NH-CRY350-200-5
+- description（136）：70kW 可控硅整流电源 电加热电源 350V/200A 连续满载运行：NH-CRY350-200-5，70 kW / 350 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：70kW 可控硅整流电源 电加热电源 350V/200A 连续满载运行（NH-CRY350-200-5，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/crystal-growth/nh-cry10-8000.html
+- title（42）：石墨加热整流电源 80kW 10V8000A PWM斩波｜NH-CRY10-8000
+- description（127）：石墨加热整流电源 80kW 10V8000A PWM斩波：NH-CRY10-8000，80 kW / 10 V / 8000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热整流电源 80kW 10V8000A PWM斩波（NH-CRY10-8000，8000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-8000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/crystal-growth/nh-cry40-3000-9.html
+- title（47）：单晶炉电源 40V/3000A 120kW 可控硅 低纹波输出｜NH-CRY40-3000-9
+- description（122）：单晶炉电源 40V/3000A 120kW 可控硅 低纹波输出：NH-CRY40-3000-9，120 kW / 40 V / 3000 A，6 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶炉电源 40V/3000A 120kW 可控硅 低纹波输出（NH-CRY40-3000-9，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：639；图片：6
+
+## /products/crystal-growth/nh-cry10-10-2.html
+- title（39）：10V1000AIGBT逆变整流电源 石墨化炉专用｜NH-CRY10-10-2
+- description（137）：10V1000AIGBT逆变整流电源 石墨化炉专用：NH-CRY10-10-2，0.1 kW / 10 V / 10 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V1000AIGBT逆变整流电源 石墨化炉专用（NH-CRY10-10-2，10A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-19.html
+- title（55）：60V/30000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高｜NH-CRY60-30000-19
+- description（157）：60V/30000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高：NH-CRY60-30000-19，1800 kW / 60 V / 30000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：60V/30000A 石墨化整流电源 IGBT水冷整流电源 稳压稳流精度高（NH-CRY60-30000-19，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：691；图片：6
+
+## /products/crystal-growth/nh-cry40-20000-2.html
+- title（38）：40V20000A 石墨加热高效率整流电源｜NH-CRY40-20000-2
+- description（126）：40V20000A 石墨加热高效率整流电源：NH-CRY40-20000-2，800 kW / 40 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V20000A 石墨加热高效率整流电源（NH-CRY40-20000-2，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-20000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/crystal-growth/nh-cry10-8000-3.html
+- title（44）：石墨加热整流电源 80kW 10V8000A PWM斩波｜NH-CRY10-8000-3
+- description（135）：石墨加热整流电源 80kW 10V8000A PWM斩波：NH-CRY10-8000-3，80.0 kW / 10.0 V / 8000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热整流电源 80kW 10V8000A PWM斩波（NH-CRY10-8000-3，8000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-8000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/crystal-growth/nh-cry60-20000.html
+- title（47）：硅碳棒加热整流电源 1200kW 60V20000A 全封闭防腐｜NH-CRY60-20000
+- description（136）：硅碳棒加热整流电源 1200kW 60V20000A 全封闭防腐：NH-CRY60-20000，1200 kW / 60 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热整流电源 1200kW 60V20000A 全封闭防腐（NH-CRY60-20000，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-20.html
+- title（48）：80V/25000A 石墨化炉专用可控硅整流电源 软启动设计｜NH-CRY80-25000-20
+- description（137）：80V/25000A 石墨化炉专用可控硅整流电源 软启动设计：NH-CRY80-25000-20，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80V/25000A 石墨化炉专用可控硅整流电源 软启动设计（NH-CRY80-25000-20，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/crystal-growth/nh-cry80-2000-4.html
+- title（45）：电子束熔炼全封闭防腐整流电源柜 80V2000A 成套供货｜NH-CRY80-2000-4
+- description（131）：电子束熔炼全封闭防腐整流电源柜 80V2000A 成套供货：NH-CRY80-2000-4，160 kW / 80 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电子束熔炼全封闭防腐整流电源柜 80V2000A 成套供货（NH-CRY80-2000-4，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
+
+## /products/crystal-growth/nh-cry400-2000-4.html
+- title（44）：400V大电流晶体生长整流电源 2000A 宽范围输入｜NH-CRY400-2000-4
+- description（138）：400V大电流晶体生长整流电源 2000A 宽范围输入：NH-CRY400-2000-4，800.0 kW / 400.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V大电流晶体生长整流电源 2000A 宽范围输入（NH-CRY400-2000-4，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：650；图片：6
+
+## /products/crystal-growth/nh-cry200-5000-10.html
+- title（45）：200V大电流晶体生长整流电源 5000A PLC控制｜NH-CRY200-5000-10
+- description（140）：200V大电流晶体生长整流电源 5000A PLC控制：NH-CRY200-5000-10，1000.0 kW / 200.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：200V大电流晶体生长整流电源 5000A PLC控制（NH-CRY200-5000-10，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry200-5000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/crystal-growth/nh-cry10-1000.html
+- title（37）：热压烧结工艺10V1000A低纹波整流电源装置｜NH-CRY10-1000
+- description（111）：热压烧结工艺10V1000A低纹波整流电源装置：NH-CRY10-1000，10 kW / 10 V / 1000 A，6 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结工艺10V1000A低纹波整流电源装置（NH-CRY10-1000，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：625；图片：6
+
+## /products/crystal-growth/nh-cry80-1000-10.html
+- title（40）：真空熔炼专用可控硅整流电源 80V/1000A｜NH-CRY80-1000-10
+- description（131）：真空熔炼专用可控硅整流电源 80V/1000A：NH-CRY80-1000-10，80.0 kW / 80.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼专用可控硅整流电源 80V/1000A（NH-CRY80-1000-10，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-1000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
+
+## /products/crystal-growth/nh-cry10-2000-2.html
+- title（44）：真空烧结整流电源 20kW 10V2000A N+1冗余｜NH-CRY10-2000-2
+- description（129）：真空烧结整流电源 20kW 10V2000A N+1冗余：NH-CRY10-2000-2，20 kW / 10 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结整流电源 20kW 10V2000A N+1冗余（NH-CRY10-2000-2，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/crystal-growth/nh-cry400-100-3.html
+- title（40）：多晶硅还原专用可控硅整流电源 400V/100A｜NH-CRY400-100-3
+- description（131）：多晶硅还原专用可控硅整流电源 400V/100A：NH-CRY400-100-3，40.0 kW / 400.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原专用可控硅整流电源 400V/100A（NH-CRY400-100-3，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：642；图片：6
+
+## /products/crystal-growth/nh-cry600-1000-5.html
+- title（44）：单晶硅生长直流整流电源 600V1000A 低纹波机型｜NH-CRY600-1000-5
+- description（127）：单晶硅生长直流整流电源 600V1000A 低纹波机型：NH-CRY600-1000-5，600.0 kW / 600.0 V / 1000.0 A，12 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长直流整流电源 600V1000A 低纹波机型（NH-CRY600-1000-5，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：642；图片：6
+
+## /products/crystal-growth/page-14.html
+- title（44）：晶体生长与高温材料整流电源（820 个型号） - 第14页 - 济南能华机电设备有限公司
+- description（124）：第 14 页。单晶硅、多晶硅、蓝宝石、碳化硅生长与石墨化、烧结、熔炼等高温工艺供电，低纹波、高可靠。整流电源按功率与电压档预配置，参数逐台标注。 共 820 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：晶体生长与高温材料整流电源（820 个型号）（第 14 页）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-14.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：883；图片：3
+- 词数：1121；图片：51
 
-## /news/process/process-alu-1233-4136.html
-- title（36）：整流余量与电网谐波（老整流柜改造）对电解铝的影响与参数设定 - 整流电源
-- description（104）：电解铝 · 整流余量与电网谐波（老整流柜改造）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波（老整流柜改造）对电解铝的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1233-4136.html
+## /products/crystal-growth/nh-cry400-200-4.html
+- title（38）：水冷整流电源 碳化硅生长用 400V200A｜NH-CRY400-200-4
+- description（129）：水冷整流电源 碳化硅生长用 400V200A：NH-CRY400-200-4，80.0 kW / 400.0 V / 200.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：水冷整流电源 碳化硅生长用 400V200A（NH-CRY400-200-4，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-200-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
 
-## /news/process/process-ec-6622-2205.html
-- title（32）：工业级高压整流电源 800V 30A 阴极保护适用 - 整流电源
-- description（64）：工业级高压整流电源 800V 30A 阴极保护适用：800 V / 30 A，标称 24 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 800V 30A 阴极保护适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6622-2205.html
+## /products/crystal-growth/nh-cry1000-100-12.html
+- title（44）：单晶硅生长可控硅整流电源柜 1kV100A 成套供货｜NH-CRY1000-100-12
+- description（137）：单晶硅生长可控硅整流电源柜 1kV100A 成套供货：NH-CRY1000-100-12，100.0 kW / 1000.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长可控硅整流电源柜 1kV100A 成套供货（NH-CRY1000-100-12，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-12.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：477；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
 
-## /news/process/process-battery-6952-7063.html
-- title（30）：380V200A大功率直流整流电源 充电站工况 - 整流电源
-- description（63）：380V200A大功率直流整流电源 充电站工况：380 V / 200 A，标称 76 kW，含工艺窗口、容量核算与验收要点。
-- h1：380V200A大功率直流整流电源 充电站工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6952-7063.html
+## /products/crystal-growth/nh-cry80-15000-2.html
+- title（45）：真空烧结整流电源 1200kW 80V15000A 柜式｜NH-CRY80-15000-2
+- description（134）：真空烧结整流电源 1200kW 80V15000A 柜式：NH-CRY80-15000-2，1200 kW / 80 V / 15000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结整流电源 1200kW 80V15000A 柜式（NH-CRY80-15000-2，15000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-15000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
 
-## /news/process/process-battery-1847-9598.html
-- title（42）：槽电压构成与压降分配（高湿酸雾车间）对电池化成与充放电的影响与参数设定 - 整流电源
-- description（85）：电池化成与充放电 · 槽电压构成与压降分配（高湿酸雾车间）：110 A / 300 V（30 kW 单柜），按 65 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配（高湿酸雾车间）对电池化成与充放电的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1847-9598.html
+## /products/crystal-growth/nh-cry1000-1000-7.html
+- title（42）：1kV1000A自动换向整流电源 蓝宝石生长专用｜NH-CRY1000-1000-7
+- description（138）：1kV1000A自动换向整流电源 蓝宝石生长专用：NH-CRY1000-1000-7，1000.0 kW / 1000.0 V / 1000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1kV1000A自动换向整流电源 蓝宝石生长专用（NH-CRY1000-1000-7，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-1000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
 
-## /news/process/process-ec-1153-7344.html
-- title（36）：电化学水处理中的槽液温度与电流效率：工艺窗口与电源参数匹配 - 整流电源
-- description（80）：电化学水处理 · 槽液温度与电流效率：7,500 A / 60 V（500 kW 单柜），按 3761 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的槽液温度与电流效率：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1153-7344.html
+## /products/crystal-growth/nh-cry100-20000-13.html
+- title（53）：定制2000kW 100V/20000A 石墨化整流电源 可控硅结构｜NH-CRY100-20000-13
+- description（143）：定制2000kW 100V/20000A 石墨化整流电源 可控硅结构：NH-CRY100-20000-13，2000 kW / 100 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制2000kW 100V/20000A 石墨化整流电源 可控硅结构（NH-CRY100-20000-13，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
 
-## /news/process/process-anodizing-5626-9985.html
-- title（31）：工业级稳压整流电源 48V 30A 阳极氧化适用 - 整流电源
-- description（64）：工业级稳压整流电源 48V 30A 阳极氧化适用：48 V / 30 A，标称 1.44 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 48V 30A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-5626-9985.html
+## /products/crystal-growth/nh-cry50-100-3.html
+- title（39）：单晶硅生长专用智能温控整流电源 50V/100A｜NH-CRY50-100-3
+- description（128）：单晶硅生长专用智能温控整流电源 50V/100A：NH-CRY50-100-3，5.0 kW / 50.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长专用智能温控整流电源 50V/100A（NH-CRY50-100-3，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-100-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
 
-## /news/process/process-cu-1488-8959.html
-- title（44）：电解铜锌电积中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（108）：电解铜锌电积 · 电流密度与产量关系（多槽并联产线）：17,600 A / 200 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 56 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1488-8959.html
+## /products/crystal-growth/nh-cry30-5000-10.html
+- title（38）：30V5000A 热压烧结双反星形整流电源｜NH-CRY30-5000-10
+- description（130）：30V5000A 热压烧结双反星形整流电源：NH-CRY30-5000-10，150.0 kW / 30.0 V / 5000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：30V5000A 热压烧结双反星形整流电源（NH-CRY30-5000-10，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-5000-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：441；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
 
-## /news/process/process-ec-2920-20.html
-- title（31）：48V/200A整流器如何降低电絮凝废水处理电耗 - 整流电源
-- description（105）：电絮凝废水处理·48V/200A整流器如何降低电絮凝废水处理电耗：1,000 A / 60 V（75 kW 单柜），按 520 dm²、电流密度 10–30 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：48V/200A整流器如何降低电絮凝废水处理电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2920-20.html
+## /products/crystal-growth/nh-cry40-3000-15.html
+- title（50）：40V/3000A 加热整流电源 IGBT水冷整流柜 过流过压保护｜NH-CRY40-3000-15
+- description（150）：40V/3000A 加热整流电源 IGBT水冷整流柜 过流过压保护：NH-CRY40-3000-15，120 kW / 40 V / 3000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V/3000A 加热整流电源 IGBT水冷整流柜 过流过压保护（NH-CRY40-3000-15，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-3000-15.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：694；图片：6
 
-## /news/process/process-battery-4256-2531.html
-- title（32）：工业级可控硅整流电源 60V 100A 充电站适用 - 整流电源
-- description（63）：工业级可控硅整流电源 60V 100A 充电站适用：60 V / 100 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 60V 100A 充电站适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4256-2531.html
+## /products/crystal-growth/nh-cry100-3000-6.html
+- title（44）：蓝宝石生长直流整流电源 100V3000A 软启动机型｜NH-CRY100-3000-6
+- description（138）：蓝宝石生长直流整流电源 100V3000A 软启动机型：NH-CRY100-3000-6，300.0 kW / 100.0 V / 3000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长直流整流电源 100V3000A 软启动机型（NH-CRY100-3000-6，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-3000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
 
-## /news/process/process-battery-3476-6487.html
-- title（35）：80V/25000A 可控硅整流电源在石墨化炉的能效表现 - 整流电源
-- description（104）：石墨化炉·80V/25000A 可控硅整流电源在石墨化炉的能效表现：310 A / 300 V（100 kW 单柜），按 52 路负载、加热 500–5,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：80V/25000A 可控硅整流电源在石墨化炉的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3476-6487.html
+## /products/crystal-growth/nh-cry50-25000.html
+- title（41）：石墨化炉工艺50V25000A触摸屏控制整流电源装置｜NH-CRY50-25000
+- description（130）：石墨化炉工艺50V25000A触摸屏控制整流电源装置：NH-CRY50-25000，1250 kW / 50 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉工艺50V25000A触摸屏控制整流电源装置（NH-CRY50-25000，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-25000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-foil-1188-7632.html
-- title（31）：电流密度与产量关系对电解铜箔生箔的影响与参数设定 - 整流电源
-- description（79）：电解铜箔生箔 · 电流密度与产量关系：22,200 A / 6 V（150 kW 单柜），按 556 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系对电解铜箔生箔的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1188-7632.html
+## /products/crystal-growth/nh-cry400-3000-6.html
+- title（43）：PWM斩波整流电源 单晶硅生长用 400V3000A｜NH-CRY400-3000-6
+- description（138）：PWM斩波整流电源 单晶硅生长用 400V3000A：NH-CRY400-3000-6，1200.0 kW / 400.0 V / 3000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：PWM斩波整流电源 单晶硅生长用 400V3000A（NH-CRY400-3000-6，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-3000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
 
-## /news/process/process-battery-6545-6646.html
-- title（32）：工业级充电整流电源 380V 20A 电动汽车适用 - 整流电源
-- description（66）：工业级充电整流电源 380V 20A 电动汽车适用：380 V / 20 A，标称 7.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 380V 20A 电动汽车适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6545-6646.html
+## /products/crystal-growth/nh-cry10-10.html
+- title（39）：热压烧结工艺10V20000AIGBT逆变整流电源装置｜NH-CRY10-10
+- description（137）：热压烧结工艺10V20000AIGBT逆变整流电源装置：NH-CRY10-10，0.1 kW / 10 V / 10 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结工艺10V20000AIGBT逆变整流电源装置（NH-CRY10-10，10A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
 
-## /news/process/process-ec-3897-3500.html
-- title（31）：50V/50A 可控硅整流器在阴极保护的能效表现 - 整流电源
-- description（109）：阴极保护·50V/50A 可控硅整流器在阴极保护的能效表现：190 A / 60 V（15 kW 单柜），按 1569 dm²、电流密度 0.5–2 mA/cm²（保护电流密度） 核算；含工艺窗口、参数配置与验收指标。
-- h1：50V/50A 可控硅整流器在阴极保护的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-3897-3500.html
+## /products/crystal-growth/nh-cry50-25000-2.html
+- title（47）：石墨加热整流电源 1250kW 50V25000A 有载调压｜NH-CRY50-25000-2
+- description（136）：石墨加热整流电源 1250kW 50V25000A 有载调压：NH-CRY50-25000-2，1250 kW / 50 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨加热整流电源 1250kW 50V25000A 有载调压（NH-CRY50-25000-2，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-25000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：436；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
 
-## /news/process/page-20.html
-- title（26）：工艺与标准（795 篇） - 第20页 - 能华机电
-- description（79）：按行业整理的工艺与标准，含参数表与验收指标。 第 20 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 20 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-20.html
+## /products/crystal-growth/nh-cry30-3000-7.html
+- title（41）：多晶硅还原专用有源滤波整流电源 30V/3000A｜NH-CRY30-3000-7
+- description（126）：多晶硅还原专用有源滤波整流电源 30V/3000A：NH-CRY30-3000-7，90 kW / 30 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原专用有源滤波整流电源 30V/3000A（NH-CRY30-3000-7，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-3000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：755；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：641；图片：6
 
-## /news/process/process-foil-3216-9299.html
-- title（32）：15V/500A 高频开关整流电源在电铸的能效表现 - 整流电源
-- description（98）：电铸·15V/500A 高频开关整流电源在电铸的能效表现：3,400 A / 6 V（20 kW 单柜），按 572 dm²、电流密度 2–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/500A 高频开关整流电源在电铸的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-3216-9299.html
+## /products/crystal-growth/nh-cry30-200-3.html
+- title（39）：PWM斩波整流电源 单晶硅生长用 30V200A｜NH-CRY30-200-3
+- description（122）：PWM斩波整流电源 单晶硅生长用 30V200A：NH-CRY30-200-3，6 kW / 30 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：PWM斩波整流电源 单晶硅生长用 30V200A（NH-CRY30-200-3，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-200-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-battery-4944-9971.html
-- title（32）：110V1000A大功率水冷整流电源 稀土冶炼工况 - 整流电源
-- description（68）：110V1000A大功率水冷整流电源 稀土冶炼工况：110 V / 1,000 A，标称 110 kW，含工艺窗口、容量核算与验收要点。
-- h1：110V1000A大功率水冷整流电源 稀土冶炼工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4944-9971.html
+## /products/crystal-growth/nh-cry10-20000-2.html
+- title（43）：10V大电流热压烧结整流电源 20000A 十二脉波｜NH-CRY10-20000-2
+- description（131）：10V大电流热压烧结整流电源 20000A 十二脉波：NH-CRY10-20000-2，200 kW / 10 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：10V大电流热压烧结整流电源 20000A 十二脉波（NH-CRY10-20000-2，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-20000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
 
-## /news/process/process-anodizing-4107-5428.html
-- title（35）：工业级高频开关整流电源 110V 150A 阳极氧化适用 - 整流电源
-- description（71）：工业级高频开关整流电源 110V 150A 阳极氧化适用：110 V / 150 A，标称 16.50 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 110V 150A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4107-5428.html
+## /products/crystal-growth/nh-cry80-25000-13.html
+- title（56）：2000kW 可控硅直流电源 石墨化电源 80V/25000A 连续满载运行｜NH-CRY80-25000-13
+- description（145）：2000kW 可控硅直流电源 石墨化电源 80V/25000A 连续满载运行：NH-CRY80-25000-13，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：2000kW 可控硅直流电源 石墨化电源 80V/25000A 连续满载运行（NH-CRY80-25000-13，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：482；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
 
-## /news/process/process-h2-1288-1949.html
-- title（43）：水电解制氢中的电流密度与产量关系（老整流柜改造）：工艺窗口与电源参数匹配 - 整流电源
-- description（103）：水电解制氢 · 电流密度与产量关系（老整流柜改造）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢中的电流密度与产量关系（老整流柜改造）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1288-1949.html
+## /products/crystal-growth/nh-cry80-10000-4.html
+- title（45）：硅碳棒加热软启动整流电源柜 80V10000A 成套供货｜NH-CRY80-10000-4
+- description（139）：硅碳棒加热软启动整流电源柜 80V10000A 成套供货：NH-CRY80-10000-4，800.0 kW / 80.0 V / 10000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热软启动整流电源柜 80V10000A 成套供货（NH-CRY80-10000-4，10000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-10000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
 
-## /news/process/process-anodizing-6326-2261.html
-- title（32）：72V1500A大功率电镀整流电源 铝型材氧化工况 - 整流电源
-- description（67）：72V1500A大功率电镀整流电源 铝型材氧化工况：72 V / 1,500 A，标称 108 kW，含工艺窗口、容量核算与验收要点。
-- h1：72V1500A大功率电镀整流电源 铝型材氧化工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-6326-2261.html
+## /products/crystal-growth/nh-cry600-1000-4.html
+- title（43）：单晶硅生长工艺600V1000A有载调压整流电源装置｜NH-CRY600-1000-4
+- description（131）：单晶硅生长工艺600V1000A有载调压整流电源装置：NH-CRY600-1000-4，600 kW / 600 V / 1000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶硅生长工艺600V1000A有载调压整流电源装置（NH-CRY600-1000-4，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry600-1000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：474；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-anodizing-4558-2961.html
-- title（36）：工业级大功率整流电源 110V 5000A 铝型材氧化适用 - 整流电源
-- description（72）：工业级大功率整流电源 110V 5000A 铝型材氧化适用：110 V / 5,000 A，标称 550 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 110V 5000A 铝型材氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4558-2961.html
+## /products/crystal-growth/nh-cry80-8000-3.html
+- title（42）：80V大电流石墨化炉整流电源 8000A 宽范围输入｜NH-CRY80-8000-3
+- description（129）：80V大电流石墨化炉整流电源 8000A 宽范围输入：NH-CRY80-8000-3，640 kW / 80 V / 8000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80V大电流石墨化炉整流电源 8000A 宽范围输入（NH-CRY80-8000-3，8000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-8000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：484；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
 
-## /news/process/process-ec-6682-4273.html
-- title（33）：工业级高压整流电源 1200V 20A 阴极保护适用 - 整流电源
-- description（67）：工业级高压整流电源 1200V 20A 阴极保护适用：1,200 V / 20 A，标称 24 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1200V 20A 阴极保护适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6682-4273.html
+## /products/crystal-growth/nh-cry80-10000.html
+- title（43）：真空烧结整流电源 800kW 80V10000A 数字化｜NH-CRY80-10000
+- description（131）：真空烧结整流电源 800kW 80V10000A 数字化：NH-CRY80-10000，800 kW / 80 V / 10000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结整流电源 800kW 80V10000A 数字化（NH-CRY80-10000，10000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-10000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：475；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
 
-## /news/process/process-battery-3382-5188.html
-- title（38）：220V/200A 高频开关整流电源在直流屏操作电源的能效表现 - 整流电源
-- description（116）：直流屏操作电源·220V/200A 高频开关整流电源在直流屏操作电源的能效表现：290 A / 300 V（100 kW 单柜），按 42 路负载、0.1 C 均充 / 0.01 C 浮充 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：220V/200A 高频开关整流电源在直流屏操作电源的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3382-5188.html
+## /products/crystal-growth/nh-cry36-4000-15.html
+- title（49）：单晶炉加热整流电源 36V/4000A 可控硅 三相380V进线｜NH-CRY36-4000-15
+- description（135）：单晶炉加热整流电源 36V/4000A 可控硅 三相380V进线：NH-CRY36-4000-15，144 kW / 36 V / 4000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：单晶炉加热整流电源 36V/4000A 可控硅 三相380V进线（NH-CRY36-4000-15，4000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-15.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：666；图片：6
 
-## /news/process/process-battery-4666-9831.html
-- title（32）：工业级智能整流电源 60V 100A 电池化成适用 - 整流电源
-- description（63）：工业级智能整流电源 60V 100A 电池化成适用：60 V / 100 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 60V 100A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4666-9831.html
+## /products/crystal-growth/nh-cry80-200-7.html
+- title（37）：高效率整流电源 单晶硅生长用 80V200A｜NH-CRY80-200-7
+- description（127）：高效率整流电源 单晶硅生长用 80V200A：NH-CRY80-200-7，16.0 kW / 80.0 V / 200.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：高效率整流电源 单晶硅生长用 80V200A（NH-CRY80-200-7，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：475；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
 
-## /news/process/process-ec-6710-674.html
-- title（32）：工业级高压整流电源 1500V 20A 电化学适用 - 整流电源
-- description（66）：工业级高压整流电源 1500V 20A 电化学适用：1,500 V / 20 A，标称 30 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1500V 20A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6710-674.html
+## /products/crystal-growth/nh-cry30-20000-2.html
+- title（42）：石墨化炉工艺30V20000A无级调压整流电源装置｜NH-CRY30-20000-2
+- description（136）：石墨化炉工艺30V20000A无级调压整流电源装置：NH-CRY30-20000-2，600.0 kW / 30.0 V / 20000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉工艺30V20000A无级调压整流电源装置（NH-CRY30-20000-2，20000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-20000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：644；图片：6
 
-## /news/process/process-alu-1695-3348.html
-- title（36）：槽液温度与电流效率（高湿酸雾车间）对电解铝的影响与参数设定 - 整流电源
-- description（104）：电解铝 · 槽液温度与电流效率（高湿酸雾车间）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（高湿酸雾车间）对电解铝的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1695-3348.html
+## /products/crystal-growth/nh-cry400-1000-14.html
+- title（38）：真空熔炼用400V1000A柜式整流电源｜NH-CRY400-1000-14
+- description（132）：真空熔炼用400V1000A柜式整流电源：NH-CRY400-1000-14，400.0 kW / 400.0 V / 1000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼用400V1000A柜式整流电源（NH-CRY400-1000-14，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-1000-14.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
 
-## /news/process/process-battery-3667-7466.html
-- title（34）：12V/200A 可控硅直流电源在蓄电池充电的能效表现 - 整流电源
-- description（99）：蓄电池充电·12V/200A 可控硅直流电源在蓄电池充电的能效表现：390 A / 300 V（150 kW 单柜），按 93 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/200A 可控硅直流电源在蓄电池充电的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3667-7466.html
+## /products/crystal-growth/nh-cry50-5000-8.html
+- title（39）：50V5000A 多晶硅还原高精度恒流整流电源｜NH-CRY50-5000-8
+- description（132）：50V5000A 多晶硅还原高精度恒流整流电源：NH-CRY50-5000-8，250.0 kW / 50.0 V / 5000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：50V5000A 多晶硅还原高精度恒流整流电源（NH-CRY50-5000-8，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：638；图片：6
 
-## /news/process/process-chlor-1528-8596.html
-- title（37）：槽液温度与电流效率（多槽并联产线）对氯碱电解的影响与参数设定 - 整流电源
-- description（102）：氯碱电解 · 槽液温度与电流效率（多槽并联产线）：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（多槽并联产线）对氯碱电解的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1528-8596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：423；图片：3
-
-## /news/process/process-battery-5230-6868.html
-- title（30）：工业级三相整流电源 48V 100A 机床适用 - 整流电源
-- description（64）：工业级三相整流电源 48V 100A 机床适用：48 V / 100 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 48V 100A 机床适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5230-6868.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
-
-## /news/process/process-alu-0973-1753.html
-- title（26）：极距与极板布置对电解铝的影响与参数设定 - 整流电源
-- description（94）：电解铝 · 极距与极板布置：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置对电解铝的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-0973-1753.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/process/process-h2-6105-6139.html
-- title（31）：工业级电解整流电源 60V 1000A 制氢适用 - 整流电源
-- description（65）：工业级电解整流电源 60V 1000A 制氢适用：60 V / 1,000 A，标称 60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 60V 1000A 制氢适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-6105-6139.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-cu-0993-2457.html
-- title（32）：槽电压构成与压降分配对电解铜锌电积的影响与参数设定 - 整流电源
-- description（102）：电解铜锌电积 · 槽电压构成与压降分配：35,000 A / 200 V（单柜 1000 kW × 7 台（合计 7,000 kW）），按 111 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配对电解铜锌电积的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-0993-2457.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：440；图片：3
-
-## /news/process/process-battery-1851-359.html
-- title（39）：极距与极板布置（高湿酸雾车间）对电池化成与充放电的影响与参数设定 - 整流电源
-- description（82）：电池化成与充放电 · 极距与极板布置（高湿酸雾车间）：160 A / 300 V（50 kW 单柜），按 93 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（高湿酸雾车间）对电池化成与充放电的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1851-359.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-battery-6847-7565.html
-- title（31）：工业级直流整流电源 60V 100A 电渗析适用 - 整流电源
-- description（62）：工业级直流整流电源 60V 100A 电渗析适用：60 V / 100 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 60V 100A 电渗析适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6847-7565.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-anodizing-1611-3833.html
-- title（38）：极距与极板布置（多槽并联产线）对铝型材阳极氧化的影响与参数设定 - 整流电源
-- description（84）：铝型材阳极氧化 · 极距与极板布置（多槽并联产线）：1,300 A / 18 V（30 kW 单柜），按 857 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（多槽并联产线）对铝型材阳极氧化的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1611-3833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/process/process-chlor-1283-4136.html
-- title（37）：整流余量与电网谐波（老整流柜改造）对氯碱电解的影响与参数设定 - 整流电源
-- description（103）：氯碱电解 · 整流余量与电网谐波（老整流柜改造）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波（老整流柜改造）对氯碱电解的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1283-4136.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：426；图片：3
-
-## /news/process/process-plating-2979-6950.html
-- title（36）：30V/2000A IGBT水冷整流柜在电解抛光的能效表现 - 整流电源
-- description（110）：电解抛光·30V/2000A IGBT水冷整流柜在电解抛光的能效表现：68,300 A / 12 V（1000 kW 单柜），按 2483 dm²、电流密度 15–40 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：30V/2000A IGBT水冷整流柜在电解抛光的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2979-6950.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/process/process-battery-2859-5196.html
-- title（28）：45V/300A整流柜如何降低电磁搅拌电耗 - 整流电源
-- description（97）：电磁搅拌·45V/300A整流柜如何降低电磁搅拌电耗：390 A / 300 V（150 kW 单柜），按 53 路负载、线圈 200–2,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：45V/300A整流柜如何降低电磁搅拌电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2859-5196.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/process/process-battery-6430-8269.html
-- title（32）：工业级充电整流电源 48V 200A 轨道交通适用 - 整流电源
-- description（66）：工业级充电整流电源 48V 200A 轨道交通适用：48 V / 200 A，标称 9.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 48V 200A 轨道交通适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6430-8269.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-battery-1647-2532.html
-- title（42）：槽电压构成与压降分配（多槽并联产线）对电池化成与充放电的影响与参数设定 - 整流电源
-- description（85）：电池化成与充放电 · 槽电压构成与压降分配（多槽并联产线）：210 A / 300 V（75 kW 单柜），按 33 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配（多槽并联产线）对电池化成与充放电的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1647-2532.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
-
-## /news/process/process-battery-3634-146.html
-- title（35）：1000V/50A 模块化整流柜在等离子体应用的能效表现 - 整流电源
-- description（101）：等离子体应用·1000V/50A 模块化整流柜在等离子体应用的能效表现：260 A / 300 V（100 kW 单柜），按 78 路负载、放电 1–20 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：1000V/50A 模块化整流柜在等离子体应用的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3634-146.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/process/process-cu-1711-359.html
-- title（42）：电解铜锌电积中的极距与极板布置（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（109）：电解铜锌电积 · 极距与极板布置（高湿酸雾车间）：55,800 A / 200 V（单柜 1000 kW × 12 台（合计 12,000 kW）），按 177 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积中的极距与极板布置（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1711-359.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：439；图片：3
-
-## /news/process/process-h2-1548-3833.html
-- title（36）：极距与极板布置（多槽并联产线）对水电解制氢的影响与参数设定 - 整流电源
-- description（101）：水电解制氢 · 极距与极板布置（多槽并联产线）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（多槽并联产线）对水电解制氢的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1548-3833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/process/process-anodizing-1615-8596.html
-- title（40）：槽液温度与电流效率（多槽并联产线）对铝型材阳极氧化的影响与参数设定 - 整流电源
-- description（87）：铝型材阳极氧化 · 槽液温度与电流效率（多槽并联产线）：1,500 A / 18 V（30 kW 单柜），按 1005 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（多槽并联产线）对铝型材阳极氧化的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1615-8596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：432；图片：3
-
-## /news/process/process-battery-4236-2232.html
-- title（32）：工业级可控硅整流电源 48V 200A 直流屏适用 - 整流电源
-- description（66）：工业级可控硅整流电源 48V 200A 直流屏适用：48 V / 200 A，标称 9.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 48V 200A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4236-2232.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-battery-1183-1695.html
-- title（38）：电池化成与充放电中的整流余量与电网谐波：工艺窗口与电源参数匹配 - 整流电源
-- description（76）：电池化成与充放电 · 整流余量与电网谐波：180 A / 300 V（50 kW 单柜），按 25 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电中的整流余量与电网谐波：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1183-1695.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/process/process-plating-6195-5690.html
-- title（31）：工业级电镀整流电源 12V 3000A 电镀适用 - 整流电源
-- description（65）：工业级电镀整流电源 12V 3000A 电镀适用：12 V / 3,000 A，标称 36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 12V 3000A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6195-5690.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：474；图片：3
-
-## /news/process/page-5.html
-- title（25）：工艺与标准（795 篇） - 第5页 - 能华机电
-- description（78）：按行业整理的工艺与标准，含参数表与验收指标。 第 5 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 5 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-5.html
+## /products/crystal-growth/page-7.html
+- title（43）：晶体生长与高温材料整流电源（820 个型号） - 第7页 - 济南能华机电设备有限公司
+- description（123）：第 7 页。单晶硅、多晶硅、蓝宝石、碳化硅生长与石墨化、烧结、熔炼等高温工艺供电，低纹波、高可靠。整流电源按功率与电压档预配置，参数逐台标注。 共 820 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：晶体生长与高温材料整流电源（820 个型号）（第 7 页）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：834；图片：3
+- 词数：1124；图片：51
 
-## /news/process/process-cu-1715-3348.html
-- title（44）：电解铜锌电积中的槽液温度与电流效率（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（108）：电解铜锌电积 · 槽液温度与电流效率（高湿酸雾车间）：14,200 A / 200 V（单柜 1000 kW × 3 台（合计 3,000 kW）），按 45 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积中的槽液温度与电流效率（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1715-3348.html
+## /products/crystal-growth/nh-cry100-1000-3.html
+- title（45）：100V大电流碳化硅生长整流电源 1000A 宽范围输入｜NH-CRY100-1000-3
+- description（132）：100V大电流碳化硅生长整流电源 1000A 宽范围输入：NH-CRY100-1000-3，100 kW / 100 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V大电流碳化硅生长整流电源 1000A 宽范围输入（NH-CRY100-1000-3，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：442；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
 
-## /news/process/process-anodizing-3787-9645.html
-- title（34）：22V/10000A直流电源如何降低铝型材阳极氧化电耗 - 整流电源
-- description（110）：铝型材阳极氧化·22V/10000A直流电源如何降低铝型材阳极氧化电耗：2,200 A / 18 V（50 kW 单柜），按 1499 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：22V/10000A直流电源如何降低铝型材阳极氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3787-9645.html
+## /products/crystal-growth/nh-cry80-200-5.html
+- title（40）：碳化硅生长柜式整流电源柜 80V200A 成套供货｜NH-CRY80-200-5
+- description（124）：碳化硅生长柜式整流电源柜 80V200A 成套供货：NH-CRY80-200-5，16 kW / 80 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：碳化硅生长柜式整流电源柜 80V200A 成套供货（NH-CRY80-200-5，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-200-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
 
-## /news/process/process-foil-1198-1753.html
-- title（34）：电解铜箔生箔中的极距与极板布置：工艺窗口与电源参数匹配 - 整流电源
-- description（77）：电解铜箔生箔 · 极距与极板布置：17,000 A / 6 V（100 kW 单柜），按 426 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔中的极距与极板布置：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1198-1753.html
+## /products/crystal-growth/nh-cry60-30000-16.html
+- title（52）：1800kW大功率石墨化电源 60V/30000A 可控硅 输出稳定｜NH-CRY60-30000-16
+- description（141）：1800kW大功率石墨化电源 60V/30000A 可控硅 输出稳定：NH-CRY60-30000-16，1800 kW / 60 V / 30000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1800kW大功率石墨化电源 60V/30000A 可控硅 输出稳定（NH-CRY60-30000-16，30000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-16.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
 
-## /news/process/process-battery-2863-5489.html
-- title（32）：45V/300A 可控硅整流器在电磁搅拌的能效表现 - 整流电源
-- description（100）：电磁搅拌·45V/300A 可控硅整流器在电磁搅拌的能效表现：140 A / 300 V（50 kW 单柜），按 81 路负载、线圈 200–2,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：45V/300A 可控硅整流器在电磁搅拌的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2863-5489.html
+## /products/crystal-growth/nh-cry100-1000-12.html
+- title（46）：100V大电流碳化硅生长整流电源 1000A 宽范围输入｜NH-CRY100-1000-12
+- description（139）：100V大电流碳化硅生长整流电源 1000A 宽范围输入：NH-CRY100-1000-12，100.0 kW / 100.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V大电流碳化硅生长整流电源 1000A 宽范围输入（NH-CRY100-1000-12，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-12.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
 
-## /news/process/process-battery-4138-3579.html
-- title（33）：220V500A大功率高频开关整流电源 电池化成工况 - 整流电源
-- description（67）：220V500A大功率高频开关整流电源 电池化成工况：220 V / 500 A，标称 110 kW，含工艺窗口、容量核算与验收要点。
-- h1：220V500A大功率高频开关整流电源 电池化成工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4138-3579.html
+## /products/crystal-growth/nh-cry400-200-5.html
+- title（44）：晶体生长整流电源 80kW 400V200A PWM斩波｜NH-CRY400-200-5
+- description（135）：晶体生长整流电源 80kW 400V200A PWM斩波：NH-CRY400-200-5，80.0 kW / 400.0 V / 200.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：晶体生长整流电源 80kW 400V200A PWM斩波（NH-CRY400-200-5，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-200-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
 
-## /news/process/process-battery-5134-5969.html
-- title（30）：220V500A大功率风冷整流电源 充电站工况 - 整流电源
-- description（64）：220V500A大功率风冷整流电源 充电站工况：220 V / 500 A，标称 110 kW，含工艺窗口、容量核算与验收要点。
-- h1：220V500A大功率风冷整流电源 充电站工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5134-5969.html
+## /products/crystal-growth/nh-cry80-1000-2.html
+- title（44）：真空熔炼直流整流电源 80V1000A 过流过压保护机型｜NH-CRY80-1000-2
+- description（129）：真空熔炼直流整流电源 80V1000A 过流过压保护机型：NH-CRY80-1000-2，80 kW / 80 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空熔炼直流整流电源 80V1000A 过流过压保护机型（NH-CRY80-1000-2，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-1000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：654；图片：6
 
-## /news/process/process-cu-1008-1695.html
-- title（31）：整流余量与电网谐波对电解铜锌电积的影响与参数设定 - 整流电源
-- description（100）：电解铜锌电积 · 整流余量与电网谐波：17,600 A / 200 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 56 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波对电解铜锌电积的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1008-1695.html
+## /products/crystal-growth/nh-cry30-2000-4.html
+- title（44）：30V大电流多晶硅还原整流电源 2000A 恒压恒流可调｜NH-CRY30-2000-4
+- description（129）：30V大电流多晶硅还原整流电源 2000A 恒压恒流可调：NH-CRY30-2000-4，60 kW / 30 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：30V大电流多晶硅还原整流电源 2000A 恒压恒流可调（NH-CRY30-2000-4，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-2000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：441；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
 
-## /news/process/process-foil-3745-6704.html
-- title（31）：15V/20000A整流电源如何降低铜箔电解电耗 - 整流电源
-- description（100）：铜箔电解·15V/20000A整流电源如何降低铜箔电解电耗：5,800 A / 6 V（50 kW 单柜），按 145 dm²、电流密度 30–50 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/20000A整流电源如何降低铜箔电解电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-3745-6704.html
+## /products/crystal-growth/nh-cry40-10000-3.html
+- title（43）：真空烧结直流整流电源 40V10000A 可控硅机型｜NH-CRY40-10000-3
+- description（137）：真空烧结直流整流电源 40V10000A 可控硅机型：NH-CRY40-10000-3，400.0 kW / 40.0 V / 10000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结直流整流电源 40V10000A 可控硅机型（NH-CRY40-10000-3，10000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-10000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
 
-## /news/process/process-plating-1771-359.html
-- title（35）：极距与极板布置（高湿酸雾车间）对五金电镀的影响与参数设定 - 整流电源
-- description（81）：五金电镀 · 极距与极板布置（高湿酸雾车间）：3,600 A / 12 V（50 kW 单柜），按 907 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（高湿酸雾车间）对五金电镀的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1771-359.html
+## /products/crystal-growth/nh-cry80-10000-2.html
+- title（45）：硅碳棒加热软启动整流电源柜 80V10000A 成套供货｜NH-CRY80-10000-2
+- description（133）：硅碳棒加热软启动整流电源柜 80V10000A 成套供货：NH-CRY80-10000-2，800 kW / 80 V / 10000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硅碳棒加热软启动整流电源柜 80V10000A 成套供货（NH-CRY80-10000-2，10000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-10000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：447；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
 
-## /news/process/process-ec-1839-8597.html
-- title（44）：电化学水处理中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（88）：电化学水处理 · 整流余量与电网谐波（高湿酸雾车间）：3,700 A / 60 V（300 kW 单柜），按 1843 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1839-8597.html
+## /products/crystal-growth/nh-cry30-25000-2.html
+- title（42）：以太网通讯整流电源 石墨加热用 30V25000A｜NH-CRY30-25000-2
+- description（136）：以太网通讯整流电源 石墨加热用 30V25000A：NH-CRY30-25000-2，750.0 kW / 30.0 V / 25000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：以太网通讯整流电源 石墨加热用 30V25000A（NH-CRY30-25000-2，25000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-25000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
 
-## /news/process/process-h2-1751-359.html
-- title（36）：极距与极板布置（高湿酸雾车间）对水电解制氢的影响与参数设定 - 整流电源
-- description（102）：水电解制氢 · 极距与极板布置（高湿酸雾车间）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（高湿酸雾车间）对水电解制氢的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1751-359.html
+## /products/crystal-growth/nh-cry100-2000-17.html
+- title（43）：模块化并联整流电源 晶体生长用 100V2000A｜NH-CRY100-2000-17
+- description（137）：模块化并联整流电源 晶体生长用 100V2000A：NH-CRY100-2000-17，200.0 kW / 100.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：模块化并联整流电源 晶体生长用 100V2000A（NH-CRY100-2000-17，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-2000-17.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
 
-## /news/process/process-battery-4873-2182.html
-- title（33）：工业级水冷整流电源 36V 5000A 连续铸锭适用 - 整流电源
-- description（68）：工业级水冷整流电源 36V 5000A 连续铸锭适用：36 V / 5,000 A，标称 180 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 36V 5000A 连续铸锭适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4873-2182.html
+## /products/crystal-growth/nh-cry60-3000-2.html
+- title（42）：热压烧结可编程整流电源柜 60V3000A 成套供货｜NH-CRY60-3000-2
+- description（128）：热压烧结可编程整流电源柜 60V3000A 成套供货：NH-CRY60-3000-2，180 kW / 60 V / 3000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结可编程整流电源柜 60V3000A 成套供货（NH-CRY60-3000-2，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-3000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
 
-## /news/process/process-battery-5552-5636.html
-- title（32）：工业级模块化整流电源 380V 200A 电缆适用 - 整流电源
-- description（65）：工业级模块化整流电源 380V 200A 电缆适用：380 V / 200 A，标称 76 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 380V 200A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5552-5636.html
+## /products/crystal-growth/nh-cry10-3000-8.html
+- title（39）：热压烧结专用低纹波整流电源 10V/3000A｜NH-CRY10-3000-8
+- description（119）：热压烧结专用低纹波整流电源 10V/3000A：NH-CRY10-3000-8，30.0 kW / 10.0 V / 3000.0 A，6 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结专用低纹波整流电源 10V/3000A（NH-CRY10-3000-8，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry10-3000-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：452；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：629；图片：6
 
-## /news/process/process-battery-6505-8069.html
-- title（32）：工业级充电整流电源 110V 50A 电池化成适用 - 整流电源
-- description（66）：工业级充电整流电源 110V 50A 电池化成适用：110 V / 50 A，标称 5.50 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 110V 50A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6505-8069.html
+## /products/crystal-growth/nh-cry350-200-2.html
+- title（46）：电阻加热用大功率整流器 350V/200A 可控硅 恒压恒流｜NH-CRY350-200-2
+- description（131）：电阻加热用大功率整流器 350V/200A 可控硅 恒压恒流：NH-CRY350-200-2，70 kW / 350 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电阻加热用大功率整流器 350V/200A 可控硅 恒压恒流（NH-CRY350-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
 
-## /news/process/process-plating-2067-7801.html
-- title（29）：6V/5000A整流电源如何降低五金电镀电耗 - 整流电源
-- description（114）：五金电镀·6V/5000A整流电源如何降低五金电镀电耗：4,300 A / 12 V（50 kW 单柜），按 1079 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：6V/5000A整流电源如何降低五金电镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2067-7801.html
+## /products/crystal-growth/nh-cry100-5000-6.html
+- title（43）：电子束熔炼工艺100V5000A能量回馈整流电源装置｜NH-CRY100-5000-6
+- description（131）：电子束熔炼工艺100V5000A能量回馈整流电源装置：NH-CRY100-5000-6，500 kW / 100 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电子束熔炼工艺100V5000A能量回馈整流电源装置（NH-CRY100-5000-6，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：457；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：636；图片：6
 
-## /news/process/process-anodizing-1603-8959.html
-- title（45）：铝型材阳极氧化中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（84）：铝型材阳极氧化 · 电流密度与产量关系（多槽并联产线）：840 A / 18 V（15 kW 单柜），按 561 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝型材阳极氧化中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1603-8959.html
+## /products/crystal-growth/nh-cry36-4000-3.html
+- title（49）：36V/4000A 加热整流电源 IGBT水冷整流柜 过流过压保护｜NH-CRY36-4000-3
+- description（149）：36V/4000A 加热整流电源 IGBT水冷整流柜 过流过压保护：NH-CRY36-4000-3，144 kW / 36 V / 4000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V/4000A 加热整流电源 IGBT水冷整流柜 过流过压保护（NH-CRY36-4000-3，4000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：681；图片：6
 
-## /news/process/page-15.html
-- title（26）：工艺与标准（795 篇） - 第15页 - 能华机电
-- description（79）：按行业整理的工艺与标准，含参数表与验收指标。 第 15 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 15 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-15.html
+## /products/crystal-growth/nh-cry100-20000.html
+- title（42）：石墨化炉工艺100V20000A有源滤波整流电源装置｜NH-CRY100-20000
+- description（132）：石墨化炉工艺100V20000A有源滤波整流电源装置：NH-CRY100-20000，2000 kW / 100 V / 20000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉工艺100V20000A有源滤波整流电源装置（NH-CRY100-20000，20000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
+
+## /products/crystal-growth/nh-cry30-2000.html
+- title（38）：热压烧结工艺30V2000A多路输出整流电源装置｜NH-CRY30-2000
+- description（123）：热压烧结工艺30V2000A多路输出整流电源装置：NH-CRY30-2000，60 kW / 30 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：热压烧结工艺30V2000A多路输出整流电源装置（NH-CRY30-2000，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/crystal-growth/nh-cry20-2000-3.html
+- title（41）：石墨化炉专用触摸屏控制整流电源 20V/2000A｜NH-CRY20-2000-3
+- description（132）：石墨化炉专用触摸屏控制整流电源 20V/2000A：NH-CRY20-2000-3，40.0 kW / 20.0 V / 2000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉专用触摸屏控制整流电源 20V/2000A（NH-CRY20-2000-3，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/crystal-growth/nh-cry400-150-10.html
+- title（52）：电阻加热IGBT水冷直流电源 400V/150A 触摸屏操作 支持定制｜NH-CRY400-150-10
+- description（151）：电阻加热IGBT水冷直流电源 400V/150A 触摸屏操作 支持定制：NH-CRY400-150-10，60 kW / 400 V / 150 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电阻加热IGBT水冷直流电源 400V/150A 触摸屏操作 支持定制（NH-CRY400-150-10，150A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
+
+## /products/crystal-growth/nh-cry20-3000-10.html
+- title（38）：真空烧结用20V3000A双反星形整流电源｜NH-CRY20-3000-10
+- description（129）：真空烧结用20V3000A双反星形整流电源：NH-CRY20-3000-10，60.0 kW / 20.0 V / 3000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空烧结用20V3000A双反星形整流电源（NH-CRY20-3000-10，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-3000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：635；图片：6
+
+## /products/dc-panel/nh-dcp220-100-18.html
+- title（51）：220V/100A 22kW 直流屏电源 多段工艺曲线 水冷风冷可选｜NH-DCP220-100-18
+- description（136）：220V/100A 22kW 直流屏电源 多段工艺曲线 水冷风冷可选：NH-DCP220-100-18，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/100A 22kW 直流屏电源 多段工艺曲线 水冷风冷可选（NH-DCP220-100-18，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：681；图片：6
+
+## /products/dc-panel/nh-dcp110-200-3.html
+- title（52）：22kW 高频开关直流电源 直流屏电源 110V/200A 连续满载运行｜NH-DCP110-200-3
+- description（151）：22kW 高频开关直流电源 直流屏电源 110V/200A 连续满载运行：NH-DCP110-200-3，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：22kW 高频开关直流电源 直流屏电源 110V/200A 连续满载运行（NH-DCP110-200-3，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：688；图片：6
+
+## /products/dc-panel/nh-dcp220-100-16.html
+- title（45）：220V/100A 可控硅整流器 直流屏操作电源工况专用｜NH-DCP220-100-16
+- description（130）：220V/100A 可控硅整流器 直流屏操作电源工况专用：NH-DCP220-100-16，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/100A 可控硅整流器 直流屏操作电源工况专用（NH-DCP220-100-16，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/dc-panel/nh-dcp220-200-17.html
+- title（48）：220V/200A 操作电源 高频开关整流电源 稳压稳流精度高｜NH-DCP220-200-17
+- description（147）：220V/200A 操作电源 高频开关整流电源 稳压稳流精度高：NH-DCP220-200-17，44 kW / 220 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/200A 操作电源 高频开关整流电源 稳压稳流精度高（NH-DCP220-200-17，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：682；图片：6
+
+## /products/dc-panel/nh-dcp110-200-21.html
+- title（51）：直流屏操作电源用大功率整流装置 110V/200A 模块化 恒压恒流｜NH-DCP110-200-21
+- description（136）：直流屏操作电源用大功率整流装置 110V/200A 模块化 恒压恒流：NH-DCP110-200-21，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源用大功率整流装置 110V/200A 模块化 恒压恒流（NH-DCP110-200-21，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/dc-panel/nh-dcp110-200-17.html
+- title（51）：直流屏操作电源可控硅整流柜 110V/200A 低纹波输出 支持定制｜NH-DCP110-200-17
+- description（125）：直流屏操作电源可控硅整流柜 110V/200A 低纹波输出 支持定制：NH-DCP110-200-17，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源可控硅整流柜 110V/200A 低纹波输出 支持定制（NH-DCP110-200-17，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/dc-panel/nh-dcp220-100-8.html
+- title（47）：22kW大功率直流屏电源 220V/100A 模块化 输出稳定｜NH-DCP220-100-8
+- description（132）：22kW大功率直流屏电源 220V/100A 模块化 输出稳定：NH-DCP220-100-8，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：22kW大功率直流屏电源 220V/100A 模块化 输出稳定（NH-DCP220-100-8，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/dc-panel/nh-dcp220-200-7.html
+- title（50）：直流屏操作电源用大功率整流装置 220V/200A 模块化 恒压恒流｜NH-DCP220-200-7
+- description（135）：直流屏操作电源用大功率整流装置 220V/200A 模块化 恒压恒流：NH-DCP220-200-7，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源用大功率整流装置 220V/200A 模块化 恒压恒流（NH-DCP220-200-7，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：654；图片：6
+
+## /products/dc-panel/nh-dcp220-200-5.html
+- title（46）：直流屏操作电源模块化整流器 220V/200A 可编程工艺段｜NH-DCP220-200-5
+- description（131）：直流屏操作电源模块化整流器 220V/200A 可编程工艺段：NH-DCP220-200-5，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源模块化整流器 220V/200A 可编程工艺段（NH-DCP220-200-5，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/dc-panel/nh-dcp220-200-8.html
+- title（45）：220V/200A 操作电源 可控硅整流装置 过流过压保护｜NH-DCP220-200-8
+- description（130）：220V/200A 操作电源 可控硅整流装置 过流过压保护：NH-DCP220-200-8，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/200A 操作电源 可控硅整流装置 过流过压保护（NH-DCP220-200-8，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/dc-panel/nh-dcp220-100-11.html
+- title（43）：直流屏电源 220V/100A 22kW 可控硅机型｜NH-DCP220-100-11
+- description（128）：直流屏电源 220V/100A 22kW 可控硅机型：NH-DCP220-100-11，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏电源 220V/100A 22kW 可控硅机型（NH-DCP220-100-11，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/dc-panel/nh-dcp220-200-16.html
+- title（52）：44kW 模块化直流电源 直流屏电源 220V/200A 连续满载运行｜NH-DCP220-200-16
+- description（137）：44kW 模块化直流电源 直流屏电源 220V/200A 连续满载运行：NH-DCP220-200-16，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：44kW 模块化直流电源 直流屏电源 220V/200A 连续满载运行（NH-DCP220-200-16，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/dc-panel/nh-dcp110-200-4.html
+- title（45）：110V/200A 高频开关整流器 直流屏操作电源工况专用｜NH-DCP110-200-4
+- description（144）：110V/200A 高频开关整流器 直流屏操作电源工况专用：NH-DCP110-200-4，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 高频开关整流器 直流屏操作电源工况专用（NH-DCP110-200-4，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
+
+## /products/dc-panel/nh-dcp110-200-2.html
+- title（47）：110V/200A 操作电源 高频开关整流电源 稳压稳流精度高｜NH-DCP110-200-2
+- description（146）：110V/200A 操作电源 高频开关整流电源 稳压稳流精度高：NH-DCP110-200-2，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 操作电源 高频开关整流电源 稳压稳流精度高（NH-DCP110-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：678；图片：6
+
+## /products/dc-panel/nh-dcp110-200-12.html
+- title（52）：直流屏操作电源高频开关整流柜 110V/200A 低纹波输出 支持定制｜NH-DCP110-200-12
+- description（140）：直流屏操作电源高频开关整流柜 110V/200A 低纹波输出 支持定制：NH-DCP110-200-12，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源高频开关整流柜 110V/200A 低纹波输出 支持定制（NH-DCP110-200-12，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/dc-panel/nh-dcp220-100-10.html
+- title（52）：22kW 可控硅直流电源 直流屏电源 220V/100A 连续满载运行｜NH-DCP220-100-10
+- description（137）：22kW 可控硅直流电源 直流屏电源 220V/100A 连续满载运行：NH-DCP220-100-10，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：22kW 可控硅直流电源 直流屏电源 220V/100A 连续满载运行（NH-DCP220-100-10，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/dc-panel/nh-dcp220-100-24.html
+- title（51）：直流屏操作电源用大功率整流装置 220V/100A 可控硅 恒压恒流｜NH-DCP220-100-24
+- description（136）：直流屏操作电源用大功率整流装置 220V/100A 可控硅 恒压恒流：NH-DCP220-100-24，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源用大功率整流装置 220V/100A 可控硅 恒压恒流（NH-DCP220-100-24，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
+
+## /products/dc-panel/nh-dcp220-200-12.html
+- title（46）：220V/200A 操作电源 模块化整流装置 过流过压保护｜NH-DCP220-200-12
+- description（131）：220V/200A 操作电源 模块化整流装置 过流过压保护：NH-DCP220-200-12，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/200A 操作电源 模块化整流装置 过流过压保护（NH-DCP220-200-12，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
+
+## /products/dc-panel/nh-dcp220-200-3.html
+- title（51）：220V/200A 44kW 直流屏电源 PLC远程控制 水冷风冷可选｜NH-DCP220-200-3
+- description（136）：220V/200A 44kW 直流屏电源 PLC远程控制 水冷风冷可选：NH-DCP220-200-3，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/200A 44kW 直流屏电源 PLC远程控制 水冷风冷可选（NH-DCP220-200-3，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
+
+## /products/dc-panel/nh-dcp110-200-22.html
+- title（49）：直流屏电源 110V/200A 22kW 可控硅 PLC远程控制｜NH-DCP110-200-22
+- description（134）：直流屏电源 110V/200A 22kW 可控硅 PLC远程控制：NH-DCP110-200-22，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏电源 110V/200A 22kW 可控硅 PLC远程控制（NH-DCP110-200-22，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/dc-panel/nh-dcp110-200-10.html
+- title（48）：直流屏操作电源配套可控硅整流器 110V/200A 按工况定制｜NH-DCP110-200-10
+- description（133）：直流屏操作电源配套可控硅整流器 110V/200A 按工况定制：NH-DCP110-200-10，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源配套可控硅整流器 110V/200A 按工况定制（NH-DCP110-200-10，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/dc-panel/nh-dcp220-200-13.html
+- title（48）：直流屏操作电源高频开关整流器 220V/200A 可编程工艺段｜NH-DCP220-200-13
+- description（147）：直流屏操作电源高频开关整流器 220V/200A 可编程工艺段：NH-DCP220-200-13，44 kW / 220 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源高频开关整流器 220V/200A 可编程工艺段（NH-DCP220-200-13，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：691；图片：6
+
+## /products/dc-panel/nh-dcp110-200-25.html
+- title（47）：直流屏操作电源模块化整流器 110V/200A 可编程工艺段｜NH-DCP110-200-25
+- description（132）：直流屏操作电源模块化整流器 110V/200A 可编程工艺段：NH-DCP110-200-25，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源模块化整流器 110V/200A 可编程工艺段（NH-DCP110-200-25，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
+
+## /products/dc-panel/nh-dcp220-200-19.html
+- title（48）：44kW大功率直流屏电源 220V/200A 可控硅 输出稳定｜NH-DCP220-200-19
+- description（133）：44kW大功率直流屏电源 220V/200A 可控硅 输出稳定：NH-DCP220-200-19，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：44kW大功率直流屏电源 220V/200A 可控硅 输出稳定（NH-DCP220-200-19，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
+
+## /products/dc-panel/nh-dcp220-100-19.html
+- title（47）：220V/100A 操作电源 高频开关整流装置 过流过压保护｜NH-DCP220-100-19
+- description（146）：220V/100A 操作电源 高频开关整流装置 过流过压保护：NH-DCP220-100-19，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/100A 操作电源 高频开关整流装置 过流过压保护（NH-DCP220-100-19，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/dc-panel/nh-dcp220-100-5.html
+- title（50）：直流屏操作电源整流柜 220V/100A 高频开关 三相380V进线｜NH-DCP220-100-5
+- description（149）：直流屏操作电源整流柜 220V/100A 高频开关 三相380V进线：NH-DCP220-100-5，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源整流柜 220V/100A 高频开关 三相380V进线（NH-DCP220-100-5，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：677；图片：6
+
+## /products/dc-panel/nh-dcp220-200-10.html
+- title（48）：直流屏操作电源配套模块化整流器 220V/200A 按工况定制｜NH-DCP220-200-10
+- description（133）：直流屏操作电源配套模块化整流器 220V/200A 按工况定制：NH-DCP220-200-10，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源配套模块化整流器 220V/200A 按工况定制（NH-DCP220-200-10，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
+## /products/dc-panel/page-2.html
+- title（37）：直流屏与操作电源（71 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（123）：第 2 页。变配电所直流屏、断路器操作电源与继保装置供电，充电模块 N+1、蓄电池组管理与绝缘监测。整流电源按功率与电压档预配置，参数逐台标注。 共 71 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：直流屏与操作电源（71 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：952；图片：3
-
-## /news/process/process-battery-4759-9296.html
-- title（33）：工业级智能整流电源 380V 500A 轨道交通适用 - 整流电源
-- description（67）：工业级智能整流电源 380V 500A 轨道交通适用：380 V / 500 A，标称 190 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 380V 500A 轨道交通适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4759-9296.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：480；图片：3
-
-## /news/process/process-cu-3117-1105.html
-- title（30）：200V/10000A整流器如何降低电解铜电耗 - 整流电源
-- description（109）：电解铜·200V/10000A整流器如何降低电解铜电耗：43,800 A / 200 V（单柜 1000 kW × 9 台），按 139 m²、电流密度 280–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：200V/10000A整流器如何降低电解铜电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-3117-1105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/process/process-anodizing-6870-5746.html
-- title（31）：工业级直流整流电源 72V 30A 阳极氧化适用 - 整流电源
-- description（64）：工业级直流整流电源 72V 30A 阳极氧化适用：72 V / 30 A，标称 2.16 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 72V 30A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-6870-5746.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-chlor-2414-8952.html
-- title（39）：400V/20000A IGBT水冷直流电源在氯碱电解的能效表现 - 整流电源
-- description（113）：氯碱电解·400V/20000A IGBT水冷直流电源在氯碱电解的能效表现：9,000 A / 400 V（单柜 1000 kW × 4 台），按 2 m²、电流密度 3–6 kA/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/20000A IGBT水冷直流电源在氯碱电解的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-2414-8952.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/process/process-anodizing-1123-1753.html
-- title（30）：极距与极板布置对铝型材阳极氧化的影响与参数设定 - 整流电源
-- description（77）：铝型材阳极氧化 · 极距与极板布置：3,600 A / 18 V（75 kW 单柜），按 2401 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置对铝型材阳极氧化的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1123-1753.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/process/process-ec-6159-9016.html
-- title（32）：110V5000A大功率电解整流电源 阴极保护工况 - 整流电源
-- description（68）：110V5000A大功率电解整流电源 阴极保护工况：110 V / 5,000 A，标称 550 kW，含工艺窗口、容量核算与验收要点。
-- h1：110V5000A大功率电解整流电源 阴极保护工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6159-9016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
-
-## /news/process/process-battery-5845-8071.html
-- title（31）：工业级脉冲整流电源 48V 200A 充电站适用 - 整流电源
-- description（65）：工业级脉冲整流电源 48V 200A 充电站适用：48 V / 200 A，标称 9.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 48V 200A 充电站适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5845-8071.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-plating-2229-8745.html
-- title（28）：12V/800A整流器如何降低塑料电镀电耗 - 整流电源
-- description（114）：塑料电镀·12V/800A整流器如何降低塑料电镀电耗：2,400 A / 12 V（30 kW 单柜），按 1193 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/800A整流器如何降低塑料电镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2229-8745.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：444；图片：3
-
-## /news/process/process-battery-6527-4049.html
-- title（31）：工业级充电整流电源 220V 30A 电容器适用 - 整流电源
-- description（65）：工业级充电整流电源 220V 30A 电容器适用：220 V / 30 A，标称 6.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 220V 30A 电容器适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6527-4049.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-pcb-1088-7632.html
-- title（32）：电流密度与产量关系对PCB 电镀铜的影响与参数设定 - 整流电源
-- description（80）：PCB 电镀铜 · 电流密度与产量关系：4,500 A / 18 V（100 kW 单柜），按 1296 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系对PCB 电镀铜的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1088-7632.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：441；图片：3
-
-## /news/process/process-plating-1579-4726.html
-- title（42）：五金电镀中的整流余量与电网谐波（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（86）：五金电镀 · 整流余量与电网谐波（多槽并联产线）：10,500 A / 12 V（150 kW 单柜），按 2623 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：五金电镀中的整流余量与电网谐波（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1579-4726.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：456；图片：3
-
-## /news/process/process-battery-4227-6208.html
-- title（31）：工业级可控硅整流电源 48V 20A 热处理适用 - 整流电源
-- description（61）：工业级可控硅整流电源 48V 20A 热处理适用：48 V / 20 A，标称 1 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 48V 20A 热处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4227-6208.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-foil-3248-9299.html
-- title（32）：12V/300A 高频开关整流电源在电铸的能效表现 - 整流电源
-- description（98）：电铸·12V/300A 高频开关整流电源在电铸的能效表现：1,500 A / 6 V（10 kW 单柜），按 256 dm²、电流密度 2–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/300A 高频开关整流电源在电铸的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-3248-9299.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/process/process-chlor-4884-8583.html
-- title（31）：48V2000A大功率水冷整流电源 氯碱化工工况 - 整流电源
-- description（65）：48V2000A大功率水冷整流电源 氯碱化工工况：48 V / 2,000 A，标称 96 kW，含工艺窗口、容量核算与验收要点。
-- h1：48V2000A大功率水冷整流电源 氯碱化工工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-4884-8583.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-anodizing-4522-3752.html
-- title（35）：工业级大功率整流电源 110V 800A 铝型材氧化适用 - 整流电源
-- description（68）：工业级大功率整流电源 110V 800A 铝型材氧化适用：110 V / 800 A，标称 88 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 110V 800A 铝型材氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4522-3752.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：480；图片：3
-
-## /news/process/process-cu-4350-8036.html
-- title（32）：工业级可控硅整流电源 380V 150A 电解适用 - 整流电源
-- description（65）：工业级可控硅整流电源 380V 150A 电解适用：380 V / 150 A，标称 57 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 380V 150A 电解适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-4350-8036.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-pcb-5880-4222.html
-- title（30）：工业级脉冲整流电源 72V 30A 线路板适用 - 整流电源
-- description（63）：工业级脉冲整流电源 72V 30A 线路板适用：72 V / 30 A，标称 2.16 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 72V 30A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-5880-4222.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
-
-## /news/process/process-battery-2662-9076.html
-- title（32）：3V/200A 可控硅整流装置在电池化成的能效表现 - 整流电源
-- description（96）：电池化成·3V/200A 可控硅整流装置在电池化成的能效表现：230 A / 300 V（75 kW 单柜），按 42 路负载、0.05–0.2 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：3V/200A 可控硅整流装置在电池化成的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2662-9076.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：416；图片：3
-
-## /news/process/process-chlor-1018-2457.html
-- title（35）：氯碱电解中的槽电压构成与压降分配：工艺窗口与电源参数匹配 - 整流电源
-- description（95）：氯碱电解 · 槽电压构成与压降分配：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：氯碱电解中的槽电压构成与压降分配：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1018-2457.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/process/process-plating-5327-2086.html
-- title（35）：工业级三相整流电源 220V 200A 五金表面处理适用 - 整流电源
-- description（68）：工业级三相整流电源 220V 200A 五金表面处理适用：220 V / 200 A，标称 44 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 220V 200A 五金表面处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5327-2086.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
-
-## /news/process/process-battery-6595-1812.html
-- title（30）：工业级高压整流电源 600V 80A 电缆适用 - 整流电源
-- description（62）：工业级高压整流电源 600V 80A 电缆适用：600 V / 80 A，标称 48 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 600V 80A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6595-1812.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
-
-## /news/process/process-battery-4019-4005.html
-- title（32）：工业级高频开关整流电源 36V 500A 光伏适用 - 整流电源
-- description（64）：工业级高频开关整流电源 36V 500A 光伏适用：36 V / 500 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 36V 500A 光伏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4019-4005.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-battery-5030-7753.html
-- title（31）：工业级风冷整流电源 48V 150A 直流屏适用 - 整流电源
-- description（65）：工业级风冷整流电源 48V 150A 直流屏适用：48 V / 150 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 48V 150A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5030-7753.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：483；图片：3
-
-## /news/process/process-ec-1631-3833.html
-- title（42）：电化学水处理中的极距与极板布置（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（86）：电化学水处理 · 极距与极板布置（多槽并联产线）：3,900 A / 60 V（300 kW 单柜），按 1947 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的极距与极板布置（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1631-3833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：406；图片：3
-
-## /news/process/process-battery-4891-7798.html
-- title（32）：工业级水冷整流电源 48V 3000A 热处理适用 - 整流电源
-- description（67）：工业级水冷整流电源 48V 3000A 热处理适用：48 V / 3,000 A，标称 144 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 48V 3000A 热处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4891-7798.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：474；图片：3
-
-## /news/process/process-battery-4006-4646.html
-- title（33）：工业级高频开关整流电源 36V 50A 电池化成适用 - 整流电源
-- description（66）：工业级高频开关整流电源 36V 50A 电池化成适用：36 V / 50 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 36V 50A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4006-4646.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-ec-5702-9350.html
-- title（33）：工业级稳压整流电源 110V 500A 污水处理适用 - 整流电源
-- description（66）：工业级稳压整流电源 110V 500A 污水处理适用：110 V / 500 A，标称 55 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 110V 500A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-5702-9350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-battery-6247-1114.html
-- title（32）：工业级电镀整流电源 36V 800A 稀土冶炼适用 - 整流电源
-- description（67）：工业级电镀整流电源 36V 800A 稀土冶炼适用：36 V / 800 A，标称 28.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 36V 800A 稀土冶炼适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6247-1114.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-battery-2741-738.html
-- title（29）：400V/200A整流柜如何降低电泳涂装电耗 - 整流电源
-- description（104）：电泳涂装·400V/200A整流柜如何降低电泳涂装电耗：350 A / 300 V（100 kW 单柜），按 91 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/200A整流柜如何降低电泳涂装电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2741-738.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：415；图片：3
-
-## /news/process/process-plating-5576-6096.html
-- title（34）：工业级稳压整流电源 12V 500A 五金表面处理适用 - 整流电源
-- description（65）：工业级稳压整流电源 12V 500A 五金表面处理适用：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 12V 500A 五金表面处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5576-6096.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-ec-5675-6281.html
-- title（32）：工业级稳压整流电源 72V 200A 污水处理适用 - 整流电源
-- description（67）：工业级稳压整流电源 72V 200A 污水处理适用：72 V / 200 A，标称 14.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 72V 200A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-5675-6281.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-alu-1463-8959.html
-- title（41）：电解铝中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（104）：电解铝 · 电流密度与产量关系（多槽并联产线）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1463-8959.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/process/process-battery-1655-8596.html
-- title（46）：电池化成与充放电中的槽液温度与电流效率（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（85）：电池化成与充放电 · 槽液温度与电流效率（多槽并联产线）：320 A / 300 V（100 kW 单柜），按 89 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电中的槽液温度与电流效率（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1655-8596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-battery-5482-2192.html
-- title（31）：工业级模块化整流电源 72V 30A 热处理适用 - 整流电源
-- description（64）：工业级模块化整流电源 72V 30A 热处理适用：72 V / 30 A，标称 2.16 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 72V 30A 热处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5482-2192.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：458；图片：3
-
-## /news/process/process-battery-4122-4142.html
-- title（33）：工业级高频开关整流电源 220V 50A 充电站适用 - 整流电源
-- description（65）：工业级高频开关整流电源 220V 50A 充电站适用：220 V / 50 A，标称 11 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 220V 50A 充电站适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4122-4142.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-battery-2753-332.html
-- title（29）：200V/100A整流电源如何降低电渗析电耗 - 整流电源
-- description（94）：电渗析·200V/100A整流电源如何降低电渗析电耗：210 A / 300 V（75 kW 单柜），按 31 路负载、膜堆 100–800 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：200V/100A整流电源如何降低电渗析电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2753-332.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/process/process-ec-1388-1949.html
-- title（44）：电化学水处理中的电流密度与产量关系（老整流柜改造）：工艺窗口与电源参数匹配 - 整流电源
-- description（87）：电化学水处理 · 电流密度与产量关系（老整流柜改造）：1,500 A / 60 V（100 kW 单柜），按 756 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的电流密度与产量关系（老整流柜改造）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1388-1949.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
-
-## /news/process/process-ec-6285-5249.html
-- title（32）：工业级电镀整流电源 60V 1000A 电化学适用 - 整流电源
-- description（66）：工业级电镀整流电源 60V 1000A 电化学适用：60 V / 1,000 A，标称 60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 60V 1000A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6285-5249.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-foil-1675-8596.html
-- title（44）：电解铜箔生箔中的槽液温度与电流效率（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（87）：电解铜箔生箔 · 槽液温度与电流效率（多槽并联产线）：23,000 A / 6 V（150 kW 单柜），按 575 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔中的槽液温度与电流效率（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1675-8596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/process/process-pcb-1595-8596.html
-- title（40）：槽液温度与电流效率（多槽并联产线）对PCB 电镀铜的影响与参数设定 - 整流电源
-- description（88）：PCB 电镀铜 · 槽液温度与电流效率（多槽并联产线）：4,700 A / 18 V（100 kW 单柜），按 1335 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（多槽并联产线）对PCB 电镀铜的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1595-8596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：446；图片：3
-
-## /news/process/process-battery-2377-9935.html
-- title（30）：24V/200A整流柜如何降低氙灯紫外固化电耗 - 整流电源
-- description（97）：氙灯紫外固化·24V/200A整流柜如何降低氙灯紫外固化电耗：120 A / 300 V（50 kW 单柜），按 63 路负载、弧光 20–150 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/200A整流柜如何降低氙灯紫外固化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2377-9935.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/process/process-cu-1003-7344.html
-- title（31）：槽液温度与电流效率对电解铜锌电积的影响与参数设定 - 整流电源
-- description（103）：电解铜锌电积 · 槽液温度与电流效率：57,000 A / 200 V（单柜 1000 kW × 12 台（合计 12,000 kW）），按 181 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率对电解铜锌电积的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1003-7344.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：440；图片：3
-
-## /news/process/process-foil-6094-6412.html
-- title（31）：48V3000A大功率电解整流电源 铜箔生产工况 - 整流电源
-- description（66）：48V3000A大功率电解整流电源 铜箔生产工况：48 V / 3,000 A，标称 144 kW，含工艺窗口、容量核算与验收要点。
-- h1：48V3000A大功率电解整流电源 铜箔生产工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-6094-6412.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
-
-## /news/process/process-ec-2890-20.html
-- title（31）：36V/300A整流器如何降低电絮凝废水处理电耗 - 整流电源
-- description（107）：电絮凝废水处理·36V/300A整流器如何降低电絮凝废水处理电耗：6,600 A / 60 V（500 kW 单柜），按 3310 dm²、电流密度 10–30 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：36V/300A整流器如何降低电絮凝废水处理电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2890-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/process/process-plating-4663-7330.html
-- title（34）：工业级智能整流电源 60V 100A 五金表面处理适用 - 整流电源
-- description（65）：工业级智能整流电源 60V 100A 五金表面处理适用：60 V / 100 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 60V 100A 五金表面处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-4663-7330.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-battery-6796-5196.html
-- title（30）：工业级直流整流电源 24V 200A 电缆适用 - 整流电源
-- description（64）：工业级直流整流电源 24V 200A 电缆适用：24 V / 200 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 24V 200A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6796-5196.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：455；图片：3
-
-## /news/process/process-chlor-1731-359.html
-- title（35）：极距与极板布置（高湿酸雾车间）对氯碱电解的影响与参数设定 - 整流电源
-- description（101）：氯碱电解 · 极距与极板布置（高湿酸雾车间）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（高湿酸雾车间）对氯碱电解的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1731-359.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/process/process-battery-3407-6834.html
-- title（37）：220V/100A 模块化整流电源在直流屏操作电源的能效表现 - 整流电源
-- description（115）：直流屏操作电源·220V/100A 模块化整流电源在直流屏操作电源的能效表现：310 A / 300 V（100 kW 单柜），按 73 路负载、0.1 C 均充 / 0.01 C 浮充 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：220V/100A 模块化整流电源在直流屏操作电源的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3407-6834.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/process/process-plating-6158-9061.html
-- title（32）：工业级电解整流电源 110V 5000A 电镀适用 - 整流电源
-- description（68）：工业级电解整流电源 110V 5000A 电镀适用：110 V / 5,000 A，标称 550 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 110V 5000A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6158-9061.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-ec-2513-7461.html
-- title（33）：24V/800A 模块化整流柜在电催化氧化的能效表现 - 整流电源
-- description（107）：电催化氧化·24V/800A 模块化整流柜在电催化氧化的能效表现：3,200 A / 60 V（200 kW 单柜），按 1061 dm²、电流密度 10–50 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/800A 模块化整流柜在电催化氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2513-7461.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/process/process-h2-6615-9466.html
-- title（30）：工业级高压整流电源 800V 30A 制氢适用 - 整流电源
-- description（62）：工业级高压整流电源 800V 30A 制氢适用：800 V / 30 A，标称 24 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 800V 30A 制氢适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-6615-9466.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/process/process-plating-2026-5306.html
-- title（34）：18V/3000A 可控硅直流电源在五金电镀的能效表现 - 整流电源
-- description（121）：五金电镀·18V/3000A 可控硅直流电源在五金电镀的能效表现：10,000 A / 12 V（150 kW 单柜），按 2502 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/3000A 可控硅直流电源在五金电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2026-5306.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：483；图片：3
-
-## /news/process/process-ec-2508-2656.html
-- title（32）：24V/800A 脉冲整流柜在电催化氧化的能效表现 - 整流电源
-- description（105）：电催化氧化·24V/800A 脉冲整流柜在电催化氧化的能效表现：2,600 A / 60 V（200 kW 单柜），按 876 dm²、电流密度 10–50 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/800A 脉冲整流柜在电催化氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2508-2656.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
-
-## /news/process/process-anodizing-3041-9721.html
-- title（29）：24V/2000A整流器如何降低电解着色电耗 - 整流电源
-- description（99）：电解着色·24V/2000A整流器如何降低电解着色电耗：510 A / 18 V（10 kW 单柜），按 847 dm²、电流密度 0.2–1.0 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/2000A整流器如何降低电解着色电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3041-9721.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/process/process-battery-2480-3026.html
-- title（35）：1000V/20A 可控硅直流电源在激光器供电的能效表现 - 整流电源
-- description（100）：激光器供电·1000V/20A 可控硅直流电源在激光器供电的能效表现：260 A / 300 V（100 kW 单柜），按 64 路负载、泵浦 5–60 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：1000V/20A 可控硅直流电源在激光器供电的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2480-3026.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
-
-## /news/process/process-anodizing-3807-7077.html
-- title（36）：24V/8000A 可控硅整流柜在铝型材阳极氧化的能效表现 - 整流电源
-- description（112）：铝型材阳极氧化·24V/8000A 可控硅整流柜在铝型材阳极氧化的能效表现：3,400 A / 18 V（75 kW 单柜），按 2239 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/8000A 可控硅整流柜在铝型材阳极氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3807-7077.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
-
-## /news/process/process-cu-3102-1105.html
-- title（30）：150V/15000A整流器如何降低电解铜电耗 - 整流电源
-- description（110）：电解铜·150V/15000A整流器如何降低电解铜电耗：61,100 A / 200 V（单柜 1000 kW × 13 台），按 194 m²、电流密度 280–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：150V/15000A整流器如何降低电解铜电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-3102-1105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/process/process-anodizing-1815-3348.html
-- title（40）：槽液温度与电流效率（高湿酸雾车间）对铝型材阳极氧化的影响与参数设定 - 整流电源
-- description（87）：铝型材阳极氧化 · 槽液温度与电流效率（高湿酸雾车间）：1,600 A / 18 V（30 kW 单柜），按 1055 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（高湿酸雾车间）对铝型材阳极氧化的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1815-3348.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：426；图片：3
-
-## /news/process/process-h2-1553-8596.html
-- title（38）：槽液温度与电流效率（多槽并联产线）对水电解制氢的影响与参数设定 - 整流电源
-- description（104）：水电解制氢 · 槽液温度与电流效率（多槽并联产线）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（多槽并联产线）对水电解制氢的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1553-8596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/process/process-plating-5924-6023.html
-- title（33）：110V500A大功率脉冲整流电源 五金表面处理工况 - 整流电源
-- description（66）：110V500A大功率脉冲整流电源 五金表面处理工况：110 V / 500 A，标称 55 kW，含工艺窗口、容量核算与验收要点。
-- h1：110V500A大功率脉冲整流电源 五金表面处理工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5924-6023.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-battery-2175-5184.html
-- title（34）：40V/3000A 可控硅整流器在单晶炉加热的能效表现 - 整流电源
-- description（105）：单晶炉加热·40V/3000A 可控硅整流器在单晶炉加热的能效表现：200 A / 300 V（75 kW 单柜），按 89 路负载、加热 1,000–6,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：40V/3000A 可控硅整流器在单晶炉加热的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2175-5184.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-plating-1083-1695.html
-- title（29）：整流余量与电网谐波对五金电镀的影响与参数设定 - 整流电源
-- description（77）：五金电镀 · 整流余量与电网谐波：7,600 A / 12 V（100 kW 单柜），按 1911 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波对五金电镀的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1083-1695.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：454；图片：3
-
-## /news/process/process-battery-2324-5839.html
-- title（29）：600V/50A整流电源如何降低微弧氧化电耗 - 整流电源
-- description（94）：微弧氧化·600V/50A整流电源如何降低微弧氧化电耗：330 A / 300 V（100 kW 单柜），按 52 路负载、5–15 A/dm² 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：600V/50A整流电源如何降低微弧氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2324-5839.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
-
-## /news/process/process-plating-6540-6966.html
-- title（32）：工业级充电整流电源 220V 200A 实验室适用 - 整流电源
-- description（65）：工业级充电整流电源 220V 200A 实验室适用：220 V / 200 A，标称 44 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 220V 200A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6540-6966.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-battery-2713-738.html
-- title（29）：300V/300A整流柜如何降低电泳涂装电耗 - 整流电源
-- description（104）：电泳涂装·300V/300A整流柜如何降低电泳涂装电耗：290 A / 300 V（100 kW 单柜），按 39 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：300V/300A整流柜如何降低电泳涂装电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2713-738.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/process/process-ec-5489-1441.html
-- title（33）：工业级模块化整流电源 72V 100A 污水处理适用 - 整流电源
-- description（67）：工业级模块化整流电源 72V 100A 污水处理适用：72 V / 100 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 72V 100A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-5489-1441.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
-
-## /news/process/process-cu-5132-5416.html
-- title（29）：220V300A大功率风冷整流电源 电解工况 - 整流电源
-- description（62）：220V300A大功率风冷整流电源 电解工况：220 V / 300 A，标称 66 kW，含工艺窗口、容量核算与验收要点。
-- h1：220V300A大功率风冷整流电源 电解工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-5132-5416.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-battery-4086-4757.html
-- title（33）：工业级高频开关整流电源 72V 500A 直流屏适用 - 整流电源
-- description（65）：工业级高频开关整流电源 72V 500A 直流屏适用：72 V / 500 A，标称 36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 72V 500A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4086-4757.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-h2-1558-4726.html
-- title（43）：水电解制氢中的整流余量与电网谐波（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（103）：水电解制氢 · 整流余量与电网谐波（多槽并联产线）：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢中的整流余量与电网谐波（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1558-4726.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/process/process-cu-2462-8240.html
-- title（31）：200V/5000A直流电源如何降低湿法冶金电耗 - 整流电源
-- description（112）：湿法冶金·200V/5000A直流电源如何降低湿法冶金电耗：58,200 A / 200 V（单柜 1000 kW × 12 台），按 194 m²、电流密度 250–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：200V/5000A直流电源如何降低湿法冶金电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-2462-8240.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：402；图片：3
-
-## /news/process/process-plating-2236-16.html
-- title（33）：12V/800A 可控硅整流装置在塑料电镀的能效表现 - 整流电源
-- description（119）：塑料电镀·12V/800A 可控硅整流装置在塑料电镀的能效表现：2,900 A / 12 V（50 kW 单柜），按 1452 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/800A 可控硅整流装置在塑料电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2236-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：453；图片：3
-
-## /news/process/process-battery-5145-7256.html
-- title（31）：工业级风冷整流电源 380V 50A 热处理适用 - 整流电源
-- description（63）：工业级风冷整流电源 380V 50A 热处理适用：380 V / 50 A，标称 19 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 380V 50A 热处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5145-7256.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-cu-5966-6856.html
-- title（30）：工业级电解整流电源 6V 2000A 电解适用 - 整流电源
-- description（63）：工业级电解整流电源 6V 2000A 电解适用：6 V / 2,000 A，标称 12 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 6V 2000A 电解适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-5966-6856.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/process/process-plating-6024-1970.html
-- title（35）：工业级电解整流电源 24V 1000A 五金表面处理适用 - 整流电源
-- description（69）：工业级电解整流电源 24V 1000A 五金表面处理适用：24 V / 1,000 A，标称 24 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 24V 1000A 五金表面处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6024-1970.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-battery-3675-3799.html
-- title（30）：12V/200A整流电源如何降低蓄电池充电电耗 - 整流电源
-- description（94）：蓄电池充电·12V/200A整流电源如何降低蓄电池充电电耗：200 A / 300 V（75 kW 单柜），按 77 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/200A整流电源如何降低蓄电池充电电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3675-3799.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
-
-## /news/process/process-plating-5767-1229.html
-- title（30）：工业级脉冲整流电源 12V 50A 实验室适用 - 整流电源
-- description（63）：工业级脉冲整流电源 12V 50A 实验室适用：12 V / 50 A，标称 0.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 12V 50A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5767-1229.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/process/process-battery-3967-4169.html
-- title（33）：工业级高频开关整流电源 12V 150A 充电站适用 - 整流电源
-- description（67）：工业级高频开关整流电源 12V 150A 充电站适用：12 V / 150 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 12V 150A 充电站适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3967-4169.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-alu-1223-1351.html
-- title（34）：极距与极板布置（老整流柜改造）对电解铝的影响与参数设定 - 整流电源
-- description（102）：电解铝 · 极距与极板布置（老整流柜改造）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（老整流柜改造）对电解铝的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1223-1351.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：432；图片：3
-
-## /news/process/process-battery-5374-3294.html
-- title（31）：工业级模块化整流电源 12V 200A 机床适用 - 整流电源
-- description（65）：工业级模块化整流电源 12V 200A 机床适用：12 V / 200 A，标称 2.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 12V 200A 机床适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5374-3294.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/process/process-battery-5952-6288.html
-- title（31）：工业级脉冲整流电源 380V 100A 光伏适用 - 整流电源
-- description（64）：工业级脉冲整流电源 380V 100A 光伏适用：380 V / 100 A，标称 38 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 380V 100A 光伏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5952-6288.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-battery-4374-5674.html
-- title（34）：工业级大功率整流电源 24V 3000A 稀土冶炼适用 - 整流电源
-- description（68）：工业级大功率整流电源 24V 3000A 稀土冶炼适用：24 V / 3,000 A，标称 72 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 24V 3000A 稀土冶炼适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4374-5674.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：483；图片：3
-
-## /news/process/process-anodizing-3028-9721.html
-- title（29）：20V/3000A整流器如何降低电解着色电耗 - 整流电源
-- description（98）：电解着色·20V/3000A整流器如何降低电解着色电耗：220 A / 18 V（5 kW 单柜），按 366 dm²、电流密度 0.2–1.0 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：20V/3000A整流器如何降低电解着色电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3028-9721.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/process/process-battery-1651-3833.html
-- title（39）：极距与极板布置（多槽并联产线）对电池化成与充放电的影响与参数设定 - 整流电源
-- description（83）：电池化成与充放电 · 极距与极板布置（多槽并联产线）：260 A / 300 V（100 kW 单柜），按 61 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（多槽并联产线）对电池化成与充放电的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1651-3833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：426；图片：3
-
-## /news/process/process-battery-6702-2299.html
-- title（33）：工业级高压整流电源 1200V 80A 静电除尘适用 - 整流电源
-- description（67）：工业级高压整流电源 1200V 80A 静电除尘适用：1,200 V / 80 A，标称 96 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1200V 80A 静电除尘适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6702-2299.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-pcb-1103-7344.html
-- title（32）：槽液温度与电流效率对PCB 电镀铜的影响与参数设定 - 整流电源
-- description（78）：PCB 电镀铜 · 槽液温度与电流效率：1,000 A / 18 V（20 kW 单柜），按 291 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率对PCB 电镀铜的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1103-7344.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：439；图片：3
-
-## /news/process/process-foil-1667-2532.html
-- title（40）：槽电压构成与压降分配（多槽并联产线）对电解铜箔生箔的影响与参数设定 - 整流电源
-- description（87）：电解铜箔生箔 · 槽电压构成与压降分配（多槽并联产线）：11,200 A / 6 V（75 kW 单柜），按 279 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配（多槽并联产线）对电解铜箔生箔的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1667-2532.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-foil-1453-3095.html
-- title（44）：电解铜箔生箔中的槽液温度与电流效率（老整流柜改造）：工艺窗口与电源参数匹配 - 整流电源
-- description（87）：电解铜箔生箔 · 槽液温度与电流效率（老整流柜改造）：14,400 A / 6 V（100 kW 单柜），按 361 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔中的槽液温度与电流效率（老整流柜改造）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1453-3095.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/process/process-pcb-1966-5183.html
-- title（37）：18V/800A IGBT水冷直流电源在PCB电镀的能效表现 - 整流电源
-- description（120）：PCB电镀·18V/800A IGBT水冷直流电源在PCB电镀的能效表现：920 A / 18 V（20 kW 单柜），按 262 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/800A IGBT水冷直流电源在PCB电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1966-5183.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：446；图片：3
-
-## /news/process/process-battery-6806-9211.html
-- title（31）：工业级直流整流电源 36V 100A 直流屏适用 - 整流电源
-- description（65）：工业级直流整流电源 36V 100A 直流屏适用：36 V / 100 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 36V 100A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6806-9211.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-anodizing-5218-270.html
-- title（32）：工业级三相整流电源 36V 200A 阳极氧化适用 - 整流电源
-- description（66）：工业级三相整流电源 36V 200A 阳极氧化适用：36 V / 200 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 36V 200A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-5218-270.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：465；图片：3
-
-## /news/process/process-plating-3709-4201.html
-- title（38）：12V/200A IGBT水冷整流器在金刚石砂轮电镀的能效表现 - 整流电源
-- description（105）：金刚石砂轮电镀·12V/200A IGBT水冷整流器在金刚石砂轮电镀的能效表现：190 A / 12 V（5 kW 单柜），按 93 dm²、电流密度 1–3 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/200A IGBT水冷整流器在金刚石砂轮电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3709-4201.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：423；图片：3
-
-## /news/process/process-ec-6692-329.html
-- title（33）：工业级高压整流电源 1200V 50A 污水处理适用 - 整流电源
-- description（67）：工业级高压整流电源 1200V 50A 污水处理适用：1,200 V / 50 A，标称 60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1200V 50A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6692-329.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-plating-2971-3694.html
-- title（33）：20V/3000A 可控硅整流柜在电解抛光的能效表现 - 整流电源
-- description（106）：电解抛光·20V/3000A 可控硅整流柜在电解抛光的能效表现：60,100 A / 12 V（800 kW 单柜），按 2187 dm²、电流密度 15–40 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：20V/3000A 可控硅整流柜在电解抛光的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2971-3694.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/process/process-anodizing-3842-7077.html
-- title（36）：24V/5000A 可控硅整流柜在铝型材阳极氧化的能效表现 - 整流电源
-- description（112）：铝型材阳极氧化·24V/5000A 可控硅整流柜在铝型材阳极氧化的能效表现：1,600 A / 18 V（30 kW 单柜），按 1084 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/5000A 可控硅整流柜在铝型材阳极氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3842-7077.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/process/process-h2-6357-1160.html
-- title（30）：110V5000A大功率电镀整流电源 制氢工况 - 整流电源
-- description（66）：110V5000A大功率电镀整流电源 制氢工况：110 V / 5,000 A，标称 550 kW，含工艺窗口、容量核算与验收要点。
-- h1：110V5000A大功率电镀整流电源 制氢工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-6357-1160.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-anodizing-4780-6278.html
-- title（32）：工业级水冷整流电源 6V 3000A 阳极氧化适用 - 整流电源
-- description（65）：工业级水冷整流电源 6V 3000A 阳极氧化适用：6 V / 3,000 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 6V 3000A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4780-6278.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：481；图片：3
-
-## /news/process/process-plating-2061-7801.html
-- title（30）：24V/1500A整流电源如何降低五金电镀电耗 - 整流电源
-- description（114）：五金电镀·24V/1500A整流电源如何降低五金电镀电耗：3,400 A / 12 V（50 kW 单柜），按 857 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/1500A整流电源如何降低五金电镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2061-7801.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-anodizing-5591-6544.html
-- title（32）：工业级稳压整流电源 24V 150A 阳极氧化适用 - 整流电源
-- description（66）：工业级稳压整流电源 24V 150A 阳极氧化适用：24 V / 150 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 24V 150A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-5591-6544.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-cu-3155-9090.html
-- title（31）：280V/10000A整流装置如何降低电解锰电耗 - 整流电源
-- description（109）：电解锰·280V/10000A整流装置如何降低电解锰电耗：34,000 A / 200 V（单柜 1000 kW × 7 台），按 85 m²、电流密度 350–450 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：280V/10000A整流装置如何降低电解锰电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-3155-9090.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/process/process-battery-3556-5265.html
-- title（28）：600V/40A整流器如何降低磁控溅射电耗 - 整流电源
-- description（92）：磁控溅射·600V/40A整流器如何降低磁控溅射电耗：150 A / 300 V（50 kW 单柜），按 36 路负载、单靶 5–100 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：600V/40A整流器如何降低磁控溅射电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3556-5265.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：423；图片：3
-
-## /news/process/process-anodizing-3808-9645.html
-- title（33）：24V/8000A直流电源如何降低铝型材阳极氧化电耗 - 整流电源
-- description（109）：铝型材阳极氧化·24V/8000A直流电源如何降低铝型材阳极氧化电耗：3,400 A / 18 V（75 kW 单柜），按 2276 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/8000A直流电源如何降低铝型材阳极氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3808-9645.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/process/process-battery-6257-8456.html
-- title（31）：36V2000A大功率电镀整流电源 稀土冶炼工况 - 整流电源
-- description（65）：36V2000A大功率电镀整流电源 稀土冶炼工况：36 V / 2,000 A，标称 72 kW，含工艺窗口、容量核算与验收要点。
-- h1：36V2000A大功率电镀整流电源 稀土冶炼工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6257-8456.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：475；图片：3
-
-## /news/process/process-h2-1048-1753.html
-- title（28）：极距与极板布置对水电解制氢的影响与参数设定 - 整流电源
-- description（93）：水电解制氢 · 极距与极板布置：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置对水电解制氢的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1048-1753.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-plating-3307-7451.html
-- title（34）：18V/2000A 高频开关整流柜在电镀硬铬的能效表现 - 整流电源
-- description（114）：电镀硬铬·18V/2000A 高频开关整流柜在电镀硬铬的能效表现：128,700 A / 12 V（单柜 800 kW × 2 台），按 2859 dm²、电流密度 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/2000A 高频开关整流柜在电镀硬铬的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3307-7451.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-plating-6713-3215.html
-- title（32）：工业级高压整流电源 1500V 30A 实验室适用 - 整流电源
-- description（66）：工业级高压整流电源 1500V 30A 实验室适用：1,500 V / 30 A，标称 45 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1500V 30A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6713-3215.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-battery-6877-7745.html
-- title（30）：工业级直流整流电源 72V 150A 机床适用 - 整流电源
-- description（65）：工业级直流整流电源 72V 150A 机床适用：72 V / 150 A，标称 10.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 72V 150A 机床适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6877-7745.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：456；图片：3
-
-## /news/process/process-battery-3608-146.html
-- title（34）：800V/80A 模块化整流柜在等离子体应用的能效表现 - 整流电源
-- description（99）：等离子体应用·800V/80A 模块化整流柜在等离子体应用的能效表现：220 A / 300 V（75 kW 单柜），按 40 路负载、放电 1–20 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：800V/80A 模块化整流柜在等离子体应用的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3608-146.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-battery-5291-4499.html
-- title（31）：工业级三相整流电源 72V 300A 电渗析适用 - 整流电源
-- description（66）：工业级三相整流电源 72V 300A 电渗析适用：72 V / 300 A，标称 21.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 72V 300A 电渗析适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5291-4499.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-pcb-5642-3235.html
-- title（30）：工业级稳压整流电源 60V 20A 线路板适用 - 整流电源
-- description（63）：工业级稳压整流电源 60V 20A 线路板适用：60 V / 20 A，标称 1.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 60V 20A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-5642-3235.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：483；图片：3
-
-## /news/process/process-ec-4693-4479.html
-- title（32）：工业级智能整流电源 72V 500A 污水处理适用 - 整流电源
-- description（64）：工业级智能整流电源 72V 500A 污水处理适用：72 V / 500 A，标称 36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 72V 500A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-4693-4479.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-battery-4740-3116.html
-- title（31）：工业级智能整流电源 380V 30A 电容器适用 - 整流电源
-- description（66）：工业级智能整流电源 380V 30A 电容器适用：380 V / 30 A，标称 11.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 380V 30A 电容器适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4740-3116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
-
-## /news/process/process-plating-3273-5272.html
-- title（30）：15V/3000A直流电源如何降低电镀硬铬电耗 - 整流电源
-- description（104）：电镀硬铬·15V/3000A直流电源如何降低电镀硬铬电耗：72,000 A / 12 V（1000 kW 单柜），按 1601 dm²、电流密度 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/3000A直流电源如何降低电镀硬铬电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3273-5272.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-battery-6114-3658.html
-- title（30）：60V3000A大功率电解整流电源 热处理工况 - 整流电源
-- description（65）：60V3000A大功率电解整流电源 热处理工况：60 V / 3,000 A，标称 180 kW，含工艺窗口、容量核算与验收要点。
-- h1：60V3000A大功率电解整流电源 热处理工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6114-3658.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-battery-6850-381.html
-- title（32）：工业级直流整流电源 60V 150A 感应加热适用 - 整流电源
-- description（63）：工业级直流整流电源 60V 150A 感应加热适用：60 V / 150 A，标称 9 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 60V 150A 感应加热适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6850-381.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/process/process-battery-6958-8386.html
-- title（29）：380V500A大功率直流整流电源 机床工况 - 整流电源
-- description（63）：380V500A大功率直流整流电源 机床工况：380 V / 500 A，标称 190 kW，含工艺窗口、容量核算与验收要点。
-- h1：380V500A大功率直流整流电源 机床工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6958-8386.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/process/process-foil-4841-3032.html
-- title（33）：工业级水冷整流电源 24V 1500A 铜箔生产适用 - 整流电源
-- description（67）：工业级水冷整流电源 24V 1500A 铜箔生产适用：24 V / 1,500 A，标称 36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 24V 1500A 铜箔生产适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-4841-3032.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-ec-1635-8596.html
-- title（39）：槽液温度与电流效率（多槽并联产线）对电化学水处理的影响与参数设定 - 整流电源
-- description（88）：电化学水处理 · 槽液温度与电流效率（多槽并联产线）：4,200 A / 60 V（300 kW 单柜），按 2095 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（多槽并联产线）对电化学水处理的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1635-8596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/process/process-cu-4499-9309.html
-- title（32）：工业级大功率整流电源 72V 3000A 电解适用 - 整流电源
-- description（67）：工业级大功率整流电源 72V 3000A 电解适用：72 V / 3,000 A，标称 216 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 72V 3000A 电解适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-4499-9309.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-battery-3630-5123.html
-- title（32）：1000V/50A直流电源如何降低等离子体应用电耗 - 整流电源
-- description（97）：等离子体应用·1000V/50A直流电源如何降低等离子体应用电耗：210 A / 300 V（75 kW 单柜），按 50 路负载、放电 1–20 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：1000V/50A直流电源如何降低等离子体应用电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3630-5123.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-anodizing-3037-4527.html
-- title（34）：24V/2000A 可控硅整流装置在电解着色的能效表现 - 整流电源
-- description（104）：电解着色·24V/2000A 可控硅整流装置在电解着色的能效表现：420 A / 18 V（10 kW 单柜），按 699 dm²、电流密度 0.2–1.0 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/2000A 可控硅整流装置在电解着色的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3037-4527.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
-
-## /news/process/process-ec-3877-4058.html
-- title（27）：36V/80A整流柜如何降低阴极保护电耗 - 整流电源
-- description（102）：阴极保护·36V/80A整流柜如何降低阴极保护电耗：99 A / 60 V（5 kW 单柜），按 829 dm²、电流密度 0.5–2 mA/cm²（保护电流密度） 核算；含工艺窗口、参数配置与验收指标。
-- h1：36V/80A整流柜如何降低阴极保护电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-3877-4058.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：440；图片：3
-
-## /news/process/process-foil-4850-6306.html
-- title（31）：24V3000A大功率水冷整流电源 铜箔生产工况 - 整流电源
-- description（65）：24V3000A大功率水冷整流电源 铜箔生产工况：24 V / 3,000 A，标称 72 kW，含工艺窗口、容量核算与验收要点。
-- h1：24V3000A大功率水冷整流电源 铜箔生产工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-4850-6306.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-alu-1473-3833.html
-- title（39）：电解铝中的极距与极板布置（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（102）：电解铝 · 极距与极板布置（多槽并联产线）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝中的极距与极板布置（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1473-3833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
-
-## /news/process/process-plating-2209-8745.html
-- title（29）：15V/1200A整流器如何降低塑料电镀电耗 - 整流电源
-- description（112）：塑料电镀·15V/1200A整流器如何降低塑料电镀电耗：910 A / 12 V（15 kW 单柜），按 453 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/1200A整流器如何降低塑料电镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2209-8745.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：447；图片：3
-
-## /news/process/process-plating-2260-6758.html
-- title（28）：60V/50A整流器如何降低实验室电解电耗 - 整流电源
-- description（105）：实验室电解·60V/50A整流器如何降低实验室电解电耗：11,700 A / 12 V（150 kW 单柜），按 2340 dm²、电流密度 0.1–100 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：60V/50A整流器如何降低实验室电解电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2260-6758.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
-
-## /news/process/process-battery-4343-4031.html
-- title（32）：工业级可控硅整流电源 380V 100A 光伏适用 - 整流电源
-- description（65）：工业级可控硅整流电源 380V 100A 光伏适用：380 V / 100 A，标称 38 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 380V 100A 光伏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4343-4031.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/process/process-battery-5826-5658.html
-- title（31）：工业级脉冲整流电源 36V 200A 直流屏适用 - 整流电源
-- description（65）：工业级脉冲整流电源 36V 200A 直流屏适用：36 V / 200 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 36V 200A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5826-5658.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
-
-## /news/process/process-ec-1408-4136.html
-- title（39）：整流余量与电网谐波（老整流柜改造）对电化学水处理的影响与参数设定 - 整流电源
-- description（88）：电化学水处理 · 整流余量与电网谐波（老整流柜改造）：3,000 A / 60 V（200 kW 单柜），按 1496 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波（老整流柜改造）对电化学水处理的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1408-4136.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/process/process-ec-5226-2460.html
-- title（31）：工业级三相整流电源 48V 30A 污水处理适用 - 整流电源
-- description（64）：工业级三相整流电源 48V 30A 污水处理适用：48 V / 30 A，标称 1.44 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 48V 30A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-5226-2460.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-h2-1747-9598.html
-- title（39）：槽电压构成与压降分配（高湿酸雾车间）对水电解制氢的影响与参数设定 - 整流电源
-- description（105）：水电解制氢 · 槽电压构成与压降分配（高湿酸雾车间）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配（高湿酸雾车间）对水电解制氢的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1747-9598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/process/process-ec-6027-7714.html
-- title（32）：工业级电解整流电源 24V 1000A 电化学适用 - 整流电源
-- description（66）：工业级电解整流电源 24V 1000A 电化学适用：24 V / 1,000 A，标称 24 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 24V 1000A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6027-7714.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-battery-6531-9324.html
-- title（32）：工业级充电整流电源 220V 50A 轨道交通适用 - 整流电源
-- description（64）：工业级充电整流电源 220V 50A 轨道交通适用：220 V / 50 A，标称 11 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 220V 50A 轨道交通适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6531-9324.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
-
-## /news/process/process-cu-1258-4136.html
-- title（39）：整流余量与电网谐波（老整流柜改造）对电解铜锌电积的影响与参数设定 - 整流电源
-- description（108）：电解铜锌电积 · 整流余量与电网谐波（老整流柜改造）：14,500 A / 200 V（单柜 1000 kW × 3 台（合计 3,000 kW）），按 46 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波（老整流柜改造）对电解铜锌电积的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1258-4136.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：451；图片：3
-
-## /news/process/process-anodizing-1378-3095.html
-- title（40）：槽液温度与电流效率（老整流柜改造）对铝型材阳极氧化的影响与参数设定 - 整流电源
-- description（87）：铝型材阳极氧化 · 槽液温度与电流效率（老整流柜改造）：3,100 A / 18 V（75 kW 单柜），按 2036 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（老整流柜改造）对铝型材阳极氧化的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1378-3095.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：438；图片：3
-
-## /news/process/process-ec-6207-8548.html
-- title（32）：工业级电镀整流电源 15V 1500A 电化学适用 - 整流电源
-- description（69）：工业级电镀整流电源 15V 1500A 电化学适用：15 V / 1,500 A，标称 22.50 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 15V 1500A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6207-8548.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/process/process-ec-1627-2532.html
-- title（45）：电化学水处理中的槽电压构成与压降分配（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（89）：电化学水处理 · 槽电压构成与压降分配（多槽并联产线）：3,600 A / 60 V（200 kW 单柜），按 1799 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的槽电压构成与压降分配（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1627-2532.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：412；图片：3
-
-## /news/process/process-battery-3372-9506.html
-- title（33）：220V/200A整流装置如何降低直流屏操作电源电耗 - 整流电源
-- description（110）：直流屏操作电源·220V/200A整流装置如何降低直流屏操作电源电耗：160 A / 300 V（50 kW 单柜），按 44 路负载、0.1 C 均充 / 0.01 C 浮充 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：220V/200A整流装置如何降低直流屏操作电源电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3372-9506.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：454；图片：3
-
-## /news/process/process-plating-5406-2130.html
-- title（32）：工业级模块化整流电源 24V 500A 实验室适用 - 整流电源
-- description（64）：工业级模块化整流电源 24V 500A 实验室适用：24 V / 500 A，标称 12 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 24V 500A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5406-2130.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-pcb-5337-9793.html
-- title（31）：工业级三相整流电源 380V 20A 线路板适用 - 整流电源
-- description（65）：工业级三相整流电源 380V 20A 线路板适用：380 V / 20 A，标称 7.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 380V 20A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-5337-9793.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-cu-6764-4422.html
-- title（29）：工业级直流整流电源 12V 30A 电解适用 - 整流电源
-- description（62）：工业级直流整流电源 12V 30A 电解适用：12 V / 30 A，标称 0.36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 12V 30A 电解适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-6764-4422.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-ec-6602-6758.html
-- title（31）：工业级高压整流电源 800V 10A 电化学适用 - 整流电源
-- description（62）：工业级高压整流电源 800V 10A 电化学适用：800 V / 10 A，标称 8 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 800V 10A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6602-6758.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/process/process-plating-4555-2822.html
-- title（33）：工业级大功率整流电源 110V 5000A 电镀适用 - 整流电源
-- description（69）：工业级大功率整流电源 110V 5000A 电镀适用：110 V / 5,000 A，标称 550 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 110V 5000A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-4555-2822.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-cu-3188-9727.html
-- title（34）：220V/8000A 可控硅整流器在电解镍钴的能效表现 - 整流电源
-- description（114）：电解镍钴·220V/8000A 可控硅整流器在电解镍钴的能效表现：39,000 A / 200 V（单柜 1000 kW × 8 台），按 156 m²、电流密度 200–300 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：220V/8000A 可控硅整流器在电解镍钴的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-3188-9727.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/process/process-battery-2726-7865.html
-- title（33）：300V/300A 可控硅整流器在电泳涂装的能效表现 - 整流电源
-- description（107）：电泳涂装·300V/300A 可控硅整流器在电泳涂装的能效表现：160 A / 300 V（50 kW 单柜），按 58 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：300V/300A 可控硅整流器在电泳涂装的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2726-7865.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-ec-1623-8959.html
-- title（44）：电化学水处理中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（88）：电化学水处理 · 电流密度与产量关系（多槽并联产线）：3,300 A / 60 V（200 kW 单柜），按 1651 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的电流密度与产量关系（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1623-8959.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：410；图片：3
-
-## /news/process/process-battery-4895-9620.html
-- title（30）：48V5000A大功率水冷整流电源 热处理工况 - 整流电源
-- description（65）：48V5000A大功率水冷整流电源 热处理工况：48 V / 5,000 A，标称 240 kW，含工艺窗口、容量核算与验收要点。
-- h1：48V5000A大功率水冷整流电源 热处理工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4895-9620.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-battery-5464-5217.html
-- title（32）：工业级模块化整流电源 60V 150A 直流屏适用 - 整流电源
-- description（63）：工业级模块化整流电源 60V 150A 直流屏适用：60 V / 150 A，标称 9 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 60V 150A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5464-5217.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-battery-4982-6351.html
-- title（30）：工业级风冷整流电源 24V 20A 电渗析适用 - 整流电源
-- description（63）：工业级风冷整流电源 24V 20A 电渗析适用：24 V / 20 A，标称 0.48 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 24V 20A 电渗析适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4982-6351.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/page-9.html
-- title（25）：工艺与标准（795 篇） - 第9页 - 能华机电
-- description（78）：按行业整理的工艺与标准，含参数表与验收指标。 第 9 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 9 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-9.html
+- 词数：714；图片：26
+
+## /products/dc-panel/
+- title（31）：直流屏与操作电源（71 个型号） - 济南能华机电设备有限公司
+- description（117）：变配电所直流屏、断路器操作电源与继保装置供电，充电模块 N+1、蓄电池组管理与绝缘监测。整流电源按功率与电压档预配置，参数逐台标注。 共 71 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：直流屏与操作电源（71 个型号）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：1177；图片：51
+
+## /products/dc-panel/nh-dcp220-100-22.html
+- title（52）：直流屏操作电源可控硅整流柜 220V/100A 温控风冷散热 支持定制｜NH-DCP220-100-22
+- description（137）：直流屏操作电源可控硅整流柜 220V/100A 温控风冷散热 支持定制：NH-DCP220-100-22，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源可控硅整流柜 220V/100A 温控风冷散热 支持定制（NH-DCP220-100-22，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/dc-panel/nh-dcp110-200-27.html
+- title（52）：22kW 可控硅直流电源 直流屏电源 110V/200A 连续满载运行｜NH-DCP110-200-27
+- description（137）：22kW 可控硅直流电源 直流屏电源 110V/200A 连续满载运行：NH-DCP110-200-27，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：22kW 可控硅直流电源 直流屏电源 110V/200A 连续满载运行（NH-DCP110-200-27，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
+
+## /products/dc-panel/nh-dcp220-100-21.html
+- title（49）：22kW大功率直流屏电源 220V/100A 高频开关 输出稳定｜NH-DCP220-100-21
+- description（148）：22kW大功率直流屏电源 220V/100A 高频开关 输出稳定：NH-DCP220-100-21，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：22kW大功率直流屏电源 220V/100A 高频开关 输出稳定（NH-DCP220-100-21，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：674；图片：6
+
+## /products/dc-panel/nh-dcp220-100-2.html
+- title（52）：22kW 高频开关直流电源 直流屏电源 220V/100A 连续满载运行｜NH-DCP220-100-2
+- description（151）：22kW 高频开关直流电源 直流屏电源 220V/100A 连续满载运行：NH-DCP220-100-2，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：22kW 高频开关直流电源 直流屏电源 220V/100A 连续满载运行（NH-DCP220-100-2，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：682；图片：6
+
+## /products/dc-panel/nh-dcp110-200.html
+- title（47）：直流屏操作电源直流电源 110V/200A 22kW 高频开关机型｜NH-DCP110-200
+- description（146）：直流屏操作电源直流电源 110V/200A 22kW 高频开关机型：NH-DCP110-200，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源直流电源 110V/200A 22kW 高频开关机型（NH-DCP110-200，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：682；图片：6
+
+## /products/dc-panel/nh-dcp110-200-19.html
+- title（44）：定制22kW 110V/200A 操作电源 可控硅结构｜NH-DCP110-200-19
+- description（129）：定制22kW 110V/200A 操作电源 可控硅结构：NH-DCP110-200-19，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制22kW 110V/200A 操作电源 可控硅结构（NH-DCP110-200-19，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：672；图片：6
+
+## /products/dc-panel/nh-dcp220-100.html
+- title（50）：直流屏操作电源高频开关整流柜 220V/100A 温控风冷散热 支持定制｜NH-DCP220-100
+- description（149）：直流屏操作电源高频开关整流柜 220V/100A 温控风冷散热 支持定制：NH-DCP220-100，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源高频开关整流柜 220V/100A 温控风冷散热 支持定制（NH-DCP220-100，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：681；图片：6
+
+## /products/dc-panel/nh-dcp220-200-6.html
+- title（42）：直流屏电源 220V/200A 44kW 模块化机型｜NH-DCP220-200-6
+- description（127）：直流屏电源 220V/200A 44kW 模块化机型：NH-DCP220-200-6，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏电源 220V/200A 44kW 模块化机型（NH-DCP220-200-6，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
+
+## /products/dc-panel/nh-dcp220-100-17.html
+- title（48）：22kW大功率直流屏电源 220V/100A 可控硅 输出稳定｜NH-DCP220-100-17
+- description（133）：22kW大功率直流屏电源 220V/100A 可控硅 输出稳定：NH-DCP220-100-17，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：22kW大功率直流屏电源 220V/100A 可控硅 输出稳定（NH-DCP220-100-17，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/dc-panel/nh-dcp220-200-20.html
+- title（48）：直流屏操作电源配套可控硅整流器 220V/200A 按工况定制｜NH-DCP220-200-20
+- description（133）：直流屏操作电源配套可控硅整流器 220V/200A 按工况定制：NH-DCP220-200-20，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源配套可控硅整流器 220V/200A 按工况定制（NH-DCP220-200-20，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/dc-panel/nh-dcp220-100-12.html
+- title（44）：定制22kW 220V/100A 操作电源 可控硅结构｜NH-DCP220-100-12
+- description（129）：定制22kW 220V/100A 操作电源 可控硅结构：NH-DCP220-100-12，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制22kW 220V/100A 操作电源 可控硅结构（NH-DCP220-100-12，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：678；图片：6
+
+## /products/dc-panel/nh-dcp110-200-24.html
+- title（47）：110V/200A 操作电源 可控硅整流电源 稳压稳流精度高｜NH-DCP110-200-24
+- description（132）：110V/200A 操作电源 可控硅整流电源 稳压稳流精度高：NH-DCP110-200-24，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 操作电源 可控硅整流电源 稳压稳流精度高（NH-DCP110-200-24，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/dc-panel/nh-dcp110-200-20.html
+- title（49）：直流屏操作电源直流电源 110V/200A 22kW 可控硅机型｜NH-DCP110-200-20
+- description（134）：直流屏操作电源直流电源 110V/200A 22kW 可控硅机型：NH-DCP110-200-20，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源直流电源 110V/200A 22kW 可控硅机型（NH-DCP110-200-20，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/dc-panel/nh-dcp110-200-7.html
+- title（45）：110V/200A 操作电源 可控硅整流装置 过流过压保护｜NH-DCP110-200-7
+- description（130）：110V/200A 操作电源 可控硅整流装置 过流过压保护：NH-DCP110-200-7，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 操作电源 可控硅整流装置 过流过压保护（NH-DCP110-200-7，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：678；图片：6
+
+## /products/dc-panel/nh-dcp220-200-14.html
+- title（45）：220V/200A 可控硅整流器 直流屏操作电源工况专用｜NH-DCP220-200-14
+- description（130）：220V/200A 可控硅整流器 直流屏操作电源工况专用：NH-DCP220-200-14，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/200A 可控硅整流器 直流屏操作电源工况专用（NH-DCP220-200-14，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：684；图片：6
+
+## /products/dc-panel/nh-dcp220-200-4.html
+- title（44）：定制44kW 220V/200A 操作电源 高频开关结构｜NH-DCP220-200-4
+- description（143）：定制44kW 220V/200A 操作电源 高频开关结构：NH-DCP220-200-4，44 kW / 220 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制44kW 220V/200A 操作电源 高频开关结构（NH-DCP220-200-4，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：672；图片：6
+
+## /products/dc-panel/nh-dcp220-200.html
+- title（44）：220V/200A 操作电源 可控硅整流电源 稳压稳流精度高｜NH-DCP220-200
+- description（129）：220V/200A 操作电源 可控硅整流电源 稳压稳流精度高：NH-DCP220-200，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/200A 操作电源 可控硅整流电源 稳压稳流精度高（NH-DCP220-200，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/dc-panel/nh-dcp220-100-13.html
+- title（48）：直流屏操作电源高频开关整流器 220V/100A 可编程工艺段｜NH-DCP220-100-13
+- description（147）：直流屏操作电源高频开关整流器 220V/100A 可编程工艺段：NH-DCP220-100-13，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源高频开关整流器 220V/100A 可编程工艺段（NH-DCP220-100-13，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/dc-panel/nh-dcp220-100-20.html
+- title（50）：直流屏操作电源直流电源 220V/100A 22kW 高频开关机型｜NH-DCP220-100-20
+- description（149）：直流屏操作电源直流电源 220V/100A 22kW 高频开关机型：NH-DCP220-100-20，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源直流电源 220V/100A 22kW 高频开关机型（NH-DCP220-100-20，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
+
+## /products/dc-panel/nh-dcp110-200-9.html
+- title（50）：直流屏操作电源模块化整流柜 110V/200A 低纹波输出 支持定制｜NH-DCP110-200-9
+- description（124）：直流屏操作电源模块化整流柜 110V/200A 低纹波输出 支持定制：NH-DCP110-200-9，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源模块化整流柜 110V/200A 低纹波输出 支持定制（NH-DCP110-200-9，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
+
+## /products/dc-panel/nh-dcp110-200-15.html
+- title（51）：110V/200A 22kW 直流屏电源 过流过压保护 水冷风冷可选｜NH-DCP110-200-15
+- description（136）：110V/200A 22kW 直流屏电源 过流过压保护 水冷风冷可选：NH-DCP110-200-15，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 22kW 直流屏电源 过流过压保护 水冷风冷可选（NH-DCP110-200-15，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/dc-panel/nh-dcp110-200-14.html
+- title（51）：直流屏操作电源用大功率整流装置 110V/200A 可控硅 恒压恒流｜NH-DCP110-200-14
+- description（136）：直流屏操作电源用大功率整流装置 110V/200A 可控硅 恒压恒流：NH-DCP110-200-14，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源用大功率整流装置 110V/200A 可控硅 恒压恒流（NH-DCP110-200-14，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/dc-panel/nh-dcp220-100-15.html
+- title（50）：220V/100A 直流屏操作电源专用高频开关整流电源 触摸屏操作｜NH-DCP220-100-15
+- description（149）：220V/100A 直流屏操作电源专用高频开关整流电源 触摸屏操作：NH-DCP220-100-15，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/100A 直流屏操作电源专用高频开关整流电源 触摸屏操作（NH-DCP220-100-15，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/dc-panel/nh-dcp220-100-9.html
+- title（50）：直流屏操作电源用大功率整流装置 220V/100A 模块化 恒压恒流｜NH-DCP220-100-9
+- description（135）：直流屏操作电源用大功率整流装置 220V/100A 模块化 恒压恒流：NH-DCP220-100-9，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源用大功率整流装置 220V/100A 模块化 恒压恒流（NH-DCP220-100-9，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/dc-panel/nh-dcp110-200-26.html
+- title（47）：110V/200A 操作电源 高频开关整流装置 过流过压保护｜NH-DCP110-200-26
+- description（146）：110V/200A 操作电源 高频开关整流装置 过流过压保护：NH-DCP110-200-26，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 操作电源 高频开关整流装置 过流过压保护（NH-DCP110-200-26，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：695；图片：6
+
+## /products/dc-panel/nh-dcp220-100-14.html
+- title（49）：直流屏操作电源直流电源 220V/100A 22kW 可控硅机型｜NH-DCP220-100-14
+- description（134）：直流屏操作电源直流电源 220V/100A 22kW 可控硅机型：NH-DCP220-100-14，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源直流电源 220V/100A 22kW 可控硅机型（NH-DCP220-100-14，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/dc-panel/nh-dcp110-200-18.html
+- title（50）：110V/200A 直流屏操作电源专用模块化整流电源 水冷循环散热｜NH-DCP110-200-18
+- description（135）：110V/200A 直流屏操作电源专用模块化整流电源 水冷循环散热：NH-DCP110-200-18，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 直流屏操作电源专用模块化整流电源 水冷循环散热（NH-DCP110-200-18，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/dc-panel/nh-dcp110-200-16.html
+- title（45）：定制22kW 110V/200A 操作电源 高频开关结构｜NH-DCP110-200-16
+- description（144）：定制22kW 110V/200A 操作电源 高频开关结构：NH-DCP110-200-16，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制22kW 110V/200A 操作电源 高频开关结构（NH-DCP110-200-16，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/dc-panel/nh-dcp220-100-7.html
+- title（44）：定制22kW 220V/100A 操作电源 高频开关结构｜NH-DCP220-100-7
+- description（143）：定制22kW 220V/100A 操作电源 高频开关结构：NH-DCP220-100-7，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制22kW 220V/100A 操作电源 高频开关结构（NH-DCP220-100-7，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/dc-panel/nh-dcp110-200-8.html
+- title（43）：直流屏电源 110V/200A 22kW 高频开关机型｜NH-DCP110-200-8
+- description（142）：直流屏电源 110V/200A 22kW 高频开关机型：NH-DCP110-200-8，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏电源 110V/200A 22kW 高频开关机型（NH-DCP110-200-8，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/dc-panel/nh-dcp110-200-23.html
+- title（44）：定制22kW 110V/200A 操作电源 模块化结构｜NH-DCP110-200-23
+- description（129）：定制22kW 110V/200A 操作电源 模块化结构：NH-DCP110-200-23，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制22kW 110V/200A 操作电源 模块化结构（NH-DCP110-200-23，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/dc-panel/nh-dcp110-200-11.html
+- title（49）：直流屏操作电源配套高频开关整流器 110V/200A 按工况定制｜NH-DCP110-200-11
+- description（148）：直流屏操作电源配套高频开关整流器 110V/200A 按工况定制：NH-DCP110-200-11，22 kW / 110 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源配套高频开关整流器 110V/200A 按工况定制（NH-DCP110-200-11，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/dc-panel/nh-dcp220-100-4.html
+- title（51）：直流屏操作电源模块化整流柜 220V/100A 温控风冷散热 支持定制｜NH-DCP220-100-4
+- description（136）：直流屏操作电源模块化整流柜 220V/100A 温控风冷散热 支持定制：NH-DCP220-100-4，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源模块化整流柜 220V/100A 温控风冷散热 支持定制（NH-DCP220-100-4，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
+
+## /products/dc-panel/nh-dcp220-100-3.html
+- title（42）：直流屏电源 220V/100A 22kW 模块化机型｜NH-DCP220-100-3
+- description（127）：直流屏电源 220V/100A 22kW 模块化机型：NH-DCP220-100-3，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏电源 220V/100A 22kW 模块化机型（NH-DCP220-100-3，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：646；图片：6
+
+## /products/dc-panel/nh-dcp220-100-23.html
+- title（50）：直流屏操作电源整流柜 220V/100A 可控硅 三相380V进线｜NH-DCP220-100-23
+- description（135）：直流屏操作电源整流柜 220V/100A 可控硅 三相380V进线：NH-DCP220-100-23，22 kW / 220 V / 100 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源整流柜 220V/100A 可控硅 三相380V进线（NH-DCP220-100-23，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/dc-panel/nh-dcp220-200-18.html
+- title（49）：44kW大功率直流屏电源 220V/200A 高频开关 输出稳定｜NH-DCP220-200-18
+- description（148）：44kW大功率直流屏电源 220V/200A 高频开关 输出稳定：NH-DCP220-200-18，44 kW / 220 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：44kW大功率直流屏电源 220V/200A 高频开关 输出稳定（NH-DCP220-200-18，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/dc-panel/nh-dcp110-200-6.html
+- title（44）：110V/200A 可控硅整流器 直流屏操作电源工况专用｜NH-DCP110-200-6
+- description（129）：110V/200A 可控硅整流器 直流屏操作电源工况专用：NH-DCP110-200-6，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 可控硅整流器 直流屏操作电源工况专用（NH-DCP110-200-6，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/dc-panel/nh-dcp220-200-11.html
+- title（49）：直流屏操作电源直流电源 220V/200A 44kW 可控硅机型｜NH-DCP220-200-11
+- description（134）：直流屏操作电源直流电源 220V/200A 44kW 可控硅机型：NH-DCP220-200-11，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源直流电源 220V/200A 44kW 可控硅机型（NH-DCP220-200-11，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/dc-panel/nh-dcp220-100-6.html
+- title（47）：直流屏电源 220V/100A 22kW 高频开关 低纹波输出｜NH-DCP220-100-6
+- description（135）：直流屏电源 220V/100A 22kW 高频开关 低纹波输出：NH-DCP220-100-6，22 kW / 220 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏电源 220V/100A 22kW 高频开关 低纹波输出（NH-DCP220-100-6，100A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/dc-panel/nh-dcp220-200-2.html
+- title（45）：220V/200A 高频开关整流器 直流屏操作电源工况专用｜NH-DCP220-200-2
+- description（144）：220V/200A 高频开关整流器 直流屏操作电源工况专用：NH-DCP220-200-2，44 kW / 220 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：220V/200A 高频开关整流器 直流屏操作电源工况专用（NH-DCP220-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/dc-panel/nh-dcp110-200-13.html
+- title（43）：直流屏电源 110V/200A 22kW 模块化机型｜NH-DCP110-200-13
+- description（128）：直流屏电源 110V/200A 22kW 模块化机型：NH-DCP110-200-13，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏电源 110V/200A 22kW 模块化机型（NH-DCP110-200-13，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
+
+## /products/dc-panel/nh-dcp220-200-9.html
+- title（49）：直流屏操作电源整流柜 220V/200A 模块化 三相380V进线｜NH-DCP220-200-9
+- description（134）：直流屏操作电源整流柜 220V/200A 模块化 三相380V进线：NH-DCP220-200-9，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源整流柜 220V/200A 模块化 三相380V进线（NH-DCP220-200-9，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：660；图片：6
+
+## /products/dc-panel/nh-dcp110-200-5.html
+- title（44）：110V/200A 模块化整流器 直流屏操作电源工况专用｜NH-DCP110-200-5
+- description（129）：110V/200A 模块化整流器 直流屏操作电源工况专用：NH-DCP110-200-5，22 kW / 110 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：110V/200A 模块化整流器 直流屏操作电源工况专用（NH-DCP110-200-5，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp110-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/dc-panel/nh-dcp220-200-15.html
+- title（51）：直流屏操作电源用大功率整流装置 220V/200A 可控硅 恒压恒流｜NH-DCP220-200-15
+- description（136）：直流屏操作电源用大功率整流装置 220V/200A 可控硅 恒压恒流：NH-DCP220-200-15，44 kW / 220 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：直流屏操作电源用大功率整流装置 220V/200A 可控硅 恒压恒流（NH-DCP220-200-15，200A）
+- canonical：https://zhengliu.nhpwr.com/products/dc-panel/nh-dcp220-200-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-8.html
+- title（48）：激光器供电用大功率整流电源 1000V/20A 可控硅 恒压恒流｜NH-VAC1000-20-8
+- description（131）：激光器供电用大功率整流电源 1000V/20A 可控硅 恒压恒流：NH-VAC1000-20-8，20 kW / 1000 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器供电用大功率整流电源 1000V/20A 可控硅 恒压恒流（NH-VAC1000-20-8，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-20-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
+
+## /products/vacuum-coating/nh-vac800-50.html
+- title（36）：离子镀整流电源 40kW 800V50A 柜式｜NH-VAC800-50
+- description（118）：离子镀整流电源 40kW 800V50A 柜式：NH-VAC800-50，40 kW / 800 V / 50 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀整流电源 40kW 800V50A 柜式（NH-VAC800-50，50A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/page-10.html
+- title（42）：真空镀膜与束流整流电源（873 个型号） - 第10页 - 济南能华机电设备有限公司
+- description（125）：第 10 页。磁控溅射、离子镀、电子枪、X 射线管、加速器、激光器与雷达发射等高电压、低电流场合供电。整流电源按功率与电压档预配置，参数逐台标注。 共 873 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：真空镀膜与束流整流电源（873 个型号）（第 10 页）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：835；图片：3
+- 词数：1181；图片：51
 
-## /news/process/process-battery-4220-270.html
-- title（33）：工业级可控硅整流电源 36V 200A 电池化成适用 - 整流电源
-- description（67）：工业级可控硅整流电源 36V 200A 电池化成适用：36 V / 200 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 36V 200A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4220-270.html
+## /products/vacuum-coating/nh-vac100-800-4.html
+- title（46）：等离子切割整流电源 80kW 100V800A IGBT逆变｜NH-VAC100-800-4
+- description（135）：等离子切割整流电源 80kW 100V800A IGBT逆变：NH-VAC100-800-4，80.0 kW / 100.0 V / 800.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子切割整流电源 80kW 100V800A IGBT逆变（NH-VAC100-800-4，800.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-800-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：474；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
 
-## /news/process/process-plating-2225-9192.html
-- title（34）：12V/800A 高频开关整流装置在塑料电镀的能效表现 - 整流电源
-- description（120）：塑料电镀·12V/800A 高频开关整流装置在塑料电镀的能效表现：2,100 A / 12 V（30 kW 单柜），按 1045 dm²、电流密度 化学镍 1–3 A/dm²、酸铜 2–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/800A 高频开关整流装置在塑料电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2225-9192.html
+## /products/vacuum-coating/nh-vac30-150-3.html
+- title（45）：4.5kW大功率氙灯电源 30V/150A 可控硅 输出稳定｜NH-VAC30-150-3
+- description（128）：4.5kW大功率氙灯电源 30V/150A 可控硅 输出稳定：NH-VAC30-150-3，4.5 kW / 30 V / 150 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：4.5kW大功率氙灯电源 30V/150A 可控硅 输出稳定（NH-VAC30-150-3，150A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac30-150-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：453；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：686；图片：6
 
-## /news/process/process-ec-2877-8386.html
-- title（37）：24V/500A 高频开关整流装置在电絮凝废水处理的能效表现 - 整流电源
-- description（113）：电絮凝废水处理·24V/500A 高频开关整流装置在电絮凝废水处理的能效表现：5,700 A / 60 V（300 kW 单柜），按 2829 dm²、电流密度 10–30 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/500A 高频开关整流装置在电絮凝废水处理的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2877-8386.html
+## /products/vacuum-coating/nh-vac100-800-7.html
+- title（41）：离子镀双极性整流电源柜 100V800A 成套供货｜NH-VAC100-800-7
+- description（130）：离子镀双极性整流电源柜 100V800A 成套供货：NH-VAC100-800-7，80.0 kW / 100.0 V / 800.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀双极性整流电源柜 100V800A 成套供货（NH-VAC100-800-7，800.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-800-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
 
-## /news/process/process-pcb-1791-359.html
-- title（38）：极距与极板布置（高湿酸雾车间）对PCB 电镀铜的影响与参数设定 - 整流电源
-- description（84）：PCB 电镀铜 · 极距与极板布置（高湿酸雾车间）：2,800 A / 18 V（50 kW 单柜），按 787 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（高湿酸雾车间）对PCB 电镀铜的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1791-359.html
+## /products/vacuum-coating/nh-vac2000-5000ma-3.html
+- title（45）：2kV高压脉冲功率整流电源 5A Modbus通讯｜NH-VAC2000-5000mA-3
+- description（127）：2kV高压脉冲功率整流电源 5A Modbus通讯：NH-VAC2000-5000mA-3，10 kW / 2000 V / 5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：2kV高压脉冲功率整流电源 5A Modbus通讯（NH-VAC2000-5000mA-3，5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac2000-5000ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：444；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：677；图片：6
 
-## /news/process/process-battery-6717-882.html
-- title（32）：工业级高压整流电源 1500V 30A 电容器适用 - 整流电源
-- description（66）：工业级高压整流电源 1500V 30A 电容器适用：1,500 V / 30 A，标称 45 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1500V 30A 电容器适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6717-882.html
+## /products/vacuum-coating/nh-vac1000-100-4.html
+- title（41）：1kV100A 等离子切割RS485通讯整流电源｜NH-VAC1000-100-4
+- description（132）：1kV100A 等离子切割RS485通讯整流电源：NH-VAC1000-100-4，100.0 kW / 1000.0 V / 100.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1kV100A 等离子切割RS485通讯整流电源（NH-VAC1000-100-4，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-100-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
 
-## /news/process/process-cu-6269-8558.html
-- title（31）：工业级电镀整流电源 48V 1000A 电解适用 - 整流电源
-- description（65）：工业级电镀整流电源 48V 1000A 电解适用：48 V / 1,000 A，标称 48 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 48V 1000A 电解适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-6269-8558.html
+## /products/vacuum-coating/nh-vac600-30-7.html
+- title（43）：真空镀膜配套模块化整流装置 600V/30A 按工况定制｜NH-VAC600-30-7
+- description（125）：真空镀膜配套模块化整流装置 600V/30A 按工况定制：NH-VAC600-30-7，18 kW / 600 V / 30 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜配套模块化整流装置 600V/30A 按工况定制（NH-VAC600-30-7，30A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac600-30-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：680；图片：6
 
-## /news/process/process-cu-1719-8597.html
-- title（39）：整流余量与电网谐波（高湿酸雾车间）对电解铜锌电积的影响与参数设定 - 整流电源
-- description（108）：电解铜锌电积 · 整流余量与电网谐波（高湿酸雾车间）：23,000 A / 200 V（单柜 1000 kW × 5 台（合计 5,000 kW）），按 73 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波（高湿酸雾车间）对电解铜锌电积的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1719-8597.html
+## /products/vacuum-coating/nh-vac800-20-6.html
+- title（47）：800V/20A 16kW 真空镀膜电源 高效节能 水冷风冷可选｜NH-VAC800-20-6
+- description（129）：800V/20A 16kW 真空镀膜电源 高效节能 水冷风冷可选：NH-VAC800-20-6，16 kW / 800 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：800V/20A 16kW 真空镀膜电源 高效节能 水冷风冷可选（NH-VAC800-20-6，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-20-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：444；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：699；图片：6
 
-## /news/process/process-plating-6766-406.html
-- title（30）：工业级直流整流电源 12V 50A 实验室适用 - 整流电源
-- description（63）：工业级直流整流电源 12V 50A 实验室适用：12 V / 50 A，标称 0.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 12V 50A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6766-406.html
+## /products/vacuum-coating/nh-vac200-500-4.html
+- title（40）：200V500A双反星形整流电源 等离子喷涂专用｜NH-VAC200-500-4
+- description（130）：200V500A双反星形整流电源 等离子喷涂专用：NH-VAC200-500-4，100.0 kW / 200.0 V / 500.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：200V500A双反星形整流电源 等离子喷涂专用（NH-VAC200-500-4，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac200-500-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：677；图片：6
 
-## /news/process/process-alu-1699-8597.html
-- title（41）：电解铝中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（104）：电解铝 · 整流余量与电网谐波（高湿酸雾车间）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1699-8597.html
+## /products/vacuum-coating/nh-vac50000-50ma-3.html
+- title（41）：十二脉波整流电源 电子枪用 50kV50mA｜NH-VAC50000-50mA-3
+- description（128）：十二脉波整流电源 电子枪用 50kV50mA：NH-VAC50000-50mA-3，2.5 kW / 50000 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：十二脉波整流电源 电子枪用 50kV50mA（NH-VAC50000-50mA-3，0.05A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac50000-50ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：672；图片：6
 
-## /news/process/process-battery-2743-7865.html
-- title（33）：400V/200A 可控硅整流器在电泳涂装的能效表现 - 整流电源
-- description（108）：电泳涂装·400V/200A 可控硅整流器在电泳涂装的能效表现：380 A / 300 V（150 kW 单柜），按 33 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/200A 可控硅整流器在电泳涂装的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2743-7865.html
+## /products/vacuum-coating/nh-vac30-150-9.html
+- title（43）：30V/150A 紫外电源 模块化整流器 稳压稳流精度高｜NH-VAC30-150-9
+- description（126）：30V/150A 紫外电源 模块化整流器 稳压稳流精度高：NH-VAC30-150-9，4.5 kW / 30 V / 150 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：30V/150A 紫外电源 模块化整流器 稳压稳流精度高（NH-VAC30-150-9，150A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac30-150-9.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：677；图片：6
 
-## /news/process/page-2.html
-- title（25）：工艺与标准（795 篇） - 第2页 - 能华机电
-- description（78）：按行业整理的工艺与标准，含参数表与验收指标。 第 2 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 2 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-2.html
+## /products/vacuum-coating/nh-vac300-5a.html
+- title（38）：静电吸附整流电源 1.5kW 300V5A 可编程｜NH-VAC300-5A
+- description（124）：静电吸附整流电源 1.5kW 300V5A 可编程：NH-VAC300-5A，1.5 kW / 300.0 V / 5.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：静电吸附整流电源 1.5kW 300V5A 可编程（NH-VAC300-5A，5.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac300-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/vacuum-coating/nh-vac100000-50ma.html
+- title（40）：100kV50mA 电子枪以太网通讯整流电源｜NH-VAC100000-50mA
+- description（126）：100kV50mA 电子枪以太网通讯整流电源：NH-VAC100000-50mA，5 kW / 100000 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100kV50mA 电子枪以太网通讯整流电源（NH-VAC100000-50mA，0.05A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-14.html
+- title（50）：4.5kW 模块化整流装置 氙灯电源 30V/150A 连续满载运行｜NH-VAC30-150-14
+- description（133）：4.5kW 模块化整流装置 氙灯电源 30V/150A 连续满载运行：NH-VAC30-150-14，4.5 kW / 30 V / 150 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：4.5kW 模块化整流装置 氙灯电源 30V/150A 连续满载运行（NH-VAC30-150-14，150A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac30-150-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
+
+## /products/vacuum-coating/nh-vac400-800.html
+- title（39）：离子镀整流电源 320kW 400V800A 水冷｜NH-VAC400-800
+- description（123）：离子镀整流电源 320kW 400V800A 水冷：NH-VAC400-800，320 kW / 400 V / 800 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀整流电源 320kW 400V800A 水冷（NH-VAC400-800，800A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac400-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：678；图片：6
+
+## /products/vacuum-coating/nh-vac400-1000-2.html
+- title（44）：可逆型电子束熔炼整流电源 400V/1000A 可定制｜NH-VAC400-1000-2
+- description（135）：可逆型电子束熔炼整流电源 400V/1000A 可定制：NH-VAC400-1000-2，400.0 kW / 400.0 V / 1000.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可逆型电子束熔炼整流电源 400V/1000A 可定制（NH-VAC400-1000-2，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac400-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：674；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-6.html
+- title（49）：24kW 脉冲整流电源 磁控溅射电源 600V/40A 连续满载运行｜NH-VAC600-40-6
+- description（131）：24kW 脉冲整流电源 磁控溅射电源 600V/40A 连续满载运行：NH-VAC600-40-6，24 kW / 600 V / 40 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：24kW 脉冲整流电源 磁控溅射电源 600V/40A 连续满载运行（NH-VAC600-40-6，40A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac600-40-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-4.html
+- title（43）：真空镀膜高频开关整流装置 800V/20A 可编程工艺段｜NH-VAC800-20-4
+- description（125）：真空镀膜高频开关整流装置 800V/20A 可编程工艺段：NH-VAC800-20-4，16 kW / 800 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜高频开关整流装置 800V/20A 可编程工艺段（NH-VAC800-20-4，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-20-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：689；图片：6
+
+## /products/vacuum-coating/nh-vac100-20.html
+- title（34）：可编程整流电源 磁控溅射用 100V20A｜NH-VAC100-20
+- description（115）：可编程整流电源 磁控溅射用 100V20A：NH-VAC100-20，2 kW / 100 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可编程整流电源 磁控溅射用 100V20A（NH-VAC100-20，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
+
+## /products/vacuum-coating/nh-vac1500-20-4.html
+- title（43）：真空镀膜整流电源 30kW 1.5kV20A 远程监控｜NH-VAC1500-20-4
+- description（126）：真空镀膜整流电源 30kW 1.5kV20A 远程监控：NH-VAC1500-20-4，30 kW / 1500 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜整流电源 30kW 1.5kV20A 远程监控（NH-VAC1500-20-4，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-20-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：688；图片：6
+
+## /products/vacuum-coating/nh-vac5000-10.html
+- title（36）：5kV高压脉冲功率整流电源 10A 十二脉波｜NH-VAC5000-10
+- description（119）：5kV高压脉冲功率整流电源 10A 十二脉波：NH-VAC5000-10，50 kW / 5000 V / 10 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：5kV高压脉冲功率整流电源 10A 十二脉波（NH-VAC5000-10，10A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac5000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/vacuum-coating/nh-vac400-800-4.html
+- title（42）：磁控溅射整流电源 320kW 400V800A 可逆｜NH-VAC400-800-4
+- description（132）：磁控溅射整流电源 320kW 400V800A 可逆：NH-VAC400-800-4，320.0 kW / 400.0 V / 800.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：磁控溅射整流电源 320kW 400V800A 可逆（NH-VAC400-800-4，800.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac400-800-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：680；图片：6
+
+## /products/vacuum-coating/nh-vac200-20-2.html
+- title（38）：智能温控整流电源 等离子切割用 200V20A｜NH-VAC200-20-2
+- description（125）：智能温控整流电源 等离子切割用 200V20A：NH-VAC200-20-2，4.0 kW / 200.0 V / 20.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：智能温控整流电源 等离子切割用 200V20A（NH-VAC200-20-2，20.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac200-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/nh-vac400-300-7.html
+- title（42）：远程监控型离子镀整流电源 400V/300A 可定制｜NH-VAC400-300-7
+- description（132）：远程监控型离子镀整流电源 400V/300A 可定制：NH-VAC400-300-7，120.0 kW / 400.0 V / 300.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：远程监控型离子镀整流电源 400V/300A 可定制（NH-VAC400-300-7，300.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac400-300-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：672；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50.html
+- title（46）：等离子体应用用大功率直流电源 1000V/50A 脉冲 恒压恒流｜NH-VAC1000-50
+- description（129）：等离子体应用用大功率直流电源 1000V/50A 脉冲 恒压恒流：NH-VAC1000-50，50 kW / 1000 V / 50 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子体应用用大功率直流电源 1000V/50A 脉冲 恒压恒流（NH-VAC1000-50，50A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
+
+## /products/vacuum-coating/nh-vac100000-10ma.html
+- title（44）：雷达发射工艺100kV10mA宽范围输入整流电源装置｜NH-VAC100000-10mA
+- description（130）：雷达发射工艺100kV10mA宽范围输入整流电源装置：NH-VAC100000-10mA，1 kW / 100000 V / 0.01 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：雷达发射工艺100kV10mA宽范围输入整流电源装置（NH-VAC100000-10mA，0.01A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/vacuum-coating/nh-vac10000-500ma-2.html
+- title（40）：激光器用10kV500mA双极性整流电源｜NH-VAC10000-500mA-2
+- description（124）：激光器用10kV500mA双极性整流电源：NH-VAC10000-500mA-2，5 kW / 10000 V / 0.5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器用10kV500mA双极性整流电源（NH-VAC10000-500mA-2，0.5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac10000-500ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：650；图片：6
+
+## /products/vacuum-coating/nh-vac800-50-7.html
+- title（40）：离子镀整流电源 40kW 800V50A 高频开关｜NH-VAC800-50-7
+- description（128）：离子镀整流电源 40kW 800V50A 高频开关：NH-VAC800-50-7，40.0 kW / 800.0 V / 50.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀整流电源 40kW 800V50A 高频开关（NH-VAC800-50-7，50.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-50-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：680；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-6.html
+- title（46）：激光器供电整流柜 1000V/20A 20kW 高频开关机型｜NH-VAC1000-20-6
+- description（129）：激光器供电整流柜 1000V/20A 20kW 高频开关机型：NH-VAC1000-20-6，20 kW / 1000 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器供电整流柜 1000V/20A 20kW 高频开关机型（NH-VAC1000-20-6，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-20-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-22.html
+- title（43）：48V/200A 高频开关整流装置 激光器供电工况专用｜NH-VAC48-200-22
+- description（126）：48V/200A 高频开关整流装置 激光器供电工况专用：NH-VAC48-200-22，9.6 kW / 48 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：48V/200A 高频开关整流装置 激光器供电工况专用（NH-VAC48-200-22，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac48-200-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：694；图片：6
+
+## /products/vacuum-coating/nh-vac5000-100ma-2.html
+- title（43）：脉冲功率工艺5kV100mA有载调压整流电源装置｜NH-VAC5000-100mA-2
+- description（128）：脉冲功率工艺5kV100mA有载调压整流电源装置：NH-VAC5000-100mA-2，0.5 kW / 5000 V / 0.1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：脉冲功率工艺5kV100mA有载调压整流电源装置（NH-VAC5000-100mA-2，0.1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac5000-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：680；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-2.html
+- title（46）：氙灯紫外固化整流装置 24V/200A 4.8kW 模块化机型｜NH-VAC24-200-2
+- description（129）：氙灯紫外固化整流装置 24V/200A 4.8kW 模块化机型：NH-VAC24-200-2，4.8 kW / 24 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯紫外固化整流装置 24V/200A 4.8kW 模块化机型（NH-VAC24-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac24-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：677；图片：6
+
+## /products/vacuum-coating/nh-vac100-50.html
+- title（33）：100V50A 磁控溅射智能温控整流电源｜NH-VAC100-50
+- description（114）：100V50A 磁控溅射智能温控整流电源：NH-VAC100-50，5 kW / 100 V / 50 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V50A 磁控溅射智能温控整流电源（NH-VAC100-50，50A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：672；图片：6
+
+## /products/vacuum-coating/nh-vac3000-2000ma.html
+- title（42）：X射线管整流电源 6kW 3kV2A 宽范围输入｜NH-VAC3000-2000mA
+- description（123）：X射线管整流电源 6kW 3kV2A 宽范围输入：NH-VAC3000-2000mA，6 kW / 3000 V / 2 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：X射线管整流电源 6kW 3kV2A 宽范围输入（NH-VAC3000-2000mA，2A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac3000-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/vacuum-coating/nh-vac600-100-4.html
+- title（39）：600V100A远程监控整流电源 磁控溅射专用｜NH-VAC600-100-4
+- description（128）：600V100A远程监控整流电源 磁控溅射专用：NH-VAC600-100-4，60.0 kW / 600.0 V / 100.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：600V100A远程监控整流电源 磁控溅射专用（NH-VAC600-100-4，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac600-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/nh-vac600-2000-2.html
+- title（45）：可编程型电子束熔炼整流电源 600V/2000A 可定制｜NH-VAC600-2000-2
+- description（137）：可编程型电子束熔炼整流电源 600V/2000A 可定制：NH-VAC600-2000-2，1200.0 kW / 600.0 V / 2000.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可编程型电子束熔炼整流电源 600V/2000A 可定制（NH-VAC600-2000-2，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac600-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/vacuum-coating/nh-vac400-300-6.html
+- title（43）：等离子切割专用IGBT逆变整流电源 400V/300A｜NH-VAC400-300-6
+- description（133）：等离子切割专用IGBT逆变整流电源 400V/300A：NH-VAC400-300-6，120.0 kW / 400.0 V / 300.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子切割专用IGBT逆变整流电源 400V/300A（NH-VAC400-300-6，300.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac400-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：666；图片：6
+
+## /products/vacuum-coating/nh-vac150000-1000ma-4.html
+- title（43）：加速器工艺150kV1A晶闸管整流电源装置｜NH-VAC150000-1000mA-4
+- description（128）：加速器工艺150kV1A晶闸管整流电源装置：NH-VAC150000-1000mA-4，150 kW / 150000 V / 1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：加速器工艺150kV1A晶闸管整流电源装置（NH-VAC150000-1000mA-4，1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac150000-1000ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：678；图片：6
+
+## /products/vacuum-coating/nh-vac100-20-2.html
+- title（34）：离子镀用100V20A无级调压整流电源｜NH-VAC100-20-2
+- description（115）：离子镀用100V20A无级调压整流电源：NH-VAC100-20-2，2 kW / 100 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀用100V20A无级调压整流电源（NH-VAC100-20-2，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-18.html
+- title（47）：4.8kW大功率氙灯电源 24V/200A 高频开关 输出稳定｜NH-VAC24-200-18
+- description（130）：4.8kW大功率氙灯电源 24V/200A 高频开关 输出稳定：NH-VAC24-200-18，4.8 kW / 24 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：4.8kW大功率氙灯电源 24V/200A 高频开关 输出稳定（NH-VAC24-200-18，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac24-200-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：682；图片：6
+
+## /products/vacuum-coating/nh-vac1500-10-8.html
+- title（38）：1.5kV高压电子枪整流电源 10A 双极性｜NH-VAC1500-10-8
+- description（127）：1.5kV高压电子枪整流电源 10A 双极性：NH-VAC1500-10-8，15.0 kW / 1500.0 V / 10.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1.5kV高压电子枪整流电源 10A 双极性（NH-VAC1500-10-8，10.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-10-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：674；图片：6
+
+## /products/vacuum-coating/nh-vac1500-10.html
+- title（38）：雷达发射工艺1.5kV3APLC控制整流电源装置｜NH-VAC1500-10
+- description（121）：雷达发射工艺1.5kV3APLC控制整流电源装置：NH-VAC1500-10，15 kW / 1500 V / 10 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：雷达发射工艺1.5kV3APLC控制整流电源装置（NH-VAC1500-10，10A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-4.html
+- title（49）：等离子体应用高频开关整流装置 800V/80A 软启动设计 支持定制｜NH-VAC800-80-4
+- description（131）：等离子体应用高频开关整流装置 800V/80A 软启动设计 支持定制：NH-VAC800-80-4，64 kW / 800 V / 80 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子体应用高频开关整流装置 800V/80A 软启动设计 支持定制（NH-VAC800-80-4，80A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-80-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：688；图片：6
+
+## /products/vacuum-coating/nh-vac5000-3000ma.html
+- title（38）：氙灯专用以太网通讯整流电源 5kV/3A｜NH-VAC5000-3000mA
+- description（120）：氙灯专用以太网通讯整流电源 5kV/3A：NH-VAC5000-3000mA，15 kW / 5000 V / 3 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯专用以太网通讯整流电源 5kV/3A（NH-VAC5000-3000mA，3A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac5000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/vacuum-coating/nh-vac400-10.html
+- title（40）：400V300AModbus通讯整流电源 磁控溅射专用｜NH-VAC400-10
+- description（121）：400V300AModbus通讯整流电源 磁控溅射专用：NH-VAC400-10，4 kW / 400 V / 10 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V300AModbus通讯整流电源 磁控溅射专用（NH-VAC400-10，10A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac400-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：691；图片：6
+
+## /products/vacuum-coating/nh-vac80000-0p02a-2.html
+- title（46）：80kV高压电子枪整流电源 20mA RS485通讯｜NH-VAC80000-0.02A-2
+- description（135）：80kV高压电子枪整流电源 20mA RS485通讯：NH-VAC80000-0.02A-2，1.6 kW / 80000.0 V / 0.02 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80kV高压电子枪整流电源 20mA RS485通讯（NH-VAC80000-0.02A-2，0.02A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac80000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：677；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-24.html
+- title（46）：磁控溅射电源 800V/25A 20kW 脉冲 防腐防尘结构｜NH-VAC800-25-24
+- description（128）：磁控溅射电源 800V/25A 20kW 脉冲 防腐防尘结构：NH-VAC800-25-24，20 kW / 800 V / 25 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：磁控溅射电源 800V/25A 20kW 脉冲 防腐防尘结构（NH-VAC800-25-24，25A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-25-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：704；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-13.html
+- title（50）：1000V/20A 激光器整流电源 可控硅直流电源 稳压稳流精度高｜NH-VAC1000-20-13
+- description（133）：1000V/20A 激光器整流电源 可控硅直流电源 稳压稳流精度高：NH-VAC1000-20-13，20 kW / 1000 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1000V/20A 激光器整流电源 可控硅直流电源 稳压稳流精度高（NH-VAC1000-20-13，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-20-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/vacuum-coating/nh-vac1000-100-3.html
+- title（45）：稳流稳压双闭环型离子镀整流电源 1kV/100A 可定制｜NH-VAC1000-100-3
+- description（136）：稳流稳压双闭环型离子镀整流电源 1kV/100A 可定制：NH-VAC1000-100-3，100.0 kW / 1000.0 V / 100.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：稳流稳压双闭环型离子镀整流电源 1kV/100A 可定制（NH-VAC1000-100-3，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/vacuum-coating/nh-vac1500-200-6.html
+- title（41）：1.5kV200A双反星形整流电源 磁控溅射专用｜NH-VAC1500-200-6
+- description（132）：1.5kV200A双反星形整流电源 磁控溅射专用：NH-VAC1500-200-6，300.0 kW / 1500.0 V / 200.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1.5kV200A双反星形整流电源 磁控溅射专用（NH-VAC1500-200-6，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-4.html
+- title（48）：9.6kW 模块化整流柜 激光电源 48V/200A 连续满载运行｜NH-VAC48-200-4
+- description（131）：9.6kW 模块化整流柜 激光电源 48V/200A 连续满载运行：NH-VAC48-200-4，9.6 kW / 48 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：9.6kW 模块化整流柜 激光电源 48V/200A 连续满载运行（NH-VAC48-200-4，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac48-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
+
+## /products/vacuum-coating/nh-vac1000-500ma-2.html
+- title（42）：氙灯可逆整流电源柜 1kV500mA 成套供货｜NH-VAC1000-500mA-2
+- description（127）：氙灯可逆整流电源柜 1kV500mA 成套供货：NH-VAC1000-500mA-2，0.5 kW / 1000 V / 0.5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯可逆整流电源柜 1kV500mA 成套供货（NH-VAC1000-500mA-2，0.5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-500ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：672；图片：6
+
+## /products/vacuum-coating/nh-vac400-300-3.html
+- title（45）：等离子切割N+1冗余整流电源柜 400V300A 成套供货｜NH-VAC400-300-3
+- description（135）：等离子切割N+1冗余整流电源柜 400V300A 成套供货：NH-VAC400-300-3，120.0 kW / 400.0 V / 300.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子切割N+1冗余整流电源柜 400V300A 成套供货（NH-VAC400-300-3，300.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac400-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-2.html
+- title（48）：64kW 模块化整流器 等离子电源 800V/80A 连续满载运行｜NH-VAC800-80-2
+- description（130）：64kW 模块化整流器 等离子电源 800V/80A 连续满载运行：NH-VAC800-80-2，64 kW / 800 V / 80 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：64kW 模块化整流器 等离子电源 800V/80A 连续满载运行（NH-VAC800-80-2，80A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-80-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：714；图片：6
+
+## /products/vacuum-coating/nh-vac1500-10-2.html
+- title（47）：Modbus通讯型X射线管整流电源 1.5kV/10A 可定制｜NH-VAC1500-10-2
+- description（130）：Modbus通讯型X射线管整流电源 1.5kV/10A 可定制：NH-VAC1500-10-2，15 kW / 1500 V / 10 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：Modbus通讯型X射线管整流电源 1.5kV/10A 可定制（NH-VAC1500-10-2，10A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/vacuum-coating/nh-vac100-800-2.html
+- title（40）：真空镀膜用100V800A稳流稳压双闭环整流电源｜NH-VAC100-800-2
+- description（123）：真空镀膜用100V800A稳流稳压双闭环整流电源：NH-VAC100-800-2，80 kW / 100 V / 800 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜用100V800A稳流稳压双闭环整流电源（NH-VAC100-800-2，800A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/vacuum-coating/nh-vac100000-1000ma-2.html
+- title（47）：雷达发射直流整流电源 100kV1A 能量回馈机型｜NH-VAC100000-1000mA-2
+- description（132）：雷达发射直流整流电源 100kV1A 能量回馈机型：NH-VAC100000-1000mA-2，100 kW / 100000 V / 1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：雷达发射直流整流电源 100kV1A 能量回馈机型（NH-VAC100000-1000mA-2，1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100000-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
+
+## /products/vacuum-coating/nh-vac80000-50ma.html
+- title（41）：激光器整流电源 4kW 80kV50mA 可控硅｜NH-VAC80000-50mA
+- description（126）：激光器整流电源 4kW 80kV50mA 可控硅：NH-VAC80000-50mA，4 kW / 80000 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器整流电源 4kW 80kV50mA 可控硅（NH-VAC80000-50mA，0.05A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac80000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
+
+## /products/vacuum-coating/nh-vac30-5000.html
+- title（38）：电子束熔炼用30V5000A恒压恒流可调整流电源｜NH-VAC30-5000
+- description（128）：电子束熔炼用30V5000A恒压恒流可调整流电源：NH-VAC30-5000，150.0 kW / 30.0 V / 5000.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电子束熔炼用30V5000A恒压恒流可调整流电源（NH-VAC30-5000，5000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac30-5000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/vacuum-coating/nh-vac20000-500ma.html
+- title（43）：激光器专用PWM斩波整流电源 20kV/500mA｜NH-VAC20000-500mA
+- description（128）：激光器专用PWM斩波整流电源 20kV/500mA：NH-VAC20000-500mA，10 kW / 20000 V / 0.5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器专用PWM斩波整流电源 20kV/500mA（NH-VAC20000-500mA，0.5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac20000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/vacuum-coating/nh-vac1000-200ma-2.html
+- title（41）：无级调压整流电源 电子枪用 1kV200mA｜NH-VAC1000-200mA-2
+- description（126）：无级调压整流电源 电子枪用 1kV200mA：NH-VAC1000-200mA-2，0.2 kW / 1000 V / 0.2 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：无级调压整流电源 电子枪用 1kV200mA（NH-VAC1000-200mA-2，0.2A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-200ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
+
+## /products/vacuum-coating/nh-vac100-20-6.html
+- title（34）：离子镀用100V20A无级调压整流电源｜NH-VAC100-20-6
+- description（121）：离子镀用100V20A无级调压整流电源：NH-VAC100-20-6，2.0 kW / 100.0 V / 20.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀用100V20A无级调压整流电源（NH-VAC100-20-6，20.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-20-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/nh-vac150000-0p5a-3.html
+- title（45）：激光器用150kV500mA稳流稳压双闭环整流电源｜NH-VAC150000-0.5A-3
+- description（135）：激光器用150kV500mA稳流稳压双闭环整流电源：NH-VAC150000-0.5A-3，75.0 kW / 150000.0 V / 0.5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器用150kV500mA稳流稳压双闭环整流电源（NH-VAC150000-0.5A-3，0.5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac150000-0p5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/nh-vac1500-20-8.html
+- title（43）：真空镀膜整流电源 30kW 1.5kV20A 远程监控｜NH-VAC1500-20-8
+- description（132）：真空镀膜整流电源 30kW 1.5kV20A 远程监控：NH-VAC1500-20-8，30.0 kW / 1500.0 V / 20.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜整流电源 30kW 1.5kV20A 远程监控（NH-VAC1500-20-8，20.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-20-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：682；图片：6
+
+## /products/vacuum-coating/nh-vac800-80.html
+- title（45）：等离子体应用整流装置 800V/80A 模块化 三相380V进线｜NH-VAC800-80
+- description（127）：等离子体应用整流装置 800V/80A 模块化 三相380V进线：NH-VAC800-80，64 kW / 800 V / 80 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子体应用整流装置 800V/80A 模块化 三相380V进线（NH-VAC800-80，80A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-80.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/vacuum-coating/nh-vac100-50-5.html
+- title（38）：100V50A有载调压整流电源 等离子切割专用｜NH-VAC100-50-5
+- description（125）：100V50A有载调压整流电源 等离子切割专用：NH-VAC100-50-5，5.0 kW / 100.0 V / 50.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V50A有载调压整流电源 等离子切割专用（NH-VAC100-50-5，50.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-50-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
+
+## /products/vacuum-coating/nh-vac2000-20ma.html
+- title（40）：激光器专用IGBT逆变整流电源 2kV/20mA｜NH-VAC2000-20mA
+- description（127）：激光器专用IGBT逆变整流电源 2kV/20mA：NH-VAC2000-20mA，0.04 kW / 2000 V / 0.02 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器专用IGBT逆变整流电源 2kV/20mA（NH-VAC2000-20mA，0.02A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac2000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：700；图片：6
+
+## /products/vacuum-coating/nh-vac150000-100ma.html
+- title（40）：150kV100mA X射线管可逆整流电源｜NH-VAC150000-100mA
+- description（126）：150kV100mA X射线管可逆整流电源：NH-VAC150000-100mA，15 kW / 150000 V / 0.1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：150kV100mA X射线管可逆整流电源（NH-VAC150000-100mA，0.1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac150000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-10.html
+- title（47）：氙灯紫外固化整流装置 24V/200A 4.8kW 可控硅机型｜NH-VAC24-200-10
+- description（130）：氙灯紫外固化整流装置 24V/200A 4.8kW 可控硅机型：NH-VAC24-200-10，4.8 kW / 24 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯紫外固化整流装置 24V/200A 4.8kW 可控硅机型（NH-VAC24-200-10，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac24-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：697；图片：6
+
+## /products/vacuum-coating/nh-vac500-50.html
+- title（36）：静电吸附专用远程监控整流电源 500V/50A｜NH-VAC500-50
+- description（124）：静电吸附专用远程监控整流电源 500V/50A：NH-VAC500-50，25.0 kW / 500.0 V / 50.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：静电吸附专用远程监控整流电源 500V/50A（NH-VAC500-50，50.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac500-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
+
+## /products/vacuum-coating/nh-vac600-200-2.html
+- title（40）：600V200A 离子镀Modbus通讯整流电源｜NH-VAC600-200-2
+- description（130）：600V200A 离子镀Modbus通讯整流电源：NH-VAC600-200-2，120.0 kW / 600.0 V / 200.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：600V200A 离子镀Modbus通讯整流电源（NH-VAC600-200-2，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac600-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
+
+## /products/vacuum-coating/nh-vac80-800-3.html
+- title（41）：等离子切割晶闸管整流电源柜 80V800A 成套供货｜NH-VAC80-800-3
+- description（129）：等离子切割晶闸管整流电源柜 80V800A 成套供货：NH-VAC80-800-3，64.0 kW / 80.0 V / 800.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子切割晶闸管整流电源柜 80V800A 成套供货（NH-VAC80-800-3，800.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac80-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
+
+## /products/vacuum-coating/nh-vac60-10.html
+- title（35）：静电吸附工艺60V10A触摸屏控制整流电源装置｜NH-VAC60-10
+- description（121）：静电吸附工艺60V10A触摸屏控制整流电源装置：NH-VAC60-10，0.6 kW / 60.0 V / 10.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：静电吸附工艺60V10A触摸屏控制整流电源装置（NH-VAC60-10，10.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac60-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-15.html
+- title（47）：等离子体应用配套脉冲整流电源 1000V/50A 按工况定制｜NH-VAC1000-50-15
+- description（130）：等离子体应用配套脉冲整流电源 1000V/50A 按工况定制：NH-VAC1000-50-15，50 kW / 1000 V / 50 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子体应用配套脉冲整流电源 1000V/50A 按工况定制（NH-VAC1000-50-15，50A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-50-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：674；图片：6
+
+## /products/vacuum-coating/nh-vac1500-100-5.html
+- title（37）：1.5kV100A 真空镀膜柜式整流电源｜NH-VAC1500-100-5
+- description（128）：1.5kV100A 真空镀膜柜式整流电源：NH-VAC1500-100-5，150.0 kW / 1500.0 V / 100.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1.5kV100A 真空镀膜柜式整流电源（NH-VAC1500-100-5，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：691；图片：6
+
+## /products/vacuum-coating/nh-vac1000-200-7.html
+- title（46）：Modbus通讯型离子镀整流电源 1kV/200A 可定制｜NH-VAC1000-200-7
+- description（137）：Modbus通讯型离子镀整流电源 1kV/200A 可定制：NH-VAC1000-200-7，200.0 kW / 1000.0 V / 200.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：Modbus通讯型离子镀整流电源 1kV/200A 可定制（NH-VAC1000-200-7，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-200-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：686；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-2.html
+- title（46）：激光器供电用大功率整流电源 48V/200A 可控硅 恒压恒流｜NH-VAC48-200-2
+- description（129）：激光器供电用大功率整流电源 48V/200A 可控硅 恒压恒流：NH-VAC48-200-2，9.6 kW / 48 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器供电用大功率整流电源 48V/200A 可控硅 恒压恒流（NH-VAC48-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac48-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
+
+## /products/vacuum-coating/nh-vac100-100-2.html
+- title（38）：100V100A 等离子喷涂无级调压整流电源｜NH-VAC100-100-2
+- description（127）：100V100A 等离子喷涂无级调压整流电源：NH-VAC100-100-2，10.0 kW / 100.0 V / 100.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V100A 等离子喷涂无级调压整流电源（NH-VAC100-100-2，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-4.html
+- title（47）：600V/40A 溅射镀膜电源 高频开关整流装置 稳压稳流精度高｜NH-VAC600-40-4
+- description（129）：600V/40A 溅射镀膜电源 高频开关整流装置 稳压稳流精度高：NH-VAC600-40-4，24 kW / 600 V / 40 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：600V/40A 溅射镀膜电源 高频开关整流装置 稳压稳流精度高（NH-VAC600-40-4，40A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac600-40-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：700；图片：6
+
+## /products/vacuum-coating/nh-vac1000-1000ma-2.html
+- title（41）：脉冲功率专用远程监控整流电源 1kV/1A｜NH-VAC1000-1000mA-2
+- description（122）：脉冲功率专用远程监控整流电源 1kV/1A：NH-VAC1000-1000mA-2，1 kW / 1000 V / 1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：脉冲功率专用远程监控整流电源 1kV/1A（NH-VAC1000-1000mA-2，1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/vacuum-coating/nh-vac1000-100ma.html
+- title（40）：1kV高压电子枪整流电源 100mA 多路输出｜NH-VAC1000-100mA
+- description（125）：1kV高压电子枪整流电源 100mA 多路输出：NH-VAC1000-100mA，0.1 kW / 1000 V / 0.1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1kV高压电子枪整流电源 100mA 多路输出（NH-VAC1000-100mA，0.1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：695；图片：6
+
+## /products/vacuum-coating/nh-vac1000-5000ma.html
+- title（41）：X射线管直流整流电源 1kV5A 多路输出机型｜NH-VAC1000-5000mA
+- description（122）：X射线管直流整流电源 1kV5A 多路输出机型：NH-VAC1000-5000mA，5 kW / 1000 V / 5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：X射线管直流整流电源 1kV5A 多路输出机型（NH-VAC1000-5000mA，5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/vacuum-coating/nh-vac100000-20ma.html
+- title（43）：可控硅型氙灯整流电源 100kV/20mA 可定制｜NH-VAC100000-20mA
+- description（129）：可控硅型氙灯整流电源 100kV/20mA 可定制：NH-VAC100000-20mA，2 kW / 100000 V / 0.02 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可控硅型氙灯整流电源 100kV/20mA 可定制（NH-VAC100000-20mA，0.02A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：666；图片：6
+
+## /products/vacuum-coating/nh-vac1500-100.html
+- title（39）：真空镀膜工艺1.5kV100A高效率整流电源装置｜NH-VAC1500-100
+- description（124）：真空镀膜工艺1.5kV100A高效率整流电源装置：NH-VAC1500-100，150 kW / 1500 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜工艺1.5kV100A高效率整流电源装置（NH-VAC1500-100，100A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：672；图片：6
+
+## /products/vacuum-coating/nh-vac80-800-2.html
+- title（37）：真空镀膜专用软启动整流电源 80V/800A｜NH-VAC80-800-2
+- description（119）：真空镀膜专用软启动整流电源 80V/800A：NH-VAC80-800-2，64 kW / 80 V / 800 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜专用软启动整流电源 80V/800A（NH-VAC80-800-2，800A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac80-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/vacuum-coating/page-16.html
+- title（42）：真空镀膜与束流整流电源（873 个型号） - 第16页 - 济南能华机电设备有限公司
+- description（125）：第 16 页。磁控溅射、离子镀、电子枪、X 射线管、加速器、激光器与雷达发射等高电压、低电流场合供电。整流电源按功率与电压档预配置，参数逐台标注。 共 873 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：真空镀膜与束流整流电源（873 个型号）（第 16 页）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：838；图片：3
+- 词数：1134；图片：51
 
-## /news/process/process-ec-5463-2500.html
-- title（33）：工业级模块化整流电源 60V 150A 污水处理适用 - 整流电源
-- description（64）：工业级模块化整流电源 60V 150A 污水处理适用：60 V / 150 A，标称 9 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 60V 150A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-5463-2500.html
+## /products/vacuum-coating/nh-vac1000-20ma-2.html
+- title（38）：激光器工艺1kV20mA柜式整流电源装置｜NH-VAC1000-20mA-2
+- description（125）：激光器工艺1kV20mA柜式整流电源装置：NH-VAC1000-20mA-2，0.02 kW / 1000 V / 0.02 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器工艺1kV20mA柜式整流电源装置（NH-VAC1000-20mA-2，0.02A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-20ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：458；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
 
-## /news/process/process-ec-4921-3923.html
-- title（30）：60V5000A大功率水冷整流电源 电化学工况 - 整流电源
-- description（65）：60V5000A大功率水冷整流电源 电化学工况：60 V / 5,000 A，标称 300 kW，含工艺窗口、容量核算与验收要点。
-- h1：60V5000A大功率水冷整流电源 电化学工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-4921-3923.html
+## /products/vacuum-coating/nh-vac30-150-8.html
+- title（50）：4.5kW 高频开关整流装置 氙灯电源 30V/150A 连续满载运行｜NH-VAC30-150-8
+- description（133）：4.5kW 高频开关整流装置 氙灯电源 30V/150A 连续满载运行：NH-VAC30-150-8，4.5 kW / 30 V / 150 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：4.5kW 高频开关整流装置 氙灯电源 30V/150A 连续满载运行（NH-VAC30-150-8，150A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac30-150-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：465；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
 
-## /news/process/process-battery-2601-7786.html
-- title（35）：300V/200A 模块化整流电源在电池包测试的能效表现 - 整流电源
-- description（103）：电池包测试·300V/200A 模块化整流电源在电池包测试的能效表现：330 A / 300 V（100 kW 单柜），按 47 路负载、0.5–2 C（充放电） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：300V/200A 模块化整流电源在电池包测试的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2601-7786.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：437；图片：3
-
-## /news/process/process-chlor-1739-8597.html
-- title（42）：氯碱电解中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（103）：氯碱电解 · 整流余量与电网谐波（高湿酸雾车间）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：氯碱电解中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1739-8597.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/process/process-battery-2840-6855.html
-- title（35）：1000V/50A 模块化整流柜在电源老化测试的能效表现 - 整流电源
-- description（101）：电源老化测试·1000V/50A 模块化整流柜在电源老化测试的能效表现：140 A / 300 V（50 kW 单柜），按 64 路负载、单通道 5–50 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：1000V/50A 模块化整流柜在电源老化测试的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2840-6855.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-plating-1333-4136.html
-- title（37）：整流余量与电网谐波（老整流柜改造）对五金电镀的影响与参数设定 - 整流电源
-- description（85）：五金电镀 · 整流余量与电网谐波（老整流柜改造）：9,400 A / 12 V（150 kW 单柜），按 2341 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波（老整流柜改造）对五金电镀的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1333-4136.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：452；图片：3
-
-## /news/process/process-alu-1691-359.html
-- title（34）：极距与极板布置（高湿酸雾车间）对电解铝的影响与参数设定 - 整流电源
-- description（102）：电解铝 · 极距与极板布置（高湿酸雾车间）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（高湿酸雾车间）对电解铝的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1691-359.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/process/process-foil-1879-8597.html
-- title（44）：电解铜箔生箔中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（85）：电解铜箔生箔 · 整流余量与电网谐波（高湿酸雾车间）：4,900 A / 6 V（30 kW 单柜），按 123 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1879-8597.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/process/process-battery-5107-2627.html
-- title（32）：工业级风冷整流电源 110V 300A 直流屏适用 - 整流电源
-- description（65）：工业级风冷整流电源 110V 300A 直流屏适用：110 V / 300 A，标称 33 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 110V 300A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5107-2627.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：482；图片：3
-
-## /news/process/process-plating-6311-2214.html
-- title（34）：工业级电镀整流电源 72V 800A 五金表面处理适用 - 整流电源
-- description（69）：工业级电镀整流电源 72V 800A 五金表面处理适用：72 V / 800 A，标称 57.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 72V 800A 五金表面处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6311-2214.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-plating-3310-895.html
-- title（36）：12V/1500A 可控硅整流电源在电镀锌镍合金的能效表现 - 整流电源
-- description（108）：电镀锌镍合金·12V/1500A 可控硅整流电源在电镀锌镍合金的能效表现：7,400 A / 12 V（100 kW 单柜），按 2970 dm²、电流密度 1–4 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/1500A 可控硅整流电源在电镀锌镍合金的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3310-895.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/process/process-foil-1863-3848.html
-- title（39）：电流密度与产量关系（高湿酸雾车间）对电解铜箔生箔的影响与参数设定 - 整流电源
-- description（87）：电解铜箔生箔 · 电流密度与产量关系（高湿酸雾车间）：21,200 A / 6 V（150 kW 单柜），按 531 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系（高湿酸雾车间）对电解铜箔生箔的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1863-3848.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/process/process-battery-4927-315.html
-- title（30）：72V800A大功率水冷整流电源 连续铸锭工况 - 整流电源
-- description（65）：72V800A大功率水冷整流电源 连续铸锭工况：72 V / 800 A，标称 57.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：72V800A大功率水冷整流电源 连续铸锭工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4927-315.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-battery-5478-4453.html
-- title（31）：工业级模块化整流电源 72V 20A 直流屏适用 - 整流电源
-- description（64）：工业级模块化整流电源 72V 20A 直流屏适用：72 V / 20 A，标称 1.44 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 72V 20A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5478-4453.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-battery-5558-8063.html
-- title（32）：工业级模块化整流电源 380V 500A 机床适用 - 整流电源
-- description（66）：工业级模块化整流电源 380V 500A 机床适用：380 V / 500 A，标称 190 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 380V 500A 机床适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5558-8063.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：465；图片：3
-
-## /news/process/process-h2-2952-8865.html
-- title（34）：100V/3000A 可控硅整流器在电解制氢的能效表现 - 整流电源
-- description（109）：电解制氢·100V/3000A 可控硅整流器在电解制氢的能效表现：6,000 A / 300 V（单柜 1000 kW × 2 台），按 1 m²、电流密度 2–10 kA/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：100V/3000A 可控硅整流器在电解制氢的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-2952-8865.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/process/process-battery-6578-7116.html
-- title（31）：工业级高压整流电源 600V 30A 电渗析适用 - 整流电源
-- description（63）：工业级高压整流电源 600V 30A 电渗析适用：600 V / 30 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 600V 30A 电渗析适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6578-7116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
-
-## /news/process/process-ec-1827-9598.html
-- title（45）：电化学水处理中的槽电压构成与压降分配（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（89）：电化学水处理 · 槽电压构成与压降分配（高湿酸雾车间）：2,800 A / 60 V（200 kW 单柜），按 1399 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的槽电压构成与压降分配（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1827-9598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/process/process-battery-2650-9754.html
-- title（27）：3V/200A整流器如何降低电池化成电耗 - 整流电源
-- description（92）：电池化成·3V/200A整流器如何降低电池化成电耗：370 A / 300 V（150 kW 单柜），按 30 路负载、0.05–0.2 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：3V/200A整流器如何降低电池化成电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2650-9754.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/process/page-6.html
-- title（25）：工艺与标准（795 篇） - 第6页 - 能华机电
-- description（78）：按行业整理的工艺与标准，含参数表与验收指标。 第 6 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 6 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-6.html
+## /products/vacuum-coating/page-17.html
+- title（42）：真空镀膜与束流整流电源（873 个型号） - 第17页 - 济南能华机电设备有限公司
+- description（125）：第 17 页。磁控溅射、离子镀、电子枪、X 射线管、加速器、激光器与雷达发射等高电压、低电流场合供电。整流电源按功率与电压档预配置，参数逐台标注。 共 873 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：真空镀膜与束流整流电源（873 个型号）（第 17 页）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/page-17.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：826；图片：3
-
-## /news/process/process-plating-4749-8608.html
-- title（31）：工业级智能整流电源 380V 150A 电镀适用 - 整流电源
-- description（64）：工业级智能整流电源 380V 150A 电镀适用：380 V / 150 A，标称 57 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 380V 150A 电镀适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-4749-8608.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-ec-4710-1940.html
-- title（32）：工业级智能整流电源 220V 20A 污水处理适用 - 整流电源
-- description（66）：工业级智能整流电源 220V 20A 污水处理适用：220 V / 20 A，标称 4.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 220V 20A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-4710-1940.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-battery-5670-5910.html
-- title（31）：工业级稳压整流电源 72V 100A 电容器适用 - 整流电源
-- description（65）：工业级稳压整流电源 72V 100A 电容器适用：72 V / 100 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 72V 100A 电容器适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5670-5910.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-h2-6276-3423.html
-- title（31）：工业级电镀整流电源 48V 2000A 制氢适用 - 整流电源
-- description（65）：工业级电镀整流电源 48V 2000A 制氢适用：48 V / 2,000 A，标称 96 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 48V 2000A 制氢适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-6276-3423.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-chlor-1013-7632.html
-- title（29）：电流密度与产量关系对氯碱电解的影响与参数设定 - 整流电源
-- description（95）：氯碱电解 · 电流密度与产量关系：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系对氯碱电解的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1013-7632.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/process/process-battery-4677-3111.html
-- title（29）：工业级智能整流电源 72V 20A 电缆适用 - 整流电源
-- description（62）：工业级智能整流电源 72V 20A 电缆适用：72 V / 20 A，标称 1.44 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 72V 20A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4677-3111.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-battery-2406-7768.html
-- title（34）：30V/150A 可控硅整流器在氙灯紫外固化的能效表现 - 整流电源
-- description（101）：氙灯紫外固化·30V/150A 可控硅整流器在氙灯紫外固化的能效表现：200 A / 300 V（75 kW 单柜），按 50 路负载、弧光 20–150 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：30V/150A 可控硅整流器在氙灯紫外固化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2406-7768.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：423；图片：3
-
-## /news/process/process-battery-6333-5575.html
-- title（30）：72V3000A大功率电镀整流电源 石墨化工况 - 整流电源
-- description（65）：72V3000A大功率电镀整流电源 石墨化工况：72 V / 3,000 A，标称 216 kW，含工艺窗口、容量核算与验收要点。
-- h1：72V3000A大功率电镀整流电源 石墨化工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6333-5575.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/process/process-plating-3730-5400.html
-- title（31）：15V/150A整流柜如何降低金刚石砂轮电镀电耗 - 整流电源
-- description（102）：金刚石砂轮电镀·15V/150A整流柜如何降低金刚石砂轮电镀电耗：1,700 A / 12 V（20 kW 单柜），按 870 dm²、电流密度 1–3 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/150A整流柜如何降低金刚石砂轮电镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3730-5400.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-plating-2030-7801.html
-- title（30）：18V/3000A整流电源如何降低五金电镀电耗 - 整流电源
-- description（117）：五金电镀·18V/3000A整流电源如何降低五金电镀电耗：10,600 A / 12 V（150 kW 单柜），按 2650 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/3000A整流电源如何降低五金电镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2030-7801.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/process/process-plating-2074-7196.html
-- title（32）：6V/5000A 脉冲直流电源在五金电镀的能效表现 - 整流电源
-- description（117）：五金电镀·6V/5000A 脉冲直流电源在五金电镀的能效表现：5,400 A / 12 V（75 kW 单柜），按 1338 dm²、电流密度 镍 2–6 A/dm²、铬 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：6V/5000A 脉冲直流电源在五金电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2074-7196.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：485；图片：3
-
-## /news/process/process-battery-6554-256.html
-- title（31）：工业级充电整流电源 380V 150A 光伏适用 - 整流电源
-- description（64）：工业级充电整流电源 380V 150A 光伏适用：380 V / 150 A，标称 57 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 380V 150A 光伏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6554-256.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/process/process-battery-5525-9343.html
-- title（34）：工业级模块化整流电源 220V 150A 电池化成适用 - 整流电源
-- description（67）：工业级模块化整流电源 220V 150A 电池化成适用：220 V / 150 A，标称 33 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 220V 150A 电池化成适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5525-9343.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-plating-1775-3348.html
-- title（42）：五金电镀中的槽液温度与电流效率（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（84）：五金电镀 · 槽液温度与电流效率（高湿酸雾车间）：4,200 A / 12 V（50 kW 单柜），按 1055 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：五金电镀中的槽液温度与电流效率（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1775-3348.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：454；图片：3
-
-## /news/process/process-anodizing-4048-2554.html
-- title（33）：工业级高频开关整流电源 60V 30A 阳极氧化适用 - 整流电源
-- description（66）：工业级高频开关整流电源 60V 30A 阳极氧化适用：60 V / 30 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 60V 30A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4048-2554.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：465；图片：3
-
-## /news/process/process-battery-5202-2929.html
-- title（29）：工业级三相整流电源 36V 20A 电缆适用 - 整流电源
-- description（62）：工业级三相整流电源 36V 20A 电缆适用：36 V / 20 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 36V 20A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5202-2929.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
-
-## /news/process/process-ec-4539-4896.html
-- title（35）：工业级大功率整流电源 110V 2000A 阴极保护适用 - 整流电源
-- description（71）：工业级大功率整流电源 110V 2000A 阴极保护适用：110 V / 2,000 A，标称 220 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 110V 2000A 阴极保护适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-4539-4896.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：477；图片：3
-
-## /news/process/process-ec-2520-8416.html
-- title（31）：12V/1000A直流电源如何降低电催化氧化电耗 - 整流电源
-- description（105）：电催化氧化·12V/1000A直流电源如何降低电催化氧化电耗：4,000 A / 60 V（300 kW 单柜），按 1320 dm²、电流密度 10–50 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/1000A直流电源如何降低电催化氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2520-8416.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：418；图片：3
-
-## /news/process/process-ec-4452-6598.html
-- title（34）：工业级大功率整流电源 60V 1500A 阴极保护适用 - 整流电源
-- description（68）：工业级大功率整流电源 60V 1500A 阴极保护适用：60 V / 1,500 A，标称 90 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 60V 1500A 阴极保护适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-4452-6598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-anodizing-1113-7632.html
-- title（37）：铝型材阳极氧化中的电流密度与产量关系：工艺窗口与电源参数匹配 - 整流电源
-- description（79）：铝型材阳极氧化 · 电流密度与产量关系：3,000 A / 18 V（50 kW 单柜），按 2031 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝型材阳极氧化中的电流密度与产量关系：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1113-7632.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/process/process-battery-4930-5160.html
-- title（32）：工业级水冷整流电源 72V 1000A 石墨化适用 - 整流电源
-- description（66）：工业级水冷整流电源 72V 1000A 石墨化适用：72 V / 1,000 A，标称 72 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 72V 1000A 石墨化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4930-5160.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-foil-1679-4726.html
-- title（44）：电解铜箔生箔中的整流余量与电网谐波（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（85）：电解铜箔生箔 · 整流余量与电网谐波（多槽并联产线）：8,900 A / 6 V（50 kW 单柜），按 223 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔中的整流余量与电网谐波（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1679-4726.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/process/page-7.html
-- title（25）：工艺与标准（795 篇） - 第7页 - 能华机电
-- description（78）：按行业整理的工艺与标准，含参数表与验收指标。 第 7 页，按时间倒序排列。 共 795 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：工艺与标准（795 篇）（第 7 页）
-- canonical：https://zhengliu.nhpwr.com/news/process/page-7.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：824；图片：3
-
-## /news/process/process-battery-4535-5142.html
-- title（34）：工业级大功率整流电源 110V 2000A 石墨化适用 - 整流电源
-- description（70）：工业级大功率整流电源 110V 2000A 石墨化适用：110 V / 2,000 A，标称 220 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级大功率整流电源 110V 2000A 石墨化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4535-5142.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：475；图片：3
-
-## /news/process/process-anodizing-2286-994.html
-- title（36）：30V/1000A 可控硅整流电源在小件阳极氧化的能效表现 - 整流电源
-- description（111）：小件阳极氧化·30V/1000A 可控硅整流电源在小件阳极氧化的能效表现：2,800 A / 18 V（50 kW 单柜），按 2312 dm²、电流密度 1.0–1.5 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：30V/1000A 可控硅整流电源在小件阳极氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-2286-994.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-battery-6655-8218.html
-- title（31）：工业级高压整流电源 1000V 50A 电缆适用 - 整流电源
-- description（65）：工业级高压整流电源 1000V 50A 电缆适用：1,000 V / 50 A，标称 50 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1000V 50A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6655-8218.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-h2-1038-7632.html
-- title（35）：水电解制氢中的电流密度与产量关系：工艺窗口与电源参数匹配 - 整流电源
-- description（95）：水电解制氢 · 电流密度与产量关系：6,000 A / 300 V（单柜 1000 kW × 2 台（合计 2,000 kW）），按 1 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢中的电流密度与产量关系：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1038-7632.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：435；图片：3
-
-## /news/process/process-battery-2593-5777.html
-- title（31）：300V/200A整流装置如何降低电池包测试电耗 - 整流电源
-- description（98）：电池包测试·300V/200A整流装置如何降低电池包测试电耗：230 A / 300 V（75 kW 单柜），按 63 路负载、0.5–2 C（充放电） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：300V/200A整流装置如何降低电池包测试电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2593-5777.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/process/process-battery-6883-6918.html
-- title（30）：工业级直流整流电源 72V 300A 机床适用 - 整流电源
-- description（65）：工业级直流整流电源 72V 300A 机床适用：72 V / 300 A，标称 21.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 72V 300A 机床适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6883-6918.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：454；图片：3
-
-## /news/process/process-battery-5840-9793.html
-- title（30）：工业级脉冲整流电源 48V 100A 电缆适用 - 整流电源
-- description（64）：工业级脉冲整流电源 48V 100A 电缆适用：48 V / 100 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 48V 100A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5840-9793.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/process/process-anodizing-6242-4009.html
-- title（34）：工业级电镀整流电源 24V 5000A 铝型材氧化适用 - 整流电源
-- description（69）：工业级电镀整流电源 24V 5000A 铝型材氧化适用：24 V / 5,000 A，标称 120 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 24V 5000A 铝型材氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-6242-4009.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-battery-3479-2378.html
-- title（31）：80V/25000A整流装置如何降低石墨化炉电耗 - 整流电源
-- description（100）：石墨化炉·80V/25000A整流装置如何降低石墨化炉电耗：350 A / 300 V（100 kW 单柜），按 73 路负载、加热 500–5,000 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：80V/25000A整流装置如何降低石墨化炉电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3479-2378.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
-
-## /news/process/process-plating-1313-1949.html
-- title（37）：电流密度与产量关系（老整流柜改造）对五金电镀的影响与参数设定 - 整流电源
-- description（85）：五金电镀 · 电流密度与产量关系（老整流柜改造）：6,400 A / 12 V（100 kW 单柜），按 1601 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系（老整流柜改造）对五金电镀的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1313-1949.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：453；图片：3
-
-## /news/process/process-battery-2782-332.html
-- title（28）：250V/80A整流电源如何降低电渗析电耗 - 整流电源
-- description（94）：电渗析·250V/80A整流电源如何降低电渗析电耗：290 A / 300 V（100 kW 单柜），按 90 路负载、膜堆 100–800 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：250V/80A整流电源如何降低电渗析电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2782-332.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/process/process-ec-6047-8508.html
-- title（32）：工业级电解整流电源 36V 800A 阴极保护适用 - 整流电源
-- description（67）：工业级电解整流电源 36V 800A 阴极保护适用：36 V / 800 A，标称 28.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 36V 800A 阴极保护适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6047-8508.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/process/process-pcb-1583-8959.html
-- title（40）：电流密度与产量关系（多槽并联产线）对PCB 电镀铜的影响与参数设定 - 整流电源
-- description（86）：PCB 电镀铜 · 电流密度与产量关系（多槽并联产线）：3,100 A / 18 V（75 kW 单柜），按 891 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系（多槽并联产线）对PCB 电镀铜的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1583-8959.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：444；图片：3
-
-## /news/process/process-plating-5671-682.html
-- title（31）：工业级稳压整流电源 72V 150A 实验室适用 - 整流电源
-- description（66）：工业级稳压整流电源 72V 150A 实验室适用：72 V / 150 A，标称 10.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 72V 150A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5671-682.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-plating-3072-7205.html
-- title（29）：12V/1000A整流器如何降低电解退镀电耗 - 整流电源
-- description（101）：电解退镀·12V/1000A整流器如何降低电解退镀电耗：19,400 A / 12 V（300 kW 单柜），按 2984 dm²、电流密度 3–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/1000A整流器如何降低电解退镀电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3072-7205.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-plating-5140-8516.html
-- title（31）：工业级风冷整流电源 380V 30A 实验室适用 - 整流电源
-- description（66）：工业级风冷整流电源 380V 30A 实验室适用：380 V / 30 A，标称 11.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 380V 30A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5140-8516.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
-
-## /news/process/process-plating-6616-7791.html
-- title（31）：工业级高压整流电源 800V 30A 实验室适用 - 整流电源
-- description（63）：工业级高压整流电源 800V 30A 实验室适用：800 V / 30 A，标称 24 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 800V 30A 实验室适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-6616-7791.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-anodizing-6341-2796.html
-- title（34）：工业级电镀整流电源 110V 500A 铝型材氧化适用 - 整流电源
-- description（67）：工业级电镀整流电源 110V 500A 铝型材氧化适用：110 V / 500 A，标称 55 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电镀整流电源 110V 500A 铝型材氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-6341-2796.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-ec-6946-9748.html
-- title（33）：工业级直流整流电源 380V 100A 污水处理适用 - 整流电源
-- description（66）：工业级直流整流电源 380V 100A 污水处理适用：380 V / 100 A，标称 38 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 380V 100A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6946-9748.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
-
-## /news/process/process-battery-3642-3799.html
-- title（30）：48V/100A整流电源如何降低蓄电池充电电耗 - 整流电源
-- description（95）：蓄电池充电·48V/100A整流电源如何降低蓄电池充电电耗：370 A / 300 V（150 kW 单柜），按 62 路负载、0.1–0.3 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：48V/100A整流电源如何降低蓄电池充电电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3642-3799.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/process/process-battery-1855-3348.html
-- title（46）：电池化成与充放电中的槽液温度与电流效率（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（84）：电池化成与充放电 · 槽液温度与电流效率（高湿酸雾车间）：220 A / 300 V（75 kW 单柜），按 49 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电中的槽液温度与电流效率（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1855-3348.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/process/process-battery-3446-4493.html
-- title（29）：800V/20A整流电源如何降低真空镀膜电耗 - 整流电源
-- description（94）：真空镀膜·800V/20A整流电源如何降低真空镀膜电耗：220 A / 300 V（75 kW 单柜），按 58 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：800V/20A整流电源如何降低真空镀膜电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3446-4493.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：429；图片：3
-
-## /news/process/process-anodizing-5659-1734.html
-- title（32）：工业级稳压整流电源 60V 500A 阳极氧化适用 - 整流电源
-- description（64）：工业级稳压整流电源 60V 500A 阳极氧化适用：60 V / 500 A，标称 30 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级稳压整流电源 60V 500A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-5659-1734.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-foil-3232-1996.html
-- title（34）：12V/300A IGBT水冷整流电源在电铸的能效表现 - 整流电源
-- description（97）：电铸·12V/300A IGBT水冷整流电源在电铸的能效表现：980 A / 6 V（5 kW 单柜），按 164 dm²、电流密度 2–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：12V/300A IGBT水冷整流电源在电铸的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-3232-1996.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：437；图片：3
-
-## /news/process/process-anodizing-1807-9598.html
-- title（46）：铝型材阳极氧化中的槽电压构成与压降分配（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（87）：铝型材阳极氧化 · 槽电压构成与压降分配（高湿酸雾车间）：1,100 A / 18 V（20 kW 单柜），按 759 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝型材阳极氧化中的槽电压构成与压降分配（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1807-9598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/process/process-alu-1218-9439.html
-- title（42）：电解铝中的槽电压构成与压降分配（老整流柜改造）：工艺窗口与电源参数匹配 - 整流电源
-- description（105）：电解铝 · 槽电压构成与压降分配（老整流柜改造）：32,000 A / 900 V（单柜 1000 kW × 29 台（合计 29,000 kW）），按 4 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝中的槽电压构成与压降分配（老整流柜改造）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1218-9439.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：437；图片：3
-
-## /news/process/process-anodizing-1133-1695.html
-- title（37）：铝型材阳极氧化中的整流余量与电网谐波：工艺窗口与电源参数匹配 - 整流电源
-- description（76）：铝型材阳极氧化 · 整流余量与电网谐波：480 A / 18 V（10 kW 单柜），按 321 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝型材阳极氧化中的整流余量与电网谐波：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1133-1695.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：427；图片：3
-
-## /news/process/process-battery-1163-7632.html
-- title（38）：电池化成与充放电中的电流密度与产量关系：工艺窗口与电源参数匹配 - 整流电源
-- description（76）：电池化成与充放电 · 电流密度与产量关系：220 A / 300 V（75 kW 单柜），按 29 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
-- h1：电池化成与充放电中的电流密度与产量关系：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-1163-7632.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
-
-## /news/process/process-chlor-1723-3848.html
-- title（37）：电流密度与产量关系（高湿酸雾车间）对氯碱电解的影响与参数设定 - 整流电源
-- description（103）：氯碱电解 · 电流密度与产量关系（高湿酸雾车间）：13,500 A / 400 V（单柜 1000 kW × 6 台（合计 6,000 kW）），按 3 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系（高湿酸雾车间）对氯碱电解的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-1723-3848.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/process/process-anodizing-3804-7031.html
-- title（37）：24V/8000A 高频开关整流柜在铝型材阳极氧化的能效表现 - 整流电源
-- description（113）：铝型材阳极氧化·24V/8000A 高频开关整流柜在铝型材阳极氧化的能效表现：3,200 A / 18 V（75 kW 单柜），按 2128 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/8000A 高频开关整流柜在铝型材阳极氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3804-7031.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/process/process-plating-3295-5272.html
-- title（30）：18V/2000A直流电源如何降低电镀硬铬电耗 - 整流电源
-- description（110）：电镀硬铬·18V/2000A直流电源如何降低电镀硬铬电耗：108,700 A / 12 V（单柜 800 kW × 2 台），按 2415 dm²、电流密度 30–60 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：18V/2000A直流电源如何降低电镀硬铬电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3295-5272.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
-
-## /news/process/process-battery-6096-6619.html
-- title（30）：48V5000A大功率电解整流电源 热处理工况 - 整流电源
-- description（65）：48V5000A大功率电解整流电源 热处理工况：48 V / 5,000 A，标称 240 kW，含工艺窗口、容量核算与验收要点。
-- h1：48V5000A大功率电解整流电源 热处理工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6096-6619.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-pcb-1348-1351.html
-- title（38）：极距与极板布置（老整流柜改造）对PCB 电镀铜的影响与参数设定 - 整流电源
-- description（86）：PCB 电镀铜 · 极距与极板布置（老整流柜改造）：5,400 A / 18 V（100 kW 单柜），按 1556 dm²、3.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（老整流柜改造）对PCB 电镀铜的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-1348-1351.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：446；图片：3
-
-## /news/process/process-battery-2298-5839.html
-- title（30）：500V/100A整流电源如何降低微弧氧化电耗 - 整流电源
-- description（95）：微弧氧化·500V/100A整流电源如何降低微弧氧化电耗：290 A / 300 V（100 kW 单柜），按 86 路负载、5–15 A/dm² 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：500V/100A整流电源如何降低微弧氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2298-5839.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：416；图片：3
-
-## /news/process/process-alu-1213-1949.html
-- title（41）：电解铝中的电流密度与产量关系（老整流柜改造）：工艺窗口与电源参数匹配 - 整流电源
-- description（104）：电解铝 · 电流密度与产量关系（老整流柜改造）：40,000 A / 900 V（单柜 1000 kW × 36 台（合计 36,000 kW）），按 5 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝中的电流密度与产量关系（老整流柜改造）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1213-1949.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：433；图片：3
-
-## /news/process/process-battery-5025-2064.html
-- title（31）：工业级风冷整流电源 48V 100A 充电站适用 - 整流电源
-- description（65）：工业级风冷整流电源 48V 100A 充电站适用：48 V / 100 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 48V 100A 充电站适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5025-2064.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-ec-2902-1490.html
-- title（36）：36V/300A 模块化整流装置在电絮凝废水处理的能效表现 - 整流电源
-- description（112）：电絮凝废水处理·36V/300A 模块化整流装置在电絮凝废水处理的能效表现：7,500 A / 60 V（500 kW 单柜），按 3754 dm²、电流密度 10–30 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：36V/300A 模块化整流装置在电絮凝废水处理的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2902-1490.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/process/process-anodizing-3835-9645.html
-- title（33）：24V/5000A直流电源如何降低铝型材阳极氧化电耗 - 整流电源
-- description（108）：铝型材阳极氧化·24V/5000A直流电源如何降低铝型材阳极氧化电耗：1,200 A / 18 V（20 kW 单柜），按 825 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/5000A直流电源如何降低铝型材阳极氧化电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3835-9645.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
-
-## /news/process/process-pcb-4125-4884.html
-- title（33）：工业级高频开关整流电源 220V 50A 线路板适用 - 整流电源
-- description（65）：工业级高频开关整流电源 220V 50A 线路板适用：220 V / 50 A，标称 11 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 220V 50A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-4125-4884.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：477；图片：3
-
-## /news/process/process-anodizing-3828-907.html
-- title（39）：24V/5000A IGBT水冷整流柜在铝型材阳极氧化的能效表现 - 整流电源
-- description（112）：铝型材阳极氧化·24V/5000A IGBT水冷整流柜在铝型材阳极氧化的能效表现：850 A / 18 V（20 kW 单柜），按 566 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/5000A IGBT水冷整流柜在铝型材阳极氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3828-907.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-cu-1248-1351.html
-- title（37）：极距与极板布置（老整流柜改造）对电解铜锌电积的影响与参数设定 - 整流电源
-- description（107）：电解铜锌电积 · 极距与极板布置（老整流柜改造）：42,800 A / 200 V（单柜 1000 kW × 9 台（合计 9,000 kW）），按 136 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（老整流柜改造）对电解铜锌电积的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-1248-1351.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：442；图片：3
-
-## /news/process/process-anodizing-1819-8597.html
-- title（45）：铝型材阳极氧化中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（87）：铝型材阳极氧化 · 整流余量与电网谐波（高湿酸雾车间）：1,800 A / 18 V（30 kW 单柜），按 1203 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：铝型材阳极氧化中的整流余量与电网谐波（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1819-8597.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/process/process-battery-2495-3026.html
-- title（34）：48V/200A 可控硅直流电源在激光器供电的能效表现 - 整流电源
-- description（98）：激光器供电·48V/200A 可控硅直流电源在激光器供电的能效表现：160 A / 300 V（50 kW 单柜），按 25 路负载、泵浦 5–60 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：48V/200A 可控硅直流电源在激光器供电的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2495-3026.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/process/process-battery-2679-6471.html
-- title（32）：5V/100A 模块化整流装置在电池化成的能效表现 - 整流电源
-- description（96）：电池化成·5V/100A 模块化整流装置在电池化成的能效表现：150 A / 300 V（50 kW 单柜），按 89 路负载、0.05–0.2 C 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：5V/100A 模块化整流装置在电池化成的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2679-6471.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/process/process-plating-1575-8596.html
-- title（42）：五金电镀中的槽液温度与电流效率（多槽并联产线）：工艺窗口与电源参数匹配 - 整流电源
-- description（85）：五金电镀 · 槽液温度与电流效率（多槽并联产线）：9,900 A / 12 V（150 kW 单柜），按 2475 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：五金电镀中的槽液温度与电流效率（多槽并联产线）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1575-8596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：448；图片：3
-
-## /news/process/process-h2-4802-2468.html
-- title（31）：工业级水冷整流电源 12V 3000A 制氢适用 - 整流电源
-- description（65）：工业级水冷整流电源 12V 3000A 制氢适用：12 V / 3,000 A，标称 36 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级水冷整流电源 12V 3000A 制氢适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-4802-2468.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：486；图片：3
-
-## /news/process/process-battery-6604-5630.html
-- title（30）：工业级高压整流电源 800V 10A 电缆适用 - 整流电源
-- description（61）：工业级高压整流电源 800V 10A 电缆适用：800 V / 10 A，标称 8 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 800V 10A 电缆适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6604-5630.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-ec-4223-3608.html
-- title（33）：工业级可控硅整流电源 36V 300A 污水处理适用 - 整流电源
-- description（68）：工业级可控硅整流电源 36V 300A 污水处理适用：36 V / 300 A，标称 10.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级可控硅整流电源 36V 300A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-4223-3608.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：466；图片：3
-
-## /news/process/process-foil-1438-1949.html
-- title（39）：电流密度与产量关系（老整流柜改造）对电解铜箔生箔的影响与参数设定 - 整流电源
-- description（86）：电解铜箔生箔 · 电流密度与产量关系（老整流柜改造）：12,200 A / 6 V（75 kW 单柜），按 306 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电流密度与产量关系（老整流柜改造）对电解铜箔生箔的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1438-1949.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：426；图片：3
-
-## /news/process/process-foil-1875-3348.html
-- title（44）：电解铜箔生箔中的槽液温度与电流效率（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（87）：电解铜箔生箔 · 槽液温度与电流效率（高湿酸雾车间）：19,000 A / 6 V（150 kW 单柜），按 475 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜箔生箔中的槽液温度与电流效率（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1875-3348.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-cu-3147-6197.html
-- title（37）：400V/12000A IGBT水冷整流柜在电解锌的能效表现 - 整流电源
-- description（117）：电解锌·400V/12000A IGBT水冷整流柜在电解锌的能效表现：85,000 A / 200 V（单柜 1000 kW × 17 台），按 189 m²、电流密度 400–500 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：400V/12000A IGBT水冷整流柜在电解锌的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-cu-3147-6197.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-battery-6829-897.html
-- title（32）：工业级直流整流电源 48V 100A 感应加热适用 - 整流电源
-- description（66）：工业级直流整流电源 48V 100A 感应加热适用：48 V / 100 A，标称 4.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级直流整流电源 48V 100A 感应加热适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6829-897.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
-
-## /news/process/process-chlor-6141-8645.html
-- title（33）：工业级电解整流电源 110V 500A 氯碱化工适用 - 整流电源
-- description（66）：工业级电解整流电源 110V 500A 氯碱化工适用：110 V / 500 A，标称 55 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 110V 500A 氯碱化工适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-chlor-6141-8645.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-plating-1767-9598.html
-- title（43）：五金电镀中的槽电压构成与压降分配（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（84）：五金电镀 · 槽电压构成与压降分配（高湿酸雾车间）：3,000 A / 12 V（50 kW 单柜），按 759 dm²、4.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：五金电镀中的槽电压构成与压降分配（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-1767-9598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：447；图片：3
-
-## /news/process/process-ec-6627-2060.html
-- title（31）：工业级高压整流电源 800V 50A 电化学适用 - 整流电源
-- description（63）：工业级高压整流电源 800V 50A 电化学适用：800 V / 50 A，标称 40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 800V 50A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6627-2060.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-ec-6647-9946.html
-- title（32）：工业级高压整流电源 1000V 20A 电化学适用 - 整流电源
-- description（66）：工业级高压整流电源 1000V 20A 电化学适用：1,000 V / 20 A，标称 20 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 1000V 20A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6647-9946.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-battery-3627-7200.html
-- title（34）：1000V/50A 脉冲整流柜在等离子体应用的能效表现 - 整流电源
-- description（99）：等离子体应用·1000V/50A 脉冲整流柜在等离子体应用的能效表现：170 A / 300 V（50 kW 单柜），按 29 路负载、放电 1–20 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：1000V/50A 脉冲整流柜在等离子体应用的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3627-7200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：424；图片：3
-
-## /news/process/process-battery-6157-3461.html
-- title（31）：110V5000A大功率电解整流电源 热处理工况 - 整流电源
-- description（67）：110V5000A大功率电解整流电源 热处理工况：110 V / 5,000 A，标称 550 kW，含工艺窗口、容量核算与验收要点。
-- h1：110V5000A大功率电解整流电源 热处理工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6157-3461.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：470；图片：3
-
-## /news/process/process-battery-3979-6727.html
-- title（33）：工业级高频开关整流电源 12V 500A 直流屏适用 - 整流电源
-- description（64）：工业级高频开关整流电源 12V 500A 直流屏适用：12 V / 500 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 12V 500A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3979-6727.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：478；图片：3
-
-## /news/process/process-anodizing-6008-5254.html
-- title（34）：工业级电解整流电源 15V 1500A 铝型材氧化适用 - 整流电源
-- description（71）：工业级电解整流电源 15V 1500A 铝型材氧化适用：15 V / 1,500 A，标称 22.50 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 15V 1500A 铝型材氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-6008-5254.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/process/process-plating-2376-4932.html
-- title（39）：15V/1500A 高频开关整流电源在次氯酸钠电解消毒的能效表现 - 整流电源
-- description（115）：次氯酸钠电解消毒·15V/1500A 高频开关整流电源在次氯酸钠电解消毒的能效表现：16,900 A / 12 V（200 kW 单柜），按 752 dm²、电流密度 15–30 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/1500A 高频开关整流电源在次氯酸钠电解消毒的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-2376-4932.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-battery-3433-4493.html
-- title（29）：600V/30A整流电源如何降低真空镀膜电耗 - 整流电源
-- description（95）：真空镀膜·600V/30A整流电源如何降低真空镀膜电耗：350 A / 300 V（100 kW 单柜），按 39 路负载、单靶 10–200 A 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：600V/30A整流电源如何降低真空镀膜电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-3433-4493.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/process/process-battery-4066-488.html
-- title（33）：工业级高频开关整流电源 72V 20A 感应加热适用 - 整流电源
-- description（66）：工业级高频开关整流电源 72V 20A 感应加热适用：72 V / 20 A，标称 1.44 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 72V 20A 感应加热适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-4066-488.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/process/process-ec-6051-4424.html
-- title（32）：工业级电解整流电源 36V 1500A 电化学适用 - 整流电源
-- description（66）：工业级电解整流电源 36V 1500A 电化学适用：36 V / 1,500 A，标称 54 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级电解整流电源 36V 1500A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6051-4424.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：464；图片：3
-
-## /news/process/process-plating-5457-8228.html
-- title（34）：工业级模块化整流电源 60V 50A 五金表面处理适用 - 整流电源
-- description（64）：工业级模块化整流电源 60V 50A 五金表面处理适用：60 V / 50 A，标称 3 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 60V 50A 五金表面处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-5457-8228.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：465；图片：3
-
-## /news/process/process-battery-5425-6103.html
-- title（32）：工业级模块化整流电源 36V 500A 充电站适用 - 整流电源
-- description（64）：工业级模块化整流电源 36V 500A 充电站适用：36 V / 500 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级模块化整流电源 36V 500A 充电站适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5425-6103.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-ec-5917-1290.html
-- title（33）：工业级脉冲整流电源 110V 200A 污水处理适用 - 整流电源
-- description（66）：工业级脉冲整流电源 110V 200A 污水处理适用：110 V / 200 A，标称 22 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级脉冲整流电源 110V 200A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-5917-1290.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：460；图片：3
-
-## /news/process/process-ec-3512-6757.html
-- title（33）：60V/2000A 可控硅整流器在硬质氧化的能效表现 - 整流电源
-- description（105）：硬质氧化·60V/2000A 可控硅整流器在硬质氧化的能效表现：8,200 A / 60 V（500 kW 单柜），按 2924 dm²、电流密度 2–3.5 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：60V/2000A 可控硅整流器在硬质氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-3512-6757.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：414；图片：3
-
-## /news/process/process-anodizing-1383-4136.html
-- title（40）：整流余量与电网谐波（老整流柜改造）对铝型材阳极氧化的影响与参数设定 - 整流电源
-- description（87）：铝型材阳极氧化 · 整流余量与电网谐波（老整流柜改造）：3,300 A / 18 V（75 kW 单柜），按 2221 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
-- h1：整流余量与电网谐波（老整流柜改造）对铝型材阳极氧化的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-1383-4136.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：434；图片：3
-
-## /news/process/process-ec-6564-9514.html
-- title（31）：工业级高压整流电源 600V 10A 电化学适用 - 整流电源
-- description（62）：工业级高压整流电源 600V 10A 电化学适用：600 V / 10 A，标称 6 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高压整流电源 600V 10A 电化学适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-6564-9514.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：469；图片：3
-
-## /news/process/process-h2-1303-3095.html
-- title（38）：槽液温度与电流效率（老整流柜改造）对水电解制氢的影响与参数设定 - 整流电源
-- description（104）：水电解制氢 · 槽液温度与电流效率（老整流柜改造）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽液温度与电流效率（老整流柜改造）对水电解制氢的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1303-3095.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：425；图片：3
-
-## /news/process/process-ec-2876-20.html
-- title（31）：24V/500A整流器如何降低电絮凝废水处理电耗 - 整流电源
-- description（107）：电絮凝废水处理·24V/500A整流器如何降低电絮凝废水处理电耗：5,600 A / 60 V（300 kW 单柜），按 2792 dm²、电流密度 10–30 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/500A整流器如何降低电絮凝废水处理电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-2876-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：409；图片：3
-
-## /news/process/process-pcb-3975-2473.html
-- title（33）：工业级高频开关整流电源 12V 300A 线路板适用 - 整流电源
-- description（67）：工业级高频开关整流电源 12V 300A 线路板适用：12 V / 300 A，标称 3.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级高频开关整流电源 12V 300A 线路板适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-pcb-3975-2473.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：486；图片：3
-
-## /news/process/process-anodizing-4573-5784.html
-- title（32）：工业级智能整流电源 12V 150A 阳极氧化适用 - 整流电源
-- description（66）：工业级智能整流电源 12V 150A 阳极氧化适用：12 V / 150 A，标称 1.80 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级智能整流电源 12V 150A 阳极氧化适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-4573-5784.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-ec-1138-7632.html
-- title（36）：电化学水处理中的电流密度与产量关系：工艺窗口与电源参数匹配 - 整流电源
-- description（80）：电化学水处理 · 电流密度与产量关系：6,400 A / 60 V（500 kW 单柜），按 3206 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电化学水处理中的电流密度与产量关系：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-1138-7632.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：411；图片：3
-
-## /news/process/process-battery-6956-3168.html
-- title（30）：380V500A大功率直流整流电源 充电站工况 - 整流电源
-- description（64）：380V500A大功率直流整流电源 充电站工况：380 V / 500 A，标称 190 kW，含工艺窗口、容量核算与验收要点。
-- h1：380V500A大功率直流整流电源 充电站工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6956-3168.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：473；图片：3
-
-## /news/process/process-anodizing-3839-7031.html
-- title（37）：24V/5000A 高频开关整流柜在铝型材阳极氧化的能效表现 - 整流电源
-- description（112）：铝型材阳极氧化·24V/5000A 高频开关整流柜在铝型材阳极氧化的能效表现：1,500 A / 18 V（30 kW 单柜），按 973 dm²、电流密度 1.2–1.8 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：24V/5000A 高频开关整流柜在铝型材阳极氧化的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-3839-7031.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：415；图片：3
-
-## /news/process/process-ec-5311-1343.html
-- title（32）：工业级三相整流电源 220V 20A 污水处理适用 - 整流电源
-- description（66）：工业级三相整流电源 220V 20A 污水处理适用：220 V / 20 A，标称 4.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级三相整流电源 220V 20A 污水处理适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-ec-5311-1343.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/process/process-h2-2934-912.html
-- title（36）：75V/4000A IGBT水冷整流器在电解制氢的能效表现 - 整流电源
-- description（111）：电解制氢·75V/4000A IGBT水冷整流器在电解制氢的能效表现：6,000 A / 300 V（单柜 1000 kW × 2 台），按 1 m²、电流密度 2–10 kA/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：75V/4000A IGBT水冷整流器在电解制氢的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-2934-912.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：431；图片：3
-
-## /news/process/process-foil-1671-3833.html
-- title（37）：极距与极板布置（多槽并联产线）对电解铜箔生箔的影响与参数设定 - 整流电源
-- description（85）：电解铜箔生箔 · 极距与极板布置（多槽并联产线）：17,100 A / 6 V（100 kW 单柜），按 427 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：极距与极板布置（多槽并联产线）对电解铜箔生箔的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-foil-1671-3833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：419；图片：3
-
-## /news/process/process-alu-1687-9598.html
-- title（42）：电解铝中的槽电压构成与压降分配（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（105）：电解铝 · 槽电压构成与压降分配（高湿酸雾车间）：24,000 A / 900 V（单柜 1000 kW × 22 台（合计 22,000 kW）），按 3 m²、0.8 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铝中的槽电压构成与压降分配（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-alu-1687-9598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：435；图片：3
-
-## /news/process/process-h2-1293-9439.html
-- title（39）：槽电压构成与压降分配（老整流柜改造）对水电解制氢的影响与参数设定 - 整流电源
-- description（105）：水电解制氢 · 槽电压构成与压降分配（老整流柜改造）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：槽电压构成与压降分配（老整流柜改造）对水电解制氢的影响与参数设定
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1293-9439.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：420；图片：3
-
-## /news/process/process-battery-5045-655.html
-- title（30）：工业级风冷整流电源 60V 50A 电渗析适用 - 整流电源
-- description（60）：工业级风冷整流电源 60V 50A 电渗析适用：60 V / 50 A，标称 3 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级风冷整流电源 60V 50A 电渗析适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-5045-655.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：472；图片：3
-
-## /news/process/process-battery-2610-5777.html
-- title（31）：100V/500A整流装置如何降低电池包测试电耗 - 整流电源
-- description（98）：电池包测试·100V/500A整流装置如何降低电池包测试电耗：150 A / 300 V（50 kW 单柜），按 38 路负载、0.5–2 C（充放电） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：100V/500A整流装置如何降低电池包测试电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2610-5777.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：432；图片：3
-
-## /news/process/process-battery-2696-738.html
-- title（29）：250V/400A整流柜如何降低电泳涂装电耗 - 整流电源
-- description（104）：电泳涂装·250V/400A整流柜如何降低电泳涂装电耗：370 A / 300 V（150 kW 单柜），按 64 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：250V/400A整流柜如何降低电泳涂装电耗
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2696-738.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：413；图片：3
-
-## /news/process/process-battery-6447-9561.html
-- title（31）：工业级充电整流电源 60V 150A 直流屏适用 - 整流电源
-- description（62）：工业级充电整流电源 60V 150A 直流屏适用：60 V / 150 A，标称 9 kW，含工艺窗口、容量核算与验收要点。
-- h1：工业级充电整流电源 60V 150A 直流屏适用
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-6447-9561.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：474；图片：3
-
-## /news/process/process-h2-1743-3848.html
-- title（43）：水电解制氢中的电流密度与产量关系（高湿酸雾车间）：工艺窗口与电源参数匹配 - 整流电源
-- description（104）：水电解制氢 · 电流密度与产量关系（高湿酸雾车间）：12,000 A / 300 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、6.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：水电解制氢中的电流密度与产量关系（高湿酸雾车间）：工艺窗口与电源参数匹配
-- canonical：https://zhengliu.nhpwr.com/news/process/process-h2-1743-3848.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：422；图片：3
-
-## /news/process/process-anodizing-6140-3956.html
-- title（31）：72V5000A大功率电解整流电源 阳极氧化工况 - 整流电源
-- description（66）：72V5000A大功率电解整流电源 阳极氧化工况：72 V / 5,000 A，标称 360 kW，含工艺窗口、容量核算与验收要点。
-- h1：72V5000A大功率电解整流电源 阳极氧化工况
-- canonical：https://zhengliu.nhpwr.com/news/process/process-anodizing-6140-3956.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：476；图片：3
-
-## /news/process/process-plating-3725-7223.html
-- title（36）：15V/150A 高频开关整流器在金刚石砂轮电镀的能效表现 - 整流电源
-- description（107）：金刚石砂轮电镀·15V/150A 高频开关整流器在金刚石砂轮电镀的能效表现：1,400 A / 12 V（20 kW 单柜），按 685 dm²、电流密度 1–3 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：15V/150A 高频开关整流器在金刚石砂轮电镀的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-plating-3725-7223.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：417；图片：3
-
-## /news/process/process-battery-2725-2051.html
-- title（32）：300V/300A 脉冲整流器在电泳涂装的能效表现 - 整流电源
-- description（106）：电泳涂装·300V/300A 脉冲整流器在电泳涂装的能效表现：140 A / 300 V（50 kW 单柜），按 51 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
-- h1：300V/300A 脉冲整流器在电泳涂装的能效表现
-- canonical：https://zhengliu.nhpwr.com/news/process/process-battery-2725-2051.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：415；图片：3
+- 词数：1123；图片：51
+
+## /products/vacuum-coating/nh-vac800-50-8.html
+- title（38）：真空镀膜工艺800V50A十二脉波整流电源装置｜NH-VAC800-50-8
+- description（126）：真空镀膜工艺800V50A十二脉波整流电源装置：NH-VAC800-50-8，40.0 kW / 800.0 V / 50.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜工艺800V50A十二脉波整流电源装置（NH-VAC800-50-8，50.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-50-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/vacuum-coating/nh-vac1000-200-9.html
+- title（44）：离子镀IGBT逆变整流电源柜 1kV200A 成套供货｜NH-VAC1000-200-9
+- description（135）：离子镀IGBT逆变整流电源柜 1kV200A 成套供货：NH-VAC1000-200-9，200.0 kW / 1000.0 V / 200.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀IGBT逆变整流电源柜 1kV200A 成套供货（NH-VAC1000-200-9，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
+
+## /products/vacuum-coating/nh-vac100000-1000ma.html
+- title（41）：激光器专用低纹波整流电源 100kV/1A｜NH-VAC100000-1000mA
+- description（131）：激光器专用低纹波整流电源 100kV/1A：NH-VAC100000-1000mA，100 kW / 100000 V / 1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器专用低纹波整流电源 100kV/1A（NH-VAC100000-1000mA，1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac100000-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：668；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-13.html
+- title（44）：定制4.5kW 30V/150A 紫外电源 高频开关结构｜NH-VAC30-150-13
+- description（127）：定制4.5kW 30V/150A 紫外电源 高频开关结构：NH-VAC30-150-13，4.5 kW / 30 V / 150 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制4.5kW 30V/150A 紫外电源 高频开关结构（NH-VAC30-150-13，150A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac30-150-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：703；图片：6
+
+## /products/vacuum-coating/nh-vac1000-1000-2.html
+- title（44）：电子束熔炼专用宽范围输入整流电源 1kV/1000A｜NH-VAC1000-1000-2
+- description（137）：电子束熔炼专用宽范围输入整流电源 1kV/1000A：NH-VAC1000-1000-2，1000.0 kW / 1000.0 V / 1000.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电子束熔炼专用宽范围输入整流电源 1kV/1000A（NH-VAC1000-1000-2，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/vacuum-coating/nh-vac600-3000.html
+- title（45）：PLC控制型电子束熔炼整流电源 600V/3000A 可定制｜NH-VAC600-3000
+- description（137）：PLC控制型电子束熔炼整流电源 600V/3000A 可定制：NH-VAC600-3000，1800.0 kW / 600.0 V / 3000.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：PLC控制型电子束熔炼整流电源 600V/3000A 可定制（NH-VAC600-3000，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac600-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-6.html
+- title（48）：氙灯紫外固化整流电源 24V/200A 高频开关 三相380V进线｜NH-VAC24-200-6
+- description（131）：氙灯紫外固化整流电源 24V/200A 高频开关 三相380V进线：NH-VAC24-200-6，4.8 kW / 24 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯紫外固化整流电源 24V/200A 高频开关 三相380V进线（NH-VAC24-200-6，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac24-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：701；图片：6
+
+## /products/vacuum-coating/nh-vac800-0p5a.html
+- title（43）：双反星形型静电吸附整流电源 800V/500mA 可定制｜NH-VAC800-0.5A
+- description（129）：双反星形型静电吸附整流电源 800V/500mA 可定制：NH-VAC800-0.5A，0.4 kW / 800.0 V / 0.5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：双反星形型静电吸附整流电源 800V/500mA 可定制（NH-VAC800-0.5A，0.5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
+
+## /products/vacuum-coating/nh-vac200-100-2.html
+- title（44）：有源滤波型等离子喷涂整流电源 200V/100A 可定制｜NH-VAC200-100-2
+- description（133）：有源滤波型等离子喷涂整流电源 200V/100A 可定制：NH-VAC200-100-2，20.0 kW / 200.0 V / 100.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：有源滤波型等离子喷涂整流电源 200V/100A 可定制（NH-VAC200-100-2，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac200-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/vacuum-coating/nh-vac200-500-2.html
+- title（43）：离子镀直流整流电源 200V500A 过流过压保护机型｜NH-VAC200-500-2
+- description（133）：离子镀直流整流电源 200V500A 过流过压保护机型：NH-VAC200-500-2，100.0 kW / 200.0 V / 500.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀直流整流电源 200V500A 过流过压保护机型（NH-VAC200-500-2，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac200-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
+
+## /products/vacuum-coating/nh-vac5000-2000ma.html
+- title（40）：X射线管专用高功率因数整流电源 5kV/2A｜NH-VAC5000-2000mA
+- description（122）：X射线管专用高功率因数整流电源 5kV/2A：NH-VAC5000-2000mA，10 kW / 5000 V / 2 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：X射线管专用高功率因数整流电源 5kV/2A（NH-VAC5000-2000mA，2A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac5000-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：684；图片：6
+
+## /products/vacuum-coating/nh-vac80-10.html
+- title（35）：80V800APLC控制整流电源 磁控溅射专用｜NH-VAC80-10
+- description（117）：80V800APLC控制整流电源 磁控溅射专用：NH-VAC80-10，0.8 kW / 80 V / 10 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80V800APLC控制整流电源 磁控溅射专用（NH-VAC80-10，10A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac80-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/vacuum-coating/nh-vac80000-10ma.html
+- title（38）：80kV高压电子枪整流电源 10mA 可逆｜NH-VAC80000-10mA
+- description（125）：80kV高压电子枪整流电源 10mA 可逆：NH-VAC80000-10mA，0.8 kW / 80000 V / 0.01 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：80kV高压电子枪整流电源 10mA 可逆（NH-VAC80000-10mA，0.01A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac80000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：693；图片：6
+
+## /products/vacuum-coating/nh-vac200-300.html
+- title（42）：磁控溅射整流电源 60kW 200V300A 高精度恒流｜NH-VAC200-300
+- description（125）：磁控溅射整流电源 60kW 200V300A 高精度恒流：NH-VAC200-300，60 kW / 200 V / 300 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：磁控溅射整流电源 60kW 200V300A 高精度恒流（NH-VAC200-300，300A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac200-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：685；图片：6
+
+## /products/vacuum-coating/nh-vac800-300.html
+- title（38）：磁控溅射专用十二脉波整流电源 800V/300A｜NH-VAC800-300
+- description（122）：磁控溅射专用十二脉波整流电源 800V/300A：NH-VAC800-300，240 kW / 800 V / 300 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：磁控溅射专用十二脉波整流电源 800V/300A（NH-VAC800-300，300A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/nh-vac200000-50ma.html
+- title（44）：加速器直流整流电源 200kV50mA 无级调压机型｜NH-VAC200000-50mA
+- description（131）：加速器直流整流电源 200kV50mA 无级调压机型：NH-VAC200000-50mA，10 kW / 200000 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：加速器直流整流电源 200kV50mA 无级调压机型（NH-VAC200000-50mA，0.05A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac200000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：677；图片：6
+
+## /products/vacuum-coating/nh-vac5000-0p05a.html
+- title（40）：5kV高压激光器整流电源 50mA PWM斩波｜NH-VAC5000-0.05A
+- description（129）：5kV高压激光器整流电源 50mA PWM斩波：NH-VAC5000-0.05A，0.25 kW / 5000.0 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：5kV高压激光器整流电源 50mA PWM斩波（NH-VAC5000-0.05A，0.05A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac5000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：681；图片：6
+
+## /products/vacuum-coating/nh-vac3000-5000ma.html
+- title（40）：低纹波型激光器整流电源 3kV/5A 可定制｜NH-VAC3000-5000mA
+- description（127）：低纹波型激光器整流电源 3kV/5A 可定制：NH-VAC3000-5000mA，15 kW / 3000 V / 5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：低纹波型激光器整流电源 3kV/5A 可定制（NH-VAC3000-5000mA，5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac3000-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/vacuum-coating/nh-vac800-200-2.html
+- title（40）：等离子喷涂工艺800V200A低纹波整流电源装置｜NH-VAC800-200-2
+- description（135）：等离子喷涂工艺800V200A低纹波整流电源装置：NH-VAC800-200-2，160.0 kW / 800.0 V / 200.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子喷涂工艺800V200A低纹波整流电源装置（NH-VAC800-200-2，200.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：665；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-7.html
+- title（46）：真空镀膜用大功率整流电源 800V/20A 高频开关 恒压恒流｜NH-VAC800-20-7
+- description（128）：真空镀膜用大功率整流电源 800V/20A 高频开关 恒压恒流：NH-VAC800-20-7，16 kW / 800 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：真空镀膜用大功率整流电源 800V/20A 高频开关 恒压恒流（NH-VAC800-20-7，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-20-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：681；图片：6
+
+## /products/vacuum-coating/nh-vac20000-0p5a-2.html
+- title（46）：多路输出型激光器整流电源 20kV/500mA 可定制｜NH-VAC20000-0.5A-2
+- description（135）：多路输出型激光器整流电源 20kV/500mA 可定制：NH-VAC20000-0.5A-2，10.0 kW / 20000.0 V / 0.5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多路输出型激光器整流电源 20kV/500mA 可定制（NH-VAC20000-0.5A-2，0.5A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac20000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-12.html
+- title（42）：48V/200A 模块化整流装置 激光器供电工况专用｜NH-VAC48-200-12
+- description（125）：48V/200A 模块化整流装置 激光器供电工况专用：NH-VAC48-200-12，9.6 kW / 48 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：48V/200A 模块化整流装置 激光器供电工况专用（NH-VAC48-200-12，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac48-200-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-4.html
+- title（48）：1000V/50A 等离子体应用专用高频开关整流柜 温控风冷散热｜NH-VAC1000-50-4
+- description（131）：1000V/50A 等离子体应用专用高频开关整流柜 温控风冷散热：NH-VAC1000-50-4，50 kW / 1000 V / 50 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1000V/50A 等离子体应用专用高频开关整流柜 温控风冷散热（NH-VAC1000-50-4，50A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/vacuum-coating/nh-vac20000-1000ma-2.html
+- title（45）：氙灯直流整流电源 20kV1A IGBT逆变机型｜NH-VAC20000-1000mA-2
+- description（128）：氙灯直流整流电源 20kV1A IGBT逆变机型：NH-VAC20000-1000mA-2，20 kW / 20000 V / 1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯直流整流电源 20kV1A IGBT逆变机型（NH-VAC20000-1000mA-2，1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac20000-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/vacuum-coating/nh-vac80000-10ma-2.html
+- title（42）：激光器工艺80kV10mA多路输出整流电源装置｜NH-VAC80000-10mA-2
+- description（129）：激光器工艺80kV10mA多路输出整流电源装置：NH-VAC80000-10mA-2，0.8 kW / 80000 V / 0.01 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：激光器工艺80kV10mA多路输出整流电源装置（NH-VAC80000-10mA-2，0.01A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac80000-10ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-22.html
+- title（47）：氙灯电源 24V/200A 4.8kW 高频开关 水冷循环散热｜NH-VAC24-200-22
+- description（130）：氙灯电源 24V/200A 4.8kW 高频开关 水冷循环散热：NH-VAC24-200-22，4.8 kW / 24 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯电源 24V/200A 4.8kW 高频开关 水冷循环散热（NH-VAC24-200-22，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac24-200-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：699；图片：6
+
+## /products/vacuum-coating/nh-vac1000-200-4.html
+- title（44）：离子镀IGBT逆变整流电源柜 1kV200A 成套供货｜NH-VAC1000-200-4
+- description（129）：离子镀IGBT逆变整流电源柜 1kV200A 成套供货：NH-VAC1000-200-4，200 kW / 1000 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：离子镀IGBT逆变整流电源柜 1kV200A 成套供货（NH-VAC1000-200-4，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1000-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：701；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-26.html
+- title（50）：氙灯紫外固化高频开关整流电源 24V/200A 触摸屏操作 支持定制｜NH-VAC24-200-26
+- description（133）：氙灯紫外固化高频开关整流电源 24V/200A 触摸屏操作 支持定制：NH-VAC24-200-26，4.8 kW / 24 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯紫外固化高频开关整流电源 24V/200A 触摸屏操作 支持定制（NH-VAC24-200-26，200A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac24-200-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：677；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-15.html
+- title（47）：800V/25A 磁控溅射专用高频开关整流装置 PLC远程控制｜NH-VAC800-25-15
+- description（129）：800V/25A 磁控溅射专用高频开关整流装置 PLC远程控制：NH-VAC800-25-15，20 kW / 800 V / 25 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：800V/25A 磁控溅射专用高频开关整流装置 PLC远程控制（NH-VAC800-25-15，25A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac800-25-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：680；图片：6
+
+## /products/vacuum-coating/nh-vac80-500-2.html
+- title（37）：晶闸管整流电源 等离子喷涂用 80V500A｜NH-VAC80-500-2
+- description（125）：晶闸管整流电源 等离子喷涂用 80V500A：NH-VAC80-500-2，40.0 kW / 80.0 V / 500.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：晶闸管整流电源 等离子喷涂用 80V500A（NH-VAC80-500-2，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac80-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/vacuum-coating/nh-vac400-20.html
+- title（35）：双反星形整流电源 真空镀膜用 400V20A｜NH-VAC400-20
+- description（116）：双反星形整流电源 真空镀膜用 400V20A：NH-VAC400-20，8 kW / 400 V / 20 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：双反星形整流电源 真空镀膜用 400V20A（NH-VAC400-20，20A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac400-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/vacuum-coating/nh-vac1500-300.html
+- title（41）：1.5kV高压等离子切割整流电源 300A 高频开关｜NH-VAC1500-300
+- description（132）：1.5kV高压等离子切割整流电源 300A 高频开关：NH-VAC1500-300，450.0 kW / 1500.0 V / 300.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：1.5kV高压等离子切割整流电源 300A 高频开关（NH-VAC1500-300，300.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：681；图片：6
+
+## /products/vacuum-coating/nh-vac2000-1000ma-2.html
+- title（41）：2kV1A模块化并联整流电源 脉冲功率专用｜NH-VAC2000-1000mA-2
+- description（122）：2kV1A模块化并联整流电源 脉冲功率专用：NH-VAC2000-1000mA-2，2 kW / 2000 V / 1 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：2kV1A模块化并联整流电源 脉冲功率专用（NH-VAC2000-1000mA-2，1A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac2000-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：669；图片：6
+
+## /products/vacuum-coating/nh-vac2000-3000ma.html
+- title（37）：2kV高压雷达发射整流电源 3A 可逆｜NH-VAC2000-3000mA
+- description（118）：2kV高压雷达发射整流电源 3A 可逆：NH-VAC2000-3000mA，6 kW / 2000 V / 3 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：2kV高压雷达发射整流电源 3A 可逆（NH-VAC2000-3000mA，3A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac2000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：680；图片：6
+
+## /products/vacuum-coating/nh-vac1500-500-4.html
+- title（46）：高频开关型等离子切割整流电源 1.5kV/500A 可定制｜NH-VAC1500-500-4
+- description（137）：高频开关型等离子切割整流电源 1.5kV/500A 可定制：NH-VAC1500-500-4，750.0 kW / 1500.0 V / 500.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：高频开关型等离子切割整流电源 1.5kV/500A 可定制（NH-VAC1500-500-4，500.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：679；图片：6
+
+## /products/vacuum-coating/nh-vac1500-50-2.html
+- title（46）：磁控溅射整流电源 75kW 1.5kV50A RS485通讯｜NH-VAC1500-50-2
+- description（135）：磁控溅射整流电源 75kW 1.5kV50A RS485通讯：NH-VAC1500-50-2，75.0 kW / 1500.0 V / 50.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：磁控溅射整流电源 75kW 1.5kV50A RS485通讯（NH-VAC1500-50-2，50.0A）
+- canonical：https://zhengliu.nhpwr.com/products/vacuum-coating/nh-vac1500-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：696；图片：6
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25
