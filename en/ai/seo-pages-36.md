@@ -3759,7 +3759,7 @@
 - h1：Contact / request a sizing sheet
 - canonical：https://zhengliu.nhpwr.com/en/contact/
 - hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, GeoCoordinates, ListItem, PostalAddress
+- schema：BreadcrumbList, GeoCoordinates, ImageObject, ListItem, PostalAddress
 - 词数：521；图片：4
 
 ## /about/
@@ -3768,8 +3768,8 @@
 - h1：About Nenghua
 - canonical：https://zhengliu.nhpwr.com/en/about/
 - hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, GeoCoordinates, ListItem, PostalAddress
-- 词数：599；图片：4
+- schema：BreadcrumbList, GeoCoordinates, ImageObject, ListItem, PostalAddress
+- 词数：780；图片：4
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

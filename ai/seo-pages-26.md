@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (26/72)
+# 整流电源 — seo-pages (26/36)
 
 ## /news/guide/guide-battery-3603-6461.html
 - title（33）：288kW级稀土电解整流器：36V/8000A怎么选 - 整流电源

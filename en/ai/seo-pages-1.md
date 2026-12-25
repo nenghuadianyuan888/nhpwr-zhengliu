@@ -6,7 +6,7 @@
 - h1：Rectifier Power Supply built for your process
 - canonical：https://zhengliu.nhpwr.com/en/
 - hreflang：en,x-default,zh-CN
-- schema：GeoCoordinates, PostalAddress, WebSite
+- schema：GeoCoordinates, ImageObject, PostalAddress, WebSite
 - 词数：782；图片：32
 
 ## /404.html

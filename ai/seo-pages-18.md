@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (18/72)
+# 整流电源 — seo-pages (18/36)
 
 ## /products/plating-finishing/nh-plt6-25000-6.html
 - title（43）：硬质氧化直流整流电源 6V25000A 高精度恒流机型｜NH-PLT6-25000-6

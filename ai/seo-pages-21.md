@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (21/72)
+# 整流电源 — seo-pages (21/36)
 
 ## /products/plating-finishing/nh-plt30-1000-4.html
 - title（48）：30V/1000A 小件阳极氧化专用高频开关整流电源 软启动设计｜NH-PLT30-1000-4

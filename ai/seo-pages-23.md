@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (23/72)
+# 整流电源 — seo-pages (23/36)
 
 ## /news/maint/maint-plating-2132-3835.html
 - title（34）：五金电镀整流装置维护指南：12V/500A设备日常巡检 - 整流电源

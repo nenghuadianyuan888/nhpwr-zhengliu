@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (24/72)
+# 整流电源 — seo-pages (24/36)
 
 ## /news/guide/guide-battery-6940-7070.html
 - title（29）：380V30A直流整流电源 热处理用高效整流 - 整流电源

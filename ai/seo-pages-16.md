@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (16/72)
+# 整流电源 — seo-pages (16/36)
 
 ## /products/research-test/nh-rsc200000-0p1a.html
 - title（43）：风冷整流电源 绝缘耐压试验用 200kV100mA｜NH-RSC200000-0.1A

@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (9/72)
+# 整流电源 — seo-pages (9/36)
 
 ## /products/crystal-growth/nh-cry600-500-2.html
 - title（42）：蓝宝石生长直流整流电源 600V500A 晶闸管机型｜NH-CRY600-500-2

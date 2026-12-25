@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (6/72)
+# 整流电源 — seo-pages (6/36)
 
 ## /products/vacuum-coating/nh-vac800-800-2.html
 - title（47）：Modbus通讯型真空镀膜整流电源 800V/800A 可定制｜NH-VAC800-800-2

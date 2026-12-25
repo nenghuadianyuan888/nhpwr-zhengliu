@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (1/72)
+# 整流电源 — seo-pages (1/36)
 
 ## /
 - title（50）：整流电源_可控硅整流电源_电解整流电源_高频开关整流电源_大功率整流柜 - 济南能华机电设备有限公司
@@ -6,7 +6,7 @@
 - h1：整流电源，按工况定参数
 - canonical：https://zhengliu.nhpwr.com/
 - hreflang：en,x-default,zh-CN
-- schema：GeoCoordinates, PostalAddress, WebSite
+- schema：GeoCoordinates, ImageObject, PostalAddress, WebSite
 - 词数：399；图片：32
 
 ## /404.html

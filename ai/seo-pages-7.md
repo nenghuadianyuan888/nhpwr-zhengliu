@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (7/72)
+# 整流电源 — seo-pages (7/36)
 
 ## /products/water-treatment/nh-wtr48-200-2.html
 - title（41）：污水处理整流电源 9.6kW 48V200A 紧凑型｜NH-WTR48-200-2

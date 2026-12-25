@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (3/72)
+# 整流电源 — seo-pages (3/36)
 
 ## /products/metal-electrolysis/nh-met48-20000-3.html
 - title（40）：电解铜工艺48V20000A可控硅整流电源装置｜NH-MET48-20000-3

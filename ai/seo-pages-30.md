@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (30/72)
+# 整流电源 — seo-pages (30/36)
 
 ## /news/buying/buying-battery-5667-7467.html
 - title（30）：直流屏稳压整流电源 72V 50A 整流电源柜 - 整流电源

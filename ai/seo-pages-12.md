@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (12/72)
+# 整流电源 — seo-pages (12/36)
 
 ## /products/energy-storage/nh-ess100-500-6.html
 - title（47）：电池包测试直流电源 100V/500A 50kW 高频开关机型｜NH-ESS100-500-6

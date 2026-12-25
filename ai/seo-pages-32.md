@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (32/72)
+# 整流电源 — seo-pages (32/36)
 
 ## /news/case/case-battery-4796-5919.html
 - title（31）：12V1500A水冷整流电源 石墨化生产设备配套 - 整流电源

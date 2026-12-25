@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (15/72)
+# 整流电源 — seo-pages (15/36)
 
 ## /products/aging-test/nh-age300-200-9.html
 - title（43）：老化测试电源 300V/200A 60kW 可控硅机型｜NH-AGE300-200-9

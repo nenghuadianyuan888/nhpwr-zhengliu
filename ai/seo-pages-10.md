@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (10/72)
+# 整流电源 — seo-pages (10/36)
 
 ## /products/military-test/nh-mil80-500-2.html
 - title（37）：晶闸管整流电源 等离子喷涂用 80V500A｜NH-MIL80-500-2

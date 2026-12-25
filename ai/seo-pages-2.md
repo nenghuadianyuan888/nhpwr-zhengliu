@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (2/72)
+# 整流电源 — seo-pages (2/36)
 
 ## /products/metal-electrolysis/nh-met30-2000-15.html
 - title（47）：电解抛光用大功率直流电源 30V/2000A 脉冲 恒压恒流｜NH-MET30-2000-15

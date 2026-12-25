@@ -4,63 +4,69 @@
 
 站点：https://zhengliu.nhpwr.com/en/　语言：zh-CN（英文版 https://zhengliu.nhpwr.com/en/）
 公司：济南能华机电设备有限公司，地址：济南市高新区联合财富广场1号楼1506，电话：0531-68684888，邮箱：18766446695@163.com
+说明：产品参数为额定条件下的保证值，峰值与波形可按工艺调整；文章中的工艺参数为行业常规窗口，实施前请做小样验证。
+引用请注明来源：济南能华机电设备有限公司（https://zhengliu.nhpwr.com/en/）。
 
 ## 产品
-- 产品总览：https://zhengliu.nhpwr.com/en/products/（10000 个型号，6 V–200 kV，10 mA–30 kA）
-- 可控硅整流电源：https://zhengliu.nhpwr.com/en/products/scr-rectifier/ — 晶闸管相控整流，6/12 脉波可选，过载能力强，适合电解与重载电镀
-- 高频开关整流电源：https://zhengliu.nhpwr.com/en/products/high-frequency/ — IGBT 软开关，纹波 ≤0.5%，效率 96%，体积小、动态响应快
-- 电解整流电源：https://zhengliu.nhpwr.com/en/products/electrolysis/ — 有载调压 + 相控整流，系列电流稳流精度 ±0.5%，服务铝、铜、氯碱与制氢
-- 电镀整流器：https://zhengliu.nhpwr.com/en/products/plating/ — 6–48 V 低压大电流，配换向单元与安培小时计，适用挂镀、滚镀与氧化
-- 大功率整流柜：https://zhengliu.nhpwr.com/en/products/power-cabinet/ — 12 脉波整流柜并联，铜排母线直出，单柜至 1 MW，多柜均流 ≤3%
-- 水冷整流电源：https://zhengliu.nhpwr.com/en/products/water-cooled/ — 水冷板贴装功率器件，密封防腐柜体，适合高温、酸雾与多尘车间
-- 军工试验整流电源：https://zhengliu.nhpwr.com/en/products/military-test/ — 面向军工试验台、环境模拟与可靠性考核的整流电源，能量回馈、低纹波与远程监控配置齐全
-- 电解水制氢整流电源：https://zhengliu.nhpwr.com/en/products/hydrogen/ — 电解槽系列供电，宽负荷跟随、低纹波，适配碱性与 PEM 电解槽的启停与爬坡要求
-- 发电机与电机励磁整流电源：https://zhengliu.nhpwr.com/en/products/generator-excitation/ — 汽轮、水轮发电机与同步电机励磁系统供电，支持自动换向、能量回馈与远程监控
-- 晶体生长与高温材料整流电源：https://zhengliu.nhpwr.com/en/products/crystal-growth/ — 单晶硅、多晶硅、蓝宝石、碳化硅生长与石墨化、烧结、熔炼等高温工艺供电，低纹波、高可靠
-- 真空镀膜与束流整流电源：https://zhengliu.nhpwr.com/en/products/vacuum-coating/ — 磁控溅射、离子镀、电子枪、X 射线管、加速器、激光器与雷达发射等高电压、低电流场合供电
-- 新能源与电池测试整流电源：https://zhengliu.nhpwr.com/en/products/energy-storage/ — 电池化成与组测、超级电容与电容器充电、光伏组件测试、储能变流与充电模块供电，能量可回馈
-- 电解冶金整流电源：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/ — 锌、锰、铜、铜箔电积与电解清洗、抛光、制氯、臭氧发生等电化学工艺供电，稳流精度 ±0.5%
-- 电镀与表面处理整流电源：https://zhengliu.nhpwr.com/en/products/plating-finishing/ — 挂镀、滚镀、硬铬、塑料电镀与阳极氧化、硬质氧化、电泳涂装供电，配换向与安培小时计量
-- 环保与水处理整流电源：https://zhengliu.nhpwr.com/en/products/water-treatment/ — 电絮凝、电渗析、海水淡化、印染废水与电除尘、静电除雾供电，耐腐蚀、宽范围调压
-- 阴极保护与防腐整流电源：https://zhengliu.nhpwr.com/en/products/cathodic-protection/ — 埋地管网、储罐、桥梁与海洋平台钢结构的外加电流阴极保护供电，户外型、防爆型可选
-- 交通牵引与重工电磁整流电源：https://zhengliu.nhpwr.com/en/products/traction-heavy/ — 机车牵引、船用岸电、航空地面保障与起重电磁铁、电磁搅拌、磁选除铁等重载场合供电
-- 科研与试验整流电源：https://zhengliu.nhpwr.com/en/products/research-test/ — 绝缘耐压、电缆测试、科研实验装置与核聚变实验供电，高电压、微电流、可编程
-- 电源老化与测试整流电源：https://zhengliu.nhpwr.com/en/products/aging-test/ — 电源、模块与整机的老化房与出厂测试供电，程控阶梯加载、能量回馈、长时间无人值守运行
-- 直流屏与操作电源：https://zhengliu.nhpwr.com/en/products/dc-panel/ — 变配电所直流屏、断路器操作电源与继保装置供电，充电模块 N+1、蓄电池组管理与绝缘监测
+- [产品总览](https://zhengliu.nhpwr.com/en/products/): 10000 个型号，6 V–200 kV，10 mA–30 kA
+- [可控硅整流电源](https://zhengliu.nhpwr.com/en/products/scr-rectifier/): 晶闸管相控整流，6/12 脉波可选，过载能力强，适合电解与重载电镀
+- [高频开关整流电源](https://zhengliu.nhpwr.com/en/products/high-frequency/): IGBT 软开关，纹波 ≤0.5%，效率 96%，体积小、动态响应快
+- [电解整流电源](https://zhengliu.nhpwr.com/en/products/electrolysis/): 有载调压 + 相控整流，系列电流稳流精度 ±0.5%，服务铝、铜、氯碱与制氢
+- [电镀整流器](https://zhengliu.nhpwr.com/en/products/plating/): 6–48 V 低压大电流，配换向单元与安培小时计，适用挂镀、滚镀与氧化
+- [大功率整流柜](https://zhengliu.nhpwr.com/en/products/power-cabinet/): 12 脉波整流柜并联，铜排母线直出，单柜至 1 MW，多柜均流 ≤3%
+- [水冷整流电源](https://zhengliu.nhpwr.com/en/products/water-cooled/): 水冷板贴装功率器件，密封防腐柜体，适合高温、酸雾与多尘车间
+- [军工试验整流电源](https://zhengliu.nhpwr.com/en/products/military-test/): 面向军工试验台、环境模拟与可靠性考核的整流电源，能量回馈、低纹波与远程监控配置齐全
+- [电解水制氢整流电源](https://zhengliu.nhpwr.com/en/products/hydrogen/): 电解槽系列供电，宽负荷跟随、低纹波，适配碱性与 PEM 电解槽的启停与爬坡要求
+- [发电机与电机励磁整流电源](https://zhengliu.nhpwr.com/en/products/generator-excitation/): 汽轮、水轮发电机与同步电机励磁系统供电，支持自动换向、能量回馈与远程监控
+- [晶体生长与高温材料整流电源](https://zhengliu.nhpwr.com/en/products/crystal-growth/): 单晶硅、多晶硅、蓝宝石、碳化硅生长与石墨化、烧结、熔炼等高温工艺供电，低纹波、高可靠
+- [真空镀膜与束流整流电源](https://zhengliu.nhpwr.com/en/products/vacuum-coating/): 磁控溅射、离子镀、电子枪、X 射线管、加速器、激光器与雷达发射等高电压、低电流场合供电
+- [新能源与电池测试整流电源](https://zhengliu.nhpwr.com/en/products/energy-storage/): 电池化成与组测、超级电容与电容器充电、光伏组件测试、储能变流与充电模块供电，能量可回馈
+- [电解冶金整流电源](https://zhengliu.nhpwr.com/en/products/metal-electrolysis/): 锌、锰、铜、铜箔电积与电解清洗、抛光、制氯、臭氧发生等电化学工艺供电，稳流精度 ±0.5%
+- [电镀与表面处理整流电源](https://zhengliu.nhpwr.com/en/products/plating-finishing/): 挂镀、滚镀、硬铬、塑料电镀与阳极氧化、硬质氧化、电泳涂装供电，配换向与安培小时计量
+- [环保与水处理整流电源](https://zhengliu.nhpwr.com/en/products/water-treatment/): 电絮凝、电渗析、海水淡化、印染废水与电除尘、静电除雾供电，耐腐蚀、宽范围调压
+- [阴极保护与防腐整流电源](https://zhengliu.nhpwr.com/en/products/cathodic-protection/): 埋地管网、储罐、桥梁与海洋平台钢结构的外加电流阴极保护供电，户外型、防爆型可选
+- [交通牵引与重工电磁整流电源](https://zhengliu.nhpwr.com/en/products/traction-heavy/): 机车牵引、船用岸电、航空地面保障与起重电磁铁、电磁搅拌、磁选除铁等重载场合供电
+- [科研与试验整流电源](https://zhengliu.nhpwr.com/en/products/research-test/): 绝缘耐压、电缆测试、科研实验装置与核聚变实验供电，高电压、微电流、可编程
+- [电源老化与测试整流电源](https://zhengliu.nhpwr.com/en/products/aging-test/): 电源、模块与整机的老化房与出厂测试供电，程控阶梯加载、能量回馈、长时间无人值守运行
+- [直流屏与操作电源](https://zhengliu.nhpwr.com/en/products/dc-panel/): 变配电所直流屏、断路器操作电源与继保装置供电，充电模块 N+1、蓄电池组管理与绝缘监测
 
 ## 应用方案
-- 电解铝：https://zhengliu.nhpwr.com/en/solutions/aluminium/ — 电流密度 0.7–0.9 A/cm²
-- 电解铜锌：https://zhengliu.nhpwr.com/en/solutions/copper-zinc/ — 电流密度 280–350 A/m²
-- 氯碱电解：https://zhengliu.nhpwr.com/en/solutions/chlor-alkali/ — 电流密度 3–6 kA/m²
-- 水电解制氢：https://zhengliu.nhpwr.com/en/solutions/hydrogen/ — 电流密度 2–10 kA/m²
-- 五金电镀：https://zhengliu.nhpwr.com/en/solutions/hardware-plating/ — 电流密度 2–60 A/dm²
-- 铝型材阳极氧化：https://zhengliu.nhpwr.com/en/solutions/anodizing/ — 电流密度 1.2–1.8 A/dm²
+- [电解铝](https://zhengliu.nhpwr.com/en/solutions/aluminium/): 电流密度 0.7–0.9 A/cm²
+- [电解铜锌](https://zhengliu.nhpwr.com/en/solutions/copper-zinc/): 电流密度 280–350 A/m²
+- [氯碱电解](https://zhengliu.nhpwr.com/en/solutions/chlor-alkali/): 电流密度 3–6 kA/m²
+- [水电解制氢](https://zhengliu.nhpwr.com/en/solutions/hydrogen/): 电流密度 2–10 kA/m²
+- [五金电镀](https://zhengliu.nhpwr.com/en/solutions/hardware-plating/): 电流密度 2–60 A/dm²
+- [铝型材阳极氧化](https://zhengliu.nhpwr.com/en/solutions/anodizing/): 电流密度 1.2–1.8 A/dm²
 
 ## 重点文章
-- Al smelting: 200 kA prebake series, 14 MW (607)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0000-7508.html
-- Al smelting: 200 kA prebake series, 36 MW (607)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0001-7508.html
-- Al smelting: 200 kA prebake series, 29 MW (607)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0002-7508.html
-- Al smelting: 200 kA prebake series, 22 MW (607)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0003-7508.html
-- Al smelting: 400 kA large prebake cells, 14 (603)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0004-4105.html
-- Al smelting: 400 kA large prebake cells, 36 (8)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0005-4105.html
-- Al smelting: 400 kA large prebake cells, 29 (5)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0006-4105.html
-- Al smelting: 400 kA large prebake cells, 22 (7)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0007-4105.html
-- Al smelting: smelter capacity-replacement (55)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0008-3614.html
-- Al smelting: smelter capacity-replacement (56)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0009-3614.html
-- Al smelting: smelter capacity-replacement (57)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0010-3614.html
-- Al smelting: smelter capacity-replacement (58)：https://zhengliu.nhpwr.com/en/news/case/case-alu-0011-3614.html
+- [Al smelting: 200 kA prebake series, 14 MW (607)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0000-7508.html)
+- [Al smelting: 200 kA prebake series, 36 MW (607)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0001-7508.html)
+- [Al smelting: 200 kA prebake series, 29 MW (607)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0002-7508.html)
+- [Al smelting: 200 kA prebake series, 22 MW (607)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0003-7508.html)
+- [Al smelting: 400 kA large prebake cells, 14 (603)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0004-4105.html)
+- [Al smelting: 400 kA large prebake cells, 36 (8)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0005-4105.html)
+- [Al smelting: 400 kA large prebake cells, 29 (5)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0006-4105.html)
+- [Al smelting: 400 kA large prebake cells, 22 (7)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0007-4105.html)
+- [Al smelting: smelter capacity-replacement (55)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0008-3614.html)
+- [Al smelting: smelter capacity-replacement (56)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0009-3614.html)
+- [Al smelting: smelter capacity-replacement (57)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0010-3614.html)
+- [Al smelting: smelter capacity-replacement (58)](https://zhengliu.nhpwr.com/en/news/case/case-alu-0011-3614.html)
+
+## 公司页
+- [公司简介](https://zhengliu.nhpwr.com/en/about/)
+- [联系方式](https://zhengliu.nhpwr.com/en/contact/)
+- [常见问题](https://zhengliu.nhpwr.com/en/faq/)
+- [英文站](https://zhengliu.nhpwr.com/en/)
 
 ## AI / GEO 数据（机器可读，自动分页）
-- 总清单 / manifest：https://zhengliu.nhpwr.com/en/ai/index.json
-- 产品数据集：https://zhengliu.nhpwr.com/en/ai/products-1.json …（每页 500 条，JSON 与 .md 同名分片）
-- 文章数据集：https://zhengliu.nhpwr.com/en/ai/articles-1.json …（每页 200 条）
-- 页面索引：https://zhengliu.nhpwr.com/en/ai/pages-1.json …（每页 1000 条）
-- 问答数据集：https://zhengliu.nhpwr.com/en/ai/faq-1.json …（每页 300 组）
-- 页面 SEO 事实：https://zhengliu.nhpwr.com/en/ai/seo-pages-1.json …（每页 500 页）
-- 关键词索引：https://zhengliu.nhpwr.com/en/ai/keywords-1.json　图片索引：https://zhengliu.nhpwr.com/en/ai/images-1.json
-- SEO 待修清单：https://zhengliu.nhpwr.com/en/ai/seo-issues-1.json
-
-## 说明
-- 产品参数为额定条件下的保证值，峰值与波形可按工艺调整。
-- 文章中的工艺参数为行业常规窗口，实施前请做小样验证。
-- 引用请注明来源：济南能华机电设备有限公司（https://zhengliu.nhpwr.com/en/）。
+- [总清单 manifest](https://zhengliu.nhpwr.com/en/ai/index.json)
+- [产品数据集](https://zhengliu.nhpwr.com/en/ai/products-1.json): 每页 500 条，JSON 与 .md 同名分片
+- [文章数据集](https://zhengliu.nhpwr.com/en/ai/articles-1.json): 每页 200 条
+- [页面索引](https://zhengliu.nhpwr.com/en/ai/pages-1.json): 每页 1000 条
+- [问答数据集](https://zhengliu.nhpwr.com/en/ai/faq-1.json): 每页 300 组
+- [页面 SEO 事实](https://zhengliu.nhpwr.com/en/ai/seo-pages-1.json): 每页 500 页
+- [关键词索引](https://zhengliu.nhpwr.com/en/ai/keywords-1.json)
+- [图片索引](https://zhengliu.nhpwr.com/en/ai/images-1.json)
+- [SEO 待修清单](https://zhengliu.nhpwr.com/en/ai/seo-issues-1.json)
+- [站点地图](https://zhengliu.nhpwr.com/en/sitemap.xml)
+- [RSS 订阅](https://zhengliu.nhpwr.com/en/rss.xml)

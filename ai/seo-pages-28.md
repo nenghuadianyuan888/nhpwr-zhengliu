@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (28/72)
+# 整流电源 — seo-pages (28/36)
 
 ## /news/process/process-battery-4266-4622.html
 - title（33）：工业级可控硅整流电源 60V 200A 轨道交通适用 - 整流电源

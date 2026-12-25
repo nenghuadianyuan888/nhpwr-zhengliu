@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (20/72)
+# 整流电源 — seo-pages (20/36)
 
 ## /products/plating-finishing/nh-plt12-500-61.html
 - title（43）：12V/500A 五金电镀专用脉冲直流电源 功率因数高｜NH-PLT12-500-61

@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (25/72)
+# 整流电源 — seo-pages (25/36)
 
 ## /news/guide/guide-battery-3483-3424.html
 - title（37）：大功率石墨化炉直流电源技术解析：80V/25000A方案设计 - 整流电源

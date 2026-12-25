@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (8/72)
+# 整流电源 — seo-pages (8/36)
 
 ## /products/water-treatment/nh-wtr150-500.html
 - title（39）：高频开关整流电源 印染废水处理用 150V500A｜NH-WTR150-500

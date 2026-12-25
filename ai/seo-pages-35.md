@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (35/72)
+# 整流电源 — seo-pages (35/36)
 
 ## /news/case/case-battery-4772-1370.html
 - title（26）：6V1000A水冷整流电源 石墨化专用 - 整流电源

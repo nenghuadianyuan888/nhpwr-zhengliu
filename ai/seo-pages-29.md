@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (29/72)
+# 整流电源 — seo-pages (29/36)
 
 ## /news/buying/buying-battery-4673-4164.html
 - title（27）：智能整流电源 60V300A 机床定制款 - 整流电源

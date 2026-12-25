@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (4/72)
+# 整流电源 — seo-pages (4/36)
 
 ## /products/generator-excitation/nh-exc220-800-8.html
 - title（40）：电机励磁工艺220V800A双反星形整流电源装置｜NH-EXC220-800-8

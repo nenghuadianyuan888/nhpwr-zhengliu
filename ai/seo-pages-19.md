@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (19/72)
+# 整流电源 — seo-pages (19/36)
 
 ## /products/plating-finishing/nh-plt15-1000-21.html
 - title（44）：15V/1000A 可控硅整流器 电镀锌镍合金工况专用｜NH-PLT15-1000-21

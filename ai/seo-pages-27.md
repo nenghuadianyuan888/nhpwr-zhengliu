@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (27/72)
+# 整流电源 — seo-pages (27/36)
 
 ## /news/guide/guide-pcb-1979-241.html
 - title（35）：大功率PCB电镀整流柜技术解析：18V/800A方案设计 - 整流电源

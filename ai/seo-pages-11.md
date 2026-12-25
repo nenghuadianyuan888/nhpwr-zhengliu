@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (11/72)
+# 整流电源 — seo-pages (11/36)
 
 ## /products/traction-heavy/nh-trc220-1500-21.html
 - title（48）：除铁器RS485通讯整流电源柜 220V1500A 成套供货｜NH-TRC220-1500-21

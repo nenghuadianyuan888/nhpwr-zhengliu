@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (14/72)
+# 整流电源 — seo-pages (14/36)
 
 ## /products/cathodic-protection/nh-cpr12-150-6.html
 - title（40）：埋地管网防腐工艺12V150A无级调压整流电源装置｜NH-CPR12-150-6

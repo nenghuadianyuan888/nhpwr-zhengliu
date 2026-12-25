@@ -1,4 +1,4 @@
-# 整流电源 — seo-pages (5/72)
+# 整流电源 — seo-pages (5/36)
 
 ## /products/vacuum-coating/nh-vac800-80-25.html
 - title（46）：等离子体应用整流器 800V/80A 64kW 高频开关机型｜NH-VAC800-80-25
