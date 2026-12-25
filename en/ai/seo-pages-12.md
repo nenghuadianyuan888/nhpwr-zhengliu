@@ -1,4504 +1,4504 @@
 # Rectifier Power Supply — seo-pages (12/36)
 
-## /news/case/case-pcb-0427-6894.html
-- title（57）：PCB plating: HDI blind-via fill, 15 kW 6-pulse(acid mist)
-- description（149）：PCB copper plating an efficiency replacement — HDI blind-via fill (humid acid-mist plant): 840 A at 18 V (15 kW single cabinet) for a 239 dm² load at
-- h1：PCB plating: HDI blind-via fill, 15 kW 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0427-6894.html
+## /products/energy-storage/nh-ess100-500-6.html
+- title（50）：NH-ESS100-500-6 100 V 500 A pack testing rectifier
+- description（149）：NH-ESS100-500-6 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1081；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
 
-## /news/case/case-plating-2210-635.html
-- title（57）：1200 A 15 V pulse for plating on plastics: retrofit notes
-- description（149）：plating on plastics: 1200 A 15 V pulse for plating on plastics: retrofit notes. 980 A at 12 V DC (15 kW cabinet), sized at 1–3 A/dm² electroless, 2–4
-- h1：1200 A 15 V pulse for plating on plastics: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2210-635.html
+## /products/energy-storage/nh-ess600-800-3.html
+- title（66）：NH-ESS600-800-3 480 kW 600 V / 800 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS600-800-3 480 kW 600 V / 800 A Battery Test &amp; New-Energy: 480 kW, 600 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：480 kW 600 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1115；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
 
-## /news/case/case-battery-0824-2709.html
-- title（60）：battery formation: storage pack cycling 12-pulse(shock load)
-- description（149）：battery formation and cycling a full-line retrofit — storage pack cycling (high-current shock loads): 310 A at 300 V (100 kW single cabinet) for a 32
-- h1：battery formation: storage pack cycling 12-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0824-2709.html
+## /products/energy-storage/nh-ess48-100.html
+- title（62）：NH-ESS48-100 4.8 kW 48 V / 100 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS48-100 4.8 kW 48 V / 100 A Battery Test &amp; New-Energy: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.8 kW 48 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1133；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
 
-## /news/case/case-plating-3345-5742.html
-- title（57）：1000 A 15 V pulse for zinc-nickel plating: retrofit notes
-- description（135）：zinc-nickel plating: 1000 A 15 V pulse for zinc-nickel plating: retrofit notes. 3,300 A at 12 V DC (50 kW cabinet), sized at 1–4 A/dm².
-- h1：1000 A 15 V pulse for zinc-nickel plating: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3345-5742.html
+## /products/energy-storage/nh-ess300-300-10.html
+- title（49）：NH-ESS300-300-10 300 V 300 A EV modules rectifier
+- description（154）：NH-ESS300-300-10 300 V 300 A EV modules rectifier: 90.0 kW, 300.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 300 A EV modules rectifier (NH-ESS300-300-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-300-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1051；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
 
-## /news/case/case-battery-6869-8212.html
-- title（39）：72 V 30 A DC rectifier for rail transit
-- description（100）：72 V 30 A DC rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 30 A DC rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6869-8212.html
+## /products/energy-storage/nh-ess48-800-2.html
+- title（65）：NH-ESS48-800-2 38.4 kW 48 V / 800 A Battery Test &amp; New-Energy
+- description（157）：NH-ESS48-800-2 38.4 kW 48 V / 800 A Battery Test &amp; New-Energy: 38.4 kW, 48 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：38.4 kW 48 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-800-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1468；图片：6
 
-## /news/case/page-51.html
-- title（43）：Application Cases - page 51 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 51, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 51
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-51.html
+## /products/energy-storage/nh-ess200-50-4.html
+- title（39）：NH-ESS200-50-4 200 V 50 A PCS rectifier
+- description（143）：NH-ESS200-50-4 200 V 50 A PCS rectifier: 10.0 kW, 200.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 50 A PCS rectifier (NH-ESS200-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/energy-storage/nh-ess24-500-4.html
+- title（63）：NH-ESS24-500-4 12 kW 24 V / 500 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS24-500-4 12 kW 24 V / 500 A Battery Test &amp; New-Energy: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 kW 24 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/energy-storage/nh-ess1000-1000ma.html
+- title（65）：NH-ESS1000-1000mA 1 kW 1000 V / 1 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS1000-1000mA 1 kW 1000 V / 1 A Battery Test &amp; New-Energy: 1 kW, 1000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1 kW 1000 V / 1 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/energy-storage/nh-ess600-800-5.html
+- title（50）：NH-ESS600-800-5 600 V 800 A pack testing rectifier
+- description（156）：NH-ESS600-800-5 600 V 800 A pack testing rectifier: 480.0 kW, 600.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 800 A pack testing rectifier (NH-ESS600-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/energy-storage/nh-ess150-100-4.html
+- title（48）：NH-ESS150-100-4 150 V 100 A PV testing rectifier
+- description（153）：NH-ESS150-100-4 150 V 100 A PV testing rectifier: 15.0 kW, 150.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 100 A PV testing rectifier (NH-ESS150-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/energy-storage/nh-ess400-200-2.html
+- title（50）：NH-ESS400-200-2 400 V 200 A pack testing rectifier
+- description（155）：NH-ESS400-200-2 400 V 200 A pack testing rectifier: 80.0 kW, 400.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 200 A pack testing rectifier (NH-ESS400-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/energy-storage/nh-ess12-1500-4.html
+- title（65）：NH-ESS12-1500-4 18 kW 12 V / 1500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS12-1500-4 18 kW 12 V / 1500 A Battery Test &amp; New-Energy: 18 kW, 12 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：18 kW 12 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1477；图片：6
+
+## /products/energy-storage/nh-ess1000-50-3.html
+- title（52）：NH-ESS1000-50-3 1000 V 50 A cell formation rectifier
+- description（157）：NH-ESS1000-50-3 1000 V 50 A cell formation rectifier: 50.0 kW, 1000.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A cell formation rectifier (NH-ESS1000-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess600-50-3.html
+- title（48）：NH-ESS600-50-3 600 V 50 A pack testing rectifier
+- description（146）：NH-ESS600-50-3 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess60-10.html
+- title（60）：NH-ESS60-10 0.6 kW 60 V / 10 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS60-10 0.6 kW 60 V / 10 A Battery Test &amp; New-Energy: 0.6 kW, 60 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.6 kW 60 V / 10 A Battery Test &amp; New-Energy Rectifiers (NH-ESS60-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess20000-100ma.html
+- title（51）：NH-ESS20000-100mA 2 kW 20000 V / 0.1 A Battery Test
+- description（151）：NH-ESS20000-100mA 2 kW 20000 V / 0.1 A Battery Test: 2 kW, 20000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 20000 V / 0.1 A Battery Test &amp; New-Energy Rectifiers (NH-ESS20000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess20000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess800-500-2.html
+- title（66）：NH-ESS800-500-2 400 kW 800 V / 500 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS800-500-2 400 kW 800 V / 500 A Battery Test &amp; New-Energy: 400 kW, 800 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 800 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS800-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/energy-storage/page-16.html
+- title（63）：Battery Test &amp; New-Energy Rectifiers — p.16 | Nenghua Power
+- description（158）：Page 16. Formation and pack testing, supercapacitor and capacitor charging, PV module flash testing, PCS and charger-module supply with regeneration. Pre-conf
+- h1：Battery Test &amp; New-Energy Rectifiers - page 16
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2147；图片：3
-
-## /news/case/case-battery-6082-1937.html
-- title（55）：48 V 1,500 A electrolysis rectifier for electrophoretic
-- description（124）：48 V 1,500 A electrolysis rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 1,500 A electrolysis rectifier for electrophoretic
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6082-1937.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-plating-6273-6706.html
-- title（58）：48 V 1,500 A plating rectifier for metal surface finishing
-- description（119）：48 V 1,500 A plating rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 1,500 A plating rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-6273-6706.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-h2-0044-6816.html
-- title（56）：H2 electrolysis: industrial by-product hydrogen 12-pulse
-- description（150）：water electrolysis for hydrogen a full-line retrofit — industrial by-product hydrogen upgrading: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in t
-- h1：H2 electrolysis: industrial by-product hydrogen 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0044-6816.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1102；图片：3
-
-## /news/case/case-battery-0580-9028.html
-- title（61）：battery formation: lithium module testing 12-pulse(24/7 duty)
-- description（149）：battery formation and cycling a full-line retrofit — lithium module testing (24 h continuous duty): 140 A at 300 V (50 kW single cabinet) for a 52 通道
-- h1：battery formation: lithium module testing 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0580-9028.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
-
-## /news/case/case-pcb-6926-3066.html
-- title（46）：220 V 200 A DC rectifier for PCB manufacturing
-- description（107）：220 V 200 A DC rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 200 A DC rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-6926-3066.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-foil-0598-8127.html
-- title（60）：copper foil: carrier and blackened foil 12-pulse (24/7 duty)
-- description（149）：copper foil electrodeposition a capacity ramp-up — carrier and blackened foil (24 h continuous duty): 9,000 A at 6 V (50 kW single cabinet) for a 226
-- h1：copper foil: carrier and blackened foil 12-pulse (24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0598-8127.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1108；图片：3
-
-## /news/case/case-foil-3217-4398.html
-- title（51）：500 A 15 V pulse for electroforming: retrofit notes
-- description（121）：electroforming: 500 A 15 V pulse for electroforming: retrofit notes. 650 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
-- h1：500 A 15 V pulse for electroforming: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-3217-4398.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1059；图片：3
-
-## /news/case/case-h2-0397-9618.html
-- title（50）：H2 electrolysis: green hydrogen 6-pulse(acid mist)
-- description（150）：water electrolysis for hydrogen a single-tank addition — green hydrogen demonstration (humid acid-mist plant): 12,000 A at 300 V (1000 kW × 4 cabinets
-- h1：H2 electrolysis: green hydrogen 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0397-9618.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1084；图片：3
-
-## /news/case/case-battery-5199-2857.html
-- title（54）：24 V 500 A three-phase rectifier for charging stations
-- description（115）：24 V 500 A three-phase rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 500 A three-phase rectifier for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5199-2857.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-ec-6636-3852.html
-- title（53）：800 V 80 A high-voltage rectifier for electrochemical
-- description（124）：800 V 80 A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
-- h1：800 V 80 A high-voltage rectifier for electrochemical
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-6636-3852.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：845；图片：3
-
-## /news/case/case-pcb-6907-5531.html
-- title（46）：110 V 300 A DC rectifier for PCB manufacturing
-- description（107）：110 V 300 A DC rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 300 A DC rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-6907-5531.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-chlor-0747-4886.html
-- title（55）：chlor-alkali: membrane caustic plant, 5 MW (shock load)
-- description（150）：chlor-alkali electrolysis an efficiency replacement — membrane caustic plant (high-current shock loads): 13,500 A at 400 V (1000 kW × 6 cabinets (6,00
-- h1：chlor-alkali: membrane caustic plant, 5 MW (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0747-4886.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1081；图片：3
-
-## /news/case/case-battery-2830-1378.html
-- title（49）：50 A 1000 V SCR phase-control for burn-in testing
-- description（132）：burn-in testing: 50 A 1000 V SCR phase-control for burn-in testing. 310 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
-- h1：50 A 1000 V SCR phase-control for burn-in testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2830-1378.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1054；图片：3
-
-## /news/case/case-ec-5697-9558.html
-- title（57）：110 V 200 A stabilised rectifier for wastewater treatment
-- description（118）：110 V 200 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 200 A stabilised rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-5697-9558.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
-
-## /news/case/case-battery-6671-7121.html
-- title（55）：1,200 V 10 A high-voltage rectifier for electrodialysis
-- description（116）：1,200 V 10 A high-voltage rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：1,200 V 10 A high-voltage rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6671-7121.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-foil-4434-6834.html
-- title（60）：48 V 3,000 A high-power rectifier for copper foil production
-- description（121）：48 V 3,000 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 3,000 A high-power rectifier for copper foil production
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-4434-6834.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：874；图片：3
-
-## /news/case/case-cu-6014-2613.html
-- title（52）：15 V 3,000 A electrolysis rectifier for electrolysis
-- description（113）：15 V 3,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 3,000 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6014-2613.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-chlor-0515-6511.html
-- title（62）：chlor-alkali: by-product hydrogen recovery 6-pulse (24/7 duty)
-- description（150）：chlor-alkali electrolysis an efficiency replacement — by-product hydrogen recovery (24 h continuous duty): 13,500 A at 400 V (1000 kW × 6 cabinets (6,
-- h1：chlor-alkali: by-product hydrogen recovery 6-pulse (24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0515-6511.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1093；图片：3
-
-## /news/case/case-anodizing-5691-7663.html
-- title（46）：110 V 100 A stabilised rectifier for anodising
-- description（107）：110 V 100 A stabilised rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 100 A stabilised rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5691-7663.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
-
-## /news/case/case-battery-0345-5167.html
-- title（59）：battery formation: storage pack cycling 6-pulse(multi-tank)
-- description（150）：battery formation and cycling a single-tank addition — storage pack cycling (multi-tank parallel line): 380 A at 300 V (150 kW single cabinet) for a 6
-- h1：battery formation: storage pack cycling 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0345-5167.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1085；图片：3
-
-## /news/case/case-battery-6340-7740.html
-- title（52）：110 V 500 A plating rectifier for continuous casting
-- description（113）：110 V 500 A plating rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 500 A plating rectifier for continuous casting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6340-7740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-h2-0276-7386.html
-- title（52）：H2 electrolysis: green hydrogen 12-pulse(multi-tank)
-- description（150）：water electrolysis for hydrogen a full-line retrofit — green hydrogen demonstration (multi-tank parallel line): 6,000 A at 300 V (1000 kW × 2 cabinets
-- h1：H2 electrolysis: green hydrogen 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0276-7386.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1098；图片：3
-
-## /news/case/case-anodizing-6355-2143.html
-- title（45）：110 V 2,000 A plating rectifier for anodising
-- description（106）：110 V 2,000 A plating rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 2,000 A plating rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-6355-2143.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
-
-## /news/case/case-cu-4956-2217.html
-- title（53）：110 V 3,000 A water-cooled rectifier for electrolysis
-- description（114）：110 V 3,000 A water-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 3,000 A water-cooled rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-4956-2217.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
-
-## /news/case/case-plating-2372-1652.html
-- title（50）：1500 A 15 V pulse for hypochlorite: retrofit notes
-- description（120）：sodium hypochlorite generation: 1500 A 15 V pulse for hypochlorite: retrofit notes. 13,600 A at 12 V DC (200 kW cabinet)
-- h1：1500 A 15 V pulse for hypochlorite: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2372-1652.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1063；图片：3
-
-## /news/case/case-alu-0364-5568.html
-- title（59）：Al smelting: 400 kA large prebake cells 12-pulse(acid mist)
-- description（150）：aluminium smelting a full-line retrofit — 400 kA large prebake cells (humid acid-mist plant): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in t
-- h1：Al smelting: 400 kA large prebake cells 12-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0364-5568.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1126；图片：3
-
-## /news/case/case-h2-0641-272.html
-- title（51）：H2 electrolysis: on-site hydrogen 6-pulse(new line)
-- description（149）：water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (first commissioning of a new line): 12,000 A at 300
-- h1：H2 electrolysis: on-site hydrogen 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0641-272.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1143；图片：3
-
-## /news/case/case-foil-0238-7264.html
-- title（62）：copper foil: carrier and blackened foil, 97 12-pulse(retrofit)
-- description（150）：copper foil electrodeposition a capacity ramp-up — carrier and blackened foil (legacy rectifier retrofit): 16,200 A at 6 V (100 kW single cabinet) for
-- h1：copper foil: carrier and blackened foil, 97 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0238-7264.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1100；图片：3
-
-## /news/case/case-plating-4607-866.html
-- title（53）：36 V 30 A smart rectifier for metal surface finishing
-- description（114）：36 V 30 A smart rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 30 A smart rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4607-866.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-pcb-0549-3780.html
-- title（61）：PCB plating: flexible circuit reel-to-reel 6-pulse(24/7 duty)
-- description（150）：PCB copper plating a single-tank addition — flexible circuit reel-to-reel (24 h continuous duty): 260 A at 18 V (5 kW single cabinet) for a 73 dm² loa
-- h1：PCB plating: flexible circuit reel-to-reel 6-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0549-3780.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1095；图片：3
-
-## /news/case/case-battery-6328-1784.html
-- title（54）：72 V 2,000 A plating rectifier for rare earth smelting
-- description（115）：72 V 2,000 A plating rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 2,000 A plating rectifier for rare earth smelting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6328-1784.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-battery-0217-4388.html
-- title（60）：battery formation: lead-acid formation, 66 6-pulse(retrofit)
-- description（150）：battery formation and cycling a single-tank addition — lead-acid formation (legacy rectifier retrofit): 220 A at 300 V (75 kW single cabinet) for a 31
-- h1：battery formation: lead-acid formation, 66 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0217-4388.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1088；图片：3
-
-## /news/case/case-plating-4443-5705.html
-- title（61）：60 V 1,000 A high-power rectifier for metal surface finishing
-- description（122）：60 V 1,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 1,000 A high-power rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4443-5705.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-battery-0344-5167.html
-- title（60）：battery formation: storage pack cycling 12-pulse(multi-tank)
-- description（149）：battery formation and cycling a full-line retrofit — storage pack cycling (multi-tank parallel line): 370 A at 300 V (150 kW single cabinet) for a 56
-- h1：battery formation: storage pack cycling 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0344-5167.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1131；图片：3
-
-## /news/case/case-battery-4561-6025.html
-- title（44）：12 V 20 A smart rectifier for heat treatment
-- description（105）：12 V 20 A smart rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 20 A smart rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4561-6025.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
-
-## /news/case/case-plating-5191-6800.html
-- title（60）：24 V 150 A three-phase rectifier for metal surface finishing
-- description（121）：24 V 150 A three-phase rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 150 A three-phase rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5191-6800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-plating-3981-9959.html
-- title（62）：24 V 20 A high-frequency rectifier for metal surface finishing
-- description（123）：24 V 20 A high-frequency rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 20 A high-frequency rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3981-9959.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-plating-3279-5071.html
-- title（61）：3000 A 15 V IGBT water-cooled for hard chrome: retrofit notes
-- description（121）：hard chrome plating: 3000 A 15 V IGBT water-cooled for hard chrome: retrofit notes. 82,000 A at 12 V DC (1000 kW cabinet)
-- h1：3000 A 15 V IGBT water-cooled for hard chrome: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3279-5071.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1073；图片：3
-
-## /news/case/case-battery-4725-5637.html
-- title（45）：220 V 200 A smart rectifier for cable testing
-- description（106）：220 V 200 A smart rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 200 A smart rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4725-5637.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-battery-2390-3509.html
-- title（62）：200 A 24 V modular for xenon and UV curing: throughput ramp-up
-- description（143）：xenon and UV curing: 200 A 24 V modular for xenon and UV curing: throughput ramp-up. 290 A at 300 V DC (100 kW cabinet), sized at 20–150 A arc.
-- h1：200 A 24 V modular for xenon and UV curing: throughput ramp-up
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2390-3509.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1108；图片：3
-
-## /news/case/case-alu-0848-3881.html
-- title（44）：Al smelting: smelter 12-pulse(energy saving)
-- description（150）：aluminium smelting a full-line retrofit — smelter capacity-replacement projects (energy cost sensitive): 16,000 A at 900 V (1000 kW × 15 cabinets (15,
-- h1：Al smelting: smelter 12-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0848-3881.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1107；图片：3
-
-## /news/case/case-pcb-0187-5908.html
-- title（56）：PCB plating: HDI blind-via fill, 45 kW 6-pulse(retrofit)
-- description（150）：PCB copper plating an efficiency replacement — HDI blind-via fill (legacy rectifier retrofit): 2,500 A at 18 V (50 kW single cabinet) for a 719 dm² lo
-- h1：PCB plating: HDI blind-via fill, 45 kW 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0187-5908.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1079；图片：3
-
-## /news/case/case-ec-0085-125.html
-- title（58）：electrocoagulation: textile wastewater, 390 kW new 6-pulse
-- description（150）：electrochemical water treatment a single-tank addition — textile wastewater: 6,500 A at 60 V (500 kW single cabinet) for a 3245 dm² load at 20.0, with
-- h1：electrocoagulation: textile wastewater, 390 kW new 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0085-125.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1038；图片：3
-
-## /news/case/case-battery-5639-3673.html
-- title（49）：48 V 500 A stabilised rectifier for cable testing
-- description（110）：48 V 500 A stabilised rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 500 A stabilised rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5639-3673.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/case/case-battery-6666-9847.html
-- title（54）：1,000 V 80 A high-voltage rectifier for graphitisation
-- description（115）：1,000 V 80 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
-- h1：1,000 V 80 A high-voltage rectifier for graphitisation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6666-9847.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-ec-0326-198.html
-- title（60）：electrocoagulation: textile wastewater 12-pulse (multi-tank)
-- description（150）：electrochemical water treatment a capacity ramp-up — textile wastewater (multi-tank parallel line): 920 A at 60 V (75 kW single cabinet) for a 462 dm²
-- h1：electrocoagulation: textile wastewater 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0326-198.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1102；图片：3
-
-## /news/case/case-ec-4943-6974.html
-- title（54）：110V 1,000A water-cooled rectifier for electrochemical
-- description（125）：110V 1,000A water-cooled rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
-- h1：110V 1,000A water-cooled rectifier for electrochemical
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-4943-6974.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：841；图片：3
-
-## /news/case/case-foil-0358-528.html
-- title（61）：copper foil: carrier and blackened foil 12-pulse (multi-tank)
-- description（149）：copper foil electrodeposition a capacity ramp-up — carrier and blackened foil (multi-tank parallel line): 13,800 A at 6 V (100 kW single cabinet) for
-- h1：copper foil: carrier and blackened foil 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0358-528.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1100；图片：3
-
-## /news/case/case-battery-6835-2569.html
-- title（40）：48 V 300 A DC rectifier for rail transit
-- description（101）：48 V 300 A DC rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 300 A DC rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6835-2569.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
-
-## /news/case/case-chlor-0028-6856.html
-- title（57）：chlor-alkali: chlor-alkali debottlenecking, 4 MW 12-pulse
-- description（149）：chlor-alkali electrolysis a full-line retrofit — chlor-alkali debottlenecking: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m²
-- h1：chlor-alkali: chlor-alkali debottlenecking, 4 MW 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0028-6856.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1047；图片：3
-
-## /news/case/case-battery-0223-8871.html
-- title（60）：battery formation: lithium module testing 6-pulse (retrofit)
-- description（150）：battery formation and cycling an efficiency replacement — lithium module testing (legacy rectifier retrofit): 300 A at 300 V (100 kW single cabinet) f
-- h1：battery formation: lithium module testing 6-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0223-8871.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1093；图片：3
-
-## /news/case/case-ec-3536-6428.html
-- title（51）：1500 A 80 V SCR phase-control for hard anodising #3
-- description（128）：hard anodising: 1500 A 80 V SCR phase-control for hard anodising #3. 10,700 A at 60 V DC (800 kW cabinet), sized at 2–3.5 A/dm².
-- h1：1500 A 80 V SCR phase-control for hard anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-3536-6428.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1078；图片：3
-
-## /news/case/case-anodizing-4240-929.html
-- title（44）：48 V 300 A thyristor rectifier for anodising
-- description（105）：48 V 300 A thyristor rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 300 A thyristor rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4240-929.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/case/case-battery-4072-8465.html
-- title（55）：72 V 100 A high-frequency rectifier for electrodialysis
-- description（116）：72 V 100 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 100 A high-frequency rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4072-8465.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
-
-## /news/case/case-battery-6374-2401.html
-- title（40）：12 V 50 A battery charger for capacitors
-- description（101）：12 V 50 A battery charger for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 50 A battery charger for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6374-2401.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/case/case-battery-2720-904.html
-- title（62）：300 A 300 V SCR phase-control for e-coat lines: retrofit notes
-- description（123）：electrophoretic coating: 300 A 300 V SCR phase-control for e-coat lines: retrofit notes. 380 A at 300 V DC (150 kW cabinet)
-- h1：300 A 300 V SCR phase-control for e-coat lines: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2720-904.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1068；图片：3
-
-## /news/case/case-h2-0767-738.html
-- title（59）：H2 electrolysis: industrial by-product 6-pulse (shock load)
-- description（150）：water electrolysis for hydrogen an efficiency replacement — industrial by-product hydrogen upgrading (high-current shock loads): 12,000 A at 300 V (10
-- h1：H2 electrolysis: industrial by-product 6-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0767-738.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1106；图片：3
-
-## /news/case/case-battery-4990-8031.html
-- title（51）：24 V 150 A air-cooled rectifier for electrodialysis
-- description（112）：24 V 150 A air-cooled rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 150 A air-cooled rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4990-8031.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-plating-0051-6178.html
-- title（61）：plating: sanitaryware nickel-chrome, 94 kW efficiency 6-pulse
-- description（150）：hardware electroplating an efficiency replacement — sanitaryware nickel-chrome: 7,800 A at 12 V (100 kW single cabinet) for a 1947 dm² load at 4.0, wi
-- h1：plating: sanitaryware nickel-chrome, 94 kW efficiency 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0051-6178.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1075；图片：3
-
-## /news/case/case-plating-0411-4113.html
-- title（61）：plating: sanitaryware nickel-chrome, 28 kW 6-pulse(acid mist)
-- description（150）：hardware electroplating an efficiency replacement — sanitaryware nickel-chrome (humid acid-mist plant): 2,300 A at 12 V (30 kW single cabinet) for a 5
-- h1：plating: sanitaryware nickel-chrome, 28 kW 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0411-4113.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1091；图片：3
-
-## /news/case/case-chlor-2424-8318.html
-- title（58）：16000 A 500 V SCR phase-control for chlor-alkali: retrofit
-- description（132）：chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali: retrofit notes. 9,000 A at 400 V DC (1000 kW x 4 units)
-- h1：16000 A 500 V SCR phase-control for chlor-alkali: retrofit
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-2424-8318.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1084；图片：3
-
-## /news/case/case-chlor-0268-9821.html
-- title（47）：chlor-alkali: chlor-alkali 12-pulse(multi-tank)
-- description（150）：chlor-alkali electrolysis a full-line retrofit — chlor-alkali debottlenecking (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,00
-- h1：chlor-alkali: chlor-alkali 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0268-9821.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1059；图片：3
-
-## /news/case/case-anodizing-0793-1143.html
-- title（52）：anodising: architectural profile 6-pulse(shock load)
-- description（149）：aluminium anodising a single-tank addition — architectural profile anodising (high-current shock loads): 3,700 A at 18 V (75 kW single cabinet) for a
-- h1：anodising: architectural profile 6-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0793-1143.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1072；图片：3
-
-## /news/case/case-battery-0456-7365.html
-- title（62）：battery formation: lead-acid formation, 99 12-pulse(acid mist)
-- description（150）：battery formation and cycling a full-line retrofit — lead-acid formation (humid acid-mist plant): 330 A at 300 V (100 kW single cabinet) for a 48 通道 l
-- h1：battery formation: lead-acid formation, 99 12-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0456-7365.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1103；图片：3
-
-## /news/case/page-23.html
-- title（43）：Application Cases - page 23 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 23, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 23
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-23.html
+- 词数：1765；图片：51
+
+## /products/energy-storage/nh-ess12-1500-8.html
+- title（48）：NH-ESS12-1500-8 12 V 1500 A PV testing rectifier
+- description（153）：NH-ESS12-1500-8 12 V 1500 A PV testing rectifier: 18.0 kW, 12.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1500 A PV testing rectifier (NH-ESS12-1500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess600-100-2.html
+- title（65）：NH-ESS600-100-2 60 kW 600 V / 100 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS600-100-2 60 kW 600 V / 100 A Battery Test &amp; New-Energy: 60 kW, 600 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 kW 600 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/energy-storage/nh-ess48-100-36.html
+- title（53）：NH-ESS48-100-36 48 V 100 A battery charging rectifier
+- description（156）：NH-ESS48-100-36 48 V 100 A battery charging rectifier: 4.8 kW, 48.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-36)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-36.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/energy-storage/nh-ess500-50-2.html
+- title（63）：NH-ESS500-50-2 25 kW 500 V / 50 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS500-50-2 25 kW 500 V / 50 A Battery Test &amp; New-Energy: 25 kW, 500 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：25 kW 500 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/energy-storage/nh-ess400-500-4.html
+- title（48）：NH-ESS400-500-4 400 V 500 A PV testing rectifier
+- description（154）：NH-ESS400-500-4 400 V 500 A PV testing rectifier: 200.0 kW, 400.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 500 A PV testing rectifier (NH-ESS400-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess600-50-15.html
+- title（49）：NH-ESS600-50-15 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-15 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/energy-storage/nh-ess48-100-28.html
+- title（53）：NH-ESS48-100-28 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-28 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess100-2000-5.html
+- title（57）：NH-ESS100-2000-5 100 V 2000 A supercap charging rectifier
+- description（152）：NH-ESS100-2000-5 100 V 2000 A supercap charging rectifier: 200.0 kW, 100.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：100 V 2000 A supercap charging rectifier (NH-ESS100-2000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-2000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/energy-storage/nh-ess2-500-11.html
+- title（51）：NH-ESS2-500-11 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-11 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/energy-storage/nh-ess300-300-7.html
+- title（52）：NH-ESS300-300-7 300 V 300 A cell formation rectifier
+- description（157）：NH-ESS300-300-7 300 V 300 A cell formation rectifier: 90.0 kW, 300.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 300 A cell formation rectifier (NH-ESS300-300-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-300-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/energy-storage/nh-ess500-800-6.html
+- title（50）：NH-ESS500-800-6 500 V 800 A pack testing rectifier
+- description（156）：NH-ESS500-800-6 500 V 800 A pack testing rectifier: 400.0 kW, 500.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 800 A pack testing rectifier (NH-ESS500-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-800-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess600-50-26.html
+- title（49）：NH-ESS600-50-26 600 V 50 A pack testing rectifier
+- description（153）：NH-ESS600-50-26 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/energy-storage/nh-ess500-800-11.html
+- title（55）：NH-ESS500-800-11 500 V 800 A battery charging rectifier
+- description（153）：NH-ESS500-800-11 500 V 800 A battery charging rectifier: 400.0 kW, 500.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：500 V 800 A battery charging rectifier (NH-ESS500-800-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-800-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/energy-storage/nh-ess100-100-6.html
+- title（48）：NH-ESS100-100-6 100 V 100 A EV modules rectifier
+- description（153）：NH-ESS100-100-6 100 V 100 A EV modules rectifier: 10.0 kW, 100.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 100 A EV modules rectifier (NH-ESS100-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/energy-storage/nh-ess1500-1000ma-2.html
+- title（52）：NH-ESS1500-1000mA-2 1.5 kW 1500 V / 1 A Battery Test
+- description（151）：NH-ESS1500-1000mA-2 1.5 kW 1500 V / 1 A Battery Test: 1.5 kW, 1500 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1.5 kW 1500 V / 1 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1500-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1500-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/energy-storage/nh-ess24-200.html
+- title（62）：NH-ESS24-200 4.8 kW 24 V / 200 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS24-200 4.8 kW 24 V / 200 A Battery Test &amp; New-Energy: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.8 kW 24 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/energy-storage/nh-ess48-100-37.html
+- title（51）：NH-ESS48-100-37 48 V 100 A cell formation rectifier
+- description（154）：NH-ESS48-100-37 48 V 100 A cell formation rectifier: 4.8 kW, 48.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A cell formation rectifier (NH-ESS48-100-37)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-37.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/energy-storage/nh-ess150-2000.html
+- title（66）：NH-ESS150-2000 300 kW 150 V / 2000 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS150-2000 300 kW 150 V / 2000 A Battery Test &amp; New-Energy: 300 kW, 150 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 150 V / 2000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/energy-storage/nh-ess3-200-17.html
+- title（49）：NH-ESS3-200-17 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-17 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/energy-storage/nh-ess500-300-6.html
+- title（41）：NH-ESS500-300-6 500 V 300 A PCS rectifier
+- description（147）：NH-ESS500-300-6 500 V 300 A PCS rectifier: 150.0 kW, 500.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 300 A PCS rectifier (NH-ESS500-300-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/energy-storage/nh-ess200-100-2.html
+- title（55）：NH-ESS200-100-2 200 V 100 A supercap charging rectifier
+- description（152）：NH-ESS200-100-2 200 V 100 A supercap charging rectifier: 20.0 kW, 200.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 100 A supercap charging rectifier (NH-ESS200-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess20000-2000ma.html
+- title（51）：NH-ESS20000-2000mA 40 kW 20000 V / 2 A Battery Test
+- description（150）：NH-ESS20000-2000mA 40 kW 20000 V / 2 A Battery Test: 40 kW, 20000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 20000 V / 2 A Battery Test &amp; New-Energy Rectifiers (NH-ESS20000-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess20000-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess200-500-5.html
+- title（66）：NH-ESS200-500-5 100 kW 200 V / 500 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS200-500-5 100 kW 200 V / 500 A Battery Test &amp; New-Energy: 100 kW, 200 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 200 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/energy-storage/nh-ess500-100-7.html
+- title（50）：NH-ESS500-100-7 500 V 100 A pack testing rectifier
+- description（155）：NH-ESS500-100-7 500 V 100 A pack testing rectifier: 50.0 kW, 500.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 100 A pack testing rectifier (NH-ESS500-100-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-100-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess12-500.html
+- title（60）：NH-ESS12-500 6 kW 12 V / 500 A Battery Test &amp; New-Energy
+- description（157）：NH-ESS12-500 6 kW 12 V / 500 A Battery Test &amp; New-Energy: 6 kW, 12 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 12 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess100-1500.html
+- title（66）：NH-ESS100-1500 150 kW 100 V / 1500 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS100-1500 150 kW 100 V / 1500 A Battery Test &amp; New-Energy: 150 kW, 100 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 100 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/energy-storage/nh-ess600-500-5.html
+- title（52）：NH-ESS600-500-5 600 V 500 A cell formation rectifier
+- description（158）：NH-ESS600-500-5 600 V 500 A cell formation rectifier: 300.0 kW, 600.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 500 A cell formation rectifier (NH-ESS600-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/energy-storage/nh-ess2-500-10.html
+- title（51）：NH-ESS2-500-10 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-10 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/energy-storage/nh-ess150-100-2.html
+- title（65）：NH-ESS150-100-2 15 kW 150 V / 100 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS150-100-2 15 kW 150 V / 100 A Battery Test &amp; New-Energy: 15 kW, 150 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：15 kW 150 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/energy-storage/nh-ess600-50-27.html
+- title（51）：NH-ESS600-50-27 600 V 50 A cell formation rectifier
+- description（155）：NH-ESS600-50-27 600 V 50 A cell formation rectifier: 30.0 kW, 600.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A cell formation rectifier (NH-ESS600-50-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess300-200.html
+- title（63）：NH-ESS300-200 60 kW 300 V / 200 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS300-200 60 kW 300 V / 200 A Battery Test &amp; New-Energy: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 kW 300 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/energy-storage/nh-ess500-100-2.html
+- title（65）：NH-ESS500-100-2 50 kW 500 V / 100 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS500-100-2 50 kW 500 V / 100 A Battery Test &amp; New-Energy: 50 kW, 500 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50 kW 500 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/energy-storage/nh-ess400-500-2.html
+- title（66）：NH-ESS400-500-2 200 kW 400 V / 500 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS400-500-2 200 kW 400 V / 500 A Battery Test &amp; New-Energy: 200 kW, 400 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 kW 400 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS400-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/energy-storage/nh-ess2000-0p01a.html
+- title（53）：NH-ESS2000-0.01A 2000 V 0.01 A cap charging rectifier
+- description（158）：NH-ESS2000-0.01A 2000 V 0.01 A cap charging rectifier: 0.02 kW, 2000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 0.01 A cap charging rectifier (NH-ESS2000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/energy-storage/nh-ess100-2000-8.html
+- title（43）：NH-ESS100-2000-8 100 V 2000 A PCS rectifier
+- description（150）：NH-ESS100-2000-8 100 V 2000 A PCS rectifier: 200.0 kW, 100.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 2000 A PCS rectifier (NH-ESS100-2000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-2000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/energy-storage/nh-ess2000-10ma.html
+- title（52）：NH-ESS2000-10mA 0.02 kW 2000 V / 0.01 A Battery Test
+- description（155）：NH-ESS2000-10mA 0.02 kW 2000 V / 0.01 A Battery Test: 0.02 kW, 2000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.02 kW 2000 V / 0.01 A Battery Test &amp; New-Energy Rectifiers (NH-ESS2000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess100-500.html
+- title（63）：NH-ESS100-500 50 kW 100 V / 500 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS100-500 50 kW 100 V / 500 A Battery Test &amp; New-Energy: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50 kW 100 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/energy-storage/nh-ess12-1500-7.html
+- title（54）：NH-ESS12-1500-7 12 V 1500 A battery charging rectifier
+- description（151）：NH-ESS12-1500-7 12 V 1500 A battery charging rectifier: 18.0 kW, 12.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：12 V 1500 A battery charging rectifier (NH-ESS12-1500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess600-50-8.html
+- title（48）：NH-ESS600-50-8 600 V 50 A pack testing rectifier
+- description（146）：NH-ESS600-50-8 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess500-50-5.html
+- title（50）：NH-ESS500-50-5 500 V 50 A cell formation rectifier
+- description（154）：NH-ESS500-50-5 500 V 50 A cell formation rectifier: 25.0 kW, 500.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 50 A cell formation rectifier (NH-ESS500-50-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-50-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/energy-storage/nh-ess1000-200.html
+- title（66）：NH-ESS1000-200 200 kW 1000 V / 200 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS1000-200 200 kW 1000 V / 200 A Battery Test &amp; New-Energy: 200 kW, 1000 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 kW 1000 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
+
+## /products/energy-storage/nh-ess200000-50ma.html
+- title（54）：NH-ESS200000-50mA 10 kW 200000 V / 0.05 A Battery Test
+- description（157）：NH-ESS200000-50mA 10 kW 200000 V / 0.05 A Battery Test: 10 kW, 200000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 200000 V / 0.05 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/energy-storage/nh-ess2-500-9.html
+- title（50）：NH-ESS2-500-9 2 V 500 A battery charging rectifier
+- description（146）：NH-ESS2-500-9 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/energy-storage/nh-ess150-800-3.html
+- title（48）：NH-ESS150-800-3 150 V 800 A EV modules rectifier
+- description（154）：NH-ESS150-800-3 150 V 800 A EV modules rectifier: 120.0 kW, 150.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 800 A EV modules rectifier (NH-ESS150-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/energy-storage/nh-ess200000-0p2a.html
+- title（55）：NH-ESS200000-0.2A 200000 V 0.2 A cap charging rectifier
+- description（153）：NH-ESS200000-0.2A 200000 V 0.2 A cap charging rectifier: 40.0 kW, 200000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200000 V 0.2 A cap charging rectifier (NH-ESS200000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/energy-storage/nh-ess600-50-4.html
+- title（48）：NH-ESS600-50-4 600 V 50 A pack testing rectifier
+- description（146）：NH-ESS600-50-4 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/energy-storage/nh-ess150-500.html
+- title（63）：NH-ESS150-500 75 kW 150 V / 500 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS150-500 75 kW 150 V / 500 A Battery Test &amp; New-Energy: 75 kW, 150 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：75 kW 150 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/energy-storage/nh-ess300-100.html
+- title（63）：NH-ESS300-100 30 kW 300 V / 100 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS300-100 30 kW 300 V / 100 A Battery Test &amp; New-Energy: 30 kW, 300 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：30 kW 300 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
+
+## /products/energy-storage/nh-ess200-300-4.html
+- title（50）：NH-ESS200-300-4 200 V 300 A pack testing rectifier
+- description（155）：NH-ESS200-300-4 200 V 300 A pack testing rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 300 A pack testing rectifier (NH-ESS200-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/energy-storage/nh-ess10000-10ma.html
+- title（53）：NH-ESS10000-10mA 0.1 kW 10000 V / 0.01 A Battery Test
+- description（156）：NH-ESS10000-10mA 0.1 kW 10000 V / 0.01 A Battery Test: 0.1 kW, 10000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.1 kW 10000 V / 0.01 A Battery Test &amp; New-Energy Rectifiers (NH-ESS10000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess10000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/energy-storage/nh-ess1000-200-6.html
+- title（57）：NH-ESS1000-200-6 1000 V 200 A supercap charging rectifier
+- description（152）：NH-ESS1000-200-6 1000 V 200 A supercap charging rectifier: 200.0 kW, 1000.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：1000 V 200 A supercap charging rectifier (NH-ESS1000-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess2000-0p5a.html
+- title（51）：NH-ESS2000-0.5A 2000 V 0.5 A cap charging rectifier
+- description（154）：NH-ESS2000-0.5A 2000 V 0.5 A cap charging rectifier: 1.0 kW, 2000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 0.5 A cap charging rectifier (NH-ESS2000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/energy-storage/nh-ess48-100-15.html
+- title（53）：NH-ESS48-100-15 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-15 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/energy-storage/nh-ess400-1500-6.html
+- title（56）：NH-ESS400-1500-6 400 V 1500 A solar simulators rectifier
+- description（155）：NH-ESS400-1500-6 400 V 1500 A solar simulators rectifier: 600.0 kW, 400.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 V 1500 A solar simulators rectifier (NH-ESS400-1500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-1500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/energy-storage/nh-ess1000-1000-2.html
+- title（54）：NH-ESS1000-1000-2 1000 kW 1000 V / 1000 A Battery Test
+- description（157）：NH-ESS1000-1000-2 1000 kW 1000 V / 1000 A Battery Test: 1000 kW, 1000 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 kW 1000 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess600-300-5.html
+- title（52）：NH-ESS600-300-5 600 V 300 A cell formation rectifier
+- description（158）：NH-ESS600-300-5 600 V 300 A cell formation rectifier: 180.0 kW, 600.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 300 A cell formation rectifier (NH-ESS600-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/energy-storage/nh-ess600-200.html
+- title（64）：NH-ESS600-200 120 kW 600 V / 200 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS600-200 120 kW 600 V / 200 A Battery Test &amp; New-Energy: 120 kW, 600 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：120 kW 600 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/energy-storage/nh-ess400-1000.html
+- title（66）：NH-ESS400-1000 400 kW 400 V / 1000 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS400-1000 400 kW 400 V / 1000 A Battery Test &amp; New-Energy: 400 kW, 400 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 400 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS400-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/energy-storage/nh-ess48-100-10.html
+- title（53）：NH-ESS48-100-10 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-10 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/energy-storage/nh-ess800-200-6.html
+- title（54）：NH-ESS800-200-6 800 V 200 A solar simulators rectifier
+- description（152）：NH-ESS800-200-6 800 V 200 A solar simulators rectifier: 160.0 kW, 800.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：800 V 200 A solar simulators rectifier (NH-ESS800-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess400-800-2.html
+- title（48）：NH-ESS400-800-2 400 V 800 A PV testing rectifier
+- description（154）：NH-ESS400-800-2 400 V 800 A PV testing rectifier: 320.0 kW, 400.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 800 A PV testing rectifier (NH-ESS400-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/energy-storage/page-5.html
+- title（62）：Battery Test &amp; New-Energy Rectifiers — p.5 | Nenghua Power
+- description（158）：Page 5. Formation and pack testing, supercapacitor and capacitor charging, PV module flash testing, PCS and charger-module supply with regeneration. Pre-confi
+- h1：Battery Test &amp; New-Energy Rectifiers - page 5
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1614；图片：3
-
-## /news/case/case-battery-6327-7668.html
-- title（49）：72 V 2,000 A plating rectifier for heat treatment
-- description（110）：72 V 2,000 A plating rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 2,000 A plating rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6327-7668.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-plating-0894-1464.html
-- title（62）：plating: hydraulic rod hard chrome, 38 12-pulse(energy saving)
-- description（150）：hardware electroplating a capacity ramp-up — hydraulic rod hard chrome (energy cost sensitive): 3,200 A at 12 V (50 kW single cabinet) for a 798 dm² l
-- h1：plating: hydraulic rod hard chrome, 38 12-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0894-1464.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1106；图片：3
-
-## /news/case/case-battery-6638-3506.html
-- title（51）：800 V 80 A high-voltage rectifier for cable testing
-- description（112）：800 V 80 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：800 V 80 A high-voltage rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6638-3506.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-plating-3721-7004.html
-- title（58）：150 A 15 V pulse for diamond wheel plating: retrofit notes
-- description（138）：diamond wheel plating: 150 A 15 V pulse for diamond wheel plating: retrofit notes. 1,100 A at 12 V DC (15 kW cabinet), sized at 1–3 A/dm².
-- h1：150 A 15 V pulse for diamond wheel plating: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3721-7004.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1074；图片：3
-
-## /news/case/case-ec-4689-9908.html
-- title（51）：72 V 300 A smart rectifier for wastewater treatment
-- description（112）：72 V 300 A smart rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 300 A smart rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-4689-9908.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：848；图片：3
-
-## /news/case/case-battery-4933-6633.html
-- title（54）：72 V 2,000 A water-cooled rectifier for heat treatment
-- description（115）：72 V 2,000 A water-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 2,000 A water-cooled rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4933-6633.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
-
-## /news/case/case-battery-0825-2709.html
-- title（59）：battery formation: storage pack cycling 6-pulse(shock load)
-- description（150）：battery formation and cycling a single-tank addition — storage pack cycling (high-current shock loads): 320 A at 300 V (100 kW single cabinet) for a 3
-- h1：battery formation: storage pack cycling 6-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0825-2709.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1087；图片：3
-
-## /news/case/case-anodizing-4816-1204.html
-- title（58）：15V 1,000A water-cooled rectifier - Rectifier Power Supply
-- description（94）：15V 1,000A water-cooled rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：15V 1,000A water-cooled rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4816-1204.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/case/case-battery-0342-4168.html
-- title（55）：battery formation: lithium module 12-pulse (multi-tank)
-- description（149）：battery formation and cycling a capacity ramp-up — lithium module testing (multi-tank parallel line): 350 A at 300 V (100 kW single cabinet) for a 42
-- h1：battery formation: lithium module 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0342-4168.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1095；图片：3
-
-## /news/case/case-alu-0005-4105.html
-- title（62）：Al smelting: 400 kA large prebake cells, 36 (40,000 A / 900 V)
-- description（150）：aluminium smelting a single-tank addition — 400 kA large prebake cells: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load
-- h1：Al smelting: 400 kA large prebake cells, 36 (40,000 A / 900 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0005-4105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1108；图片：3
-
-## /news/case/case-battery-4602-517.html
-- title（46）：24 V 500 A smart rectifier for electrodialysis
-- description（107）：24 V 500 A smart rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 500 A smart rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4602-517.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/case/case-ec-5386-5220.html
-- title（52）：24 V 20 A modular rectifier for wastewater treatment
-- description（113）：24 V 20 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 20 A modular rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-5386-5220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
-
-## /news/case/case-battery-2697-270.html
-- title（62）：400 A 250 V IGBT water-cooled for e-coat lines: retrofit notes
-- description（123）：electrophoretic coating: 400 A 250 V IGBT water-cooled for e-coat lines: retrofit notes. 380 A at 300 V DC (150 kW cabinet)
-- h1：400 A 250 V IGBT water-cooled for e-coat lines: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2697-270.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1054；图片：3
-
-## /news/case/case-cu-0138-3729.html
-- title（61）：Cu/Zn electrowinning: zinc electrowinning 12-pulse (retrofit)
-- description（150）：copper and zinc electrowinning a capacity ramp-up — zinc electrowinning plant (legacy rectifier retrofit): 14,500 A at 200 V (1000 kW × 3 cabinets (3,
-- h1：Cu/Zn electrowinning: zinc electrowinning 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0138-3729.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1097；图片：3
-
-## /news/case/case-ec-0204-7591.html
-- title（62）：electrocoagulation: textile wastewater, 450 12-pulse(retrofit)
-- description（150）：electrochemical water treatment a full-line retrofit — textile wastewater (legacy rectifier retrofit): 7,500 A at 60 V (500 kW single cabinet) for a 3
-- h1：electrocoagulation: textile wastewater, 450 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0204-7591.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1071；图片：3
-
-## /news/case/case-battery-6788-1778.html
-- title（38）：24 V 100 A DC rectifier for capacitors
-- description（99）：24 V 100 A DC rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 100 A DC rectifier for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6788-1778.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
-
-## /news/case/case-pcb-0540-8816.html
-- title（59）：PCB plating: through-hole panel plating 12-pulse(24/7 duty)
-- description（150）：PCB copper plating a full-line retrofit — through-hole panel plating (24 h continuous duty): 4,600 A at 18 V (100 kW single cabinet) for a 1300 dm² lo
-- h1：PCB plating: through-hole panel plating 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0540-8816.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1079；图片：3
-
-## /news/case/case-battery-6501-4379.html
-- title（48）：110 V 50 A battery charger for charging stations
-- description（109）：110 V 50 A battery charger for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 50 A battery charger for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6501-4379.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-battery-4205-6291.html
-- title（52）：24 V 500 A thyristor rectifier for induction heating
-- description（113）：24 V 500 A thyristor rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 500 A thyristor rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4205-6291.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-battery-6424-8153.html
-- title（48）：48 V 150 A battery charger for charging stations
-- description（109）：48 V 150 A battery charger for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 150 A battery charger for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6424-8153.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-foil-3750-7546.html
-- title（49）：20000 A 15 V SCR phase-control for copper foil #3
-- description（140）：copper foil electrodeposition: 20000 A 15 V SCR phase-control for copper foil #3. 13,200 A at 6 V DC (100 kW cabinet), sized at 30–50 A/dm².
-- h1：20000 A 15 V SCR phase-control for copper foil #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-3750-7546.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
-
-## /news/case/case-plating-2963-1190.html
-- title（60）：3000 A 20 V high-frequency switching for electropolishing #3
-- description（139）：electropolishing: 3000 A 20 V high-frequency switching for electropolishing #3. 52,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V high-frequency switching for electropolishing #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2963-1190.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1059；图片：3
-
-## /news/case/case-pcb-0670-3577.html
-- title（62）：PCB plating: flexible circuit reel-to-reel 12-pulse (new line)
-- description（150）：PCB copper plating a capacity ramp-up — flexible circuit reel-to-reel (first commissioning of a new line): 5,000 A at 18 V (100 kW single cabinet) for
-- h1：PCB plating: flexible circuit reel-to-reel 12-pulse (new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0670-3577.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
-
-## /news/case/case-battery-5213-6598.html
-- title（54）：36 V 150 A three-phase rectifier for charging stations
-- description（115）：36 V 150 A three-phase rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 150 A three-phase rectifier for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5213-6598.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-h2-0884-7693.html
-- title（62）：H2 electrolysis: industrial by-product 12-pulse(energy saving)
-- description（150）：water electrolysis for hydrogen a full-line retrofit — industrial by-product hydrogen upgrading (energy cost sensitive): 6,000 A at 300 V (1000 kW × 2
-- h1：H2 electrolysis: industrial by-product 12-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0884-7693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1120；图片：3
-
-## /news/case/case-battery-4590-2683.html
-- title（43）：24 V 30 A smart rectifier for photovoltaics
-- description（104）：24 V 30 A smart rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 30 A smart rectifier for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4590-2683.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
-
-## /news/case/case-pcb-6868-1818.html
-- title（44）：72 V 30 A DC rectifier for PCB manufacturing
-- description（105）：72 V 30 A DC rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 30 A DC rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-6868-1818.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-anodizing-3017-698.html
-- title（56）：3000 A 20 V SCR phase-control for electrolytic colouring
-- description（141）：electrolytic colouring: 3000 A 20 V SCR phase-control for electrolytic colouring. 1,400 A at 18 V DC (30 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：3000 A 20 V SCR phase-control for electrolytic colouring
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3017-698.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1067；图片：3
-
-## /news/case/case-plating-6183-9848.html
-- title（56）：12 V 800 A plating rectifier for metal surface finishing
-- description（117）：12 V 800 A plating rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 800 A plating rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-6183-9848.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-plating-5410-3425.html
-- title（46）：36 V 20 A modular rectifier for electroplating
-- description（107）：36 V 20 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 20 A modular rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5410-3425.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-pcb-2018-7327.html
-- title（60）：500 A 12 V IGBT water-cooled for PCB plating: retrofit notes
-- description（150）：PCB plating: 500 A 12 V IGBT water-cooled for PCB plating: retrofit notes. 2,200 A at 18 V DC (50 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² i
-- h1：500 A 12 V IGBT water-cooled for PCB plating: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-2018-7327.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1109；图片：3
-
-## /news/case/case-foil-0949-4139.html
-- title（56）：copper foil: lithium battery foil 6-pulse(energy saving)
-- description（150）：copper foil electrodeposition a single-tank addition — lithium battery foil machines (energy cost sensitive): 8,500 A at 6 V (50 kW single cabinet) fo
-- h1：copper foil: lithium battery foil 6-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0949-4139.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1109；图片：3
-
-## /news/case/case-battery-0577-8175.html
-- title（61）：battery formation: lead-acid formation, 30 6-pulse(24/7 duty)
-- description（150）：battery formation and cycling a single-tank addition — lead-acid formation (24 h continuous duty): 100 A at 300 V (30 kW single cabinet) for a 31 通道 l
-- h1：battery formation: lead-acid formation, 30 6-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0577-8175.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1095；图片：3
-
-## /news/case/case-anodizing-5963-3578.html
-- title（54）：6 V 800 A electrolysis rectifier for aluminium profile
-- description（125）：6 V 800 A electrolysis rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：6 V 800 A electrolysis rectifier for aluminium profile
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5963-3578.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/case/case-battery-6812-6896.html
-- title（43）：36 V 200 A DC rectifier for electrodialysis
-- description（104）：36 V 200 A DC rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 200 A DC rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6812-6896.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/case/case-h2-0282-1901.html
-- title（55）：H2 electrolysis: on-site hydrogen 12-pulse (multi-tank)
-- description（150）：water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (multi-tank parallel line): 6,000 A at 300 V (1000 kW × 2
-- h1：H2 electrolysis: on-site hydrogen 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0282-1901.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1096；图片：3
-
-## /news/case/case-battery-3557-4241.html
-- title（59）：40 A 600 V modular for magnetron sputtering: retrofit notes
-- description（146）：magnetron sputtering: 40 A 600 V modular for magnetron sputtering: retrofit notes. 160 A at 300 V DC (50 kW cabinet), sized at 5–100 A per target.
-- h1：40 A 600 V modular for magnetron sputtering: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3557-4241.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1086；图片：3
-
-## /news/case/case-h2-0643-272.html
-- title（52）：H2 electrolysis: on-site hydrogen 6-pulse (new line)
-- description（150）：water electrolysis for hydrogen an efficiency replacement — on-site hydrogen at refuelling stations (first commissioning of a new line): 12,000 A at 3
-- h1：H2 electrolysis: on-site hydrogen 6-pulse (new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0643-272.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1119；图片：3
-
-## /news/case/case-chlor-0631-6470.html
-- title（61）：chlor-alkali: chlor-alkali debottlenecking 6-pulse (new line)
-- description（150）：chlor-alkali electrolysis an efficiency replacement — chlor-alkali debottlenecking (first commissioning of a new line): 13,500 A at 400 V (1000 kW × 6
-- h1：chlor-alkali: chlor-alkali debottlenecking 6-pulse (new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0631-6470.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1097；图片：3
-
-## /news/case/case-anodizing-5919-8437.html
-- title（42）：110 V 200 A pulsed rectifier for anodising
-- description（103）：110 V 200 A pulsed rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 200 A pulsed rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5919-8437.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/case/case-plating-4516-215.html
-- title（60）：110 V 800 A high-power rectifier for metal surface finishing
-- description（121）：110 V 800 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 800 A high-power rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4516-215.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-cu-5879-7534.html
-- title（43）：72 V 30 A pulsed rectifier for electrolysis
-- description（104）：72 V 30 A pulsed rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 30 A pulsed rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-5879-7534.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
-
-## /news/case/case-cu-0376-3696.html
-- title（61）：Cu/Zn electrowinning: zinc electrowinning 12-pulse(acid mist)
-- description（150）：copper and zinc electrowinning a full-line retrofit — zinc electrowinning plant (humid acid-mist plant): 35,300 A at 200 V (1000 kW × 8 cabinets (8,00
-- h1：Cu/Zn electrowinning: zinc electrowinning 12-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0376-3696.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1105；图片：3
-
-## /news/case/case-foil-0588-7599.html
-- title（53）：copper foil: lithium battery foil 12-pulse(24/7 duty)
-- description（150）：copper foil electrodeposition a full-line retrofit — lithium battery foil machines (24 h continuous duty): 14,200 A at 6 V (100 kW single cabinet) for
-- h1：copper foil: lithium battery foil 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0588-7599.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1105；图片：3
-
-## /news/case/case-foil-0838-7210.html
-- title（61）：copper foil: carrier and blackened foil 12-pulse (shock load)
-- description（149）：copper foil electrodeposition a capacity ramp-up — carrier and blackened foil (high-current shock loads): 4,200 A at 6 V (30 kW single cabinet) for a
-- h1：copper foil: carrier and blackened foil 12-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0838-7210.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1102；图片：3
-
-## /news/case/case-battery-5179-2233.html
-- title（54）：12 V 500 A three-phase rectifier for battery formation
-- description（115）：12 V 500 A three-phase rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 500 A three-phase rectifier for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5179-2233.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-alu-0729-5684.html
-- title（61）：Al smelting: smelter capacity-replacement 6-pulse(shock load)
-- description（150）：aluminium smelting a single-tank addition — smelter capacity-replacement projects (high-current shock loads): 40,000 A at 900 V (1000 kW × 36 cabinets
-- h1：Al smelting: smelter capacity-replacement 6-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0729-5684.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1108；图片：3
-
-## /news/case/case-alu-0243-1329.html
-- title（61）：Al smelting: 200 kA prebake series, 22 MW 6-pulse(multi-tank)
-- description（150）：aluminium smelting an efficiency replacement — 200 kA prebake series (multi-tank parallel line): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW i
-- h1：Al smelting: 200 kA prebake series, 22 MW 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0243-1329.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1107；图片：3
-
-## /news/case/case-battery-6373-3949.html
-- title（47）：12 V 50 A battery charger for electric vehicles
-- description（108）：12 V 50 A battery charger for electric vehicles: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 50 A battery charger for electric vehicles
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6373-3949.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
-
-## /news/case/case-cu-6324-3211.html
-- title（52）：72 V 1,500 A electrolysis rectifier for electrolysis
-- description（113）：72 V 1,500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 1,500 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6324-3211.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-ec-0335-3274.html
-- title（62）：electrocoagulation: oily wastewater, 96 kW 6-pulse(multi-tank)
-- description（149）：electrochemical water treatment an efficiency replacement — oily wastewater (multi-tank parallel line): 1,600 A at 60 V (100 kW single cabinet) for a
-- h1：electrocoagulation: oily wastewater, 96 kW 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0335-3274.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1084；图片：3
-
-## /news/case/case-chlor-0754-6498.html
-- title（55）：chlor-alkali: by-product hydrogen 12-pulse (shock load)
-- description（149）：chlor-alkali electrolysis a capacity ramp-up — by-product hydrogen recovery (high-current shock loads): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000
-- h1：chlor-alkali: by-product hydrogen 12-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0754-6498.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1088；图片：3
-
-## /news/case/case-battery-6895-6081.html
-- title（42）：110 V 30 A DC rectifier for heat treatment
-- description（103）：110 V 30 A DC rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 30 A DC rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6895-6081.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-pcb-5584-7087.html
-- title（52）：24 V 30 A stabilised rectifier for PCB manufacturing
-- description（113）：24 V 30 A stabilised rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 30 A stabilised rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-5584-7087.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：870；图片：3
-
-## /news/case/case-battery-0701-7385.html
-- title（59）：battery formation: lithium module testing 6-pulse(new line)
-- description（150）：battery formation and cycling a single-tank addition — lithium module testing (first commissioning of a new line): 210 A at 300 V (75 kW single cabine
-- h1：battery formation: lithium module testing 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0701-7385.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1150；图片：3
-
-## /news/case/case-battery-4101-6766.html
-- title（58）：110 V 100 A high-frequency rectifier for battery formation
-- description（119）：110 V 100 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 100 A high-frequency rectifier for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4101-6766.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：871；图片：3
-
-## /news/case/case-anodizing-4835-637.html
-- title（53）：24V 800A water-cooled rectifier for aluminium profile
-- description（124）：24V 800A water-cooled rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：24V 800A water-cooled rectifier for aluminium profile
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4835-637.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
-
-## /news/case/case-plating-6848-1430.html
-- title（47）：60 V 100 A plating rectifier for electroplating
-- description（108）：60 V 100 A plating rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 100 A plating rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-6848-1430.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/case/case-plating-0176-1459.html
-- title（58）：plating: fastener barrel plating, 34 kW 12-pulse(retrofit)
-- description（150）：hardware electroplating a full-line retrofit — fastener barrel plating (legacy rectifier retrofit): 2,800 A at 12 V (30 kW single cabinet) for a 692 d
-- h1：plating: fastener barrel plating, 34 kW 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0176-1459.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1122；图片：3
-
-## /news/case/case-battery-5408-3730.html
-- title（46）：24 V 500 A modular rectifier for cable testing
-- description（107）：24 V 500 A modular rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 500 A modular rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5408-3730.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-plating-5949-7826.html
-- title（42）：380 V 30 A pulsed rectifier for laboratory
-- description（103）：380 V 30 A pulsed rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 30 A pulsed rectifier for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5949-7826.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：847；图片：3
-
-## /news/case/case-battery-5242-4884.html
-- title（54）：48 V 300 A three-phase rectifier for battery formation
-- description（115）：48 V 300 A three-phase rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 300 A three-phase rectifier for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5242-4884.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-h2-0286-8525.html
-- title（60）：H2 electrolysis: industrial by-product 12-pulse (multi-tank)
-- description（149）：water electrolysis for hydrogen a capacity ramp-up — industrial by-product hydrogen upgrading (multi-tank parallel line): 6,000 A at 300 V (1000 kW ×
-- h1：H2 electrolysis: industrial by-product 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0286-8525.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1104；图片：3
-
-## /news/case/case-anodizing-0796-5686.html
-- title（61）：anodising: hard anodising, 3 kW retrofit 12-pulse(shock load)
-- description（150）：aluminium anodising a full-line retrofit — hard anodising (high-current shock loads): 150 A at 18 V (5 kW single cabinet) for a 102 dm² load at 1.5, w
-- h1：anodising: hard anodising, 3 kW retrofit 12-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0796-5686.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1083；图片：3
-
-## /news/case/case-battery-5655-1956.html
-- title（48）：60 V 300 A stabilised rectifier for rail transit
-- description（109）：60 V 300 A stabilised rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 300 A stabilised rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5655-1956.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-battery-6420-1695.html
-- title（44）：48 V 100 A battery charger for photovoltaics
-- description（105）：48 V 100 A battery charger for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 100 A battery charger for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6420-1695.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
-
-## /news/case/case-cu-0141-6670.html
-- title（54）：Cu/Zn electrowinning: precious-metal 6-pulse(retrofit)
-- description（150）：copper and zinc electrowinning a single-tank addition — precious-metal electrorefining (legacy rectifier retrofit): 21,100 A at 200 V (1000 kW × 5 cab
-- h1：Cu/Zn electrowinning: precious-metal 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0141-6670.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1097；图片：3
-
-## /news/case/case-battery-6093-2690.html
-- title（54）：48 V 3,000 A electrolysis rectifier for graphitisation
-- description（115）：48 V 3,000 A electrolysis rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 3,000 A electrolysis rectifier for graphitisation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6093-2690.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
-
-## /news/case/case-foil-0829-834.html
-- title（53）：copper foil: lithium battery foil 6-pulse(shock load)
-- description（150）：copper foil electrodeposition a single-tank addition — lithium battery foil machines (high-current shock loads): 10,900 A at 6 V (75 kW single cabinet
-- h1：copper foil: lithium battery foil 6-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0829-834.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1109；图片：3
-
-## /news/case/case-plating-0774-9563.html
-- title（60）：plating: hydraulic rod hard chrome, 108 12-pulse(shock load)
-- description（149）：hardware electroplating a capacity ramp-up — hydraulic rod hard chrome (high-current shock loads): 9,000 A at 12 V (100 kW single cabinet) for a 2238
-- h1：plating: hydraulic rod hard chrome, 108 12-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0774-9563.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1106；图片：3
-
-## /news/case/case-anodizing-0441-4476.html
-- title（62）：anodising: colour anodising, 45 kW new tank 6-pulse(acid mist)
-- description（150）：aluminium anodising a single-tank addition — colour anodising (humid acid-mist plant): 2,500 A at 18 V (50 kW single cabinet) for a 1667 dm² load at 1
-- h1：anodising: colour anodising, 45 kW new tank 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0441-4476.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1085；图片：3
-
-## /news/case/case-plating-3070-9078.html
-- title（55）：600 A 24 V pulse for electrolytic stripping: throughput
-- description（125）：electrolytic stripping: 600 A 24 V pulse for electrolytic stripping: throughput ramp-up. 18,900 A at 12 V DC (300 kW cabinet)
-- h1：600 A 24 V pulse for electrolytic stripping: throughput
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3070-9078.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1043；图片：3
-
-## /news/case/case-battery-5146-1757.html
-- title（45）：380 V 50 A air-cooled rectifier for DC panels
-- description（106）：380 V 50 A air-cooled rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 50 A air-cooled rectifier for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5146-1757.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：889；图片：3
-
-## /news/case/case-plating-0056-5971.html
-- title（58）：plating: fastener barrel plating, 102 kW retrofit 12-pulse
-- description（150）：hardware electroplating a full-line retrofit — fastener barrel plating: 8,500 A at 12 V (100 kW single cabinet) for a 2132 dm² load at 4.0, with proce
-- h1：plating: fastener barrel plating, 102 kW retrofit 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0056-5971.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1106；图片：3
-
-## /news/case/case-battery-4344-9610.html
-- title（51）：380 V 100 A thyristor rectifier for electrodialysis
-- description（112）：380 V 100 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 100 A thyristor rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4344-9610.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-battery-4606-7573.html
-- title（39）：36 V 20 A smart rectifier for DC panels
-- description（100）：36 V 20 A smart rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 20 A smart rectifier for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4606-7573.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：876；图片：3
-
-## /news/case/case-battery-5761-2890.html
-- title（41）：12 V 20 A pulsed rectifier for capacitors
-- description（102）：12 V 20 A pulsed rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 20 A pulsed rectifier for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5761-2890.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-cu-3096-4401.html
-- title（56）：8000 A 300 V SCR phase-control for copper EW: throughput
-- description（130）：copper electrowinning: 8000 A 300 V SCR phase-control for copper EW: throughput ramp-up. 47,900 A at 200 V DC (1000 kW x 10 units)
-- h1：8000 A 300 V SCR phase-control for copper EW: throughput
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-3096-4401.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1074；图片：3
-
-## /news/case/case-chlor-6172-8754.html
-- title（46）：6 V 1,500 A plating rectifier for chlor-alkali
-- description（107）：6 V 1,500 A plating rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
-- h1：6 V 1,500 A plating rectifier for chlor-alkali
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-6172-8754.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-anodizing-5015-7856.html
-- title（45）：36 V 150 A air-cooled rectifier for anodising
-- description（106）：36 V 150 A air-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 150 A air-cooled rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5015-7856.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/case/case-anodizing-5806-112.html
-- title（41）：24 V 500 A pulsed rectifier for anodising
-- description（102）：24 V 500 A pulsed rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 500 A pulsed rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5806-112.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/case/case-battery-6782-289.html
-- title（62）：12 V 500 A DC rectifier for DC panels - Rectifier Power Supply
-- description（98）：12 V 500 A DC rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 500 A DC rectifier for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6782-289.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：878；图片：3
-
-## /news/case/case-plating-4004-8395.html
-- title（62）：36 V 50 A high-frequency rectifier for metal surface finishing
-- description（123）：36 V 50 A high-frequency rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 50 A high-frequency rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4004-8395.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-battery-2626-1156.html
-- title（56）：500 A 100 V high-frequency switching for pack testing #5
-- description（150）：battery pack testing: 500 A 100 V high-frequency switching for pack testing #5. 360 A at 300 V DC (100 kW cabinet), sized at 0.5–2 C charge and discha
-- h1：500 A 100 V high-frequency switching for pack testing #5
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2626-1156.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1083；图片：3
-
-## /news/case/case-battery-5789-5944.html
-- title（41）：24 V 20 A pulsed rectifier for capacitors
-- description（102）：24 V 20 A pulsed rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 20 A pulsed rectifier for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5789-5944.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-cu-0014-6002.html
-- title（61）：Cu/Zn electrowinning: copper tankhouse, 9 MW ramp-up 12-pulse
-- description（150）：copper and zinc electrowinning a capacity ramp-up — copper tankhouse: 43,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 138 m² load a
-- h1：Cu/Zn electrowinning: copper tankhouse, 9 MW ramp-up 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0014-6002.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1106；图片：3
-
-## /news/case/case-cu-5021-7437.html
-- title（47）：48 V 20 A air-cooled rectifier for electrolysis
-- description（108）：48 V 20 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 20 A air-cooled rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-5021-7437.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：873；图片：3
-
-## /news/case/case-cu-0378-3696.html
-- title（62）：Cu/Zn electrowinning: zinc electrowinning 12-pulse (acid mist)
-- description（149）：copper and zinc electrowinning a capacity ramp-up — zinc electrowinning plant (humid acid-mist plant): 39,700 A at 200 V (1000 kW × 8 cabinets (8,000
-- h1：Cu/Zn electrowinning: zinc electrowinning 12-pulse (acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0378-3696.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1099；图片：3
-
-## /news/case/case-alu-0731-5684.html
-- title（62）：Al smelting: smelter capacity-replacement 6-pulse (shock load)
-- description（150）：aluminium smelting an efficiency replacement — smelter capacity-replacement projects (high-current shock loads): 24,000 A at 900 V (1000 kW × 22 cabin
-- h1：Al smelting: smelter capacity-replacement 6-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0731-5684.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1125；图片：3
-
-## /news/case/case-plating-0177-1459.html
-- title（61）：plating: fastener barrel plating, 35 kW new 6-pulse(retrofit)
-- description（150）：hardware electroplating a single-tank addition — fastener barrel plating (legacy rectifier retrofit): 2,900 A at 12 V (50 kW single cabinet) for a 729
-- h1：plating: fastener barrel plating, 35 kW new 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0177-1459.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1084；图片：3
-
-## /news/case/case-battery-2691-7666.html
-- title（53）：400 A 250 V high-frequency switching for e-coat lines
-- description（150）：electrophoretic coating: 400 A 250 V high-frequency switching for e-coat lines. 300 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
-- h1：400 A 250 V high-frequency switching for e-coat lines
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2691-7666.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1062；图片：3
-
-## /news/case/case-pcb-0662-4928.html
-- title（62）：PCB plating: through-hole panel plating, 72 12-pulse(new line)
-- description（150）：PCB copper plating a capacity ramp-up — through-hole panel plating (first commissioning of a new line): 4,000 A at 18 V (75 kW single cabinet) for a 1
-- h1：PCB plating: through-hole panel plating, 72 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0662-4928.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1113；图片：3
-
-## /news/case/case-chlor-0264-5116.html
-- title（60）：chlor-alkali: membrane caustic plant, 4 12-pulse(multi-tank)
-- description（150）：chlor-alkali electrolysis a full-line retrofit — membrane caustic plant (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW i
-- h1：chlor-alkali: membrane caustic plant, 4 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0264-5116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1088；图片：3
-
-## /news/case/case-alu-0121-5446.html
-- title（59）：Al smelting: 200 kA prebake series, 36 MW 6-pulse(retrofit)
-- description（149）：aluminium smelting a single-tank addition — 200 kA prebake series (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in
-- h1：Al smelting: 200 kA prebake series, 36 MW 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0121-5446.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1121；图片：3
-
-## /news/case/case-battery-0705-4087.html
-- title（61）：battery formation: storage pack cycling, 78 6-pulse(new line)
-- description（150）：battery formation and cycling a single-tank addition — storage pack cycling (first commissioning of a new line): 260 A at 300 V (100 kW single cabinet
-- h1：battery formation: storage pack cycling, 78 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0705-4087.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1104；图片：3
-
-## /news/case/case-battery-6611-6946.html
-- title（51）：800 V 20 A high-voltage rectifier for cable testing
-- description（112）：800 V 20 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：800 V 20 A high-voltage rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6611-6946.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-ec-0089-9677.html
-- title（62）：electrocoagulation: heavy-metal wastewater, 408 kW new 6-pulse
-- description（149）：electrochemical water treatment a single-tank addition — heavy-metal wastewater: 6,800 A at 60 V (500 kW single cabinet) for a 3393 dm² load at 20.0,
-- h1：electrocoagulation: heavy-metal wastewater, 408 kW new 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0089-9677.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1087；图片：3
-
-## /news/case/case-anodizing-0672-3341.html
-- title（61）：anodising: architectural profile anodising 12-pulse(new line)
-- description（150）：aluminium anodising a full-line retrofit — architectural profile anodising (first commissioning of a new line): 620 A at 18 V (15 kW single cabinet) f
-- h1：anodising: architectural profile anodising 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0672-3341.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1086；图片：3
-
-## /news/case/case-plating-3079-6569.html
-- title（49）：1000 A 12 V IGBT water-cooled for metal stripping
-- description（131）：electrolytic stripping: 1000 A 12 V IGBT water-cooled for metal stripping. 2,000 A at 12 V DC (30 kW cabinet), sized at 3–10 A/dm².
-- h1：1000 A 12 V IGBT water-cooled for metal stripping
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3079-6569.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1063；图片：3
-
-## /news/case/case-anodizing-0558-4730.html
-- title（60）：anodising: hard anodising, 29 kW ramp-up 12-pulse(24/7 duty)
-- description（150）：aluminium anodising a capacity ramp-up — hard anodising (24 h continuous duty): 1,600 A at 18 V (30 kW single cabinet) for a 1096 dm² load at 1.5, wit
-- h1：anodising: hard anodising, 29 kW ramp-up 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0558-4730.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1078；图片：3
-
-## /news/case/case-cu-6115-8696.html
-- title（52）：60 V 3,000 A electrolysis rectifier for electrolysis
-- description（113）：60 V 3,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 3,000 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6115-8696.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-cu-0372-9131.html
-- title（61）：Cu/Zn electrowinning: copper tankhouse, 5 12-pulse(acid mist)
-- description（150）：copper and zinc electrowinning a full-line retrofit — copper tankhouse (humid acid-mist plant): 26,500 A at 200 V (1000 kW × 6 cabinets (6,000 kW in t
-- h1：Cu/Zn electrowinning: copper tankhouse, 5 12-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0372-9131.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1092；图片：3
-
-## /news/case/case-battery-4640-1937.html
-- title（40）：48 V 100 A smart rectifier for DC panels
-- description（101）：48 V 100 A smart rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 100 A smart rectifier for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4640-1937.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：876；图片：3
-
-## /news/case/case-anodizing-0435-3445.html
-- title（62）：anodising: architectural profile anodising 6-pulse (acid mist)
-- description（149）：aluminium anodising an efficiency replacement — architectural profile anodising (humid acid-mist plant): 2,200 A at 18 V (50 kW single cabinet) for a
-- h1：anodising: architectural profile anodising 6-pulse (acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0435-3445.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1066；图片：3
-
-## /news/case/case-h2-0277-7386.html
-- title（51）：H2 electrolysis: green hydrogen 6-pulse(multi-tank)
-- description（150）：water electrolysis for hydrogen a single-tank addition — green hydrogen demonstration (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabin
-- h1：H2 electrolysis: green hydrogen 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0277-7386.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1082；图片：3
-
-## /news/case/case-alu-0130-2604.html
-- title（61）：Al smelting: smelter capacity-replacement 12-pulse (retrofit)
-- description（150）：aluminium smelting a capacity ramp-up — smelter capacity-replacement projects (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (2
-- h1：Al smelting: smelter capacity-replacement 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0130-2604.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1085；图片：3
-
-## /news/case/case-anodizing-5822-3671.html
-- title（41）：36 V 150 A pulsed rectifier for anodising
-- description（102）：36 V 150 A pulsed rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 150 A pulsed rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5822-3671.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/case/case-anodizing-3831-1856.html
-- title（54）：5000 A 24 V IGBT water-cooled for profile anodising #2
-- description（144）：aluminium profile anodising: 5000 A 24 V IGBT water-cooled for profile anodising #2. 1,000 A at 18 V DC (20 kW cabinet), sized at 1.2–1.8 A/dm².
-- h1：5000 A 24 V IGBT water-cooled for profile anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3831-1856.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
-
-## /news/case/case-plating-2127-7359.html
-- title（49）：500 A 12 V IGBT water-cooled for hardware plating
-- description（150）：hardware plating: 500 A 12 V IGBT water-cooled for hardware plating. 1,400 A at 12 V DC (20 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chrome
-- h1：500 A 12 V IGBT water-cooled for hardware plating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2127-7359.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1085；图片：3
-
-## /news/case/case-battery-0457-7365.html
-- title（62）：battery formation: lead-acid formation, 102 6-pulse(acid mist)
-- description（150）：battery formation and cycling a single-tank addition — lead-acid formation (humid acid-mist plant): 340 A at 300 V (100 kW single cabinet) for a 55 通道
-- h1：battery formation: lead-acid formation, 102 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0457-7365.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
-
-## /news/case/case-plating-5051-1810.html
-- title（50）：60 V 150 A air-cooled rectifier for electroplating
-- description（111）：60 V 150 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 150 A air-cooled rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5051-1810.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-h2-0162-5369.html
-- title（53）：H2 electrolysis: on-site hydrogen 12-pulse (retrofit)
-- description（149）：water electrolysis for hydrogen a capacity ramp-up — on-site hydrogen at refuelling stations (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW ×
-- h1：H2 electrolysis: on-site hydrogen 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0162-5369.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1096；图片：3
-
-## /news/case/case-ec-0095-2617.html
-- title（62）：electrocoagulation: oily wastewater, 432 kW efficiency 6-pulse
-- description（150）：electrochemical water treatment an efficiency replacement — oily wastewater: 7,200 A at 60 V (500 kW single cabinet) for a 3615 dm² load at 20.0, with
-- h1：electrocoagulation: oily wastewater, 432 kW efficiency 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0095-2617.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1071；图片：3
-
-## /news/case/case-battery-2766-7903.html
-- title（62）：100 A 200 V pulse for electrodialysis: line upgrade experience
-- description（142）：electrodialysis: 100 A 200 V pulse for electrodialysis: line upgrade experience. 380 A at 300 V DC (150 kW cabinet), sized at 100–800 A stack.
-- h1：100 A 200 V pulse for electrodialysis: line upgrade experience
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2766-7903.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1066；图片：3
-
-## /news/case/case-battery-3475-3625.html
-- title（56）：25000 A 80 V IGBT water-cooled for graphitising furnaces
-- description（146）：graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces. 300 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
-- h1：25000 A 80 V IGBT water-cooled for graphitising furnaces
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3475-3625.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1049；图片：3
-
-## /news/case/case-battery-4597-8196.html
-- title（41）：24 V 150 A smart rectifier for capacitors
-- description（102）：24 V 150 A smart rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 150 A smart rectifier for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4597-8196.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/case/case-foil-0349-3490.html
-- title（53）：copper foil: lithium battery foil 6-pulse(multi-tank)
-- description（150）：copper foil electrodeposition a single-tank addition — lithium battery foil machines (multi-tank parallel line): 20,500 A at 6 V (150 kW single cabine
-- h1：copper foil: lithium battery foil 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0349-3490.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1107；图片：3
-
-## /news/case/case-ec-2915-7013.html
-- title（55）：200 A 48 V pulse for electrocoagulation: retrofit notes
-- description（120）：electrocoagulation wastewater: 200 A 48 V pulse for electrocoagulation: retrofit notes. 670 A at 60 V DC (50 kW cabinet)
-- h1：200 A 48 V pulse for electrocoagulation: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-2915-7013.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1055；图片：3
-
-## /news/case/case-ec-0444-5780.html
-- title（58）：electrocoagulation: textile wastewater 12-pulse(acid mist)
-- description（150）：electrochemical water treatment a full-line retrofit — textile wastewater (humid acid-mist plant): 1,900 A at 60 V (150 kW single cabinet) for a 928 d
-- h1：electrocoagulation: textile wastewater 12-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0444-5780.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1071；图片：3
-
-## /news/case/case-ec-3918-5404.html
-- title（62）：100 A 24 V high-frequency switching for cathodic protection #8
-- description（150）：cathodic protection: 100 A 24 V high-frequency switching for cathodic protection #8. 280 A at 60 V DC (20 kW cabinet), sized at 0.5–2 mA/cm² protectio
-- h1：100 A 24 V high-frequency switching for cathodic protection #8
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-3918-5404.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1068；图片：3
-
-## /news/case/case-anodizing-6049-3694.html
-- title（49）：36 V 1,000 A electrolysis rectifier for anodising
-- description（110）：36 V 1,000 A electrolysis rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 1,000 A electrolysis rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-6049-3694.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/case/case-plating-2193-2420.html
-- title（53）：2000 A 18 V IGBT water-cooled for plastics plating #4
-- description（150）：plating on plastics: 2000 A 18 V IGBT water-cooled for plastics plating #4. 5,600 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/
-- h1：2000 A 18 V IGBT water-cooled for plastics plating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2193-2420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1099；图片：3
-
-## /news/case/case-chlor-0513-6511.html
-- title（61）：chlor-alkali: by-product hydrogen recovery 6-pulse(24/7 duty)
-- description（150）：chlor-alkali electrolysis a single-tank addition — by-product hydrogen recovery (24 h continuous duty): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000
-- h1：chlor-alkali: by-product hydrogen recovery 6-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0513-6511.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1077；图片：3
-
-## /news/case/case-anodizing-6218-817.html
-- title（62）：15 V 5,000 A plating rectifier for aluminium profile anodising
-- description（123）：15 V 5,000 A plating rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 5,000 A plating rectifier for aluminium profile anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-6218-817.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-ec-3511-8487.html
-- title（58）：2000 A 60 V high-frequency switching for hard anodising #2
-- description（134）：hard anodising: 2000 A 60 V high-frequency switching for hard anodising #2. 8,100 A at 60 V DC (500 kW cabinet), sized at 2–3.5 A/dm².
-- h1：2000 A 60 V high-frequency switching for hard anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-3511-8487.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1046；图片：3
-
-## /news/case/case-plating-2995-1843.html
-- title（60）：2000 A 30 V high-frequency switching for electropolishing #6
-- description（137）：electropolishing: 2000 A 30 V high-frequency switching for electropolishing #6. 3,700 A at 12 V DC (50 kW cabinet), sized at 15–40 A/dm².
-- h1：2000 A 30 V high-frequency switching for electropolishing #6
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2995-1843.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1037；图片：3
-
-## /news/case/case-battery-5347-6045.html
-- title（54）：380 V 50 A three-phase rectifier for battery formation
-- description（115）：380 V 50 A three-phase rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 50 A three-phase rectifier for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5347-6045.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-ec-5651-8723.html
-- title（56）：60 V 200 A stabilised rectifier for wastewater treatment
-- description（117）：60 V 200 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 200 A stabilised rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-5651-8723.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
-
-## /news/case/case-plating-0648-4642.html
-- title（61）：plating: sanitaryware nickel-chrome, 25 kW 12-pulse(new line)
-- description（149）：hardware electroplating a full-line retrofit — sanitaryware nickel-chrome (first commissioning of a new line): 2,100 A at 12 V (30 kW single cabinet)
-- h1：plating: sanitaryware nickel-chrome, 25 kW 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0648-4642.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1101；图片：3
-
-## /news/case/case-anodizing-0439-955.html
-- title（62）：anodising: hard anodising, 43 kW efficiency 6-pulse(acid mist)
-- description（149）：aluminium anodising an efficiency replacement — hard anodising (humid acid-mist plant): 2,400 A at 18 V (50 kW single cabinet) for a 1593 dm² load at
-- h1：anodising: hard anodising, 43 kW efficiency 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0439-955.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1083；图片：3
-
-## /news/case/case-plating-6377-6069.html
-- title（41）：12 V 100 A battery charger for laboratory
-- description（102）：12 V 100 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 100 A battery charger for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-6377-6069.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
-
-## /news/case/case-battery-6804-7859.html
-- title（41）：36 V 30 A DC rectifier for heat treatment
-- description（102）：36 V 30 A DC rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 30 A DC rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6804-7859.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-battery-5342-7708.html
-- title（49）：380 V 30 A three-phase rectifier for rail transit
-- description（110）：380 V 30 A three-phase rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 30 A three-phase rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5342-7708.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-battery-6817-4932.html
-- title（41）：36 V 500 A DC rectifier for machine tools
-- description（102）：36 V 500 A DC rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 500 A DC rectifier for machine tools
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6817-4932.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-alu-0483-6008.html
-- title（60）：Al smelting: 200 kA prebake series, 22 MW 6-pulse(24/7 duty)
-- description（150）：aluminium smelting an efficiency replacement — 200 kA prebake series (24 h continuous duty): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in to
-- h1：Al smelting: 200 kA prebake series, 22 MW 6-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0483-6008.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1115；图片：3
-
-## /news/case/case-foil-6320-8146.html
-- title（57）：72 V 1,000 A plating rectifier for copper foil production
-- description（118）：72 V 1,000 A plating rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 1,000 A plating rectifier for copper foil production
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-6320-8146.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：874；图片：3
-
-## /news/case/case-battery-6487-3600.html
-- title（41）：110 V 10 A battery charger for capacitors
-- description（102）：110 V 10 A battery charger for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 10 A battery charger for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6487-3600.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/case/case-foil-0951-4139.html
-- title（57）：copper foil: lithium battery foil 6-pulse (energy saving)
-- description（150）：copper foil electrodeposition an efficiency replacement — lithium battery foil machines (energy cost sensitive): 11,500 A at 6 V (75 kW single cabinet
-- h1：copper foil: lithium battery foil 6-pulse (energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0951-4139.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1112；图片：3
-
-## /news/case/case-battery-0707-4087.html
-- title（61）：battery formation: storage pack cycling, 87 6-pulse(new line)
-- description（150）：battery formation and cycling an efficiency replacement — storage pack cycling (first commissioning of a new line): 290 A at 300 V (100 kW single cabi
-- h1：battery formation: storage pack cycling, 87 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0707-4087.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1137；图片：3
-
-## /news/case/case-battery-6760-5815.html
-- title（47）：12 V 20 A battery charger for charging stations
-- description（108）：12 V 20 A battery charger for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 20 A battery charger for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6760-5815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-battery-6837-2870.html
-- title（41）：48 V 500 A DC rectifier for photovoltaics
-- description（102）：48 V 500 A DC rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 500 A DC rectifier for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6837-2870.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/case/case-anodizing-2282-1095.html
-- title（57）：1000 A 30 V SCR phase-control for small-part anodising #2
-- description（140）：small-part anodising: 1000 A 30 V SCR phase-control for small-part anodising #2. 2,600 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
-- h1：1000 A 30 V SCR phase-control for small-part anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-2282-1095.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1066；图片：3
-
-## /news/case/case-pcb-0903-3891.html
-- title（55）：PCB plating: through-hole panel 6-pulse (energy saving)
-- description（150）：PCB copper plating an efficiency replacement — through-hole panel plating (energy cost sensitive): 2,400 A at 18 V (50 kW single cabinet) for a 691 dm
-- h1：PCB plating: through-hole panel 6-pulse (energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0903-3891.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1080；图片：3
-
-## /news/case/case-ec-6347-6876.html
-- title（55）：110 V 1,000 A plating rectifier for cathodic protection
-- description（116）：110 V 1,000 A plating rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 1,000 A plating rectifier for cathodic protection
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-6347-6876.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-anodizing-0682-7139.html
-- title（61）：anodising: colour anodising, 22 kW ramp-up 12-pulse(new line)
-- description（150）：aluminium anodising a capacity ramp-up — colour anodising (first commissioning of a new line): 1,200 A at 18 V (20 kW single cabinet) for a 784 dm² lo
-- h1：anodising: colour anodising, 22 kW ramp-up 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0682-7139.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1085；图片：3
-
-## /news/case/case-anodizing-0317-967.html
-- title（61）：anodising: hard anodising, 54 kW new tank 6-pulse(multi-tank)
-- description（149）：aluminium anodising a single-tank addition — hard anodising (multi-tank parallel line): 3,000 A at 18 V (50 kW single cabinet) for a 1979 dm² load at
-- h1：anodising: hard anodising, 54 kW new tank 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0317-967.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
-
-## /news/case/case-cu-5613-5306.html
-- title（48）：36 V 200 A stabilised rectifier for electrolysis
-- description（109）：36 V 200 A stabilised rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 200 A stabilised rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-5613-5306.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/case/case-plating-2032-7561.html
-- title（54）：3000 A 18 V pulse for hardware plating: retrofit notes
-- description（150）：hardware plating: 3000 A 18 V pulse for hardware plating: retrofit notes. 10,900 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm²
-- h1：3000 A 18 V pulse for hardware plating: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2032-7561.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1088；图片：3
-
-## /news/case/case-plating-0292-7341.html
-- title（62）：plating: hydraulic rod hard chrome, 98 kW 12-pulse(multi-tank)
-- description（150）：hardware electroplating a full-line retrofit — hydraulic rod hard chrome (multi-tank parallel line): 8,200 A at 12 V (100 kW single cabinet) for a 204
-- h1：plating: hydraulic rod hard chrome, 98 kW 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0292-7341.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1089；图片：3
-
-## /news/case/case-anodizing-0676-9062.html
-- title（60）：anodising: hard anodising, 15 kW retrofit 12-pulse(new line)
-- description（150）：aluminium anodising a full-line retrofit — hard anodising (first commissioning of a new line): 840 A at 18 V (15 kW single cabinet) for a 562 dm² load
-- h1：anodising: hard anodising, 15 kW retrofit 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0676-9062.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1101；图片：3
-
-## /news/case/case-battery-0339-5377.html
-- title（62）：battery formation: lead-acid formation, 93 6-pulse(multi-tank)
-- description（150）：battery formation and cycling an efficiency replacement — lead-acid formation (multi-tank parallel line): 310 A at 300 V (100 kW single cabinet) for a
-- h1：battery formation: lead-acid formation, 93 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0339-5377.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1102；图片：3
-
-## /news/case/case-battery-5643-4119.html
-- title（49）：60 V 30 A stabilised rectifier for heat treatment
-- description（110）：60 V 30 A stabilised rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 30 A stabilised rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5643-4119.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：869；图片：3
-
-## /news/case/case-foil-0477-3769.html
-- title（62）：copper foil: carrier and blackened foil, 60 6-pulse(acid mist)
-- description（149）：copper foil electrodeposition a single-tank addition — carrier and blackened foil (humid acid-mist plant): 10,000 A at 6 V (75 kW single cabinet) for
-- h1：copper foil: carrier and blackened foil, 60 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0477-3769.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1102；图片：3
-
-## /news/case/case-pcb-0780-6791.html
-- title（60）：PCB plating: through-hole panel plating 12-pulse(shock load)
-- description（149）：PCB copper plating a full-line retrofit — through-hole panel plating (high-current shock loads): 2,900 A at 18 V (50 kW single cabinet) for a 820 dm²
-- h1：PCB plating: through-hole panel plating 12-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0780-6791.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1074；图片：3
-
-## /news/case/case-chlor-0027-6016.html
-- title（61）：chlor-alkali: membrane caustic plant, 5 MW efficiency 6-pulse
-- description（149）：chlor-alkali electrolysis an efficiency replacement — membrane caustic plant: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m²
-- h1：chlor-alkali: membrane caustic plant, 5 MW efficiency 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0027-6016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1064；图片：3
-
-## /news/case/case-anodizing-0075-9209.html
-- title（57）：anodising: architectural profile anodising, 10 kW 6-pulse
-- description（149）：aluminium anodising an efficiency replacement — architectural profile anodising: 560 A at 18 V (10 kW single cabinet) for a 375 dm² load at 1.5, with
-- h1：anodising: architectural profile anodising, 10 kW 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0075-9209.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1051；图片：3
-
-## /news/case/case-pcb-0183-1205.html
-- title（61）：PCB plating: through-hole panel plating, 36 6-pulse(retrofit)
-- description（150）：PCB copper plating an efficiency replacement — through-hole panel plating (legacy rectifier retrofit): 2,000 A at 18 V (50 kW single cabinet) for a 57
-- h1：PCB plating: through-hole panel plating, 36 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0183-1205.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1080；图片：3
-
-## /news/case/case-plating-2139-4824.html
-- title（52）：500 A 12 V SCR phase-control for hardware plating #4
-- description（150）：hardware plating: 500 A 12 V SCR phase-control for hardware plating #4. 3,200 A at 12 V DC (50 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chr
-- h1：500 A 12 V SCR phase-control for hardware plating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2139-4824.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1105；图片：3
-
-## /news/case/case-battery-6574-2920.html
-- title（49）：600V 20A high-voltage rectifier for electrostatic
-- description（124）：600V 20A high-voltage rectifier for electrostatic precipitation: process window, cable and busbar sizing, acceptance checks.
-- h1：600V 20A high-voltage rectifier for electrostatic
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6574-2920.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
-
-## /news/case/page-32.html
-- title（43）：Application Cases - page 32 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 32, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 32
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-32.html
+- 词数：2009；图片：51
+
+## /products/energy-storage/nh-ess3-200-15.html
+- title（49）：NH-ESS3-200-15 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-15 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/energy-storage/nh-ess48-200-8.html
+- title（48）：NH-ESS48-200-8 48 V 200 A pack testing rectifier
+- description（151）：NH-ESS48-200-8 48 V 200 A pack testing rectifier: 9.6 kW, 48.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A pack testing rectifier (NH-ESS48-200-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/energy-storage/nh-ess48-50-3.html
+- title（62）：NH-ESS48-50-3 2.4 kW 48 V / 50 A Battery Test &amp; New-Energy
+- description（160）：NH-ESS48-50-3 2.4 kW 48 V / 50 A Battery Test &amp; New-Energy: 2.4 kW, 48 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2.4 kW 48 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/energy-storage/nh-ess200-500-10.html
+- title（56）：NH-ESS200-500-10 200 V 500 A supercap charging rectifier
+- description（154）：NH-ESS200-500-10 200 V 500 A supercap charging rectifier: 100.0 kW, 200.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 500 A supercap charging rectifier (NH-ESS200-500-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-500-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/energy-storage/nh-ess1000-500-5.html
+- title（51）：NH-ESS1000-500-5 500 kW 1000 V / 500 A Battery Test
+- description（152）：NH-ESS1000-500-5 500 kW 1000 V / 500 A Battery Test: 500 kW, 1000 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 kW 1000 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess200-200-2.html
+- title（65）：NH-ESS200-200-2 40 kW 200 V / 200 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS200-200-2 40 kW 200 V / 200 A Battery Test &amp; New-Energy: 40 kW, 200 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：40 kW 200 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess100-500-3.html
+- title（50）：NH-ESS100-500-3 100 V 500 A pack testing rectifier
+- description（149）：NH-ESS100-500-3 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/energy-storage/nh-ess24-1000-5.html
+- title（52）：NH-ESS24-1000-5 24 V 1000 A cell formation rectifier
+- description（157）：NH-ESS24-1000-5 24 V 1000 A cell formation rectifier: 24.0 kW, 24.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 1000 A cell formation rectifier (NH-ESS24-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess200-800-2.html
+- title（66）：NH-ESS200-800-2 160 kW 200 V / 800 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS200-800-2 160 kW 200 V / 800 A Battery Test &amp; New-Energy: 160 kW, 200 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：160 kW 200 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess300-200-16.html
+- title（51）：NH-ESS300-200-16 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-16 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/energy-storage/nh-ess800-300.html
+- title（64）：NH-ESS800-300 240 kW 800 V / 300 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS800-300 240 kW 800 V / 300 A Battery Test &amp; New-Energy: 240 kW, 800 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：240 kW 800 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS800-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess300-800-6.html
+- title（48）：NH-ESS300-800-6 300 V 800 A PV testing rectifier
+- description（154）：NH-ESS300-800-6 300 V 800 A PV testing rectifier: 240.0 kW, 300.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 800 A PV testing rectifier (NH-ESS300-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-800-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess100-1000-4.html
+- title（56）：NH-ESS100-1000-4 100 V 1000 A solar simulators rectifier
+- description（155）：NH-ESS100-1000-4 100 V 1000 A solar simulators rectifier: 100.0 kW, 100.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 1000 A solar simulators rectifier (NH-ESS100-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess150000-200ma.html
+- title（54）：NH-ESS150000-200mA 30 kW 150000 V / 0.2 A Battery Test
+- description（156）：NH-ESS150000-200mA 30 kW 150000 V / 0.2 A Battery Test: 30 kW, 150000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 150000 V / 0.2 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/energy-storage/nh-ess48-10.html
+- title（61）：NH-ESS48-10 0.48 kW 48 V / 10 A Battery Test &amp; New-Energy
+- description（160）：NH-ESS48-10 0.48 kW 48 V / 10 A Battery Test &amp; New-Energy: 0.48 kW, 48 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.48 kW 48 V / 10 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/energy-storage/nh-ess600-200-10.html
+- title（56）：NH-ESS600-200-10 600 V 200 A supercap charging rectifier
+- description（154）：NH-ESS600-200-10 600 V 200 A supercap charging rectifier: 120.0 kW, 600.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 V 200 A supercap charging rectifier (NH-ESS600-200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess1000-500-8.html
+- title（56）：NH-ESS1000-500-8 1000 V 500 A solar simulators rectifier
+- description（155）：NH-ESS1000-500-8 1000 V 500 A solar simulators rectifier: 500.0 kW, 1000.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 500 A solar simulators rectifier (NH-ESS1000-500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/energy-storage/nh-ess100-800-5.html
+- title（54）：NH-ESS100-800-5 100 V 800 A battery charging rectifier
+- description（151）：NH-ESS100-800-5 100 V 800 A battery charging rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 800 A battery charging rectifier (NH-ESS100-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/energy-storage/nh-ess150-1000-5.html
+- title（54）：NH-ESS150-1000-5 150 V 1000 A cell formation rectifier
+- description（153）：NH-ESS150-1000-5 150 V 1000 A cell formation rectifier: 150.0 kW, 150.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 1000 A cell formation rectifier (NH-ESS150-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/energy-storage/nh-ess600-800-2.html
+- title（66）：NH-ESS600-800-2 480 kW 600 V / 800 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS600-800-2 480 kW 600 V / 800 A Battery Test &amp; New-Energy: 480 kW, 600 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：480 kW 600 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/energy-storage/page-15.html
+- title（63）：Battery Test &amp; New-Energy Rectifiers — p.15 | Nenghua Power
+- description（158）：Page 15. Formation and pack testing, supercapacitor and capacitor charging, PV module flash testing, PCS and charger-module supply with regeneration. Pre-conf
+- h1：Battery Test &amp; New-Energy Rectifiers - page 15
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1689；图片：3
+- 词数：1759；图片：51
 
-## /news/case/case-cu-5599-4306.html
-- title（48）：24 V 300 A stabilised rectifier for electrolysis
-- description（109）：24 V 300 A stabilised rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 300 A stabilised rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-5599-4306.html
+## /products/energy-storage/nh-ess600-1000.html
+- title（66）：NH-ESS600-1000 600 kW 600 V / 1000 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS600-1000 600 kW 600 V / 1000 A Battery Test &amp; New-Energy: 600 kW, 600 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 kW 600 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
 
-## /news/case/case-plating-0168-9445.html
-- title（61）：plating: sanitaryware nickel-chrome, 19 kW 12-pulse(retrofit)
-- description（150）：hardware electroplating a full-line retrofit — sanitaryware nickel-chrome (legacy rectifier retrofit): 1,600 A at 12 V (20 kW single cabinet) for a 39
-- h1：plating: sanitaryware nickel-chrome, 19 kW 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0168-9445.html
+## /products/energy-storage/nh-ess3-200-2.html
+- title（48）：NH-ESS3-200-2 3 V 200 A cell formation rectifier
+- description（146）：NH-ESS3-200-2 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1081；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
 
-## /news/case/case-battery-5157-5856.html
-- title（51）：380 V 500 A air-cooled rectifier for heat treatment
-- description（112）：380 V 500 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 500 A air-cooled rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5157-5856.html
+## /products/energy-storage/nh-ess2-500-8.html
+- title（50）：NH-ESS2-500-8 2 V 500 A battery charging rectifier
+- description（146）：NH-ESS2-500-8 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：869；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/case/case-plating-2220-7020.html
-- title（52）：800 A 12 V SCR phase-control for plating on plastics
-- description（150）：plating on plastics: 800 A 12 V SCR phase-control for plating on plastics. 1,700 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/d
-- h1：800 A 12 V SCR phase-control for plating on plastics
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2220-7020.html
+## /products/energy-storage/nh-ess2000-500ma.html
+- title（66）：NH-ESS2000-500mA 1 kW 2000 V / 0.5 A Battery Test &amp; New-Energy
+- description（157）：NH-ESS2000-500mA 1 kW 2000 V / 0.5 A Battery Test &amp; New-Energy: 1 kW, 2000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1 kW 2000 V / 0.5 A Battery Test &amp; New-Energy Rectifiers (NH-ESS2000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2000-500ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1087；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
 
-## /news/case/case-anodizing-0792-1143.html
-- title（53）：anodising: architectural profile 12-pulse(shock load)
-- description（150）：aluminium anodising a full-line retrofit — architectural profile anodising (high-current shock loads): 3,600 A at 18 V (75 kW single cabinet) for a 24
-- h1：anodising: architectural profile 12-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0792-1143.html
+## /products/energy-storage/nh-ess300-200-12.html
+- title（51）：NH-ESS300-200-12 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-12 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-12.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
 
-## /news/case/case-chlor-0275-6287.html
-- title（54）：chlor-alkali: by-product hydrogen 6-pulse (multi-tank)
-- description（150）：chlor-alkali electrolysis an efficiency replacement — by-product hydrogen recovery (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets
-- h1：chlor-alkali: by-product hydrogen 6-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0275-6287.html
+## /products/energy-storage/nh-ess150-50-5.html
+- title（52）：NH-ESS150-50-5 150 V 50 A solar simulators rectifier
+- description（155）：NH-ESS150-50-5 150 V 50 A solar simulators rectifier: 7.5 kW, 150.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 50 A solar simulators rectifier (NH-ESS150-50-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-50-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1084；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
 
-## /news/case/case-battery-6518-2566.html
-- title（48）：220 V 10 A battery charger for battery formation
-- description（109）：220 V 10 A battery charger for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 10 A battery charger for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6518-2566.html
+## /products/energy-storage/nh-ess5000-10ma.html
+- title（52）：NH-ESS5000-10mA 0.05 kW 5000 V / 0.01 A Battery Test
+- description（155）：NH-ESS5000-10mA 0.05 kW 5000 V / 0.01 A Battery Test: 0.05 kW, 5000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.05 kW 5000 V / 0.01 A Battery Test &amp; New-Energy Rectifiers (NH-ESS5000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5000-10ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
 
-## /news/case/case-battery-4201-3727.html
-- title（44）：24 V 100 A thyristor rectifier for DC panels
-- description（105）：24 V 100 A thyristor rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 100 A thyristor rectifier for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4201-3727.html
+## /products/energy-storage/nh-ess600-50-16.html
+- title（49）：NH-ESS600-50-16 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-16 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-16.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：878；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
 
-## /news/case/case-battery-3492-2343.html
-- title（60）：20000 A 100 V IGBT water-cooled for graphitising furnaces #5
-- description（149）：graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #5. 220 A at 300 V DC (75 kW cabinet), sized at 500–5,000 A heater.
-- h1：20000 A 100 V IGBT water-cooled for graphitising furnaces #5
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3492-2343.html
+## /products/energy-storage/nh-ess200-2000-4.html
+- title（43）：NH-ESS200-2000-4 200 V 2000 A PCS rectifier
+- description（150）：NH-ESS200-2000-4 200 V 2000 A PCS rectifier: 400.0 kW, 200.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 2000 A PCS rectifier (NH-ESS200-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-2000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1056；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
 
-## /news/case/case-anodizing-4367-4079.html
-- title（47）：12 V 5,000 A high-power rectifier for anodising
-- description（108）：12 V 5,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 5,000 A high-power rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4367-4079.html
+## /products/energy-storage/nh-ess200-50-2.html
+- title（63）：NH-ESS200-50-2 10 kW 200 V / 50 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS200-50-2 10 kW 200 V / 50 A Battery Test &amp; New-Energy: 10 kW, 200 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 200 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-50-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
 
-## /news/case/page-50.html
-- title（43）：Application Cases - page 50 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 50, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 50
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-50.html
+## /products/energy-storage/nh-ess2-500-3.html
+- title（50）：NH-ESS2-500-3 2 V 500 A battery charging rectifier
+- description（146）：NH-ESS2-500-3 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess48-50-5.html
+- title（62）：NH-ESS48-50-5 2.4 kW 48 V / 50 A Battery Test &amp; New-Energy
+- description（160）：NH-ESS48-50-5 2.4 kW 48 V / 50 A Battery Test &amp; New-Energy: 2.4 kW, 48 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2.4 kW 48 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-50-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-50-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1473；图片：6
+
+## /products/energy-storage/nh-ess1000-800-10.html
+- title（55）：NH-ESS1000-800-10 1000 V 800 A cell formation rectifier
+- description（154）：NH-ESS1000-800-10 1000 V 800 A cell formation rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 800 A cell formation rectifier (NH-ESS1000-800-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-800-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/energy-storage/nh-ess48-100-34.html
+- title（47）：NH-ESS48-100-34 48 V 100 A PV testing rectifier
+- description（150）：NH-ESS48-100-34 48 V 100 A PV testing rectifier: 4.8 kW, 48.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A PV testing rectifier (NH-ESS48-100-34)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-34.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/energy-storage/nh-ess300-200-5.html
+- title（50）：NH-ESS300-200-5 300 V 200 A pack testing rectifier
+- description（149）：NH-ESS300-200-5 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/energy-storage/nh-ess200-300.html
+- title（63）：NH-ESS200-300 60 kW 200 V / 300 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS200-300 60 kW 200 V / 300 A Battery Test &amp; New-Energy: 60 kW, 200 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 kW 200 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1486；图片：6
+
+## /products/energy-storage/nh-ess12-200-27.html
+- title（53）：NH-ESS12-200-27 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-27 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/energy-storage/nh-ess300-200-3.html
+- title（50）：NH-ESS300-200-3 300 V 200 A pack testing rectifier
+- description（149）：NH-ESS300-200-3 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/energy-storage/nh-ess600-800-7.html
+- title（48）：NH-ESS600-800-7 600 V 800 A EV modules rectifier
+- description（154）：NH-ESS600-800-7 600 V 800 A EV modules rectifier: 480.0 kW, 600.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 800 A EV modules rectifier (NH-ESS600-800-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess200-200-4.html
+- title（41）：NH-ESS200-200-4 200 V 200 A PCS rectifier
+- description（146）：NH-ESS200-200-4 200 V 200 A PCS rectifier: 40.0 kW, 200.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 200 A PCS rectifier (NH-ESS200-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess48-300.html
+- title（63）：NH-ESS48-300 14.4 kW 48 V / 300 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS48-300 14.4 kW 48 V / 300 A Battery Test &amp; New-Energy: 14.4 kW, 48 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：14.4 kW 48 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1468；图片：6
+
+## /products/energy-storage/nh-ess48-100-9.html
+- title（52）：NH-ESS48-100-9 48 V 100 A battery charging rectifier
+- description（151）：NH-ESS48-100-9 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess3000-0p05a.html
+- title（53）：NH-ESS3000-0.05A 3000 V 0.05 A cap charging rectifier
+- description（158）：NH-ESS3000-0.05A 3000 V 0.05 A cap charging rectifier: 0.15 kW, 3000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 0.05 A cap charging rectifier (NH-ESS3000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/energy-storage/nh-ess600-1500-2.html
+- title（51）：NH-ESS600-1500-2 900 kW 600 V / 1500 A Battery Test
+- description（152）：NH-ESS600-1500-2 900 kW 600 V / 1500 A Battery Test: 900 kW, 600 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：900 kW 600 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess60-1500.html
+- title（63）：NH-ESS60-1500 90 kW 60 V / 1500 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS60-1500 90 kW 60 V / 1500 A Battery Test &amp; New-Energy: 90 kW, 60 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：90 kW 60 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS60-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/energy-storage/nh-ess150000-0p2a.html
+- title（55）：NH-ESS150000-0.2A 150000 V 0.2 A cap charging rectifier
+- description（153）：NH-ESS150000-0.2A 150000 V 0.2 A cap charging rectifier: 30.0 kW, 150000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.2 A cap charging rectifier (NH-ESS150000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/energy-storage/nh-ess400-100.html
+- title（46）：NH-ESS400-100 400 V 100 A cap ageing rectifier
+- description（151）：NH-ESS400-100 400 V 100 A cap ageing rectifier: 40.0 kW, 400.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 100 A cap ageing rectifier (NH-ESS400-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/energy-storage/nh-ess800-100-2.html
+- title（48）：NH-ESS800-100-2 800 V 100 A EV modules rectifier
+- description（153）：NH-ESS800-100-2 800 V 100 A EV modules rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 100 A EV modules rectifier (NH-ESS800-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess800-500-5.html
+- title（52）：NH-ESS800-500-5 800 V 500 A cell formation rectifier
+- description（158）：NH-ESS800-500-5 800 V 500 A cell formation rectifier: 400.0 kW, 800.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 500 A cell formation rectifier (NH-ESS800-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess500-300-8.html
+- title（52）：NH-ESS500-300-8 500 V 300 A cell formation rectifier
+- description（158）：NH-ESS500-300-8 500 V 300 A cell formation rectifier: 150.0 kW, 500.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 300 A cell formation rectifier (NH-ESS500-300-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-300-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess500-100-8.html
+- title（48）：NH-ESS500-100-8 500 V 100 A cap ageing rectifier
+- description（153）：NH-ESS500-100-8 500 V 100 A cap ageing rectifier: 50.0 kW, 500.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 100 A cap ageing rectifier (NH-ESS500-100-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-100-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess100-300-3.html
+- title（65）：NH-ESS100-300-3 30 kW 100 V / 300 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS100-300-3 30 kW 100 V / 300 A Battery Test &amp; New-Energy: 30 kW, 100 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：30 kW 100 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess500-800-8.html
+- title（52）：NH-ESS500-800-8 500 V 800 A cell formation rectifier
+- description（158）：NH-ESS500-800-8 500 V 800 A cell formation rectifier: 400.0 kW, 500.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 800 A cell formation rectifier (NH-ESS500-800-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-800-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/energy-storage/nh-ess500-1500.html
+- title（66）：NH-ESS500-1500 750 kW 500 V / 1500 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS500-1500 750 kW 500 V / 1500 A Battery Test &amp; New-Energy: 750 kW, 500 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：750 kW 500 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
+
+## /products/energy-storage/nh-ess600-50-21.html
+- title（49）：NH-ESS600-50-21 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-21 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/energy-storage/nh-ess600-50-6.html
+- title（48）：NH-ESS600-50-6 600 V 50 A pack testing rectifier
+- description（146）：NH-ESS600-50-6 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/energy-storage/nh-ess5-100-7.html
+- title（48）：NH-ESS5-100-7 5 V 100 A cell formation rectifier
+- description（146）：NH-ESS5-100-7 5 V 100 A cell formation rectifier: 0.5 kW, 5 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 V 100 A cell formation rectifier (NH-ESS5-100-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5-100-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/energy-storage/nh-ess48-200-4.html
+- title（64）：NH-ESS48-200-4 9.6 kW 48 V / 200 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS48-200-4 9.6 kW 48 V / 200 A Battery Test &amp; New-Energy: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：9.6 kW 48 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/energy-storage/nh-ess12-500-5.html
+- title（39）：NH-ESS12-500-5 12 V 500 A PCS rectifier
+- description（142）：NH-ESS12-500-5 12 V 500 A PCS rectifier: 6.0 kW, 12.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 500 A PCS rectifier (NH-ESS12-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess150000-0p2a-2.html
+- title（57）：NH-ESS150000-0.2A-2 150000 V 0.2 A cap charging rectifier
+- description（155）：NH-ESS150000-0.2A-2 150000 V 0.2 A cap charging rectifier: 30.0 kW, 150000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.2 A cap charging rectifier (NH-ESS150000-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150000-0p2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/energy-storage/nh-ess800-500-4.html
+- title（52）：NH-ESS800-500-4 800 V 500 A cell formation rectifier
+- description（158）：NH-ESS800-500-4 800 V 500 A cell formation rectifier: 400.0 kW, 800.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 500 A cell formation rectifier (NH-ESS800-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/energy-storage/nh-ess60-800-8.html
+- title（50）：NH-ESS60-800-8 60 V 800 A cell formation rectifier
+- description（154）：NH-ESS60-800-8 60 V 800 A cell formation rectifier: 48.0 kW, 60.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 800 A cell formation rectifier (NH-ESS60-800-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-800-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess12-200-18.html
+- title（53）：NH-ESS12-200-18 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-18 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/energy-storage/nh-ess500-800-10.html
+- title（55）：NH-ESS500-800-10 500 V 800 A battery charging rectifier
+- description（153）：NH-ESS500-800-10 500 V 800 A battery charging rectifier: 400.0 kW, 500.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：500 V 800 A battery charging rectifier (NH-ESS500-800-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-800-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess100000-0p2a-2.html
+- title（57）：NH-ESS100000-0.2A-2 100000 V 0.2 A cap charging rectifier
+- description（155）：NH-ESS100000-0.2A-2 100000 V 0.2 A cap charging rectifier: 20.0 kW, 100000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.2 A cap charging rectifier (NH-ESS100000-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100000-0p2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess1000-500-7.html
+- title（54）：NH-ESS1000-500-7 1000 V 500 A cell formation rectifier
+- description（153）：NH-ESS1000-500-7 1000 V 500 A cell formation rectifier: 500.0 kW, 1000.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 500 A cell formation rectifier (NH-ESS1000-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1388；图片：6
+
+## /products/energy-storage/nh-ess3-200-20.html
+- title（49）：NH-ESS3-200-20 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-20 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/energy-storage/nh-ess24-100-9.html
+- title（46）：NH-ESS24-100-9 24 V 100 A PV testing rectifier
+- description（149）：NH-ESS24-100-9 24 V 100 A PV testing rectifier: 2.4 kW, 24.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 100 A PV testing rectifier (NH-ESS24-100-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-100-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/energy-storage/nh-ess400-300-2.html
+- title（66）：NH-ESS400-300-2 120 kW 400 V / 300 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS400-300-2 120 kW 400 V / 300 A Battery Test &amp; New-Energy: 120 kW, 400 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：120 kW 400 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS400-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-300-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/energy-storage/nh-ess150-50-4.html
+- title（64）：NH-ESS150-50-4 7.5 kW 150 V / 50 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS150-50-4 7.5 kW 150 V / 50 A Battery Test &amp; New-Energy: 7.5 kW, 150 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：7.5 kW 150 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1477；图片：6
+
+## /products/energy-storage/nh-ess12-200-7.html
+- title（52）：NH-ESS12-200-7 12 V 200 A battery charging rectifier
+- description（151）：NH-ESS12-200-7 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess48-100-30.html
+- title（53）：NH-ESS48-100-30 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-30 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess150-2000-2.html
+- title（51）：NH-ESS150-2000-2 300 kW 150 V / 2000 A Battery Test
+- description（152）：NH-ESS150-2000-2 300 kW 150 V / 2000 A Battery Test: 300 kW, 150 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 kW 150 V / 2000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess600-200-5.html
+- title（66）：NH-ESS600-200-5 120 kW 600 V / 200 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS600-200-5 120 kW 600 V / 200 A Battery Test &amp; New-Energy: 120 kW, 600 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：120 kW 600 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/energy-storage/nh-ess2-500-4.html
+- title（50）：NH-ESS2-500-4 2 V 500 A battery charging rectifier
+- description（146）：NH-ESS2-500-4 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/energy-storage/nh-ess24-1500-2.html
+- title（65）：NH-ESS24-1500-2 36 kW 24 V / 1500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS24-1500-2 36 kW 24 V / 1500 A Battery Test &amp; New-Energy: 36 kW, 24 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：36 kW 24 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-1500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1473；图片：6
+
+## /products/energy-storage/nh-ess600-50.html
+- title（61）：NH-ESS600-50 30 kW 600 V / 50 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS600-50 30 kW 600 V / 50 A Battery Test &amp; New-Energy: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 600 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/energy-storage/nh-ess48-100-16.html
+- title（53）：NH-ESS48-100-16 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-16 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess300-200-25.html
+- title（51）：NH-ESS300-200-25 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-25 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess300-2000.html
+- title（66）：NH-ESS300-2000 600 kW 300 V / 2000 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS300-2000 600 kW 300 V / 2000 A Battery Test &amp; New-Energy: 600 kW, 300 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 kW 300 V / 2000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1477；图片：6
+
+## /products/energy-storage/nh-ess400-1500-5.html
+- title（57）：NH-ESS400-1500-5 400 V 1500 A supercap charging rectifier
+- description（152）：NH-ESS400-1500-5 400 V 1500 A supercap charging rectifier: 600.0 kW, 400.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：400 V 1500 A supercap charging rectifier (NH-ESS400-1500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-1500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/energy-storage/nh-ess600-50-9.html
+- title（48）：NH-ESS600-50-9 600 V 50 A pack testing rectifier
+- description（146）：NH-ESS600-50-9 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess500-200-4.html
+- title（66）：NH-ESS500-200-4 100 kW 500 V / 200 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS500-200-4 100 kW 500 V / 200 A Battery Test &amp; New-Energy: 100 kW, 500 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 500 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/energy-storage/nh-ess12-1000-9.html
+- title（48）：NH-ESS12-1000-9 12 V 1000 A PV testing rectifier
+- description（153）：NH-ESS12-1000-9 12 V 1000 A PV testing rectifier: 12.0 kW, 12.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A PV testing rectifier (NH-ESS12-1000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess48-50-8.html
+- title（44）：NH-ESS48-50-8 48 V 50 A EV modules rectifier
+- description（146）：NH-ESS48-50-8 48 V 50 A EV modules rectifier: 2.4 kW, 48.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 50 A EV modules rectifier (NH-ESS48-50-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-50-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/energy-storage/nh-ess5-100-20.html
+- title（49）：NH-ESS5-100-20 5 V 100 A cell formation rectifier
+- description（147）：NH-ESS5-100-20 5 V 100 A cell formation rectifier: 0.5 kW, 5 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 V 100 A cell formation rectifier (NH-ESS5-100-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5-100-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/energy-storage/nh-ess150-1500-4.html
+- title（56）：NH-ESS150-1500-4 150 V 1500 A battery charging rectifier
+- description（155）：NH-ESS150-1500-4 150 V 1500 A battery charging rectifier: 225.0 kW, 150.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 1500 A battery charging rectifier (NH-ESS150-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess1000-1000.html
+- title（52）：NH-ESS1000-1000 1000 kW 1000 V / 1000 A Battery Test
+- description（155）：NH-ESS1000-1000 1000 kW 1000 V / 1000 A Battery Test: 1000 kW, 1000 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 kW 1000 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess800-100.html
+- title（63）：NH-ESS800-100 80 kW 800 V / 100 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS800-100 80 kW 800 V / 100 A Battery Test &amp; New-Energy: 80 kW, 800 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 800 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS800-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/energy-storage/nh-ess48-1000-6.html
+- title（41）：NH-ESS48-1000-6 48 V 1000 A PCS rectifier
+- description（146）：NH-ESS48-1000-6 48 V 1000 A PCS rectifier: 48.0 kW, 48.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 1000 A PCS rectifier (NH-ESS48-1000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess1000-1000-6.html
+- title（59）：NH-ESS1000-1000-6 1000 V 1000 A supercap charging rectifier
+- description（149）：NH-ESS1000-1000-6 1000 V 1000 A supercap charging rectifier: 1000.0 kW, 1000.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple.
+- h1：1000 V 1000 A supercap charging rectifier (NH-ESS1000-1000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess100-500-25.html
+- title（51）：NH-ESS100-500-25 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-25 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/energy-storage/nh-ess2-500-2.html
+- title（50）：NH-ESS2-500-2 2 V 500 A battery charging rectifier
+- description（146）：NH-ESS2-500-2 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess300-200-20.html
+- title（51）：NH-ESS300-200-20 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-20 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/energy-storage/nh-ess400-1000-5.html
+- title（56）：NH-ESS400-1000-5 400 V 1000 A battery charging rectifier
+- description（155）：NH-ESS400-1000-5 400 V 1000 A battery charging rectifier: 400.0 kW, 400.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 V 1000 A battery charging rectifier (NH-ESS400-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess48-100-19.html
+- title（53）：NH-ESS48-100-19 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-19 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/energy-storage/nh-ess500-100-10.html
+- title（55）：NH-ESS500-100-10 500 V 100 A battery charging rectifier
+- description（152）：NH-ESS500-100-10 500 V 100 A battery charging rectifier: 50.0 kW, 500.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：500 V 100 A battery charging rectifier (NH-ESS500-100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess3-200-12.html
+- title（49）：NH-ESS3-200-12 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-12 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/energy-storage/nh-ess100-500-23.html
+- title（51）：NH-ESS100-500-23 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-23 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/energy-storage/nh-ess48-100-11.html
+- title（53）：NH-ESS48-100-11 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-11 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/energy-storage/nh-ess100-500-14.html
+- title（51）：NH-ESS100-500-14 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-14 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/energy-storage/nh-ess600-50-7.html
+- title（48）：NH-ESS600-50-7 600 V 50 A pack testing rectifier
+- description（146）：NH-ESS600-50-7 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/energy-storage/nh-ess1000-100-11.html
+- title（51）：NH-ESS1000-100-11 1000 V 100 A PV testing rectifier
+- description（158）：NH-ESS1000-100-11 1000 V 100 A PV testing rectifier: 100.0 kW, 1000.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 100 A PV testing rectifier (NH-ESS1000-100-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-100-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/energy-storage/nh-ess500-800-2.html
+- title（66）：NH-ESS500-800-2 400 kW 500 V / 800 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS500-800-2 400 kW 500 V / 800 A Battery Test &amp; New-Energy: 400 kW, 500 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 500 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
+
+## /products/energy-storage/nh-ess5000-10.html
+- title（63）：NH-ESS5000-10 50 kW 5000 V / 10 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS5000-10 50 kW 5000 V / 10 A Battery Test &amp; New-Energy: 50 kW, 5000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50 kW 5000 V / 10 A Battery Test &amp; New-Energy Rectifiers (NH-ESS5000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/energy-storage/nh-ess300-100-5.html
+- title（54）：NH-ESS300-100-5 300 V 100 A battery charging rectifier
+- description（151）：NH-ESS300-100-5 300 V 100 A battery charging rectifier: 30.0 kW, 300.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 V 100 A battery charging rectifier (NH-ESS300-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess300-2000-2.html
+- title（50）：NH-ESS300-2000-2 300 V 2000 A PV testing rectifier
+- description（157）：NH-ESS300-2000-2 300 V 2000 A PV testing rectifier: 600.0 kW, 300.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 2000 A PV testing rectifier (NH-ESS300-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/energy-storage/nh-ess24-1000.html
+- title（63）：NH-ESS24-1000 24 kW 24 V / 1000 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS24-1000 24 kW 24 V / 1000 A Battery Test &amp; New-Energy: 24 kW, 24 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 kW 24 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/energy-storage/nh-ess100-300-6.html
+- title（41）：NH-ESS100-300-6 100 V 300 A PCS rectifier
+- description（146）：NH-ESS100-300-6 100 V 300 A PCS rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 300 A PCS rectifier (NH-ESS100-300-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/energy-storage/nh-ess1000-3000ma.html
+- title（65）：NH-ESS1000-3000mA 3 kW 1000 V / 3 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS1000-3000mA 3 kW 1000 V / 3 A Battery Test &amp; New-Energy: 3 kW, 1000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 kW 1000 V / 3 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess1000-1000-3.html
+- title（54）：NH-ESS1000-1000-3 1000 kW 1000 V / 1000 A Battery Test
+- description（157）：NH-ESS1000-1000-3 1000 kW 1000 V / 1000 A Battery Test: 1000 kW, 1000 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 kW 1000 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess200000-200ma.html
+- title（54）：NH-ESS200000-200mA 40 kW 200000 V / 0.2 A Battery Test
+- description（156）：NH-ESS200000-200mA 40 kW 200000 V / 0.2 A Battery Test: 40 kW, 200000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 200000 V / 0.2 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/energy-storage/nh-ess500-500-3.html
+- title（66）：NH-ESS500-500-3 250 kW 500 V / 500 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS500-500-3 250 kW 500 V / 500 A Battery Test &amp; New-Energy: 250 kW, 500 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：250 kW 500 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/energy-storage/nh-ess100-500-17.html
+- title（51）：NH-ESS100-500-17 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-17 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/energy-storage/nh-ess5-100-6.html
+- title（48）：NH-ESS5-100-6 5 V 100 A cell formation rectifier
+- description（146）：NH-ESS5-100-6 5 V 100 A cell formation rectifier: 0.5 kW, 5 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 V 100 A cell formation rectifier (NH-ESS5-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess500-300-5.html
+- title（41）：NH-ESS500-300-5 500 V 300 A PCS rectifier
+- description（147）：NH-ESS500-300-5 500 V 300 A PCS rectifier: 150.0 kW, 500.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 300 A PCS rectifier (NH-ESS500-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess1000-100-2.html
+- title（51）：NH-ESS1000-100-2 100 kW 1000 V / 100 A Battery Test
+- description（152）：NH-ESS1000-100-2 100 kW 1000 V / 100 A Battery Test: 100 kW, 1000 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 kW 1000 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess5-100-4.html
+- title（48）：NH-ESS5-100-4 5 V 100 A cell formation rectifier
+- description（146）：NH-ESS5-100-4 5 V 100 A cell formation rectifier: 0.5 kW, 5 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 V 100 A cell formation rectifier (NH-ESS5-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/energy-storage/nh-ess100-2000-4.html
+- title（51）：NH-ESS100-2000-4 200 kW 100 V / 2000 A Battery Test
+- description（152）：NH-ESS100-2000-4 200 kW 100 V / 2000 A Battery Test: 200 kW, 100 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 kW 100 V / 2000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess24-300.html
+- title（62）：NH-ESS24-300 7.2 kW 24 V / 300 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS24-300 7.2 kW 24 V / 300 A Battery Test &amp; New-Energy: 7.2 kW, 24 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.2 kW 24 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/energy-storage/nh-ess600-300.html
+- title（64）：NH-ESS600-300 180 kW 600 V / 300 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS600-300 180 kW 600 V / 300 A Battery Test &amp; New-Energy: 180 kW, 600 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：180 kW 600 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/energy-storage/nh-ess200-2000-5.html
+- title（56）：NH-ESS200-2000-5 200 V 2000 A battery charging rectifier
+- description（155）：NH-ESS200-2000-5 200 V 2000 A battery charging rectifier: 400.0 kW, 200.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 2000 A battery charging rectifier (NH-ESS200-2000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-2000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/energy-storage/nh-ess12-200-29.html
+- title（47）：NH-ESS12-200-29 12 V 200 A PV testing rectifier
+- description（150）：NH-ESS12-200-29 12 V 200 A PV testing rectifier: 2.4 kW, 12.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A PV testing rectifier (NH-ESS12-200-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/energy-storage/nh-ess24-500-7.html
+- title（52）：NH-ESS24-500-7 24 V 500 A solar simulators rectifier
+- description（156）：NH-ESS24-500-7 24 V 500 A solar simulators rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A solar simulators rectifier (NH-ESS24-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/energy-storage/nh-ess100-300.html
+- title（63）：NH-ESS100-300 30 kW 100 V / 300 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS100-300 30 kW 100 V / 300 A Battery Test &amp; New-Energy: 30 kW, 100 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 100 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/energy-storage/nh-ess300-1000.html
+- title（66）：NH-ESS300-1000 300 kW 300 V / 1000 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS300-1000 300 kW 300 V / 1000 A Battery Test &amp; New-Energy: 300 kW, 300 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 300 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1473；图片：6
+
+## /products/energy-storage/nh-ess3-200-7.html
+- title（48）：NH-ESS3-200-7 3 V 200 A cell formation rectifier
+- description（146）：NH-ESS3-200-7 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess24-500-3.html
+- title（63）：NH-ESS24-500-3 12 kW 24 V / 500 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS24-500-3 12 kW 24 V / 500 A Battery Test &amp; New-Energy: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 kW 24 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/energy-storage/nh-ess150000-200ma-2.html
+- title（56）：NH-ESS150000-200mA-2 30 kW 150000 V / 0.2 A Battery Test
+- description（158）：NH-ESS150000-200mA-2 30 kW 150000 V / 0.2 A Battery Test: 30 kW, 150000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 150000 V / 0.2 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150000-200ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/energy-storage/nh-ess80000-500ma.html
+- title（52）：NH-ESS80000-500mA 40 kW 80000 V / 0.5 A Battery Test
+- description（153）：NH-ESS80000-500mA 40 kW 80000 V / 0.5 A Battery Test: 40 kW, 80000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 80000 V / 0.5 A Battery Test &amp; New-Energy Rectifiers (NH-ESS80000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess80000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess200000-0p05a.html
+- title（57）：NH-ESS200000-0.05A 200000 V 0.05 A cap charging rectifier
+- description（152）：NH-ESS200000-0.05A 200000 V 0.05 A cap charging rectifier: 10.0 kW, 200000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：200000 V 0.05 A cap charging rectifier (NH-ESS200000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess150-1000-4.html
+- title（56）：NH-ESS150-1000-4 150 V 1000 A solar simulators rectifier
+- description（155）：NH-ESS150-1000-4 150 V 1000 A solar simulators rectifier: 150.0 kW, 150.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 1000 A solar simulators rectifier (NH-ESS150-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/energy-storage/nh-ess600-200-2.html
+- title（66）：NH-ESS600-200-2 120 kW 600 V / 200 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS600-200-2 120 kW 600 V / 200 A Battery Test &amp; New-Energy: 120 kW, 600 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：120 kW 600 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/energy-storage/nh-ess1000-800-6.html
+- title（50）：NH-ESS1000-800-6 1000 V 800 A PV testing rectifier
+- description（157）：NH-ESS1000-800-6 1000 V 800 A PV testing rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 800 A PV testing rectifier (NH-ESS1000-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-800-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess600-50-18.html
+- title（49）：NH-ESS600-50-18 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-18 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/energy-storage/nh-ess800-200-5.html
+- title（50）：NH-ESS800-200-5 800 V 200 A pack testing rectifier
+- description（156）：NH-ESS800-200-5 800 V 200 A pack testing rectifier: 160.0 kW, 800.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 200 A pack testing rectifier (NH-ESS800-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess200-800-5.html
+- title（55）：NH-ESS200-800-5 200 V 800 A supercap charging rectifier
+- description（153）：NH-ESS200-800-5 200 V 800 A supercap charging rectifier: 160.0 kW, 200.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 800 A supercap charging rectifier (NH-ESS200-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/energy-storage/nh-ess150-50-7.html
+- title（53）：NH-ESS150-50-7 150 V 50 A supercap charging rectifier
+- description（156）：NH-ESS150-50-7 150 V 50 A supercap charging rectifier: 7.5 kW, 150.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 50 A supercap charging rectifier (NH-ESS150-50-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-50-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess12-200-17.html
+- title（53）：NH-ESS12-200-17 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-17 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/energy-storage/nh-ess60-800-2.html
+- title（63）：NH-ESS60-800-2 48 kW 60 V / 800 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS60-800-2 48 kW 60 V / 800 A Battery Test &amp; New-Energy: 48 kW, 60 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 60 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS60-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/energy-storage/nh-ess1000-50-2.html
+- title（65）：NH-ESS1000-50-2 50 kW 1000 V / 50 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS1000-50-2 50 kW 1000 V / 50 A Battery Test &amp; New-Energy: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50 kW 1000 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1475；图片：6
+
+## /products/energy-storage/nh-ess600-200-11.html
+- title（49）：NH-ESS600-200-11 600 V 200 A cap ageing rectifier
+- description（155）：NH-ESS600-200-11 600 V 200 A cap ageing rectifier: 120.0 kW, 600.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 200 A cap ageing rectifier (NH-ESS600-200-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-200-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess1500-100ma-2.html
+- title（54）：NH-ESS1500-100mA-2 0.15 kW 1500 V / 0.1 A Battery Test
+- description（154）：NH-ESS1500-100mA-2 0.15 kW 1500 V / 0.1 A Battery Test: 0.15 kW, 1500 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：0.15 kW 1500 V / 0.1 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1500-100mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1500-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/energy-storage/nh-ess600-50-25.html
+- title（49）：NH-ESS600-50-25 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-25 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/energy-storage/nh-ess24-500-5.html
+- title（52）：NH-ESS24-500-5 24 V 500 A solar simulators rectifier
+- description（156）：NH-ESS24-500-5 24 V 500 A solar simulators rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A solar simulators rectifier (NH-ESS24-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess24-100-5.html
+- title（64）：NH-ESS24-100-5 2.4 kW 24 V / 100 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS24-100-5 2.4 kW 24 V / 100 A Battery Test &amp; New-Energy: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2.4 kW 24 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/energy-storage/nh-ess150-50-2.html
+- title（64）：NH-ESS150-50-2 7.5 kW 150 V / 50 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS150-50-2 7.5 kW 150 V / 50 A Battery Test &amp; New-Energy: 7.5 kW, 150 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：7.5 kW 150 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/energy-storage/nh-ess300-800-4.html
+- title（52）：NH-ESS300-800-4 300 V 800 A cell formation rectifier
+- description（158）：NH-ESS300-800-4 300 V 800 A cell formation rectifier: 240.0 kW, 300.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 800 A cell formation rectifier (NH-ESS300-800-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-800-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess600-300-4.html
+- title（48）：NH-ESS600-300-4 600 V 300 A PV testing rectifier
+- description（154）：NH-ESS600-300-4 600 V 300 A PV testing rectifier: 180.0 kW, 600.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 300 A PV testing rectifier (NH-ESS600-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/energy-storage/nh-ess48-1000-4.html
+- title（41）：NH-ESS48-1000-4 48 V 1000 A PCS rectifier
+- description（146）：NH-ESS48-1000-4 48 V 1000 A PCS rectifier: 48.0 kW, 48.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 1000 A PCS rectifier (NH-ESS48-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/energy-storage/nh-ess100-100-5.html
+- title（48）：NH-ESS100-100-5 100 V 100 A cap ageing rectifier
+- description（153）：NH-ESS100-100-5 100 V 100 A cap ageing rectifier: 10.0 kW, 100.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 100 A cap ageing rectifier (NH-ESS100-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/energy-storage/nh-ess100-200-2.html
+- title（65）：NH-ESS100-200-2 20 kW 100 V / 200 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS100-200-2 20 kW 100 V / 200 A Battery Test &amp; New-Energy: 20 kW, 100 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20 kW 100 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/energy-storage/nh-ess150-800-2.html
+- title（48）：NH-ESS150-800-2 150 V 800 A cap ageing rectifier
+- description（154）：NH-ESS150-800-2 150 V 800 A cap ageing rectifier: 120.0 kW, 150.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 800 A cap ageing rectifier (NH-ESS150-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/energy-storage/nh-ess500-50.html
+- title（61）：NH-ESS500-50 25 kW 500 V / 50 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS500-50 25 kW 500 V / 50 A Battery Test &amp; New-Energy: 25 kW, 500 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：25 kW 500 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/energy-storage/nh-ess24-1000-4.html
+- title（52）：NH-ESS24-1000-4 24 V 1000 A cell formation rectifier
+- description（157）：NH-ESS24-1000-4 24 V 1000 A cell formation rectifier: 24.0 kW, 24.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 1000 A cell formation rectifier (NH-ESS24-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/energy-storage/nh-ess1000-300-5.html
+- title（50）：NH-ESS1000-300-5 1000 V 300 A EV modules rectifier
+- description（157）：NH-ESS1000-300-5 1000 V 300 A EV modules rectifier: 300.0 kW, 1000.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 300 A EV modules rectifier (NH-ESS1000-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/energy-storage/nh-ess20000-0p5a.html
+- title（53）：NH-ESS20000-0.5A 20000 V 0.5 A cap charging rectifier
+- description（158）：NH-ESS20000-0.5A 20000 V 0.5 A cap charging rectifier: 10.0 kW, 20000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 0.5 A cap charging rectifier (NH-ESS20000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess20000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess60-800-5.html
+- title（46）：NH-ESS60-800-5 60 V 800 A EV modules rectifier
+- description（150）：NH-ESS60-800-5 60 V 800 A EV modules rectifier: 48.0 kW, 60.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 800 A EV modules rectifier (NH-ESS60-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/energy-storage/nh-ess100-800-7.html
+- title（54）：NH-ESS100-800-7 100 V 800 A battery charging rectifier
+- description（151）：NH-ESS100-800-7 100 V 800 A battery charging rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 800 A battery charging rectifier (NH-ESS100-800-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-800-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/energy-storage/nh-ess500-50-4.html
+- title（63）：NH-ESS500-50-4 25 kW 500 V / 50 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS500-50-4 25 kW 500 V / 50 A Battery Test &amp; New-Energy: 25 kW, 500 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：25 kW 500 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/energy-storage/nh-ess800-200.html
+- title（64）：NH-ESS800-200 160 kW 800 V / 200 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS800-200 160 kW 800 V / 200 A Battery Test &amp; New-Energy: 160 kW, 800 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：160 kW 800 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS800-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1474；图片：6
+
+## /products/energy-storage/nh-ess1000-800-5.html
+- title（51）：NH-ESS1000-800-5 800 kW 1000 V / 800 A Battery Test
+- description（152）：NH-ESS1000-800-5 800 kW 1000 V / 800 A Battery Test: 800 kW, 1000 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 kW 1000 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess200-1000-2.html
+- title（57）：NH-ESS200-1000-2 200 V 1000 A supercap charging rectifier
+- description（152）：NH-ESS200-1000-2 200 V 1000 A supercap charging rectifier: 200.0 kW, 200.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：200 V 1000 A supercap charging rectifier (NH-ESS200-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/energy-storage/nh-ess600-50-19.html
+- title（49）：NH-ESS600-50-19 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-19 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/energy-storage/nh-ess200-500.html
+- title（64）：NH-ESS200-500 100 kW 200 V / 500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS200-500 100 kW 200 V / 500 A Battery Test &amp; New-Energy: 100 kW, 200 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 200 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/energy-storage/nh-ess1000-800-9.html
+- title（54）：NH-ESS1000-800-9 1000 V 800 A cell formation rectifier
+- description（153）：NH-ESS1000-800-9 1000 V 800 A cell formation rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 800 A cell formation rectifier (NH-ESS1000-800-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-800-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/energy-storage/page-9.html
+- title（62）：Battery Test &amp; New-Energy Rectifiers — p.9 | Nenghua Power
+- description（158）：Page 9. Formation and pack testing, supercapacitor and capacitor charging, PV module flash testing, PCS and charger-module supply with regeneration. Pre-confi
+- h1：Battery Test &amp; New-Energy Rectifiers - page 9
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2145；图片：3
+- 词数：1769；图片：51
 
-## /news/case/case-alu-0488-2016.html
-- title（61）：Al smelting: smelter capacity-replacement 12-pulse(24/7 duty)
-- description（150）：aluminium smelting a full-line retrofit — smelter capacity-replacement projects (24 h continuous duty): 16,000 A at 900 V (1000 kW × 15 cabinets (15,0
-- h1：Al smelting: smelter capacity-replacement 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0488-2016.html
+## /products/energy-storage/nh-ess500-200-5.html
+- title（55）：NH-ESS500-200-5 500 V 200 A supercap charging rectifier
+- description（153）：NH-ESS500-200-5 500 V 200 A supercap charging rectifier: 100.0 kW, 500.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：500 V 200 A supercap charging rectifier (NH-ESS500-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-200-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1115；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
 
-## /news/case/case-alu-0360-92.html
-- title（61）：Al smelting: 200 kA prebake series, 14 MW 12-pulse(acid mist)
-- description（150）：aluminium smelting a full-line retrofit — 200 kA prebake series (humid acid-mist plant): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)
-- h1：Al smelting: 200 kA prebake series, 14 MW 12-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0360-92.html
+## /products/energy-storage/nh-ess100-2000-7.html
+- title（57）：NH-ESS100-2000-7 100 V 2000 A supercap charging rectifier
+- description（152）：NH-ESS100-2000-7 100 V 2000 A supercap charging rectifier: 200.0 kW, 100.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：100 V 2000 A supercap charging rectifier (NH-ESS100-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-2000-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1098；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
 
-## /news/case/case-battery-2597-1299.html
-- title（56）：200 A 300 V modular for battery pack testing: throughput
-- description（122）：battery pack testing: 200 A 300 V modular for battery pack testing: throughput ramp-up. 280 A at 300 V DC (100 kW cabinet)
-- h1：200 A 300 V modular for battery pack testing: throughput
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2597-1299.html
+## /products/energy-storage/nh-ess2000-2a.html
+- title（47）：NH-ESS2000-2A 2000 V 2 A cap charging rectifier
+- description（150）：NH-ESS2000-2A 2000 V 2 A cap charging rectifier: 4.0 kW, 2000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 2 A cap charging rectifier (NH-ESS2000-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2000-2a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1095；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
 
-## /news/case/case-pcb-0184-5908.html
-- title（57）：PCB plating: HDI blind-via fill, 38 kW 12-pulse(retrofit)
-- description（150）：PCB copper plating a full-line retrofit — HDI blind-via fill (legacy rectifier retrofit): 2,100 A at 18 V (50 kW single cabinet) for a 608 dm² load at
-- h1：PCB plating: HDI blind-via fill, 38 kW 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0184-5908.html
+## /products/energy-storage/nh-ess150-2000-6.html
+- title（52）：NH-ESS150-2000-6 150 V 2000 A pack testing rectifier
+- description（151）：NH-ESS150-2000-6 150 V 2000 A pack testing rectifier: 300.0 kW, 150.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 2000 A pack testing rectifier (NH-ESS150-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-2000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
 
-## /news/case/case-plating-0891-2291.html
-- title（62）：plating: sanitaryware nickel-chrome, 32 6-pulse(energy saving)
-- description（150）：hardware electroplating an efficiency replacement — sanitaryware nickel-chrome (energy cost sensitive): 2,700 A at 12 V (30 kW single cabinet) for a 6
-- h1：plating: sanitaryware nickel-chrome, 32 6-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0891-2291.html
+## /products/energy-storage/nh-ess300-1000-2.html
+- title（50）：NH-ESS300-1000-2 300 V 1000 A EV modules rectifier
+- description（157）：NH-ESS300-1000-2 300 V 1000 A EV modules rectifier: 300.0 kW, 300.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 1000 A EV modules rectifier (NH-ESS300-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-1000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1089；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
 
-## /news/case/case-battery-4542-846.html
-- title（62）：110 V 3,000 A high-power rectifier for electrophoretic coating
-- description（123）：110 V 3,000 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 3,000 A high-power rectifier for electrophoretic coating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4542-846.html
+## /products/energy-storage/nh-ess300-50-6.html
+- title（39）：NH-ESS300-50-6 300 V 50 A PCS rectifier
+- description（143）：NH-ESS300-50-6 300 V 50 A PCS rectifier: 15.0 kW, 300.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 50 A PCS rectifier (NH-ESS300-50-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-50-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
 
-## /news/case/case-battery-6485-4866.html
-- title（44）：110 V 10 A battery charger for photovoltaics
-- description（105）：110 V 10 A battery charger for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 10 A battery charger for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6485-4866.html
+## /products/energy-storage/nh-ess400-1500-2.html
+- title（51）：NH-ESS400-1500-2 600 kW 400 V / 1500 A Battery Test
+- description（152）：NH-ESS400-1500-2 600 kW 400 V / 1500 A Battery Test: 600 kW, 400 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 kW 400 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS400-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-1500-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
 
-## /news/case/case-cu-4278-1338.html
-- title（47）：72 V 100 A thyristor rectifier for electrolysis
-- description（108）：72 V 100 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 100 A thyristor rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-4278-1338.html
+## /products/energy-storage/nh-ess5000-0p01a.html
+- title（53）：NH-ESS5000-0.01A 5000 V 0.01 A cap charging rectifier
+- description（158）：NH-ESS5000-0.01A 5000 V 0.01 A cap charging rectifier: 0.05 kW, 5000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.01 A cap charging rectifier (NH-ESS5000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5000-0p01a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
 
-## /news/case/case-battery-2314-2882.html
-- title（59）：50 A 600 V high-frequency switching for micro-arc oxidation
-- description（137）：micro-arc oxidation: 50 A 600 V high-frequency switching for micro-arc oxidation. 200 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
-- h1：50 A 600 V high-frequency switching for micro-arc oxidation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2314-2882.html
+## /products/energy-storage/nh-ess100-1000-5.html
+- title（43）：NH-ESS100-1000-5 100 V 1000 A PCS rectifier
+- description（150）：NH-ESS100-1000-5 100 V 1000 A PCS rectifier: 100.0 kW, 100.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 1000 A PCS rectifier (NH-ESS100-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-1000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1063；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
 
-## /news/case/case-foil-0596-8127.html
-- title（59）：copper foil: carrier and blackened foil 12-pulse(24/7 duty)
-- description（150）：copper foil electrodeposition a full-line retrofit — carrier and blackened foil (24 h continuous duty): 6,100 A at 6 V (50 kW single cabinet) for a 15
-- h1：copper foil: carrier and blackened foil 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0596-8127.html
+## /products/energy-storage/nh-ess300-800-5.html
+- title（41）：NH-ESS300-800-5 300 V 800 A PCS rectifier
+- description（147）：NH-ESS300-800-5 300 V 800 A PCS rectifier: 240.0 kW, 300.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 800 A PCS rectifier (NH-ESS300-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-800-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1136；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
 
-## /news/case/page-12.html
-- title（43）：Application Cases - page 12 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 12, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 12
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-12.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1579；图片：3
-
-## /news/case/case-alu-0609-2202.html
-- title（59）：Al smelting: smelter capacity-replacement 6-pulse(new line)
-- description（150）：aluminium smelting a single-tank addition — smelter capacity-replacement projects (first commissioning of a new line): 40,000 A at 900 V (1000 kW × 36
-- h1：Al smelting: smelter capacity-replacement 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0609-2202.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1126；图片：3
-
-## /news/case/case-cu-0854-6915.html
-- title（53）：Cu/Zn electrowinning: copper 12-pulse (energy saving)
-- description（150）：copper and zinc electrowinning a capacity ramp-up — copper tankhouse (energy cost sensitive): 30,900 A at 200 V (1000 kW × 7 cabinets (7,000 kW in tot
-- h1：Cu/Zn electrowinning: copper 12-pulse (energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0854-6915.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1122；图片：3
-
-## /news/case/case-battery-4635-3712.html
-- title（45）：48 V 30 A smart rectifier for electrodialysis
-- description（106）：48 V 30 A smart rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 30 A smart rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4635-3712.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
-
-## /news/case/case-h2-0646-4877.html
-- title（58）：H2 electrolysis: industrial by-product 12-pulse (new line)
-- description（150）：water electrolysis for hydrogen a capacity ramp-up — industrial by-product hydrogen upgrading (first commissioning of a new line): 6,000 A at 300 V (1
-- h1：H2 electrolysis: industrial by-product 12-pulse (new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0646-4877.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1124；图片：3
-
-## /news/case/case-h2-4444-5503.html
-- title（57）：60 V 1,000 A high-power rectifier for hydrogen production
-- description（118）：60 V 1,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 1,000 A high-power rectifier for hydrogen production
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-4444-5503.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
-
-## /news/case/case-plating-0053-2498.html
-- title（58）：plating: hydraulic rod hard chrome, 97 kW new tank 6-pulse
-- description（150）：hardware electroplating a single-tank addition — hydraulic rod hard chrome: 8,100 A at 12 V (100 kW single cabinet) for a 2021 dm² load at 4.0, with p
-- h1：plating: hydraulic rod hard chrome, 97 kW new tank 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0053-2498.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1108；图片：3
-
-## /news/case/case-battery-4044-3208.html
-- title（56）：60 V 20 A high-frequency rectifier for battery formation
-- description（117）：60 V 20 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 20 A high-frequency rectifier for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4044-3208.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：875；图片：3
-
-## /news/case/case-chlor-0147-763.html
-- title（61）：chlor-alkali: membrane caustic plant, 5 MW 6-pulse (retrofit)
-- description（150）：chlor-alkali electrolysis an efficiency replacement — membrane caustic plant (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,0
-- h1：chlor-alkali: membrane caustic plant, 5 MW 6-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0147-763.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1081；图片：3
-
-## /news/case/case-battery-2838-5515.html
-- title（55）：50 A 1000 V modular for burn-in testing: retrofit notes
-- description（137）：burn-in testing: 50 A 1000 V modular for burn-in testing: retrofit notes. 110 A at 300 V DC (30 kW cabinet), sized at 5–50 A per channel.
-- h1：50 A 1000 V modular for burn-in testing: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2838-5515.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1067；图片：3
-
-## /news/case/case-plating-4359-3699.html
-- title（50）：380 V 500 A thyristor rectifier for electroplating
-- description（111）：380 V 500 A thyristor rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 500 A thyristor rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4359-3699.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-battery-2539-7238.html
-- title（52）：500 A 200 V SCR phase-control for machine excitation
-- description（148）：motor and generator excitation: 500 A 200 V SCR phase-control for machine excitation. 130 A at 300 V DC (50 kW cabinet), sized at 300–1,200 A rotor.
-- h1：500 A 200 V SCR phase-control for machine excitation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2539-7238.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1098；图片：3
-
-## /news/case/case-plating-5098-9986.html
-- title（60）：110 V 200 A air-cooled rectifier for metal surface finishing
-- description（121）：110 V 200 A air-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 200 A air-cooled rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5098-9986.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
-
-## /news/case/case-foil-0234-7964.html
-- title（62）：copper foil: standard copper foil lines, 62 12-pulse(retrofit)
-- description（149）：copper foil electrodeposition a capacity ramp-up — standard copper foil lines (legacy rectifier retrofit): 10,300 A at 6 V (75 kW single cabinet) for
-- h1：copper foil: standard copper foil lines, 62 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0234-7964.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1112；图片：3
-
-## /news/case/case-foil-0118-2618.html
-- title（56）：copper foil: carrier and blackened foil, 112 kW 12-pulse
-- description（150）：copper foil electrodeposition a capacity ramp-up — carrier and blackened foil: 18,600 A at 6 V (150 kW single cabinet) for a 466 dm² load at 40.0, wit
-- h1：copper foil: carrier and blackened foil, 112 kW 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0118-2618.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1084；图片：3
-
-## /news/case/case-plating-0536-7669.html
-- title（60）：plating: fastener barrel plating, 108 kW 12-pulse(24/7 duty)
-- description（149）：hardware electroplating a full-line retrofit — fastener barrel plating (24 h continuous duty): 9,000 A at 12 V (100 kW single cabinet) for a 2252 dm²
-- h1：plating: fastener barrel plating, 108 kW 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0536-7669.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1130；图片：3
-
-## /news/case/case-pcb-0064-9561.html
-- title（56）：PCB plating: HDI blind-via fill, 54 kW retrofit 12-pulse
-- description（150）：PCB copper plating a full-line retrofit — HDI blind-via fill: 3,000 A at 18 V (50 kW single cabinet) for a 848 dm² load at 3.5, with process window, s
-- h1：PCB plating: HDI blind-via fill, 54 kW retrofit 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0064-9561.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1074；图片：3
-
-## /news/case/case-battery-4838-8523.html
-- title（58）：24 V 1,000 A water-cooled rectifier for continuous casting
-- description（119）：24 V 1,000 A water-cooled rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 1,000 A water-cooled rectifier for continuous casting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4838-8523.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
-
-## /news/case/case-battery-6779-4140.html
-- title（41）：12 V 300 A DC rectifier for machine tools
-- description（102）：12 V 300 A DC rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 300 A DC rectifier for machine tools
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6779-4140.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-cu-0733-9734.html
-- title（61）：Cu/Zn electrowinning: copper tankhouse, 3 6-pulse(shock load)
-- description（150）：copper and zinc electrowinning a single-tank addition — copper tankhouse (high-current shock loads): 16,100 A at 200 V (1000 kW × 4 cabinets (4,000 kW
-- h1：Cu/Zn electrowinning: copper tankhouse, 3 6-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0733-9734.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1091；图片：3
-
-## /news/case/case-battery-0101-179.html
-- title（60）：battery formation: lithium module testing, 63 kW new 6-pulse
-- description（150）：battery formation and cycling a single-tank addition — lithium module testing: 210 A at 300 V (75 kW single cabinet) for a 83 通道 load at 0.1, with pro
-- h1：battery formation: lithium module testing, 63 kW new 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0101-179.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1118；图片：3
-
-## /news/case/page-45.html
-- title（43）：Application Cases - page 45 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 45, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 45
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-45.html
+## /products/energy-storage/page-2.html
+- title（62）：Battery Test &amp; New-Energy Rectifiers — p.2 | Nenghua Power
+- description（158）：Page 2. Formation and pack testing, supercapacitor and capacitor charging, PV module flash testing, PCS and charger-module supply with regeneration. Pre-confi
+- h1：Battery Test &amp; New-Energy Rectifiers - page 2
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2130；图片：3
+- 词数：2008；图片：51
 
-## /news/case/case-foil-3237-3756.html
-- title（51）：300 A 12 V pulse for electroforming: retrofit notes
-- description（124）：electroforming: 300 A 12 V pulse for electroforming: retrofit notes. 2,100 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V pulse for electroforming: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-3237-3756.html
+## /products/energy-storage/nh-ess300-1500-3.html
+- title（51）：NH-ESS300-1500-3 450 kW 300 V / 1500 A Battery Test
+- description（152）：NH-ESS300-1500-3 450 kW 300 V / 1500 A Battery Test: 450 kW, 300 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：450 kW 300 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-1500-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1058；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
 
-## /news/case/case-foil-0589-7599.html
-- title（61）：copper foil: lithium battery foil machines 6-pulse(24/7 duty)
-- description（150）：copper foil electrodeposition a single-tank addition — lithium battery foil machines (24 h continuous duty): 15,700 A at 6 V (100 kW single cabinet) f
-- h1：copper foil: lithium battery foil machines 6-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0589-7599.html
+## /products/energy-storage/nh-ess600-500-6.html
+- title（48）：NH-ESS600-500-6 600 V 500 A EV modules rectifier
+- description（154）：NH-ESS600-500-6 600 V 500 A EV modules rectifier: 300.0 kW, 600.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 500 A EV modules rectifier (NH-ESS600-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-500-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1117；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
 
-## /news/case/case-cu-0860-265.html
-- title（60）：Cu/Zn electrowinning: precious-metal 12-pulse(energy saving)
-- description（149）：copper and zinc electrowinning a full-line retrofit — precious-metal electrorefining (energy cost sensitive): 44,100 A at 200 V (1000 kW × 9 cabinets
-- h1：Cu/Zn electrowinning: precious-metal 12-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0860-265.html
+## /products/energy-storage/nh-ess1000-300.html
+- title（66）：NH-ESS1000-300 300 kW 1000 V / 300 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS1000-300 300 kW 1000 V / 300 A Battery Test &amp; New-Energy: 300 kW, 1000 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 1000 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-300.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1100；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1473；图片：6
 
-## /news/case/case-ec-0093-2617.html
-- title（60）：electrocoagulation: oily wastewater, 426 kW new tank 6-pulse
-- description（150）：electrochemical water treatment a single-tank addition — oily wastewater: 7,100 A at 60 V (500 kW single cabinet) for a 3541 dm² load at 20.0, with pr
-- h1：electrocoagulation: oily wastewater, 426 kW new tank 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0093-2617.html
+## /products/energy-storage/nh-ess48-100-31.html
+- title（53）：NH-ESS48-100-31 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-31 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-31)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-31.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1047；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
 
-## /news/case/case-battery-0462-3220.html
-- title（62）：battery formation: lithium module testing 12-pulse (acid mist)
-- description（150）：battery formation and cycling a capacity ramp-up — lithium module testing (humid acid-mist plant): 110 A at 300 V (30 kW single cabinet) for a 90 通道 l
-- h1：battery formation: lithium module testing 12-pulse (acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0462-3220.html
+## /products/energy-storage/nh-ess100-500-24.html
+- title（51）：NH-ESS100-500-24 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-24 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-24.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1099；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
 
-## /news/case/case-cu-0257-5351.html
-- title（61）：Cu/Zn electrowinning: zinc electrowinning 6-pulse(multi-tank)
-- description（149）：copper and zinc electrowinning a single-tank addition — zinc electrowinning plant (multi-tank parallel line): 24,900 A at 200 V (1000 kW × 5 cabinets
-- h1：Cu/Zn electrowinning: zinc electrowinning 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0257-5351.html
+## /products/energy-storage/nh-ess12-500-3.html
+- title（62）：NH-ESS12-500-3 6 kW 12 V / 500 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS12-500-3 6 kW 12 V / 500 A Battery Test &amp; New-Energy: 6 kW, 12 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 12 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-500-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1111；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
 
-## /news/case/case-plating-0889-2291.html
-- title（62）：plating: sanitaryware nickel-chrome, 30 6-pulse(energy saving)
-- description（149）：hardware electroplating a single-tank addition — sanitaryware nickel-chrome (energy cost sensitive): 2,500 A at 12 V (30 kW single cabinet) for a 613
-- h1：plating: sanitaryware nickel-chrome, 30 6-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0889-2291.html
+## /products/energy-storage/nh-ess300-200-21.html
+- title（51）：NH-ESS300-200-21 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-21 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-21.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
 
-## /news/case/case-ec-0694-5636.html
-- title（62）：electrocoagulation: oily wastewater, 288 kW 12-pulse(new line)
-- description（149）：electrochemical water treatment a capacity ramp-up — oily wastewater (first commissioning of a new line): 4,800 A at 60 V (300 kW single cabinet) for
-- h1：electrocoagulation: oily wastewater, 288 kW 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0694-5636.html
+## /products/energy-storage/nh-ess12-200-11.html
+- title（53）：NH-ESS12-200-11 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-11 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-11.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1092；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
 
-## /news/case/case-battery-5188-7761.html
-- title（46）：24 V 30 A three-phase rectifier for capacitors
-- description（107）：24 V 30 A three-phase rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 30 A three-phase rectifier for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5188-7761.html
+## /products/energy-storage/nh-ess12-50.html
+- title（60）：NH-ESS12-50 0.6 kW 12 V / 50 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS12-50 0.6 kW 12 V / 50 A Battery Test &amp; New-Energy: 0.6 kW, 12 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.6 kW 12 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-50.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
 
-## /news/case/case-alu-0844-241.html
-- title（57）：Al smelting: 400 kA large prebake 12-pulse(energy saving)
-- description（150）：aluminium smelting a full-line retrofit — 400 kA large prebake cells (energy cost sensitive): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in t
-- h1：Al smelting: 400 kA large prebake 12-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0844-241.html
+## /products/energy-storage/nh-ess300-100-2.html
+- title（65）：NH-ESS300-100-2 30 kW 300 V / 100 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS300-100-2 30 kW 300 V / 100 A Battery Test &amp; New-Energy: 30 kW, 300 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30 kW 300 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-100-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1124；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
 
-## /news/case/case-pcb-5559-4748.html
-- title（51）：380 V 500 A modular rectifier for PCB manufacturing
-- description（112）：380 V 500 A modular rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 500 A modular rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-5559-4748.html
+## /products/energy-storage/nh-ess24-100-10.html
+- title（53）：NH-ESS24-100-10 24 V 100 A solar simulators rectifier
+- description（156）：NH-ESS24-100-10 24 V 100 A solar simulators rectifier: 2.4 kW, 24.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 100 A solar simulators rectifier (NH-ESS24-100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-100-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：871；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
 
-## /news/case/case-battery-6425-9544.html
-- title（40）：48 V 150 A battery charger for DC panels
-- description（101）：48 V 150 A battery charger for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 150 A battery charger for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6425-9544.html
+## /products/energy-storage/nh-ess600-50-28.html
+- title（40）：NH-ESS600-50-28 600 V 50 A PCS rectifier
+- description（144）：NH-ESS600-50-28 600 V 50 A PCS rectifier: 30.0 kW, 600.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A PCS rectifier (NH-ESS600-50-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-28.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：875；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
 
-## /news/case/case-battery-0104-3032.html
-- title（55）：battery formation: storage pack cycling, 75 kW 12-pulse
-- description（150）：battery formation and cycling a full-line retrofit — storage pack cycling: 250 A at 300 V (75 kW single cabinet) for a 32 通道 load at 0.1, with process
-- h1：battery formation: storage pack cycling, 75 kW 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0104-3032.html
+## /products/energy-storage/nh-ess1000-800-8.html
+- title（50）：NH-ESS1000-800-8 1000 V 800 A EV modules rectifier
+- description（157）：NH-ESS1000-800-8 1000 V 800 A EV modules rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 800 A EV modules rectifier (NH-ESS1000-800-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-800-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1117；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
 
-## /news/case/case-anodizing-4083-7311.html
-- title（49）：72 V 300 A high-frequency rectifier for anodising
-- description（110）：72 V 300 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 300 A high-frequency rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4083-7311.html
+## /products/energy-storage/nh-ess5-100-17.html
+- title（49）：NH-ESS5-100-17 5 V 100 A cell formation rectifier
+- description（147）：NH-ESS5-100-17 5 V 100 A cell formation rectifier: 0.5 kW, 5 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 V 100 A cell formation rectifier (NH-ESS5-100-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5-100-17.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
 
-## /news/case/case-pcb-0300-5158.html
-- title（60）：PCB plating: through-hole panel plating 12-pulse(multi-tank)
-- description（150）：PCB copper plating a full-line retrofit — through-hole panel plating (multi-tank parallel line): 770 A at 18 V (15 kW single cabinet) for a 220 dm² lo
-- h1：PCB plating: through-hole panel plating 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0300-5158.html
+## /products/energy-storage/nh-ess600-200-6.html
+- title（48）：NH-ESS600-200-6 600 V 200 A EV modules rectifier
+- description（154）：NH-ESS600-200-6 600 V 200 A EV modules rectifier: 120.0 kW, 600.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 200 A EV modules rectifier (NH-ESS600-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-200-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1072；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
 
-## /news/case/case-battery-6124-2932.html
-- title（61）：72 V 800 A electrolysis rectifier for electrophoretic coating
-- description（122）：72 V 800 A electrolysis rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 800 A electrolysis rectifier for electrophoretic coating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6124-2932.html
+## /products/energy-storage/nh-ess150-2000-4.html
+- title（56）：NH-ESS150-2000-4 150 V 2000 A solar simulators rectifier
+- description（155）：NH-ESS150-2000-4 150 V 2000 A solar simulators rectifier: 300.0 kW, 150.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 2000 A solar simulators rectifier (NH-ESS150-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-2000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
 
-## /news/case/case-chlor-0148-7010.html
-- title（61）：chlor-alkali: chlor-alkali debottlenecking 12-pulse(retrofit)
-- description（150）：chlor-alkali electrolysis a full-line retrofit — chlor-alkali debottlenecking (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,0
-- h1：chlor-alkali: chlor-alkali debottlenecking 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0148-7010.html
+## /products/energy-storage/nh-ess100-500-10.html
+- title（51）：NH-ESS100-500-10 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-10 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1061；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
 
-## /news/case/case-ec-0693-5636.html
-- title（61）：electrocoagulation: oily wastewater, 282 kW 6-pulse(new line)
-- description（149）：electrochemical water treatment a single-tank addition — oily wastewater (first commissioning of a new line): 4,700 A at 60 V (300 kW single cabinet)
-- h1：electrocoagulation: oily wastewater, 282 kW 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0693-5636.html
+## /products/energy-storage/nh-ess60-50.html
+- title（58）：NH-ESS60-50 3 kW 60 V / 50 A Battery Test &amp; New-Energy
+- description（154）：NH-ESS60-50 3 kW 60 V / 50 A Battery Test &amp; New-Energy: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 kW 60 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS60-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-50.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1081；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
 
-## /news/case/case-battery-4705-6227.html
-- title（46）：110 V 150 A smart rectifier for heat treatment
-- description（107）：110 V 150 A smart rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 150 A smart rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4705-6227.html
+## /products/energy-storage/nh-ess2-500-20.html
+- title（51）：NH-ESS2-500-20 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-20 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-20.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
 
-## /news/case/page-57.html
-- title（43）：Application Cases - page 57 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 57, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 57
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-57.html
+## /products/energy-storage/nh-ess200-800-3.html
+- title（66）：NH-ESS200-800-3 160 kW 200 V / 800 A Battery Test &amp; New-Energy
+- description（153）：NH-ESS200-800-3 160 kW 200 V / 800 A Battery Test &amp; New-Energy: 160 kW, 200 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
+- h1：160 kW 200 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-800-3.html
 - hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2274；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
 
-## /news/case/case-battery-4017-3448.html
-- title（53）：36 V 300 A high-frequency rectifier for cable testing
-- description（114）：36 V 300 A high-frequency rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 300 A high-frequency rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4017-3448.html
+## /products/energy-storage/nh-ess200-500-6.html
+- title（66）：NH-ESS200-500-6 100 kW 200 V / 500 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS200-500-6 100 kW 200 V / 500 A Battery Test &amp; New-Energy: 100 kW, 200 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 200 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-500-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
 
-## /news/case/case-cu-4338-351.html
-- title（47）：380 V 20 A thyristor rectifier for electrolysis
-- description（108）：380 V 20 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 20 A thyristor rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-4338-351.html
+## /products/energy-storage/nh-ess500-500-6.html
+- title（48）：NH-ESS500-500-6 500 V 500 A PV testing rectifier
+- description（154）：NH-ESS500-500-6 500 V 500 A PV testing rectifier: 250.0 kW, 500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 500 A PV testing rectifier (NH-ESS500-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-500-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
 
-## /news/case/case-cu-4036-5022.html
-- title（52）：48 V 200 A high-frequency rectifier for electrolysis
-- description（113）：48 V 200 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 200 A high-frequency rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-4036-5022.html
+## /products/energy-storage/nh-ess12-200-6.html
+- title（52）：NH-ESS12-200-6 12 V 200 A battery charging rectifier
+- description（151）：NH-ESS12-200-6 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
 
-## /news/case/case-battery-2796-5293.html
-- title（53）：200 A 300 V high-frequency switching for burn-in test
-- description（135）：burn-in testing: 200 A 300 V high-frequency switching for burn-in test. 170 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
-- h1：200 A 300 V high-frequency switching for burn-in test
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2796-5293.html
+## /products/energy-storage/nh-ess5-100-5.html
+- title（48）：NH-ESS5-100-5 5 V 100 A cell formation rectifier
+- description（146）：NH-ESS5-100-5 5 V 100 A cell formation rectifier: 0.5 kW, 5 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 V 100 A cell formation rectifier (NH-ESS5-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5-100-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1067；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
 
-## /news/case/case-cu-0139-3729.html
-- title（60）：Cu/Zn electrowinning: zinc electrowinning 6-pulse (retrofit)
-- description（150）：copper and zinc electrowinning an efficiency replacement — zinc electrowinning plant (legacy rectifier retrofit): 16,700 A at 200 V (1000 kW × 4 cabin
-- h1：Cu/Zn electrowinning: zinc electrowinning 6-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0139-3729.html
+## /products/energy-storage/nh-ess800-200-3.html
+- title（66）：NH-ESS800-200-3 160 kW 800 V / 200 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS800-200-3 160 kW 800 V / 200 A Battery Test &amp; New-Energy: 160 kW, 800 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：160 kW 800 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS800-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-200-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1108；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
 
-## /news/case/case-battery-4893-1112.html
-- title（58）：48 V 3,000 A water-cooled rectifier for continuous casting
-- description（119）：48 V 3,000 A water-cooled rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 3,000 A water-cooled rectifier for continuous casting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4893-1112.html
+## /products/energy-storage/nh-ess12-1500-2.html
+- title（65）：NH-ESS12-1500-2 18 kW 12 V / 1500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS12-1500-2 18 kW 12 V / 1500 A Battery Test &amp; New-Energy: 18 kW, 12 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：18 kW 12 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1500-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
 
-## /news/case/case-plating-4785-7590.html
-- title（61）：12 V 800 A water-cooled rectifier for metal surface finishing
-- description（122）：12 V 800 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 800 A water-cooled rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4785-7590.html
+## /products/energy-storage/nh-ess12-500-7.html
+- title（46）：NH-ESS12-500-7 12 V 500 A EV modules rectifier
+- description（149）：NH-ESS12-500-7 12 V 500 A EV modules rectifier: 6.0 kW, 12.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 500 A EV modules rectifier (NH-ESS12-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-500-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
 
-## /news/case/case-plating-5240-1366.html
-- title（51）：48 V 200 A three-phase rectifier for electroplating
-- description（112）：48 V 200 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 200 A three-phase rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5240-1366.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/case/case-battery-3438-8025.html
-- title（53）：20 A 800 V modular for vacuum coating: retrofit notes
-- description（135）：vacuum coating: 20 A 800 V modular for vacuum coating: retrofit notes. 110 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
-- h1：20 A 800 V modular for vacuum coating: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3438-8025.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1078；图片：3
-
-## /news/case/case-battery-5853-5067.html
-- title（47）：48 V 500 A pulsed rectifier for electrodialysis
-- description（108）：48 V 500 A pulsed rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 500 A pulsed rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5853-5067.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/case/page-6.html
-- title（42）：Application Cases - page 6 - Nenghua Power
-- description（158）：Application Cases by industry, with parameter tables and acceptance criteria. Page 6, newest first. 2344 articles with parameter tables, worked examples and a
-- h1：Application Cases — page 6
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-6.html
+## /products/energy-storage/page-6.html
+- title（62）：Battery Test &amp; New-Energy Rectifiers — p.6 | Nenghua Power
+- description（158）：Page 6. Formation and pack testing, supercapacitor and capacitor charging, PV module flash testing, PCS and charger-module supply with regeneration. Pre-confi
+- h1：Battery Test &amp; New-Energy Rectifiers - page 6
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1628；图片：3
+- 词数：2009；图片：51
 
-## /news/case/case-battery-4941-3396.html
-- title（57）：110 V 800 A water-cooled rectifier for continuous casting
-- description（118）：110 V 800 A water-cooled rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 800 A water-cooled rectifier for continuous casting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4941-3396.html
+## /products/energy-storage/nh-ess3-200-16.html
+- title（49）：NH-ESS3-200-16 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-16 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-16.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
 
-## /news/case/case-plating-4355-4051.html
-- title（59）：380 V 500 A thyristor rectifier for metal surface finishing
-- description（120）：380 V 500 A thyristor rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 500 A thyristor rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4355-4051.html
+## /products/energy-storage/nh-ess300-200-19.html
+- title（51）：NH-ESS300-200-19 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-19 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-19.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
 
-## /news/case/case-plating-3870-3011.html
-- title（49）：4000 A 24 V SCR phase-control for foil etching #2
-- description（131）：aluminium foil etching: 4000 A 24 V SCR phase-control for foil etching #2. 2,100 A at 12 V DC (30 kW cabinet), sized at 5–20 A/dm².
-- h1：4000 A 24 V SCR phase-control for foil etching #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3870-3011.html
+## /products/energy-storage/nh-ess600-50-13.html
+- title（49）：NH-ESS600-50-13 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-13 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1054；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
 
-## /news/case/case-battery-2148-4590.html
-- title（56）：4000 A 36 V SCR phase-control for single-crystal furnace
-- description（131）：single-crystal furnace heating: 4000 A 36 V SCR phase-control for single-crystal furnace heating. 140 A at 300 V DC (50 kW cabinet)
-- h1：4000 A 36 V SCR phase-control for single-crystal furnace
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2148-4590.html
+## /products/energy-storage/nh-ess200-500-8.html
+- title（50）：NH-ESS200-500-8 200 V 500 A pack testing rectifier
+- description（156）：NH-ESS200-500-8 200 V 500 A pack testing rectifier: 100.0 kW, 200.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 500 A pack testing rectifier (NH-ESS200-500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-500-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1061；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
 
-## /news/case/case-battery-0221-8871.html
-- title（59）：battery formation: lithium module testing 6-pulse(retrofit)
-- description（149）：battery formation and cycling a single-tank addition — lithium module testing (legacy rectifier retrofit): 270 A at 300 V (100 kW single cabinet) for
-- h1：battery formation: lithium module testing 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0221-8871.html
+## /products/energy-storage/nh-ess48-100-26.html
+- title（53）：NH-ESS48-100-26 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-26 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-26.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1130；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
 
-## /news/case/case-plating-0659-6552.html
-- title（57）：plating: fastener barrel plating, 44 kW 6-pulse(new line)
-- description（150）：hardware electroplating an efficiency replacement — fastener barrel plating (first commissioning of a new line): 3,700 A at 12 V (50 kW single cabinet
-- h1：plating: fastener barrel plating, 44 kW 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0659-6552.html
+## /products/energy-storage/nh-ess60-1500-3.html
+- title（50）：NH-ESS60-1500-3 60 V 1500 A pack testing rectifier
+- description（155）：NH-ESS60-1500-3 60 V 1500 A pack testing rectifier: 90.0 kW, 60.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 1500 A pack testing rectifier (NH-ESS60-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-1500-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1143；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
 
-## /news/case/case-cu-5757-1273.html
-- title（49）：380 V 300 A stabilised rectifier for electrolysis
-- description（110）：380 V 300 A stabilised rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 300 A stabilised rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-5757-1273.html
+## /products/energy-storage/nh-ess300-1000-3.html
+- title（50）：NH-ESS300-1000-3 300 V 1000 A cap ageing rectifier
+- description（157）：NH-ESS300-1000-3 300 V 1000 A cap ageing rectifier: 300.0 kW, 300.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 1000 A cap ageing rectifier (NH-ESS300-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-1000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
 
-## /news/case/case-battery-5747-5886.html
-- title（47）：380 V 150 A stabilised rectifier for capacitors
-- description（108）：380 V 150 A stabilised rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 150 A stabilised rectifier for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5747-5886.html
+## /products/energy-storage/nh-ess500-200.html
+- title（64）：NH-ESS500-200 100 kW 500 V / 200 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS500-200 100 kW 500 V / 200 A Battery Test &amp; New-Energy: 100 kW, 500 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 500 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-200.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
 
-## /news/case/case-plating-5494-8575.html
-- title（56）：72 V 200 A modular rectifier for metal surface finishing
-- description（117）：72 V 200 A modular rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 200 A modular rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5494-8575.html
+## /products/energy-storage/nh-ess200-2000-6.html
+- title（52）：NH-ESS200-2000-6 200 V 2000 A pack testing rectifier
+- description（151）：NH-ESS200-2000-6 200 V 2000 A pack testing rectifier: 400.0 kW, 200.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 2000 A pack testing rectifier (NH-ESS200-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-2000-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
 
-## /news/case/case-plating-3729-3079.html
-- title（54）：150 A 15 V IGBT water-cooled for diamond wheel plating
-- description（134）：diamond wheel plating: 150 A 15 V IGBT water-cooled for diamond wheel plating. 1,700 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm².
-- h1：150 A 15 V IGBT water-cooled for diamond wheel plating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3729-3079.html
+## /products/energy-storage/nh-ess300-1500.html
+- title（66）：NH-ESS300-1500 450 kW 300 V / 1500 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS300-1500 450 kW 300 V / 1500 A Battery Test &amp; New-Energy: 450 kW, 300 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：450 kW 300 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-1500.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1068；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1468；图片：6
 
-## /news/case/case-battery-5531-8009.html
-- title（43）：220 V 200 A modular rectifier for DC panels
-- description（104）：220 V 200 A modular rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 200 A modular rectifier for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5531-8009.html
+## /products/energy-storage/nh-ess60-300-2.html
+- title（52）：NH-ESS60-300-2 60 V 300 A solar simulators rectifier
+- description（156）：NH-ESS60-300-2 60 V 300 A solar simulators rectifier: 18.0 kW, 60.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 300 A solar simulators rectifier (NH-ESS60-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-300-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：886；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
 
-## /news/case/case-battery-4682-6395.html
-- title（45）：72 V 100 A smart rectifier for heat treatment
-- description（106）：72 V 100 A smart rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 100 A smart rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4682-6395.html
+## /products/energy-storage/nh-ess600-800-6.html
+- title（52）：NH-ESS600-800-6 600 V 800 A cell formation rectifier
+- description（158）：NH-ESS600-800-6 600 V 800 A cell formation rectifier: 480.0 kW, 600.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 800 A cell formation rectifier (NH-ESS600-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
 
-## /news/case/case-ec-0932-1695.html
-- title（59）：electrocoagulation: oily wastewater 12-pulse(energy saving)
-- description（150）：electrochemical water treatment a full-line retrofit — oily wastewater (energy cost sensitive): 6,800 A at 60 V (500 kW single cabinet) for a 3384 dm²
-- h1：electrocoagulation: oily wastewater 12-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0932-1695.html
+## /products/energy-storage/nh-ess200-50-5.html
+- title（52）：NH-ESS200-50-5 200 V 50 A solar simulators rectifier
+- description（156）：NH-ESS200-50-5 200 V 50 A solar simulators rectifier: 10.0 kW, 200.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 50 A solar simulators rectifier (NH-ESS200-50-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-50-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1091；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
 
-## /news/case/case-cu-2449-3854.html
-- title（53）：8000 A 150 V IGBT water-cooled for hydrometallurgy #5
-- description（136）：hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy #5. 30,900 A at 200 V DC (1000 kW x 7 units), sized at 250–350 A/m².
-- h1：8000 A 150 V IGBT water-cooled for hydrometallurgy #5
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-2449-3854.html
+## /products/energy-storage/nh-ess60-2000-2.html
+- title（66）：NH-ESS60-2000-2 120 kW 60 V / 2000 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS60-2000-2 120 kW 60 V / 2000 A Battery Test &amp; New-Energy: 120 kW, 60 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：120 kW 60 V / 2000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS60-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-2000-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1068；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
 
-## /news/case/case-h2-0637-8482.html
-- title（49）：H2 electrolysis: green hydrogen 6-pulse(new line)
-- description（149）：water electrolysis for hydrogen a single-tank addition — green hydrogen demonstration (first commissioning of a new line): 12,000 A at 300 V (1000 kW
-- h1：H2 electrolysis: green hydrogen 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0637-8482.html
+## /products/energy-storage/nh-ess600-1000-5.html
+- title（51）：NH-ESS600-1000-5 600 kW 600 V / 1000 A Battery Test
+- description（152）：NH-ESS600-1000-5 600 kW 600 V / 1000 A Battery Test: 600 kW, 600 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 kW 600 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1000-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1099；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1468；图片：6
 
-## /news/case/case-alu-0122-5446.html
-- title（60）：Al smelting: 200 kA prebake series, 29 MW 12-pulse(retrofit)
-- description（150）：aluminium smelting a capacity ramp-up — 200 kA prebake series (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in tota
-- h1：Al smelting: 200 kA prebake series, 29 MW 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0122-5446.html
+## /products/energy-storage/nh-ess300-200-13.html
+- title（51）：NH-ESS300-200-13 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-13 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1120；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
 
-## /news/case/case-battery-6221-765.html
-- title（51）：24 V 500 A plating rectifier for continuous casting
-- description（112）：24 V 500 A plating rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 500 A plating rectifier for continuous casting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6221-765.html
+## /products/energy-storage/nh-ess2-500-13.html
+- title（51）：NH-ESS2-500-13 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-13 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
 
-## /news/case/case-anodizing-5358-2429.html
-- title（47）：380 V 300 A three-phase rectifier for anodising
-- description（108）：380 V 300 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 300 A three-phase rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5358-2429.html
+## /products/energy-storage/nh-ess500-100-6.html
+- title（48）：NH-ESS500-100-6 500 V 100 A cap ageing rectifier
+- description（153）：NH-ESS500-100-6 500 V 100 A cap ageing rectifier: 50.0 kW, 500.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 100 A cap ageing rectifier (NH-ESS500-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-100-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
 
-## /news/case/case-battery-6871-7423.html
-- title（50）：72 V 50 A battery charger for charging stations #2
-- description（111）：72 V 50 A battery charger for charging stations #2: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 50 A battery charger for charging stations #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6871-7423.html
+## /products/energy-storage/nh-ess300-200-7.html
+- title（50）：NH-ESS300-200-7 300 V 200 A pack testing rectifier
+- description（149）：NH-ESS300-200-7 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
 
-## /news/case/case-battery-3927-4338.html
-- title（55）：300 A 90 V IGBT water-cooled for magnetic separation #2
-- description（146）：electromagnetic separation: 300 A 90 V IGBT water-cooled for magnetic separation #2. 170 A at 300 V DC (50 kW cabinet), sized at 200–2,000 A coil.
-- h1：300 A 90 V IGBT water-cooled for magnetic separation #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3927-4338.html
+## /products/energy-storage/nh-ess150-1500.html
+- title（66）：NH-ESS150-1500 225 kW 150 V / 1500 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS150-1500 225 kW 150 V / 1500 A Battery Test &amp; New-Energy: 225 kW, 150 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：225 kW 150 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-1500.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1068；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
 
-## /news/case/case-ec-2871-6354.html
-- title（55）：500 A 24 V pulse for electrocoagulation: retrofit notes
-- description（123）：electrocoagulation wastewater: 500 A 24 V pulse for electrocoagulation: retrofit notes. 5,200 A at 60 V DC (300 kW cabinet)
-- h1：500 A 24 V pulse for electrocoagulation: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-2871-6354.html
+## /products/energy-storage/nh-ess48-100-23.html
+- title（53）：NH-ESS48-100-23 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-23 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-23.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1049；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
 
-## /news/case/case-battery-2338-8074.html
-- title（62）：30 A 750 V high-frequency switching for micro-arc oxidation #6
-- description（140）：micro-arc oxidation: 30 A 750 V high-frequency switching for micro-arc oxidation #6. 210 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
-- h1：30 A 750 V high-frequency switching for micro-arc oxidation #6
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2338-8074.html
+## /products/energy-storage/nh-ess300-200-14.html
+- title（51）：NH-ESS300-200-14 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-14 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-14.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1059；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
 
-## /news/case/case-battery-2466-7271.html
-- title（58）：20 A 1000 V modular for laser power supply: retrofit notes
-- description（137）：laser power supply: 20 A 1000 V modular for laser power supply: retrofit notes. 380 A at 300 V DC (150 kW cabinet), sized at 5–60 A pump.
-- h1：20 A 1000 V modular for laser power supply: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2466-7271.html
+## /products/energy-storage/nh-ess12-100-3.html
+- title（46）：NH-ESS12-100-3 12 V 100 A PV testing rectifier
+- description（149）：NH-ESS12-100-3 12 V 100 A PV testing rectifier: 1.2 kW, 12.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 100 A PV testing rectifier (NH-ESS12-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-100-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1084；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
 
-## /news/case/case-anodizing-3819-401.html
-- title（54）：6000 A 20 V IGBT water-cooled for profile anodising #4
-- description（141）：aluminium profile anodising: 6000 A 20 V IGBT water-cooled for profile anodising #4. 350 A at 18 V DC (5 kW cabinet), sized at 1.2–1.8 A/dm².
-- h1：6000 A 20 V IGBT water-cooled for profile anodising #4
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3819-401.html
+## /products/energy-storage/nh-ess48-100-33.html
+- title（53）：NH-ESS48-100-33 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-33 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-33)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-33.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/case/case-ec-4473-8036.html
-- title（57）：60 V 5,000 A high-power rectifier for cathodic protection
-- description（118）：60 V 5,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 5,000 A high-power rectifier for cathodic protection
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-4473-8036.html
+## /products/energy-storage/nh-ess12-1500.html
+- title（63）：NH-ESS12-1500 18 kW 12 V / 1500 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS12-1500 18 kW 12 V / 1500 A Battery Test &amp; New-Energy: 18 kW, 12 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：18 kW 12 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1500.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
 
-## /news/case/case-pcb-4586-3063.html
-- title（48）：12 V 500 A smart rectifier for PCB manufacturing
-- description（109）：12 V 500 A smart rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 500 A smart rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-4586-3063.html
+## /products/energy-storage/nh-ess100-10.html
+- title（60）：NH-ESS100-10 1 kW 100 V / 10 A Battery Test &amp; New-Energy
+- description（157）：NH-ESS100-10 1 kW 100 V / 10 A Battery Test &amp; New-Energy: 1 kW, 100 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1 kW 100 V / 10 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：869；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
 
-## /news/case/case-battery-0218-4388.html
-- title（61）：battery formation: lead-acid formation, 69 12-pulse(retrofit)
-- description（149）：battery formation and cycling a capacity ramp-up — lead-acid formation (legacy rectifier retrofit): 230 A at 300 V (75 kW single cabinet) for a 38 通道
-- h1：battery formation: lead-acid formation, 69 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0218-4388.html
+## /products/energy-storage/nh-ess12-200-10.html
+- title（53）：NH-ESS12-200-10 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-10 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1110；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
 
-## /news/case/case-battery-2611-1156.html
-- title（53）：500 A 100 V high-frequency switching for pack testing
-- description（150）：battery pack testing: 500 A 100 V high-frequency switching for pack testing. 160 A at 300 V DC (50 kW cabinet), sized at 0.5–2 C charge and discharge.
-- h1：500 A 100 V high-frequency switching for pack testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2611-1156.html
+## /products/energy-storage/nh-ess5000-2a.html
+- title（47）：NH-ESS5000-2A 5000 V 2 A cap charging rectifier
+- description（151）：NH-ESS5000-2A 5000 V 2 A cap charging rectifier: 10.0 kW, 5000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 2 A cap charging rectifier (NH-ESS5000-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5000-2a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1080；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
 
-## /news/case/case-h2-0036-2590.html
-- title（60）：H2 electrolysis: green hydrogen demonstration, 2 MW 12-pulse
-- description（150）：water electrolysis for hydrogen a full-line retrofit — green hydrogen demonstration: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a
-- h1：H2 electrolysis: green hydrogen demonstration, 2 MW 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0036-2590.html
+## /products/energy-storage/nh-ess48-100-22.html
+- title（53）：NH-ESS48-100-22 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-22 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-22.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1086；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
 
-## /news/case/case-h2-0764-738.html
-- title（59）：H2 electrolysis: industrial by-product 12-pulse(shock load)
-- description（149）：water electrolysis for hydrogen a full-line retrofit — industrial by-product hydrogen upgrading (high-current shock loads): 6,000 A at 300 V (1000 kW
-- h1：H2 electrolysis: industrial by-product 12-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0764-738.html
+## /products/energy-storage/nh-ess300-800-3.html
+- title（66）：NH-ESS300-800-3 240 kW 300 V / 800 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS300-800-3 240 kW 300 V / 800 A Battery Test &amp; New-Energy: 240 kW, 300 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：240 kW 300 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-800-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1120；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1473；图片：6
 
-## /news/case/case-ec-0924-3628.html
-- title（51）：electrocoagulation: textile 12-pulse(energy saving)
-- description（149）：electrochemical water treatment a full-line retrofit — textile wastewater (energy cost sensitive): 6,200 A at 60 V (500 kW single cabinet) for a 3088
-- h1：electrocoagulation: textile 12-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0924-3628.html
+## /products/energy-storage/nh-ess500-300-2.html
+- title（66）：NH-ESS500-300-2 150 kW 500 V / 300 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS500-300-2 150 kW 500 V / 300 A Battery Test &amp; New-Energy: 150 kW, 500 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 500 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-300-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
 
-## /news/case/case-cu-0132-368.html
-- title（61）：Cu/Zn electrowinning: copper tankhouse, 10 12-pulse(retrofit)
-- description（150）：copper and zinc electrowinning a full-line retrofit — copper tankhouse (legacy rectifier retrofit): 51,700 A at 200 V (1000 kW × 11 cabinets (11,000 k
-- h1：Cu/Zn electrowinning: copper tankhouse, 10 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0132-368.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
-
-## /news/case/case-plating-5424-8270.html
-- title（56）：36 V 500 A modular rectifier for metal surface finishing
-- description（117）：36 V 500 A modular rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 500 A modular rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5424-8270.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
-
-## /news/case/page-44.html
-- title（43）：Application Cases - page 44 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 44, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 44
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-44.html
+## /products/energy-storage/page-7.html
+- title（62）：Battery Test &amp; New-Energy Rectifiers — p.7 | Nenghua Power
+- description（158）：Page 7. Formation and pack testing, supercapacitor and capacitor charging, PV module flash testing, PCS and charger-module supply with regeneration. Pre-confi
+- h1：Battery Test &amp; New-Energy Rectifiers - page 7
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2169；图片：3
+- 词数：1889；图片：51
 
-## /news/case/case-battery-5700-4351.html
-- title（54）：110 V 500 A stabilised rectifier for charging stations
-- description（115）：110 V 500 A stabilised rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 500 A stabilised rectifier for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5700-4351.html
+## /products/energy-storage/nh-ess150-500-2.html
+- title（65）：NH-ESS150-500-2 75 kW 150 V / 500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS150-500-2 75 kW 150 V / 500 A Battery Test &amp; New-Energy: 75 kW, 150 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：75 kW 150 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-500-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
 
-## /news/case/case-pcb-2006-4159.html
-- title（54）：500 A 12 V high-frequency switching for PCB plating #3
-- description（149）：PCB plating: 500 A 12 V high-frequency switching for PCB plating #3. 640 A at 18 V DC (15 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole.
-- h1：500 A 12 V high-frequency switching for PCB plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-2006-4159.html
+## /products/energy-storage/nh-ess48-100-24.html
+- title（53）：NH-ESS48-100-24 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-24 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-24.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1104；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
 
-## /news/case/case-plating-6492-3952.html
-- title（41）：110 V 20 A battery charger for laboratory
-- description（102）：110 V 20 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 20 A battery charger for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-6492-3952.html
+## /products/energy-storage/nh-ess48-100-25.html
+- title（53）：NH-ESS48-100-25 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-25 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-25.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
 
-## /news/case/case-plating-4569-6884.html
-- title（45）：12 V 100 A smart rectifier for electroplating
-- description（106）：12 V 100 A smart rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 100 A smart rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4569-6884.html
+## /products/energy-storage/nh-ess300-300.html
+- title（63）：NH-ESS300-300 90 kW 300 V / 300 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS300-300 90 kW 300 V / 300 A Battery Test &amp; New-Energy: 90 kW, 300 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：90 kW 300 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-300.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
 
-## /news/case/case-pcb-0782-6791.html
-- title（61）：PCB plating: through-hole panel plating 12-pulse (shock load)
-- description（150）：PCB copper plating a capacity ramp-up — through-hole panel plating (high-current shock loads): 3,100 A at 18 V (75 kW single cabinet) for a 894 dm² lo
-- h1：PCB plating: through-hole panel plating 12-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0782-6791.html
+## /products/energy-storage/nh-ess100-200-3.html
+- title（52）：NH-ESS100-200-3 100 V 200 A cell formation rectifier
+- description（157）：NH-ESS100-200-3 100 V 200 A cell formation rectifier: 20.0 kW, 100.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 200 A cell formation rectifier (NH-ESS100-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-200-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1098；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
 
-## /news/case/case-battery-5350-8235.html
-- title（52）：380 V 100 A three-phase rectifier for heat treatment
-- description（113）：380 V 100 A three-phase rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 100 A three-phase rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5350-8235.html
+## /products/energy-storage/nh-ess60-2000-4.html
+- title（48）：NH-ESS60-2000-4 60 V 2000 A cap ageing rectifier
+- description（154）：NH-ESS60-2000-4 60 V 2000 A cap ageing rectifier: 120.0 kW, 60.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 2000 A cap ageing rectifier (NH-ESS60-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-2000-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
 
-## /news/case/case-alu-0001-7508.html
-- title（47）：Al smelting: 200 kA prebake series, 36 MW (598)
-- description（150）：aluminium smelting a single-tank addition — 200 kA prebake series: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0
-- h1：Al smelting: 200 kA prebake series, 36 MW (598)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0001-7508.html
+## /products/energy-storage/nh-ess600-500-3.html
+- title（66）：NH-ESS600-500-3 300 kW 600 V / 500 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS600-500-3 300 kW 600 V / 500 A Battery Test &amp; New-Energy: 300 kW, 600 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 600 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-500-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1103；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
 
-## /news/case/case-plating-0652-2043.html
-- title（60）：plating: hydraulic rod hard chrome, 32 kW 12-pulse(new line)
-- description（150）：hardware electroplating a full-line retrofit — hydraulic rod hard chrome (first commissioning of a new line): 2,700 A at 12 V (30 kW single cabinet) f
-- h1：plating: hydraulic rod hard chrome, 32 kW 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0652-2043.html
+## /products/energy-storage/nh-ess30000-50ma.html
+- title（53）：NH-ESS30000-50mA 1.5 kW 30000 V / 0.05 A Battery Test
+- description（156）：NH-ESS30000-50mA 1.5 kW 30000 V / 0.05 A Battery Test: 1.5 kW, 30000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1.5 kW 30000 V / 0.05 A Battery Test &amp; New-Energy Rectifiers (NH-ESS30000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess30000-50ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1106；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
 
-## /news/case/case-ec-6076-2744.html
-- title（57）：48 V 800 A electrolysis rectifier for cathodic protection
-- description（118）：48 V 800 A electrolysis rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 800 A electrolysis rectifier for cathodic protection
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-6076-2744.html
+## /products/energy-storage/nh-ess150-200.html
+- title（46）：NH-ESS150-200 150 V 200 A PV testing rectifier
+- description（151）：NH-ESS150-200 150 V 200 A PV testing rectifier: 30.0 kW, 150.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 200 A PV testing rectifier (NH-ESS150-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-200.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
 
-## /news/case/case-battery-5680-1746.html
-- title（53）：110 V 20 A stabilised rectifier for induction heating
-- description（114）：110 V 20 A stabilised rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 20 A stabilised rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5680-1746.html
+## /products/energy-storage/nh-ess12-200-23.html
+- title（53）：NH-ESS12-200-23 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-23 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-23.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
 
-## /news/case/case-cu-3180-110.html
-- title（54）：8000 A 220 V SCR phase-control for nickel-cobalt EW #2
-- description（130）：nickel and cobalt electrowinning: 8000 A 220 V SCR phase-control for nickel-cobalt EW #2. 25,000 A at 200 V DC (1000 kW x 5 units)
-- h1：8000 A 220 V SCR phase-control for nickel-cobalt EW #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-3180-110.html
+## /products/energy-storage/nh-ess500-200-9.html
+- title（48）：NH-ESS500-200-9 500 V 200 A cap ageing rectifier
+- description（154）：NH-ESS500-200-9 500 V 200 A cap ageing rectifier: 100.0 kW, 500.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 200 A cap ageing rectifier (NH-ESS500-200-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-200-9.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
 
-## /news/case/case-alu-0366-5568.html
-- title（60）：Al smelting: 400 kA large prebake cells 12-pulse (acid mist)
-- description（150）：aluminium smelting a capacity ramp-up — 400 kA large prebake cells (humid acid-mist plant): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in tot
-- h1：Al smelting: 400 kA large prebake cells 12-pulse (acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0366-5568.html
+## /products/energy-storage/nh-ess150-500-3.html
+- title（48）：NH-ESS150-500-3 150 V 500 A PV testing rectifier
+- description（153）：NH-ESS150-500-3 150 V 500 A PV testing rectifier: 75.0 kW, 150.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 500 A PV testing rectifier (NH-ESS150-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-500-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1129；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
 
-## /news/case/case-cu-0256-5351.html
-- title（62）：Cu/Zn electrowinning: zinc electrowinning 12-pulse(multi-tank)
-- description（150）：copper and zinc electrowinning a full-line retrofit — zinc electrowinning plant (multi-tank parallel line): 22,700 A at 200 V (1000 kW × 5 cabinets (5
-- h1：Cu/Zn electrowinning: zinc electrowinning 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0256-5351.html
+## /products/energy-storage/nh-ess12-1000-12.html
+- title（55）：NH-ESS12-1000-12 12 V 1000 A battery charging rectifier
+- description（154）：NH-ESS12-1000-12 12 V 1000 A battery charging rectifier: 12.0 kW, 12.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：12 V 1000 A battery charging rectifier (NH-ESS12-1000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1000-12.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1103；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
 
-## /news/case/case-battery-6437-5154.html
-- title（39）：60 V 20 A battery charger for DC panels
-- description（100）：60 V 20 A battery charger for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 20 A battery charger for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6437-5154.html
+## /products/energy-storage/nh-ess1000-100-10.html
+- title（51）：NH-ESS1000-100-10 1000 V 100 A EV modules rectifier
+- description（158）：NH-ESS1000-100-10 1000 V 100 A EV modules rectifier: 100.0 kW, 1000.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 100 A EV modules rectifier (NH-ESS1000-100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-100-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：875；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
 
-## /news/case/case-battery-3430-5804.html
-- title（51）：30 A 600 V pulse for vacuum coating: retrofit notes
-- description（134）：vacuum coating: 30 A 600 V pulse for vacuum coating: retrofit notes. 310 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
-- h1：30 A 600 V pulse for vacuum coating: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3430-5804.html
+## /products/energy-storage/nh-ess12-800-3.html
+- title（52）：NH-ESS12-800-3 12 V 800 A battery charging rectifier
+- description（155）：NH-ESS12-800-3 12 V 800 A battery charging rectifier: 9.6 kW, 12.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 800 A battery charging rectifier (NH-ESS12-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-800-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1066；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
 
-## /news/case/case-battery-0105-3032.html
-- title（58）：battery formation: storage pack cycling, 78 kW new 6-pulse
-- description（150）：battery formation and cycling a single-tank addition — storage pack cycling: 260 A at 300 V (100 kW single cabinet) for a 39 通道 load at 0.1, with proc
-- h1：battery formation: storage pack cycling, 78 kW new 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0105-3032.html
+## /products/energy-storage/nh-ess200-300-3.html
+- title（55）：NH-ESS200-300-3 200 V 300 A supercap charging rectifier
+- description（152）：NH-ESS200-300-3 200 V 300 A supercap charging rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 300 A supercap charging rectifier (NH-ESS200-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-300-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1076；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
 
-## /news/case/case-ec-0327-198.html
-- title（62）：electrocoagulation: textile wastewater, 60 6-pulse(multi-tank)
-- description（149）：electrochemical water treatment an efficiency replacement — textile wastewater (multi-tank parallel line): 1,000 A at 60 V (75 kW single cabinet) for
-- h1：electrocoagulation: textile wastewater, 60 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0327-198.html
+## /products/energy-storage/nh-ess12-200-21.html
+- title（53）：NH-ESS12-200-21 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-21 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-21.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1061；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/case/case-battery-4005-1748.html
-- title（56）：36 V 50 A high-frequency rectifier for induction heating
-- description（117）：36 V 50 A high-frequency rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 50 A high-frequency rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4005-1748.html
+## /products/energy-storage/nh-ess12-500-4.html
+- title（62）：NH-ESS12-500-4 6 kW 12 V / 500 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS12-500-4 6 kW 12 V / 500 A Battery Test &amp; New-Energy: 6 kW, 12 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 12 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-500-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：873；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/case/case-plating-5351-3010.html
-- title（48）：380 V 150 A three-phase rectifier for laboratory
-- description（109）：380 V 150 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 150 A three-phase rectifier for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5351-3010.html
+## /products/energy-storage/nh-ess500-50-6.html
+- title（52）：NH-ESS500-50-6 500 V 50 A battery charging rectifier
+- description（156）：NH-ESS500-50-6 500 V 50 A battery charging rectifier: 25.0 kW, 500.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 50 A battery charging rectifier (NH-ESS500-50-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-50-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：847；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
 
-## /news/case/case-battery-5261-1030.html
-- title（54）：60 V 150 A three-phase rectifier for charging stations
-- description（115）：60 V 150 A three-phase rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 150 A three-phase rectifier for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5261-1030.html
+## /products/energy-storage/nh-ess60-2000-3.html
+- title（52）：NH-ESS60-2000-3 60 V 2000 A cell formation rectifier
+- description（158）：NH-ESS60-2000-3 60 V 2000 A cell formation rectifier: 120.0 kW, 60.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 2000 A cell formation rectifier (NH-ESS60-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-2000-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
 
-## /news/case/case-alu-0244-5296.html
-- title（60）：Al smelting: 400 kA large prebake cells 12-pulse(multi-tank)
-- description（150）：aluminium smelting a full-line retrofit — 400 kA large prebake cells (multi-tank parallel line): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW i
-- h1：Al smelting: 400 kA large prebake cells 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0244-5296.html
+## /products/energy-storage/nh-ess300-200-26.html
+- title（56）：NH-ESS300-200-26 300 V 200 A supercap charging rectifier
+- description（153）：NH-ESS300-200-26 300 V 200 A supercap charging rectifier: 60.0 kW, 300.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 V 200 A supercap charging rectifier (NH-ESS300-200-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-26.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1124；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
 
-## /news/case/case-ec-0690-8595.html
-- title（62）：electrocoagulation: heavy-metal wastewater 12-pulse (new line)
-- description（150）：electrochemical water treatment a capacity ramp-up — heavy-metal wastewater (first commissioning of a new line): 4,500 A at 60 V (300 kW single cabine
-- h1：electrocoagulation: heavy-metal wastewater 12-pulse (new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0690-8595.html
+## /products/energy-storage/nh-ess500-800-4.html
+- title（66）：NH-ESS500-800-4 400 kW 500 V / 800 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS500-800-4 400 kW 500 V / 800 A Battery Test &amp; New-Energy: 400 kW, 500 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 500 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-800-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-800-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
 
-## /news/case/page-30.html
-- title（43）：Application Cases - page 30 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 30, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 30
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-30.html
+## /products/energy-storage/nh-ess48-800-5.html
+- title（46）：NH-ESS48-800-5 48 V 800 A EV modules rectifier
+- description（150）：NH-ESS48-800-5 48 V 800 A EV modules rectifier: 38.4 kW, 48.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 800 A EV modules rectifier (NH-ESS48-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/energy-storage/nh-ess48-100-38.html
+- title（47）：NH-ESS48-100-38 48 V 100 A EV modules rectifier
+- description（150）：NH-ESS48-100-38 48 V 100 A EV modules rectifier: 4.8 kW, 48.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A EV modules rectifier (NH-ESS48-100-38)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-38.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess200-200.html
+- title（63）：NH-ESS200-200 40 kW 200 V / 200 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS200-200 40 kW 200 V / 200 A Battery Test &amp; New-Energy: 40 kW, 200 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 200 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/energy-storage/nh-ess3-200-3.html
+- title（48）：NH-ESS3-200-3 3 V 200 A cell formation rectifier
+- description（146）：NH-ESS3-200-3 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess3-200-25.html
+- title（49）：NH-ESS3-200-25 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-25 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/energy-storage/nh-ess600-800-9.html
+- title（48）：NH-ESS600-800-9 600 V 800 A cap ageing rectifier
+- description（154）：NH-ESS600-800-9 600 V 800 A cap ageing rectifier: 480.0 kW, 600.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 800 A cap ageing rectifier (NH-ESS600-800-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess24-100-11.html
+- title（47）：NH-ESS24-100-11 24 V 100 A EV modules rectifier
+- description（150）：NH-ESS24-100-11 24 V 100 A EV modules rectifier: 2.4 kW, 24.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 100 A EV modules rectifier (NH-ESS24-100-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-100-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/energy-storage/nh-ess48-200-5.html
+- title（46）：NH-ESS48-200-5 48 V 200 A EV modules rectifier
+- description（149）：NH-ESS48-200-5 48 V 200 A EV modules rectifier: 9.6 kW, 48.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A EV modules rectifier (NH-ESS48-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/energy-storage/nh-ess150-100-5.html
+- title（48）：NH-ESS150-100-5 150 V 100 A PV testing rectifier
+- description（153）：NH-ESS150-100-5 150 V 100 A PV testing rectifier: 15.0 kW, 150.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 100 A PV testing rectifier (NH-ESS150-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess3-200-21.html
+- title（49）：NH-ESS3-200-21 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-21 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/energy-storage/nh-ess500-300-7.html
+- title（52）：NH-ESS500-300-7 500 V 300 A cell formation rectifier
+- description（158）：NH-ESS500-300-7 500 V 300 A cell formation rectifier: 150.0 kW, 500.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 300 A cell formation rectifier (NH-ESS500-300-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-300-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/energy-storage/nh-ess12-200-12.html
+- title（53）：NH-ESS12-200-12 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-12 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess24-200-3.html
+- title（48）：NH-ESS24-200-3 24 V 200 A pack testing rectifier
+- description（151）：NH-ESS24-200-3 24 V 200 A pack testing rectifier: 4.8 kW, 24.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A pack testing rectifier (NH-ESS24-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/energy-storage/nh-ess1000-200-2.html
+- title（51）：NH-ESS1000-200-2 200 kW 1000 V / 200 A Battery Test
+- description（158）：NH-ESS1000-200-2 200 kW 1000 V / 200 A Battery Test: 200 kW, 1000 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：200 kW 1000 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
+
+## /products/energy-storage/nh-ess200-100.html
+- title（63）：NH-ESS200-100 20 kW 200 V / 100 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS200-100 20 kW 200 V / 100 A Battery Test &amp; New-Energy: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20 kW 200 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/energy-storage/nh-ess100-500-4.html
+- title（50）：NH-ESS100-500-4 100 V 500 A pack testing rectifier
+- description（149）：NH-ESS100-500-4 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess600-800.html
+- title（64）：NH-ESS600-800 480 kW 600 V / 800 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS600-800 480 kW 600 V / 800 A Battery Test &amp; New-Energy: 480 kW, 600 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：480 kW 600 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/energy-storage/nh-ess800-200-8.html
+- title（41）：NH-ESS800-200-8 800 V 200 A PCS rectifier
+- description（147）：NH-ESS800-200-8 800 V 200 A PCS rectifier: 160.0 kW, 800.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 200 A PCS rectifier (NH-ESS800-200-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/energy-storage/nh-ess3-200-5.html
+- title（48）：NH-ESS3-200-5 3 V 200 A cell formation rectifier
+- description（146）：NH-ESS3-200-5 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/energy-storage/nh-ess1000-800-7.html
+- title（52）：NH-ESS1000-800-7 1000 V 800 A pack testing rectifier
+- description（151）：NH-ESS1000-800-7 1000 V 800 A pack testing rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 800 A pack testing rectifier (NH-ESS1000-800-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-800-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/energy-storage/nh-ess300-500-2.html
+- title（54）：NH-ESS300-500-2 300 V 500 A battery charging rectifier
+- description（152）：NH-ESS300-500-2 300 V 500 A battery charging rectifier: 150.0 kW, 300.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 V 500 A battery charging rectifier (NH-ESS300-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/energy-storage/nh-ess500-800-7.html
+- title（48）：NH-ESS500-800-7 500 V 800 A cap ageing rectifier
+- description（154）：NH-ESS500-800-7 500 V 800 A cap ageing rectifier: 400.0 kW, 500.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 800 A cap ageing rectifier (NH-ESS500-800-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-800-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess600-50-10.html
+- title（49）：NH-ESS600-50-10 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-10 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/energy-storage/nh-ess500-1000-3.html
+- title（51）：NH-ESS500-1000-3 500 kW 500 V / 1000 A Battery Test
+- description（152）：NH-ESS500-1000-3 500 kW 500 V / 1000 A Battery Test: 500 kW, 500 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 kW 500 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/energy-storage/nh-ess600-10.html
+- title（60）：NH-ESS600-10 6 kW 600 V / 10 A Battery Test &amp; New-Energy
+- description（157）：NH-ESS600-10 6 kW 600 V / 10 A Battery Test &amp; New-Energy: 6 kW, 600 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 600 V / 10 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/energy-storage/nh-ess100-800.html
+- title（63）：NH-ESS100-800 80 kW 100 V / 800 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS100-800 80 kW 100 V / 800 A Battery Test &amp; New-Energy: 80 kW, 100 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 100 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/energy-storage/nh-ess12-100-2.html
+- title（64）：NH-ESS12-100-2 1.2 kW 12 V / 100 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS12-100-2 1.2 kW 12 V / 100 A Battery Test &amp; New-Energy: 1.2 kW, 12 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.2 kW 12 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/energy-storage/nh-ess200-300-2.html
+- title（65）：NH-ESS200-300-2 60 kW 200 V / 300 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS200-300-2 60 kW 200 V / 300 A Battery Test &amp; New-Energy: 60 kW, 200 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 kW 200 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-300-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/energy-storage/nh-ess2-500-18.html
+- title（51）：NH-ESS2-500-18 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-18 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/energy-storage/nh-ess200-500-9.html
+- title（48）：NH-ESS200-500-9 200 V 500 A EV modules rectifier
+- description（154）：NH-ESS200-500-9 200 V 500 A EV modules rectifier: 100.0 kW, 200.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 500 A EV modules rectifier (NH-ESS200-500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess800-500-6.html
+- title（50）：NH-ESS800-500-6 800 V 500 A pack testing rectifier
+- description（156）：NH-ESS800-500-6 800 V 500 A pack testing rectifier: 400.0 kW, 800.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 500 A pack testing rectifier (NH-ESS800-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/energy-storage/nh-ess2-500-23.html
+- title（51）：NH-ESS2-500-23 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-23 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/energy-storage/nh-ess600-50-11.html
+- title（49）：NH-ESS600-50-11 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-11 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/energy-storage/nh-ess1500-1a-2.html
+- title（49）：NH-ESS1500-1A-2 1500 V 1 A cap charging rectifier
+- description（152）：NH-ESS1500-1A-2 1500 V 1 A cap charging rectifier: 1.5 kW, 1500.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 1 A cap charging rectifier (NH-ESS1500-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1500-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess300-100-4.html
+- title（41）：NH-ESS300-100-4 300 V 100 A PCS rectifier
+- description（152）：NH-ESS300-100-4 300 V 100 A PCS rectifier: 30.0 kW, 300.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：300 V 100 A PCS rectifier (NH-ESS300-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess400-50.html
+- title（50）：NH-ESS400-50 400 V 50 A solar simulators rectifier
+- description（154）：NH-ESS400-50 400 V 50 A solar simulators rectifier: 20.0 kW, 400.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 50 A solar simulators rectifier (NH-ESS400-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess24-300-4.html
+- title（50）：NH-ESS24-300-4 24 V 300 A cell formation rectifier
+- description（153）：NH-ESS24-300-4 24 V 300 A cell formation rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 300 A cell formation rectifier (NH-ESS24-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/energy-storage/nh-ess100-500-15.html
+- title（51）：NH-ESS100-500-15 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-15 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/energy-storage/nh-ess300-1500-7.html
+- title（50）：NH-ESS300-1500-7 300 V 1500 A cap ageing rectifier
+- description（157）：NH-ESS300-1500-7 300 V 1500 A cap ageing rectifier: 450.0 kW, 300.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 1500 A cap ageing rectifier (NH-ESS300-1500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-1500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/energy-storage/nh-ess100-500-21.html
+- title（51）：NH-ESS100-500-21 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-21 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/energy-storage/nh-ess200-500-11.html
+- title（56）：NH-ESS200-500-11 200 V 500 A supercap charging rectifier
+- description（154）：NH-ESS200-500-11 200 V 500 A supercap charging rectifier: 100.0 kW, 200.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 500 A supercap charging rectifier (NH-ESS200-500-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-500-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/energy-storage/nh-ess300-300-5.html
+- title（65）：NH-ESS300-300-5 90 kW 300 V / 300 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS300-300-5 90 kW 300 V / 300 A Battery Test &amp; New-Energy: 90 kW, 300 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：90 kW 300 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/energy-storage/nh-ess100-100.html
+- title（63）：NH-ESS100-100 10 kW 100 V / 100 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS100-100 10 kW 100 V / 100 A Battery Test &amp; New-Energy: 10 kW, 100 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 100 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/energy-storage/nh-ess500-1000-2.html
+- title（51）：NH-ESS500-1000-2 500 kW 500 V / 1000 A Battery Test
+- description（152）：NH-ESS500-1000-2 500 kW 500 V / 1000 A Battery Test: 500 kW, 500 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 kW 500 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/energy-storage/nh-ess48-100-32.html
+- title（53）：NH-ESS48-100-32 48 V 100 A battery charging rectifier
+- description（152）：NH-ESS48-100-32 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-32)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-32.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/energy-storage/nh-ess2-500-7.html
+- title（50）：NH-ESS2-500-7 2 V 500 A battery charging rectifier
+- description（146）：NH-ESS2-500-7 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess3-200-9.html
+- title（48）：NH-ESS3-200-9 3 V 200 A cell formation rectifier
+- description（146）：NH-ESS3-200-9 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/energy-storage/nh-ess400-2000.html
+- title（66）：NH-ESS400-2000 800 kW 400 V / 2000 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS400-2000 800 kW 400 V / 2000 A Battery Test &amp; New-Energy: 800 kW, 400 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：800 kW 400 V / 2000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS400-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/energy-storage/nh-ess100-1000-6.html
+- title（50）：NH-ESS100-1000-6 100 V 1000 A PV testing rectifier
+- description（157）：NH-ESS100-1000-6 100 V 1000 A PV testing rectifier: 100.0 kW, 100.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 1000 A PV testing rectifier (NH-ESS100-1000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/energy-storage/nh-ess60-1500-2.html
+- title（65）：NH-ESS60-1500-2 90 kW 60 V / 1500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS60-1500-2 90 kW 60 V / 1500 A Battery Test &amp; New-Energy: 90 kW, 60 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：90 kW 60 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS60-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-1500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/energy-storage/nh-ess48-100-12.html
+- title（53）：NH-ESS48-100-12 48 V 100 A battery charging rectifier
+- description（158）：NH-ESS48-100-12 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess60-800.html
+- title（61）：NH-ESS60-800 48 kW 60 V / 800 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS60-800 48 kW 60 V / 800 A Battery Test &amp; New-Energy: 48 kW, 60 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 60 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS60-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/energy-storage/nh-ess24-500-2.html
+- title（63）：NH-ESS24-500-2 12 kW 24 V / 500 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS24-500-2 12 kW 24 V / 500 A Battery Test &amp; New-Energy: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 kW 24 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/energy-storage/nh-ess200-2000.html
+- title（66）：NH-ESS200-2000 400 kW 200 V / 2000 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS200-2000 400 kW 200 V / 2000 A Battery Test &amp; New-Energy: 400 kW, 200 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 200 V / 2000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1470；图片：6
+
+## /products/energy-storage/nh-ess150-50-6.html
+- title（52）：NH-ESS150-50-6 150 V 50 A battery charging rectifier
+- description（155）：NH-ESS150-50-6 150 V 50 A battery charging rectifier: 7.5 kW, 150.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 50 A battery charging rectifier (NH-ESS150-50-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-50-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/energy-storage/nh-ess300-200-9.html
+- title（50）：NH-ESS300-200-9 300 V 200 A pack testing rectifier
+- description（149）：NH-ESS300-200-9 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess3-200-24.html
+- title（49）：NH-ESS3-200-24 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-24 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess48-100-7.html
+- title（52）：NH-ESS48-100-7 48 V 100 A battery charging rectifier
+- description（151）：NH-ESS48-100-7 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/energy-storage/nh-ess10000-0p01a.html
+- title（55）：NH-ESS10000-0.01A 10000 V 0.01 A cap charging rectifier
+- description（152）：NH-ESS10000-0.01A 10000 V 0.01 A cap charging rectifier: 0.1 kW, 10000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.01 A cap charging rectifier (NH-ESS10000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess10000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess2000-1000ma.html
+- title（65）：NH-ESS2000-1000mA 2 kW 2000 V / 1 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS2000-1000mA 2 kW 2000 V / 1 A Battery Test &amp; New-Energy: 2 kW, 2000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 2000 V / 1 A Battery Test &amp; New-Energy Rectifiers (NH-ESS2000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2000-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/energy-storage/nh-ess500-500-5.html
+- title（52）：NH-ESS500-500-5 500 V 500 A cell formation rectifier
+- description（158）：NH-ESS500-500-5 500 V 500 A cell formation rectifier: 250.0 kW, 500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 500 A cell formation rectifier (NH-ESS500-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/energy-storage/nh-ess100-100-2.html
+- title（65）：NH-ESS100-100-2 10 kW 100 V / 100 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS100-100-2 10 kW 100 V / 100 A Battery Test &amp; New-Energy: 10 kW, 100 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 100 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1474；图片：6
+
+## /products/energy-storage/nh-ess24-1000-2.html
+- title（65）：NH-ESS24-1000-2 24 kW 24 V / 1000 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS24-1000-2 24 kW 24 V / 1000 A Battery Test &amp; New-Energy: 24 kW, 24 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：24 kW 24 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/energy-storage/nh-ess600-1000-11.html
+- title（55）：NH-ESS600-1000-11 600 V 1000 A cell formation rectifier
+- description（154）：NH-ESS600-1000-11 600 V 1000 A cell formation rectifier: 600.0 kW, 600.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 V 1000 A cell formation rectifier (NH-ESS600-1000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/energy-storage/nh-ess600-200-4.html
+- title（66）：NH-ESS600-200-4 120 kW 600 V / 200 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS600-200-4 120 kW 600 V / 200 A Battery Test &amp; New-Energy: 120 kW, 600 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：120 kW 600 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess150-100-6.html
+- title（50）：NH-ESS150-100-6 150 V 100 A pack testing rectifier
+- description（155）：NH-ESS150-100-6 150 V 100 A pack testing rectifier: 15.0 kW, 150.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 100 A pack testing rectifier (NH-ESS150-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess100-1000-3.html
+- title（51）：NH-ESS100-1000-3 100 kW 100 V / 1000 A Battery Test
+- description（152）：NH-ESS100-1000-3 100 kW 100 V / 1000 A Battery Test: 100 kW, 100 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 kW 100 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess12-200-24.html
+- title（53）：NH-ESS12-200-24 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-24 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess500-1000.html
+- title（66）：NH-ESS500-1000 500 kW 500 V / 1000 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS500-1000 500 kW 500 V / 1000 A Battery Test &amp; New-Energy: 500 kW, 500 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：500 kW 500 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/energy-storage/nh-ess1000-1000-5.html
+- title（58）：NH-ESS1000-1000-5 1000 V 1000 A solar simulators rectifier
+- description（155）：NH-ESS1000-1000-5 1000 V 1000 A solar simulators rectifier: 1000.0 kW, 1000.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：1000 V 1000 A solar simulators rectifier (NH-ESS1000-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/energy-storage/nh-ess1000-1a.html
+- title（47）：NH-ESS1000-1A 1000 V 1 A cap charging rectifier
+- description（150）：NH-ESS1000-1A 1000 V 1 A cap charging rectifier: 1.0 kW, 1000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 1 A cap charging rectifier (NH-ESS1000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess3-200-11.html
+- title（49）：NH-ESS3-200-11 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-11 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess3-200-14.html
+- title（49）：NH-ESS3-200-14 3 V 200 A cell formation rectifier
+- description（147）：NH-ESS3-200-14 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/energy-storage/nh-ess100-500-16.html
+- title（51）：NH-ESS100-500-16 100 V 500 A pack testing rectifier
+- description（150）：NH-ESS100-500-16 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess300-50-4.html
+- title（52）：NH-ESS300-50-4 300 V 50 A battery charging rectifier
+- description（156）：NH-ESS300-50-4 300 V 50 A battery charging rectifier: 15.0 kW, 300.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 50 A battery charging rectifier (NH-ESS300-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess500-200-8.html
+- title（48）：NH-ESS500-200-8 500 V 200 A PV testing rectifier
+- description（154）：NH-ESS500-200-8 500 V 200 A PV testing rectifier: 100.0 kW, 500.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 200 A PV testing rectifier (NH-ESS500-200-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/energy-storage/nh-ess500-300-3.html
+- title（66）：NH-ESS500-300-3 150 kW 500 V / 300 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS500-300-3 150 kW 500 V / 300 A Battery Test &amp; New-Energy: 150 kW, 500 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 500 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/energy-storage/nh-ess48-50-2.html
+- title（62）：NH-ESS48-50-2 2.4 kW 48 V / 50 A Battery Test &amp; New-Energy
+- description（160）：NH-ESS48-50-2 2.4 kW 48 V / 50 A Battery Test &amp; New-Energy: 2.4 kW, 48 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2.4 kW 48 V / 50 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess1000-300-4.html
+- title（50）：NH-ESS1000-300-4 1000 V 300 A cap ageing rectifier
+- description（157）：NH-ESS1000-300-4 1000 V 300 A cap ageing rectifier: 300.0 kW, 1000.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 300 A cap ageing rectifier (NH-ESS1000-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/energy-storage/nh-ess12-500-8.html
+- title（39）：NH-ESS12-500-8 12 V 500 A PCS rectifier
+- description（142）：NH-ESS12-500-8 12 V 500 A PCS rectifier: 6.0 kW, 12.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 500 A PCS rectifier (NH-ESS12-500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess12-200-19.html
+- title（53）：NH-ESS12-200-19 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-19 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/energy-storage/nh-ess300-200-17.html
+- title（51）：NH-ESS300-200-17 300 V 200 A pack testing rectifier
+- description（150）：NH-ESS300-200-17 300 V 200 A pack testing rectifier: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A pack testing rectifier (NH-ESS300-200-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess2-500-15.html
+- title（51）：NH-ESS2-500-15 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-15 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/energy-storage/nh-ess150-500-4.html
+- title（52）：NH-ESS150-500-4 150 V 500 A cell formation rectifier
+- description（157）：NH-ESS150-500-4 150 V 500 A cell formation rectifier: 75.0 kW, 150.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 500 A cell formation rectifier (NH-ESS150-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/energy-storage/nh-ess600-800-4.html
+- title（66）：NH-ESS600-800-4 480 kW 600 V / 800 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS600-800-4 480 kW 600 V / 800 A Battery Test &amp; New-Energy: 480 kW, 600 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：480 kW 600 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-800-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess600-50-23.html
+- title（49）：NH-ESS600-50-23 600 V 50 A pack testing rectifier
+- description（147）：NH-ESS600-50-23 600 V 50 A pack testing rectifier: 30 kW, 600 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A pack testing rectifier (NH-ESS600-50-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-50-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/energy-storage/nh-ess12-500-9.html
+- title（39）：NH-ESS12-500-9 12 V 500 A PCS rectifier
+- description（142）：NH-ESS12-500-9 12 V 500 A PCS rectifier: 6.0 kW, 12.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 500 A PCS rectifier (NH-ESS12-500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/energy-storage/nh-ess12-50-2.html
+- title（44）：NH-ESS12-50-2 12 V 50 A EV modules rectifier
+- description（146）：NH-ESS12-50-2 12 V 50 A EV modules rectifier: 0.6 kW, 12.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 50 A EV modules rectifier (NH-ESS12-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/energy-storage/nh-ess400-1500-8.html
+- title（57）：NH-ESS400-1500-8 400 V 1500 A supercap charging rectifier
+- description（152）：NH-ESS400-1500-8 400 V 1500 A supercap charging rectifier: 600.0 kW, 400.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：400 V 1500 A supercap charging rectifier (NH-ESS400-1500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-1500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/energy-storage/nh-ess3-200-4.html
+- title（48）：NH-ESS3-200-4 3 V 200 A cell formation rectifier
+- description（146）：NH-ESS3-200-4 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/energy-storage/nh-ess100-800-3.html
+- title（65）：NH-ESS100-800-3 80 kW 100 V / 800 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS100-800-3 80 kW 100 V / 800 A Battery Test &amp; New-Energy: 80 kW, 100 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：80 kW 100 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS100-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/energy-storage/nh-ess1000-100-3.html
+- title（51）：NH-ESS1000-100-3 100 kW 1000 V / 100 A Battery Test
+- description（152）：NH-ESS1000-100-3 100 kW 1000 V / 100 A Battery Test: 100 kW, 1000 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 kW 1000 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/energy-storage/nh-ess60-100-5.html
+- title（46）：NH-ESS60-100-5 60 V 100 A cap ageing rectifier
+- description（149）：NH-ESS60-100-5 60 V 100 A cap ageing rectifier: 6.0 kW, 60.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 100 A cap ageing rectifier (NH-ESS60-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/energy-storage/nh-ess600-100-7.html
+- title（48）：NH-ESS600-100-7 600 V 100 A EV modules rectifier
+- description（153）：NH-ESS600-100-7 600 V 100 A EV modules rectifier: 60.0 kW, 600.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 100 A EV modules rectifier (NH-ESS600-100-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-100-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess1000-200-4.html
+- title（54）：NH-ESS1000-200-4 1000 V 200 A cell formation rectifier
+- description（153）：NH-ESS1000-200-4 1000 V 200 A cell formation rectifier: 200.0 kW, 1000.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 200 A cell formation rectifier (NH-ESS1000-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess12-1000-11.html
+- title（53）：NH-ESS12-1000-11 12 V 1000 A cell formation rectifier
+- description（158）：NH-ESS12-1000-11 12 V 1000 A cell formation rectifier: 12.0 kW, 12.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A cell formation rectifier (NH-ESS12-1000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/energy-storage/nh-ess150-100.html
+- title（63）：NH-ESS150-100 15 kW 150 V / 100 A Battery Test &amp; New-Energy
+- description（162）：NH-ESS150-100 15 kW 150 V / 100 A Battery Test &amp; New-Energy: 15 kW, 150 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 150 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1477；图片：6
+
+## /products/energy-storage/nh-ess100-500-2.html
+- title（50）：NH-ESS100-500-2 100 V 500 A pack testing rectifier
+- description（149）：NH-ESS100-500-2 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/energy-storage/nh-ess48-200-3.html
+- title（64）：NH-ESS48-200-3 9.6 kW 48 V / 200 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS48-200-3 9.6 kW 48 V / 200 A Battery Test &amp; New-Energy: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：9.6 kW 48 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/energy-storage/nh-ess300-300-3.html
+- title（65）：NH-ESS300-300-3 90 kW 300 V / 300 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS300-300-3 90 kW 300 V / 300 A Battery Test &amp; New-Energy: 90 kW, 300 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：90 kW 300 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1475；图片：6
+
+## /products/energy-storage/nh-ess150-2000-3.html
+- title（51）：NH-ESS150-2000-3 300 kW 150 V / 2000 A Battery Test
+- description（152）：NH-ESS150-2000-3 300 kW 150 V / 2000 A Battery Test: 300 kW, 150 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 kW 150 V / 2000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS150-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1473；图片：6
+
+## /products/energy-storage/nh-ess5-100-22.html
+- title（49）：NH-ESS5-100-22 5 V 100 A cell formation rectifier
+- description（147）：NH-ESS5-100-22 5 V 100 A cell formation rectifier: 0.5 kW, 5 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 V 100 A cell formation rectifier (NH-ESS5-100-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5-100-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/energy-storage/nh-ess600-1000-3.html
+- title（51）：NH-ESS600-1000-3 600 kW 600 V / 1000 A Battery Test
+- description（152）：NH-ESS600-1000-3 600 kW 600 V / 1000 A Battery Test: 600 kW, 600 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 kW 600 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/energy-storage/nh-ess48-300-2.html
+- title（53）：NH-ESS48-300-2 48 V 300 A supercap charging rectifier
+- description（157）：NH-ESS48-300-2 48 V 300 A supercap charging rectifier: 14.4 kW, 48.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 300 A supercap charging rectifier (NH-ESS48-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-300-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/energy-storage/nh-ess1000-800-4.html
+- title（51）：NH-ESS1000-800-4 800 kW 1000 V / 800 A Battery Test
+- description（152）：NH-ESS1000-800-4 800 kW 1000 V / 800 A Battery Test: 800 kW, 1000 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 kW 1000 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1000-800-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-800-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/energy-storage/nh-ess1500-200ma.html
+- title（51）：NH-ESS1500-200mA 0.3 kW 1500 V / 0.2 A Battery Test
+- description（152）：NH-ESS1500-200mA 0.3 kW 1500 V / 0.2 A Battery Test: 0.3 kW, 1500 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.3 kW 1500 V / 0.2 A Battery Test &amp; New-Energy Rectifiers (NH-ESS1500-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1500-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/energy-storage/nh-ess500-1500-2.html
+- title（50）：NH-ESS500-1500-2 500 V 1500 A PV testing rectifier
+- description（157）：NH-ESS500-1500-2 500 V 1500 A PV testing rectifier: 750.0 kW, 500.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 1500 A PV testing rectifier (NH-ESS500-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-1500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/energy-storage/nh-ess1000-300-3.html
+- title（56）：NH-ESS1000-300-3 1000 V 300 A battery charging rectifier
+- description（155）：NH-ESS1000-300-3 1000 V 300 A battery charging rectifier: 300.0 kW, 1000.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 300 A battery charging rectifier (NH-ESS1000-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/energy-storage/nh-ess500-300-4.html
+- title（66）：NH-ESS500-300-4 150 kW 500 V / 300 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS500-300-4 150 kW 500 V / 300 A Battery Test &amp; New-Energy: 150 kW, 500 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 500 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/energy-storage/nh-ess24-300-6.html
+- title（50）：NH-ESS24-300-6 24 V 300 A cell formation rectifier
+- description（153）：NH-ESS24-300-6 24 V 300 A cell formation rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 300 A cell formation rectifier (NH-ESS24-300-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/energy-storage/nh-ess600-1000-9.html
+- title（52）：NH-ESS600-1000-9 600 V 1000 A pack testing rectifier
+- description（151）：NH-ESS600-1000-9 600 V 1000 A pack testing rectifier: 600.0 kW, 600.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 V 1000 A pack testing rectifier (NH-ESS600-1000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess12-1500-5.html
+- title（54）：NH-ESS12-1500-5 12 V 1500 A solar simulators rectifier
+- description（151）：NH-ESS12-1500-5 12 V 1500 A solar simulators rectifier: 18.0 kW, 12.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：12 V 1500 A solar simulators rectifier (NH-ESS12-1500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess3-200-6.html
+- title（48）：NH-ESS3-200-6 3 V 200 A cell formation rectifier
+- description（146）：NH-ESS3-200-6 3 V 200 A cell formation rectifier: 0.6 kW, 3 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 V 200 A cell formation rectifier (NH-ESS3-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess24-800-2.html
+- title（52）：NH-ESS24-800-2 24 V 800 A solar simulators rectifier
+- description（156）：NH-ESS24-800-2 24 V 800 A solar simulators rectifier: 19.2 kW, 24.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A solar simulators rectifier (NH-ESS24-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/energy-storage/nh-ess48-800.html
+- title（63）：NH-ESS48-800 38.4 kW 48 V / 800 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS48-800 38.4 kW 48 V / 800 A Battery Test &amp; New-Energy: 38.4 kW, 48 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：38.4 kW 48 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1474；图片：6
+
+## /products/energy-storage/nh-ess500-300.html
+- title（64）：NH-ESS500-300 150 kW 500 V / 300 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS500-300 150 kW 500 V / 300 A Battery Test &amp; New-Energy: 150 kW, 500 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 500 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/energy-storage/nh-ess48-100-4.html
+- title（64）：NH-ESS48-100-4 4.8 kW 48 V / 100 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS48-100-4 4.8 kW 48 V / 100 A Battery Test &amp; New-Energy: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：4.8 kW 48 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/energy-storage/page-13.html
+- title（63）：Battery Test &amp; New-Energy Rectifiers — p.13 | Nenghua Power
+- description（158）：Page 13. Formation and pack testing, supercapacitor and capacitor charging, PV module flash testing, PCS and charger-module supply with regeneration. Pre-conf
+- h1：Battery Test &amp; New-Energy Rectifiers - page 13
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1619；图片：3
-
-## /news/case/case-cu-3153-3134.html
-- title（58）：10000 A 280 V SCR phase-control for manganese EW: retrofit
-- description（132）：manganese electrowinning: 10000 A 280 V SCR phase-control for manganese EW: retrofit notes. 28,400 A at 200 V DC (1000 kW x 6 units)
-- h1：10000 A 280 V SCR phase-control for manganese EW: retrofit
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-3153-3134.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
-
-## /news/case/case-battery-0460-3220.html
-- title（61）：battery formation: lithium module testing 12-pulse(acid mist)
-- description（150）：battery formation and cycling a full-line retrofit — lithium module testing (humid acid-mist plant): 380 A at 300 V (150 kW single cabinet) for a 76 通
-- h1：battery formation: lithium module testing 12-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0460-3220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1085；图片：3
-
-## /news/case/case-cu-0616-8574.html
-- title（60）：Cu/Zn electrowinning: zinc electrowinning 12-pulse(new line)
-- description（150）：copper and zinc electrowinning a full-line retrofit — zinc electrowinning plant (first commissioning of a new line): 60,500 A at 200 V (1000 kW × 13 c
-- h1：Cu/Zn electrowinning: zinc electrowinning 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0616-8574.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1123；图片：3
-
-## /news/case/case-cu-6348-1750.html
-- title（53）：110 V 1,500 A electrolysis rectifier for electrolysis
-- description（114）：110 V 1,500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 1,500 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6348-1750.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-battery-4426-8356.html
-- title（56）：48 V 2,000 A high-power rectifier for continuous casting
-- description（117）：48 V 2,000 A high-power rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 2,000 A high-power rectifier for continuous casting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4426-8356.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：867；图片：3
-
-## /news/case/case-pcb-0310-2377.html
-- title（51）：PCB plating: flexible circuit 12-pulse (multi-tank)
-- description（150）：PCB copper plating a capacity ramp-up — flexible circuit reel-to-reel (multi-tank parallel line): 2,100 A at 18 V (50 kW single cabinet) for a 590 dm²
-- h1：PCB plating: flexible circuit 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0310-2377.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1071；图片：3
-
-## /news/case/case-foil-0716-3581.html
-- title（58）：copper foil: carrier and blackened foil 12-pulse(new line)
-- description（150）：copper foil electrodeposition a full-line retrofit — carrier and blackened foil (first commissioning of a new line): 23,700 A at 6 V (150 kW single ca
-- h1：copper foil: carrier and blackened foil 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0716-3581.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1148；图片：3
-
-## /news/case/case-h2-0526-21.html
-- title（59）：H2 electrolysis: industrial by-product 12-pulse (24/7 duty)
-- description（150）：water electrolysis for hydrogen a capacity ramp-up — industrial by-product hydrogen upgrading (24 h continuous duty): 6,000 A at 300 V (1000 kW × 2 ca
-- h1：H2 electrolysis: industrial by-product 12-pulse (24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0526-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1112；图片：3
-
-## /news/case/case-chlor-4525-9807.html
-- title（51）：110 V 1,000 A high-power rectifier for chlor-alkali
-- description（112）：110 V 1,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 1,000 A high-power rectifier for chlor-alkali
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-4525-9807.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-battery-5564-3816.html
-- title（52）：12 V 50 A stabilised rectifier for induction heating
-- description（113）：12 V 50 A stabilised rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 50 A stabilised rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5564-3816.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：870；图片：3
-
-## /news/case/case-plating-5734-6626.html
-- title（50）：380 V 30 A stabilised rectifier for electroplating
-- description（111）：380 V 30 A stabilised rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 30 A stabilised rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5734-6626.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
-
-## /news/case/case-plating-4363-2639.html
-- title（52）：12 V 5,000 A high-power rectifier for electroplating
-- description（113）：12 V 5,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 5,000 A high-power rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-4363-2639.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/case/case-alu-0721-1571.html
-- title（61）：Al smelting: 200 kA prebake series, 36 MW 6-pulse(shock load)
-- description（150）：aluminium smelting a single-tank addition — 200 kA prebake series (high-current shock loads): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in t
-- h1：Al smelting: 200 kA prebake series, 36 MW 6-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0721-1571.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1123；图片：3
-
-## /news/case/case-alu-0127-733.html
-- title（61）：Al smelting: 400 kA large prebake cells, 22 6-pulse(retrofit)
-- description（150）：aluminium smelting an efficiency replacement — 400 kA large prebake cells (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,00
-- h1：Al smelting: 400 kA large prebake cells, 22 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0127-733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1111；图片：3
-
-## /news/case/case-cu-0499-2288.html
-- title（61）：Cu/Zn electrowinning: zinc electrowinning 6-pulse (24/7 duty)
-- description（149）：copper and zinc electrowinning an efficiency replacement — zinc electrowinning plant (24 h continuous duty): 54,500 A at 200 V (1000 kW × 11 cabinets
-- h1：Cu/Zn electrowinning: zinc electrowinning 6-pulse (24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0499-2288.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1116；图片：3
-
-## /news/case/case-cu-0381-8029.html
-- title（55）：Cu/Zn electrowinning: precious-metal 6-pulse(acid mist)
-- description（150）：copper and zinc electrowinning a single-tank addition — precious-metal electrorefining (humid acid-mist plant): 46,300 A at 200 V (1000 kW × 10 cabine
-- h1：Cu/Zn electrowinning: precious-metal 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0381-8029.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1099；图片：3
-
-## /news/case/case-battery-6383-84.html
-- title（44）：12 V 150 A battery charger for photovoltaics
-- description（105）：12 V 150 A battery charger for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 150 A battery charger for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6383-84.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-ec-6015-2613.html
-- title（59）：15 V 3,000 A electrolysis rectifier for cathodic protection
-- description（120）：15 V 3,000 A electrolysis rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 3,000 A electrolysis rectifier for cathodic protection
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-6015-2613.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
-
-## /news/case/case-plating-3303-3336.html
-- title（45）：2000 A 18 V IGBT water-cooled for hard chrome
-- description（130）：hard chrome plating: 2000 A 18 V IGBT water-cooled for hard chrome. 122,000 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
-- h1：2000 A 18 V IGBT water-cooled for hard chrome
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3303-3336.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1064；图片：3
-
-## /news/case/case-battery-6462-7171.html
-- title（43）：72 V 30 A battery charger for photovoltaics
-- description（104）：72 V 30 A battery charger for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 30 A battery charger for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6462-7171.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-foil-0953-7255.html
-- title（56）：copper foil: standard copper foil 6-pulse(energy saving)
-- description（150）：copper foil electrodeposition a single-tank addition — standard copper foil lines (energy cost sensitive): 14,400 A at 6 V (100 kW single cabinet) for
-- h1：copper foil: standard copper foil 6-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0953-7255.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1117；图片：3
-
-## /news/case/case-battery-5950-1281.html
-- title（47）：380 V 30 A pulsed rectifier for electrodialysis
-- description（108）：380 V 30 A pulsed rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 30 A pulsed rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5950-1281.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/case/case-battery-6467-8735.html
-- title（40）：72 V 50 A battery charger for capacitors
-- description（101）：72 V 50 A battery charger for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 50 A battery charger for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6467-8735.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-battery-0817-7054.html
-- title（62）：battery formation: lead-acid formation, 66 6-pulse(shock load)
-- description（149）：battery formation and cycling a single-tank addition — lead-acid formation (high-current shock loads): 220 A at 300 V (75 kW single cabinet) for a 55
-- h1：battery formation: lead-acid formation, 66 6-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0817-7054.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
-
-## /news/case/case-battery-5818-8854.html
-- title（41）：36 V 100 A pulsed rectifier for DC panels
-- description（102）：36 V 100 A pulsed rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 100 A pulsed rectifier for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5818-8854.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：876；图片：3
-
-## /news/case/case-chlor-0393-8589.html
-- title（61）：chlor-alkali: by-product hydrogen recovery 6-pulse(acid mist)
-- description（150）：chlor-alkali electrolysis a single-tank addition — by-product hydrogen recovery (humid acid-mist plant): 13,500 A at 400 V (1000 kW × 6 cabinets (6,00
-- h1：chlor-alkali: by-product hydrogen recovery 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0393-8589.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1071；图片：3
-
-## /news/case/case-plating-2237-2456.html
-- title（60）：800 A 12 V pulse for plating on plastics: throughput ramp-up
-- description（150）：plating on plastics: 800 A 12 V pulse for plating on plastics: throughput ramp-up. 3,000 A at 12 V DC (50 kW cabinet), sized at 1–3 A/dm² electroless,
-- h1：800 A 12 V pulse for plating on plastics: throughput ramp-up
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2237-2456.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1119；图片：3
-
-## /news/case/case-battery-5774-3912.html
-- title（42）：12 V 150 A pulsed rectifier for capacitors
-- description（103）：12 V 150 A pulsed rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 150 A pulsed rectifier for capacitors
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5774-3912.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-battery-6644-6133.html
-- title（58）：1,000V 10A high-voltage rectifier - Rectifier Power Supply
-- description（94）：1,000V 10A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：1,000V 10A high-voltage rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6644-6133.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
-
-## /news/case/case-plating-5530-9086.html
-- title（48）：220 V 200 A modular rectifier for electroplating
-- description（109）：220 V 200 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 200 A modular rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5530-9086.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-pcb-0070-3904.html
-- title（58）：PCB plating: flexible circuit reel-to-reel, 67 kW 12-pulse
-- description（150）：PCB copper plating a capacity ramp-up — flexible circuit reel-to-reel: 3,700 A at 18 V (75 kW single cabinet) for a 1070 dm² load at 3.5, with process
-- h1：PCB plating: flexible circuit reel-to-reel, 67 kW 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0070-3904.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1060；图片：3
-
-## /news/case/case-alu-0009-3614.html
-- title（62）：Al smelting: smelter capacity-replacement projects, 36 6-pulse
-- description（149）：aluminium smelting a single-tank addition — smelter capacity-replacement projects: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
-- h1：Al smelting: smelter capacity-replacement projects, 36 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0009-3614.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1092；图片：3
-
-## /news/case/case-battery-6552-3723.html
-- title（46）：380 V 100 A battery charger for energy storage
-- description（107）：380 V 100 A battery charger for energy storage: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 100 A battery charger for energy storage
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6552-3723.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/case/case-battery-2667-9756.html
-- title（56）：100 A 5 V high-frequency switching for battery formation
-- description（133）：battery formation: 100 A 5 V high-frequency switching for battery formation. 290 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
-- h1：100 A 5 V high-frequency switching for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2667-9756.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1058；图片：3
-
-## /news/case/case-h2-0401-1898.html
-- title（52）：H2 electrolysis: on-site hydrogen 6-pulse(acid mist)
-- description（150）：water electrolysis for hydrogen a single-tank addition — on-site hydrogen at refuelling stations (humid acid-mist plant): 12,000 A at 300 V (1000 kW ×
-- h1：H2 electrolysis: on-site hydrogen 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0401-1898.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1125；图片：3
-
-## /news/case/case-cu-0493-9843.html
-- title（60）：Cu/Zn electrowinning: copper tankhouse, 8 6-pulse(24/7 duty)
-- description（149）：copper and zinc electrowinning a single-tank addition — copper tankhouse (24 h continuous duty): 41,300 A at 200 V (1000 kW × 9 cabinets (9,000 kW in
-- h1：Cu/Zn electrowinning: copper tankhouse, 8 6-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0493-9843.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1097；图片：3
-
-## /news/case/case-battery-2576-7894.html
-- title（62）：800 A 110 V modular for machine excitation: throughput ramp-up
-- description（130）：motor and generator excitation: 800 A 110 V modular for machine excitation: throughput ramp-up. 310 A at 300 V DC (100 kW cabinet)
-- h1：800 A 110 V modular for machine excitation: throughput ramp-up
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2576-7894.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1111；图片：3
-
-## /news/case/case-pcb-1986-7775.html
-- title（60）：1000 A 6 V SCR phase-control for PCB plating: retrofit notes
-- description（150）：PCB plating: 1000 A 6 V SCR phase-control for PCB plating: retrofit notes. 3,500 A at 18 V DC (75 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² i
-- h1：1000 A 6 V SCR phase-control for PCB plating: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-1986-7775.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1097；图片：3
-
-## /news/case/case-battery-6733-3096.html
-- title（53）：1,500 V 80 A high-voltage rectifier for cable testing
-- description（114）：1,500 V 80 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：1,500 V 80 A high-voltage rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6733-3096.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-pcb-0431-3850.html
-- title（62）：PCB plating: flexible circuit reel-to-reel 6-pulse (acid mist)
-- description（150）：PCB copper plating an efficiency replacement — flexible circuit reel-to-reel (humid acid-mist plant): 1,400 A at 18 V (30 kW single cabinet) for a 387
-- h1：PCB plating: flexible circuit reel-to-reel 6-pulse (acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0431-3850.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1108；图片：3
-
-## /news/case/case-anodizing-3825-9062.html
-- title（54）：6000 A 20 V SCR phase-control for profile anodising #3
-- description（142）：aluminium profile anodising: 6000 A 20 V SCR phase-control for profile anodising #3. 680 A at 18 V DC (15 kW cabinet), sized at 1.2–1.8 A/dm².
-- h1：6000 A 20 V SCR phase-control for profile anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3825-9062.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1052；图片：3
-
-## /news/case/case-plating-0653-2043.html
-- title（59）：plating: hydraulic rod hard chrome, 34 kW 6-pulse(new line)
-- description（150）：hardware electroplating a single-tank addition — hydraulic rod hard chrome (first commissioning of a new line): 2,800 A at 12 V (30 kW single cabinet)
-- h1：plating: hydraulic rod hard chrome, 34 kW 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0653-2043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1142；图片：3
-
-## /news/case/case-battery-4260-2246.html
-- title（52）：60 V 150 A thyristor rectifier for battery formation
-- description（113）：60 V 150 A thyristor rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 150 A thyristor rectifier for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4260-2246.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：869；图片：3
-
-## /news/case/case-cu-4131-2557.html
-- title（53）：220 V 150 A high-frequency rectifier for electrolysis
-- description（114）：220 V 150 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 150 A high-frequency rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-4131-2557.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
-
-## /news/case/page-42.html
-- title（43）：Application Cases - page 42 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 42, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 42
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-42.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2044；图片：3
-
-## /news/case/page-25.html
-- title（43）：Application Cases - page 25 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 25, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 25
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-25.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1603；图片：3
-
-## /news/case/case-ec-3907-6358.html
-- title（52）：100 A 24 V SCR phase-control for cathodic protection
-- description（149）：cathodic protection: 100 A 24 V SCR phase-control for cathodic protection. 230 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protection current
-- h1：100 A 24 V SCR phase-control for cathodic protection
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-3907-6358.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1073；图片：3
-
-## /news/case/case-ec-6709-8939.html
-- title（61）：1,500 V 20 A high-voltage rectifier for seawater desalination
-- description（122）：1,500 V 20 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
-- h1：1,500 V 20 A high-voltage rectifier for seawater desalination
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-6709-8939.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
-
-## /news/case/case-h2-0766-738.html
-- title（60）：H2 electrolysis: industrial by-product 12-pulse (shock load)
-- description（149）：water electrolysis for hydrogen a capacity ramp-up — industrial by-product hydrogen upgrading (high-current shock loads): 6,000 A at 300 V (1000 kW ×
-- h1：H2 electrolysis: industrial by-product 12-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0766-738.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1106；图片：3
-
-## /news/case/case-chlor-0265-5116.html
-- title（62）：chlor-alkali: membrane caustic plant, 5 MW 6-pulse(multi-tank)
-- description（150）：chlor-alkali electrolysis a single-tank addition — membrane caustic plant (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 k
-- h1：chlor-alkali: membrane caustic plant, 5 MW 6-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0265-5116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1069；图片：3
-
-## /news/case/case-h2-0287-8525.html
-- title（59）：H2 electrolysis: industrial by-product 6-pulse (multi-tank)
-- description（150）：water electrolysis for hydrogen an efficiency replacement — industrial by-product hydrogen upgrading (multi-tank parallel line): 12,000 A at 300 V (10
-- h1：H2 electrolysis: industrial by-product 6-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0287-8525.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1104；图片：3
-
-## /news/case/case-chlor-0867-6770.html
-- title（55）：chlor-alkali: membrane caustic plant, 5 (energy saving)
-- description（150）：chlor-alkali electrolysis an efficiency replacement — membrane caustic plant (energy cost sensitive): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 k
-- h1：chlor-alkali: membrane caustic plant, 5 (energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0867-6770.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1079；图片：3
-
-## /news/case/case-battery-3567-9940.html
-- title（57）：25 A 800 V pulse for magnetron sputtering: retrofit notes
-- description（145）：magnetron sputtering: 25 A 800 V pulse for magnetron sputtering: retrofit notes. 290 A at 300 V DC (100 kW cabinet), sized at 5–100 A per target.
-- h1：25 A 800 V pulse for magnetron sputtering: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3567-9940.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1065；图片：3
-
-## /news/case/case-battery-2641-4734.html
-- title（48）：50 A 600 V SCR phase-control for pack testing #3
-- description（145）：battery pack testing: 50 A 600 V SCR phase-control for pack testing #3. 250 A at 300 V DC (75 kW cabinet), sized at 0.5–2 C charge and discharge.
-- h1：50 A 600 V SCR phase-control for pack testing #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2641-4734.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1093；图片：3
-
-## /news/case/case-plating-3275-4170.html
-- title（52）：3000 A 15 V high-frequency switching for hard chrome
-- description（135）：hard chrome plating: 3000 A 15 V high-frequency switching for hard chrome. 75,400 A at 12 V DC (1000 kW cabinet), sized at 30–60 A/dm².
-- h1：3000 A 15 V high-frequency switching for hard chrome
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3275-4170.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1062；图片：3
-
-## /news/case/case-battery-0346-5167.html
-- title（61）：battery formation: storage pack cycling 12-pulse (multi-tank)
-- description（150）：battery formation and cycling a capacity ramp-up — storage pack cycling (multi-tank parallel line): 400 A at 300 V (150 kW single cabinet) for a 70 通道
-- h1：battery formation: storage pack cycling 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0346-5167.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1107；图片：3
-
-## /news/case/case-foil-0115-2489.html
-- title（54）：copper foil: standard copper foil lines, 85 kW 6-pulse
-- description（150）：copper foil electrodeposition an efficiency replacement — standard copper foil lines: 14,200 A at 6 V (100 kW single cabinet) for a 355 dm² load at 40
-- h1：copper foil: standard copper foil lines, 85 kW 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0115-2489.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1079；图片：3
-
-## /news/case/case-battery-0343-4168.html
-- title（62）：battery formation: lithium module testing 6-pulse (multi-tank)
-- description（150）：battery formation and cycling an efficiency replacement — lithium module testing (multi-tank parallel line): 360 A at 300 V (100 kW single cabinet) fo
-- h1：battery formation: lithium module testing 6-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0343-4168.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1093；图片：3
-
-## /news/case/case-plating-0173-9818.html
-- title（59）：plating: hydraulic rod hard chrome, 28 kW 6-pulse(retrofit)
-- description（150）：hardware electroplating a single-tank addition — hydraulic rod hard chrome (legacy rectifier retrofit): 2,300 A at 12 V (30 kW single cabinet) for a 5
-- h1：plating: hydraulic rod hard chrome, 28 kW 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-0173-9818.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1122；图片：3
-
-## /news/case/case-pcb-0668-3577.html
-- title（61）：PCB plating: flexible circuit reel-to-reel 12-pulse(new line)
-- description（150）：PCB copper plating a full-line retrofit — flexible circuit reel-to-reel (first commissioning of a new line): 4,700 A at 18 V (100 kW single cabinet) f
-- h1：PCB plating: flexible circuit reel-to-reel 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0668-3577.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1116；图片：3
-
-## /news/case/case-battery-5506-8558.html
-- title（46）：110 V 30 A modular rectifier for cable testing
-- description（107）：110 V 30 A modular rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 30 A modular rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5506-8558.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-foil-3212-5623.html
-- title（57）：500 A 15 V high-frequency switching for electroforming #4
-- description（130）：electroforming: 500 A 15 V high-frequency switching for electroforming #4. 2,500 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
-- h1：500 A 15 V high-frequency switching for electroforming #4
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-3212-5623.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1075；图片：3
-
-## /news/case/case-battery-2559-4726.html
-- title（55）：300 A 300 V SCR phase-control for machine excitation #2
-- description（123）：motor and generator excitation: 300 A 300 V SCR phase-control for machine excitation #2. 390 A at 300 V DC (150 kW cabinet)
-- h1：300 A 300 V SCR phase-control for machine excitation #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2559-4726.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1098；图片：3
-
-## /news/case/case-cu-4111-8090.html
-- title（53）：110 V 200 A high-frequency rectifier for electrolysis
-- description（114）：110 V 200 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 200 A high-frequency rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-4111-8090.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
-
-## /news/case/case-alu-0611-2202.html
-- title（60）：Al smelting: smelter capacity-replacement 6-pulse (new line)
-- description（150）：aluminium smelting an efficiency replacement — smelter capacity-replacement projects (first commissioning of a new line): 24,000 A at 900 V (1000 kW ×
-- h1：Al smelting: smelter capacity-replacement 6-pulse (new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0611-2202.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1143；图片：3
-
-## /news/case/case-cu-4554-322.html
-- title（51）：110 V 5,000 A high-power rectifier for electrolysis
-- description（112）：110 V 5,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 5,000 A high-power rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-4554-322.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-battery-3972-1588.html
-- title（54）：12 V 200 A high-frequency rectifier for heat treatment
-- description（115）：12 V 200 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 200 A high-frequency rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3972-1588.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
-
-## /news/case/case-anodizing-6165-6212.html
-- title（59）：6 V 800 A plating rectifier for aluminium profile anodising
-- description（120）：6 V 800 A plating rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：6 V 800 A plating rectifier for aluminium profile anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-6165-6212.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：866；图片：3
-
-## /news/case/case-battery-5075-5561.html
-- title（53）：72 V 200 A air-cooled rectifier for induction heating
-- description（114）：72 V 200 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 200 A air-cooled rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5075-5561.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：870；图片：3
-
-## /news/case/case-foil-0236-7264.html
-- title（62）：copper foil: carrier and blackened foil, 80 12-pulse(retrofit)
-- description（150）：copper foil electrodeposition a full-line retrofit — carrier and blackened foil (legacy rectifier retrofit): 13,300 A at 6 V (100 kW single cabinet) f
-- h1：copper foil: carrier and blackened foil, 80 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-foil-0236-7264.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1130；图片：3
-
-## /news/case/page-56.html
-- title（43）：Application Cases - page 56 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 56, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 56
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-56.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2266；图片：3
-
-## /news/case/case-anodizing-0923-6928.html
-- title（57）：anodising: colour anodising, 63 kW 6-pulse(energy saving)
-- description（150）：aluminium anodising an efficiency replacement — colour anodising (energy cost sensitive): 3,500 A at 18 V (75 kW single cabinet) for a 2351 dm² load a
-- h1：anodising: colour anodising, 63 kW 6-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0923-6928.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
-
-## /news/case/page-8.html
-- title（42）：Application Cases - page 8 - Nenghua Power
-- description（158）：Application Cases by industry, with parameter tables and acceptance criteria. Page 8, newest first. 2344 articles with parameter tables, worked examples and a
-- h1：Application Cases — page 8
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-8.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1619；图片：3
-
-## /news/case/case-battery-6896-1446.html
-- title（41）：110 V 50 A DC rectifier for photovoltaics
-- description（102）：110 V 50 A DC rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 50 A DC rectifier for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6896-1446.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/case/case-battery-0103-179.html
-- title（56）：battery formation: lithium module testing, 72 kW 6-pulse
-- description（149）：battery formation and cycling an efficiency replacement — lithium module testing: 240 A at 300 V (75 kW single cabinet) for a 25 通道 load at 0.1, with
-- h1：battery formation: lithium module testing, 72 kW 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0103-179.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1077；图片：3
-
-## /news/case/case-anodizing-5439-4776.html
-- title（42）：48 V 100 A modular rectifier for anodising
-- description（103）：48 V 100 A modular rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 100 A modular rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-5439-4776.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/case/case-pcb-0067-9561.html
-- title（62）：PCB plating: HDI blind-via fill, 61 kW efficiency swap 6-pulse
-- description（150）：PCB copper plating an efficiency replacement — HDI blind-via fill: 3,400 A at 18 V (75 kW single cabinet) for a 959 dm² load at 3.5, with process wind
-- h1：PCB plating: HDI blind-via fill, 61 kW efficiency swap 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0067-9561.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1068；图片：3
-
-## /news/case/case-ec-0807-6370.html
-- title（59）：electrocoagulation: textile wastewater 6-pulse (shock load)
-- description（150）：electrochemical water treatment an efficiency replacement — textile wastewater (high-current shock loads): 5,300 A at 60 V (300 kW single cabinet) for
-- h1：electrocoagulation: textile wastewater 6-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0807-6370.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1063；图片：3
-
-## /news/case/case-anodizing-0193-3099.html
-- title（60）：anodising: architectural profile anodising 6-pulse(retrofit)
-- description（150）：aluminium anodising a single-tank addition — architectural profile anodising (legacy rectifier retrofit): 3,400 A at 18 V (75 kW single cabinet) for a
-- h1：anodising: architectural profile anodising 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0193-3099.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1072；图片：3
-
-## /news/case/case-battery-2596-5635.html
-- title（46）：200 A 300 V SCR phase-control for pack testing
-- description（144）：battery pack testing: 200 A 300 V SCR phase-control for pack testing. 270 A at 300 V DC (100 kW cabinet), sized at 0.5–2 C charge and discharge.
-- h1：200 A 300 V SCR phase-control for pack testing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2596-5635.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1090；图片：3
-
-## /news/case/case-ec-0687-1391.html
-- title（61）：electrocoagulation: textile wastewater, 252 6-pulse(new line)
-- description（150）：electrochemical water treatment an efficiency replacement — textile wastewater (first commissioning of a new line): 4,200 A at 60 V (300 kW single cab
-- h1：electrocoagulation: textile wastewater, 252 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0687-1391.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1078；图片：3
-
-## /news/case/case-plating-5596-211.html
-- title（50）：24 V 200 A stabilised rectifier for electroplating
-- description（111）：24 V 200 A stabilised rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 200 A stabilised rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5596-211.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
-
-## /news/case/case-chlor-0386-8337.html
-- title（54）：chlor-alkali: membrane caustic plant, 4 MW (acid mist)
-- description（150）：chlor-alkali electrolysis a capacity ramp-up — membrane caustic plant (humid acid-mist plant): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in tot
-- h1：chlor-alkali: membrane caustic plant, 4 MW (acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0386-8337.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1108；图片：3
-
-## /news/case/case-chlor-0272-6287.html
-- title（54）：chlor-alkali: by-product hydrogen 12-pulse(multi-tank)
-- description（150）：chlor-alkali electrolysis a full-line retrofit — by-product hydrogen recovery (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,00
-- h1：chlor-alkali: by-product hydrogen 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0272-6287.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1092；图片：3
-
-## /news/case/case-ec-0086-125.html
-- title（55）：electrocoagulation: textile wastewater, 396 kW 12-pulse
-- description（150）：electrochemical water treatment a capacity ramp-up — textile wastewater: 6,600 A at 60 V (500 kW single cabinet) for a 3282 dm² load at 20.0, with pro
-- h1：electrocoagulation: textile wastewater, 396 kW 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0086-125.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1086；图片：3
-
-## /news/case/case-ec-5638-4621.html
-- title（56）：48 V 500 A stabilised rectifier for wastewater treatment
-- description（117）：48 V 500 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 500 A stabilised rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-5638-4621.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
-
-## /news/case/case-plating-2189-490.html
-- title（53）：2000 A 18 V SCR phase-control for plastics plating #3
-- description（150）：plating on plastics: 2000 A 18 V SCR phase-control for plastics plating #3. 5,300 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/
-- h1：2000 A 18 V SCR phase-control for plastics plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2189-490.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1129；图片：3
-
-## /news/case/case-battery-5283-7316.html
-- title（50）：72 V 150 A three-phase rectifier for machine tools
-- description（111）：72 V 150 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 150 A three-phase rectifier for machine tools
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5283-7316.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/case/case-battery-0220-8871.html
-- title（60）：battery formation: lithium module testing 12-pulse(retrofit)
-- description（149）：battery formation and cycling a full-line retrofit — lithium module testing (legacy rectifier retrofit): 260 A at 300 V (100 kW single cabinet) for a
-- h1：battery formation: lithium module testing 12-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0220-8871.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1083；图片：3
-
-## /news/case/case-battery-5053-4925.html
-- title（53）：60 V 200 A air-cooled rectifier for battery formation
-- description（114）：60 V 200 A air-cooled rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 200 A air-cooled rectifier for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5053-4925.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：872；图片：3
-
-## /news/case/case-chlor-2418-7362.html
-- title（58）：20000 A 400 V SCR phase-control for chlor-alkali: retrofit
-- description（132）：chlor-alkali electrolysis: 20000 A 400 V SCR phase-control for chlor-alkali: retrofit notes. 9,000 A at 400 V DC (1000 kW x 4 units)
-- h1：20000 A 400 V SCR phase-control for chlor-alkali: retrofit
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-2418-7362.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1067；图片：3
-
-## /news/case/case-battery-4023-4582.html
-- title（54）：48 V 20 A high-frequency rectifier for electrodialysis
-- description（115）：48 V 20 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 20 A high-frequency rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4023-4582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-cu-0379-3696.html
-- title（61）：Cu/Zn electrowinning: zinc electrowinning 6-pulse (acid mist)
-- description（149）：copper and zinc electrowinning an efficiency replacement — zinc electrowinning plant (humid acid-mist plant): 41,900 A at 200 V (1000 kW × 9 cabinets
-- h1：Cu/Zn electrowinning: zinc electrowinning 6-pulse (acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0379-3696.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1110；图片：3
-
-## /news/case/case-battery-2320-671.html
-- title（55）：50 A 600 V SCR phase-control for micro-arc oxidation #2
-- description（134）：micro-arc oxidation: 50 A 600 V SCR phase-control for micro-arc oxidation #2. 280 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
-- h1：50 A 600 V SCR phase-control for micro-arc oxidation #2
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2320-671.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1051；图片：3
-
-## /news/case/case-plating-2140-7359.html
-- title（52）：500 A 12 V IGBT water-cooled for hardware plating #3
-- description（150）：hardware plating: 500 A 12 V IGBT water-cooled for hardware plating #3. 3,400 A at 12 V DC (50 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chr
-- h1：500 A 12 V IGBT water-cooled for hardware plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2140-7359.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1084；图片：3
-
-## /news/case/case-battery-0584-3950.html
-- title（59）：battery formation: storage pack cycling 12-pulse(24/7 duty)
-- description（150）：battery formation and cycling a full-line retrofit — storage pack cycling (24 h continuous duty): 190 A at 300 V (75 kW single cabinet) for a 80 通道 lo
-- h1：battery formation: storage pack cycling 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0584-3950.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1139；图片：3
-
-## /news/case/case-chlor-0390-3951.html
-- title（47）：chlor-alkali: chlor-alkali 12-pulse (acid mist)
-- description（149）：chlor-alkali electrolysis a capacity ramp-up — chlor-alkali debottlenecking (humid acid-mist plant): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW
-- h1：chlor-alkali: chlor-alkali 12-pulse (acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0390-3951.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1060；图片：3
-
-## /news/case/case-h2-0759-8307.html
-- title（52）：H2 electrolysis: green hydrogen 6-pulse (shock load)
-- description（150）：water electrolysis for hydrogen an efficiency replacement — green hydrogen demonstration (high-current shock loads): 12,000 A at 300 V (1000 kW × 4 ca
-- h1：H2 electrolysis: green hydrogen 6-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0759-8307.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1103；图片：3
-
-## /news/case/case-battery-5363-9681.html
-- title（49）：12 V 30 A modular rectifier for induction heating
-- description（110）：12 V 30 A modular rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 30 A modular rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5363-9681.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：871；图片：3
-
-## /news/case/case-plating-2360-3495.html
-- title（53）：1500 A 15 V high-frequency switching for hypochlorite
-- description（121）：sodium hypochlorite generation: 1500 A 15 V high-frequency switching for hypochlorite. 3,600 A at 12 V DC (50 kW cabinet)
-- h1：1500 A 15 V high-frequency switching for hypochlorite
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-2360-3495.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1052；图片：3
-
-## /news/case/case-battery-4477-6512.html
-- title（59）：72 V 800 A high-power rectifier for electrophoretic coating
-- description（120）：72 V 800 A high-power rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 800 A high-power rectifier for electrophoretic coating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4477-6512.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
-
-## /news/case/case-battery-0340-4168.html
-- title（54）：battery formation: lithium module 12-pulse(multi-tank)
-- description（150）：battery formation and cycling a full-line retrofit — lithium module testing (multi-tank parallel line): 320 A at 300 V (100 kW single cabinet) for a 2
-- h1：battery formation: lithium module 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0340-4168.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1081；图片：3
-
-## /news/case/case-cu-5990-4455.html
-- title（52）：12 V 2,000 A electrolysis rectifier for electrolysis
-- description（113）：12 V 2,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 2,000 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-5990-4455.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-plating-5860-8844.html
-- title（54）：60 V 30 A pulsed rectifier for metal surface finishing
-- description（115）：60 V 30 A pulsed rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 30 A pulsed rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5860-8844.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-anodizing-3836-6758.html
-- title（54）：5000 A 24 V SCR phase-control for profile anodising #3
-- description（144）：aluminium profile anodising: 5000 A 24 V SCR phase-control for profile anodising #3. 1,300 A at 18 V DC (30 kW cabinet), sized at 1.2–1.8 A/dm².
-- h1：5000 A 24 V SCR phase-control for profile anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3836-6758.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1079；图片：3
-
-## /news/case/case-battery-6880-1519.html
-- title（43）：72 V 200 A DC rectifier for electrodialysis
-- description（104）：72 V 200 A DC rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 200 A DC rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6880-1519.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/case/case-chlor-4823-6021.html
-- title（52）：15 V 3,000 A water-cooled rectifier for chlor-alkali
-- description（113）：15 V 3,000 A water-cooled rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 3,000 A water-cooled rectifier for chlor-alkali
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-4823-6021.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/case/case-alu-0847-241.html
-- title（57）：Al smelting: 400 kA large prebake 6-pulse (energy saving)
-- description（150）：aluminium smelting an efficiency replacement — 400 kA large prebake cells (energy cost sensitive): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW
-- h1：Al smelting: 400 kA large prebake 6-pulse (energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0847-241.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1111；图片：3
-
-## /news/case/case-ec-0213-9373.html
-- title（60）：electrocoagulation: oily wastewater, 22 kW 6-pulse(retrofit)
-- description（150）：electrochemical water treatment a single-tank addition — oily wastewater (legacy rectifier retrofit): 360 A at 60 V (20 kW single cabinet) for a 181 d
-- h1：electrocoagulation: oily wastewater, 22 kW 6-pulse(retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0213-9373.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1061；图片：3
-
-## /news/case/case-cu-0013-6002.html
-- title（61）：Cu/Zn electrowinning: copper tankhouse, 8 MW new tank 6-pulse
-- description（150）：copper and zinc electrowinning a single-tank addition — copper tankhouse: 41,300 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 131 m² lo
-- h1：Cu/Zn electrowinning: copper tankhouse, 8 MW new tank 6-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0013-6002.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1073；图片：3
-
-## /news/case/case-plating-5928-7290.html
-- title（42）：220 V 20 A pulsed rectifier for laboratory
-- description（103）：220 V 20 A pulsed rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 20 A pulsed rectifier for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5928-7290.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：847；图片：3
-
-## /news/case/case-anodizing-3788-3672.html
-- title（62）：10000 A 22 V high-frequency switching for profile anodising #6
-- description（127）：aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #6. 2,300 A at 18 V DC (50 kW cabinet)
-- h1：10000 A 22 V high-frequency switching for profile anodising #6
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-3788-3672.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1062；图片：3
-
-## /news/case/case-h2-6203-9386.html
-- title（54）：15 V 1,000 A plating rectifier for hydrogen production
-- description（115）：15 V 1,000 A plating rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 1,000 A plating rectifier for hydrogen production
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-6203-9386.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
-
-## /news/case/case-h2-0758-8307.html
-- title（53）：H2 electrolysis: green hydrogen 12-pulse (shock load)
-- description（150）：water electrolysis for hydrogen a capacity ramp-up — green hydrogen demonstration (high-current shock loads): 6,000 A at 300 V (1000 kW × 2 cabinets (
-- h1：H2 electrolysis: green hydrogen 12-pulse (shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0758-8307.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1104；图片：3
-
-## /news/case/case-plating-6016-8060.html
-- title（53）：15 V 5,000 A electrolysis rectifier for metal surface
-- description（124）：15 V 5,000 A electrolysis rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 5,000 A electrolysis rectifier for metal surface
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-6016-8060.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/case/case-chlor-0628-6470.html
-- title（61）：chlor-alkali: chlor-alkali debottlenecking 12-pulse(new line)
-- description（150）：chlor-alkali electrolysis a full-line retrofit — chlor-alkali debottlenecking (first commissioning of a new line): 9,000 A at 400 V (1000 kW × 4 cabin
-- h1：chlor-alkali: chlor-alkali debottlenecking 12-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0628-6470.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1081；图片：3
-
-## /news/case/case-battery-3601-3288.html
-- title（57）：8000 A 36 V IGBT water-cooled for rare-earth EW: retrofit
-- description（123）：rare-earth electrolysis: 8000 A 36 V IGBT water-cooled for rare-earth EW: retrofit notes. 130 A at 300 V DC (50 kW cabinet)
-- h1：8000 A 36 V IGBT water-cooled for rare-earth EW: retrofit
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3601-3288.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1066；图片：3
-
-## /news/case/case-plating-3302-3336.html
-- title（61）：2000 A 18 V IGBT water-cooled for hard chrome: retrofit notes
-- description（123）：hard chrome plating: 2000 A 18 V IGBT water-cooled for hard chrome: retrofit notes. 120,300 A at 12 V DC (800 kW x 2 units)
-- h1：2000 A 18 V IGBT water-cooled for hard chrome: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-3302-3336.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1078；图片：3
-
-## /news/case/case-ec-6662-6161.html
-- title（53）：1,000V 80A high-voltage rectifier for electrochemical
-- description（124）：1,000V 80A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
-- h1：1,000V 80A high-voltage rectifier for electrochemical
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-6662-6161.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：839；图片：3
-
-## /news/case/case-pcb-0308-2377.html
-- title（50）：PCB plating: flexible circuit 12-pulse(multi-tank)
-- description（150）：PCB copper plating a full-line retrofit — flexible circuit reel-to-reel (multi-tank parallel line): 1,800 A at 18 V (30 kW single cabinet) for a 516 d
-- h1：PCB plating: flexible circuit 12-pulse(multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0308-2377.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1094；图片：3
-
-## /news/case/case-h2-0518-9406.html
-- title（52）：H2 electrolysis: green hydrogen 12-pulse (24/7 duty)
-- description（150）：water electrolysis for hydrogen a capacity ramp-up — green hydrogen demonstration (24 h continuous duty): 6,000 A at 300 V (1000 kW × 2 cabinets (2,00
-- h1：H2 electrolysis: green hydrogen 12-pulse (24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-h2-0518-9406.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1110；图片：3
-
-## /news/case/case-plating-5728-6481.html
-- title（59）：380 V 20 A stabilised rectifier for metal surface finishing
-- description（120）：380 V 20 A stabilised rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 20 A stabilised rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5728-6481.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
-
-## /news/case/case-pcb-0545-1690.html
-- title（61）：PCB plating: HDI blind-via fill, 94 kW new 6-pulse(24/7 duty)
-- description（149）：PCB copper plating a single-tank addition — HDI blind-via fill (24 h continuous duty): 5,200 A at 18 V (100 kW single cabinet) for a 1485 dm² load at
-- h1：PCB plating: HDI blind-via fill, 94 kW new 6-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-pcb-0545-1690.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1103；图片：3
-
-## /news/case/case-cu-3138-4248.html
-- title（59）：12000 A 400 V IGBT water-cooled for zinc EW: retrofit notes
-- description（123）：zinc electrowinning: 12000 A 400 V IGBT water-cooled for zinc EW: retrofit notes. 56,700 A at 200 V DC (1000 kW x 12 units)
-- h1：12000 A 400 V IGBT water-cooled for zinc EW: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-3138-4248.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1067；图片：3
-
-## /news/case/case-cu-6768-6897.html
-- title（49）：12 V 50 A electrolysis rectifier for electrolysis
-- description（110）：12 V 50 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 50 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6768-6897.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：868；图片：3
-
-## /news/case/case-battery-3447-9969.html
-- title（62）：20 A 800 V modular for vacuum coating: line upgrade experience
-- description（144）：vacuum coating: 20 A 800 V modular for vacuum coating: line upgrade experience. 230 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
-- h1：20 A 800 V modular for vacuum coating: line upgrade experience
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-3447-9969.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1073；图片：3
-
-## /news/case/case-battery-4887-1235.html
-- title（59）：48 V 2,000 A water-cooled rectifier for rare earth smelting
-- description（120）：48 V 2,000 A water-cooled rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 2,000 A water-cooled rectifier for rare earth smelting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-4887-1235.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/case-ec-0695-5636.html
-- title（61）：electrocoagulation: oily wastewater, 288 kW 6-pulse(new line)
-- description（150）：electrochemical water treatment an efficiency replacement — oily wastewater (first commissioning of a new line): 4,800 A at 60 V (300 kW single cabine
-- h1：electrocoagulation: oily wastewater, 288 kW 6-pulse(new line)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0695-5636.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1101；图片：3
-
-## /news/case/case-plating-5062-7372.html
-- title（49）：72 V 20 A air-cooled rectifier for electroplating
-- description（110）：72 V 20 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 20 A air-cooled rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-5062-7372.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-plating-6675-1720.html
-- title（50）：1,200 V 20 A high-voltage rectifier for laboratory
-- description（111）：1,200 V 20 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：1,200 V 20 A high-voltage rectifier for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-6675-1720.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
-
-## /news/case/case-plating-6526-4456.html
-- title（41）：220 V 30 A battery charger for laboratory
-- description（102）：220 V 30 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 30 A battery charger for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-plating-6526-4456.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
-
-## /news/case/case-ec-0447-5780.html
-- title（62）：electrocoagulation: textile wastewater, 126 6-pulse(acid mist)
-- description（149）：electrochemical water treatment an efficiency replacement — textile wastewater (humid acid-mist plant): 2,100 A at 60 V (150 kW single cabinet) for a
-- h1：electrocoagulation: textile wastewater, 126 6-pulse(acid mist)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-0447-5780.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1063；图片：3
-
-## /news/case/case-battery-2607-1103.html
-- title（60）：500 A 100 V modular for battery pack testing: retrofit notes
-- description（150）：battery pack testing: 500 A 100 V modular for battery pack testing: retrofit notes. 110 A at 300 V DC (30 kW cabinet), sized at 0.5–2 C charge and dis
-- h1：500 A 100 V modular for battery pack testing: retrofit notes
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2607-1103.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1082；图片：3
-
-## /news/case/case-cu-6356-3937.html
-- title（53）：110 V 3,000 A electrolysis rectifier for electrolysis
-- description（114）：110 V 3,000 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 3,000 A electrolysis rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-6356-3937.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/case/case-anodizing-4912-6158.html
-- title（49）：60 V 2,000 A water-cooled rectifier for anodising
-- description（110）：60 V 2,000 A water-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 2,000 A water-cooled rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-anodizing-4912-6158.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/case/case-battery-6146-9329.html
-- title（58）：110 V 800 A electrolysis rectifier for rare earth smelting
-- description（119）：110 V 800 A electrolysis rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 800 A electrolysis rectifier for rare earth smelting
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6146-9329.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
-
-## /news/case/case-alu-0722-1571.html
-- title（62）：Al smelting: 200 kA prebake series, 29 MW 12-pulse(shock load)
-- description（150）：aluminium smelting a capacity ramp-up — 200 kA prebake series (high-current shock loads): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total
-- h1：Al smelting: 200 kA prebake series, 29 MW 12-pulse(shock load)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0722-1571.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1122；图片：3
-
-## /news/case/case-cu-0494-9843.html
-- title（61）：Cu/Zn electrowinning: copper tankhouse, 9 12-pulse(24/7 duty)
-- description（150）：copper and zinc electrowinning a capacity ramp-up — copper tankhouse (24 h continuous duty): 43,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in tota
-- h1：Cu/Zn electrowinning: copper tankhouse, 9 12-pulse(24/7 duty)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0494-9843.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1130；图片：3
+- 词数：1764；图片：51
+
+## /products/energy-storage/nh-ess12-500-6.html
+- title（53）：NH-ESS12-500-6 12 V 500 A supercap charging rectifier
+- description（156）：NH-ESS12-500-6 12 V 500 A supercap charging rectifier: 6.0 kW, 12.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 500 A supercap charging rectifier (NH-ESS12-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess300-1500-8.html
+- title（57）：NH-ESS300-1500-8 300 V 1500 A supercap charging rectifier
+- description（152）：NH-ESS300-1500-8 300 V 1500 A supercap charging rectifier: 450.0 kW, 300.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：300 V 1500 A supercap charging rectifier (NH-ESS300-1500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-1500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/energy-storage/nh-ess500-50-7.html
+- title（50）：NH-ESS500-50-7 500 V 50 A cell formation rectifier
+- description（154）：NH-ESS500-50-7 500 V 50 A cell formation rectifier: 25.0 kW, 500.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 50 A cell formation rectifier (NH-ESS500-50-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-50-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess500-500.html
+- title（64）：NH-ESS500-500 250 kW 500 V / 500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS500-500 250 kW 500 V / 500 A Battery Test &amp; New-Energy: 250 kW, 500 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：250 kW 500 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/energy-storage/nh-ess24-500-8.html
+- title（53）：NH-ESS24-500-8 24 V 500 A supercap charging rectifier
+- description（157）：NH-ESS24-500-8 24 V 500 A supercap charging rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A supercap charging rectifier (NH-ESS24-500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/energy-storage/nh-ess100-500-9.html
+- title（50）：NH-ESS100-500-9 100 V 500 A pack testing rectifier
+- description（149）：NH-ESS100-500-9 100 V 500 A pack testing rectifier: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A pack testing rectifier (NH-ESS100-500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/energy-storage/nh-ess2-500-21.html
+- title（51）：NH-ESS2-500-21 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-21 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/energy-storage/nh-ess5-100-15.html
+- title（49）：NH-ESS5-100-15 5 V 100 A cell formation rectifier
+- description（147）：NH-ESS5-100-15 5 V 100 A cell formation rectifier: 0.5 kW, 5 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 V 100 A cell formation rectifier (NH-ESS5-100-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess5-100-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/energy-storage/nh-ess400-300-4.html
+- title（54）：NH-ESS400-300-4 400 V 300 A battery charging rectifier
+- description（152）：NH-ESS400-300-4 400 V 300 A battery charging rectifier: 120.0 kW, 400.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 V 300 A battery charging rectifier (NH-ESS400-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess400-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/energy-storage/nh-ess2-500-17.html
+- title（51）：NH-ESS2-500-17 2 V 500 A battery charging rectifier
+- description（153）：NH-ESS2-500-17 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess60-1500-4.html
+- title（55）：NH-ESS60-1500-4 60 V 1500 A supercap charging rectifier
+- description（152）：NH-ESS60-1500-4 60 V 1500 A supercap charging rectifier: 90.0 kW, 60.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 V 1500 A supercap charging rectifier (NH-ESS60-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess60-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/energy-storage/nh-ess100-2000-6.html
+- title（54）：NH-ESS100-2000-6 100 V 2000 A cell formation rectifier
+- description（153）：NH-ESS100-2000-6 100 V 2000 A cell formation rectifier: 200.0 kW, 100.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 2000 A cell formation rectifier (NH-ESS100-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/energy-storage/nh-ess48-100-6.html
+- title（52）：NH-ESS48-100-6 48 V 100 A battery charging rectifier
+- description（151）：NH-ESS48-100-6 48 V 100 A battery charging rectifier: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A battery charging rectifier (NH-ESS48-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/energy-storage/nh-ess24-300-5.html
+- title（46）：NH-ESS24-300-5 24 V 300 A cap ageing rectifier
+- description（149）：NH-ESS24-300-5 24 V 300 A cap ageing rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 300 A cap ageing rectifier (NH-ESS24-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/energy-storage/nh-ess500-100-3.html
+- title（65）：NH-ESS500-100-3 50 kW 500 V / 100 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS500-100-3 50 kW 500 V / 100 A Battery Test &amp; New-Energy: 50 kW, 500 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50 kW 500 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/energy-storage/nh-ess24-1000-6.html
+- title（48）：NH-ESS24-1000-6 24 V 1000 A PV testing rectifier
+- description（153）：NH-ESS24-1000-6 24 V 1000 A PV testing rectifier: 24.0 kW, 24.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 1000 A PV testing rectifier (NH-ESS24-1000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/energy-storage/nh-ess2-500-22.html
+- title（51）：NH-ESS2-500-22 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-22 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/energy-storage/nh-ess200-1500.html
+- title（66）：NH-ESS200-1500 300 kW 200 V / 1500 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS200-1500 300 kW 200 V / 1500 A Battery Test &amp; New-Energy: 300 kW, 200 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 200 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS200-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess200-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
+
+## /products/energy-storage/nh-ess600-1500.html
+- title（66）：NH-ESS600-1500 900 kW 600 V / 1500 A Battery Test &amp; New-Energy
+- description（159）：NH-ESS600-1500 900 kW 600 V / 1500 A Battery Test &amp; New-Energy: 900 kW, 600 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：900 kW 600 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS600-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/energy-storage/nh-ess48-1000-5.html
+- title（48）：NH-ESS48-1000-5 48 V 1000 A EV modules rectifier
+- description（153）：NH-ESS48-1000-5 48 V 1000 A EV modules rectifier: 48.0 kW, 48.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 1000 A EV modules rectifier (NH-ESS48-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/energy-storage/nh-ess1000-3a.html
+- title（47）：NH-ESS1000-3A 1000 V 3 A cap charging rectifier
+- description（150）：NH-ESS1000-3A 1000 V 3 A cap charging rectifier: 3.0 kW, 1000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 3 A cap charging rectifier (NH-ESS1000-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess1000-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/energy-storage/nh-ess12-100.html
+- title（62）：NH-ESS12-100 1.2 kW 12 V / 100 A Battery Test &amp; New-Energy
+- description（161）：NH-ESS12-100 1.2 kW 12 V / 100 A Battery Test &amp; New-Energy: 1.2 kW, 12 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1.2 kW 12 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/energy-storage/nh-ess600-200-7.html
+- title（50）：NH-ESS600-200-7 600 V 200 A pack testing rectifier
+- description（156）：NH-ESS600-200-7 600 V 200 A pack testing rectifier: 120.0 kW, 600.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 200 A pack testing rectifier (NH-ESS600-200-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-200-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/energy-storage/nh-ess500-50-8.html
+- title（50）：NH-ESS500-50-8 500 V 50 A cell formation rectifier
+- description（154）：NH-ESS500-50-8 500 V 50 A cell formation rectifier: 25.0 kW, 500.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 50 A cell formation rectifier (NH-ESS500-50-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-50-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/energy-storage/nh-ess12-200-16.html
+- title（53）：NH-ESS12-200-16 12 V 200 A battery charging rectifier
+- description（152）：NH-ESS12-200-16 12 V 200 A battery charging rectifier: 2.4 kW, 12 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 200 A battery charging rectifier (NH-ESS12-200-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-200-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/energy-storage/nh-ess12-1500-3.html
+- title（65）：NH-ESS12-1500-3 18 kW 12 V / 1500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS12-1500-3 18 kW 12 V / 1500 A Battery Test &amp; New-Energy: 18 kW, 12 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：18 kW 12 V / 1500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/energy-storage/nh-ess600-1000-8.html
+- title（56）：NH-ESS600-1000-8 600 V 1000 A solar simulators rectifier
+- description（155）：NH-ESS600-1000-8 600 V 1000 A solar simulators rectifier: 600.0 kW, 600.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 V 1000 A solar simulators rectifier (NH-ESS600-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/energy-storage/nh-ess500-800-3.html
+- title（66）：NH-ESS500-800-3 400 kW 500 V / 800 A Battery Test &amp; New-Energy
+- description（158）：NH-ESS500-800-3 400 kW 500 V / 800 A Battery Test &amp; New-Energy: 400 kW, 500 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 500 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS500-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1483；图片：6
+
+## /products/energy-storage/nh-ess500-500-4.html
+- title（48）：NH-ESS500-500-4 500 V 500 A PV testing rectifier
+- description（154）：NH-ESS500-500-4 500 V 500 A PV testing rectifier: 250.0 kW, 500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 500 A PV testing rectifier (NH-ESS500-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/energy-storage/nh-ess48-100-2.html
+- title（64）：NH-ESS48-100-2 4.8 kW 48 V / 100 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS48-100-2 4.8 kW 48 V / 100 A Battery Test &amp; New-Energy: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：4.8 kW 48 V / 100 A Battery Test &amp; New-Energy Rectifiers (NH-ESS48-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/energy-storage/nh-ess2-500-12.html
+- title（51）：NH-ESS2-500-12 2 V 500 A battery charging rectifier
+- description（147）：NH-ESS2-500-12 2 V 500 A battery charging rectifier: 1 kW, 2 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 V 500 A battery charging rectifier (NH-ESS2-500-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess2-500-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/energy-storage/nh-ess800-500.html
+- title（64）：NH-ESS800-500 400 kW 800 V / 500 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS800-500 400 kW 800 V / 500 A Battery Test &amp; New-Energy: 400 kW, 800 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 800 V / 500 A Battery Test &amp; New-Energy Rectifiers (NH-ESS800-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess24-800.html
+- title（63）：NH-ESS24-800 19.2 kW 24 V / 800 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS24-800 19.2 kW 24 V / 800 A Battery Test &amp; New-Energy: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：19.2 kW 24 V / 800 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/energy-storage/nh-ess24-300-3.html
+- title（64）：NH-ESS24-300-3 7.2 kW 24 V / 300 A Battery Test &amp; New-Energy
+- description（155）：NH-ESS24-300-3 7.2 kW 24 V / 300 A Battery Test &amp; New-Energy: 7.2 kW, 24 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：7.2 kW 24 V / 300 A Battery Test &amp; New-Energy Rectifiers (NH-ESS24-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess24-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/energy-storage/nh-ess800-100-3.html
+- title（48）：NH-ESS800-100-3 800 V 100 A cap ageing rectifier
+- description（153）：NH-ESS800-100-3 800 V 100 A cap ageing rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 100 A cap ageing rectifier (NH-ESS800-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess800-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/energy-storage/nh-ess12-1000-3.html
+- title（65）：NH-ESS12-1000-3 12 kW 12 V / 1000 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS12-1000-3 12 kW 12 V / 1000 A Battery Test &amp; New-Energy: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：12 kW 12 V / 1000 A Battery Test &amp; New-Energy Rectifiers (NH-ESS12-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess12-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/energy-storage/nh-ess600-800-8.html
+- title（50）：NH-ESS600-800-8 600 V 800 A pack testing rectifier
+- description（156）：NH-ESS600-800-8 600 V 800 A pack testing rectifier: 480.0 kW, 600.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 800 A pack testing rectifier (NH-ESS600-800-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-800-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/energy-storage/nh-ess100000-0p05a.html
+- title（57）：NH-ESS100000-0.05A 100000 V 0.05 A cap charging rectifier
+- description（155）：NH-ESS100000-0.05A 100000 V 0.05 A cap charging rectifier: 5.0 kW, 100000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.05 A cap charging rectifier (NH-ESS100000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess100000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/energy-storage/nh-ess300-200-2.html
+- title（65）：NH-ESS300-200-2 60 kW 300 V / 200 A Battery Test &amp; New-Energy
+- description（156）：NH-ESS300-200-2 60 kW 300 V / 200 A Battery Test &amp; New-Energy: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 kW 300 V / 200 A Battery Test &amp; New-Energy Rectifiers (NH-ESS300-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/energy-storage/nh-ess30000-0p05a.html
+- title（55）：NH-ESS30000-0.05A 30000 V 0.05 A cap charging rectifier
+- description（152）：NH-ESS30000-0.05A 30000 V 0.05 A cap charging rectifier: 1.5 kW, 30000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 0.05 A cap charging rectifier (NH-ESS30000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess30000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/energy-storage/nh-ess150-1500-3.html
+- title（52）：NH-ESS150-1500-3 150 V 1500 A pack testing rectifier
+- description（151）：NH-ESS150-1500-3 150 V 1500 A pack testing rectifier: 225.0 kW, 150.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 1500 A pack testing rectifier (NH-ESS150-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

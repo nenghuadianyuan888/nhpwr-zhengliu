@@ -9,7 +9,7 @@
 ## 80 kW 80000 V / 1 A Military Test Rectifiers (NH-MIL80000-1000mA)
 - URL: https://zhengliu.nhpwr.com/en/products/military-test/nh-mil80000-1000ma.html
 - Category: Military Test Rectifiers
-- Ratings: 80 kW / 80000 V / 1 A; air-cooled; 紧凑型落地柜
+- Ratings: 80 kW / 80000 V / 1 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 160 kW 80 V / 2000 A Metals Electrowinning Rectifiers (NH-MET80-2000-6)
@@ -135,7 +135,7 @@
 ## 1500 kW 150 V / 10000 A Metals Electrowinning Rectifiers (NH-MET150-10000-4)
 - URL: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-10000-4.html
 - Category: Metals Electrowinning Rectifiers
-- Ratings: 1500 kW / 150 V / 10000 A; air-cooled; 紧凑型落地柜
+- Ratings: 1500 kW / 150 V / 10000 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 500 kW 1000 V / 500 A Battery Test & New-Energy Rectifiers (NH-ESS1000-500-6)
@@ -321,7 +321,7 @@
 ## 12 kW 600 V / 20 A Vacuum Coating & Beam Rectifiers (NH-VAC600-20)
 - URL: https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-20.html
 - Category: Vacuum Coating & Beam Rectifiers
-- Ratings: 12 kW / 600 V / 20 A; air-cooled; 紧凑型落地柜
+- Ratings: 12 kW / 600 V / 20 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 1.6 kW 80000 V / 0.02 A Vacuum Coating & Beam Rectifiers (NH-VAC80000-20mA-4)
@@ -1311,7 +1311,7 @@
 ## 7.2 kW 36 V / 200 A Cathodic Protection Rectifiers (NH-CPR36-200-2)
 - URL: https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-200-2.html
 - Category: Cathodic Protection Rectifiers
-- Ratings: 7.2 kW / 36 V / 200 A; air-cooled; 紧凑型落地柜
+- Ratings: 7.2 kW / 36 V / 200 A; air-cooled; compact floor-standing cabinet
 - Features: 防腐处理、紧凑型
 
 ## 2.4 kW 24 V / 100 A Battery Test & New-Energy Rectifiers (NH-ESS24-100-4)
@@ -1323,7 +1323,7 @@
 ## 12 kW 24 V / 500 A Plating & Surface Finishing Rectifiers (NH-PLT24-500-6)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-6.html
 - Category: Plating & Surface Finishing Rectifiers
-- Ratings: 12 kW / 24 V / 500 A; air-cooled; 紧凑型落地柜
+- Ratings: 12 kW / 24 V / 500 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 60 kW 200 V / 300 A Battery Test & New-Energy Rectifiers (NH-ESS200-300-2)
@@ -2433,7 +2433,7 @@
 ## 1200 kW 400 V / 3000 A Traction & Heavy-Industry Electromagnet Rectifiers (NH-TRC400-3000)
 - URL: https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-3000.html
 - Category: Traction & Heavy-Industry Electromagnet Rectifiers
-- Ratings: 1200 kW / 400 V / 3000 A; air-cooled; 紧凑型落地柜
+- Ratings: 1200 kW / 400 V / 3000 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 0.15 kW 300 V / 0.5 A Water Treatment & ESP Rectifiers (NH-WTR300-500mA)
@@ -2445,7 +2445,7 @@
 ## 10 kW 50000 V / 0.2 A Research & Test Rectifiers (NH-RSC50000-200mA-2)
 - URL: https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-200ma-2.html
 - Category: Research & Test Rectifiers
-- Ratings: 10 kW / 50000 V / 0.2 A; air-cooled; 紧凑型落地柜
+- Ratings: 10 kW / 50000 V / 0.2 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 250 kW 500 V / 500 A Traction & Heavy-Industry Electromagnet Rectifiers (NH-TRC500-500-4)

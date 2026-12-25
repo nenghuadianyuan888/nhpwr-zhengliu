@@ -429,7 +429,7 @@
 ## 500 V 500 A PV testing rectifier (NH-ESS500-500-4)
 - URL: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess500-500-4.html
 - Category: Battery Test & New-Energy Rectifiers; application: PV module testing
-- Ratings: 250.0 kW / 500.0 V / 500.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 250.0 kW / 500.0 V / 500.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 100 V 800 A cooling water rectifier (NH-WTR100-800-3)
@@ -453,7 +453,7 @@
 ## 24 V 50 A cathodic protection rectifier (NH-CPR24-50-8)
 - URL: https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-8.html
 - Category: Cathodic Protection Rectifiers; application: cathodic protection
-- Ratings: 1.2 kW / 24.0 V / 50.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 1.2 kW / 24.0 V / 50.0 A; air-cooled; compact floor-standing cabinet
 - Features: 防腐处理、紧凑型
 
 ## 50000 V 0.1 A accelerators rectifier (NH-RSC50000-0.1A)
@@ -585,7 +585,7 @@
 ## 120 V 5 A ESP rectifier (NH-WTR120-5A)
 - URL: https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr120-5a.html
 - Category: Water Treatment & ESP Rectifiers; application: electrostatic precipitation
-- Ratings: 0.6 kW / 120.0 V / 5.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 0.6 kW / 120.0 V / 5.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 12 V 5000 A e-coat lines rectifier (NH-PLT12-5000-45)
@@ -645,7 +645,7 @@
 ## 100000 V 0.05 A SC magnets rectifier (NH-RSC100000-0.05A)
 - URL: https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p05a.html
 - Category: Research & Test Rectifiers; application: superconducting magnets
-- Ratings: 5.0 kW / 100000.0 V / 0.05 A; air-cooled; 紧凑型落地柜
+- Ratings: 5.0 kW / 100000.0 V / 0.05 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 40 V 5000 A hot-press sintering rectifier (NH-CRY40-5000-4)
@@ -861,7 +861,7 @@
 ## 150 V 50 A solar simulators rectifier (NH-ESS150-50-5)
 - URL: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-50-5.html
 - Category: Battery Test & New-Energy Rectifiers; application: solar simulator
-- Ratings: 7.5 kW / 150.0 V / 50.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 7.5 kW / 150.0 V / 50.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 80 V 1000 A hypochlorite rectifier (NH-WTR80-1000-3)
@@ -993,7 +993,7 @@
 ## 1500 V 500 A plasma spraying rectifier (NH-VAC1500-500-2)
 - URL: https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-500-2.html
 - Category: Vacuum Coating & Beam Rectifiers; application: plasma spraying
-- Ratings: 750.0 kW / 1500.0 V / 500.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 750.0 kW / 1500.0 V / 500.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 5000 V 5 A SC magnets rectifier (NH-RSC5000-5A)
@@ -1011,7 +1011,7 @@
 ## 24 V 3000 A hard anodising rectifier (NH-PLT24-3000-5)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-3000-5.html
 - Category: Plating & Surface Finishing Rectifiers; application: hard anodising
-- Ratings: 72.0 kW / 24.0 V / 3000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 72.0 kW / 24.0 V / 3000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 80 V 50 A powder coating rectifier (NH-PLT80-50-3)
@@ -1101,7 +1101,7 @@
 ## 48 V 8000 A e-coat lines rectifier (NH-PLT48-8000-4)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-8000-4.html
 - Category: Plating & Surface Finishing Rectifiers; application: electrophoretic coating
-- Ratings: 384.0 kW / 48.0 V / 8000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 384.0 kW / 48.0 V / 8000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 50 V 5000 A poly-Si reduction rectifier (NH-CRY50-5000-5)
@@ -1149,7 +1149,7 @@
 ## 600 V 2000 A aviation GPU rectifier (NH-TRC600-2000-5)
 - URL: https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-2000-5.html
 - Category: Traction & Heavy-Industry Electromagnet Rectifiers; application: aviation ground power
-- Ratings: 1200.0 kW / 600.0 V / 2000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 1200.0 kW / 600.0 V / 2000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 15 V 1000 A e-coat lines rectifier (NH-PLT15-1000-40)
@@ -1239,7 +1239,7 @@
 ## 100 V 5000 A chlor-alkali rectifier (NH-MET100-5000-7)
 - URL: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-5000-7.html
 - Category: Metals Electrowinning Rectifiers; application: chlor-alkali electrolysis
-- Ratings: 500.0 kW / 100.0 V / 5000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 500.0 kW / 100.0 V / 5000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 36 V 150 A cathodic protection rectifier (NH-CPR36-150-4)
@@ -1581,7 +1581,7 @@
 ## 400 V 200 A plasma spraying rectifier (NH-VAC400-200-3)
 - URL: https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-200-3.html
 - Category: Vacuum Coating & Beam Rectifiers; application: plasma spraying
-- Ratings: 80.0 kW / 400.0 V / 200.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 80.0 kW / 400.0 V / 200.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 150 V 15000 A chlor-alkali rectifier (NH-MET150-15000-17)
@@ -1653,7 +1653,7 @@
 ## 600 V 1500 A PV testing rectifier (NH-ESS600-1500-3)
 - URL: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess600-1500-3.html
 - Category: Battery Test & New-Energy Rectifiers; application: PV module testing
-- Ratings: 900.0 kW / 600.0 V / 1500.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 900.0 kW / 600.0 V / 1500.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 500 V 2000 A machine excitation rectifier (NH-EXC500-2000-6)
@@ -1785,7 +1785,7 @@
 ## 2000 V 1 A xenon lamps rectifier (NH-RSC2000-1A)
 - URL: https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-1a.html
 - Category: Research & Test Rectifiers; application: xenon lamp
-- Ratings: 2.0 kW / 2000.0 V / 1.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 2.0 kW / 2000.0 V / 1.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 200 V 100 A crystal growth rectifier (NH-CRY200-100-7)
@@ -1959,7 +1959,7 @@
 ## 150 V 1000 A cap ageing rectifier (NH-ESS150-1000-3)
 - URL: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess150-1000-3.html
 - Category: Battery Test & New-Energy Rectifiers; application: capacitor ageing
-- Ratings: 150.0 kW / 150.0 V / 1000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 150.0 kW / 150.0 V / 1000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 24 V 300 A cooling water rectifier (NH-WTR24-300-7)
@@ -2373,7 +2373,7 @@
 ## 8 V 800 A hardware plating rectifier (NH-PLT8-800-5)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-800-5.html
 - Category: Plating & Surface Finishing Rectifiers; application: hardware plating
-- Ratings: 6.4 kW / 8.0 V / 800.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 6.4 kW / 8.0 V / 800.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 600 V 300 A machine excitation rectifier (NH-EXC600-300-4)
@@ -2475,7 +2475,7 @@
 ## 36 V 300 A hard chrome rectifier (NH-PLT36-300-7)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-300-7.html
 - Category: Plating & Surface Finishing Rectifiers; application: hard chrome plating
-- Ratings: 10.8 kW / 36.0 V / 300.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 10.8 kW / 36.0 V / 300.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 2000 V 0.05 A X-ray tubes rectifier (NH-VAC2000-0.05A)
@@ -2487,7 +2487,7 @@
 ## 36 V 20 A cathodic protection rectifier (NH-CPR36-20-4)
 - URL: https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-20-4.html
 - Category: Cathodic Protection Rectifiers; application: cathodic protection
-- Ratings: 0.72 kW / 36.0 V / 20.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 0.72 kW / 36.0 V / 20.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 100 V 2000 A electro-cleaning rectifier (NH-PLT100-2000)
@@ -2937,7 +2937,7 @@
 ## 500 V 3 A wet ESP rectifier (NH-WTR500-3A)
 - URL: https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr500-3a.html
 - Category: Water Treatment & ESP Rectifiers; application: electrostatic mist elimination
-- Ratings: 1.5 kW / 500.0 V / 3.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 1.5 kW / 500.0 V / 3.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 220 V 100 A DC drives rectifier (NH-TRC220-100-23)

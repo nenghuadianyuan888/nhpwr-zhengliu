@@ -1,4504 +1,4504 @@
 # Rectifier Power Supply — seo-pages (21/36)
 
-## /products/crystal-growth/nh-cry20-1000.html
-- title（48）：NH-CRY20-1000 20 kW 20 V / 1000 A Crystal Growth
-- description（135）：NH-CRY20-1000 20 kW 20 V / 1000 A Crystal Growth: 20 kW, 20 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 kW 20 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-1000.html
+## /products/plating-finishing/nh-plt30-1000-4.html
+- title（58）：NH-PLT30-1000-4 30 V 1000 A small-part anodising rectifier
+- description（128）：NH-PLT30-1000-4 30 V 1000 A small-part anodising rectifier: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：30 V 1000 A small-part anodising rectifier (NH-PLT30-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
+- 词数：1406；图片：6
 
-## /products/crystal-growth/nh-cry30-5000-4.html
-- title（51）：NH-CRY30-5000-4 150 kW 30 V / 5000 A Crystal Growth
-- description（139）：NH-CRY30-5000-4 150 kW 30 V / 5000 A Crystal Growth: 150 kW, 30 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：150 kW 30 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-4.html
+## /products/plating-finishing/nh-plt60-2000-2.html
+- title（52）：NH-PLT60-2000-2 60 V 2000 A hard anodising rectifier
+- description（123）：NH-PLT60-2000-2 60 V 2000 A hard anodising rectifier: 120 kW, 60 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：60 V 2000 A hard anodising rectifier (NH-PLT60-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1422；图片：6
 
-## /products/crystal-growth/nh-cry30-15000-5.html
-- title（56）：NH-CRY30-15000-5 30 V 15000 A graphite heating rectifier
-- description（152）：NH-CRY30-15000-5 30 V 15000 A graphite heating rectifier: 450.0 kW, 30.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 15000 A graphite heating rectifier (NH-CRY30-15000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-5.html
+## /products/plating-finishing/nh-plt18-1000-3.html
+- title（57）：NH-PLT18-1000-3 18 kW 18 V / 1000 A Plating &amp; Surface
+- description（137）：NH-PLT18-1000-3 18 kW 18 V / 1000 A Plating &amp; Surface Finishing: 18 kW, 18 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 kW 18 V / 1000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1446；图片：6
 
-## /products/crystal-growth/nh-cry50-3000-5.html
-- title（51）：NH-CRY50-3000-5 150 kW 50 V / 3000 A Crystal Growth
-- description（139）：NH-CRY50-3000-5 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-5.html
+## /products/plating-finishing/nh-plt80-1500-21.html
+- title（53）：NH-PLT80-1500-21 80 V 1500 A hard anodising rectifier
+- description（124）：NH-PLT80-1500-21 80 V 1500 A hard anodising rectifier: 120 kW, 80 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 1500 A hard anodising rectifier (NH-PLT80-1500-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1437；图片：6
 
-## /products/crystal-growth/nh-cry400-500-6.html
-- title（53）：NH-CRY400-500-6 400 V 500 A sapphire growth rectifier
-- description（148）：NH-CRY400-500-6 400 V 500 A sapphire growth rectifier: 200.0 kW, 400.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 500 A sapphire growth rectifier (NH-CRY400-500-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-6.html
+## /products/plating-finishing/nh-plt12-1000-54.html
+- title（54）：NH-PLT12-1000-54 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-54 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-54)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-54.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1412；图片：6
 
-## /products/crystal-growth/nh-cry30-500-4.html
-- title（48）：NH-CRY30-500-4 15 kW 30 V / 500 A Crystal Growth
-- description（134）：NH-CRY30-500-4 15 kW 30 V / 500 A Crystal Growth: 15 kW, 30 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：15 kW 30 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-500-4.html
+## /products/plating-finishing/nh-plt36-8000-2.html
+- title（58）：NH-PLT36-8000-2 288 kW 36 V / 8000 A Plating &amp; Surface
+- description（130）：NH-PLT36-8000-2 288 kW 36 V / 8000 A Plating &amp; Surface: 288 kW, 36 V, 8000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：288 kW 36 V / 8000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT36-8000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-8000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
+- 词数：1437；图片：6
 
-## /products/crystal-growth/nh-cry60-30000-7.html
-- title（61）：NH-CRY60-30000-7 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-7 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-7.html
+## /products/plating-finishing/nh-plt24-600-21.html
+- title（52）：NH-PLT24-600-21 24 V 600 A metal stripping rectifier
+- description（123）：NH-PLT24-600-21 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
+- 词数：1422；图片：6
 
-## /products/crystal-growth/nh-cry30-10000.html
-- title（51）：NH-CRY30-10000 300 kW 30 V / 10000 A Crystal Growth
-- description（141）：NH-CRY30-10000 300 kW 30 V / 10000 A Crystal Growth: 300 kW, 30 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：300 kW 30 V / 10000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-10000.html
+## /products/plating-finishing/nh-plt120-20.html
+- title（64）：NH-PLT120-20 2.4 kW 120 V / 20 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT120-20 2.4 kW 120 V / 20 A Plating &amp; Surface Finishing: 2.4 kW, 120 V, 20 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：2.4 kW 120 V / 20 A Plating &amp; Surface Finishing Rectifiers (NH-PLT120-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt120-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1432；图片：6
 
-## /products/crystal-growth/nh-cry50-500-7.html
-- title（50）：NH-CRY50-500-7 50 V 500 A crystal growth rectifier
-- description（142）：NH-CRY50-500-7 50 V 500 A crystal growth rectifier: 25.0 kW, 50.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 500 A crystal growth rectifier (NH-CRY50-500-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-7.html
+## /products/plating-finishing/nh-plt12-800-31.html
+- title（53）：NH-PLT12-800-31 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-31 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-31)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-31.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
+- 词数：1383；图片：6
 
-## /products/crystal-growth/nh-cry30-5000-9.html
-- title（48）：NH-CRY30-5000-9 30 V 5000 A SiC growth rectifier
-- description（144）：NH-CRY30-5000-9 30 V 5000 A SiC growth rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：30 V 5000 A SiC growth rectifier (NH-CRY30-5000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-9.html
+## /products/plating-finishing/nh-plt20-3000-5.html
+- title（54）：NH-PLT20-3000-5 20 V 3000 A colour anodising rectifier
+- description（124）：NH-PLT20-3000-5 20 V 3000 A colour anodising rectifier: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 3000 A colour anodising rectifier (NH-PLT20-3000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
+- 词数：1413；图片：6
 
-## /products/crystal-growth/nh-cry100-5000-7.html
-- title（53）：NH-CRY100-5000-7 500 kW 100 V / 5000 A Crystal Growth
-- description（143）：NH-CRY100-5000-7 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-7.html
+## /products/plating-finishing/nh-plt18-800-47.html
+- title（53）：NH-PLT18-800-47 18 V 800 A hardware plating rectifier
+- description（128）：NH-PLT18-800-47 18 V 800 A hardware plating rectifier: 14.4 kW, 18.0 V, 800.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 800 A hardware plating rectifier (NH-PLT18-800-47)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-47.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1395；图片：6
 
-## /products/crystal-growth/page-8.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.8 | Nenghua
-- description（158）：Page 8. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 8
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-8.html
+## /products/plating-finishing/nh-plt24-600-12.html
+- title（52）：NH-PLT24-600-12 24 V 600 A metal stripping rectifier
+- description（123）：NH-PLT24-600-12 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/plating-finishing/nh-plt600-200-2.html
+- title（52）：NH-PLT600-200-2 600 V 200 A powder coating rectifier
+- description（129）：NH-PLT600-200-2 600 V 200 A powder coating rectifier: 120.0 kW, 600.0 V, 200.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：600 V 200 A powder coating rectifier (NH-PLT600-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-85.html
+- title（50）：NH-PLT12-1000-85 12 V 1000 A hard chrome rectifier
+- description（126）：NH-PLT12-1000-85 12 V 1000 A hard chrome rectifier: 12.0 kW, 12.0 V, 1000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A hard chrome rectifier (NH-PLT12-1000-85)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-85.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/plating-finishing/nh-plt18-5000-9.html
+- title（54）：NH-PLT18-5000-9 18 V 5000 A hardware plating rectifier
+- description（130）：NH-PLT18-5000-9 18 V 5000 A hardware plating rectifier: 90.0 kW, 18.0 V, 5000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 5000 A hardware plating rectifier (NH-PLT18-5000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-5000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/plating-finishing/nh-plt24-5000-20.html
+- title（56）：NH-PLT24-5000-20 24 V 5000 A profile anodising rectifier
+- description（127）：NH-PLT24-5000-20 24 V 5000 A profile anodising rectifier: 120 kW, 24 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 5000 A profile anodising rectifier (NH-PLT24-5000-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt100-500.html
+- title（52）：NH-PLT100-500 100 V 500 A electro-cleaning rectifier
+- description（128）：NH-PLT100-500 100 V 500 A electro-cleaning rectifier: 50.0 kW, 100.0 V, 500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 500 A electro-cleaning rectifier (NH-PLT100-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1371；图片：6
+
+## /products/plating-finishing/nh-plt36-10.html
+- title（63）：NH-PLT36-10 0.36 kW 36 V / 10 A Plating &amp; Surface Finishing
+- description（133）：NH-PLT36-10 0.36 kW 36 V / 10 A Plating &amp; Surface Finishing: 0.36 kW, 36 V, 10 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.36 kW 36 V / 10 A Plating &amp; Surface Finishing Rectifiers (NH-PLT36-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/plating-finishing/nh-plt15-500-14.html
+- title（51）：NH-PLT15-500-14 15 V 500 A electroforming rectifier
+- description（121）：NH-PLT15-500-14 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/plating-finishing/nh-plt18-3000-4.html
+- title（54）：NH-PLT18-3000-4 18 V 3000 A hardware plating rectifier
+- description（124）：NH-PLT18-3000-4 18 V 3000 A hardware plating rectifier: 54 kW, 18 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 3000 A hardware plating rectifier (NH-PLT18-3000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/plating-finishing/nh-plt12-1500-12.html
+- title（58）：NH-PLT12-1500-12 12 V 1500 A zinc-nickel plating rectifier
+- description（128）：NH-PLT12-1500-12 12 V 1500 A zinc-nickel plating rectifier: 18 kW, 12 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1500 A zinc-nickel plating rectifier (NH-PLT12-1500-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/plating-finishing/nh-plt600-50-10.html
+- title（56）：NH-PLT600-50-10 600 V 50 A micro-arc oxidation rectifier
+- description（125）：NH-PLT600-50-10 600 V 50 A micro-arc oxidation rectifier: 30 kW, 600 V, 50 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：600 V 50 A micro-arc oxidation rectifier (NH-PLT600-50-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-50-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/plating-finishing/nh-plt6-1500-5.html
+- title（48）：NH-PLT6-1500-5 6 V 1500 A e-coat lines rectifier
+- description（122）：NH-PLT6-1500-5 6 V 1500 A e-coat lines rectifier: 9.0 kW, 6.0 V, 1500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1500 A e-coat lines rectifier (NH-PLT6-1500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/plating-finishing/nh-plt18-800-5.html
+- title（57）：NH-PLT18-800-5 14.4 kW 18 V / 800 A Plating &amp; Surface
+- description（138）：NH-PLT18-800-5 14.4 kW 18 V / 800 A Plating &amp; Surface Finishing: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：14.4 kW 18 V / 800 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt12-200-10.html
+- title（51）：NH-PLT12-200-10 12 V 200 A diamond wheels rectifier
+- description（121）：NH-PLT12-200-10 12 V 200 A diamond wheels rectifier: 2.4 kW, 12 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 200 A diamond wheels rectifier (NH-PLT12-200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/plating-finishing/nh-plt24-500-7.html
+- title（53）：NH-PLT24-500-7 24 V 500 A profile anodising rectifier
+- description（128）：NH-PLT24-500-7 24 V 500 A profile anodising rectifier: 12.0 kW, 24.0 V, 500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 500 A profile anodising rectifier (NH-PLT24-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1384；图片：6
+
+## /products/plating-finishing/nh-plt500-100-22.html
+- title（58）：NH-PLT500-100-22 500 V 100 A micro-arc oxidation rectifier
+- description（128）：NH-PLT500-100-22 500 V 100 A micro-arc oxidation rectifier: 50 kW, 500 V, 100 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：500 V 100 A micro-arc oxidation rectifier (NH-PLT500-100-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt48-20000.html
+- title（58）：NH-PLT48-20000 960 kW 48 V / 20000 A Plating &amp; Surface
+- description（131）：NH-PLT48-20000 960 kW 48 V / 20000 A Plating &amp; Surface: 960 kW, 48 V, 20000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：960 kW 48 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-20000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt12-800-43.html
+- title（53）：NH-PLT12-800-43 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-43 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-43)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-43.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt12-3000.html
+- title（65）：NH-PLT12-3000 36 kW 12 V / 3000 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT12-3000 36 kW 12 V / 3000 A Plating &amp; Surface Finishing: 36 kW, 12 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 kW 12 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT12-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt600-50-19.html
+- title（56）：NH-PLT600-50-19 600 V 50 A micro-arc oxidation rectifier
+- description（125）：NH-PLT600-50-19 600 V 50 A micro-arc oxidation rectifier: 30 kW, 600 V, 50 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：600 V 50 A micro-arc oxidation rectifier (NH-PLT600-50-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-50-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/plating-finishing/nh-plt250-400-16.html
+- title（51）：NH-PLT250-400-16 250 V 400 A e-coat lines rectifier
+- description（122）：NH-PLT250-400-16 250 V 400 A e-coat lines rectifier: 100 kW, 250 V, 400 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：250 V 400 A e-coat lines rectifier (NH-PLT250-400-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt80-100-2.html
+- title（64）：NH-PLT80-100-2 8 kW 80 V / 100 A Plating &amp; Surface Finishing
+- description（132）：NH-PLT80-100-2 8 kW 80 V / 100 A Plating &amp; Surface Finishing: 8 kW, 80 V, 100 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：8 kW 80 V / 100 A Plating &amp; Surface Finishing Rectifiers (NH-PLT80-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-26.html
+- title（55）：NH-PLT15-1200-26 15 V 1200 A plastics plating rectifier
+- description（125）：NH-PLT15-1200-26 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt36-20000-8.html
+- title（57）：NH-PLT36-20000-8 36 V 20000 A profile anodising rectifier
+- description（136）：NH-PLT36-20000-8 36 V 20000 A profile anodising rectifier: 720.0 kW, 36.0 V, 20000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 20000 A profile anodising rectifier (NH-PLT36-20000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-20000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt12-200-18.html
+- title（51）：NH-PLT12-200-18 12 V 200 A diamond wheels rectifier
+- description（121）：NH-PLT12-200-18 12 V 200 A diamond wheels rectifier: 2.4 kW, 12 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 200 A diamond wheels rectifier (NH-PLT12-200-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt36-300-6.html
+- title（52）：NH-PLT36-300-6 36 V 300 A hardware plating rectifier
+- description（127）：NH-PLT36-300-6 36 V 300 A hardware plating rectifier: 10.8 kW, 36.0 V, 300.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 300 A hardware plating rectifier (NH-PLT36-300-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-65.html
+- title（54）：NH-PLT12-1000-65 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-65 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-65)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-65.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/plating-finishing/nh-plt6-5000-28.html
+- title（53）：NH-PLT6-5000-28 6 V 5000 A hardware plating rectifier
+- description（122）：NH-PLT6-5000-28 6 V 5000 A hardware plating rectifier: 30 kW, 6 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A hardware plating rectifier (NH-PLT6-5000-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/plating-finishing/nh-plt80-100.html
+- title（62）：NH-PLT80-100 8 kW 80 V / 100 A Plating &amp; Surface Finishing
+- description（130）：NH-PLT80-100 8 kW 80 V / 100 A Plating &amp; Surface Finishing: 8 kW, 80 V, 100 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：8 kW 80 V / 100 A Plating &amp; Surface Finishing Rectifiers (NH-PLT80-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/plating-finishing/nh-plt15-5000-6.html
+- title（54）：NH-PLT15-5000-6 15 V 5000 A hardware plating rectifier
+- description（131）：NH-PLT15-5000-6 15 V 5000 A hardware plating rectifier: 75.0 kW, 15.0 V, 5000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 5000 A hardware plating rectifier (NH-PLT15-5000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-5000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1387；图片：6
+
+## /products/plating-finishing/nh-plt6-5000-15.html
+- title（53）：NH-PLT6-5000-15 6 V 5000 A hardware plating rectifier
+- description（122）：NH-PLT6-5000-15 6 V 5000 A hardware plating rectifier: 30 kW, 6 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A hardware plating rectifier (NH-PLT6-5000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt48-3000-9.html
+- title（50）：NH-PLT48-3000-9 48 V 3000 A e-coat lines rectifier
+- description（127）：NH-PLT48-3000-9 48 V 3000 A e-coat lines rectifier: 144.0 kW, 48.0 V, 3000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 3000 A e-coat lines rectifier (NH-PLT48-3000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-3000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt80-50.html
+- title（60）：NH-PLT80-50 4 kW 80 V / 50 A Plating &amp; Surface Finishing
+- description（127）：NH-PLT80-50 4 kW 80 V / 50 A Plating &amp; Surface Finishing: 4 kW, 80 V, 50 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：4 kW 80 V / 50 A Plating &amp; Surface Finishing Rectifiers (NH-PLT80-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/plating-finishing/nh-plt18-30000-3.html
+- title（60）：NH-PLT18-30000-3 540 kW 18 V / 30000 A Plating &amp; Surface
+- description（133）：NH-PLT18-30000-3 540 kW 18 V / 30000 A Plating &amp; Surface: 540 kW, 18 V, 30000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：540 kW 18 V / 30000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-30000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-30000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/plating-finishing/nh-plt48-20000-18.html
+- title（57）：NH-PLT48-20000-18 48 V 20000 A hardware plating rectifier
+- description（136）：NH-PLT48-20000-18 48 V 20000 A hardware plating rectifier: 960.0 kW, 48.0 V, 20000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 20000 A hardware plating rectifier (NH-PLT48-20000-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-20000-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt24-500-11.html
+- title（53）：NH-PLT24-500-11 24 V 500 A hardware plating rectifier
+- description（128）：NH-PLT24-500-11 24 V 500 A hardware plating rectifier: 12.0 kW, 24.0 V, 500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 500 A hardware plating rectifier (NH-PLT24-500-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1388；图片：6
+
+## /products/plating-finishing/nh-plt48-10-2.html
+- title（65）：NH-PLT48-10-2 0.48 kW 48 V / 10 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT48-10-2 0.48 kW 48 V / 10 A Plating &amp; Surface Finishing: 0.48 kW, 48 V, 10 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.48 kW 48 V / 10 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt20-3000-17.html
+- title（55）：NH-PLT20-3000-17 20 V 3000 A colour anodising rectifier
+- description（125）：NH-PLT20-3000-17 20 V 3000 A colour anodising rectifier: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 3000 A colour anodising rectifier (NH-PLT20-3000-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt48-2000.html
+- title（65）：NH-PLT48-2000 96 kW 48 V / 2000 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT48-2000 96 kW 48 V / 2000 A Plating &amp; Surface Finishing: 96 kW, 48 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：96 kW 48 V / 2000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt20-6000-28.html
+- title（56）：NH-PLT20-6000-28 20 V 6000 A profile anodising rectifier
+- description（127）：NH-PLT20-6000-28 20 V 6000 A profile anodising rectifier: 120 kW, 20 V, 6000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 6000 A profile anodising rectifier (NH-PLT20-6000-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/plating-finishing/nh-plt100-1000-22.html
+- title（55）：NH-PLT100-1000-22 100 V 1000 A hard anodising rectifier
+- description（127）：NH-PLT100-1000-22 100 V 1000 A hard anodising rectifier: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 1000 A hard anodising rectifier (NH-PLT100-1000-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt6-10000-7.html
+- title（57）：NH-PLT6-10000-7 60 kW 6 V / 10000 A Plating &amp; Surface
+- description（137）：NH-PLT6-10000-7 60 kW 6 V / 10000 A Plating &amp; Surface Finishing: 60 kW, 6 V, 10000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：60 kW 6 V / 10000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-10000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-10000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/plating-finishing/nh-plt8-300-8.html
+- title（50）：NH-PLT8-300-8 8 V 300 A hardware plating rectifier
+- description（123）：NH-PLT8-300-8 8 V 300 A hardware plating rectifier: 2.4 kW, 8.0 V, 300.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：8 V 300 A hardware plating rectifier (NH-PLT8-300-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-300-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/plating-finishing/nh-plt48-15000-3.html
+- title（60）：NH-PLT48-15000-3 720 kW 48 V / 15000 A Plating &amp; Surface
+- description（133）：NH-PLT48-15000-3 720 kW 48 V / 15000 A Plating &amp; Surface: 720 kW, 48 V, 15000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：720 kW 48 V / 15000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-15000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-15000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/nh-plt15-2000.html
+- title（65）：NH-PLT15-2000 30 kW 15 V / 2000 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT15-2000 30 kW 15 V / 2000 A Plating &amp; Surface Finishing: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：30 kW 15 V / 2000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/plating-finishing/nh-plt48-800-5.html
+- title（57）：NH-PLT48-800-5 38.4 kW 48 V / 800 A Plating &amp; Surface
+- description（138）：NH-PLT48-800-5 38.4 kW 48 V / 800 A Plating &amp; Surface Finishing: 38.4 kW, 48 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：38.4 kW 48 V / 800 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/plating-finishing/nh-plt12-3000-6.html
+- title（54）：NH-PLT12-3000-6 12 V 3000 A hardware plating rectifier
+- description（130）：NH-PLT12-3000-6 12 V 3000 A hardware plating rectifier: 36.0 kW, 12.0 V, 3000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 3000 A hardware plating rectifier (NH-PLT12-3000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/plating-finishing/nh-plt6-2000.html
+- title（63）：NH-PLT6-2000 12 kW 6 V / 2000 A Plating &amp; Surface Finishing
+- description（132）：NH-PLT6-2000 12 kW 6 V / 2000 A Plating &amp; Surface Finishing: 12 kW, 6 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 kW 6 V / 2000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/plating-finishing/nh-plt6-10.html
+- title（61）：NH-PLT6-10 0.06 kW 6 V / 10 A Plating &amp; Surface Finishing
+- description（130）：NH-PLT6-10 0.06 kW 6 V / 10 A Plating &amp; Surface Finishing: 0.06 kW, 6 V, 10 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.06 kW 6 V / 10 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/plating-finishing/nh-plt300-300-34.html
+- title（51）：NH-PLT300-300-34 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-34 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-34)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-34.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt15-150-2.html
+- title（50）：NH-PLT15-150-2 15 V 150 A diamond wheels rectifier
+- description（121）：NH-PLT15-150-2 15 V 150 A diamond wheels rectifier: 2.25 kW, 15 V, 150 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 150 A diamond wheels rectifier (NH-PLT15-150-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-28.html
+- title（48）：NH-PLT6-1000-28 6 V 1000 A PCB plating rectifier
+- description（116）：NH-PLT6-1000-28 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/plating-finishing/nh-plt8-5000-2.html
+- title（65）：NH-PLT8-5000-2 40 kW 8 V / 5000 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT8-5000-2 40 kW 8 V / 5000 A Plating &amp; Surface Finishing: 40 kW, 8 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：40 kW 8 V / 5000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT8-5000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-5000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt6-20000-10.html
+- title（56）：NH-PLT6-20000-10 6 V 20000 A profile anodising rectifier
+- description（133）：NH-PLT6-20000-10 6 V 20000 A profile anodising rectifier: 120.0 kW, 6.0 V, 20000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 20000 A profile anodising rectifier (NH-PLT6-20000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-20000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/plating-finishing/nh-plt24-600-24.html
+- title（52）：NH-PLT24-600-24 24 V 600 A metal stripping rectifier
+- description（123）：NH-PLT24-600-24 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1382；图片：6
+
+## /products/plating-finishing/nh-plt12-500-42.html
+- title（48）：NH-PLT12-500-42 12 V 500 A PCB plating rectifier
+- description（116）：NH-PLT12-500-42 12 V 500 A PCB plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A PCB plating rectifier (NH-PLT12-500-42)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-42.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/plating-finishing/nh-plt12-500-23.html
+- title（48）：NH-PLT12-500-23 12 V 500 A PCB plating rectifier
+- description（116）：NH-PLT12-500-23 12 V 500 A PCB plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A PCB plating rectifier (NH-PLT12-500-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt300-0p5a.html
+- title（51）：NH-PLT300-0.5A 300 V 0.5 A powder coating rectifier
+- description（125）：NH-PLT300-0.5A 300 V 0.5 A powder coating rectifier: 0.15 kW, 300.0 V, 0.5 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 0.5 A powder coating rectifier (NH-PLT300-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1388；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-22.html
+- title（58）：NH-PLT15-1000-22 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-22 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/plating-finishing/nh-plt12-300-40.html
+- title（49）：NH-PLT12-300-40 12 V 300 A e-coat lines rectifier
+- description（123）：NH-PLT12-300-40 12 V 300 A e-coat lines rectifier: 3.6 kW, 12.0 V, 300.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A e-coat lines rectifier (NH-PLT12-300-40)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-40.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/plating-finishing/nh-plt12-200-27.html
+- title（51）：NH-PLT12-200-27 12 V 200 A diamond wheels rectifier
+- description（121）：NH-PLT12-200-27 12 V 200 A diamond wheels rectifier: 2.4 kW, 12 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 200 A diamond wheels rectifier (NH-PLT12-200-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt24-3000-3.html
+- title（57）：NH-PLT24-3000-3 72 kW 24 V / 3000 A Plating &amp; Surface
+- description（137）：NH-PLT24-3000-3 72 kW 24 V / 3000 A Plating &amp; Surface Finishing: 72 kW, 24 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：72 kW 24 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT24-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt250-400-15.html
+- title（51）：NH-PLT250-400-15 250 V 400 A e-coat lines rectifier
+- description（122）：NH-PLT250-400-15 250 V 400 A e-coat lines rectifier: 100 kW, 250 V, 400 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：250 V 400 A e-coat lines rectifier (NH-PLT250-400-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/plating-finishing/nh-plt48-500-7.html
+- title（50）：NH-PLT48-500-7 48 V 500 A hard anodising rectifier
+- description（125）：NH-PLT48-500-7 48 V 500 A hard anodising rectifier: 24.0 kW, 48.0 V, 500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 500 A hard anodising rectifier (NH-PLT48-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/plating-finishing/nh-plt15-5000-7.html
+- title（54）：NH-PLT15-5000-7 15 V 5000 A hardware plating rectifier
+- description（130）：NH-PLT15-5000-7 15 V 5000 A hardware plating rectifier: 75.0 kW, 15.0 V, 5000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 5000 A hardware plating rectifier (NH-PLT15-5000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-5000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt6-10000-11.html
+- title（55）：NH-PLT6-10000-11 6 V 10000 A hardware plating rectifier
+- description（131）：NH-PLT6-10000-11 6 V 10000 A hardware plating rectifier: 60.0 kW, 6.0 V, 10000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 10000 A hardware plating rectifier (NH-PLT6-10000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-10000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt6-500.html
+- title（60）：NH-PLT6-500 3 kW 6 V / 500 A Plating &amp; Surface Finishing
+- description（127）：NH-PLT6-500 3 kW 6 V / 500 A Plating &amp; Surface Finishing: 3 kW, 6 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：3 kW 6 V / 500 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt6-800-4.html
+- title（64）：NH-PLT6-800-4 4.8 kW 6 V / 800 A Plating &amp; Surface Finishing
+- description（133）：NH-PLT6-800-4 4.8 kW 6 V / 800 A Plating &amp; Surface Finishing: 4.8 kW, 6 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：4.8 kW 6 V / 800 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-800-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-800-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/plating-finishing/nh-plt36-1000-5.html
+- title（54）：NH-PLT36-1000-5 36 V 1000 A hardware plating rectifier
+- description（130）：NH-PLT36-1000-5 36 V 1000 A hardware plating rectifier: 36.0 kW, 36.0 V, 1000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 1000 A hardware plating rectifier (NH-PLT36-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt48-25000-2.html
+- title（56）：NH-PLT48-25000-2 48 V 25000 A hardware plating rectifier
+- description（136）：NH-PLT48-25000-2 48 V 25000 A hardware plating rectifier: 1200.0 kW, 48.0 V, 25000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 25000 A hardware plating rectifier (NH-PLT48-25000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-25000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/plating-finishing/nh-plt12-800-12.html
+- title（53）：NH-PLT12-800-12 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-12 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt24-8000-27.html
+- title（56）：NH-PLT24-8000-27 24 V 8000 A profile anodising rectifier
+- description（127）：NH-PLT24-8000-27 24 V 8000 A profile anodising rectifier: 192 kW, 24 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 8000 A profile anodising rectifier (NH-PLT24-8000-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/plating-finishing/nh-plt8-5000.html
+- title（63）：NH-PLT8-5000 40 kW 8 V / 5000 A Plating &amp; Surface Finishing
+- description（132）：NH-PLT8-5000 40 kW 8 V / 5000 A Plating &amp; Surface Finishing: 40 kW, 8 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：40 kW 8 V / 5000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT8-5000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-5000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/plating-finishing/nh-plt24-20000-2.html
+- title（60）：NH-PLT24-20000-2 480 kW 24 V / 20000 A Plating &amp; Surface
+- description（133）：NH-PLT24-20000-2 480 kW 24 V / 20000 A Plating &amp; Surface: 480 kW, 24 V, 20000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：480 kW 24 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT24-20000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-20000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/plating-finishing/nh-plt12-300-32.html
+- title（51）：NH-PLT12-300-32 12 V 300 A electroforming rectifier
+- description（121）：NH-PLT12-300-32 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-32)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-32.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt12-5000-16.html
+- title（50）：NH-PLT12-5000-16 12 V 5000 A hard chrome rectifier
+- description（120）：NH-PLT12-5000-16 12 V 5000 A hard chrome rectifier: 60 kW, 12 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 5000 A hard chrome rectifier (NH-PLT12-5000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/plating-finishing/nh-plt300-300-36.html
+- title（51）：NH-PLT300-300-36 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-36 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-36)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-36.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/nh-plt18-10.html
+- title（63）：NH-PLT18-10 0.18 kW 18 V / 10 A Plating &amp; Surface Finishing
+- description（133）：NH-PLT18-10 0.18 kW 18 V / 10 A Plating &amp; Surface Finishing: 0.18 kW, 18 V, 10 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.18 kW 18 V / 10 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt24-600-28.html
+- title（52）：NH-PLT24-600-28 24 V 600 A metal stripping rectifier
+- description（123）：NH-PLT24-600-28 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/plating-finishing/nh-plt120-2000ma.html
+- title（58）：NH-PLT120-2000mA 0.24 kW 120 V / 2 A Plating &amp; Surface
+- description（128）：NH-PLT120-2000mA 0.24 kW 120 V / 2 A Plating &amp; Surface: 0.24 kW, 120 V, 2 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.24 kW 120 V / 2 A Plating &amp; Surface Finishing Rectifiers (NH-PLT120-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt120-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/plating-finishing/nh-plt8-3000.html
+- title（63）：NH-PLT8-3000 24 kW 8 V / 3000 A Plating &amp; Surface Finishing
+- description（132）：NH-PLT8-3000 24 kW 8 V / 3000 A Plating &amp; Surface Finishing: 24 kW, 8 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 kW 8 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT8-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/plating-finishing/nh-plt12-1500-15.html
+- title（58）：NH-PLT12-1500-15 12 V 1500 A zinc-nickel plating rectifier
+- description（128）：NH-PLT12-1500-15 12 V 1500 A zinc-nickel plating rectifier: 18 kW, 12 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1500 A zinc-nickel plating rectifier (NH-PLT12-1500-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1390；图片：6
+
+## /products/plating-finishing/nh-plt12-15000-6.html
+- title（56）：NH-PLT12-15000-6 12 V 15000 A hardware plating rectifier
+- description（134）：NH-PLT12-15000-6 12 V 15000 A hardware plating rectifier: 180.0 kW, 12.0 V, 15000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 15000 A hardware plating rectifier (NH-PLT12-15000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-15000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-36.html
+- title（50）：NH-PLT18-2000-36 18 V 2000 A hard chrome rectifier
+- description（120）：NH-PLT18-2000-36 18 V 2000 A hard chrome rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A hard chrome rectifier (NH-PLT18-2000-36)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-36.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/plating-finishing/nh-plt6-5000-4.html
+- title（52）：NH-PLT6-5000-4 6 V 5000 A hardware plating rectifier
+- description（121）：NH-PLT6-5000-4 6 V 5000 A hardware plating rectifier: 30 kW, 6 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A hardware plating rectifier (NH-PLT6-5000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1386；图片：6
+
+## /products/plating-finishing/nh-plt18-1500-8.html
+- title（54）：NH-PLT18-1500-8 18 V 1500 A hardware plating rectifier
+- description（130）：NH-PLT18-1500-8 18 V 1500 A hardware plating rectifier: 27.0 kW, 18.0 V, 1500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 1500 A hardware plating rectifier (NH-PLT18-1500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/plating-finishing/nh-plt80-50-2.html
+- title（62）：NH-PLT80-50-2 4 kW 80 V / 50 A Plating &amp; Surface Finishing
+- description（129）：NH-PLT80-50-2 4 kW 80 V / 50 A Plating &amp; Surface Finishing: 4 kW, 80 V, 50 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：4 kW 80 V / 50 A Plating &amp; Surface Finishing Rectifiers (NH-PLT80-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/plating-finishing/nh-plt15-3000-36.html
+- title（50）：NH-PLT15-3000-36 15 V 3000 A hard chrome rectifier
+- description（120）：NH-PLT15-3000-36 15 V 3000 A hard chrome rectifier: 45 kW, 15 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 3000 A hard chrome rectifier (NH-PLT15-3000-36)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-36.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-27.html
+- title（55）：NH-PLT18-2000-27 18 V 2000 A plastics plating rectifier
+- description（125）：NH-PLT18-2000-27 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1387；图片：6
+
+## /products/plating-finishing/nh-plt15-3000-12.html
+- title（50）：NH-PLT15-3000-12 15 V 3000 A hard chrome rectifier
+- description（120）：NH-PLT15-3000-12 15 V 3000 A hard chrome rectifier: 45 kW, 15 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 3000 A hard chrome rectifier (NH-PLT15-3000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt100-5a.html
+- title（47）：NH-PLT100-5A 100 V 5 A powder coating rectifier
+- description（120）：NH-PLT100-5A 100 V 5 A powder coating rectifier: 0.5 kW, 100.0 V, 5.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 5 A powder coating rectifier (NH-PLT100-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/plating-finishing/nh-plt24-600-6.html
+- title（51）：NH-PLT24-600-6 24 V 600 A metal stripping rectifier
+- description（122）：NH-PLT24-600-6 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt48-800-2.html
+- title（57）：NH-PLT48-800-2 38.4 kW 48 V / 800 A Plating &amp; Surface
+- description（138）：NH-PLT48-800-2 38.4 kW 48 V / 800 A Plating &amp; Surface Finishing: 38.4 kW, 48 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：38.4 kW 48 V / 800 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/plating-finishing/nh-plt24-600-25.html
+- title（52）：NH-PLT24-600-25 24 V 600 A metal stripping rectifier
+- description（123）：NH-PLT24-600-25 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt12-1000.html
+- title（65）：NH-PLT12-1000 12 kW 12 V / 1000 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT12-1000 12 kW 12 V / 1000 A Plating &amp; Surface Finishing: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 kW 12 V / 1000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT12-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt12-800-2.html
+- title（66）：NH-PLT12-800-2 9.6 kW 12 V / 800 A Plating &amp; Surface Finishing
+- description（136）：NH-PLT12-800-2 9.6 kW 12 V / 800 A Plating &amp; Surface Finishing: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：9.6 kW 12 V / 800 A Plating &amp; Surface Finishing Rectifiers (NH-PLT12-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/plating-finishing/nh-plt15-500-6.html
+- title（50）：NH-PLT15-500-6 15 V 500 A electroforming rectifier
+- description（120）：NH-PLT15-500-6 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1387；图片：6
+
+## /products/plating-finishing/nh-plt12-500-12.html
+- title（48）：NH-PLT12-500-12 12 V 500 A PCB plating rectifier
+- description（116）：NH-PLT12-500-12 12 V 500 A PCB plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A PCB plating rectifier (NH-PLT12-500-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/plating-finishing/nh-plt12-200-22.html
+- title（51）：NH-PLT12-200-22 12 V 200 A diamond wheels rectifier
+- description（121）：NH-PLT12-200-22 12 V 200 A diamond wheels rectifier: 2.4 kW, 12 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 200 A diamond wheels rectifier (NH-PLT12-200-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/plating-finishing/nh-plt24-8000-30.html
+- title（56）：NH-PLT24-8000-30 24 V 8000 A profile anodising rectifier
+- description（127）：NH-PLT24-8000-30 24 V 8000 A profile anodising rectifier: 192 kW, 24 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 8000 A profile anodising rectifier (NH-PLT24-8000-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/plating-finishing/nh-plt24-5000-15.html
+- title（56）：NH-PLT24-5000-15 24 V 5000 A profile anodising rectifier
+- description（127）：NH-PLT24-5000-15 24 V 5000 A profile anodising rectifier: 120 kW, 24 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 5000 A profile anodising rectifier (NH-PLT24-5000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/plating-finishing/nh-plt22-10000.html
+- title（55）：NH-PLT22-10000 22 V 10000 A profile anodising rectifier
+- description（128）：NH-PLT22-10000 22 V 10000 A profile anodising rectifier: 220 kW, 22 V, 10000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：22 V 10000 A profile anodising rectifier (NH-PLT22-10000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1386；图片：6
+
+## /products/plating-finishing/nh-plt12-300-30.html
+- title（51）：NH-PLT12-300-30 12 V 300 A electroforming rectifier
+- description（121）：NH-PLT12-300-30 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/plating-finishing/nh-plt15-2000-20.html
+- title（55）：NH-PLT15-2000-20 15 V 2000 A hardware plating rectifier
+- description（125）：NH-PLT15-2000-20 15 V 2000 A hardware plating rectifier: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 2000 A hardware plating rectifier (NH-PLT15-2000-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/plating-finishing/nh-plt24-8000-17.html
+- title（56）：NH-PLT24-8000-17 24 V 8000 A profile anodising rectifier
+- description（127）：NH-PLT24-8000-17 24 V 8000 A profile anodising rectifier: 192 kW, 24 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 8000 A profile anodising rectifier (NH-PLT24-8000-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/plating-finishing/nh-plt15-500-12.html
+- title（51）：NH-PLT15-500-12 15 V 500 A electroforming rectifier
+- description（121）：NH-PLT15-500-12 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt12-3000-7.html
+- title（55）：NH-PLT12-3000-7 12 V 3000 A profile anodising rectifier
+- description（131）：NH-PLT12-3000-7 12 V 3000 A profile anodising rectifier: 36.0 kW, 12.0 V, 3000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 3000 A profile anodising rectifier (NH-PLT12-3000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/plating-finishing/nh-plt36-20000-4.html
+- title（56）：NH-PLT36-20000-4 36 V 20000 A hardware plating rectifier
+- description（135）：NH-PLT36-20000-4 36 V 20000 A hardware plating rectifier: 720.0 kW, 36.0 V, 20000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 20000 A hardware plating rectifier (NH-PLT36-20000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-20000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt15-3000-3.html
+- title（57）：NH-PLT15-3000-3 45 kW 15 V / 3000 A Plating &amp; Surface
+- description（137）：NH-PLT15-3000-3 45 kW 15 V / 3000 A Plating &amp; Surface Finishing: 45 kW, 15 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：45 kW 15 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/plating-finishing/nh-plt24-1500.html
+- title（65）：NH-PLT24-1500 36 kW 24 V / 1500 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT24-1500 36 kW 24 V / 1500 A Plating &amp; Surface Finishing: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 kW 24 V / 1500 A Plating &amp; Surface Finishing Rectifiers (NH-PLT24-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/plating-finishing/nh-plt8-2000-4.html
+- title（48）：NH-PLT8-2000-4 8 V 2000 A e-coat lines rectifier
+- description（123）：NH-PLT8-2000-4 8 V 2000 A e-coat lines rectifier: 16.0 kW, 8.0 V, 2000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：8 V 2000 A e-coat lines rectifier (NH-PLT8-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/plating-finishing/nh-plt300-300-14.html
+- title（51）：NH-PLT300-300-14 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-14 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/plating-finishing/nh-plt400-200-9.html
+- title（50）：NH-PLT400-200-9 400 V 200 A e-coat lines rectifier
+- description（120）：NH-PLT400-200-9 400 V 200 A e-coat lines rectifier: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：400 V 200 A e-coat lines rectifier (NH-PLT400-200-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/plating-finishing/nh-plt24-3000-7.html
+- title（52）：NH-PLT24-3000-7 24 V 3000 A hard anodising rectifier
+- description（128）：NH-PLT24-3000-7 24 V 3000 A hard anodising rectifier: 72.0 kW, 24.0 V, 3000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 3000 A hard anodising rectifier (NH-PLT24-3000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-3000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-71.html
+- title（54）：NH-PLT12-1000-71 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-71 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-71)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-71.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1384；图片：6
+
+## /products/plating-finishing/nh-plt30-1000-16.html
+- title（59）：NH-PLT30-1000-16 30 V 1000 A small-part anodising rectifier
+- description（129）：NH-PLT30-1000-16 30 V 1000 A small-part anodising rectifier: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：30 V 1000 A small-part anodising rectifier (NH-PLT30-1000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-24.html
+- title（55）：NH-PLT18-2000-24 18 V 2000 A plastics plating rectifier
+- description（125）：NH-PLT18-2000-24 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1386；图片：6
+
+## /products/plating-finishing/nh-plt12-800-28.html
+- title（53）：NH-PLT12-800-28 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-28 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1388；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-22.html
+- title（55）：NH-PLT15-1200-22 15 V 1200 A plastics plating rectifier
+- description（125）：NH-PLT15-1200-22 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1390；图片：6
+
+## /products/plating-finishing/nh-plt18-2000.html
+- title（65）：NH-PLT18-2000 36 kW 18 V / 2000 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT18-2000 36 kW 18 V / 2000 A Plating &amp; Surface Finishing: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 kW 18 V / 2000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-10.html
+- title（55）：NH-PLT18-2000-10 18 V 2000 A plastics plating rectifier
+- description（125）：NH-PLT18-2000-10 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt80-1500-23.html
+- title（53）：NH-PLT80-1500-23 80 V 1500 A hard anodising rectifier
+- description（124）：NH-PLT80-1500-23 80 V 1500 A hard anodising rectifier: 120 kW, 80 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 1500 A hard anodising rectifier (NH-PLT80-1500-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/plating-finishing/nh-plt18-800-24.html
+- title（48）：NH-PLT18-800-24 18 V 800 A PCB plating rectifier
+- description（119）：NH-PLT18-800-24 18 V 800 A PCB plating rectifier: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 800 A PCB plating rectifier (NH-PLT18-800-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-29.html
+- title（48）：NH-PLT6-1000-29 6 V 1000 A PCB plating rectifier
+- description（116）：NH-PLT6-1000-29 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt12-5000-23.html
+- title（50）：NH-PLT12-5000-23 12 V 5000 A hard chrome rectifier
+- description（120）：NH-PLT12-5000-23 12 V 5000 A hard chrome rectifier: 60 kW, 12 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 5000 A hard chrome rectifier (NH-PLT12-5000-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1387；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-35.html
+- title（48）：NH-PLT6-1000-35 6 V 1000 A PCB plating rectifier
+- description（116）：NH-PLT6-1000-35 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-35.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/plating-finishing/nh-plt12-300-35.html
+- title（51）：NH-PLT12-300-35 12 V 300 A electroforming rectifier
+- description（121）：NH-PLT12-300-35 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-35.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt48-3000-5.html
+- title（58）：NH-PLT48-3000-5 144 kW 48 V / 3000 A Plating &amp; Surface
+- description（129）：NH-PLT48-3000-5 144 kW 48 V / 3000 A Plating &amp; Surface: 144 kW, 48 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：144 kW 48 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-3000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-3000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-9.html
+- title（54）：NH-PLT12-1000-9 12 V 1000 A hardware plating rectifier
+- description（124）：NH-PLT12-1000-9 12 V 1000 A hardware plating rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A hardware plating rectifier (NH-PLT12-1000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/plating-finishing/nh-plt24-5000-7.html
+- title（55）：NH-PLT24-5000-7 24 V 5000 A profile anodising rectifier
+- description（126）：NH-PLT24-5000-7 24 V 5000 A profile anodising rectifier: 120 kW, 24 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 5000 A profile anodising rectifier (NH-PLT24-5000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/plating-finishing/nh-plt24-2000-41.html
+- title（55）：NH-PLT24-2000-41 24 V 2000 A colour anodising rectifier
+- description（125）：NH-PLT24-2000-41 24 V 2000 A colour anodising rectifier: 48 kW, 24 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 2000 A colour anodising rectifier (NH-PLT24-2000-41)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-41.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt6-20000-9.html
+- title（54）：NH-PLT6-20000-9 6 V 20000 A hardware plating rectifier
+- description（131）：NH-PLT6-20000-9 6 V 20000 A hardware plating rectifier: 120.0 kW, 6.0 V, 20000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 20000 A hardware plating rectifier (NH-PLT6-20000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-20000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt6-800-7.html
+- title（48）：NH-PLT6-800-7 6 V 800 A hard anodising rectifier
+- description（121）：NH-PLT6-800-7 6 V 800 A hard anodising rectifier: 4.8 kW, 6.0 V, 800.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 800 A hard anodising rectifier (NH-PLT6-800-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-800-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt18-10000-2.html
+- title（60）：NH-PLT18-10000-2 180 kW 18 V / 10000 A Plating &amp; Surface
+- description（132）：NH-PLT18-10000-2 180 kW 18 V / 10000 A Plating &amp; Surface: 180 kW, 18 V, 10000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：180 kW 18 V / 10000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-10000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-10000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/plating-finishing/nh-plt250-400.html
+- title（48）：NH-PLT250-400 250 V 400 A e-coat lines rectifier
+- description（119）：NH-PLT250-400 250 V 400 A e-coat lines rectifier: 100 kW, 250 V, 400 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：250 V 400 A e-coat lines rectifier (NH-PLT250-400)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/plating-finishing/nh-plt80-2000-2.html
+- title（54）：NH-PLT80-2000-2 80 V 2000 A electro-cleaning rectifier
+- description（131）：NH-PLT80-2000-2 80 V 2000 A electro-cleaning rectifier: 160.0 kW, 80.0 V, 2000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 2000 A electro-cleaning rectifier (NH-PLT80-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/plating-finishing/nh-plt15-150-14.html
+- title（51）：NH-PLT15-150-14 15 V 150 A diamond wheels rectifier
+- description（122）：NH-PLT15-150-14 15 V 150 A diamond wheels rectifier: 2.25 kW, 15 V, 150 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 150 A diamond wheels rectifier (NH-PLT15-150-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1386；图片：6
+
+## /products/plating-finishing/nh-plt15-500-25.html
+- title（51）：NH-PLT15-500-25 15 V 500 A electroforming rectifier
+- description（121）：NH-PLT15-500-25 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/plating-finishing/nh-plt12-500-63.html
+- title（53）：NH-PLT12-500-63 12 V 500 A hardware plating rectifier
+- description（121）：NH-PLT12-500-63 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-63)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-63.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/plating-finishing/nh-plt18-25000-4.html
+- title（56）：NH-PLT18-25000-4 18 V 25000 A hardware plating rectifier
+- description（135）：NH-PLT18-25000-4 18 V 25000 A hardware plating rectifier: 450.0 kW, 18.0 V, 25000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 25000 A hardware plating rectifier (NH-PLT18-25000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-25000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt12-500-69.html
+- title（53）：NH-PLT12-500-69 12 V 500 A hardware plating rectifier
+- description（121）：NH-PLT12-500-69 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-69)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-69.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/plating-finishing/nh-plt12-300-16.html
+- title（51）：NH-PLT12-300-16 12 V 300 A electroforming rectifier
+- description（121）：NH-PLT12-300-16 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/plating-finishing/nh-plt18-1500-6.html
+- title（57）：NH-PLT18-1500-6 27 kW 18 V / 1500 A Plating &amp; Surface
+- description（137）：NH-PLT18-1500-6 27 kW 18 V / 1500 A Plating &amp; Surface Finishing: 27 kW, 18 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：27 kW 18 V / 1500 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-1500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/plating-finishing/nh-plt18-800-3.html
+- title（57）：NH-PLT18-800-3 14.4 kW 18 V / 800 A Plating &amp; Surface
+- description（138）：NH-PLT18-800-3 14.4 kW 18 V / 800 A Plating &amp; Surface Finishing: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：14.4 kW 18 V / 800 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/plating-finishing/nh-plt12-800-30.html
+- title（53）：NH-PLT12-800-30 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-30 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1372；图片：6
+
+## /products/plating-finishing/nh-plt12-800-23.html
+- title（53）：NH-PLT12-800-23 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-23 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt20-3000-23.html
+- title（55）：NH-PLT20-3000-23 20 V 3000 A colour anodising rectifier
+- description（125）：NH-PLT20-3000-23 20 V 3000 A colour anodising rectifier: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 3000 A colour anodising rectifier (NH-PLT20-3000-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt6-5000-2.html
+- title（52）：NH-PLT6-5000-2 6 V 5000 A hardware plating rectifier
+- description（121）：NH-PLT6-5000-2 6 V 5000 A hardware plating rectifier: 30 kW, 6 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A hardware plating rectifier (NH-PLT6-5000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt15-8000.html
+- title（66）：NH-PLT15-8000 120 kW 15 V / 8000 A Plating &amp; Surface Finishing
+- description（137）：NH-PLT15-8000 120 kW 15 V / 8000 A Plating &amp; Surface Finishing: 120 kW, 15 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：120 kW 15 V / 8000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-8000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-8000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/plating-finishing/nh-plt20-6000-26.html
+- title（56）：NH-PLT20-6000-26 20 V 6000 A profile anodising rectifier
+- description（127）：NH-PLT20-6000-26 20 V 6000 A profile anodising rectifier: 120 kW, 20 V, 6000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 6000 A profile anodising rectifier (NH-PLT20-6000-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt36-5000-8.html
+- title（50）：NH-PLT36-5000-8 36 V 5000 A e-coat lines rectifier
+- description（127）：NH-PLT36-5000-8 36 V 5000 A e-coat lines rectifier: 180.0 kW, 36.0 V, 5000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 5000 A e-coat lines rectifier (NH-PLT36-5000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-5000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt6-5000-14.html
+- title（53）：NH-PLT6-5000-14 6 V 5000 A hardware plating rectifier
+- description（122）：NH-PLT6-5000-14 6 V 5000 A hardware plating rectifier: 30 kW, 6 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A hardware plating rectifier (NH-PLT6-5000-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/plating-finishing/nh-plt48-1000-2.html
+- title（57）：NH-PLT48-1000-2 48 kW 48 V / 1000 A Plating &amp; Surface
+- description（137）：NH-PLT48-1000-2 48 kW 48 V / 1000 A Plating &amp; Surface Finishing: 48 kW, 48 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 kW 48 V / 1000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-38.html
+- title（55）：NH-PLT12-1000-38 12 V 1000 A hardware plating rectifier
+- description（125）：NH-PLT12-1000-38 12 V 1000 A hardware plating rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A hardware plating rectifier (NH-PLT12-1000-38)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-38.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/page-18.html
+- title（65）：Plating &amp; Surface Finishing Rectifiers — p.18 | Nenghua Power
+- description（158）：Page 18. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configure
+- h1：Plating &amp; Surface Finishing Rectifiers - page 18
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1898；图片：51
+- 词数：1769；图片：51
 
-## /products/crystal-growth/nh-cry30-3000-11.html
-- title（54）：NH-CRY30-3000-11 30 V 3000 A SiC rod heating rectifier
-- description（147）：NH-CRY30-3000-11 30 V 3000 A SiC rod heating rectifier: 90.0 kW, 30.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 3000 A SiC rod heating rectifier (NH-CRY30-3000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-11.html
+## /products/plating-finishing/nh-plt400-200-12.html
+- title（51）：NH-PLT400-200-12 400 V 200 A e-coat lines rectifier
+- description（121）：NH-PLT400-200-12 400 V 200 A e-coat lines rectifier: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：400 V 200 A e-coat lines rectifier (NH-PLT400-200-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1406；图片：6
 
-## /products/crystal-growth/nh-cry20-8000-2.html
-- title（51）：NH-CRY20-8000-2 160 kW 20 V / 8000 A Crystal Growth
-- description（129）：NH-CRY20-8000-2 160 kW 20 V / 8000 A Crystal Growth: 160 kW, 20 V, 8000 A, 6-pulse rectification, ripple ≤0.5% (RMS), air-cooled.
-- h1：160 kW 20 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-8000-2.html
+## /products/plating-finishing/nh-plt24-1500-6.html
+- title（54）：NH-PLT24-1500-6 24 V 1500 A hardware plating rectifier
+- description（124）：NH-PLT24-1500-6 24 V 1500 A hardware plating rectifier: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hardware plating rectifier (NH-PLT24-1500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
+- 词数：1387；图片：6
 
-## /products/crystal-growth/nh-cry80-200-12.html
-- title（54）：NH-CRY80-200-12 80 V 200 A poly-Si reduction rectifier
-- description（146）：NH-CRY80-200-12 80 V 200 A poly-Si reduction rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 200 A poly-Si reduction rectifier (NH-CRY80-200-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-12.html
+## /products/plating-finishing/nh-plt24-600-14.html
+- title（52）：NH-PLT24-600-14 24 V 600 A metal stripping rectifier
+- description（123）：NH-PLT24-600-14 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-14.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
+- 词数：1412；图片：6
 
-## /products/crystal-growth/nh-cry200-200-2.html
-- title（50）：NH-CRY200-200-2 40 kW 200 V / 200 A Crystal Growth
-- description（137）：NH-CRY200-200-2 40 kW 200 V / 200 A Crystal Growth: 40 kW, 200 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 kW 200 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-200-2.html
+## /products/plating-finishing/nh-plt12-300-8.html
+- title（50）：NH-PLT12-300-8 12 V 300 A electroforming rectifier
+- description（120）：NH-PLT12-300-8 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1392；图片：6
 
-## /products/crystal-growth/nh-cry1000-500.html
-- title（51）：NH-CRY1000-500 500 kW 1000 V / 500 A Crystal Growth
-- description（141）：NH-CRY1000-500 500 kW 1000 V / 500 A Crystal Growth: 500 kW, 1000 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：500 kW 1000 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-500.html
+## /products/plating-finishing/nh-plt12-30000-2.html
+- title（60）：NH-PLT12-30000-2 360 kW 12 V / 30000 A Plating &amp; Surface
+- description（133）：NH-PLT12-30000-2 360 kW 12 V / 30000 A Plating &amp; Surface: 360 kW, 12 V, 30000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：360 kW 12 V / 30000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT12-30000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-30000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1414；图片：6
 
-## /products/crystal-growth/nh-cry10-20000.html
-- title（51）：NH-CRY10-20000 200 kW 10 V / 20000 A Crystal Growth
-- description（141）：NH-CRY10-20000 200 kW 10 V / 20000 A Crystal Growth: 200 kW, 10 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 kW 10 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-20000.html
+## /products/plating-finishing/nh-plt15-1000-4.html
+- title（57）：NH-PLT15-1000-4 15 kW 15 V / 1000 A Plating &amp; Surface
+- description（137）：NH-PLT15-1000-4 15 kW 15 V / 1000 A Plating &amp; Surface Finishing: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 kW 15 V / 1000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1446；图片：6
 
-## /products/crystal-growth/nh-cry80-100-7.html
-- title（46）：NH-CRY80-100-7 80 V 100 A SiC growth rectifier
-- description（137）：NH-CRY80-100-7 80 V 100 A SiC growth rectifier: 8.0 kW, 80.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 100 A SiC growth rectifier (NH-CRY80-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-100-7.html
+## /products/plating-finishing/nh-plt24-1500-35.html
+- title（55）：NH-PLT24-1500-35 24 V 1500 A hardware plating rectifier
+- description（125）：NH-PLT24-1500-35 24 V 1500 A hardware plating rectifier: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hardware plating rectifier (NH-PLT24-1500-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-35.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
+- 词数：1395；图片：6
 
-## /products/crystal-growth/nh-cry10-3000-3.html
-- title（50）：NH-CRY10-3000-3 30 kW 10 V / 3000 A Crystal Growth
-- description（137）：NH-CRY10-3000-3 30 kW 10 V / 3000 A Crystal Growth: 30 kW, 10 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 kW 10 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-3000-3.html
+## /products/plating-finishing/nh-plt8-3000-3.html
+- title（65）：NH-PLT8-3000-3 24 kW 8 V / 3000 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT8-3000-3 24 kW 8 V / 3000 A Plating &amp; Surface Finishing: 24 kW, 8 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 kW 8 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT8-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-3000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
+- 词数：1445；图片：6
 
-## /products/crystal-growth/nh-cry80-25000-14.html
-- title（62）：NH-CRY80-25000-14 80 V 25000 A graphitising furnaces rectifier
-- description（155）：NH-CRY80-25000-14 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-14.html
+## /products/plating-finishing/nh-plt48-500-3.html
+- title（65）：NH-PLT48-500-3 24 kW 48 V / 500 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT48-500-3 24 kW 48 V / 500 A Plating &amp; Surface Finishing: 24 kW, 48 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 kW 48 V / 500 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1434；图片：6
 
-## /products/crystal-growth/nh-cry40-1000-12.html
-- title（58）：NH-CRY40-1000-12 40 V 1000 A hot-press sintering rectifier
-- description（151）：NH-CRY40-1000-12 40 V 1000 A hot-press sintering rectifier: 40.0 kW, 40.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 1000 A hot-press sintering rectifier (NH-CRY40-1000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-12.html
+## /products/plating-finishing/nh-plt36-1500-5.html
+- title（50）：NH-PLT36-1500-5 36 V 1500 A e-coat lines rectifier
+- description（126）：NH-PLT36-1500-5 36 V 1500 A e-coat lines rectifier: 54.0 kW, 36.0 V, 1500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 1500 A e-coat lines rectifier (NH-PLT36-1500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-1500-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1421；图片：6
 
-## /products/crystal-growth/nh-cry60-1000-6.html
-- title（53）：NH-CRY60-1000-6 60 V 1000 A SiC rod heating rectifier
-- description（146）：NH-CRY60-1000-6 60 V 1000 A SiC rod heating rectifier: 60.0 kW, 60.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 1000 A SiC rod heating rectifier (NH-CRY60-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-6.html
+## /products/plating-finishing/nh-plt12-300-23.html
+- title（51）：NH-PLT12-300-23 12 V 300 A electroforming rectifier
+- description（121）：NH-PLT12-300-23 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
+- 词数：1385；图片：6
 
-## /products/crystal-growth/nh-cry20-15000-3.html
-- title（55）：NH-CRY20-15000-3 20 V 15000 A SiC rod heating rectifier
-- description（151）：NH-CRY20-15000-3 20 V 15000 A SiC rod heating rectifier: 300.0 kW, 20.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 V 15000 A SiC rod heating rectifier (NH-CRY20-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-15000-3.html
+## /products/plating-finishing/nh-plt750-30-19.html
+- title（56）：NH-PLT750-30-19 750 V 30 A micro-arc oxidation rectifier
+- description（127）：NH-PLT750-30-19 750 V 30 A micro-arc oxidation rectifier: 22.5 kW, 750 V, 30 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：750 V 30 A micro-arc oxidation rectifier (NH-PLT750-30-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
+- 词数：1424；图片：6
 
-## /products/crystal-growth/nh-cry20-1000-2.html
-- title（54）：NH-CRY20-1000-2 20 V 1000 A graphite heating rectifier
-- description（147）：NH-CRY20-1000-2 20 V 1000 A graphite heating rectifier: 20.0 kW, 20.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 V 1000 A graphite heating rectifier (NH-CRY20-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-1000-2.html
+## /products/plating-finishing/nh-plt18-3000-22.html
+- title（55）：NH-PLT18-3000-22 18 V 3000 A hardware plating rectifier
+- description（125）：NH-PLT18-3000-22 18 V 3000 A hardware plating rectifier: 54 kW, 18 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 3000 A hardware plating rectifier (NH-PLT18-3000-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1387；图片：6
 
-## /products/crystal-growth/nh-cry600-200-7.html
-- title（52）：NH-CRY600-200-7 600 V 200 A mono-Si growth rectifier
-- description（146）：NH-CRY600-200-7 600 V 200 A mono-Si growth rectifier: 120.0 kW, 600.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 V 200 A mono-Si growth rectifier (NH-CRY600-200-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-7.html
+## /products/plating-finishing/nh-plt8-10000-3.html
+- title（57）：NH-PLT8-10000-3 80 kW 8 V / 10000 A Plating &amp; Surface
+- description（137）：NH-PLT8-10000-3 80 kW 8 V / 10000 A Plating &amp; Surface Finishing: 80 kW, 8 V, 10000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 kW 8 V / 10000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT8-10000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-10000-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
+- 词数：1470；图片：6
 
-## /products/crystal-growth/nh-cry200-2000-5.html
-- title（54）：NH-CRY200-2000-5 200 V 2000 A mono-Si growth rectifier
-- description（150）：NH-CRY200-2000-5 200 V 2000 A mono-Si growth rectifier: 400.0 kW, 200.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 V 2000 A mono-Si growth rectifier (NH-CRY200-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000-5.html
+## /products/plating-finishing/nh-plt400-200-2.html
+- title（50）：NH-PLT400-200-2 400 V 200 A e-coat lines rectifier
+- description（120）：NH-PLT400-200-2 400 V 200 A e-coat lines rectifier: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：400 V 200 A e-coat lines rectifier (NH-PLT400-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
+- 词数：1400；图片：6
 
-## /products/crystal-growth/nh-cry100-1000-5.html
-- title（53）：NH-CRY100-1000-5 100 kW 100 V / 1000 A Crystal Growth
-- description（142）：NH-CRY100-1000-5 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry80-8000-2.html
-- title（51）：NH-CRY80-8000-2 640 kW 80 V / 8000 A Crystal Growth
-- description（140）：NH-CRY80-8000-2 640 kW 80 V / 8000 A Crystal Growth: 640 kW, 80 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：640 kW 80 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry50-1000.html
-- title（48）：NH-CRY50-1000 50 kW 50 V / 1000 A Crystal Growth
-- description（135）：NH-CRY50-1000 50 kW 50 V / 1000 A Crystal Growth: 50 kW, 50 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 kW 50 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-13.html
-- title（55）：NH-CRY10-2000-13 10 V 2000 A graphite heating rectifier
-- description（148）：NH-CRY10-2000-13 10 V 2000 A graphite heating rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：10 V 2000 A graphite heating rectifier (NH-CRY10-2000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/crystal-growth/nh-cry30-1000-6.html
-- title（52）：NH-CRY30-1000-6 30 V 1000 A crystal growth rectifier
-- description（145）：NH-CRY30-1000-6 30 V 1000 A crystal growth rectifier: 30.0 kW, 30.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 1000 A crystal growth rectifier (NH-CRY30-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
-
-## /products/crystal-growth/nh-cry60-25000-2.html
-- title（54）：NH-CRY60-25000-2 1500 kW 60 V / 25000 A Crystal Growth
-- description（145）：NH-CRY60-25000-2 1500 kW 60 V / 25000 A Crystal Growth: 1500 kW, 60 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1500 kW 60 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry80-200-2.html
-- title（48）：NH-CRY80-200-2 16 kW 80 V / 200 A Crystal Growth
-- description（134）：NH-CRY80-200-2 16 kW 80 V / 200 A Crystal Growth: 16 kW, 80 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：16 kW 80 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-16.html
-- title（62）：NH-CRY80-25000-16 80 V 25000 A graphitising furnaces rectifier
-- description（153）：NH-CRY80-25000-16 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
-
-## /products/crystal-growth/nh-cry60-2000-3.html
-- title（53）：NH-CRY60-2000-3 60 V 2000 A SiC rod heating rectifier
-- description（147）：NH-CRY60-2000-3 60 V 2000 A SiC rod heating rectifier: 120.0 kW, 60.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 2000 A SiC rod heating rectifier (NH-CRY60-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
-
-## /products/crystal-growth/nh-cry30-100-2.html
-- title（47）：NH-CRY30-100-2 3 kW 30 V / 100 A Crystal Growth
-- description（132）：NH-CRY30-100-2 3 kW 30 V / 100 A Crystal Growth: 3 kW, 30 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：3 kW 30 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
-
-## /products/crystal-growth/nh-cry1000-200-2.html
-- title（53）：NH-CRY1000-200-2 200 kW 1000 V / 200 A Crystal Growth
-- description（143）：NH-CRY1000-200-2 200 kW 1000 V / 200 A Crystal Growth: 200 kW, 1000 V, 200 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 kW 1000 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-18.html
-- title（62）：NH-CRY80-25000-18 80 V 25000 A graphitising furnaces rectifier
-- description（153）：NH-CRY80-25000-18 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-13.html
-- title（55）：NH-CRY1000-100-13 1000 V 100 A mono-Si growth rectifier
-- description（150）：NH-CRY1000-100-13 1000 V 100 A mono-Si growth rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1000 V 100 A mono-Si growth rectifier (NH-CRY1000-100-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-6.html
-- title（61）：NH-CRY60-30000-6 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-6 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry30-20000-2.html
-- title（61）：NH-CRY30-20000-2 30 V 20000 A graphitising furnaces rectifier
-- description（157）：NH-CRY30-20000-2 30 V 20000 A graphitising furnaces rectifier: 600.0 kW, 30.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 20000 A graphitising furnaces rectifier (NH-CRY30-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry40-25000-5.html
-- title（56）：NH-CRY40-25000-5 40 V 25000 A graphite heating rectifier
-- description（153）：NH-CRY40-25000-5 40 V 25000 A graphite heating rectifier: 1000.0 kW, 40.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 25000 A graphite heating rectifier (NH-CRY40-25000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry60-20000-2.html
-- title（59）：NH-CRY60-20000-2 60 V 20000 A hot-press sintering rectifier
-- description（156）：NH-CRY60-20000-2 60 V 20000 A hot-press sintering rectifier: 1200.0 kW, 60.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 20000 A hot-press sintering rectifier (NH-CRY60-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry20-8000.html
-- title（49）：NH-CRY20-8000 160 kW 20 V / 8000 A Crystal Growth
-- description（137）：NH-CRY20-8000 160 kW 20 V / 8000 A Crystal Growth: 160 kW, 20 V, 8000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：160 kW 20 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry30-1000-3.html
-- title（50）：NH-CRY30-1000-3 30 kW 30 V / 1000 A Crystal Growth
-- description（137）：NH-CRY30-1000-3 30 kW 30 V / 1000 A Crystal Growth: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 kW 30 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-13.html
-- title（53）：NH-CRY30-5000-13 30 V 5000 A crystal growth rectifier
-- description（147）：NH-CRY30-5000-13 30 V 5000 A crystal growth rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 5000 A crystal growth rectifier (NH-CRY30-5000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-25.html
-- title（59）：NH-CRY100-20000-25 100 V 20000 A vacuum sintering rectifier
-- description（157）：NH-CRY100-20000-25 100 V 20000 A vacuum sintering rectifier: 2000.0 kW, 100.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 20000 A vacuum sintering rectifier (NH-CRY100-20000-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry400-500-3.html
-- title（51）：NH-CRY400-500-3 200 kW 400 V / 500 A Crystal Growth
-- description（140）：NH-CRY400-500-3 200 kW 400 V / 500 A Crystal Growth: 200 kW, 400 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 kW 400 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/crystal-growth/nh-cry600-3000-8.html
-- title（57）：NH-CRY600-3000-8 600 V 3000 A poly-Si reduction rectifier
-- description（144）：NH-CRY600-3000-8 600 V 3000 A poly-Si reduction rectifier: 1800.0 kW, 600.0 V, 3000.0 A, 12-pulse rectification, ripple ≤0.5% (RMS), air-cooled.
-- h1：600 V 3000 A poly-Si reduction rectifier (NH-CRY600-3000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry400-500-7.html
-- title（52）：NH-CRY400-500-7 400 V 500 A mono-Si growth rectifier
-- description（147）：NH-CRY400-500-7 400 V 500 A mono-Si growth rectifier: 200.0 kW, 400.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 500 A mono-Si growth rectifier (NH-CRY400-500-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-3.html
-- title（53）：NH-CRY100-5000-3 500 kW 100 V / 5000 A Crystal Growth
-- description（143）：NH-CRY100-5000-3 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
-
-## /products/crystal-growth/nh-cry600-200-6.html
-- title（52）：NH-CRY600-200-6 600 V 200 A vacuum melting rectifier
-- description（146）：NH-CRY600-200-6 600 V 200 A vacuum melting rectifier: 120.0 kW, 600.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 V 200 A vacuum melting rectifier (NH-CRY600-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry40-2000.html
-- title（48）：NH-CRY40-2000 80 kW 40 V / 2000 A Crystal Growth
-- description（135）：NH-CRY40-2000 80 kW 40 V / 2000 A Crystal Growth: 80 kW, 40 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 kW 40 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-19.html
-- title（62）：NH-CRY80-25000-19 80 V 25000 A graphitising furnaces rectifier
-- description（155）：NH-CRY80-25000-19 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-3.html
-- title（61）：NH-CRY60-30000-3 60 V 30000 A graphitising furnaces rectifier
-- description（152）：NH-CRY60-30000-3 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry100-8000.html
-- title（51）：NH-CRY100-8000 800 kW 100 V / 8000 A Crystal Growth
-- description（141）：NH-CRY100-8000 800 kW 100 V / 8000 A Crystal Growth: 800 kW, 100 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：800 kW 100 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-15.html
-- title（57）：NH-CRY100-2000-15 100 V 2000 A vacuum sintering rectifier
-- description（153）：NH-CRY100-2000-15 100 V 2000 A vacuum sintering rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 2000 A vacuum sintering rectifier (NH-CRY100-2000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/crystal-growth/nh-cry400-100.html
-- title（48）：NH-CRY400-100 40 kW 400 V / 100 A Crystal Growth
-- description（135）：NH-CRY400-100 40 kW 400 V / 100 A Crystal Growth: 40 kW, 400 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 kW 400 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
-
-## /products/crystal-growth/nh-cry400-150-6.html
-- title（56）：NH-CRY400-150-6 400 V 150 A resistance heating rectifier
-- description（143）：NH-CRY400-150-6 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
-
-## /products/crystal-growth/nh-cry30-15000-8.html
-- title（59）：NH-CRY30-15000-8 30 V 15000 A hot-press sintering rectifier
-- description（155）：NH-CRY30-15000-8 30 V 15000 A hot-press sintering rectifier: 450.0 kW, 30.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 15000 A hot-press sintering rectifier (NH-CRY30-15000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-16.html
-- title（55）：NH-CRY100-2000-16 100 V 2000 A mono-Si growth rectifier
-- description（151）：NH-CRY100-2000-16 100 V 2000 A mono-Si growth rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 2000 A mono-Si growth rectifier (NH-CRY100-2000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-10.html
-- title（55）：NH-CRY400-3000-10 400 V 3000 A vacuum melting rectifier
-- description（152）：NH-CRY400-3000-10 400 V 3000 A vacuum melting rectifier: 1200.0 kW, 400.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 3000 A vacuum melting rectifier (NH-CRY400-3000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/page-2.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.2 | Nenghua
-- description（158）：Page 2. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 2
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-2.html
+## /products/plating-finishing/page-8.html
+- title（64）：Plating &amp; Surface Finishing Rectifiers — p.8 | Nenghua Power
+- description（158）：Page 8. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configured
+- h1：Plating &amp; Surface Finishing Rectifiers - page 8
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2007；图片：51
+- 词数：2009；图片：51
 
-## /products/crystal-growth/nh-cry20-15000.html
-- title（51）：NH-CRY20-15000 300 kW 20 V / 15000 A Crystal Growth
-- description（141）：NH-CRY20-15000 300 kW 20 V / 15000 A Crystal Growth: 300 kW, 20 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：300 kW 20 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-15000.html
+## /products/plating-finishing/nh-plt12-15000-7.html
+- title（52）：NH-PLT12-15000-7 12 V 15000 A e-coat lines rectifier
+- description（130）：NH-PLT12-15000-7 12 V 15000 A e-coat lines rectifier: 180.0 kW, 12.0 V, 15000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 15000 A e-coat lines rectifier (NH-PLT12-15000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-15000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
+- 词数：1413；图片：6
 
-## /products/crystal-growth/nh-cry400-150-17.html
-- title（57）：NH-CRY400-150-17 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-17 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-17.html
+## /products/plating-finishing/nh-plt12-500-53.html
+- title（53）：NH-PLT12-500-53 12 V 500 A hardware plating rectifier
+- description（121）：NH-PLT12-500-53 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-53)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-53.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1398；图片：6
 
-## /products/crystal-growth/nh-cry350-200-9.html
-- title（56）：NH-CRY350-200-9 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-9 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-9.html
+## /products/plating-finishing/nh-plt6-5000-26.html
+- title（53）：NH-PLT6-5000-26 6 V 5000 A hardware plating rectifier
+- description（122）：NH-PLT6-5000-26 6 V 5000 A hardware plating rectifier: 30 kW, 6 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A hardware plating rectifier (NH-PLT6-5000-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-26.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
+- 词数：1412；图片：6
 
-## /products/crystal-growth/nh-cry600-100-5.html
-- title（48）：NH-CRY600-100-5 600 V 100 A SiC growth rectifier
-- description（141）：NH-CRY600-100-5 600 V 100 A SiC growth rectifier: 60.0 kW, 600.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 V 100 A SiC growth rectifier (NH-CRY600-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-100-5.html
+## /products/plating-finishing/nh-plt500-100-20.html
+- title（58）：NH-PLT500-100-20 500 V 100 A micro-arc oxidation rectifier
+- description（128）：NH-PLT500-100-20 500 V 100 A micro-arc oxidation rectifier: 50 kW, 500 V, 100 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：500 V 100 A micro-arc oxidation rectifier (NH-PLT500-100-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
+- 词数：1417；图片：6
 
-## /products/crystal-growth/nh-cry30-2000-3.html
-- title（50）：NH-CRY30-2000-3 60 kW 30 V / 2000 A Crystal Growth
-- description（137）：NH-CRY30-2000-3 60 kW 30 V / 2000 A Crystal Growth: 60 kW, 30 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 kW 30 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-3.html
+## /products/plating-finishing/nh-plt8-500-4.html
+- title（48）：NH-PLT8-500-4 8 V 500 A hard anodising rectifier
+- description（121）：NH-PLT8-500-4 8 V 500 A hard anodising rectifier: 4.0 kW, 8.0 V, 500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：8 V 500 A hard anodising rectifier (NH-PLT8-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-500-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
+- 词数：1399；图片：6
 
-## /products/crystal-growth/nh-cry100-1000-14.html
-- title（55）：NH-CRY100-1000-14 100 V 1000 A mono-Si growth rectifier
-- description（150）：NH-CRY100-1000-14 100 V 1000 A mono-Si growth rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 1000 A mono-Si growth rectifier (NH-CRY100-1000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-14.html
+## /products/plating-finishing/nh-plt20-6000-25.html
+- title（56）：NH-PLT20-6000-25 20 V 6000 A profile anodising rectifier
+- description（127）：NH-PLT20-6000-25 20 V 6000 A profile anodising rectifier: 120 kW, 20 V, 6000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 6000 A profile anodising rectifier (NH-PLT20-6000-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-25.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1422；图片：6
 
-## /products/crystal-growth/nh-cry100-20000-11.html
-- title（54）：NH-CRY100-20000-11 100 V 20000 A graphitising furnaces
-- description（156）：NH-CRY100-20000-11 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-11.html
+## /products/plating-finishing/nh-plt12-300-29.html
+- title（51）：NH-PLT12-300-29 12 V 300 A electroforming rectifier
+- description（121）：NH-PLT12-300-29 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-29.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1396；图片：6
 
-## /products/crystal-growth/nh-cry30-5000-7.html
-- title（51）：NH-CRY30-5000-7 150 kW 30 V / 5000 A Crystal Growth
-- description（139）：NH-CRY30-5000-7 150 kW 30 V / 5000 A Crystal Growth: 150 kW, 30 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：150 kW 30 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-5000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-7.html
+## /products/plating-finishing/nh-plt22-10000-23.html
+- title（58）：NH-PLT22-10000-23 22 V 10000 A profile anodising rectifier
+- description（139）：NH-PLT22-10000-23 22 V 10000 A profile anodising rectifier: 220 kW, 22 V, 10000 A, 12-pulse rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：22 V 10000 A profile anodising rectifier (NH-PLT22-10000-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
+- 词数：1422；图片：6
 
-## /products/crystal-growth/nh-cry20-2000-3.html
-- title（59）：NH-CRY20-2000-3 20 V 2000 A graphitising furnaces rectifier
-- description（152）：NH-CRY20-2000-3 20 V 2000 A graphitising furnaces rectifier: 40.0 kW, 20.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 V 2000 A graphitising furnaces rectifier (NH-CRY20-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-2000-3.html
+## /products/plating-finishing/nh-plt12-1000-77.html
+- title（54）：NH-PLT12-1000-77 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-77 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-77)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-77.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1423；图片：6
 
-## /products/crystal-growth/nh-cry100-15000-4.html
-- title（61）：NH-CRY100-15000-4 100 V 15000 A hot-press sintering rectifier
-- description（148）：NH-CRY100-15000-4 100 V 15000 A hot-press sintering rectifier: 1500.0 kW, 100.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）,.
-- h1：100 V 15000 A hot-press sintering rectifier (NH-CRY100-15000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-15000-4.html
+## /products/plating-finishing/nh-plt72-2a.html
+- title（45）：NH-PLT72-2A 72 V 2 A powder coating rectifier
+- description（118）：NH-PLT72-2A 72 V 2 A powder coating rectifier: 0.14 kW, 72.0 V, 2.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：72 V 2 A powder coating rectifier (NH-PLT72-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt72-2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
+- 词数：1401；图片：6
 
-## /products/crystal-growth/nh-cry50-20000-3.html
-- title（56）：NH-CRY50-20000-3 50 V 20000 A graphite heating rectifier
-- description（153）：NH-CRY50-20000-3 50 V 20000 A graphite heating rectifier: 1000.0 kW, 50.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 20000 A graphite heating rectifier (NH-CRY50-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000-3.html
+## /products/plating-finishing/nh-plt400-200-22.html
+- title（51）：NH-PLT400-200-22 400 V 200 A e-coat lines rectifier
+- description（121）：NH-PLT400-200-22 400 V 200 A e-coat lines rectifier: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：400 V 200 A e-coat lines rectifier (NH-PLT400-200-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-22.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1410；图片：6
 
-## /products/crystal-growth/nh-cry60-25000-4.html
-- title（56）：NH-CRY60-25000-4 60 V 25000 A vacuum sintering rectifier
-- description（153）：NH-CRY60-25000-4 60 V 25000 A vacuum sintering rectifier: 1500.0 kW, 60.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 25000 A vacuum sintering rectifier (NH-CRY60-25000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-25000-4.html
+## /products/plating-finishing/nh-plt15-20000-4.html
+- title（51）：NH-PLT15-20000-4 15 V 20000 A hard chrome rectifier
+- description（130）：NH-PLT15-20000-4 15 V 20000 A hard chrome rectifier: 300.0 kW, 15.0 V, 20000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 20000 A hard chrome rectifier (NH-PLT15-20000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-20000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1382；图片：6
 
-## /products/crystal-growth/nh-cry60-30000-9.html
-- title（61）：NH-CRY60-30000-9 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-9 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-9.html
+## /products/plating-finishing/nh-plt100-1000-18.html
+- title（55）：NH-PLT100-1000-18 100 V 1000 A hard anodising rectifier
+- description（127）：NH-PLT100-1000-18 100 V 1000 A hard anodising rectifier: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 1000 A hard anodising rectifier (NH-PLT100-1000-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-18.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
+- 词数：1432；图片：6
 
-## /products/crystal-growth/nh-cry400-100-2.html
-- title（50）：NH-CRY400-100-2 40 kW 400 V / 100 A Crystal Growth
-- description（137）：NH-CRY400-100-2 40 kW 400 V / 100 A Crystal Growth: 40 kW, 400 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 kW 400 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-100-2.html
+## /products/plating-finishing/nh-plt18-3000-7.html
+- title（54）：NH-PLT18-3000-7 18 V 3000 A hardware plating rectifier
+- description（124）：NH-PLT18-3000-7 18 V 3000 A hardware plating rectifier: 54 kW, 18 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 3000 A hardware plating rectifier (NH-PLT18-3000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
+- 词数：1411；图片：6
 
-## /products/crystal-growth/nh-cry50-20000-4.html
-- title（61）：NH-CRY50-20000-4 50 V 20000 A graphitising furnaces rectifier
-- description（158）：NH-CRY50-20000-4 50 V 20000 A graphitising furnaces rectifier: 1000.0 kW, 50.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 20000 A graphitising furnaces rectifier (NH-CRY50-20000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000-4.html
+## /products/plating-finishing/nh-plt15-1000-19.html
+- title（58）：NH-PLT15-1000-19 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-19 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
+- 词数：1380；图片：6
 
-## /products/crystal-growth/nh-cry80-1000-11.html
-- title（55）：NH-CRY80-1000-11 80 V 1000 A vacuum sintering rectifier
-- description（148）：NH-CRY80-1000-11 80 V 1000 A vacuum sintering rectifier: 80.0 kW, 80.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 1000 A vacuum sintering rectifier (NH-CRY80-1000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-11.html
+## /products/plating-finishing/nh-plt12-1000-13.html
+- title（55）：NH-PLT12-1000-13 12 V 1000 A hardware plating rectifier
+- description（125）：NH-PLT12-1000-13 12 V 1000 A hardware plating rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A hardware plating rectifier (NH-PLT12-1000-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
+- 词数：1409；图片：6
 
-## /products/crystal-growth/nh-cry200-1000-3.html
-- title（53）：NH-CRY200-1000-3 200 kW 200 V / 1000 A Crystal Growth
-- description（143）：NH-CRY200-1000-3 200 kW 200 V / 1000 A Crystal Growth: 200 kW, 200 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 kW 200 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-3.html
+## /products/plating-finishing/nh-plt36-1000.html
+- title（65）：NH-PLT36-1000 36 kW 36 V / 1000 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT36-1000 36 kW 36 V / 1000 A Plating &amp; Surface Finishing: 36 kW, 36 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 kW 36 V / 1000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT36-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
+- 词数：1414；图片：6
 
-## /products/crystal-growth/nh-cry100-1000-6.html
-- title（53）：NH-CRY100-1000-6 100 kW 100 V / 1000 A Crystal Growth
-- description（142）：NH-CRY100-1000-6 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-6.html
+## /products/plating-finishing/nh-plt100-10.html
+- title（62）：NH-PLT100-10 1 kW 100 V / 10 A Plating &amp; Surface Finishing
+- description（130）：NH-PLT100-10 1 kW 100 V / 10 A Plating &amp; Surface Finishing: 1 kW, 100 V, 10 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：1 kW 100 V / 10 A Plating &amp; Surface Finishing Rectifiers (NH-PLT100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1260；图片：6
+- 词数：1428；图片：6
 
-## /products/crystal-growth/nh-cry200-1000-8.html
-- title（54）：NH-CRY200-1000-8 200 V 1000 A vacuum melting rectifier
-- description（150）：NH-CRY200-1000-8 200 V 1000 A vacuum melting rectifier: 200.0 kW, 200.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 V 1000 A vacuum melting rectifier (NH-CRY200-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-8.html
+## /products/plating-finishing/nh-plt24-2000-17.html
+- title（59）：NH-PLT24-2000-17 24 V 2000 A small-part anodising rectifier
+- description（129）：NH-PLT24-2000-17 24 V 2000 A small-part anodising rectifier: 48 kW, 24 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 2000 A small-part anodising rectifier (NH-PLT24-2000-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
+- 词数：1419；图片：6
 
-## /products/crystal-growth/nh-cry60-30000-2.html
-- title（61）：NH-CRY60-30000-2 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-2 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-2.html
+## /products/plating-finishing/nh-plt12-1000-80.html
+- title（54）：NH-PLT12-1000-80 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-80 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-80)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-80.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
+- 词数：1399；图片：6
 
-## /products/crystal-growth/nh-cry400-200-2.html
-- title（50）：NH-CRY400-200-2 80 kW 400 V / 200 A Crystal Growth
-- description（137）：NH-CRY400-200-2 80 kW 400 V / 200 A Crystal Growth: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 kW 400 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-200-2.html
+## /products/plating-finishing/nh-plt100-1000-12.html
+- title（55）：NH-PLT100-1000-12 100 V 1000 A hard anodising rectifier
+- description（127）：NH-PLT100-1000-12 100 V 1000 A hard anodising rectifier: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 1000 A hard anodising rectifier (NH-PLT100-1000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
+- 词数：1424；图片：6
 
-## /products/crystal-growth/nh-cry50-5000-3.html
-- title（51）：NH-CRY50-5000-3 250 kW 50 V / 5000 A Crystal Growth
-- description（140）：NH-CRY50-5000-3 250 kW 50 V / 5000 A Crystal Growth: 250 kW, 50 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：250 kW 50 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-3.html
+## /products/plating-finishing/nh-plt300-300-9.html
+- title（50）：NH-PLT300-300-9 300 V 300 A e-coat lines rectifier
+- description（120）：NH-PLT300-300-9 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：1424；图片：6
 
-## /products/crystal-growth/nh-cry350-200-12.html
-- title（57）：NH-CRY350-200-12 350 V 200 A resistance heating rectifier
-- description（144）：NH-CRY350-200-12 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-12.html
+## /products/plating-finishing/nh-plt24-600-17.html
+- title（52）：NH-PLT24-600-17 24 V 600 A metal stripping rectifier
+- description（123）：NH-PLT24-600-17 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
+- 词数：1418；图片：6
 
-## /products/crystal-growth/nh-cry50-1000-12.html
-- title（54）：NH-CRY50-1000-12 50 V 1000 A sapphire growth rectifier
-- description（147）：NH-CRY50-1000-12 50 V 1000 A sapphire growth rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 1000 A sapphire growth rectifier (NH-CRY50-1000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-12.html
+## /products/plating-finishing/nh-plt100-500-2.html
+- title（54）：NH-PLT100-500-2 100 V 500 A electro-cleaning rectifier
+- description（130）：NH-PLT100-500-2 100 V 500 A electro-cleaning rectifier: 50.0 kW, 100.0 V, 500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 500 A electro-cleaning rectifier (NH-PLT100-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
+- 词数：1385；图片：6
 
-## /products/crystal-growth/nh-cry200-1000-2.html
-- title（53）：NH-CRY200-1000-2 200 kW 200 V / 1000 A Crystal Growth
-- description（143）：NH-CRY200-1000-2 200 kW 200 V / 1000 A Crystal Growth: 200 kW, 200 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 kW 200 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-2.html
+## /products/plating-finishing/nh-plt15-1000-41.html
+- title（55）：NH-PLT15-1000-41 15 V 1000 A hardware plating rectifier
+- description（131）：NH-PLT15-1000-41 15 V 1000 A hardware plating rectifier: 15.0 kW, 15.0 V, 1000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A hardware plating rectifier (NH-PLT15-1000-41)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-41.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1416；图片：6
 
-## /products/crystal-growth/nh-cry50-1000-10.html
-- title（55）：NH-CRY50-1000-10 50 V 1000 A vacuum sintering rectifier
-- description（148）：NH-CRY50-1000-10 50 V 1000 A vacuum sintering rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 1000 A vacuum sintering rectifier (NH-CRY50-1000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry50-100-4.html
-- title（50）：NH-CRY50-100-4 50 V 100 A crystal growth rectifier
-- description（141）：NH-CRY50-100-4 50 V 100 A crystal growth rectifier: 5.0 kW, 50.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 100 A crystal growth rectifier (NH-CRY50-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1220；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-7.html
-- title（53）：NH-CRY36-4000-7 36 V 4000 A crystal growing rectifier
-- description（143）：NH-CRY36-4000-7 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-2.html
-- title（53）：NH-CRY36-4000-2 36 V 4000 A crystal growing rectifier
-- description（143）：NH-CRY36-4000-2 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/crystal-growth/nh-cry200-5000-9.html
-- title（50）：NH-CRY200-5000-9 200 V 5000 A SiC growth rectifier
-- description（147）：NH-CRY200-5000-9 200 V 5000 A SiC growth rectifier: 1000.0 kW, 200.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 V 5000 A SiC growth rectifier (NH-CRY200-5000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry10-25000-2.html
-- title（53）：NH-CRY10-25000-2 250 kW 10 V / 25000 A Crystal Growth
-- description（143）：NH-CRY10-25000-2 250 kW 10 V / 25000 A Crystal Growth: 250 kW, 10 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：250 kW 10 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-3.html
-- title（53）：NH-CRY1000-100-3 100 kW 1000 V / 100 A Crystal Growth
-- description（142）：NH-CRY1000-100-3 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-7.html
-- title（53）：NH-CRY100-2000-7 200 kW 100 V / 2000 A Crystal Growth
-- description（143）：NH-CRY100-2000-7 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 kW 100 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-2000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/crystal-growth/nh-cry50-5000-8.html
-- title（55）：NH-CRY50-5000-8 50 V 5000 A poly-Si reduction rectifier
-- description（150）：NH-CRY50-5000-8 50 V 5000 A poly-Si reduction rectifier: 250.0 kW, 50.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 5000 A poly-Si reduction rectifier (NH-CRY50-5000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry600-100-2.html
-- title（50）：NH-CRY600-100-2 60 kW 600 V / 100 A Crystal Growth
-- description（137）：NH-CRY600-100-2 60 kW 600 V / 100 A Crystal Growth: 60 kW, 600 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 kW 600 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry600-1000-7.html
-- title（54）：NH-CRY600-1000-7 600 V 1000 A mono-Si growth rectifier
-- description（150）：NH-CRY600-1000-7 600 V 1000 A mono-Si growth rectifier: 600.0 kW, 600.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 V 1000 A mono-Si growth rectifier (NH-CRY600-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
-
-## /products/crystal-growth/nh-cry200-2000-6.html
-- title（54）：NH-CRY200-2000-6 200 V 2000 A mono-Si growth rectifier
-- description（150）：NH-CRY200-2000-6 200 V 2000 A mono-Si growth rectifier: 400.0 kW, 200.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 V 2000 A mono-Si growth rectifier (NH-CRY200-2000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-20.html
-- title（58）：NH-CRY40-3000-20 40 V 3000 A hot-press sintering rectifier
-- description（152）：NH-CRY40-3000-20 40 V 3000 A hot-press sintering rectifier: 120.0 kW, 40.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 3000 A hot-press sintering rectifier (NH-CRY40-3000-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/crystal-growth/nh-cry400-100-4.html
-- title（52）：NH-CRY400-100-4 400 V 100 A vacuum melting rectifier
-- description（145）：NH-CRY400-100-4 400 V 100 A vacuum melting rectifier: 40.0 kW, 400.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 100 A vacuum melting rectifier (NH-CRY400-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-10.html
-- title（62）：NH-CRY60-30000-10 60 V 30000 A graphitising furnaces rectifier
-- description（153）：NH-CRY60-30000-10 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-4.html
-- title（54）：NH-CRY400-3000-4 1200 kW 400 V / 3000 A Crystal Growth
-- description（145）：NH-CRY400-3000-4 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1200 kW 400 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1260；图片：6
-
-## /products/crystal-growth/nh-cry10-5000-2.html
-- title（50）：NH-CRY10-5000-2 50 kW 10 V / 5000 A Crystal Growth
-- description（137）：NH-CRY10-5000-2 50 kW 10 V / 5000 A Crystal Growth: 50 kW, 10 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 kW 10 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-14.html
-- title（54）：NH-CRY30-5000-14 30 V 5000 A sapphire growth rectifier
-- description（148）：NH-CRY30-5000-14 30 V 5000 A sapphire growth rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 5000 A sapphire growth rectifier (NH-CRY30-5000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
-
-## /products/crystal-growth/nh-cry80-2000-3.html
-- title（51）：NH-CRY80-2000-3 160 kW 80 V / 2000 A Crystal Growth
-- description（139）：NH-CRY80-2000-3 160 kW 80 V / 2000 A Crystal Growth: 160 kW, 80 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：160 kW 80 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/crystal-growth/nh-cry60-15000.html
-- title（51）：NH-CRY60-15000 900 kW 60 V / 15000 A Crystal Growth
-- description（141）：NH-CRY60-15000 900 kW 60 V / 15000 A Crystal Growth: 900 kW, 60 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：900 kW 60 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
-
-## /products/crystal-growth/nh-cry50-500-3.html
-- title（48）：NH-CRY50-500-3 25 kW 50 V / 500 A Crystal Growth
-- description（134）：NH-CRY50-500-3 25 kW 50 V / 500 A Crystal Growth: 25 kW, 50 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：25 kW 50 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/crystal-growth/nh-cry100-100-4.html
-- title（52）：NH-CRY100-100-4 100 V 100 A vacuum melting rectifier
-- description（145）：NH-CRY100-100-4 100 V 100 A vacuum melting rectifier: 10.0 kW, 100.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 100 A vacuum melting rectifier (NH-CRY100-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1223；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-4.html
-- title（51）：NH-CRY50-3000-4 150 kW 50 V / 3000 A Crystal Growth
-- description（141）：NH-CRY50-3000-4 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
-
-## /products/crystal-growth/nh-cry100-200.html
-- title（48）：NH-CRY100-200 20 kW 100 V / 200 A Crystal Growth
-- description（135）：NH-CRY100-200 20 kW 100 V / 200 A Crystal Growth: 20 kW, 100 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 kW 100 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-13.html
-- title（56）：NH-CRY100-2000-13 100 V 2000 A sapphire growth rectifier
-- description（152）：NH-CRY100-2000-13 100 V 2000 A sapphire growth rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 2000 A sapphire growth rectifier (NH-CRY100-2000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry600-2000-3.html
-- title（54）：NH-CRY600-2000-3 1200 kW 600 V / 2000 A Crystal Growth
-- description（145）：NH-CRY600-2000-3 1200 kW 600 V / 2000 A Crystal Growth: 1200 kW, 600 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1200 kW 600 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
-
-## /products/crystal-growth/nh-cry400-150-15.html
-- title（57）：NH-CRY400-150-15 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-15 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-13.html
-- title（54）：NH-CRY100-20000-13 100 V 20000 A graphitising furnaces
-- description（156）：NH-CRY100-20000-13 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-17.html
-- title（54）：NH-CRY40-3000-17 40 V 3000 A crystal growing rectifier
-- description（142）：NH-CRY40-3000-17 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry50-5000-4.html
-- title（51）：NH-CRY50-5000-4 250 kW 50 V / 5000 A Crystal Growth
-- description（140）：NH-CRY50-5000-4 250 kW 50 V / 5000 A Crystal Growth: 250 kW, 50 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：250 kW 50 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
-
-## /products/crystal-growth/nh-cry600-1000-5.html
-- title（54）：NH-CRY600-1000-5 600 V 1000 A mono-Si growth rectifier
-- description（140）：NH-CRY600-1000-5 600 V 1000 A mono-Si growth rectifier: 600.0 kW, 600.0 V, 1000.0 A, 12-pulse rectification, ripple ≤0.5% (RMS), air-cooled.
-- h1：600 V 1000 A mono-Si growth rectifier (NH-CRY600-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
-
-## /products/crystal-growth/page-16.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.16 | Nenghua
-- description（157）：Page 16. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 16
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-16.html
+## /products/plating-finishing/page-19.html
+- title（65）：Plating &amp; Surface Finishing Rectifiers — p.19 | Nenghua Power
+- description（158）：Page 19. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configure
+- h1：Plating &amp; Surface Finishing Rectifiers - page 19
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-19.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1771；图片：51
+- 词数：1769；图片：51
 
-## /products/crystal-growth/page-9.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.9 | Nenghua
-- description（158）：Page 9. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 9
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-9.html
+## /products/plating-finishing/nh-plt24-1500-9.html
+- title（54）：NH-PLT24-1500-9 24 V 1500 A hardware plating rectifier
+- description（124）：NH-PLT24-1500-9 24 V 1500 A hardware plating rectifier: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hardware plating rectifier (NH-PLT24-1500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-18.html
+- title（58）：NH-PLT15-1000-18 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-18 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt12-3000-2.html
+- title（57）：NH-PLT12-3000-2 36 kW 12 V / 3000 A Plating &amp; Surface
+- description（137）：NH-PLT12-3000-2 36 kW 12 V / 3000 A Plating &amp; Surface Finishing: 36 kW, 12 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 kW 12 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT12-3000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/plating-finishing/nh-plt12-3000-9.html
+- title（54）：NH-PLT12-3000-9 12 V 3000 A hardware plating rectifier
+- description（130）：NH-PLT12-3000-9 12 V 3000 A hardware plating rectifier: 36.0 kW, 12.0 V, 3000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 3000 A hardware plating rectifier (NH-PLT12-3000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt15-800-2.html
+- title（65）：NH-PLT15-800-2 12 kW 15 V / 800 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT15-800-2 12 kW 15 V / 800 A Plating &amp; Surface Finishing: 12 kW, 15 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 kW 15 V / 800 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/plating-finishing/nh-plt6-20000-4.html
+- title（58）：NH-PLT6-20000-4 120 kW 6 V / 20000 A Plating &amp; Surface
+- description（129）：NH-PLT6-20000-4 120 kW 6 V / 20000 A Plating &amp; Surface: 120 kW, 6 V, 20000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：120 kW 6 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-20000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-20000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/plating-finishing/nh-plt72-10.html
+- title（63）：NH-PLT72-10 0.72 kW 72 V / 10 A Plating &amp; Surface Finishing
+- description（133）：NH-PLT72-10 0.72 kW 72 V / 10 A Plating &amp; Surface Finishing: 0.72 kW, 72 V, 10 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.72 kW 72 V / 10 A Plating &amp; Surface Finishing Rectifiers (NH-PLT72-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt72-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/plating-finishing/nh-plt80-1500-13.html
+- title（53）：NH-PLT80-1500-13 80 V 1500 A hard anodising rectifier
+- description（124）：NH-PLT80-1500-13 80 V 1500 A hard anodising rectifier: 120 kW, 80 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 1500 A hard anodising rectifier (NH-PLT80-1500-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/plating-finishing/nh-plt36-2000-7.html
+- title（54）：NH-PLT36-2000-7 36 V 2000 A plastics plating rectifier
+- description（130）：NH-PLT36-2000-7 36 V 2000 A plastics plating rectifier: 72.0 kW, 36.0 V, 2000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 2000 A plastics plating rectifier (NH-PLT36-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt80-1500-12.html
+- title（53）：NH-PLT80-1500-12 80 V 1500 A hard anodising rectifier
+- description（124）：NH-PLT80-1500-12 80 V 1500 A hard anodising rectifier: 120 kW, 80 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 1500 A hard anodising rectifier (NH-PLT80-1500-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/plating-finishing/nh-plt6-2000-3.html
+- title（65）：NH-PLT6-2000-3 12 kW 6 V / 2000 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT6-2000-3 12 kW 6 V / 2000 A Plating &amp; Surface Finishing: 12 kW, 6 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 kW 6 V / 2000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/plating-finishing/nh-plt12-15000-3.html
+- title（60）：NH-PLT12-15000-3 180 kW 12 V / 15000 A Plating &amp; Surface
+- description（132）：NH-PLT12-15000-3 180 kW 12 V / 15000 A Plating &amp; Surface: 180 kW, 12 V, 15000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：180 kW 12 V / 15000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT12-15000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-15000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/plating-finishing/nh-plt30-1000-10.html
+- title（59）：NH-PLT30-1000-10 30 V 1000 A small-part anodising rectifier
+- description（129）：NH-PLT30-1000-10 30 V 1000 A small-part anodising rectifier: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：30 V 1000 A small-part anodising rectifier (NH-PLT30-1000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-66.html
+- title（50）：NH-PLT18-2000-66 18 V 2000 A hard chrome rectifier
+- description（120）：NH-PLT18-2000-66 18 V 2000 A hard chrome rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A hard chrome rectifier (NH-PLT18-2000-66)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-66.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/plating-finishing/nh-plt60-2000-16.html
+- title（53）：NH-PLT60-2000-16 60 V 2000 A hard anodising rectifier
+- description（124）：NH-PLT60-2000-16 60 V 2000 A hard anodising rectifier: 120 kW, 60 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：60 V 2000 A hard anodising rectifier (NH-PLT60-2000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-16.html
+- title（55）：NH-PLT18-2000-16 18 V 2000 A plastics plating rectifier
+- description（125）：NH-PLT18-2000-16 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/plating-finishing/nh-plt48-15000-5.html
+- title（56）：NH-PLT48-15000-5 48 V 15000 A electro-cleaning rectifier
+- description（135）：NH-PLT48-15000-5 48 V 15000 A electro-cleaning rectifier: 720.0 kW, 48.0 V, 15000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 15000 A electro-cleaning rectifier (NH-PLT48-15000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-15000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1379；图片：6
+
+## /products/plating-finishing/nh-plt30-1000-27.html
+- title（59）：NH-PLT30-1000-27 30 V 1000 A small-part anodising rectifier
+- description（129）：NH-PLT30-1000-27 30 V 1000 A small-part anodising rectifier: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：30 V 1000 A small-part anodising rectifier (NH-PLT30-1000-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt24-1500-27.html
+- title（55）：NH-PLT24-1500-27 24 V 1500 A hardware plating rectifier
+- description（125）：NH-PLT24-1500-27 24 V 1500 A hardware plating rectifier: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hardware plating rectifier (NH-PLT24-1500-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/plating-finishing/nh-plt36-1500-4.html
+- title（54）：NH-PLT36-1500-4 36 V 1500 A hardware plating rectifier
+- description（130）：NH-PLT36-1500-4 36 V 1500 A hardware plating rectifier: 54.0 kW, 36.0 V, 1500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 1500 A hardware plating rectifier (NH-PLT36-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt12-3000-3.html
+- title（57）：NH-PLT12-3000-3 36 kW 12 V / 3000 A Plating &amp; Surface
+- description（137）：NH-PLT12-3000-3 36 kW 12 V / 3000 A Plating &amp; Surface Finishing: 36 kW, 12 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 kW 12 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT12-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/plating-finishing/nh-plt750-30-7.html
+- title（55）：NH-PLT750-30-7 750 V 30 A micro-arc oxidation rectifier
+- description（126）：NH-PLT750-30-7 750 V 30 A micro-arc oxidation rectifier: 22.5 kW, 750 V, 30 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：750 V 30 A micro-arc oxidation rectifier (NH-PLT750-30-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt20-3000-22.html
+- title（55）：NH-PLT20-3000-22 20 V 3000 A colour anodising rectifier
+- description（125）：NH-PLT20-3000-22 20 V 3000 A colour anodising rectifier: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 3000 A colour anodising rectifier (NH-PLT20-3000-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/plating-finishing/nh-plt12-500-72.html
+- title（53）：NH-PLT12-500-72 12 V 500 A hardware plating rectifier
+- description（121）：NH-PLT12-500-72 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-72)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-72.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt6-15000-4.html
+- title（57）：NH-PLT6-15000-4 90 kW 6 V / 15000 A Plating &amp; Surface
+- description（137）：NH-PLT6-15000-4 90 kW 6 V / 15000 A Plating &amp; Surface Finishing: 90 kW, 6 V, 15000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：90 kW 6 V / 15000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-15000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-15000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/plating-finishing/nh-plt48-30000.html
+- title（59）：NH-PLT48-30000 1440 kW 48 V / 30000 A Plating &amp; Surface
+- description（133）：NH-PLT48-30000 1440 kW 48 V / 30000 A Plating &amp; Surface: 1440 kW, 48 V, 30000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：1440 kW 48 V / 30000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-30000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-30000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/plating-finishing/nh-plt250-400-11.html
+- title（51）：NH-PLT250-400-11 250 V 400 A e-coat lines rectifier
+- description（122）：NH-PLT250-400-11 250 V 400 A e-coat lines rectifier: 100 kW, 250 V, 400 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：250 V 400 A e-coat lines rectifier (NH-PLT250-400-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/plating-finishing/nh-plt15-2000-18.html
+- title（55）：NH-PLT15-2000-18 15 V 2000 A hardware plating rectifier
+- description（125）：NH-PLT15-2000-18 15 V 2000 A hardware plating rectifier: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 2000 A hardware plating rectifier (NH-PLT15-2000-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt48-20000-9.html
+- title（56）：NH-PLT48-20000-9 48 V 20000 A electro-cleaning rectifier
+- description（135）：NH-PLT48-20000-9 48 V 20000 A electro-cleaning rectifier: 960.0 kW, 48.0 V, 20000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 20000 A electro-cleaning rectifier (NH-PLT48-20000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-20000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt12-500-34.html
+- title（48）：NH-PLT12-500-34 12 V 500 A PCB plating rectifier
+- description（116）：NH-PLT12-500-34 12 V 500 A PCB plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A PCB plating rectifier (NH-PLT12-500-34)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-34.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt6-5000-5.html
+- title（52）：NH-PLT6-5000-5 6 V 5000 A hardware plating rectifier
+- description（121）：NH-PLT6-5000-5 6 V 5000 A hardware plating rectifier: 30 kW, 6 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A hardware plating rectifier (NH-PLT6-5000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-2.html
+- title（54）：NH-PLT15-1200-2 15 V 1200 A plastics plating rectifier
+- description（124）：NH-PLT15-1200-2 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt48-1500-4.html
+- title（54）：NH-PLT48-1500-4 48 V 1500 A hardware plating rectifier
+- description（131）：NH-PLT48-1500-4 48 V 1500 A hardware plating rectifier: 72.0 kW, 48.0 V, 1500.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 1500 A hardware plating rectifier (NH-PLT48-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt24-1500-21.html
+- title（55）：NH-PLT24-1500-21 24 V 1500 A hardware plating rectifier
+- description（125）：NH-PLT24-1500-21 24 V 1500 A hardware plating rectifier: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hardware plating rectifier (NH-PLT24-1500-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/plating-finishing/nh-plt15-3000-35.html
+- title（50）：NH-PLT15-3000-35 15 V 3000 A hard chrome rectifier
+- description（120）：NH-PLT15-3000-35 15 V 3000 A hard chrome rectifier: 45 kW, 15 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 3000 A hard chrome rectifier (NH-PLT15-3000-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-35.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/plating-finishing/nh-plt500-100-8.html
+- title（57）：NH-PLT500-100-8 500 V 100 A micro-arc oxidation rectifier
+- description（127）：NH-PLT500-100-8 500 V 100 A micro-arc oxidation rectifier: 50 kW, 500 V, 100 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：500 V 100 A micro-arc oxidation rectifier (NH-PLT500-100-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt12-300-22.html
+- title（51）：NH-PLT12-300-22 12 V 300 A electroforming rectifier
+- description（121）：NH-PLT12-300-22 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-31.html
+- title（58）：NH-PLT15-1000-31 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-31 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-31)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-31.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt12-30000-4.html
+- title（60）：NH-PLT12-30000-4 360 kW 12 V / 30000 A Plating &amp; Surface
+- description（133）：NH-PLT12-30000-4 360 kW 12 V / 30000 A Plating &amp; Surface: 360 kW, 12 V, 30000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：360 kW 12 V / 30000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT12-30000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-30000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-55.html
+- title（50）：NH-PLT18-2000-55 18 V 2000 A hard chrome rectifier
+- description（120）：NH-PLT18-2000-55 18 V 2000 A hard chrome rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A hard chrome rectifier (NH-PLT18-2000-55)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-55.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt15-150-16.html
+- title（51）：NH-PLT15-150-16 15 V 150 A diamond wheels rectifier
+- description（122）：NH-PLT15-150-16 15 V 150 A diamond wheels rectifier: 2.25 kW, 15 V, 150 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 150 A diamond wheels rectifier (NH-PLT15-150-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1386；图片：6
+
+## /products/plating-finishing/nh-plt18-3000-25.html
+- title（55）：NH-PLT18-3000-25 18 V 3000 A hardware plating rectifier
+- description（125）：NH-PLT18-3000-25 18 V 3000 A hardware plating rectifier: 54 kW, 18 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 3000 A hardware plating rectifier (NH-PLT18-3000-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-13.html
+- title（58）：NH-PLT15-1000-13 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-13 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt12-1500-31.html
+- title（58）：NH-PLT12-1500-31 12 V 1500 A zinc-nickel plating rectifier
+- description（128）：NH-PLT12-1500-31 12 V 1500 A zinc-nickel plating rectifier: 18 kW, 12 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1500 A zinc-nickel plating rectifier (NH-PLT12-1500-31)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-31.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1386；图片：6
+
+## /products/plating-finishing/nh-plt24-500-6.html
+- title（65）：NH-PLT24-500-6 12 kW 24 V / 500 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT24-500-6 12 kW 24 V / 500 A Plating &amp; Surface Finishing: 12 kW, 24 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 kW 24 V / 500 A Plating &amp; Surface Finishing Rectifiers (NH-PLT24-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-66.html
+- title（54）：NH-PLT12-1000-66 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-66 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-66)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-66.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt8-1000-3.html
+- title（52）：NH-PLT8-1000-3 8 V 1000 A hardware plating rectifier
+- description（126）：NH-PLT8-1000-3 8 V 1000 A hardware plating rectifier: 8.0 kW, 8.0 V, 1000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：8 V 1000 A hardware plating rectifier (NH-PLT8-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-26.html
+- title（55）：NH-PLT18-2000-26 18 V 2000 A plastics plating rectifier
+- description（133）：NH-PLT18-2000-26 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/plating-finishing/nh-plt24-2000-24.html
+- title（59）：NH-PLT24-2000-24 24 V 2000 A small-part anodising rectifier
+- description（129）：NH-PLT24-2000-24 24 V 2000 A small-part anodising rectifier: 48 kW, 24 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 2000 A small-part anodising rectifier (NH-PLT24-2000-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt24-1500-13.html
+- title（55）：NH-PLT24-1500-13 24 V 1500 A hardware plating rectifier
+- description（125）：NH-PLT24-1500-13 24 V 1500 A hardware plating rectifier: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hardware plating rectifier (NH-PLT24-1500-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt15-1500.html
+- title（57）：NH-PLT15-1500 22.5 kW 15 V / 1500 A Plating &amp; Surface
+- description（139）：NH-PLT15-1500 22.5 kW 15 V / 1500 A Plating &amp; Surface Finishing: 22.5 kW, 15 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：22.5 kW 15 V / 1500 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-46.html
+- title（54）：NH-PLT12-1000-46 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-46 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-46)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-46.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt12-200-25.html
+- title（51）：NH-PLT12-200-25 12 V 200 A diamond wheels rectifier
+- description（121）：NH-PLT12-200-25 12 V 200 A diamond wheels rectifier: 2.4 kW, 12 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 200 A diamond wheels rectifier (NH-PLT12-200-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1379；图片：6
+
+## /products/plating-finishing/nh-plt750-30-11.html
+- title（56）：NH-PLT750-30-11 750 V 30 A micro-arc oxidation rectifier
+- description（127）：NH-PLT750-30-11 750 V 30 A micro-arc oxidation rectifier: 22.5 kW, 750 V, 30 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：750 V 30 A micro-arc oxidation rectifier (NH-PLT750-30-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt8-15000-5.html
+- title（54）：NH-PLT8-15000-5 8 V 15000 A plastics plating rectifier
+- description（131）：NH-PLT8-15000-5 8 V 15000 A plastics plating rectifier: 120.0 kW, 8.0 V, 15000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：8 V 15000 A plastics plating rectifier (NH-PLT8-15000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-15000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-8.html
+- title（47）：NH-PLT6-1000-8 6 V 1000 A PCB plating rectifier
+- description（115）：NH-PLT6-1000-8 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt18-5000-10.html
+- title（55）：NH-PLT18-5000-10 18 V 5000 A plastics plating rectifier
+- description（131）：NH-PLT18-5000-10 18 V 5000 A plastics plating rectifier: 90.0 kW, 18.0 V, 5000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 5000 A plastics plating rectifier (NH-PLT18-5000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-5000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt12-1500-34.html
+- title（58）：NH-PLT12-1500-34 12 V 1500 A zinc-nickel plating rectifier
+- description（128）：NH-PLT12-1500-34 12 V 1500 A zinc-nickel plating rectifier: 18 kW, 12 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1500 A zinc-nickel plating rectifier (NH-PLT12-1500-34)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-34.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt15-150-22.html
+- title（51）：NH-PLT15-150-22 15 V 150 A diamond wheels rectifier
+- description（121）：NH-PLT15-150-22 15 V 150 A diamond wheels rectifier: 2.2 kW, 15 V, 150 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 150 A diamond wheels rectifier (NH-PLT15-150-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt6-10000-6.html
+- title（57）：NH-PLT6-10000-6 60 kW 6 V / 10000 A Plating &amp; Surface
+- description（137）：NH-PLT6-10000-6 60 kW 6 V / 10000 A Plating &amp; Surface Finishing: 60 kW, 6 V, 10000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：60 kW 6 V / 10000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-10000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-10000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/plating-finishing/nh-plt12-1500-11.html
+- title（58）：NH-PLT12-1500-11 12 V 1500 A zinc-nickel plating rectifier
+- description（128）：NH-PLT12-1500-11 12 V 1500 A zinc-nickel plating rectifier: 18 kW, 12 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1500 A zinc-nickel plating rectifier (NH-PLT12-1500-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1500-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1390；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-87.html
+- title（50）：NH-PLT12-1000-87 12 V 1000 A hard chrome rectifier
+- description（134）：NH-PLT12-1000-87 12 V 1000 A hard chrome rectifier: 12.0 kW, 12.0 V, 1000.0 A, 6-pulse rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：12 V 1000 A hard chrome rectifier (NH-PLT12-1000-87)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-87.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/plating-finishing/nh-plt750-30-16.html
+- title（56）：NH-PLT750-30-16 750 V 30 A micro-arc oxidation rectifier
+- description（127）：NH-PLT750-30-16 750 V 30 A micro-arc oxidation rectifier: 22.5 kW, 750 V, 30 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：750 V 30 A micro-arc oxidation rectifier (NH-PLT750-30-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/plating-finishing/nh-plt15-500-35.html
+- title（51）：NH-PLT15-500-35 15 V 500 A electroforming rectifier
+- description（121）：NH-PLT15-500-35 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-35.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt6-2000-7.html
+- title（53）：NH-PLT6-2000-7 6 V 2000 A profile anodising rectifier
+- description（129）：NH-PLT6-2000-7 6 V 2000 A profile anodising rectifier: 12.0 kW, 6.0 V, 2000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 2000 A profile anodising rectifier (NH-PLT6-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1383；图片：6
+
+## /products/plating-finishing/nh-plt24-1500-43.html
+- title（50）：NH-PLT24-1500-43 24 V 1500 A hard chrome rectifier
+- description（126）：NH-PLT24-1500-43 24 V 1500 A hard chrome rectifier: 36.0 kW, 24.0 V, 1500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hard chrome rectifier (NH-PLT24-1500-43)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-43.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1388；图片：6
+
+## /products/plating-finishing/nh-plt24-2000-8.html
+- title（58）：NH-PLT24-2000-8 24 V 2000 A small-part anodising rectifier
+- description（128）：NH-PLT24-2000-8 24 V 2000 A small-part anodising rectifier: 48 kW, 24 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 2000 A small-part anodising rectifier (NH-PLT24-2000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt18-800-40.html
+- title（48）：NH-PLT18-800-40 18 V 800 A PCB plating rectifier
+- description（119）：NH-PLT18-800-40 18 V 800 A PCB plating rectifier: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 800 A PCB plating rectifier (NH-PLT18-800-40)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-40.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt300-300-15.html
+- title（51）：NH-PLT300-300-15 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-15 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt300-300-13.html
+- title（51）：NH-PLT300-300-13 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-13 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt30-1000-25.html
+- title（59）：NH-PLT30-1000-25 30 V 1000 A small-part anodising rectifier
+- description（129）：NH-PLT30-1000-25 30 V 1000 A small-part anodising rectifier: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：30 V 1000 A small-part anodising rectifier (NH-PLT30-1000-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt15-8000-3.html
+- title（58）：NH-PLT15-8000-3 120 kW 15 V / 8000 A Plating &amp; Surface
+- description（129）：NH-PLT15-8000-3 120 kW 15 V / 8000 A Plating &amp; Surface: 120 kW, 15 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：120 kW 15 V / 8000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-8000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-8000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/plating-finishing/nh-plt300-300-18.html
+- title（51）：NH-PLT300-300-18 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-18 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt18-800-35.html
+- title（48）：NH-PLT18-800-35 18 V 800 A PCB plating rectifier
+- description（119）：NH-PLT18-800-35 18 V 800 A PCB plating rectifier: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 800 A PCB plating rectifier (NH-PLT18-800-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-35.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-15.html
+- title（55）：NH-PLT15-1200-15 15 V 1200 A plastics plating rectifier
+- description（125）：NH-PLT15-1200-15 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt6-5000-24.html
+- title（53）：NH-PLT6-5000-24 6 V 5000 A hardware plating rectifier
+- description（122）：NH-PLT6-5000-24 6 V 5000 A hardware plating rectifier: 30 kW, 6 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A hardware plating rectifier (NH-PLT6-5000-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1384；图片：6
+
+## /products/plating-finishing/nh-plt150-50.html
+- title（64）：NH-PLT150-50 7.5 kW 150 V / 50 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT150-50 7.5 kW 150 V / 50 A Plating &amp; Surface Finishing: 7.5 kW, 150 V, 50 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：7.5 kW 150 V / 50 A Plating &amp; Surface Finishing Rectifiers (NH-PLT150-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt150-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/plating-finishing/nh-plt6-20000.html
+- title（66）：NH-PLT6-20000 120 kW 6 V / 20000 A Plating &amp; Surface Finishing
+- description（137）：NH-PLT6-20000 120 kW 6 V / 20000 A Plating &amp; Surface Finishing: 120 kW, 6 V, 20000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：120 kW 6 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-20000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/plating-finishing/nh-plt18-800-37.html
+- title（48）：NH-PLT18-800-37 18 V 800 A PCB plating rectifier
+- description（119）：NH-PLT18-800-37 18 V 800 A PCB plating rectifier: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 800 A PCB plating rectifier (NH-PLT18-800-37)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-37.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/page-4.html
+- title（64）：Plating &amp; Surface Finishing Rectifiers — p.4 | Nenghua Power
+- description（158）：Page 4. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configured
+- h1：Plating &amp; Surface Finishing Rectifiers - page 4
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2009；图片：51
+
+## /products/plating-finishing/nh-plt18-2000-7.html
+- title（54）：NH-PLT18-2000-7 18 V 2000 A plastics plating rectifier
+- description（124）：NH-PLT18-2000-7 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/plating-finishing/page-3.html
+- title（64）：Plating &amp; Surface Finishing Rectifiers — p.3 | Nenghua Power
+- description（158）：Page 3. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configured
+- h1：Plating &amp; Surface Finishing Rectifiers - page 3
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2009；图片：51
+
+## /products/plating-finishing/nh-plt24-2000-11.html
+- title（59）：NH-PLT24-2000-11 24 V 2000 A small-part anodising rectifier
+- description（129）：NH-PLT24-2000-11 24 V 2000 A small-part anodising rectifier: 48 kW, 24 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 2000 A small-part anodising rectifier (NH-PLT24-2000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/nh-plt15-500-9.html
+- title（50）：NH-PLT15-500-9 15 V 500 A electroforming rectifier
+- description（120）：NH-PLT15-500-9 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt12-800-15.html
+- title（53）：NH-PLT12-800-15 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-15 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt15-10000-6.html
+- title（52）：NH-PLT15-10000-6 15 V 10000 A e-coat lines rectifier
+- description（130）：NH-PLT15-10000-6 15 V 10000 A e-coat lines rectifier: 150.0 kW, 15.0 V, 10000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 10000 A e-coat lines rectifier (NH-PLT15-10000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-10000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/plating-finishing/nh-plt15-500-7.html
+- title（50）：NH-PLT15-500-7 15 V 500 A electroforming rectifier
+- description（120）：NH-PLT15-500-7 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1387；图片：6
+
+## /products/plating-finishing/nh-plt500-50.html
+- title（63）：NH-PLT500-50 25 kW 500 V / 50 A Plating &amp; Surface Finishing
+- description（132）：NH-PLT500-50 25 kW 500 V / 50 A Plating &amp; Surface Finishing: 25 kW, 500 V, 50 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：25 kW 500 V / 50 A Plating &amp; Surface Finishing Rectifiers (NH-PLT500-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/plating-finishing/nh-plt24-10-4.html
+- title（65）：NH-PLT24-10-4 0.24 kW 24 V / 10 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT24-10-4 0.24 kW 24 V / 10 A Plating &amp; Surface Finishing: 0.24 kW, 24 V, 10 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.24 kW 24 V / 10 A Plating &amp; Surface Finishing Rectifiers (NH-PLT24-10-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-10-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt12-800-38.html
+- title（53）：NH-PLT12-800-38 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-38 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-38)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-38.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-6.html
+- title（54）：NH-PLT15-1200-6 15 V 1200 A plastics plating rectifier
+- description（124）：NH-PLT15-1200-6 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt15-3000-19.html
+- title（50）：NH-PLT15-3000-19 15 V 3000 A hard chrome rectifier
+- description（120）：NH-PLT15-3000-19 15 V 3000 A hard chrome rectifier: 45 kW, 15 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 3000 A hard chrome rectifier (NH-PLT15-3000-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-55.html
+- title（54）：NH-PLT12-1000-55 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-55 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-55)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-55.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt400-200-17.html
+- title（51）：NH-PLT400-200-17 400 V 200 A e-coat lines rectifier
+- description（121）：NH-PLT400-200-17 400 V 200 A e-coat lines rectifier: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：400 V 200 A e-coat lines rectifier (NH-PLT400-200-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt400-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt20-6000-17.html
+- title（56）：NH-PLT20-6000-17 20 V 6000 A profile anodising rectifier
+- description（127）：NH-PLT20-6000-17 20 V 6000 A profile anodising rectifier: 120 kW, 20 V, 6000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 6000 A profile anodising rectifier (NH-PLT20-6000-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt18-3000-11.html
+- title（55）：NH-PLT18-3000-11 18 V 3000 A hardware plating rectifier
+- description（125）：NH-PLT18-3000-11 18 V 3000 A hardware plating rectifier: 54 kW, 18 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 3000 A hardware plating rectifier (NH-PLT18-3000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/plating-finishing/nh-plt24-5000-8.html
+- title（55）：NH-PLT24-5000-8 24 V 5000 A profile anodising rectifier
+- description（126）：NH-PLT24-5000-8 24 V 5000 A profile anodising rectifier: 120 kW, 24 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 5000 A profile anodising rectifier (NH-PLT24-5000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt24-25000-9.html
+- title（57）：NH-PLT24-25000-9 24 V 25000 A profile anodising rectifier
+- description（136）：NH-PLT24-25000-9 24 V 25000 A profile anodising rectifier: 600.0 kW, 24.0 V, 25000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 25000 A profile anodising rectifier (NH-PLT24-25000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt36-2000-13.html
+- title（56）：NH-PLT36-2000-13 36 V 2000 A profile anodising rectifier
+- description（132）：NH-PLT36-2000-13 36 V 2000 A profile anodising rectifier: 72.0 kW, 36.0 V, 2000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 2000 A profile anodising rectifier (NH-PLT36-2000-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-2000-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/plating-finishing/nh-plt600-3000ma.html
+- title（57）：NH-PLT600-3000mA 1.8 kW 600 V / 3 A Plating &amp; Surface
+- description（136）：NH-PLT600-3000mA 1.8 kW 600 V / 3 A Plating &amp; Surface Finishing: 1.8 kW, 600 V, 3 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：1.8 kW 600 V / 3 A Plating &amp; Surface Finishing Rectifiers (NH-PLT600-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/plating-finishing/nh-plt24-5000-18.html
+- title（56）：NH-PLT24-5000-18 24 V 5000 A profile anodising rectifier
+- description（127）：NH-PLT24-5000-18 24 V 5000 A profile anodising rectifier: 120 kW, 24 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 5000 A profile anodising rectifier (NH-PLT24-5000-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-5000-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-70.html
+- title（54）：NH-PLT12-1000-70 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-70 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-70)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-70.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt18-20000-2.html
+- title（60）：NH-PLT18-20000-2 360 kW 18 V / 20000 A Plating &amp; Surface
+- description（133）：NH-PLT18-20000-2 360 kW 18 V / 20000 A Plating &amp; Surface: 360 kW, 18 V, 20000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：360 kW 18 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-20000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-20000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-28.html
+- title（55）：NH-PLT18-2000-28 18 V 2000 A plastics plating rectifier
+- description（125）：NH-PLT18-2000-28 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/nh-plt24-600.html
+- title（49）：NH-PLT24-600 24 V 600 A metal stripping rectifier
+- description（120）：NH-PLT24-600 24 V 600 A metal stripping rectifier: 14.4 kW, 24 V, 600 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 600 A metal stripping rectifier (NH-PLT24-600)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-600.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/plating-finishing/nh-plt15-2000-37.html
+- title（55）：NH-PLT15-2000-37 15 V 2000 A hardware plating rectifier
+- description（125）：NH-PLT15-2000-37 15 V 2000 A hardware plating rectifier: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 2000 A hardware plating rectifier (NH-PLT15-2000-37)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-37.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1378；图片：6
+
+## /products/plating-finishing/nh-plt36-10000-7.html
+- title（56）：NH-PLT36-10000-7 36 V 10000 A plastics plating rectifier
+- description（135）：NH-PLT36-10000-7 36 V 10000 A plastics plating rectifier: 360.0 kW, 36.0 V, 10000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 10000 A plastics plating rectifier (NH-PLT36-10000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-10000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1377；图片：6
+
+## /products/plating-finishing/nh-plt18-20000-5.html
+- title（56）：NH-PLT18-20000-5 18 V 20000 A hardware plating rectifier
+- description（135）：NH-PLT18-20000-5 18 V 20000 A hardware plating rectifier: 360.0 kW, 18.0 V, 20000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 20000 A hardware plating rectifier (NH-PLT18-20000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-20000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/plating-finishing/nh-plt48-5000.html
+- title（66）：NH-PLT48-5000 240 kW 48 V / 5000 A Plating &amp; Surface Finishing
+- description（138）：NH-PLT48-5000 240 kW 48 V / 5000 A Plating &amp; Surface Finishing: 240 kW, 48 V, 5000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：240 kW 48 V / 5000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-5000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-5000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/plating-finishing/nh-plt150-10000.html
+- title（56）：NH-PLT150-10000 150 V 10000 A electro-cleaning rectifier
+- description（137）：NH-PLT150-10000 150 V 10000 A electro-cleaning rectifier: 1500.0 kW, 150.0 V, 10000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：150 V 10000 A electro-cleaning rectifier (NH-PLT150-10000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt150-10000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/plating-finishing/nh-plt24-8000-4.html
+- title（58）：NH-PLT24-8000-4 192 kW 24 V / 8000 A Plating &amp; Surface
+- description（129）：NH-PLT24-8000-4 192 kW 24 V / 8000 A Plating &amp; Surface: 192 kW, 24 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：192 kW 24 V / 8000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT24-8000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-57.html
+- title（54）：NH-PLT12-1000-57 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-57 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-57)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-57.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-12.html
+- title（58）：NH-PLT15-1000-12 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-12 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/plating-finishing/nh-plt8-1500-5.html
+- title（48）：NH-PLT8-1500-5 8 V 1500 A e-coat lines rectifier
+- description（123）：NH-PLT8-1500-5 8 V 1500 A e-coat lines rectifier: 12.0 kW, 8.0 V, 1500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：8 V 1500 A e-coat lines rectifier (NH-PLT8-1500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-1500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/plating-finishing/nh-plt100-1000-8.html
+- title（54）：NH-PLT100-1000-8 100 V 1000 A hard anodising rectifier
+- description（126）：NH-PLT100-1000-8 100 V 1000 A hard anodising rectifier: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 1000 A hard anodising rectifier (NH-PLT100-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt24-1000-5.html
+- title（54）：NH-PLT24-1000-5 24 V 1000 A hardware plating rectifier
+- description（131）：NH-PLT24-1000-5 24 V 1000 A hardware plating rectifier: 24.0 kW, 24.0 V, 1000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1000 A hardware plating rectifier (NH-PLT24-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/plating-finishing/nh-plt100-1000ma.html
+- title（57）：NH-PLT100-1000mA 0.1 kW 100 V / 1 A Plating &amp; Surface
+- description（136）：NH-PLT100-1000mA 0.1 kW 100 V / 1 A Plating &amp; Surface Finishing: 0.1 kW, 100 V, 1 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.1 kW 100 V / 1 A Plating &amp; Surface Finishing Rectifiers (NH-PLT100-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt48-5000-5.html
+- title（54）：NH-PLT48-5000-5 48 V 5000 A electro-cleaning rectifier
+- description（132）：NH-PLT48-5000-5 48 V 5000 A electro-cleaning rectifier: 240.0 kW, 48.0 V, 5000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 5000 A electro-cleaning rectifier (NH-PLT48-5000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-5000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/plating-finishing/nh-plt6-3000-3.html
+- title（65）：NH-PLT6-3000-3 18 kW 6 V / 3000 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT6-3000-3 18 kW 6 V / 3000 A Plating &amp; Surface Finishing: 18 kW, 6 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 kW 6 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/plating-finishing/nh-plt48-15000.html
+- title（58）：NH-PLT48-15000 720 kW 48 V / 15000 A Plating &amp; Surface
+- description（139）：NH-PLT48-15000 720 kW 48 V / 15000 A Plating &amp; Surface: 720 kW, 48 V, 15000 A, 12-pulse rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：720 kW 48 V / 15000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT48-15000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/plating-finishing/nh-plt36-20000-7.html
+- title（56）：NH-PLT36-20000-7 36 V 20000 A electro-cleaning rectifier
+- description（135）：NH-PLT36-20000-7 36 V 20000 A electro-cleaning rectifier: 720.0 kW, 36.0 V, 20000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 20000 A electro-cleaning rectifier (NH-PLT36-20000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-20000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/nh-plt18-300-4.html
+- title（48）：NH-PLT18-300-4 18 V 300 A e-coat lines rectifier
+- description（122）：NH-PLT18-300-4 18 V 300 A e-coat lines rectifier: 5.4 kW, 18.0 V, 300.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 300 A e-coat lines rectifier (NH-PLT18-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-2.html
+- title（54）：NH-PLT18-2000-2 18 V 2000 A plastics plating rectifier
+- description（124）：NH-PLT18-2000-2 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/plating-finishing/nh-plt6-30000.html
+- title（66）：NH-PLT6-30000 180 kW 6 V / 30000 A Plating &amp; Surface Finishing
+- description（137）：NH-PLT6-30000 180 kW 6 V / 30000 A Plating &amp; Surface Finishing: 180 kW, 6 V, 30000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：180 kW 6 V / 30000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-30000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-30000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/plating-finishing/nh-plt18-10-4.html
+- title（65）：NH-PLT18-10-4 0.18 kW 18 V / 10 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT18-10-4 0.18 kW 18 V / 10 A Plating &amp; Surface Finishing: 0.18 kW, 18 V, 10 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.18 kW 18 V / 10 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-10-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-10-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/plating-finishing/nh-plt100-1000-24.html
+- title（55）：NH-PLT100-1000-24 100 V 1000 A hard anodising rectifier
+- description（127）：NH-PLT100-1000-24 100 V 1000 A hard anodising rectifier: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 1000 A hard anodising rectifier (NH-PLT100-1000-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt15-20000.html
+- title（58）：NH-PLT15-20000 300 kW 15 V / 20000 A Plating &amp; Surface
+- description（131）：NH-PLT15-20000 300 kW 15 V / 20000 A Plating &amp; Surface: 300 kW, 15 V, 20000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 kW 15 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-20000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/plating-finishing/nh-plt500-0p5a.html
+- title（51）：NH-PLT500-0.5A 500 V 0.5 A powder coating rectifier
+- description（125）：NH-PLT500-0.5A 500 V 0.5 A powder coating rectifier: 0.25 kW, 500.0 V, 0.5 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：500 V 0.5 A powder coating rectifier (NH-PLT500-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt36-5000-6.html
+- title（58）：NH-PLT36-5000-6 180 kW 36 V / 5000 A Plating &amp; Surface
+- description（129）：NH-PLT36-5000-6 180 kW 36 V / 5000 A Plating &amp; Surface: 180 kW, 36 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：180 kW 36 V / 5000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT36-5000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-5000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-26.html
+- title（58）：NH-PLT15-1000-26 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-26 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1380；图片：6
+
+## /products/plating-finishing/nh-plt300-300-23.html
+- title（51）：NH-PLT300-300-23 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-23 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt18-300.html
+- title（64）：NH-PLT18-300 5.4 kW 18 V / 300 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT18-300 5.4 kW 18 V / 300 A Plating &amp; Surface Finishing: 5.4 kW, 18 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：5.4 kW 18 V / 300 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt80-1500-17.html
+- title（53）：NH-PLT80-1500-17 80 V 1500 A hard anodising rectifier
+- description（124）：NH-PLT80-1500-17 80 V 1500 A hard anodising rectifier: 120 kW, 80 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 1500 A hard anodising rectifier (NH-PLT80-1500-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/plating-finishing/nh-plt18-800-42.html
+- title（48）：NH-PLT18-800-42 18 V 800 A PCB plating rectifier
+- description（119）：NH-PLT18-800-42 18 V 800 A PCB plating rectifier: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 800 A PCB plating rectifier (NH-PLT18-800-42)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-42.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/plating-finishing/page-12.html
+- title（65）：Plating &amp; Surface Finishing Rectifiers — p.12 | Nenghua Power
+- description（158）：Page 12. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configure
+- h1：Plating &amp; Surface Finishing Rectifiers - page 12
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-12.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1769；图片：51
+
+## /products/plating-finishing/nh-plt12-800-47.html
+- title（53）：NH-PLT12-800-47 12 V 800 A hardware plating rectifier
+- description（127）：NH-PLT12-800-47 12 V 800 A hardware plating rectifier: 9.6 kW, 12.0 V, 800.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A hardware plating rectifier (NH-PLT12-800-47)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-47.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1384；图片：6
+
+## /products/plating-finishing/nh-plt36-500.html
+- title（63）：NH-PLT36-500 18 kW 36 V / 500 A Plating &amp; Surface Finishing
+- description（132）：NH-PLT36-500 18 kW 36 V / 500 A Plating &amp; Surface Finishing: 18 kW, 36 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 kW 36 V / 500 A Plating &amp; Surface Finishing Rectifiers (NH-PLT36-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/plating-finishing/nh-plt500-500ma.html
+- title（59）：NH-PLT500-500mA 0.25 kW 500 V / 0.5 A Plating &amp; Surface
+- description（131）：NH-PLT500-500mA 0.25 kW 500 V / 0.5 A Plating &amp; Surface: 0.25 kW, 500 V, 0.5 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.25 kW 500 V / 0.5 A Plating &amp; Surface Finishing Rectifiers (NH-PLT500-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/plating-finishing/nh-plt24-1500-19.html
+- title（55）：NH-PLT24-1500-19 24 V 1500 A hardware plating rectifier
+- description（125）：NH-PLT24-1500-19 24 V 1500 A hardware plating rectifier: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hardware plating rectifier (NH-PLT24-1500-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/plating-finishing/nh-plt250-400-21.html
+- title（51）：NH-PLT250-400-21 250 V 400 A e-coat lines rectifier
+- description（122）：NH-PLT250-400-21 250 V 400 A e-coat lines rectifier: 100 kW, 250 V, 400 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：250 V 400 A e-coat lines rectifier (NH-PLT250-400-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt30-1000-3.html
+- title（58）：NH-PLT30-1000-3 30 V 1000 A small-part anodising rectifier
+- description（128）：NH-PLT30-1000-3 30 V 1000 A small-part anodising rectifier: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：30 V 1000 A small-part anodising rectifier (NH-PLT30-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/plating-finishing/nh-plt250-400-25.html
+- title（51）：NH-PLT250-400-25 250 V 400 A e-coat lines rectifier
+- description（122）：NH-PLT250-400-25 250 V 400 A e-coat lines rectifier: 100 kW, 250 V, 400 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：250 V 400 A e-coat lines rectifier (NH-PLT250-400-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt22-10000-6.html
+- title（57）：NH-PLT22-10000-6 22 V 10000 A profile anodising rectifier
+- description（130）：NH-PLT22-10000-6 22 V 10000 A profile anodising rectifier: 220 kW, 22 V, 10000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：22 V 10000 A profile anodising rectifier (NH-PLT22-10000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt300-3000ma-2.html
+- title（59）：NH-PLT300-3000mA-2 0.9 kW 300 V / 3 A Plating &amp; Surface
+- description（128）：NH-PLT300-3000mA-2 0.9 kW 300 V / 3 A Plating &amp; Surface: 0.9 kW, 300 V, 3 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.9 kW 300 V / 3 A Plating &amp; Surface Finishing Rectifiers (NH-PLT300-3000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-3000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/page-28.html
+- title（65）：Plating &amp; Surface Finishing Rectifiers — p.28 | Nenghua Power
+- description（158）：Page 28. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configure
+- h1：Plating &amp; Surface Finishing Rectifiers - page 28
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-28.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1769；图片：51
+
+## /products/plating-finishing/nh-plt12-1000-73.html
+- title（54）：NH-PLT12-1000-73 12 V 1000 A metal stripping rectifier
+- description（124）：NH-PLT12-1000-73 12 V 1000 A metal stripping rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A metal stripping rectifier (NH-PLT12-1000-73)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-73.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/plating-finishing/nh-plt24-2000-28.html
+- title（55）：NH-PLT24-2000-28 24 V 2000 A colour anodising rectifier
+- description（125）：NH-PLT24-2000-28 24 V 2000 A colour anodising rectifier: 48 kW, 24 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 2000 A colour anodising rectifier (NH-PLT24-2000-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt36-30000-6.html
+- title（52）：NH-PLT36-30000-6 36 V 30000 A e-coat lines rectifier
+- description（132）：NH-PLT36-30000-6 36 V 30000 A e-coat lines rectifier: 1080.0 kW, 36.0 V, 30000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 30000 A e-coat lines rectifier (NH-PLT36-30000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-30000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-20.html
+- title（58）：NH-PLT15-1000-20 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-20 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt15-150-17.html
+- title（51）：NH-PLT15-150-17 15 V 150 A diamond wheels rectifier
+- description（122）：NH-PLT15-150-17 15 V 150 A diamond wheels rectifier: 2.25 kW, 15 V, 150 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 150 A diamond wheels rectifier (NH-PLT15-150-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/plating-finishing/nh-plt300-300-31.html
+- title（51）：NH-PLT300-300-31 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-31 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-31)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-31.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt6-5000-30.html
+- title（53）：NH-PLT6-5000-30 6 V 5000 A plastics plating rectifier
+- description（128）：NH-PLT6-5000-30 6 V 5000 A plastics plating rectifier: 30.0 kW, 6.0 V, 5000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 5000 A plastics plating rectifier (NH-PLT6-5000-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-5000-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/plating-finishing/nh-plt12-500-73.html
+- title（53）：NH-PLT12-500-73 12 V 500 A hardware plating rectifier
+- description（121）：NH-PLT12-500-73 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-73)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-73.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/plating-finishing/nh-plt12-800-36.html
+- title（53）：NH-PLT12-800-36 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-36 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-36)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-36.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt100-5000ma.html
+- title（57）：NH-PLT100-5000mA 0.5 kW 100 V / 5 A Plating &amp; Surface
+- description（136）：NH-PLT100-5000mA 0.5 kW 100 V / 5 A Plating &amp; Surface Finishing: 0.5 kW, 100 V, 5 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：0.5 kW 100 V / 5 A Plating &amp; Surface Finishing Rectifiers (NH-PLT100-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/plating-finishing/nh-plt20-6000-22.html
+- title（56）：NH-PLT20-6000-22 20 V 6000 A profile anodising rectifier
+- description（127）：NH-PLT20-6000-22 20 V 6000 A profile anodising rectifier: 120 kW, 20 V, 6000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：20 V 6000 A profile anodising rectifier (NH-PLT20-6000-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-6000-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt15-2000-28.html
+- title（55）：NH-PLT15-2000-28 15 V 2000 A hardware plating rectifier
+- description（125）：NH-PLT15-2000-28 15 V 2000 A hardware plating rectifier: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 2000 A hardware plating rectifier (NH-PLT15-2000-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt8-5000-3.html
+- title（65）：NH-PLT8-5000-3 40 kW 8 V / 5000 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT8-5000-3 40 kW 8 V / 5000 A Plating &amp; Surface Finishing: 40 kW, 8 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：40 kW 8 V / 5000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT8-5000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/plating-finishing/nh-plt15-3000-30.html
+- title（50）：NH-PLT15-3000-30 15 V 3000 A hard chrome rectifier
+- description（120）：NH-PLT15-3000-30 15 V 3000 A hard chrome rectifier: 45 kW, 15 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 3000 A hard chrome rectifier (NH-PLT15-3000-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/plating-finishing/nh-plt15-500-26.html
+- title（51）：NH-PLT15-500-26 15 V 500 A electroforming rectifier
+- description（121）：NH-PLT15-500-26 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt750-30-29.html
+- title（56）：NH-PLT750-30-29 750 V 30 A micro-arc oxidation rectifier
+- description（127）：NH-PLT750-30-29 750 V 30 A micro-arc oxidation rectifier: 22.5 kW, 750 V, 30 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：750 V 30 A micro-arc oxidation rectifier (NH-PLT750-30-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt18-1500-12.html
+- title（55）：NH-PLT18-1500-12 18 V 1500 A hardware plating rectifier
+- description（131）：NH-PLT18-1500-12 18 V 1500 A hardware plating rectifier: 27.0 kW, 18.0 V, 1500.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 1500 A hardware plating rectifier (NH-PLT18-1500-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1500-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt80-2000.html
+- title（52）：NH-PLT80-2000 80 V 2000 A electro-cleaning rectifier
+- description（130）：NH-PLT80-2000 80 V 2000 A electro-cleaning rectifier: 160.0 kW, 80.0 V, 2000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 2000 A electro-cleaning rectifier (NH-PLT80-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/plating-finishing/nh-plt15-150-5.html
+- title（50）：NH-PLT15-150-5 15 V 150 A diamond wheels rectifier
+- description（120）：NH-PLT15-150-5 15 V 150 A diamond wheels rectifier: 2.2 kW, 15 V, 150 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 150 A diamond wheels rectifier (NH-PLT15-150-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt12-500-6.html
+- title（47）：NH-PLT12-500-6 12 V 500 A PCB plating rectifier
+- description（115）：NH-PLT12-500-6 12 V 500 A PCB plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A PCB plating rectifier (NH-PLT12-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/plating-finishing/nh-plt18-30000-6.html
+- title（56）：NH-PLT18-30000-6 18 V 30000 A hardware plating rectifier
+- description（135）：NH-PLT18-30000-6 18 V 30000 A hardware plating rectifier: 540.0 kW, 18.0 V, 30000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 30000 A hardware plating rectifier (NH-PLT18-30000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-30000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/page-41.html
+- title（65）：Plating &amp; Surface Finishing Rectifiers — p.41 | Nenghua Power
+- description（158）：Page 41. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configure
+- h1：Plating &amp; Surface Finishing Rectifiers - page 41
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-41.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1764；图片：51
+
+## /products/plating-finishing/nh-plt6-15000-8.html
+- title（50）：NH-PLT6-15000-8 6 V 15000 A e-coat lines rectifier
+- description（126）：NH-PLT6-15000-8 6 V 15000 A e-coat lines rectifier: 90.0 kW, 6.0 V, 15000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 15000 A e-coat lines rectifier (NH-PLT6-15000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-15000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/plating-finishing/nh-plt24-500-4.html
+- title（65）：NH-PLT24-500-4 12 kW 24 V / 500 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT24-500-4 12 kW 24 V / 500 A Plating &amp; Surface Finishing: 12 kW, 24 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 kW 24 V / 500 A Plating &amp; Surface Finishing Rectifiers (NH-PLT24-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/plating-finishing/nh-plt18-20000.html
+- title（58）：NH-PLT18-20000 360 kW 18 V / 20000 A Plating &amp; Surface
+- description（131）：NH-PLT18-20000 360 kW 18 V / 20000 A Plating &amp; Surface: 360 kW, 18 V, 20000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：360 kW 18 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-20000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/plating-finishing/nh-plt15-2000-13.html
+- title（55）：NH-PLT15-2000-13 15 V 2000 A hardware plating rectifier
+- description（125）：NH-PLT15-2000-13 15 V 2000 A hardware plating rectifier: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 2000 A hardware plating rectifier (NH-PLT15-2000-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-34.html
+- title（55）：NH-PLT12-1000-34 12 V 1000 A hardware plating rectifier
+- description（125）：NH-PLT12-1000-34 12 V 1000 A hardware plating rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A hardware plating rectifier (NH-PLT12-1000-34)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-34.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt500-100-23.html
+- title（58）：NH-PLT500-100-23 500 V 100 A micro-arc oxidation rectifier
+- description（128）：NH-PLT500-100-23 500 V 100 A micro-arc oxidation rectifier: 50 kW, 500 V, 100 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：500 V 100 A micro-arc oxidation rectifier (NH-PLT500-100-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/plating-finishing/nh-plt12-5000-24.html
+- title（50）：NH-PLT12-5000-24 12 V 5000 A hard chrome rectifier
+- description（120）：NH-PLT12-5000-24 12 V 5000 A hard chrome rectifier: 60 kW, 12 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 5000 A hard chrome rectifier (NH-PLT12-5000-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1387；图片：6
+
+## /products/plating-finishing/nh-plt12-500-17.html
+- title（48）：NH-PLT12-500-17 12 V 500 A PCB plating rectifier
+- description（116）：NH-PLT12-500-17 12 V 500 A PCB plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A PCB plating rectifier (NH-PLT12-500-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/plating-finishing/nh-plt800-50-2.html
+- title（50）：NH-PLT800-50-2 800 V 50 A powder coating rectifier
+- description（125）：NH-PLT800-50-2 800 V 50 A powder coating rectifier: 40.0 kW, 800.0 V, 50.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：800 V 50 A powder coating rectifier (NH-PLT800-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt800-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-65.html
+- title（50）：NH-PLT18-2000-65 18 V 2000 A hard chrome rectifier
+- description（120）：NH-PLT18-2000-65 18 V 2000 A hard chrome rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A hard chrome rectifier (NH-PLT18-2000-65)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-65.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/plating-finishing/nh-plt36-2000-6.html
+- title（57）：NH-PLT36-2000-6 72 kW 36 V / 2000 A Plating &amp; Surface
+- description（137）：NH-PLT36-2000-6 72 kW 36 V / 2000 A Plating &amp; Surface Finishing: 72 kW, 36 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：72 kW 36 V / 2000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT36-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/plating-finishing/nh-plt18-5000-4.html
+- title（57）：NH-PLT18-5000-4 90 kW 18 V / 5000 A Plating &amp; Surface
+- description（137）：NH-PLT18-5000-4 90 kW 18 V / 5000 A Plating &amp; Surface Finishing: 90 kW, 18 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：90 kW 18 V / 5000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-5000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-5000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/plating-finishing/nh-plt80-1500-3.html
+- title（52）：NH-PLT80-1500-3 80 V 1500 A hard anodising rectifier
+- description（123）：NH-PLT80-1500-3 80 V 1500 A hard anodising rectifier: 120 kW, 80 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 1500 A hard anodising rectifier (NH-PLT80-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-4.html
+- title（54）：NH-PLT15-1200-4 15 V 1200 A plastics plating rectifier
+- description（124）：NH-PLT15-1200-4 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/plating-finishing/nh-plt24-30000-4.html
+- title（56）：NH-PLT24-30000-4 24 V 30000 A hardware plating rectifier
+- description（135）：NH-PLT24-30000-4 24 V 30000 A hardware plating rectifier: 720.0 kW, 24.0 V, 30000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 30000 A hardware plating rectifier (NH-PLT24-30000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-30000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt12-1000-29.html
+- title（55）：NH-PLT12-1000-29 12 V 1000 A hardware plating rectifier
+- description（125）：NH-PLT12-1000-29 12 V 1000 A hardware plating rectifier: 12 kW, 12 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 1000 A hardware plating rectifier (NH-PLT12-1000-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-1000-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/plating-finishing/nh-plt24-8000-2.html
+- title（58）：NH-PLT24-8000-2 192 kW 24 V / 8000 A Plating &amp; Surface
+- description（129）：NH-PLT24-8000-2 192 kW 24 V / 8000 A Plating &amp; Surface: 192 kW, 24 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：192 kW 24 V / 8000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT24-8000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-10.html
+- title（55）：NH-PLT15-1200-10 15 V 1200 A plastics plating rectifier
+- description（125）：NH-PLT15-1200-10 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt24-8000-12.html
+- title（56）：NH-PLT24-8000-12 24 V 8000 A profile anodising rectifier
+- description（127）：NH-PLT24-8000-12 24 V 8000 A profile anodising rectifier: 192 kW, 24 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 8000 A profile anodising rectifier (NH-PLT24-8000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-8000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/plating-finishing/nh-plt36-800.html
+- title（65）：NH-PLT36-800 28.8 kW 36 V / 800 A Plating &amp; Surface Finishing
+- description（136）：NH-PLT36-800 28.8 kW 36 V / 800 A Plating &amp; Surface Finishing: 28.8 kW, 36 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：28.8 kW 36 V / 800 A Plating &amp; Surface Finishing Rectifiers (NH-PLT36-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/plating-finishing/nh-plt12-300-9.html
+- title（50）：NH-PLT12-300-9 12 V 300 A electroforming rectifier
+- description（120）：NH-PLT12-300-9 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt18-2000-22.html
+- title（55）：NH-PLT18-2000-22 18 V 2000 A plastics plating rectifier
+- description（125）：NH-PLT18-2000-22 18 V 2000 A plastics plating rectifier: 36 kW, 18 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 2000 A plastics plating rectifier (NH-PLT18-2000-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt12-5000-20.html
+- title（50）：NH-PLT12-5000-20 12 V 5000 A hard chrome rectifier
+- description（120）：NH-PLT12-5000-20 12 V 5000 A hard chrome rectifier: 60 kW, 12 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 5000 A hard chrome rectifier (NH-PLT12-5000-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/plating-finishing/nh-plt15-150-18.html
+- title（51）：NH-PLT15-150-18 15 V 150 A diamond wheels rectifier
+- description（122）：NH-PLT15-150-18 15 V 150 A diamond wheels rectifier: 2.25 kW, 15 V, 150 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 150 A diamond wheels rectifier (NH-PLT15-150-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/plating-finishing/nh-plt24-2000-2.html
+- title（58）：NH-PLT24-2000-2 24 V 2000 A small-part anodising rectifier
+- description（128）：NH-PLT24-2000-2 24 V 2000 A small-part anodising rectifier: 48 kW, 24 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 2000 A small-part anodising rectifier (NH-PLT24-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/plating-finishing/nh-plt18-20000-3.html
+- title（60）：NH-PLT18-20000-3 360 kW 18 V / 20000 A Plating &amp; Surface
+- description（133）：NH-PLT18-20000-3 360 kW 18 V / 20000 A Plating &amp; Surface: 360 kW, 18 V, 20000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：360 kW 18 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-20000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-20000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/plating-finishing/nh-plt60-2000-7.html
+- title（52）：NH-PLT60-2000-7 60 V 2000 A hard anodising rectifier
+- description（123）：NH-PLT60-2000-7 60 V 2000 A hard anodising rectifier: 120 kW, 60 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：60 V 2000 A hard anodising rectifier (NH-PLT60-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-29.html
+- title（55）：NH-PLT15-1200-29 15 V 1200 A plastics plating rectifier
+- description（125）：NH-PLT15-1200-29 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt18-25000.html
+- title（58）：NH-PLT18-25000 450 kW 18 V / 25000 A Plating &amp; Surface
+- description（131）：NH-PLT18-25000 450 kW 18 V / 25000 A Plating &amp; Surface: 450 kW, 18 V, 25000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：450 kW 18 V / 25000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-25000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-25000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/plating-finishing/nh-plt12-800-25.html
+- title（53）：NH-PLT12-800-25 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-25 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/plating-finishing/nh-plt48-3000-6.html
+- title（54）：NH-PLT48-3000-6 48 V 3000 A hardware plating rectifier
+- description（131）：NH-PLT48-3000-6 48 V 3000 A hardware plating rectifier: 144.0 kW, 48.0 V, 3000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 3000 A hardware plating rectifier (NH-PLT48-3000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-3000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/plating-finishing/nh-plt300-300-32.html
+- title（51）：NH-PLT300-300-32 300 V 300 A e-coat lines rectifier
+- description（121）：NH-PLT300-300-32 300 V 300 A e-coat lines rectifier: 90 kW, 300 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：300 V 300 A e-coat lines rectifier (NH-PLT300-300-32)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt300-300-32.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/plating-finishing/nh-plt12-5000-45.html
+- title（51）：NH-PLT12-5000-45 12 V 5000 A e-coat lines rectifier
+- description（127）：NH-PLT12-5000-45 12 V 5000 A e-coat lines rectifier: 60.0 kW, 12.0 V, 5000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 5000 A e-coat lines rectifier (NH-PLT12-5000-45)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-45.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/plating-finishing/nh-plt24-1500-15.html
+- title（55）：NH-PLT24-1500-15 24 V 1500 A hardware plating rectifier
+- description（125）：NH-PLT24-1500-15 24 V 1500 A hardware plating rectifier: 36 kW, 24 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 1500 A hardware plating rectifier (NH-PLT24-1500-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1500-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/plating-finishing/nh-plt15-1200-24.html
+- title（55）：NH-PLT15-1200-24 15 V 1200 A plastics plating rectifier
+- description（125）：NH-PLT15-1200-24 15 V 1200 A plastics plating rectifier: 18 kW, 15 V, 1200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1200 A plastics plating rectifier (NH-PLT15-1200-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1200-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/plating-finishing/nh-plt12-500-49.html
+- title（53）：NH-PLT12-500-49 12 V 500 A hardware plating rectifier
+- description（121）：NH-PLT12-500-49 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-49)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-49.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/plating-finishing/nh-plt8-3000-2.html
+- title（65）：NH-PLT8-3000-2 24 kW 8 V / 3000 A Plating &amp; Surface Finishing
+- description（134）：NH-PLT8-3000-2 24 kW 8 V / 3000 A Plating &amp; Surface Finishing: 24 kW, 8 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 kW 8 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT8-3000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt8-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/plating-finishing/nh-plt250-400-4.html
+- title（50）：NH-PLT250-400-4 250 V 400 A e-coat lines rectifier
+- description（121）：NH-PLT250-400-4 250 V 400 A e-coat lines rectifier: 100 kW, 250 V, 400 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：250 V 400 A e-coat lines rectifier (NH-PLT250-400-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt250-400-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/plating-finishing/nh-plt18-30000.html
+- title（58）：NH-PLT18-30000 540 kW 18 V / 30000 A Plating &amp; Surface
+- description（131）：NH-PLT18-30000 540 kW 18 V / 30000 A Plating &amp; Surface: 540 kW, 18 V, 30000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：540 kW 18 V / 30000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-30000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-30000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/plating-finishing/nh-plt36-2000-3.html
+- title（57）：NH-PLT36-2000-3 72 kW 36 V / 2000 A Plating &amp; Surface
+- description（137）：NH-PLT36-2000-3 72 kW 36 V / 2000 A Plating &amp; Surface Finishing: 72 kW, 36 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：72 kW 36 V / 2000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT36-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/plating-finishing/nh-plt500-100-5.html
+- title（57）：NH-PLT500-100-5 500 V 100 A micro-arc oxidation rectifier
+- description（127）：NH-PLT500-100-5 500 V 100 A micro-arc oxidation rectifier: 50 kW, 500 V, 100 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：500 V 100 A micro-arc oxidation rectifier (NH-PLT500-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/plating-finishing/nh-plt12-200-31.html
+- title（51）：NH-PLT12-200-31 12 V 200 A diamond wheels rectifier
+- description（121）：NH-PLT12-200-31 12 V 200 A diamond wheels rectifier: 2.4 kW, 12 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 200 A diamond wheels rectifier (NH-PLT12-200-31)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-31.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/plating-finishing/nh-plt15-2000-15.html
+- title（55）：NH-PLT15-2000-15 15 V 2000 A hardware plating rectifier
+- description（125）：NH-PLT15-2000-15 15 V 2000 A hardware plating rectifier: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 2000 A hardware plating rectifier (NH-PLT15-2000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-10.html
+- title（48）：NH-PLT6-1000-10 6 V 1000 A PCB plating rectifier
+- description（116）：NH-PLT6-1000-10 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/plating-finishing/nh-plt18-20000-4.html
+- title（60）：NH-PLT18-20000-4 360 kW 18 V / 20000 A Plating &amp; Surface
+- description（133）：NH-PLT18-20000-4 360 kW 18 V / 20000 A Plating &amp; Surface: 360 kW, 18 V, 20000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：360 kW 18 V / 20000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT18-20000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-20000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/plating-finishing/nh-plt18-1000-4.html
+- title（55）：NH-PLT18-1000-4 18 V 1000 A profile anodising rectifier
+- description（131）：NH-PLT18-1000-4 18 V 1000 A profile anodising rectifier: 18.0 kW, 18.0 V, 1000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 1000 A profile anodising rectifier (NH-PLT18-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/nh-plt15-3000.html
+- title（65）：NH-PLT15-3000 45 kW 15 V / 3000 A Plating &amp; Surface Finishing
+- description（135）：NH-PLT15-3000 45 kW 15 V / 3000 A Plating &amp; Surface Finishing: 45 kW, 15 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：45 kW 15 V / 3000 A Plating &amp; Surface Finishing Rectifiers (NH-PLT15-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-7.html
+- title（47）：NH-PLT6-1000-7 6 V 1000 A PCB plating rectifier
+- description（115）：NH-PLT6-1000-7 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1386；图片：6
+
+## /products/plating-finishing/nh-plt15-500-23.html
+- title（51）：NH-PLT15-500-23 15 V 500 A electroforming rectifier
+- description（121）：NH-PLT15-500-23 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/plating-finishing/page-42.html
+- title（65）：Plating &amp; Surface Finishing Rectifiers — p.42 | Nenghua Power
+- description（158）：Page 42. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configure
+- h1：Plating &amp; Surface Finishing Rectifiers - page 42
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-42.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：1768；图片：51
 
-## /products/crystal-growth/nh-cry600-500-2.html
-- title（51）：NH-CRY600-500-2 300 kW 600 V / 500 A Crystal Growth
-- description（140）：NH-CRY600-500-2 300 kW 600 V / 500 A Crystal Growth: 300 kW, 600 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：300 kW 600 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-500-2.html
+## /products/plating-finishing/nh-plt18-3000-27.html
+- title（55）：NH-PLT18-3000-27 18 V 3000 A hardware plating rectifier
+- description（125）：NH-PLT18-3000-27 18 V 3000 A hardware plating rectifier: 54 kW, 18 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 3000 A hardware plating rectifier (NH-PLT18-3000-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
+- 词数：1403；图片：6
 
-## /products/crystal-growth/nh-cry80-200-6.html
-- title（48）：NH-CRY80-200-6 16 kW 80 V / 200 A Crystal Growth
-- description（134）：NH-CRY80-200-6 16 kW 80 V / 200 A Crystal Growth: 16 kW, 80 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：16 kW 80 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-6.html
+## /products/plating-finishing/nh-plt6-300.html
+- title（62）：NH-PLT6-300 1.8 kW 6 V / 300 A Plating &amp; Surface Finishing
+- description（131）：NH-PLT6-300 1.8 kW 6 V / 300 A Plating &amp; Surface Finishing: 1.8 kW, 6 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：1.8 kW 6 V / 300 A Plating &amp; Surface Finishing Rectifiers (NH-PLT6-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-300.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
+- 词数：1444；图片：6
 
-## /products/crystal-growth/nh-cry20-20000-3.html
-- title（61）：NH-CRY20-20000-3 20 V 20000 A graphitising furnaces rectifier
-- description（157）：NH-CRY20-20000-3 20 V 20000 A graphitising furnaces rectifier: 400.0 kW, 20.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 V 20000 A graphitising furnaces rectifier (NH-CRY20-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-20000-3.html
+## /products/plating-finishing/nh-plt15-150-8.html
+- title（50）：NH-PLT15-150-8 15 V 150 A diamond wheels rectifier
+- description（120）：NH-PLT15-150-8 15 V 150 A diamond wheels rectifier: 2.2 kW, 15 V, 150 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 150 A diamond wheels rectifier (NH-PLT15-150-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-150-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
+- 词数：1414；图片：6
 
-## /products/crystal-growth/nh-cry100-5000-6.html
-- title（53）：NH-CRY100-5000-6 500 kW 100 V / 5000 A Crystal Growth
-- description（143）：NH-CRY100-5000-6 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-6.html
+## /products/plating-finishing/nh-plt15-800-6.html
+- title（50）：NH-PLT15-800-6 15 V 800 A hard anodising rectifier
+- description（125）：NH-PLT15-800-6 15 V 800 A hard anodising rectifier: 12.0 kW, 15.0 V, 800.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 800 A hard anodising rectifier (NH-PLT15-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-800-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
+- 词数：1384；图片：6
 
-## /products/crystal-growth/nh-cry100-2000-12.html
-- title（58）：NH-CRY100-2000-12 100 V 2000 A poly-Si reduction rectifier
-- description（154）：NH-CRY100-2000-12 100 V 2000 A poly-Si reduction rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 2000 A poly-Si reduction rectifier (NH-CRY100-2000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-12.html
+## /products/plating-finishing/nh-plt48-10000-4.html
+- title（51）：NH-PLT48-10000-4 48 V 10000 A hard chrome rectifier
+- description（130）：NH-PLT48-10000-4 48 V 10000 A hard chrome rectifier: 480.0 kW, 48.0 V, 10000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：48 V 10000 A hard chrome rectifier (NH-PLT48-10000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-10000-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
+- 词数：1402；图片：6
 
-## /products/crystal-growth/nh-cry400-150-4.html
-- title（56）：NH-CRY400-150-4 400 V 150 A resistance heating rectifier
-- description（135）：NH-CRY400-150-4 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤0.5% (RMS), water-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry50-2000-6.html
-- title（54）：NH-CRY50-2000-6 50 V 2000 A vacuum sintering rectifier
-- description（148）：NH-CRY50-2000-6 50 V 2000 A vacuum sintering rectifier: 100.0 kW, 50.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 2000 A vacuum sintering rectifier (NH-CRY50-2000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-2000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry80-1000-7.html
-- title（52）：NH-CRY80-1000-7 80 V 1000 A vacuum melting rectifier
-- description（145）：NH-CRY80-1000-7 80 V 1000 A vacuum melting rectifier: 80.0 kW, 80.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 1000 A vacuum melting rectifier (NH-CRY80-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1214；图片：6
-
-## /products/crystal-growth/page-14.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.14 | Nenghua
-- description（157）：Page 14. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 14
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-14.html
+## /solutions/
+- title（33）：Application cases - Nenghua Power
+- description（135）：Rectifier configuration and process windows for aluminium smelting, copper and zinc electrowinning, chlor-alkali, hydrogen electrolysis
+- h1：Applications: turning a process window into a power specification
+- canonical：https://zhengliu.nhpwr.com/en/solutions/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1772；图片：51
+- 词数：497；图片：3
 
-## /products/crystal-growth/nh-cry200-100-2.html
-- title（50）：NH-CRY200-100-2 20 kW 200 V / 100 A Crystal Growth
-- description（137）：NH-CRY200-100-2 20 kW 200 V / 100 A Crystal Growth: 20 kW, 200 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 kW 200 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry600-10.html
-- title（45）：NH-CRY600-10 6 kW 600 V / 10 A Crystal Growth
-- description（130）：NH-CRY600-10 6 kW 600 V / 10 A Crystal Growth: 6 kW, 600 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：6 kW 600 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-24.html
-- title（58）：NH-CRY100-20000-24 100 V 20000 A SiC rod heating rectifier
-- description（156）：NH-CRY100-20000-24 100 V 20000 A SiC rod heating rectifier: 2000.0 kW, 100.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 20000 A SiC rod heating rectifier (NH-CRY100-20000-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
-
-## /products/crystal-growth/nh-cry400-150-11.html
-- title（57）：NH-CRY400-150-11 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-11 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-4.html
-- title（50）：NH-CRY10-2000-4 20 kW 10 V / 2000 A Crystal Growth
-- description（137）：NH-CRY10-2000-4 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 kW 10 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-2000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-13.html
-- title（54）：NH-CRY36-4000-13 36 V 4000 A crystal growing rectifier
-- description（142）：NH-CRY36-4000-13 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-9.html
-- title（51）：NH-CRY50-3000-9 150 kW 50 V / 3000 A Crystal Growth
-- description（139）：NH-CRY50-3000-9 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
-
-## /products/crystal-growth/nh-cry50-500-10.html
-- title（51）：NH-CRY50-500-10 50 V 500 A vacuum melting rectifier
-- description（143）：NH-CRY50-500-10 50 V 500 A vacuum melting rectifier: 25.0 kW, 50.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 500 A vacuum melting rectifier (NH-CRY50-500-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry400-150-8.html
-- title（56）：NH-CRY400-150-8 400 V 150 A resistance heating rectifier
-- description（145）：NH-CRY400-150-8 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/crystal-growth/nh-cry600-1000-3.html
-- title（53）：NH-CRY600-1000-3 600 kW 600 V / 1000 A Crystal Growth
-- description（143）：NH-CRY600-1000-3 600 kW 600 V / 1000 A Crystal Growth: 600 kW, 600 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 kW 600 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-12.html
-- title（53）：NH-CRY30-5000-12 30 V 5000 A mono-Si growth rectifier
-- description（147）：NH-CRY30-5000-12 30 V 5000 A mono-Si growth rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 5000 A mono-Si growth rectifier (NH-CRY30-5000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-12.html
-- title（51）：NH-CRY100-1000-12 100 V 1000 A SiC growth rectifier
-- description（146）：NH-CRY100-1000-12 100 V 1000 A SiC growth rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 1000 A SiC growth rectifier (NH-CRY100-1000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry600-500-5.html
-- title（53）：NH-CRY600-500-5 600 V 500 A sapphire growth rectifier
-- description（148）：NH-CRY600-500-5 600 V 500 A sapphire growth rectifier: 300.0 kW, 600.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 V 500 A sapphire growth rectifier (NH-CRY600-500-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-500-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry60-3000-3.html
-- title（57）：NH-CRY60-3000-3 60 V 3000 A hot-press sintering rectifier
-- description（151）：NH-CRY60-3000-3 60 V 3000 A hot-press sintering rectifier: 180.0 kW, 60.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 3000 A hot-press sintering rectifier (NH-CRY60-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry400-150-16.html
-- title（57）：NH-CRY400-150-16 400 V 150 A resistance heating rectifier
-- description（146）：NH-CRY400-150-16 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-8.html
-- title（53）：NH-CRY100-20000-8 100 V 20000 A graphitising furnaces
-- description（157）：NH-CRY100-20000-8 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry10-10000-4.html
-- title（61）：NH-CRY10-10000-4 10 V 10000 A graphitising furnaces rectifier
-- description（156）：NH-CRY10-10000-4 10 V 10000 A graphitising furnaces rectifier: 100.0 kW, 10.0 V, 10000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：10 V 10000 A graphitising furnaces rectifier (NH-CRY10-10000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-10000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/crystal-growth/nh-cry350-200-6.html
-- title（56）：NH-CRY350-200-6 350 V 200 A resistance heating rectifier
-- description（143）：NH-CRY350-200-6 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1222；图片：6
-
-## /products/crystal-growth/nh-cry200-2000.html
-- title（51）：NH-CRY200-2000 400 kW 200 V / 2000 A Crystal Growth
-- description（141）：NH-CRY200-2000 400 kW 200 V / 2000 A Crystal Growth: 400 kW, 200 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 kW 200 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry40-20000-7.html
-- title（56）：NH-CRY40-20000-7 40 V 20000 A graphite heating rectifier
-- description（152）：NH-CRY40-20000-7 40 V 20000 A graphite heating rectifier: 800.0 kW, 40.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 20000 A graphite heating rectifier (NH-CRY40-20000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-20000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-5.html
-- title（53）：NH-CRY100-5000-5 500 kW 100 V / 5000 A Crystal Growth
-- description（143）：NH-CRY100-5000-5 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-3.html
-- title（50）：NH-CRY10-2000-3 20 kW 10 V / 2000 A Crystal Growth
-- description（137）：NH-CRY10-2000-3 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 kW 10 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/crystal-growth/nh-cry1000-2000-5.html
-- title（56）：NH-CRY1000-2000-5 1000 V 2000 A crystal growth rectifier
-- description（154）：NH-CRY1000-2000-5 1000 V 2000 A crystal growth rectifier: 2000.0 kW, 1000.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1000 V 2000 A crystal growth rectifier (NH-CRY1000-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-4.html
-- title（53）：NH-CRY36-4000-4 36 V 4000 A crystal growing rectifier
-- description（143）：NH-CRY36-4000-4 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/crystal-growth/nh-cry30-10000-2.html
-- title（59）：NH-CRY30-10000-2 30 V 10000 A hot-press sintering rectifier
-- description（155）：NH-CRY30-10000-2 30 V 10000 A hot-press sintering rectifier: 300.0 kW, 30.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 10000 A hot-press sintering rectifier (NH-CRY30-10000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-10000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-3.html
-- title（54）：NH-CRY80-25000-3 2000 kW 80 V / 25000 A Crystal Growth
-- description（145）：NH-CRY80-25000-3 2000 kW 80 V / 25000 A Crystal Growth: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：2000 kW 80 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-25000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-17.html
-- title（55）：NH-CRY100-2000-17 100 V 2000 A crystal growth rectifier
-- description（151）：NH-CRY100-2000-17 100 V 2000 A crystal growth rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 2000 A crystal growth rectifier (NH-CRY100-2000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
-
-## /products/crystal-growth/nh-cry80-200-7.html
-- title（50）：NH-CRY80-200-7 80 V 200 A mono-Si growth rectifier
-- description（142）：NH-CRY80-200-7 80 V 200 A mono-Si growth rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 200 A mono-Si growth rectifier (NH-CRY80-200-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
-
-## /products/crystal-growth/nh-cry1000-200-5.html
-- title（54）：NH-CRY1000-200-5 1000 V 200 A mono-Si growth rectifier
-- description（150）：NH-CRY1000-200-5 1000 V 200 A mono-Si growth rectifier: 200.0 kW, 1000.0 V, 200.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1000 V 200 A mono-Si growth rectifier (NH-CRY1000-200-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-200-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-16.html
-- title（54）：NH-CRY40-3000-16 40 V 3000 A crystal growing rectifier
-- description（144）：NH-CRY40-3000-16 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry40-8000-4.html
-- title（53）：NH-CRY40-8000-4 40 V 8000 A SiC rod heating rectifier
-- description（148）：NH-CRY40-8000-4 40 V 8000 A SiC rod heating rectifier: 320.0 kW, 40.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 8000 A SiC rod heating rectifier (NH-CRY40-8000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-8000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry40-1000-5.html
-- title（50）：NH-CRY40-1000-5 40 kW 40 V / 1000 A Crystal Growth
-- description（137）：NH-CRY40-1000-5 40 kW 40 V / 1000 A Crystal Growth: 40 kW, 40 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 kW 40 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/crystal-growth/nh-cry400-150-14.html
-- title（57）：NH-CRY400-150-14 400 V 150 A resistance heating rectifier
-- description（146）：NH-CRY400-150-14 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry100-500.html
-- title（48）：NH-CRY100-500 50 kW 100 V / 500 A Crystal Growth
-- description（135）：NH-CRY100-500 50 kW 100 V / 500 A Crystal Growth: 50 kW, 100 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 kW 100 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/crystal-growth/nh-cry40-10000-3.html
-- title（56）：NH-CRY40-10000-3 40 V 10000 A vacuum sintering rectifier
-- description（152）：NH-CRY40-10000-3 40 V 10000 A vacuum sintering rectifier: 400.0 kW, 40.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 10000 A vacuum sintering rectifier (NH-CRY40-10000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-10000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry10-25000.html
-- title（51）：NH-CRY10-25000 250 kW 10 V / 25000 A Crystal Growth
-- description（141）：NH-CRY10-25000 250 kW 10 V / 25000 A Crystal Growth: 250 kW, 10 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：250 kW 10 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-25000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-25000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
-
-## /products/crystal-growth/page-15.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.15 | Nenghua
-- description（157）：Page 15. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 15
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-15.html
+## /solutions/copper-zinc/
+- title（52）：Copper and zinc electrowinning power supply solution
+- description（120）：Copper and zinc electrowinning: current density 280–350 A/m², bath and cell voltage mapped to power supply configuration
+- h1：Copper and zinc electrowinning: process window and power configuration
+- canonical：https://zhengliu.nhpwr.com/en/solutions/copper-zinc
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1775；图片：51
+- 词数：749；图片：3
 
-## /products/crystal-growth/nh-cry60-30000.html
-- title（59）：NH-CRY60-30000 60 V 30000 A graphitising furnaces rectifier
-- description（152）：NH-CRY60-30000 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-25.html
-- title（57）：NH-CRY80-25000-25 80 V 25000 A vacuum sintering rectifier
-- description（154）：NH-CRY80-25000-25 80 V 25000 A vacuum sintering rectifier: 2000.0 kW, 80.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 25000 A vacuum sintering rectifier (NH-CRY80-25000-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/crystal-growth/nh-cry600-1000.html
-- title（51）：NH-CRY600-1000 600 kW 600 V / 1000 A Crystal Growth
-- description（131）：NH-CRY600-1000 600 kW 600 V / 1000 A Crystal Growth: 600 kW, 600 V, 1000 A, 12-pulse rectification, ripple ≤0.5% (RMS), air-cooled.
-- h1：600 kW 600 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
-
-## /products/crystal-growth/nh-cry20-3000-5.html
-- title（50）：NH-CRY20-3000-5 60 kW 20 V / 3000 A Crystal Growth
-- description（137）：NH-CRY20-3000-5 60 kW 20 V / 3000 A Crystal Growth: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 kW 20 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry40-25000-4.html
-- title（55）：NH-CRY40-25000-4 40 V 25000 A SiC rod heating rectifier
-- description（152）：NH-CRY40-25000-4 40 V 25000 A SiC rod heating rectifier: 1000.0 kW, 40.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 25000 A SiC rod heating rectifier (NH-CRY40-25000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/crystal-growth/nh-cry600-2000-5.html
-- title（54）：NH-CRY600-2000-5 600 V 2000 A mono-Si growth rectifier
-- description（151）：NH-CRY600-2000-5 600 V 2000 A mono-Si growth rectifier: 1200.0 kW, 600.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 V 2000 A mono-Si growth rectifier (NH-CRY600-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-2000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-7.html
-- title（53）：NH-CRY1000-100-7 100 kW 1000 V / 100 A Crystal Growth
-- description（142）：NH-CRY1000-100-7 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry400-5000.html
-- title（52）：NH-CRY400-5000 2000 kW 400 V / 5000 A Crystal Growth
-- description（143）：NH-CRY400-5000 2000 kW 400 V / 5000 A Crystal Growth: 2000 kW, 400 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：2000 kW 400 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-24.html
-- title（62）：NH-CRY80-25000-24 80 V 25000 A graphitising furnaces rectifier
-- description（148）：NH-CRY80-25000-24 80 V 25000 A graphitising furnaces rectifier: 2000.0 kW, 80.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）,.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
-
-## /products/crystal-growth/nh-cry400-200-5.html
-- title（52）：NH-CRY400-200-5 400 V 200 A crystal growth rectifier
-- description（145）：NH-CRY400-200-5 400 V 200 A crystal growth rectifier: 80.0 kW, 400.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 200 A crystal growth rectifier (NH-CRY400-200-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-200-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-5.html
-- title（61）：NH-CRY60-30000-5 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-5 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
-
-## /products/crystal-growth/nh-cry30-200-2.html
-- title（47）：NH-CRY30-200-2 6 kW 30 V / 200 A Crystal Growth
-- description（132）：NH-CRY30-200-2 6 kW 30 V / 200 A Crystal Growth: 6 kW, 30 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：6 kW 30 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/crystal-growth/nh-cry200-10.html
-- title（45）：NH-CRY200-10 2 kW 200 V / 10 A Crystal Growth
-- description（130）：NH-CRY200-10 2 kW 200 V / 10 A Crystal Growth: 2 kW, 200 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：2 kW 200 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
-
-## /products/crystal-growth/nh-cry80-15000-2.html
-- title（54）：NH-CRY80-15000-2 1200 kW 80 V / 15000 A Crystal Growth
-- description（145）：NH-CRY80-15000-2 1200 kW 80 V / 15000 A Crystal Growth: 1200 kW, 80 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1200 kW 80 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-15000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-15000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry80-5000-3.html
-- title（48）：NH-CRY80-5000-3 80 V 5000 A SiC growth rectifier
-- description（143）：NH-CRY80-5000-3 80 V 5000 A SiC growth rectifier: 400.0 kW, 80.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 5000 A SiC growth rectifier (NH-CRY80-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
-
-## /products/crystal-growth/nh-cry60-2000-2.html
-- title（51）：NH-CRY60-2000-2 120 kW 60 V / 2000 A Crystal Growth
-- description（139）：NH-CRY60-2000-2 120 kW 60 V / 2000 A Crystal Growth: 120 kW, 60 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：120 kW 60 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry50-500-6.html
-- title（48）：NH-CRY50-500-6 25 kW 50 V / 500 A Crystal Growth
-- description（134）：NH-CRY50-500-6 25 kW 50 V / 500 A Crystal Growth: 25 kW, 50 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：25 kW 50 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-500-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-11.html
-- title（55）：NH-CRY400-1000-11 400 V 1000 A vacuum melting rectifier
-- description（151）：NH-CRY400-1000-11 400 V 1000 A vacuum melting rectifier: 400.0 kW, 400.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 1000 A vacuum melting rectifier (NH-CRY400-1000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-9.html
-- title（61）：NH-CRY80-25000-9 80 V 25000 A graphitising furnaces rectifier
-- description（152）：NH-CRY80-25000-9 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
-
-## /products/crystal-growth/nh-cry100-3000-6.html
-- title（55）：NH-CRY100-3000-6 100 V 3000 A sapphire growth rectifier
-- description（151）：NH-CRY100-3000-6 100 V 3000 A sapphire growth rectifier: 300.0 kW, 100.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 3000 A sapphire growth rectifier (NH-CRY100-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/page-7.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.7 | Nenghua
-- description（158）：Page 7. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 7
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-7.html
+## /solutions/anodizing/
+- title（57）：Aluminium anodising power supply solution - Nenghua Power
+- description（165）：Aluminium anodising: current density 1.2–1.8 A/dm², bath and cell voltage mapped to power supply configuration, with a worked sizing example and acceptance criteria.
+- h1：Aluminium anodising: process window and power configuration
+- canonical：https://zhengliu.nhpwr.com/en/solutions/anodizing
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2008；图片：51
+- 词数：742；图片：3
 
-## /products/crystal-growth/nh-cry100-1000-9.html
-- title（53）：NH-CRY100-1000-9 100 kW 100 V / 1000 A Crystal Growth
-- description（142）：NH-CRY100-1000-9 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-17.html
-- title（54）：NH-CRY100-20000-17 100 V 20000 A graphitising furnaces
-- description（156）：NH-CRY100-20000-17 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry80-8000-8.html
-- title（57）：NH-CRY80-8000-8 80 V 8000 A hot-press sintering rectifier
-- description（152）：NH-CRY80-8000-8 80 V 8000 A hot-press sintering rectifier: 640.0 kW, 80.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 8000 A hot-press sintering rectifier (NH-CRY80-8000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-8000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/crystal-growth/nh-cry600-200-3.html
-- title（51）：NH-CRY600-200-3 120 kW 600 V / 200 A Crystal Growth
-- description（139）：NH-CRY600-200-3 120 kW 600 V / 200 A Crystal Growth: 120 kW, 600 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：120 kW 600 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-5.html
-- title（54）：NH-CRY400-3000-5 1200 kW 400 V / 3000 A Crystal Growth
-- description（145）：NH-CRY400-3000-5 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1200 kW 400 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-2.html
-- title（54）：NH-CRY400-3000-2 1200 kW 400 V / 3000 A Crystal Growth
-- description（145）：NH-CRY400-3000-2 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1200 kW 400 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry200-1000-9.html
-- title（54）：NH-CRY200-1000-9 200 V 1000 A vacuum melting rectifier
-- description（150）：NH-CRY200-1000-9 200 V 1000 A vacuum melting rectifier: 200.0 kW, 200.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 V 1000 A vacuum melting rectifier (NH-CRY200-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-10.html
-- title（54）：NH-CRY100-20000-10 100 V 20000 A graphitising furnaces
-- description（158）：NH-CRY100-20000-10 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-9.html
-- title（53）：NH-CRY40-3000-9 40 V 3000 A crystal growing rectifier
-- description（131）：NH-CRY40-3000-9 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤0.5% (RMS), air-cooled.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1218；图片：6
-
-## /products/crystal-growth/nh-cry80-3000-2.html
-- title（51）：NH-CRY80-3000-2 240 kW 80 V / 3000 A Crystal Growth
-- description（140）：NH-CRY80-3000-2 240 kW 80 V / 3000 A Crystal Growth: 240 kW, 80 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：240 kW 80 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-14.html
-- title（54）：NH-CRY40-3000-14 40 V 3000 A crystal growing rectifier
-- description（144）：NH-CRY40-3000-14 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry60-20000-3.html
-- title（55）：NH-CRY60-20000-3 60 V 20000 A SiC rod heating rectifier
-- description（152）：NH-CRY60-20000-3 60 V 20000 A SiC rod heating rectifier: 1200.0 kW, 60.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 20000 A SiC rod heating rectifier (NH-CRY60-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-20000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry80-15000-3.html
-- title（55）：NH-CRY80-15000-3 80 V 15000 A SiC rod heating rectifier
-- description（152）：NH-CRY80-15000-3 80 V 15000 A SiC rod heating rectifier: 1200.0 kW, 80.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 15000 A SiC rod heating rectifier (NH-CRY80-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-15000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-6.html
-- title（53）：NH-CRY40-3000-6 40 V 3000 A crystal growing rectifier
-- description（141）：NH-CRY40-3000-6 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry400-3000.html
-- title（52）：NH-CRY400-3000 1200 kW 400 V / 3000 A Crystal Growth
-- description（143）：NH-CRY400-3000 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1200 kW 400 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
-
-## /products/crystal-growth/nh-cry200-2000-2.html
-- title（53）：NH-CRY200-2000-2 400 kW 200 V / 2000 A Crystal Growth
-- description（143）：NH-CRY200-2000-2 400 kW 200 V / 2000 A Crystal Growth: 400 kW, 200 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 kW 200 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry40-25000-3.html
-- title（55）：NH-CRY40-25000-3 40 V 25000 A SiC rod heating rectifier
-- description（152）：NH-CRY40-25000-3 40 V 25000 A SiC rod heating rectifier: 1000.0 kW, 40.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 V 25000 A SiC rod heating rectifier (NH-CRY40-25000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
-
-## /products/crystal-growth/nh-cry100-15000-2.html
-- title（56）：NH-CRY100-15000-2 1500 kW 100 V / 15000 A Crystal Growth
-- description（148）：NH-CRY100-15000-2 1500 kW 100 V / 15000 A Crystal Growth: 1500 kW, 100 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1500 kW 100 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-15000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-15000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
-
-## /products/crystal-growth/nh-cry100-25000-2.html
-- title（57）：NH-CRY100-25000-2 100 V 25000 A SiC rod heating rectifier
-- description（155）：NH-CRY100-25000-2 100 V 25000 A SiC rod heating rectifier: 2500.0 kW, 100.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 25000 A SiC rod heating rectifier (NH-CRY100-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
-
-## /products/crystal-growth/nh-cry20-2000.html
-- title（48）：NH-CRY20-2000 40 kW 20 V / 2000 A Crystal Growth
-- description（135）：NH-CRY20-2000 40 kW 20 V / 2000 A Crystal Growth: 40 kW, 20 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 kW 20 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry400-150-7.html
-- title（56）：NH-CRY400-150-7 400 V 150 A resistance heating rectifier
-- description（143）：NH-CRY400-150-7 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/crystal-growth/nh-cry50-20000-2.html
-- title（54）：NH-CRY50-20000-2 1000 kW 50 V / 20000 A Crystal Growth
-- description（145）：NH-CRY50-20000-2 1000 kW 50 V / 20000 A Crystal Growth: 1000 kW, 50 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1000 kW 50 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-10.html
-- title（60）：NH-CRY10-2000-10 10 V 2000 A graphitising furnaces rectifier
-- description（153）：NH-CRY10-2000-10 10 V 2000 A graphitising furnaces rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：10 V 2000 A graphitising furnaces rectifier (NH-CRY10-2000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-11.html
-- title（58）：NH-CRY100-5000-11 100 V 5000 A poly-Si reduction rectifier
-- description（154）：NH-CRY100-5000-11 100 V 5000 A poly-Si reduction rectifier: 500.0 kW, 100.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 5000 A poly-Si reduction rectifier (NH-CRY100-5000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-14.html
-- title（62）：NH-CRY60-30000-14 60 V 30000 A graphitising furnaces rectifier
-- description（153）：NH-CRY60-30000-14 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-8.html
-- title（54）：NH-CRY400-3000-8 400 V 3000 A mono-Si growth rectifier
-- description（151）：NH-CRY400-3000-8 400 V 3000 A mono-Si growth rectifier: 1200.0 kW, 400.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 3000 A mono-Si growth rectifier (NH-CRY400-3000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry50-500-5.html
-- title（48）：NH-CRY50-500-5 25 kW 50 V / 500 A Crystal Growth
-- description（134）：NH-CRY50-500-5 25 kW 50 V / 500 A Crystal Growth: 25 kW, 50 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：25 kW 50 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-500-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/crystal-growth/nh-cry30-2000-8.html
-- title（55）：NH-CRY30-2000-8 30 V 2000 A poly-Si reduction rectifier
-- description（148）：NH-CRY30-2000-8 30 V 2000 A poly-Si reduction rectifier: 60.0 kW, 30.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：30 V 2000 A poly-Si reduction rectifier (NH-CRY30-2000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/crystal-growth/nh-cry600-3000.html
-- title（52）：NH-CRY600-3000 1800 kW 600 V / 3000 A Crystal Growth
-- description（143）：NH-CRY600-3000 1800 kW 600 V / 3000 A Crystal Growth: 1800 kW, 600 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1800 kW 600 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-16.html
-- title（56）：NH-CRY100-1000-16 100 V 1000 A SiC rod heating rectifier
-- description（151）：NH-CRY100-1000-16 100 V 1000 A SiC rod heating rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 1000 A SiC rod heating rectifier (NH-CRY100-1000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
-
-## /products/crystal-growth/nh-cry350-200-10.html
-- title（57）：NH-CRY350-200-10 350 V 200 A resistance heating rectifier
-- description（144）：NH-CRY350-200-10 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/crystal-growth/nh-cry30-200-3.html
-- title（47）：NH-CRY30-200-3 6 kW 30 V / 200 A Crystal Growth
-- description（132）：NH-CRY30-200-3 6 kW 30 V / 200 A Crystal Growth: 6 kW, 30 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：6 kW 30 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1251；图片：6
-
-## /products/crystal-growth/nh-cry400-5000-2.html
-- title（54）：NH-CRY400-5000-2 2000 kW 400 V / 5000 A Crystal Growth
-- description（145）：NH-CRY400-5000-2 2000 kW 400 V / 5000 A Crystal Growth: 2000 kW, 400 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：2000 kW 400 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-15.html
-- title（55）：NH-CRY100-1000-15 100 V 1000 A vacuum melting rectifier
-- description（150）：NH-CRY100-1000-15 100 V 1000 A vacuum melting rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 1000 A vacuum melting rectifier (NH-CRY100-1000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry1000-200.html
-- title（51）：NH-CRY1000-200 200 kW 1000 V / 200 A Crystal Growth
-- description（141）：NH-CRY1000-200 200 kW 1000 V / 200 A Crystal Growth: 200 kW, 1000 V, 200 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 kW 1000 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/crystal-growth/nh-cry10-5000.html
-- title（48）：NH-CRY10-5000 50 kW 10 V / 5000 A Crystal Growth
-- description（135）：NH-CRY10-5000 50 kW 10 V / 5000 A Crystal Growth: 50 kW, 10 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 kW 10 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-11.html
-- title（56）：NH-CRY100-1000-11 100 V 1000 A sapphire growth rectifier
-- description（151）：NH-CRY100-1000-11 100 V 1000 A sapphire growth rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 1000 A sapphire growth rectifier (NH-CRY100-1000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry80-8000-5.html
-- title（54）：NH-CRY80-8000-5 80 V 8000 A vacuum sintering rectifier
-- description（149）：NH-CRY80-8000-5 80 V 8000 A vacuum sintering rectifier: 640.0 kW, 80.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 8000 A vacuum sintering rectifier (NH-CRY80-8000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-8000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry10-20000-4.html
-- title（59）：NH-CRY10-20000-4 10 V 20000 A hot-press sintering rectifier
-- description（155）：NH-CRY10-20000-4 10 V 20000 A hot-press sintering rectifier: 200.0 kW, 10.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：10 V 20000 A hot-press sintering rectifier (NH-CRY10-20000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-20000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/crystal-growth/nh-cry350-200-5.html
-- title（56）：NH-CRY350-200-5 350 V 200 A resistance heating rectifier
-- description（143）：NH-CRY350-200-5 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
-
-## /products/crystal-growth/nh-cry400-150-9.html
-- title（56）：NH-CRY400-150-9 400 V 150 A resistance heating rectifier
-- description（145）：NH-CRY400-150-9 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
-
-## /products/crystal-growth/nh-cry350-200-3.html
-- title（56）：NH-CRY350-200-3 350 V 200 A resistance heating rectifier
-- description（143）：NH-CRY350-200-3 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-13.html
-- title（62）：NH-CRY60-30000-13 60 V 30000 A graphitising furnaces rectifier
-- description（153）：NH-CRY60-30000-13 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1228；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-2.html
-- title（50）：NH-CRY30-3000-2 90 kW 30 V / 3000 A Crystal Growth
-- description（137）：NH-CRY30-3000-2 90 kW 30 V / 3000 A Crystal Growth: 90 kW, 30 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：90 kW 30 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/crystal-growth/nh-cry600-200.html
-- title（49）：NH-CRY600-200 120 kW 600 V / 200 A Crystal Growth
-- description（137）：NH-CRY600-200 120 kW 600 V / 200 A Crystal Growth: 120 kW, 600 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：120 kW 600 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry20-5000-6.html
-- title（54）：NH-CRY20-5000-6 20 V 5000 A vacuum sintering rectifier
-- description（148）：NH-CRY20-5000-6 20 V 5000 A vacuum sintering rectifier: 100.0 kW, 20.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 V 5000 A vacuum sintering rectifier (NH-CRY20-5000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-17.html
-- title（54）：NH-CRY50-3000-17 50 V 3000 A SiC rod heating rectifier
-- description（148）：NH-CRY50-3000-17 50 V 3000 A SiC rod heating rectifier: 150.0 kW, 50.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：50 V 3000 A SiC rod heating rectifier (NH-CRY50-3000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry20-5000-4.html
-- title（53）：NH-CRY20-5000-4 20 V 5000 A SiC rod heating rectifier
-- description（147）：NH-CRY20-5000-4 20 V 5000 A SiC rod heating rectifier: 100.0 kW, 20.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：20 V 5000 A SiC rod heating rectifier (NH-CRY20-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-6.html
-- title（51）：NH-CRY50-3000-6 150 kW 50 V / 3000 A Crystal Growth
-- description（139）：NH-CRY50-3000-6 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry40-5000.html
-- title（49）：NH-CRY40-5000 200 kW 40 V / 5000 A Crystal Growth
-- description（138）：NH-CRY40-5000 200 kW 40 V / 5000 A Crystal Growth: 200 kW, 40 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 kW 40 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/crystal-growth/nh-cry20-5000-2.html
-- title（51）：NH-CRY20-5000-2 100 kW 20 V / 5000 A Crystal Growth
-- description（139）：NH-CRY20-5000-2 100 kW 20 V / 5000 A Crystal Growth: 100 kW, 20 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 kW 20 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/page-3.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.3 | Nenghua
-- description（158）：Page 3. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 3
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-3.html
+## /solutions/hardware-plating/
+- title（61）：Hardware electroplating power supply solution - Nenghua Power
+- description（111）：Hardware electroplating: current density 2–60 A/dm², bath and cell voltage mapped to power supply configuration
+- h1：Hardware electroplating: process window and power configuration
+- canonical：https://zhengliu.nhpwr.com/en/solutions/hardware-plating
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2008；图片：51
-
-## /products/crystal-growth/nh-cry600-100-6.html
-- title（53）：NH-CRY600-100-6 600 V 100 A sapphire growth rectifier
-- description（146）：NH-CRY600-100-6 600 V 100 A sapphire growth rectifier: 60.0 kW, 600.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 V 100 A sapphire growth rectifier (NH-CRY600-100-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-100-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry10-5000-5.html
-- title（59）：NH-CRY10-5000-5 10 V 5000 A graphitising furnaces rectifier
-- description（152）：NH-CRY10-5000-5 10 V 5000 A graphitising furnaces rectifier: 50.0 kW, 10.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：10 V 5000 A graphitising furnaces rectifier (NH-CRY10-5000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-9.html
-- title（54）：NH-CRY10-2000-9 10 V 2000 A vacuum sintering rectifier
-- description（147）：NH-CRY10-2000-9 10 V 2000 A vacuum sintering rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：10 V 2000 A vacuum sintering rectifier (NH-CRY10-2000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1221；图片：6
-
-## /products/crystal-growth/nh-cry60-20000.html
-- title（52）：NH-CRY60-20000 1200 kW 60 V / 20000 A Crystal Growth
-- description（143）：NH-CRY60-20000 1200 kW 60 V / 20000 A Crystal Growth: 1200 kW, 60 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1200 kW 60 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/crystal-growth/nh-cry50-100.html
-- title（45）：NH-CRY50-100 5 kW 50 V / 100 A Crystal Growth
-- description（130）：NH-CRY50-100 5 kW 50 V / 100 A Crystal Growth: 5 kW, 50 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：5 kW 50 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-6.html
-- title（54）：NH-CRY400-3000-6 400 V 3000 A mono-Si growth rectifier
-- description（151）：NH-CRY400-3000-6 400 V 3000 A mono-Si growth rectifier: 1200.0 kW, 400.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 V 3000 A mono-Si growth rectifier (NH-CRY400-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/crystal-growth/nh-cry40-10.html
-- title（45）：NH-CRY40-10 0.4 kW 40 V / 10 A Crystal Growth
-- description（131）：NH-CRY40-10 0.4 kW 40 V / 10 A Crystal Growth: 0.4 kW, 40 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：0.4 kW 40 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
-
-## /products/crystal-growth/nh-cry10-8000.html
-- title（48）：NH-CRY10-8000 80 kW 10 V / 8000 A Crystal Growth
-- description（135）：NH-CRY10-8000 80 kW 10 V / 8000 A Crystal Growth: 80 kW, 10 V, 8000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 kW 10 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-17.html
-- title（57）：NH-CRY100-1000-17 100 V 1000 A graphite heating rectifier
-- description（152）：NH-CRY100-1000-17 100 V 1000 A graphite heating rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 1000 A graphite heating rectifier (NH-CRY100-1000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry80-100-3.html
-- title（47）：NH-CRY80-100-3 8 kW 80 V / 100 A Crystal Growth
-- description（132）：NH-CRY80-100-3 8 kW 80 V / 100 A Crystal Growth: 8 kW, 80 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：8 kW 80 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-100-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
-
-## /products/crystal-growth/nh-cry50-25000-2.html
-- title（54）：NH-CRY50-25000-2 1250 kW 50 V / 25000 A Crystal Growth
-- description（145）：NH-CRY50-25000-2 1250 kW 50 V / 25000 A Crystal Growth: 1250 kW, 50 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：1250 kW 50 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/crystal-growth/nh-cry50-8000.html
-- title（49）：NH-CRY50-8000 400 kW 50 V / 8000 A Crystal Growth
-- description（138）：NH-CRY50-8000 400 kW 50 V / 8000 A Crystal Growth: 400 kW, 50 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 kW 50 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers - Nenghua Power
-- description（158）：Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by power and
-- h1：Crystal Growth &amp; High-Temperature Rectifiers
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：2001；图片：51
-
-## /products/crystal-growth/nh-cry1000-100-6.html
-- title（53）：NH-CRY1000-100-6 100 kW 1000 V / 100 A Crystal Growth
-- description（142）：NH-CRY1000-100-6 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
-
-## /products/crystal-growth/nh-cry60-15000-2.html
-- title（53）：NH-CRY60-15000-2 900 kW 60 V / 15000 A Crystal Growth
-- description（143）：NH-CRY60-15000-2 900 kW 60 V / 15000 A Crystal Growth: 900 kW, 60 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：900 kW 60 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-15000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry20-2000-2.html
-- title（50）：NH-CRY20-2000-2 40 kW 20 V / 2000 A Crystal Growth
-- description（137）：NH-CRY20-2000-2 40 kW 20 V / 2000 A Crystal Growth: 40 kW, 20 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：40 kW 20 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-8.html
-- title（57）：NH-CRY30-3000-8 30 V 3000 A hot-press sintering rectifier
-- description（152）：NH-CRY30-3000-8 30 V 3000 A hot-press sintering rectifier: 90.0 kW, 30.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：30 V 3000 A hot-press sintering rectifier (NH-CRY30-3000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-18.html
-- title（54）：NH-CRY100-20000-18 100 V 20000 A graphitising furnaces
-- description（158）：NH-CRY100-20000-18 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, water-cooled.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-5.html
-- title（57）：NH-CRY60-1000-5 60 V 1000 A hot-press sintering rectifier
-- description（150）：NH-CRY60-1000-5 60 V 1000 A hot-press sintering rectifier: 60.0 kW, 60.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 1000 A hot-press sintering rectifier (NH-CRY60-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-3.html
-- title（50）：NH-CRY60-1000-3 60 kW 60 V / 1000 A Crystal Growth
-- description（137）：NH-CRY60-1000-3 60 kW 60 V / 1000 A Crystal Growth: 60 kW, 60 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 kW 60 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/crystal-growth/nh-cry200-100-8.html
-- title（53）：NH-CRY200-100-8 200 V 100 A sapphire growth rectifier
-- description（146）：NH-CRY200-100-8 200 V 100 A sapphire growth rectifier: 20.0 kW, 200.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：200 V 100 A sapphire growth rectifier (NH-CRY200-100-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-3.html
-- title（50）：NH-CRY30-3000-3 90 kW 30 V / 3000 A Crystal Growth
-- description（137）：NH-CRY30-3000-3 90 kW 30 V / 3000 A Crystal Growth: 90 kW, 30 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：90 kW 30 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/crystal-growth/nh-cry60-10000-4.html
-- title（56）：NH-CRY60-10000-4 60 V 10000 A vacuum sintering rectifier
-- description（152）：NH-CRY60-10000-4 60 V 10000 A vacuum sintering rectifier: 600.0 kW, 60.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 10000 A vacuum sintering rectifier (NH-CRY60-10000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/crystal-growth/nh-cry80-200-11.html
-- title（47）：NH-CRY80-200-11 80 V 200 A SiC growth rectifier
-- description（139）：NH-CRY80-200-11 80 V 200 A SiC growth rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：80 V 200 A SiC growth rectifier (NH-CRY80-200-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1224；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-7.html
-- title（53）：NH-CRY400-1000-7 400 kW 400 V / 1000 A Crystal Growth
-- description（143）：NH-CRY400-1000-7 400 kW 400 V / 1000 A Crystal Growth: 400 kW, 400 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：400 kW 400 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry600-1000-4.html
-- title（53）：NH-CRY600-1000-4 600 kW 600 V / 1000 A Crystal Growth
-- description（143）：NH-CRY600-1000-4 600 kW 600 V / 1000 A Crystal Growth: 600 kW, 600 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 kW 600 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-1000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/crystal-growth/nh-cry60-2000.html
-- title（49）：NH-CRY60-2000 120 kW 60 V / 2000 A Crystal Growth
-- description（137）：NH-CRY60-2000 120 kW 60 V / 2000 A Crystal Growth: 120 kW, 60 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：120 kW 60 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-2.html
-- title（51）：NH-CRY30-5000-2 150 kW 30 V / 5000 A Crystal Growth
-- description（139）：NH-CRY30-5000-2 150 kW 30 V / 5000 A Crystal Growth: 150 kW, 30 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：150 kW 30 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1257；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-5.html
-- title（53）：NH-CRY100-20000-5 100 V 20000 A graphitising furnaces
-- description（155）：NH-CRY100-20000-5 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
-
-## /products/crystal-growth/nh-cry600-1000-2.html
-- title（53）：NH-CRY600-1000-2 600 kW 600 V / 1000 A Crystal Growth
-- description（143）：NH-CRY600-1000-2 600 kW 600 V / 1000 A Crystal Growth: 600 kW, 600 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：600 kW 600 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/crystal-growth/nh-cry60-15000-5.html
-- title（61）：NH-CRY60-15000-5 60 V 15000 A graphitising furnaces rectifier
-- description（157）：NH-CRY60-15000-5 60 V 15000 A graphitising furnaces rectifier: 900.0 kW, 60.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air-cooled.
-- h1：60 V 15000 A graphitising furnaces rectifier (NH-CRY60-15000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
-
-## /products/research-test/nh-rsc1000-2a-2.html
-- title（47）：NH-RSC1000-2A-2 1000 V 2 A hipot sets rectifier
-- description（149）：NH-RSC1000-2A-2 1000 V 2 A hipot sets rectifier: 2.0 kW, 1000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 2 A hipot sets rectifier (NH-RSC1000-2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc10000-0p05a-2.html
-- title（57）：NH-RSC10000-0.05A-2 10000 V 0.05 A accelerators rectifier
-- description（150）：NH-RSC10000-0.05A-2 10000 V 0.05 A accelerators rectifier: 0.5 kW, 10000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：10000 V 0.05 A accelerators rectifier (NH-RSC10000-0.05A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p05a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/research-test/nh-rsc80000-0p01a.html
-- title（53）：NH-RSC80000-0.01A 80000 V 0.01 A SC magnets rectifier
-- description（157）：NH-RSC80000-0.01A 80000 V 0.01 A SC magnets rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：80000 V 0.01 A SC magnets rectifier (NH-RSC80000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
-
-## /products/research-test/nh-rsc50000-1a.html
-- title（52）：NH-RSC50000-1A 50000 V 1 A fusion supplies rectifier
-- description（156）：NH-RSC50000-1A 50000 V 1 A fusion supplies rectifier: 50.0 kW, 50000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50000 V 1 A fusion supplies rectifier (NH-RSC50000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
-
-## /products/research-test/nh-rsc30000-0p2a-2.html
-- title（54）：NH-RSC30000-0.2A-2 30000 V 0.2 A xenon lamps rectifier
-- description（157）：NH-RSC30000-0.2A-2 30000 V 0.2 A xenon lamps rectifier: 6.0 kW, 30000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30000 V 0.2 A xenon lamps rectifier (NH-RSC30000-0.2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc100000-20ma.html
-- title（60）：NH-RSC100000-20mA 2 kW 100000 V / 0.02 A Research &amp; Test
-- description（161）：NH-RSC100000-20mA 2 kW 100000 V / 0.02 A Research &amp; Test: 2 kW, 100000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2 kW 100000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC100000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1260；图片：6
-
-## /products/research-test/nh-rsc1000-20ma-2.html
-- title（61）：NH-RSC1000-20mA-2 0.02 kW 1000 V / 0.02 A Research &amp; Test
-- description（152）：NH-RSC1000-20mA-2 0.02 kW 1000 V / 0.02 A Research &amp; Test: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.02 kW 1000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC1000-20mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-20ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/research-test/nh-rsc1000-2000ma.html
-- title（66）：NH-RSC1000-2000mA 2 kW 1000 V / 2 A Research &amp; Test Rectifiers
-- description（162）：NH-RSC1000-2000mA 2 kW 1000 V / 2 A Research &amp; Test Rectifiers: 2 kW, 1000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2 kW 1000 V / 2 A Research &amp; Test Rectifiers (NH-RSC1000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
-
-## /products/research-test/nh-rsc20000-200ma.html
-- title（58）：NH-RSC20000-200mA 4 kW 20000 V / 0.2 A Research &amp; Test
-- description（157）：NH-RSC20000-200mA 4 kW 20000 V / 0.2 A Research &amp; Test: 4 kW, 20000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：4 kW 20000 V / 0.2 A Research &amp; Test Rectifiers (NH-RSC20000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/research-test/nh-rsc50000-1a-2.html
-- title（51）：NH-RSC50000-1A-2 50000 V 1 A lab supplies rectifier
-- description（155）：NH-RSC50000-1A-2 50000 V 1 A lab supplies rectifier: 50.0 kW, 50000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50000 V 1 A lab supplies rectifier (NH-RSC50000-1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/research-test/nh-rsc30000-1a-2.html
-- title（51）：NH-RSC30000-1A-2 30000 V 1 A accelerators rectifier
-- description（155）：NH-RSC30000-1A-2 30000 V 1 A accelerators rectifier: 30.0 kW, 30000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30000 V 1 A accelerators rectifier (NH-RSC30000-1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/research-test/nh-rsc150000-0p5a.html
-- title（53）：NH-RSC150000-0.5A 150000 V 0.5 A hipot sets rectifier
-- description（158）：NH-RSC150000-0.5A 150000 V 0.5 A hipot sets rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：150000 V 0.5 A hipot sets rectifier (NH-RSC150000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc1000-10.html
-- title（64）：NH-RSC1000-10 10 kW 1000 V / 10 A Research &amp; Test Rectifiers
-- description（162）：NH-RSC1000-10 10 kW 1000 V / 10 A Research &amp; Test Rectifiers: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10 kW 1000 V / 10 A Research &amp; Test Rectifiers (NH-RSC1000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
-
-## /products/research-test/nh-rsc200000-200ma.html
-- title（61）：NH-RSC200000-200mA 40 kW 200000 V / 0.2 A Research &amp; Test
-- description（162）：NH-RSC200000-200mA 40 kW 200000 V / 0.2 A Research &amp; Test: 40 kW, 200000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：40 kW 200000 V / 0.2 A Research &amp; Test Rectifiers (NH-RSC200000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
-
-## /products/research-test/nh-rsc20000-0p05a-3.html
-- title（56）：NH-RSC20000-0.05A-3 20000 V 0.05 A xenon lamps rectifier
-- description（149）：NH-RSC20000-0.05A-3 20000 V 0.05 A xenon lamps rectifier: 1.0 kW, 20000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：20000 V 0.05 A xenon lamps rectifier (NH-RSC20000-0.05A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p05a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc5000-0p02a-3.html
-- title（53）：NH-RSC5000-0.02A-3 5000 V 0.02 A cable test rectifier
-- description（156）：NH-RSC5000-0.02A-3 5000 V 0.02 A cable test rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5000 V 0.02 A cable test rectifier (NH-RSC5000-0.02A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p02a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc60-50-14.html
-- title（51）：NH-RSC60-50-14 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-14 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc10000-0p1a.html
-- title（52）：NH-RSC10000-0.1A 10000 V 0.1 A xenon lamps rectifier
-- description（155）：NH-RSC10000-0.1A 10000 V 0.1 A xenon lamps rectifier: 1.0 kW, 10000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 0.1 A xenon lamps rectifier (NH-RSC10000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
-
-## /products/research-test/nh-rsc3000-20ma.html
-- title（59）：NH-RSC3000-20mA 0.06 kW 3000 V / 0.02 A Research &amp; Test
-- description（161）：NH-RSC3000-20mA 0.06 kW 3000 V / 0.02 A Research &amp; Test: 0.06 kW, 3000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.06 kW 3000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC3000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
-
-## /products/research-test/nh-rsc60-50-22.html
-- title（51）：NH-RSC60-50-22 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-22 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc50000-0p2a-2.html
-- title（58）：NH-RSC50000-0.2A-2 50000 V 0.2 A fusion supplies rectifier
-- description（151）：NH-RSC50000-0.2A-2 50000 V 0.2 A fusion supplies rectifier: 10.0 kW, 50000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：50000 V 0.2 A fusion supplies rectifier (NH-RSC50000-0.2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
-
-## /products/research-test/nh-rsc20000-3a-4.html
-- title（51）：NH-RSC20000-3A-4 20000 V 3 A lab supplies rectifier
-- description（150）：NH-RSC20000-3A-4 20000 V 3 A lab supplies rectifier: 60.0 kW, 20000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
-- h1：20000 V 3 A lab supplies rectifier (NH-RSC20000-3A-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3a-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc30000-0p1a.html
-- title（53）：NH-RSC30000-0.1A 30000 V 0.1 A lab supplies rectifier
-- description（158）：NH-RSC30000-0.1A 30000 V 0.1 A lab supplies rectifier: 3.0 kW, 30000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, water-cooled.
-- h1：30000 V 0.1 A lab supplies rectifier (NH-RSC30000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc80000-0p2a.html
-- title（53）：NH-RSC80000-0.2A 80000 V 0.2 A accelerators rectifier
-- description（157）：NH-RSC80000-0.2A 80000 V 0.2 A accelerators rectifier: 16.0 kW, 80000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：80000 V 0.2 A accelerators rectifier (NH-RSC80000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc50000-0p05a-2.html
-- title（57）：NH-RSC50000-0.05A-2 50000 V 0.05 A accelerators rectifier
-- description（150）：NH-RSC50000-0.05A-2 50000 V 0.05 A accelerators rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：50000 V 0.05 A accelerators rectifier (NH-RSC50000-0.05A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p05a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
-
-## /products/research-test/nh-rsc3000-10.html
-- title（64）：NH-RSC3000-10 30 kW 3000 V / 10 A Research &amp; Test Rectifiers
-- description（162）：NH-RSC3000-10 30 kW 3000 V / 10 A Research &amp; Test Rectifiers: 30 kW, 3000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 kW 3000 V / 10 A Research &amp; Test Rectifiers (NH-RSC3000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1263；图片：6
-
-## /products/research-test/nh-rsc1000-0p5a-2.html
-- title（52）：NH-RSC1000-0.5A-2 1000 V 0.5 A xenon lamps rectifier
-- description（154）：NH-RSC1000-0.5A-2 1000 V 0.5 A xenon lamps rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 0.5 A xenon lamps rectifier (NH-RSC1000-0.5A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p5a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
-
-## /products/research-test/nh-rsc5000-0p02a.html
-- title（51）：NH-RSC5000-0.02A 5000 V 0.02 A cable test rectifier
-- description（154）：NH-RSC5000-0.02A 5000 V 0.02 A cable test rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5000 V 0.02 A cable test rectifier (NH-RSC5000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/research-test/nh-rsc20000-5a.html
-- title（47）：NH-RSC20000-5A 20000 V 5 A cable test rectifier
-- description（152）：NH-RSC20000-5A 20000 V 5 A cable test rectifier: 100.0 kW, 20000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20000 V 5 A cable test rectifier (NH-RSC20000-5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc10000-10-3.html
-- title（58）：NH-RSC10000-10-3 100 kW 10000 V / 10 A Research &amp; Test
-- description（158）：NH-RSC10000-10-3 100 kW 10000 V / 10 A Research &amp; Test: 100 kW, 10000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：100 kW 10000 V / 10 A Research &amp; Test Rectifiers (NH-RSC10000-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1271；图片：6
-
-## /products/research-test/nh-rsc100000-10.html
-- title（59）：NH-RSC100000-10 1000 kW 100000 V / 10 A Research &amp; Test
-- description（161）：NH-RSC100000-10 1000 kW 100000 V / 10 A Research &amp; Test: 1000 kW, 100000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 kW 100000 V / 10 A Research &amp; Test Rectifiers (NH-RSC100000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
-
-## /products/research-test/nh-rsc10000-1a-2.html
-- title（49）：NH-RSC10000-1A-2 10000 V 1 A cable test rectifier
-- description（153）：NH-RSC10000-1A-2 10000 V 1 A cable test rectifier: 10.0 kW, 10000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 1 A cable test rectifier (NH-RSC10000-1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/research-test/nh-rsc5000-3000ma-2.html
-- title（58）：NH-RSC5000-3000mA-2 15 kW 5000 V / 3 A Research &amp; Test
-- description（155）：NH-RSC5000-3000mA-2 15 kW 5000 V / 3 A Research &amp; Test: 15 kW, 5000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：15 kW 5000 V / 3 A Research &amp; Test Rectifiers (NH-RSC5000-3000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-3000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1273；图片：6
-
-## /products/research-test/nh-rsc200000-100ma.html
-- title（61）：NH-RSC200000-100mA 20 kW 200000 V / 0.1 A Research &amp; Test
-- description（162）：NH-RSC200000-100mA 20 kW 200000 V / 0.1 A Research &amp; Test: 20 kW, 200000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20 kW 200000 V / 0.1 A Research &amp; Test Rectifiers (NH-RSC200000-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/research-test/nh-rsc150000-0p01a.html
-- title（57）：NH-RSC150000-0.01A 150000 V 0.01 A accelerators rectifier
-- description（151）：NH-RSC150000-0.01A 150000 V 0.01 A accelerators rectifier: 1.5 kW, 150000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：150000 V 0.01 A accelerators rectifier (NH-RSC150000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
-
-## /products/research-test/nh-rsc60-50-27.html
-- title（51）：NH-RSC60-50-27 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-27 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-27)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-27.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc20000-0p1a-3.html
-- title（55）：NH-RSC20000-0.1A-3 20000 V 0.1 A lab supplies rectifier
-- description（158）：NH-RSC20000-0.1A-3 20000 V 0.1 A lab supplies rectifier: 2.0 kW, 20000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20000 V 0.1 A lab supplies rectifier (NH-RSC20000-0.1A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p1a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
-
-## /products/research-test/nh-rsc50000-2a-3.html
-- title（49）：NH-RSC50000-2A-3 50000 V 2 A hipot sets rectifier
-- description（149）：NH-RSC50000-2A-3 50000 V 2 A hipot sets rectifier: 100.0 kW, 50000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
-- h1：50000 V 2 A hipot sets rectifier (NH-RSC50000-2A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-2a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
-
-## /products/research-test/nh-rsc20000-500ma-2.html
-- title（61）：NH-RSC20000-500mA-2 10 kW 20000 V / 0.5 A Research &amp; Test
-- description（161）：NH-RSC20000-500mA-2 10 kW 20000 V / 0.5 A Research &amp; Test: 10 kW, 20000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10 kW 20000 V / 0.5 A Research &amp; Test Rectifiers (NH-RSC20000-500mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-500ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
-
-## /products/research-test/nh-rsc100-800.html
-- title（39）：NH-RSC100-800 100 V 800 A EDM rectifier
-- description（143）：NH-RSC100-800 100 V 800 A EDM rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：100 V 800 A EDM rectifier (NH-RSC100-800)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1226；图片：6
-
-## /products/research-test/nh-rsc50000-2000ma.html
-- title（59）：NH-RSC50000-2000mA 100 kW 50000 V / 2 A Research &amp; Test
-- description（158）：NH-RSC50000-2000mA 100 kW 50000 V / 2 A Research &amp; Test: 100 kW, 50000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：100 kW 50000 V / 2 A Research &amp; Test Rectifiers (NH-RSC50000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
-
-## /products/research-test/nh-rsc400-300.html
-- title（39）：NH-RSC400-300 400 V 300 A EDM rectifier
-- description（144）：NH-RSC400-300 400 V 300 A EDM rectifier: 120.0 kW, 400.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：400 V 300 A EDM rectifier (NH-RSC400-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc400-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
-
-## /products/research-test/nh-rsc100000-0p01a-2.html
-- title（59）：NH-RSC100000-0.01A-2 100000 V 0.01 A accelerators rectifier
-- description（153）：NH-RSC100000-0.01A-2 100000 V 0.01 A accelerators rectifier: 1.0 kW, 100000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100000 V 0.01 A accelerators rectifier (NH-RSC100000-0.01A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p01a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/research-test/nh-rsc1500-100ma.html
-- title（59）：NH-RSC1500-100mA 0.15 kW 1500 V / 0.1 A Research &amp; Test
-- description（160）：NH-RSC1500-100mA 0.15 kW 1500 V / 0.1 A Research &amp; Test: 0.15 kW, 1500 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.15 kW 1500 V / 0.1 A Research &amp; Test Rectifiers (NH-RSC1500-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/research-test/nh-rsc30000-20ma.html
-- title（60）：NH-RSC30000-20mA 0.6 kW 30000 V / 0.02 A Research &amp; Test
-- description（162）：NH-RSC30000-20mA 0.6 kW 30000 V / 0.02 A Research &amp; Test: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.6 kW 30000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC30000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/research-test/nh-rsc60-50-19.html
-- title（51）：NH-RSC60-50-19 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-19 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/research-test/nh-rsc10000-500ma.html
-- title（58）：NH-RSC10000-500mA 5 kW 10000 V / 0.5 A Research &amp; Test
-- description（157）：NH-RSC10000-500mA 5 kW 10000 V / 0.5 A Research &amp; Test: 5 kW, 10000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5 kW 10000 V / 0.5 A Research &amp; Test Rectifiers (NH-RSC10000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1269；图片：6
-
-## /products/research-test/nh-rsc30-100-4.html
-- title（52）：NH-RSC30-100-4 30 V 100 A lab electrolysis rectifier
-- description（148）：NH-RSC30-100-4 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc100000-0p02a.html
-- title（56）：NH-RSC100000-0.02A 100000 V 0.02 A xenon lamps rectifier
-- description（150）：NH-RSC100000-0.02A 100000 V 0.02 A xenon lamps rectifier: 2.0 kW, 100000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100000 V 0.02 A xenon lamps rectifier (NH-RSC100000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
-
-## /products/research-test/nh-rsc30-100-20.html
-- title（53）：NH-RSC30-100-20 30 V 100 A lab electrolysis rectifier
-- description（149）：NH-RSC30-100-20 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/research-test/nh-rsc30000-10ma.html
-- title（60）：NH-RSC30000-10mA 0.3 kW 30000 V / 0.01 A Research &amp; Test
-- description（162）：NH-RSC30000-10mA 0.3 kW 30000 V / 0.01 A Research &amp; Test: 0.3 kW, 30000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.3 kW 30000 V / 0.01 A Research &amp; Test Rectifiers (NH-RSC30000-10mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-10ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1275；图片：6
-
-## /products/research-test/nh-rsc3000-200ma.html
-- title（58）：NH-RSC3000-200mA 0.6 kW 3000 V / 0.2 A Research &amp; Test
-- description（158）：NH-RSC3000-200mA 0.6 kW 3000 V / 0.2 A Research &amp; Test: 0.6 kW, 3000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.6 kW 3000 V / 0.2 A Research &amp; Test Rectifiers (NH-RSC3000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1270；图片：6
-
-## /products/research-test/page-5.html
-- title（52）：Research &amp; Test Rectifiers — p.5 | Nenghua Power
-- description（157）：Page 5. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
-- h1：Research &amp; Test Rectifiers - page 5
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-5.html
+- 词数：766；图片：3
+
+## /solutions/hydrogen/
+- title（49）：Water electrolysis hydrogen power supply solution
+- description（115）：Water electrolysis hydrogen: current density 2–10 kA/m², bath and cell voltage mapped to power supply configuration
+- h1：Water electrolysis hydrogen: process window and power configuration
+- canonical：https://zhengliu.nhpwr.com/en/solutions/hydrogen
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1696；图片：51
+- 词数：733；图片：3
 
-## /products/research-test/nh-rsc1000-2000ma-2.html
-- title（57）：NH-RSC1000-2000mA-2 2 kW 1000 V / 2 A Research &amp; Test
-- description（153）：NH-RSC1000-2000mA-2 2 kW 1000 V / 2 A Research &amp; Test Rectifiers: 2 kW, 1000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：2 kW 1000 V / 2 A Research &amp; Test Rectifiers (NH-RSC1000-2000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1270；图片：6
-
-## /products/research-test/nh-rsc200000-500ma.html
-- title（62）：NH-RSC200000-500mA 100 kW 200000 V / 0.5 A Research &amp; Test
-- description（153）：NH-RSC200000-500mA 100 kW 200000 V / 0.5 A Research &amp; Test: 100 kW, 200000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100 kW 200000 V / 0.5 A Research &amp; Test Rectifiers (NH-RSC200000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
-
-## /products/research-test/nh-rsc60-50-3.html
-- title（50）：NH-RSC60-50-3 60 V 50 A lab electrolysis rectifier
-- description（145）：NH-RSC60-50-3 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/research-test/page-4.html
-- title（52）：Research &amp; Test Rectifiers — p.4 | Nenghua Power
-- description（157）：Page 4. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
-- h1：Research &amp; Test Rectifiers - page 4
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-4.html
+## /solutions/chlor-alkali/
+- title（47）：Chlor-alkali electrolysis power supply solution
+- description（112）：Chlor-alkali electrolysis: current density 3–6 kA/m², bath and cell voltage mapped to power supply configuration
+- h1：Chlor-alkali electrolysis: process window and power configuration
+- canonical：https://zhengliu.nhpwr.com/en/solutions/chlor-alkali
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1708；图片：51
-
-## /products/research-test/nh-rsc50000-0p2a.html
-- title（53）：NH-RSC50000-0.2A 50000 V 0.2 A lab supplies rectifier
-- description（157）：NH-RSC50000-0.2A 50000 V 0.2 A lab supplies rectifier: 10.0 kW, 50000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50000 V 0.2 A lab supplies rectifier (NH-RSC50000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc20000-0p2a.html
-- title（51）：NH-RSC20000-0.2A 20000 V 0.2 A hipot sets rectifier
-- description（154）：NH-RSC20000-0.2A 20000 V 0.2 A hipot sets rectifier: 4.0 kW, 20000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20000 V 0.2 A hipot sets rectifier (NH-RSC20000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc60-50-10.html
-- title（51）：NH-RSC60-50-10 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-10 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/research-test/nh-rsc30000-10.html
-- title（56）：NH-RSC30000-10 300 kW 30000 V / 10 A Research &amp; Test
-- description（156）：NH-RSC30000-10 300 kW 30000 V / 10 A Research &amp; Test Rectifiers: 300 kW, 30000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：300 kW 30000 V / 10 A Research &amp; Test Rectifiers (NH-RSC30000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1270；图片：6
-
-## /products/research-test/nh-rsc3000-0p2a-2.html
-- title（51）：NH-RSC3000-0.2A-2 3000 V 0.2 A hipot sets rectifier
-- description（153）：NH-RSC3000-0.2A-2 3000 V 0.2 A hipot sets rectifier: 0.6 kW, 3000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：3000 V 0.2 A hipot sets rectifier (NH-RSC3000-0.2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc1500-0p02a-4.html
-- title（55）：NH-RSC1500-0.02A-4 1500 V 0.02 A accelerators rectifier
-- description（148）：NH-RSC1500-0.02A-4 1500 V 0.02 A accelerators rectifier: 0.03 kW, 1500.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1500 V 0.02 A accelerators rectifier (NH-RSC1500-0.02A-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p02a-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc200000-0p01a-5.html
-- title（62）：NH-RSC200000-0.01A-5 200000 V 0.01 A fusion supplies rectifier
-- description（149）：NH-RSC200000-0.01A-5 200000 V 0.01 A fusion supplies rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple.
-- h1：200000 V 0.01 A fusion supplies rectifier (NH-RSC200000-0.01A-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p01a-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc1000-5a.html
-- title（45）：NH-RSC1000-5A 1000 V 5 A cable test rectifier
-- description（147）：NH-RSC1000-5A 1000 V 5 A cable test rectifier: 5.0 kW, 1000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 5 A cable test rectifier (NH-RSC1000-5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
-
-## /products/research-test/nh-rsc1500-10-3.html
-- title（48）：NH-RSC1500-10-3 1500 V 10 A cable test rectifier
-- description（152）：NH-RSC1500-10-3 1500 V 10 A cable test rectifier: 15.0 kW, 1500.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 10 A cable test rectifier (NH-RSC1500-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/research-test/nh-rsc2000-0p1a-2.html
-- title（56）：NH-RSC2000-0.1A-2 2000 V 0.1 A fusion supplies rectifier
-- description（158）：NH-RSC2000-0.1A-2 2000 V 0.1 A fusion supplies rectifier: 0.2 kW, 2000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2000 V 0.1 A fusion supplies rectifier (NH-RSC2000-0.1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/research-test/nh-rsc5000-20ma-3.html
-- title（60）：NH-RSC5000-20mA-3 0.1 kW 5000 V / 0.02 A Research &amp; Test
-- description（161）：NH-RSC5000-20mA-3 0.1 kW 5000 V / 0.02 A Research &amp; Test: 0.1 kW, 5000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.1 kW 5000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC5000-20mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-20ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
-
-## /products/research-test/nh-rsc200-800.html
-- title（39）：NH-RSC200-800 200 V 800 A EDM rectifier
-- description（144）：NH-RSC200-800 200 V 800 A EDM rectifier: 160.0 kW, 200.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：200 V 800 A EDM rectifier (NH-RSC200-800)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/research-test/nh-rsc150000-0p02a.html
-- title（55）：NH-RSC150000-0.02A 150000 V 0.02 A hipot sets rectifier
-- description（149）：NH-RSC150000-0.02A 150000 V 0.02 A hipot sets rectifier: 3.0 kW, 150000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：150000 V 0.02 A hipot sets rectifier (NH-RSC150000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc1500-10.html
-- title（64）：NH-RSC1500-10 15 kW 1500 V / 10 A Research &amp; Test Rectifiers
-- description（162）：NH-RSC1500-10 15 kW 1500 V / 10 A Research &amp; Test Rectifiers: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：15 kW 1500 V / 10 A Research &amp; Test Rectifiers (NH-RSC1500-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1274；图片：6
-
-## /products/research-test/nh-rsc1500-3a-2.html
-- title（49）：NH-RSC1500-3A-2 1500 V 3 A lab supplies rectifier
-- description（151）：NH-RSC1500-3A-2 1500 V 3 A lab supplies rectifier: 4.5 kW, 1500.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 3 A lab supplies rectifier (NH-RSC1500-3A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-3a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
-
-## /products/research-test/nh-rsc10000-0p02a-2.html
-- title（57）：NH-RSC10000-0.02A-2 10000 V 0.02 A lab supplies rectifier
-- description（150）：NH-RSC10000-0.02A-2 10000 V 0.02 A lab supplies rectifier: 0.2 kW, 10000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：10000 V 0.02 A lab supplies rectifier (NH-RSC10000-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
-
-## /products/research-test/nh-rsc30000-0p05a-2.html
-- title（55）：NH-RSC30000-0.05A-2 30000 V 0.05 A SC magnets rectifier
-- description（148）：NH-RSC30000-0.05A-2 30000 V 0.05 A SC magnets rectifier: 1.5 kW, 30000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：30000 V 0.05 A SC magnets rectifier (NH-RSC30000-0.05A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p05a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc2000-0p01a.html
-- title（56）：NH-RSC2000-0.01A 2000 V 0.01 A fusion supplies rectifier
-- description（149）：NH-RSC2000-0.01A 2000 V 0.01 A fusion supplies rectifier: 0.02 kW, 2000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：2000 V 0.01 A fusion supplies rectifier (NH-RSC2000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1231；图片：6
-
-## /products/research-test/nh-rsc30-100-13.html
-- title（53）：NH-RSC30-100-13 30 V 100 A lab electrolysis rectifier
-- description（149）：NH-RSC30-100-13 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc3000-2000ma.html
-- title（66）：NH-RSC3000-2000mA 6 kW 3000 V / 2 A Research &amp; Test Rectifiers
-- description（162）：NH-RSC3000-2000mA 6 kW 3000 V / 2 A Research &amp; Test Rectifiers: 6 kW, 3000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：6 kW 3000 V / 2 A Research &amp; Test Rectifiers (NH-RSC3000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
-
-## /products/research-test/nh-rsc400-800.html
-- title（39）：NH-RSC400-800 400 V 800 A EDM rectifier
-- description（144）：NH-RSC400-800 400 V 800 A EDM rectifier: 320.0 kW, 400.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：400 V 800 A EDM rectifier (NH-RSC400-800)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc400-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/research-test/nh-rsc1500-3000ma-2.html
-- title（59）：NH-RSC1500-3000mA-2 4.5 kW 1500 V / 3 A Research &amp; Test
-- description（157）：NH-RSC1500-3000mA-2 4.5 kW 1500 V / 3 A Research &amp; Test: 4.5 kW, 1500 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：4.5 kW 1500 V / 3 A Research &amp; Test Rectifiers (NH-RSC1500-3000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-3000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1266；图片：6
-
-## /products/research-test/nh-rsc30000-0p02a-2.html
-- title（56）：NH-RSC30000-0.02A-2 30000 V 0.02 A xenon lamps rectifier
-- description（149）：NH-RSC30000-0.02A-2 30000 V 0.02 A xenon lamps rectifier: 0.6 kW, 30000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：30000 V 0.02 A xenon lamps rectifier (NH-RSC30000-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/research-test/nh-rsc1500-2a.html
-- title（46）：NH-RSC1500-2A 1500 V 2 A xenon lamps rectifier
-- description（148）：NH-RSC1500-2A 1500 V 2 A xenon lamps rectifier: 3.0 kW, 1500.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 2 A xenon lamps rectifier (NH-RSC1500-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
-
-## /products/research-test/nh-rsc1500-5a-3.html
-- title（47）：NH-RSC1500-5A-3 1500 V 5 A cable test rectifier
-- description（149）：NH-RSC1500-5A-3 1500 V 5 A cable test rectifier: 7.5 kW, 1500.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 5 A cable test rectifier (NH-RSC1500-5A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-5a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc30000-500ma-2.html
-- title（61）：NH-RSC30000-500mA-2 15 kW 30000 V / 0.5 A Research &amp; Test
-- description（161）：NH-RSC30000-500mA-2 15 kW 30000 V / 0.5 A Research &amp; Test: 15 kW, 30000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：15 kW 30000 V / 0.5 A Research &amp; Test Rectifiers (NH-RSC30000-500mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-500ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
-
-## /products/research-test/nh-rsc50000-0p1a-3.html
-- title（55）：NH-RSC50000-0.1A-3 50000 V 0.1 A accelerators rectifier
-- description（158）：NH-RSC50000-0.1A-3 50000 V 0.1 A accelerators rectifier: 5.0 kW, 50000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50000 V 0.1 A accelerators rectifier (NH-RSC50000-0.1A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p1a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
-
-## /products/research-test/nh-rsc60-50-12.html
-- title（51）：NH-RSC60-50-12 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-12 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/research-test/nh-rsc100000-0p1a.html
-- title（53）：NH-RSC100000-0.1A 100000 V 0.1 A SC magnets rectifier
-- description（158）：NH-RSC100000-0.1A 100000 V 0.1 A SC magnets rectifier: 10.0 kW, 100000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：100000 V 0.1 A SC magnets rectifier (NH-RSC100000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
-
-## /products/research-test/nh-rsc5000-200ma.html
-- title（56）：NH-RSC5000-200mA 1 kW 5000 V / 0.2 A Research &amp; Test
-- description（154）：NH-RSC5000-200mA 1 kW 5000 V / 0.2 A Research &amp; Test Rectifiers: 1 kW, 5000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1 kW 5000 V / 0.2 A Research &amp; Test Rectifiers (NH-RSC5000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/research-test/nh-rsc30000-2a.html
-- title（47）：NH-RSC30000-2A 30000 V 2 A SC magnets rectifier
-- description（151）：NH-RSC30000-2A 30000 V 2 A SC magnets rectifier: 60.0 kW, 30000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30000 V 2 A SC magnets rectifier (NH-RSC30000-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/research-test/nh-rsc2000-10-2.html
-- title（48）：NH-RSC2000-10-2 2000 V 10 A hipot sets rectifier
-- description（152）：NH-RSC2000-10-2 2000 V 10 A hipot sets rectifier: 20.0 kW, 2000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2000 V 10 A hipot sets rectifier (NH-RSC2000-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc30000-0p2a.html
-- title（56）：NH-RSC30000-0.2A 30000 V 0.2 A fusion supplies rectifier
-- description（148）：NH-RSC30000-0.2A 30000 V 0.2 A fusion supplies rectifier: 6.0 kW, 30000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：30000 V 0.2 A fusion supplies rectifier (NH-RSC30000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc150000-50ma-2.html
-- title（64）：NH-RSC150000-50mA-2 7.5 kW 150000 V / 0.05 A Research &amp; Test
-- description（156）：NH-RSC150000-50mA-2 7.5 kW 150000 V / 0.05 A Research &amp; Test: 7.5 kW, 150000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：7.5 kW 150000 V / 0.05 A Research &amp; Test Rectifiers (NH-RSC150000-50mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-50ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/research-test/nh-rsc80000-1a.html
-- title（52）：NH-RSC80000-1A 80000 V 1 A fusion supplies rectifier
-- description（156）：NH-RSC80000-1A 80000 V 1 A fusion supplies rectifier: 80.0 kW, 80000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：80000 V 1 A fusion supplies rectifier (NH-RSC80000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
-
-## /products/research-test/nh-rsc30000-5a-2.html
-- title（49）：NH-RSC30000-5A-2 30000 V 5 A cable test rectifier
-- description（154）：NH-RSC30000-5A-2 30000 V 5 A cable test rectifier: 150.0 kW, 30000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30000 V 5 A cable test rectifier (NH-RSC30000-5A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-5a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
-
-## /products/research-test/nh-rsc50000-500ma.html
-- title（59）：NH-RSC50000-500mA 25 kW 50000 V / 0.5 A Research &amp; Test
-- description（159）：NH-RSC50000-500mA 25 kW 50000 V / 0.5 A Research &amp; Test: 25 kW, 50000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：25 kW 50000 V / 0.5 A Research &amp; Test Rectifiers (NH-RSC50000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/research-test/nh-rsc20000-2000ma.html
-- title（58）：NH-RSC20000-2000mA 40 kW 20000 V / 2 A Research &amp; Test
-- description（156）：NH-RSC20000-2000mA 40 kW 20000 V / 2 A Research &amp; Test: 40 kW, 20000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：40 kW 20000 V / 2 A Research &amp; Test Rectifiers (NH-RSC20000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/research-test/nh-rsc80000-1a-3.html
-- title（49）：NH-RSC80000-1A-3 80000 V 1 A SC magnets rectifier
-- description（153）：NH-RSC80000-1A-3 80000 V 1 A SC magnets rectifier: 80.0 kW, 80000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：80000 V 1 A SC magnets rectifier (NH-RSC80000-1A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-1a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/research-test/nh-rsc3000-0p2a.html
-- title（51）：NH-RSC3000-0.2A 3000 V 0.2 A accelerators rectifier
-- description（155）：NH-RSC3000-0.2A 3000 V 0.2 A accelerators rectifier: 0.6 kW, 3000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, water-cooled.
-- h1：3000 V 0.2 A accelerators rectifier (NH-RSC3000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
-
-## /products/research-test/nh-rsc200000-100ma-2.html
-- title（63）：NH-RSC200000-100mA-2 20 kW 200000 V / 0.1 A Research &amp; Test
-- description（153）：NH-RSC200000-100mA-2 20 kW 200000 V / 0.1 A Research &amp; Test: 20 kW, 200000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：20 kW 200000 V / 0.1 A Research &amp; Test Rectifiers (NH-RSC200000-100mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-100ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/research-test/nh-rsc3000-0p01a-2.html
-- title（53）：NH-RSC3000-0.01A-2 3000 V 0.01 A SC magnets rectifier
-- description（157）：NH-RSC3000-0.01A-2 3000 V 0.01 A SC magnets rectifier: 0.03 kW, 3000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：3000 V 0.01 A SC magnets rectifier (NH-RSC3000-0.01A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p01a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/research-test/nh-rsc5000-0p05a-2.html
-- title（53）：NH-RSC5000-0.05A-2 5000 V 0.05 A SC magnets rectifier
-- description（157）：NH-RSC5000-0.05A-2 5000 V 0.05 A SC magnets rectifier: 0.25 kW, 5000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5000 V 0.05 A SC magnets rectifier (NH-RSC5000-0.05A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p05a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/research-test/nh-rsc1500-5000ma-2.html
-- title（59）：NH-RSC1500-5000mA-2 7.5 kW 1500 V / 5 A Research &amp; Test
-- description（157）：NH-RSC1500-5000mA-2 7.5 kW 1500 V / 5 A Research &amp; Test: 7.5 kW, 1500 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：7.5 kW 1500 V / 5 A Research &amp; Test Rectifiers (NH-RSC1500-5000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-5000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
-
-## /products/research-test/nh-rsc100000-0p5a.html
-- title（55）：NH-RSC100000-0.5A 100000 V 0.5 A lab supplies rectifier
-- description（149）：NH-RSC100000-0.5A 100000 V 0.5 A lab supplies rectifier: 50.0 kW, 100000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100000 V 0.5 A lab supplies rectifier (NH-RSC100000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
-
-## /products/research-test/nh-rsc30000-0p2a-4.html
-- title（53）：NH-RSC30000-0.2A-4 30000 V 0.2 A cable test rectifier
-- description（156）：NH-RSC30000-0.2A-4 30000 V 0.2 A cable test rectifier: 6.0 kW, 30000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30000 V 0.2 A cable test rectifier (NH-RSC30000-0.2A-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p2a-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/research-test/nh-rsc80000-1a-2.html
-- title（51）：NH-RSC80000-1A-2 80000 V 1 A accelerators rectifier
-- description（155）：NH-RSC80000-1A-2 80000 V 1 A accelerators rectifier: 80.0 kW, 80000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：80000 V 1 A accelerators rectifier (NH-RSC80000-1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
-
-## /products/research-test/nh-rsc2000-0p1a-3.html
-- title（52）：NH-RSC2000-0.1A-3 2000 V 0.1 A xenon lamps rectifier
-- description（154）：NH-RSC2000-0.1A-3 2000 V 0.1 A xenon lamps rectifier: 0.2 kW, 2000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2000 V 0.1 A xenon lamps rectifier (NH-RSC2000-0.1A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p1a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc5000-1a.html
-- title（46）：NH-RSC5000-1A 5000 V 1 A xenon lamps rectifier
-- description（148）：NH-RSC5000-1A 5000 V 1 A xenon lamps rectifier: 5.0 kW, 5000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5000 V 1 A xenon lamps rectifier (NH-RSC5000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc5000-2a.html
-- title（45）：NH-RSC5000-2A 5000 V 2 A SC magnets rectifier
-- description（148）：NH-RSC5000-2A 5000 V 2 A SC magnets rectifier: 10.0 kW, 5000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5000 V 2 A SC magnets rectifier (NH-RSC5000-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
-
-## /products/research-test/nh-rsc20000-3000ma-3.html
-- title（60）：NH-RSC20000-3000mA-3 60 kW 20000 V / 3 A Research &amp; Test
-- description（153）：NH-RSC20000-3000mA-3 60 kW 20000 V / 3 A Research &amp; Test: 60 kW, 20000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
-- h1：60 kW 20000 V / 3 A Research &amp; Test Rectifiers (NH-RSC20000-3000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3000ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/research-test/nh-rsc1000-3000ma.html
-- title（66）：NH-RSC1000-3000mA 3 kW 1000 V / 3 A Research &amp; Test Rectifiers
-- description（162）：NH-RSC1000-3000mA 3 kW 1000 V / 3 A Research &amp; Test Rectifiers: 3 kW, 1000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：3 kW 1000 V / 3 A Research &amp; Test Rectifiers (NH-RSC1000-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1260；图片：6
-
-## /products/research-test/nh-rsc1500-500-5.html
-- title（43）：NH-RSC1500-500-5 1500 V 500 A EDM rectifier
-- description（149）：NH-RSC1500-500-5 1500 V 500 A EDM rectifier: 750.0 kW, 1500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 500 A EDM rectifier (NH-RSC1500-500-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-500-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/research-test/nh-rsc20000-1a.html
-- title（48）：NH-RSC20000-1A 20000 V 1 A xenon lamps rectifier
-- description（152）：NH-RSC20000-1A 20000 V 1 A xenon lamps rectifier: 20.0 kW, 20000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20000 V 1 A xenon lamps rectifier (NH-RSC20000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
-
-## /products/research-test/nh-rsc30000-0p5a-2.html
-- title（53）：NH-RSC30000-0.5A-2 30000 V 0.5 A cable test rectifier
-- description（157）：NH-RSC30000-0.5A-2 30000 V 0.5 A cable test rectifier: 15.0 kW, 30000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30000 V 0.5 A cable test rectifier (NH-RSC30000-0.5A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p5a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc1500-500-3.html
-- title（43）：NH-RSC1500-500-3 1500 V 500 A EDM rectifier
-- description（149）：NH-RSC1500-500-3 1500 V 500 A EDM rectifier: 750.0 kW, 1500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 500 A EDM rectifier (NH-RSC1500-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-500-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
-
-## /products/research-test/nh-rsc1500-0p02a-3.html
-- title（53）：NH-RSC1500-0.02A-3 1500 V 0.02 A hipot sets rectifier
-- description（157）：NH-RSC1500-0.02A-3 1500 V 0.02 A hipot sets rectifier: 0.03 kW, 1500.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 0.02 A hipot sets rectifier (NH-RSC1500-0.02A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p02a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc1500-20ma-2.html
-- title（61）：NH-RSC1500-20mA-2 0.03 kW 1500 V / 0.02 A Research &amp; Test
-- description（152）：NH-RSC1500-20mA-2 0.03 kW 1500 V / 0.02 A Research &amp; Test: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.03 kW 1500 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC1500-20mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-20ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
-
-## /products/research-test/nh-rsc1000-2a-4.html
-- title（47）：NH-RSC1000-2A-4 1000 V 2 A hipot sets rectifier
-- description（149）：NH-RSC1000-2A-4 1000 V 2 A hipot sets rectifier: 2.0 kW, 1000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 2 A hipot sets rectifier (NH-RSC1000-2A-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2a-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/research-test/nh-rsc10000-1000ma.html
-- title（58）：NH-RSC10000-1000mA 10 kW 10000 V / 1 A Research &amp; Test
-- description（156）：NH-RSC10000-1000mA 10 kW 10000 V / 1 A Research &amp; Test: 10 kW, 10000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10 kW 10000 V / 1 A Research &amp; Test Rectifiers (NH-RSC10000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1260；图片：6
-
-## /products/research-test/nh-rsc100000-50ma.html
-- title（60）：NH-RSC100000-50mA 5 kW 100000 V / 0.05 A Research &amp; Test
-- description（161）：NH-RSC100000-50mA 5 kW 100000 V / 0.05 A Research &amp; Test: 5 kW, 100000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5 kW 100000 V / 0.05 A Research &amp; Test Rectifiers (NH-RSC100000-50mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/research-test/nh-rsc1000-3a.html
-- title（50）：NH-RSC1000-3A 1000 V 3 A fusion supplies rectifier
-- description（152）：NH-RSC1000-3A 1000 V 3 A fusion supplies rectifier: 3.0 kW, 1000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 3 A fusion supplies rectifier (NH-RSC1000-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
-
-## /products/research-test/nh-rsc20000-0p1a.html
-- title（56）：NH-RSC20000-0.1A 20000 V 0.1 A fusion supplies rectifier
-- description（148）：NH-RSC20000-0.1A 20000 V 0.1 A fusion supplies rectifier: 2.0 kW, 20000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：20000 V 0.1 A fusion supplies rectifier (NH-RSC20000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/research-test/nh-rsc1000-1a.html
-- title（47）：NH-RSC1000-1A 1000 V 1 A accelerators rectifier
-- description（149）：NH-RSC1000-1A 1000 V 1 A accelerators rectifier: 1.0 kW, 1000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 1 A accelerators rectifier (NH-RSC1000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1229；图片：6
-
-## /products/research-test/nh-rsc2000-100ma-2.html
-- title（60）：NH-RSC2000-100mA-2 0.2 kW 2000 V / 0.1 A Research &amp; Test
-- description（160）：NH-RSC2000-100mA-2 0.2 kW 2000 V / 0.1 A Research &amp; Test: 0.2 kW, 2000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.2 kW 2000 V / 0.1 A Research &amp; Test Rectifiers (NH-RSC2000-100mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-100ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/research-test/nh-rsc80000-10ma.html
-- title（60）：NH-RSC80000-10mA 0.8 kW 80000 V / 0.01 A Research &amp; Test
-- description（162）：NH-RSC80000-10mA 0.8 kW 80000 V / 0.01 A Research &amp; Test: 0.8 kW, 80000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.8 kW 80000 V / 0.01 A Research &amp; Test Rectifiers (NH-RSC80000-10mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-10ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/research-test/nh-rsc5000-5000ma.html
-- title（56）：NH-RSC5000-5000mA 25 kW 5000 V / 5 A Research &amp; Test
-- description（153）：NH-RSC5000-5000mA 25 kW 5000 V / 5 A Research &amp; Test Rectifiers: 25 kW, 5000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：25 kW 5000 V / 5 A Research &amp; Test Rectifiers (NH-RSC5000-5000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-5000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/research-test/nh-rsc50000-1a-3.html
-- title（49）：NH-RSC50000-1A-3 50000 V 1 A SC magnets rectifier
-- description（153）：NH-RSC50000-1A-3 50000 V 1 A SC magnets rectifier: 50.0 kW, 50000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50000 V 1 A SC magnets rectifier (NH-RSC50000-1A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-1a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
-
-## /products/research-test/nh-rsc100000-0p02a-3.html
-- title（59）：NH-RSC100000-0.02A-3 100000 V 0.02 A lab supplies rectifier
-- description（153）：NH-RSC100000-0.02A-3 100000 V 0.02 A lab supplies rectifier: 2.0 kW, 100000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100000 V 0.02 A lab supplies rectifier (NH-RSC100000-0.02A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p02a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/research-test/nh-rsc150000-0p5a-2.html
-- title（57）：NH-RSC150000-0.5A-2 150000 V 0.5 A accelerators rectifier
-- description（151）：NH-RSC150000-0.5A-2 150000 V 0.5 A accelerators rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：150000 V 0.5 A accelerators rectifier (NH-RSC150000-0.5A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p5a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/research-test/nh-rsc80-500-2.html
-- title（39）：NH-RSC80-500-2 80 V 500 A EDM rectifier
-- description（142）：NH-RSC80-500-2 80 V 500 A EDM rectifier: 40.0 kW, 80.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：80 V 500 A EDM rectifier (NH-RSC80-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/research-test/nh-rsc20000-1a-2.html
-- title（50）：NH-RSC20000-1A-2 20000 V 1 A xenon lamps rectifier
-- description（154）：NH-RSC20000-1A-2 20000 V 1 A xenon lamps rectifier: 20.0 kW, 20000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20000 V 1 A xenon lamps rectifier (NH-RSC20000-1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc150000-0p05a-2.html
-- title（57）：NH-RSC150000-0.05A-2 150000 V 0.05 A cable test rectifier
-- description（151）：NH-RSC150000-0.05A-2 150000 V 0.05 A cable test rectifier: 7.5 kW, 150000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：150000 V 0.05 A cable test rectifier (NH-RSC150000-0.05A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p05a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
-
-## /products/research-test/nh-rsc60-50-21.html
-- title（51）：NH-RSC60-50-21 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-21 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/research-test/nh-rsc5000-0p05a-3.html
-- title（58）：NH-RSC5000-0.05A-3 5000 V 0.05 A fusion supplies rectifier
-- description（151）：NH-RSC5000-0.05A-3 5000 V 0.05 A fusion supplies rectifier: 0.25 kW, 5000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：5000 V 0.05 A fusion supplies rectifier (NH-RSC5000-0.05A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p05a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/research-test/nh-rsc80000-0p02a.html
-- title（58）：NH-RSC80000-0.02A 80000 V 0.02 A fusion supplies rectifier
-- description（151）：NH-RSC80000-0.02A 80000 V 0.02 A fusion supplies rectifier: 1.6 kW, 80000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：80000 V 0.02 A fusion supplies rectifier (NH-RSC80000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc800-50.html
-- title（37）：NH-RSC800-50 800 V 50 A EDM rectifier
-- description（140）：NH-RSC800-50 800 V 50 A EDM rectifier: 40.0 kW, 800.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：800 V 50 A EDM rectifier (NH-RSC800-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc800-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/research-test/nh-rsc30-100-15.html
-- title（53）：NH-RSC30-100-15 30 V 100 A lab electrolysis rectifier
-- description（149）：NH-RSC30-100-15 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/research-test/nh-rsc50000-1000ma-2.html
-- title（60）：NH-RSC50000-1000mA-2 50 kW 50000 V / 1 A Research &amp; Test
-- description（158）：NH-RSC50000-1000mA-2 50 kW 50000 V / 1 A Research &amp; Test: 50 kW, 50000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50 kW 50000 V / 1 A Research &amp; Test Rectifiers (NH-RSC50000-1000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-1000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/research-test/nh-rsc5000-2a-2.html
-- title（48）：NH-RSC5000-2A-2 5000 V 2 A xenon lamps rectifier
-- description（153）：NH-RSC5000-2A-2 5000 V 2 A xenon lamps rectifier: 10.0 kW, 5000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, water-cooled.
-- h1：5000 V 2 A xenon lamps rectifier (NH-RSC5000-2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc60-50-9.html
-- title（50）：NH-RSC60-50-9 60 V 50 A lab electrolysis rectifier
-- description（145）：NH-RSC60-50-9 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc30-100-19.html
-- title（53）：NH-RSC30-100-19 30 V 100 A lab electrolysis rectifier
-- description（149）：NH-RSC30-100-19 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/research-test/nh-rsc50000-0p02a.html
-- title（54）：NH-RSC50000-0.02A 50000 V 0.02 A xenon lamps rectifier
-- description（158）：NH-RSC50000-0.02A 50000 V 0.02 A xenon lamps rectifier: 1.0 kW, 50000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50000 V 0.02 A xenon lamps rectifier (NH-RSC50000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc10000-10-5.html
-- title（50）：NH-RSC10000-10-5 10000 V 10 A hipot sets rectifier
-- description（156）：NH-RSC10000-10-5 10000 V 10 A hipot sets rectifier: 100.0 kW, 10000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 10 A hipot sets rectifier (NH-RSC10000-10-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
-
-## /products/research-test/nh-rsc1000-0p02a.html
-- title（51）：NH-RSC1000-0.02A 1000 V 0.02 A cable test rectifier
-- description（155）：NH-RSC1000-0.02A 1000 V 0.02 A cable test rectifier: 0.02 kW, 1000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 0.02 A cable test rectifier (NH-RSC1000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc10000-10-6.html
-- title（52）：NH-RSC10000-10-6 10000 V 10 A lab supplies rectifier
-- description（158）：NH-RSC10000-10-6 10000 V 10 A lab supplies rectifier: 100.0 kW, 10000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 10 A lab supplies rectifier (NH-RSC10000-10-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
-
-## /products/research-test/nh-rsc1500-0p1a-3.html
-- title（52）：NH-RSC1500-0.1A-3 1500 V 0.1 A xenon lamps rectifier
-- description（155）：NH-RSC1500-0.1A-3 1500 V 0.1 A xenon lamps rectifier: 0.15 kW, 1500.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 0.1 A xenon lamps rectifier (NH-RSC1500-0.1A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p1a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
-
-## /products/research-test/nh-rsc1000-2000ma-4.html
-- title（57）：NH-RSC1000-2000mA-4 2 kW 1000 V / 2 A Research &amp; Test
-- description（153）：NH-RSC1000-2000mA-4 2 kW 1000 V / 2 A Research &amp; Test Rectifiers: 2 kW, 1000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：2 kW 1000 V / 2 A Research &amp; Test Rectifiers (NH-RSC1000-2000mA-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2000ma-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
-
-## /products/research-test/nh-rsc1500-5a.html
-- title（47）：NH-RSC1500-5A 1500 V 5 A accelerators rectifier
-- description（149）：NH-RSC1500-5A 1500 V 5 A accelerators rectifier: 7.5 kW, 1500.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 5 A accelerators rectifier (NH-RSC1500-5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/research-test/nh-rsc50000-2000ma-2.html
-- title（61）：NH-RSC50000-2000mA-2 100 kW 50000 V / 2 A Research &amp; Test
-- description（155）：NH-RSC50000-2000mA-2 100 kW 50000 V / 2 A Research &amp; Test: 100 kW, 50000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
-- h1：100 kW 50000 V / 2 A Research &amp; Test Rectifiers (NH-RSC50000-2000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-2000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1267；图片：6
-
-## /products/research-test/nh-rsc5000-0p02a-2.html
-- title（53）：NH-RSC5000-0.02A-2 5000 V 0.02 A SC magnets rectifier
-- description（156）：NH-RSC5000-0.02A-2 5000 V 0.02 A SC magnets rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5000 V 0.02 A SC magnets rectifier (NH-RSC5000-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/page-10.html
-- title（53）：Research &amp; Test Rectifiers — p.10 | Nenghua Power
-- description（158）：Page 10. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
-- h1：Research &amp; Test Rectifiers - page 10
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-10.html
+- 词数：718；图片：3
+
+## /solutions/aluminium/
+- title（56）：Aluminium smelting power supply solution - Nenghua Power
+- description（164）：Aluminium smelting: current density 0.7–0.9 A/cm², bath and cell voltage mapped to power supply configuration, with a worked sizing example and acceptance criteria.
+- h1：Aluminium smelting: process window and power configuration
+- canonical：https://zhengliu.nhpwr.com/en/solutions/aluminium
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1174；图片：30
-
-## /products/research-test/nh-rsc10000-0p2a-2.html
-- title（53）：NH-RSC10000-0.2A-2 10000 V 0.2 A SC magnets rectifier
-- description（156）：NH-RSC10000-0.2A-2 10000 V 0.2 A SC magnets rectifier: 2.0 kW, 10000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 0.2 A SC magnets rectifier (NH-RSC10000-0.2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc150000-0p02a-2.html
-- title（58）：NH-RSC150000-0.02A-2 150000 V 0.02 A xenon lamps rectifier
-- description（152）：NH-RSC150000-0.02A-2 150000 V 0.02 A xenon lamps rectifier: 3.0 kW, 150000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：150000 V 0.02 A xenon lamps rectifier (NH-RSC150000-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc200000-0p05a.html
-- title（57）：NH-RSC200000-0.05A 200000 V 0.05 A accelerators rectifier
-- description（152）：NH-RSC200000-0.05A 200000 V 0.05 A accelerators rectifier: 10.0 kW, 200000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：200000 V 0.05 A accelerators rectifier (NH-RSC200000-0.05A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p05a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc100000-0p05a-2.html
-- title（58）：NH-RSC100000-0.05A-2 100000 V 0.05 A xenon lamps rectifier
-- description（152）：NH-RSC100000-0.05A-2 100000 V 0.05 A xenon lamps rectifier: 5.0 kW, 100000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100000 V 0.05 A xenon lamps rectifier (NH-RSC100000-0.05A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p05a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc30-100.html
-- title（50）：NH-RSC30-100 30 V 100 A lab electrolysis rectifier
-- description（148）：NH-RSC30-100 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, water-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/research-test/nh-rsc100000-500ma.html
-- title（61）：NH-RSC100000-500mA 50 kW 100000 V / 0.5 A Research &amp; Test
-- description（162）：NH-RSC100000-500mA 50 kW 100000 V / 0.5 A Research &amp; Test: 50 kW, 100000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50 kW 100000 V / 0.5 A Research &amp; Test Rectifiers (NH-RSC100000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/research-test/nh-rsc30-100-26.html
-- title（53）：NH-RSC30-100-26 30 V 100 A lab electrolysis rectifier
-- description（149）：NH-RSC30-100-26 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-26)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/research-test/nh-rsc2000-10-3.html
-- title（50）：NH-RSC2000-10-3 2000 V 10 A accelerators rectifier
-- description（154）：NH-RSC2000-10-3 2000 V 10 A accelerators rectifier: 20.0 kW, 2000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2000 V 10 A accelerators rectifier (NH-RSC2000-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc50000-0p1a.html
-- title（53）：NH-RSC50000-0.1A 50000 V 0.1 A accelerators rectifier
-- description（156）：NH-RSC50000-0.1A 50000 V 0.1 A accelerators rectifier: 5.0 kW, 50000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：50000 V 0.1 A accelerators rectifier (NH-RSC50000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc1500-0p01a-3.html
-- title（53）：NH-RSC1500-0.01A-3 1500 V 0.01 A hipot sets rectifier
-- description（157）：NH-RSC1500-0.01A-3 1500 V 0.01 A hipot sets rectifier: 0.01 kW, 1500.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 0.01 A hipot sets rectifier (NH-RSC1500-0.01A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p01a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
-
-## /products/research-test/nh-rsc20000-3000ma-2.html
-- title（60）：NH-RSC20000-3000mA-2 60 kW 20000 V / 3 A Research &amp; Test
-- description（158）：NH-RSC20000-3000mA-2 60 kW 20000 V / 3 A Research &amp; Test: 60 kW, 20000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 kW 20000 V / 3 A Research &amp; Test Rectifiers (NH-RSC20000-3000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1272；图片：6
-
-## /products/research-test/nh-rsc1500-0p1a-4.html
-- title（56）：NH-RSC1500-0.1A-4 1500 V 0.1 A fusion supplies rectifier
-- description（148）：NH-RSC1500-0.1A-4 1500 V 0.1 A fusion supplies rectifier: 0.15 kW, 1500.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1500 V 0.1 A fusion supplies rectifier (NH-RSC1500-0.1A-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p1a-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/research-test/nh-rsc20000-500ma.html
-- title（59）：NH-RSC20000-500mA 10 kW 20000 V / 0.5 A Research &amp; Test
-- description（159）：NH-RSC20000-500mA 10 kW 20000 V / 0.5 A Research &amp; Test: 10 kW, 20000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10 kW 20000 V / 0.5 A Research &amp; Test Rectifiers (NH-RSC20000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
-
-## /products/research-test/nh-rsc200000-0p2a.html
-- title（58）：NH-RSC200000-0.2A 200000 V 0.2 A fusion supplies rectifier
-- description（152）：NH-RSC200000-0.2A 200000 V 0.2 A fusion supplies rectifier: 40.0 kW, 200000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：200000 V 0.2 A fusion supplies rectifier (NH-RSC200000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc1000-0p1a.html
-- title（49）：NH-RSC1000-0.1A 1000 V 0.1 A SC magnets rectifier
-- description（151）：NH-RSC1000-0.1A 1000 V 0.1 A SC magnets rectifier: 0.1 kW, 1000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 0.1 A SC magnets rectifier (NH-RSC1000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1248；图片：6
-
-## /products/research-test/nh-rsc50000-100ma.html
-- title（58）：NH-RSC50000-100mA 5 kW 50000 V / 0.1 A Research &amp; Test
-- description（157）：NH-RSC50000-100mA 5 kW 50000 V / 0.1 A Research &amp; Test: 5 kW, 50000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5 kW 50000 V / 0.1 A Research &amp; Test Rectifiers (NH-RSC50000-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
-
-## /products/research-test/nh-rsc20000-100ma-2.html
-- title（60）：NH-RSC20000-100mA-2 2 kW 20000 V / 0.1 A Research &amp; Test
-- description（159）：NH-RSC20000-100mA-2 2 kW 20000 V / 0.1 A Research &amp; Test: 2 kW, 20000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2 kW 20000 V / 0.1 A Research &amp; Test Rectifiers (NH-RSC20000-100mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-100ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/research-test/nh-rsc2000-3a-2.html
-- title（49）：NH-RSC2000-3A-2 2000 V 3 A lab supplies rectifier
-- description（151）：NH-RSC2000-3A-2 2000 V 3 A lab supplies rectifier: 6.0 kW, 2000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2000 V 3 A lab supplies rectifier (NH-RSC2000-3A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-3a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1233；图片：6
-
-## /products/research-test/nh-rsc50000-0p05a.html
-- title（58）：NH-RSC50000-0.05A 50000 V 0.05 A fusion supplies rectifier
-- description（151）：NH-RSC50000-0.05A 50000 V 0.05 A fusion supplies rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：50000 V 0.05 A fusion supplies rectifier (NH-RSC50000-0.05A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p05a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1246；图片：6
-
-## /products/research-test/nh-rsc200000-0p5a.html
-- title（53）：NH-RSC200000-0.5A 200000 V 0.5 A hipot sets rectifier
-- description（148）：NH-RSC200000-0.5A 200000 V 0.5 A hipot sets rectifier: 100.0 kW, 200000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：200000 V 0.5 A hipot sets rectifier (NH-RSC200000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
-
-## /products/research-test/nh-rsc150000-100ma.html
-- title（61）：NH-RSC150000-100mA 15 kW 150000 V / 0.1 A Research &amp; Test
-- description（162）：NH-RSC150000-100mA 15 kW 150000 V / 0.1 A Research &amp; Test: 15 kW, 150000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：15 kW 150000 V / 0.1 A Research &amp; Test Rectifiers (NH-RSC150000-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
-
-## /products/research-test/nh-rsc1500-0p01a.html
-- title（51）：NH-RSC1500-0.01A 1500 V 0.01 A hipot sets rectifier
-- description（155）：NH-RSC1500-0.01A 1500 V 0.01 A hipot sets rectifier: 0.01 kW, 1500.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 0.01 A hipot sets rectifier (NH-RSC1500-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/research-test/nh-rsc20000-3a-2.html
-- title（51）：NH-RSC20000-3A-2 20000 V 3 A lab supplies rectifier
-- description（155）：NH-RSC20000-3A-2 20000 V 3 A lab supplies rectifier: 60.0 kW, 20000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20000 V 3 A lab supplies rectifier (NH-RSC20000-3A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/research-test/nh-rsc3000-0p1a.html
-- title（49）：NH-RSC3000-0.1A 3000 V 0.1 A hipot sets rectifier
-- description（151）：NH-RSC3000-0.1A 3000 V 0.1 A hipot sets rectifier: 0.3 kW, 3000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：3000 V 0.1 A hipot sets rectifier (NH-RSC3000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
-
-## /products/research-test/nh-rsc20000-3a-3.html
-- title（51）：NH-RSC20000-3A-3 20000 V 3 A lab supplies rectifier
-- description（155）：NH-RSC20000-3A-3 20000 V 3 A lab supplies rectifier: 60.0 kW, 20000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20000 V 3 A lab supplies rectifier (NH-RSC20000-3A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc20000-20ma.html
-- title（60）：NH-RSC20000-20mA 0.4 kW 20000 V / 0.02 A Research &amp; Test
-- description（162）：NH-RSC20000-20mA 0.4 kW 20000 V / 0.02 A Research &amp; Test: 0.4 kW, 20000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.4 kW 20000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC20000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1268；图片：6
-
-## /products/research-test/nh-rsc30000-5a.html
-- title（49）：NH-RSC30000-5A 30000 V 5 A lab supplies rectifier
-- description（154）：NH-RSC30000-5A 30000 V 5 A lab supplies rectifier: 150.0 kW, 30000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30000 V 5 A lab supplies rectifier (NH-RSC30000-5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
-
-## /products/research-test/nh-rsc30000-20ma-4.html
-- title（62）：NH-RSC30000-20mA-4 0.6 kW 30000 V / 0.02 A Research &amp; Test
-- description（153）：NH-RSC30000-20mA-4 0.6 kW 30000 V / 0.02 A Research &amp; Test: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.6 kW 30000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC30000-20mA-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-20ma-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1255；图片：6
-
-## /products/research-test/nh-rsc1000-0p02a-3.html
-- title（55）：NH-RSC1000-0.02A-3 1000 V 0.02 A accelerators rectifier
-- description（148）：NH-RSC1000-0.02A-3 1000 V 0.02 A accelerators rectifier: 0.02 kW, 1000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1000 V 0.02 A accelerators rectifier (NH-RSC1000-0.02A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p02a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/research-test/nh-rsc1000-0p5a-3.html
-- title（52）：NH-RSC1000-0.5A-3 1000 V 0.5 A xenon lamps rectifier
-- description（154）：NH-RSC1000-0.5A-3 1000 V 0.5 A xenon lamps rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 0.5 A xenon lamps rectifier (NH-RSC1000-0.5A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p5a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/research-test/nh-rsc30000-20ma-2.html
-- title（62）：NH-RSC30000-20mA-2 0.6 kW 30000 V / 0.02 A Research &amp; Test
-- description（153）：NH-RSC30000-20mA-2 0.6 kW 30000 V / 0.02 A Research &amp; Test: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.6 kW 30000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC30000-20mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-20ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/research-test/nh-rsc20000-0p02a-2.html
-- title（57）：NH-RSC20000-0.02A-2 20000 V 0.02 A accelerators rectifier
-- description（150）：NH-RSC20000-0.02A-2 20000 V 0.02 A accelerators rectifier: 0.4 kW, 20000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：20000 V 0.02 A accelerators rectifier (NH-RSC20000-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/research-test/nh-rsc10000-20ma.html
-- title（60）：NH-RSC10000-20mA 0.2 kW 10000 V / 0.02 A Research &amp; Test
-- description（162）：NH-RSC10000-20mA 0.2 kW 10000 V / 0.02 A Research &amp; Test: 0.2 kW, 10000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.2 kW 10000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC10000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
-
-## /products/research-test/nh-rsc10000-10-7.html
-- title（50）：NH-RSC10000-10-7 10000 V 10 A SC magnets rectifier
-- description（156）：NH-RSC10000-10-7 10000 V 10 A SC magnets rectifier: 100.0 kW, 10000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 10 A SC magnets rectifier (NH-RSC10000-10-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1252；图片：6
-
-## /products/research-test/nh-rsc3000-10-2.html
-- title（49）：NH-RSC3000-10-2 3000 V 10 A xenon lamps rectifier
-- description（153）：NH-RSC3000-10-2 3000 V 10 A xenon lamps rectifier: 30.0 kW, 3000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：3000 V 10 A xenon lamps rectifier (NH-RSC3000-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc30-100-24.html
-- title（53）：NH-RSC30-100-24 30 V 100 A lab electrolysis rectifier
-- description（151）：NH-RSC30-100-24 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, water-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1253；图片：6
-
-## /products/research-test/nh-rsc30-100-14.html
-- title（53）：NH-RSC30-100-14 30 V 100 A lab electrolysis rectifier
-- description（149）：NH-RSC30-100-14 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/research-test/nh-rsc30000-100ma.html
-- title（58）：NH-RSC30000-100mA 3 kW 30000 V / 0.1 A Research &amp; Test
-- description（159）：NH-RSC30000-100mA 3 kW 30000 V / 0.1 A Research &amp; Test: 3 kW, 30000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, water-cooled.
-- h1：3 kW 30000 V / 0.1 A Research &amp; Test Rectifiers (NH-RSC30000-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1273；图片：6
-
-## /products/research-test/nh-rsc10000-10-4.html
-- title（50）：NH-RSC10000-10-4 10000 V 10 A cable test rectifier
-- description（156）：NH-RSC10000-10-4 10000 V 10 A cable test rectifier: 100.0 kW, 10000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 10 A cable test rectifier (NH-RSC10000-10-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1241；图片：6
-
-## /products/research-test/nh-rsc10000-10.html
-- title（56）：NH-RSC10000-10 100 kW 10000 V / 10 A Research &amp; Test
-- description（156）：NH-RSC10000-10 100 kW 10000 V / 10 A Research &amp; Test Rectifiers: 100 kW, 10000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100 kW 10000 V / 10 A Research &amp; Test Rectifiers (NH-RSC10000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1261；图片：6
-
-## /products/research-test/nh-rsc30000-20ma-3.html
-- title（62）：NH-RSC30000-20mA-3 0.6 kW 30000 V / 0.02 A Research &amp; Test
-- description（153）：NH-RSC30000-20mA-3 0.6 kW 30000 V / 0.02 A Research &amp; Test: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.6 kW 30000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC30000-20mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-20ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1256；图片：6
-
-## /products/research-test/nh-rsc60-50-15.html
-- title（51）：NH-RSC60-50-15 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-15 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc10000-0p2a.html
-- title（53）：NH-RSC10000-0.2A 10000 V 0.2 A lab supplies rectifier
-- description（156）：NH-RSC10000-0.2A 10000 V 0.2 A lab supplies rectifier: 2.0 kW, 10000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 0.2 A lab supplies rectifier (NH-RSC10000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1225；图片：6
-
-## /products/research-test/nh-rsc50000-200ma-2.html
-- title（61）：NH-RSC50000-200mA-2 10 kW 50000 V / 0.2 A Research &amp; Test
-- description（161）：NH-RSC50000-200mA-2 10 kW 50000 V / 0.2 A Research &amp; Test: 10 kW, 50000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10 kW 50000 V / 0.2 A Research &amp; Test Rectifiers (NH-RSC50000-200mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-200ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/research-test/nh-rsc3000-10ma.html
-- title（59）：NH-RSC3000-10mA 0.03 kW 3000 V / 0.01 A Research &amp; Test
-- description（161）：NH-RSC3000-10mA 0.03 kW 3000 V / 0.01 A Research &amp; Test: 0.03 kW, 3000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.03 kW 3000 V / 0.01 A Research &amp; Test Rectifiers (NH-RSC3000-10mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-10ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1259；图片：6
-
-## /products/research-test/nh-rsc1500-0p02a-2.html
-- title（58）：NH-RSC1500-0.02A-2 1500 V 0.02 A fusion supplies rectifier
-- description（151）：NH-RSC1500-0.02A-2 1500 V 0.02 A fusion supplies rectifier: 0.03 kW, 1500.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1500 V 0.02 A fusion supplies rectifier (NH-RSC1500-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc3000-0p02a.html
-- title（53）：NH-RSC3000-0.02A 3000 V 0.02 A lab supplies rectifier
-- description（157）：NH-RSC3000-0.02A 3000 V 0.02 A lab supplies rectifier: 0.06 kW, 3000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：3000 V 0.02 A lab supplies rectifier (NH-RSC3000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc1500-3000ma.html
-- title（57）：NH-RSC1500-3000mA 4.5 kW 1500 V / 3 A Research &amp; Test
-- description（155）：NH-RSC1500-3000mA 4.5 kW 1500 V / 3 A Research &amp; Test Rectifiers: 4.5 kW, 1500 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：4.5 kW 1500 V / 3 A Research &amp; Test Rectifiers (NH-RSC1500-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1249；图片：6
-
-## /products/research-test/nh-rsc80000-500ma.html
-- title（59）：NH-RSC80000-500mA 40 kW 80000 V / 0.5 A Research &amp; Test
-- description（159）：NH-RSC80000-500mA 40 kW 80000 V / 0.5 A Research &amp; Test: 40 kW, 80000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：40 kW 80000 V / 0.5 A Research &amp; Test Rectifiers (NH-RSC80000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1273；图片：6
-
-## /products/research-test/nh-rsc10000-2000ma.html
-- title（58）：NH-RSC10000-2000mA 20 kW 10000 V / 2 A Research &amp; Test
-- description（156）：NH-RSC10000-2000mA 20 kW 10000 V / 2 A Research &amp; Test: 20 kW, 10000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：20 kW 10000 V / 2 A Research &amp; Test Rectifiers (NH-RSC10000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1263；图片：6
-
-## /products/research-test/nh-rsc150000-200ma.html
-- title（61）：NH-RSC150000-200mA 30 kW 150000 V / 0.2 A Research &amp; Test
-- description（162）：NH-RSC150000-200mA 30 kW 150000 V / 0.2 A Research &amp; Test: 30 kW, 150000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 kW 150000 V / 0.2 A Research &amp; Test Rectifiers (NH-RSC150000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1264；图片：6
-
-## /products/research-test/nh-rsc10000-10-8.html
-- title（52）：NH-RSC10000-10-8 10000 V 10 A lab supplies rectifier
-- description（158）：NH-RSC10000-10-8 10000 V 10 A lab supplies rectifier: 100.0 kW, 10000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 10 A lab supplies rectifier (NH-RSC10000-10-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1254；图片：6
-
-## /products/research-test/nh-rsc60-50-7.html
-- title（50）：NH-RSC60-50-7 60 V 50 A lab electrolysis rectifier
-- description（145）：NH-RSC60-50-7 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/research-test/nh-rsc5000-200ma-2.html
-- title（58）：NH-RSC5000-200mA-2 1 kW 5000 V / 0.2 A Research &amp; Test
-- description（156）：NH-RSC5000-200mA-2 1 kW 5000 V / 0.2 A Research &amp; Test: 1 kW, 5000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1 kW 5000 V / 0.2 A Research &amp; Test Rectifiers (NH-RSC5000-200mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-200ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1265；图片：6
-
-## /products/research-test/nh-rsc1000-20ma.html
-- title（59）：NH-RSC1000-20mA 0.02 kW 1000 V / 0.02 A Research &amp; Test
-- description（161）：NH-RSC1000-20mA 0.02 kW 1000 V / 0.02 A Research &amp; Test: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.02 kW 1000 V / 0.02 A Research &amp; Test Rectifiers (NH-RSC1000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1258；图片：6
-
-## /products/research-test/nh-rsc30000-0p02a-4.html
-- title（60）：NH-RSC30000-0.02A-4 30000 V 0.02 A fusion supplies rectifier
-- description（153）：NH-RSC30000-0.02A-4 30000 V 0.02 A fusion supplies rectifier: 0.6 kW, 30000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：30000 V 0.02 A fusion supplies rectifier (NH-RSC30000-0.02A-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p02a-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1245；图片：6
-
-## /products/research-test/nh-rsc100-300.html
-- title（39）：NH-RSC100-300 100 V 300 A EDM rectifier
-- description（143）：NH-RSC100-300 100 V 300 A EDM rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：100 V 300 A EDM rectifier (NH-RSC100-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1238；图片：6
-
-## /products/research-test/nh-rsc100000-1a-2.html
-- title（51）：NH-RSC100000-1A-2 100000 V 1 A SC magnets rectifier
-- description（157）：NH-RSC100000-1A-2 100000 V 1 A SC magnets rectifier: 100.0 kW, 100000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：100000 V 1 A SC magnets rectifier (NH-RSC100000-1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1240；图片：6
-
-## /products/research-test/nh-rsc5000-10ma.html
-- title（59）：NH-RSC5000-10mA 0.05 kW 5000 V / 0.01 A Research &amp; Test
-- description（161）：NH-RSC5000-10mA 0.05 kW 5000 V / 0.01 A Research &amp; Test: 0.05 kW, 5000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：0.05 kW 5000 V / 0.01 A Research &amp; Test Rectifiers (NH-RSC5000-10mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-10ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
-
-## /products/research-test/nh-rsc50000-0p02a-2.html
-- title（55）：NH-RSC50000-0.02A-2 50000 V 0.02 A SC magnets rectifier
-- description（148）：NH-RSC50000-0.02A-2 50000 V 0.02 A SC magnets rectifier: 1.0 kW, 50000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：50000 V 0.02 A SC magnets rectifier (NH-RSC50000-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/research-test/nh-rsc20000-0p02a-3.html
-- title（56）：NH-RSC20000-0.02A-3 20000 V 0.02 A xenon lamps rectifier
-- description（149）：NH-RSC20000-0.02A-3 20000 V 0.02 A xenon lamps rectifier: 0.4 kW, 20000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：20000 V 0.02 A xenon lamps rectifier (NH-RSC20000-0.02A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p02a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1235；图片：6
-
-## /products/research-test/nh-rsc2000-0p05a-4.html
-- title（54）：NH-RSC2000-0.05A-4 2000 V 0.05 A xenon lamps rectifier
-- description（157）：NH-RSC2000-0.05A-4 2000 V 0.05 A xenon lamps rectifier: 0.1 kW, 2000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：2000 V 0.05 A xenon lamps rectifier (NH-RSC2000-0.05A-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p05a-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc1000-0p2a.html
-- title（51）：NH-RSC1000-0.2A 1000 V 0.2 A accelerators rectifier
-- description（153）：NH-RSC1000-0.2A 1000 V 0.2 A accelerators rectifier: 0.2 kW, 1000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1000 V 0.2 A accelerators rectifier (NH-RSC1000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1230；图片：6
-
-## /products/research-test/nh-rsc50000-0p05a-4.html
-- title（57）：NH-RSC50000-0.05A-4 50000 V 0.05 A accelerators rectifier
-- description（150）：NH-RSC50000-0.05A-4 50000 V 0.05 A accelerators rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：50000 V 0.05 A accelerators rectifier (NH-RSC50000-0.05A-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p05a-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
-
-## /products/research-test/nh-rsc5000-0p5a-3.html
-- title（53）：NH-RSC5000-0.5A-3 5000 V 0.5 A accelerators rectifier
-- description（155）：NH-RSC5000-0.5A-3 5000 V 0.5 A accelerators rectifier: 2.5 kW, 5000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5000 V 0.5 A accelerators rectifier (NH-RSC5000-0.5A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p5a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1234；图片：6
-
-## /products/research-test/nh-rsc60-50-26.html
-- title（51）：NH-RSC60-50-26 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-26 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-26)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1244；图片：6
-
-## /products/research-test/nh-rsc30-100-25.html
-- title（53）：NH-RSC30-100-25 30 V 100 A lab electrolysis rectifier
-- description（149）：NH-RSC30-100-25 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1247；图片：6
-
-## /products/research-test/nh-rsc30000-0p02a-3.html
-- title（60）：NH-RSC30000-0.02A-3 30000 V 0.02 A fusion supplies rectifier
-- description（153）：NH-RSC30000-0.02A-3 30000 V 0.02 A fusion supplies rectifier: 0.6 kW, 30000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：30000 V 0.02 A fusion supplies rectifier (NH-RSC30000-0.02A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p02a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1232；图片：6
-
-## /products/research-test/nh-rsc3000-2a.html
-- title（47）：NH-RSC3000-2A 3000 V 2 A lab supplies rectifier
-- description（149）：NH-RSC3000-2A 3000 V 2 A lab supplies rectifier: 6.0 kW, 3000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：3000 V 2 A lab supplies rectifier (NH-RSC3000-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc60-50-18.html
-- title（51）：NH-RSC60-50-18 60 V 50 A lab electrolysis rectifier
-- description（146）：NH-RSC60-50-18 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1243；图片：6
-
-## /products/research-test/nh-rsc600-50-2.html
-- title（39）：NH-RSC600-50-2 600 V 50 A EDM rectifier
-- description（142）：NH-RSC600-50-2 600 V 50 A EDM rectifier: 30.0 kW, 600.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：600 V 50 A EDM rectifier (NH-RSC600-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc600-50-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1237；图片：6
-
-## /products/research-test/nh-rsc10000-1a.html
-- title（49）：NH-RSC10000-1A 10000 V 1 A accelerators rectifier
-- description（153）：NH-RSC10000-1A 10000 V 1 A accelerators rectifier: 10.0 kW, 10000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：10000 V 1 A accelerators rectifier (NH-RSC10000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc10000-0p2a-3.html
-- title（58）：NH-RSC10000-0.2A-3 10000 V 0.2 A fusion supplies rectifier
-- description（150）：NH-RSC10000-0.2A-3 10000 V 0.2 A fusion supplies rectifier: 2.0 kW, 10000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：10000 V 0.2 A fusion supplies rectifier (NH-RSC10000-0.2A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p2a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1242；图片：6
-
-## /products/research-test/nh-rsc600-100.html
-- title（39）：NH-RSC600-100 600 V 100 A EDM rectifier
-- description（143）：NH-RSC600-100 600 V 100 A EDM rectifier: 60.0 kW, 600.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：600 V 100 A EDM rectifier (NH-RSC600-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc600-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1227；图片：6
-
-## /products/research-test/nh-rsc1500-10ma-2.html
-- title（61）：NH-RSC1500-10mA-2 0.01 kW 1500 V / 0.01 A Research &amp; Test
-- description（152）：NH-RSC1500-10mA-2 0.01 kW 1500 V / 0.01 A Research &amp; Test: 0.01 kW, 1500 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.01 kW 1500 V / 0.01 A Research &amp; Test Rectifiers (NH-RSC1500-10mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-10ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1263；图片：6
-
-## /products/research-test/nh-rsc1500-0p5a.html
-- title（49）：NH-RSC1500-0.5A 1500 V 0.5 A cable test rectifier
-- description（152）：NH-RSC1500-0.5A 1500 V 0.5 A cable test rectifier: 0.75 kW, 1500.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：1500 V 0.5 A cable test rectifier (NH-RSC1500-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1239；图片：6
-
-## /products/research-test/nh-rsc80000-1000ma.html
-- title（58）：NH-RSC80000-1000mA 80 kW 80000 V / 1 A Research &amp; Test
-- description（156）：NH-RSC80000-1000mA 80 kW 80000 V / 1 A Research &amp; Test: 80 kW, 80000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：80 kW 80000 V / 1 A Research &amp; Test Rectifiers (NH-RSC80000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1262；图片：6
-
-## /products/research-test/nh-rsc5000-0p5a.html
-- title（49）：NH-RSC5000-0.5A 5000 V 0.5 A SC magnets rectifier
-- description（151）：NH-RSC5000-0.5A 5000 V 0.5 A SC magnets rectifier: 2.5 kW, 5000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：5000 V 0.5 A SC magnets rectifier (NH-RSC5000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1236；图片：6
-
-## /products/research-test/nh-rsc30000-3a.html
-- title（48）：NH-RSC30000-3A 30000 V 3 A xenon lamps rectifier
-- description（152）：NH-RSC30000-3A 30000 V 3 A xenon lamps rectifier: 90.0 kW, 30000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air-cooled.
-- h1：30000 V 3 A xenon lamps rectifier (NH-RSC30000-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1250；图片：6
+- 词数：746；图片：3
+
+## /news/page-80.html
+- title（41）：Technical notes - page 80 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 80, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 80
+- canonical：https://zhengliu.nhpwr.com/en/news/page-80.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1601；图片：3
+
+## /news/page-61.html
+- title（41）：Technical notes - page 61 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 61, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 61
+- canonical：https://zhengliu.nhpwr.com/en/news/page-61.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1542；图片：3
+
+## /news/page-157.html
+- title（42）：Technical notes - page 157 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 157, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 157
+- canonical：https://zhengliu.nhpwr.com/en/news/page-157.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2015；图片：3
+
+## /news/page-113.html
+- title（42）：Technical notes - page 113 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 113, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 113
+- canonical：https://zhengliu.nhpwr.com/en/news/page-113.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1744；图片：3
+
+## /news/page-167.html
+- title（42）：Technical notes - page 167 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 167, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 167
+- canonical：https://zhengliu.nhpwr.com/en/news/page-167.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2067；图片：3
+
+## /news/page-11.html
+- title（41）：Technical notes - page 11 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 11, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 11
+- canonical：https://zhengliu.nhpwr.com/en/news/page-11.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1550；图片：3
+
+## /news/page-114.html
+- title（42）：Technical notes - page 114 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 114, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 114
+- canonical：https://zhengliu.nhpwr.com/en/news/page-114.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1835；图片：3
+
+## /news/page-137.html
+- title（42）：Technical notes - page 137 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 137, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 137
+- canonical：https://zhengliu.nhpwr.com/en/news/page-137.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2134；图片：3
+
+## /news/page-77.html
+- title（41）：Technical notes - page 77 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 77, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 77
+- canonical：https://zhengliu.nhpwr.com/en/news/page-77.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1575；图片：3
+
+## /news/page-156.html
+- title（42）：Technical notes - page 156 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 156, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 156
+- canonical：https://zhengliu.nhpwr.com/en/news/page-156.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1983；图片：3
+
+## /news/page-33.html
+- title（41）：Technical notes - page 33 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 33, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 33
+- canonical：https://zhengliu.nhpwr.com/en/news/page-33.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1533；图片：3
+
+## /news/page-24.html
+- title（41）：Technical notes - page 24 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 24, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 24
+- canonical：https://zhengliu.nhpwr.com/en/news/page-24.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1584；图片：3
+
+## /news/page-27.html
+- title（41）：Technical notes - page 27 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 27, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 27
+- canonical：https://zhengliu.nhpwr.com/en/news/page-27.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1542；图片：3
+
+## /news/page-63.html
+- title（41）：Technical notes - page 63 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 63, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 63
+- canonical：https://zhengliu.nhpwr.com/en/news/page-63.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1541；图片：3
+
+## /news/page-10.html
+- title（41）：Technical notes - page 10 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 10, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 10
+- canonical：https://zhengliu.nhpwr.com/en/news/page-10.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1539；图片：3
+
+## /news/page-56.html
+- title（41）：Technical notes - page 56 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 56, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 56
+- canonical：https://zhengliu.nhpwr.com/en/news/page-56.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1567；图片：3
+
+## /news/page-153.html
+- title（42）：Technical notes - page 153 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 153, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 153
+- canonical：https://zhengliu.nhpwr.com/en/news/page-153.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2061；图片：3
+
+## /news/page-101.html
+- title（42）：Technical notes - page 101 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 101, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 101
+- canonical：https://zhengliu.nhpwr.com/en/news/page-101.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1834；图片：3
+
+## /news/page-99.html
+- title（41）：Technical notes - page 99 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 99, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 99
+- canonical：https://zhengliu.nhpwr.com/en/news/page-99.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1994；图片：3
+
+## /news/page-129.html
+- title（42）：Technical notes - page 129 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 129, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 129
+- canonical：https://zhengliu.nhpwr.com/en/news/page-129.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1959；图片：3
+
+## /news/
+- title（31）：Technical notes - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. 6960 articles with parameter tables, worked examples and acceptance
+- h1：Technical notes
+- canonical：https://zhengliu.nhpwr.com/en/news/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1546；图片：3
+
+## /news/page-149.html
+- title（42）：Technical notes - page 149 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 149, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 149
+- canonical：https://zhengliu.nhpwr.com/en/news/page-149.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2120；图片：3
+
+## /news/page-118.html
+- title（42）：Technical notes - page 118 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 118, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 118
+- canonical：https://zhengliu.nhpwr.com/en/news/page-118.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1963；图片：3
+
+## /news/page-53.html
+- title（41）：Technical notes - page 53 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 53, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 53
+- canonical：https://zhengliu.nhpwr.com/en/news/page-53.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1570；图片：3
+
+## /news/page-49.html
+- title（41）：Technical notes - page 49 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 49, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 49
+- canonical：https://zhengliu.nhpwr.com/en/news/page-49.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1588；图片：3
+
+## /news/page-68.html
+- title（41）：Technical notes - page 68 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 68, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 68
+- canonical：https://zhengliu.nhpwr.com/en/news/page-68.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1561；图片：3
+
+## /news/page-104.html
+- title（42）：Technical notes - page 104 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 104, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 104
+- canonical：https://zhengliu.nhpwr.com/en/news/page-104.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1864；图片：3
+
+## /news/page-95.html
+- title（41）：Technical notes - page 95 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 95, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 95
+- canonical：https://zhengliu.nhpwr.com/en/news/page-95.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1575；图片：3
+
+## /news/page-16.html
+- title（41）：Technical notes - page 16 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 16, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 16
+- canonical：https://zhengliu.nhpwr.com/en/news/page-16.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1582；图片：3
+
+## /news/page-32.html
+- title（41）：Technical notes - page 32 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 32, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 32
+- canonical：https://zhengliu.nhpwr.com/en/news/page-32.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1522；图片：3
+
+## /news/page-98.html
+- title（41）：Technical notes - page 98 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 98, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 98
+- canonical：https://zhengliu.nhpwr.com/en/news/page-98.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1644；图片：3
+
+## /news/page-29.html
+- title（41）：Technical notes - page 29 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 29, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 29
+- canonical：https://zhengliu.nhpwr.com/en/news/page-29.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1546；图片：3
+
+## /news/page-89.html
+- title（41）：Technical notes - page 89 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 89, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 89
+- canonical：https://zhengliu.nhpwr.com/en/news/page-89.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1586；图片：3
+
+## /news/page-140.html
+- title（42）：Technical notes - page 140 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 140, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 140
+- canonical：https://zhengliu.nhpwr.com/en/news/page-140.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2067；图片：3
+
+## /news/page-20.html
+- title（41）：Technical notes - page 20 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 20, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 20
+- canonical：https://zhengliu.nhpwr.com/en/news/page-20.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1550；图片：3
+
+## /news/page-48.html
+- title（41）：Technical notes - page 48 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 48, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 48
+- canonical：https://zhengliu.nhpwr.com/en/news/page-48.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1540；图片：3
+
+## /news/page-148.html
+- title（42）：Technical notes - page 148 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 148, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 148
+- canonical：https://zhengliu.nhpwr.com/en/news/page-148.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2176；图片：3
+
+## /news/page-90.html
+- title（41）：Technical notes - page 90 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 90, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 90
+- canonical：https://zhengliu.nhpwr.com/en/news/page-90.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1592；图片：3
+
+## /news/page-150.html
+- title（42）：Technical notes - page 150 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 150, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 150
+- canonical：https://zhengliu.nhpwr.com/en/news/page-150.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2104；图片：3
+
+## /news/page-71.html
+- title（41）：Technical notes - page 71 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 71, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 71
+- canonical：https://zhengliu.nhpwr.com/en/news/page-71.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1546；图片：3
+
+## /news/page-36.html
+- title（41）：Technical notes - page 36 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 36, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 36
+- canonical：https://zhengliu.nhpwr.com/en/news/page-36.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1542；图片：3
+
+## /news/page-50.html
+- title（41）：Technical notes - page 50 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 50, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 50
+- canonical：https://zhengliu.nhpwr.com/en/news/page-50.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1580；图片：3
+
+## /news/page-5.html
+- title（40）：Technical notes - page 5 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 5, newest first. 6960 articles with parameter tables, worked ex
+- h1：Technical notes — page 5
+- canonical：https://zhengliu.nhpwr.com/en/news/page-5.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1524；图片：3
+
+## /news/page-146.html
+- title（42）：Technical notes - page 146 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 146, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 146
+- canonical：https://zhengliu.nhpwr.com/en/news/page-146.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2142；图片：3
+
+## /news/page-51.html
+- title（41）：Technical notes - page 51 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 51, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 51
+- canonical：https://zhengliu.nhpwr.com/en/news/page-51.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1551；图片：3
+
+## /news/page-96.html
+- title（41）：Technical notes - page 96 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 96, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 96
+- canonical：https://zhengliu.nhpwr.com/en/news/page-96.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1552；图片：3
+
+## /news/page-127.html
+- title（42）：Technical notes - page 127 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 127, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 127
+- canonical：https://zhengliu.nhpwr.com/en/news/page-127.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1992；图片：3
+
+## /news/page-141.html
+- title（42）：Technical notes - page 141 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 141, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 141
+- canonical：https://zhengliu.nhpwr.com/en/news/page-141.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2070；图片：3
+
+## /news/page-52.html
+- title（41）：Technical notes - page 52 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 52, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 52
+- canonical：https://zhengliu.nhpwr.com/en/news/page-52.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1584；图片：3
+
+## /news/page-131.html
+- title（42）：Technical notes - page 131 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 131, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 131
+- canonical：https://zhengliu.nhpwr.com/en/news/page-131.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2027；图片：3
+
+## /news/page-15.html
+- title（41）：Technical notes - page 15 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 15, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 15
+- canonical：https://zhengliu.nhpwr.com/en/news/page-15.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1540；图片：3
+
+## /news/page-26.html
+- title（41）：Technical notes - page 26 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 26, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 26
+- canonical：https://zhengliu.nhpwr.com/en/news/page-26.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1555；图片：3
+
+## /news/page-136.html
+- title（42）：Technical notes - page 136 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 136, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 136
+- canonical：https://zhengliu.nhpwr.com/en/news/page-136.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2028；图片：3
+
+## /news/page-45.html
+- title（41）：Technical notes - page 45 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 45, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 45
+- canonical：https://zhengliu.nhpwr.com/en/news/page-45.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1582；图片：3
+
+## /news/page-62.html
+- title（41）：Technical notes - page 62 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 62, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 62
+- canonical：https://zhengliu.nhpwr.com/en/news/page-62.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1594；图片：3
+
+## /news/page-123.html
+- title（42）：Technical notes - page 123 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 123, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 123
+- canonical：https://zhengliu.nhpwr.com/en/news/page-123.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2046；图片：3
+
+## /news/page-22.html
+- title（41）：Technical notes - page 22 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 22, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 22
+- canonical：https://zhengliu.nhpwr.com/en/news/page-22.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1559；图片：3
+
+## /news/page-74.html
+- title（41）：Technical notes - page 74 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 74, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 74
+- canonical：https://zhengliu.nhpwr.com/en/news/page-74.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1556；图片：3
+
+## /news/page-122.html
+- title（42）：Technical notes - page 122 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 122, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 122
+- canonical：https://zhengliu.nhpwr.com/en/news/page-122.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2010；图片：3
+
+## /news/page-102.html
+- title（42）：Technical notes - page 102 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 102, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 102
+- canonical：https://zhengliu.nhpwr.com/en/news/page-102.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1880；图片：3
+
+## /news/page-70.html
+- title（41）：Technical notes - page 70 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 70, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 70
+- canonical：https://zhengliu.nhpwr.com/en/news/page-70.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1541；图片：3
+
+## /news/page-35.html
+- title（41）：Technical notes - page 35 - Nenghua Power
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 35, newest first. 6960 articles with parameter tables, worked e
+- h1：Technical notes — page 35
+- canonical：https://zhengliu.nhpwr.com/en/news/page-35.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1558；图片：3
+
+## /news/page-166.html
+- title（42）：Technical notes - page 166 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 166, newest first. 6960 articles with parameter tables, worked
+- h1：Technical notes — page 166
+- canonical：https://zhengliu.nhpwr.com/en/news/page-166.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2110；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

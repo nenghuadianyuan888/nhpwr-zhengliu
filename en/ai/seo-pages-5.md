@@ -1,4504 +1,4504 @@
 # Rectifier Power Supply — seo-pages (5/36)
 
-## /news/maint/maint-alu-1002-9177.html
-- title（40）：Al smelting: fan noise and dust build-up
-- description（149）：aluminium smelting — fan noise and dust build-up: 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process
-- h1：Al smelting: fan noise and dust build-up
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1002-9177.html
+## /products/vacuum-coating/nh-vac800-80-25.html
+- title（51）：NH-VAC800-80-25 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-25 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-25.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
 
-## /news/maint/maint-battery-3491-2343.html
-- title（60）：20000 A 100 V IGBT water-cooled for graphitising furnaces #4
-- description（149）：graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #4. 200 A at 300 V DC (75 kW cabinet), sized at 500–5,000 A heater.
-- h1：20000 A 100 V IGBT water-cooled for graphitising furnaces #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3491-2343.html
+## /products/vacuum-coating/nh-vac30000-1a-3.html
+- title（50）：NH-VAC30000-1A-3 30000 V 1 A X-ray tubes rectifier
+- description（155）：NH-VAC30000-1A-3 30000 V 1 A X-ray tubes rectifier: 30.0 kW, 30000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 1 A X-ray tubes rectifier (NH-VAC30000-1A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1a-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
 
-## /news/maint/maint-chlor-1507-7078.html
-- title（58）：chlor-alkali: low DC voltage with rising ripple (retrofit)
-- description（150）：chlor-alkali electrolysis — low DC voltage with rising ripple (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)
-- h1：chlor-alkali: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1507-7078.html
+## /products/vacuum-coating/nh-vac3000-2a.html
+- title（46）：NH-VAC3000-2A 3000 V 2 A X-ray tubes rectifier
+- description（149）：NH-VAC3000-2A 3000 V 2 A X-ray tubes rectifier: 6.0 kW, 3000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 2 A X-ray tubes rectifier (NH-VAC3000-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-2a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
 
-## /news/maint/maint-cu-1037-340.html
-- title（56）：Cu/Zn electrowinning: reversing faults and shoot-through
-- description（150）：copper and zinc electrowinning — reversing faults and shoot-through alarms: 31,200 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) for a 99 m² l
-- h1：Cu/Zn electrowinning: reversing faults and shoot-through
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1037-340.html
+## /products/vacuum-coating/nh-vac800-80-12.html
+- title（51）：NH-VAC800-80-12 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-12 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-12.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
 
-## /news/maint/maint-ec-3544-1773.html
-- title（59）：1000 A 100 V high-frequency switching for hard anodising #2
-- description（132）：hard anodising: 1000 A 100 V high-frequency switching for hard anodising #2. 580 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
-- h1：1000 A 100 V high-frequency switching for hard anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3544-1773.html
+## /products/vacuum-coating/nh-vac10000-20ma.html
+- title（66）：NH-VAC10000-20mA 0.2 kW 10000 V / 0.02 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC10000-20mA 0.2 kW 10000 V / 0.02 A Vacuum Coating &amp; Beam: 0.2 kW, 10000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.2 kW 10000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-20ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：897；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
 
-## /news/maint/maint-cu-1866-4857.html
-- title（51）：Cu/Zn electrowinning: low power factor (multi-tank)
-- description（150）：copper and zinc electrowinning — low power factor and harmonic limits (multi-tank parallel line): 44,700 A at 200 V (1000 kW × 9 cabinets (9,000 kW in
-- h1：Cu/Zn electrowinning: low power factor (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1866-4857.html
+## /products/vacuum-coating/nh-vac800-80-13.html
+- title（51）：NH-VAC800-80-13 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-13 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
 
-## /news/maint/maint-chlor-1527-451.html
-- title（50）：chlor-alkali: current display disagrees (retrofit)
-- description（149）：chlor-alkali electrolysis — current display disagrees with measurement (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW
-- h1：chlor-alkali: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1527-451.html
+## /products/vacuum-coating/nh-vac3000-200ma-2.html
+- title（66）：NH-VAC3000-200mA-2 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC3000-200mA-2 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam: 0.6 kW, 3000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-200ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1478；图片：6
 
-## /news/maint/maint-cu-2451-5336.html
-- title（53）：8000 A 150 V SCR phase-control for hydrometallurgy #9
-- description（136）：hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #9. 35,100 A at 200 V DC (1000 kW x 8 units), sized at 250–350 A/m².
-- h1：8000 A 150 V SCR phase-control for hydrometallurgy #9
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-2451-5336.html
+## /products/vacuum-coating/nh-vac30000-200ma.html
+- title（64）：NH-VAC30000-200mA 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC30000-200mA 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam: 6 kW, 30000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-200ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
 
-## /news/maint/maint-battery-3413-183.html
-- title（54）：100 A 220 V SCR phase-control for station DC panels #5
-- description（149）：station DC panels: 100 A 220 V SCR phase-control for station DC panels #5. 390 A at 300 V DC (150 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：100 A 220 V SCR phase-control for station DC panels #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3413-183.html
+## /products/vacuum-coating/nh-vac24-200-25.html
+- title（52）：NH-VAC24-200-25 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-25 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-25.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
 
-## /news/maint/maint-plating-2103-2405.html
-- title（60）：2000 A 15 V high-frequency switching for hardware plating #4
-- description（149）：hardware plating: 2000 A 15 V high-frequency switching for hardware plating #4. 9,600 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60
-- h1：2000 A 15 V high-frequency switching for hardware plating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2103-2405.html
+## /products/vacuum-coating/nh-vac1000-5a.html
+- title（46）：NH-VAC1000-5A 1000 V 5 A X-ray tubes rectifier
+- description（149）：NH-VAC1000-5A 1000 V 5 A X-ray tubes rectifier: 5.0 kW, 1000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 5 A X-ray tubes rectifier (NH-VAC1000-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-5a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
 
-## /news/maint/maint-alu-1818-6171.html
-- title（54）：Al smelting: poor current sharing between (multi-tank)
-- description（150）：aluminium smelting — poor current sharing between parallel cabinets (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in
-- h1：Al smelting: poor current sharing between (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1818-6171.html
+## /products/vacuum-coating/nh-vac30-150-18.html
+- title（52）：NH-VAC30-150-18 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-18 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-18.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
 
-## /news/maint/maint-anodizing-1267-6674.html
-- title（47）：anodising: low power factor and harmonic limits
-- description（150）：aluminium anodising — low power factor and harmonic limits: 570 A at 18 V (10 kW single cabinet) for a 379 dm² load at 1.5, with process window, setti
-- h1：anodising: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1267-6674.html
+## /products/vacuum-coating/nh-vac3000-200ma.html
+- title（64）：NH-VAC3000-200mA 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC3000-200mA 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam: 0.6 kW, 3000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-200ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
 
-## /news/maint/maint-cu-1492-3657.html
-- title（62）：Cu/Zn electrowinning: low power factor and harmonic (retrofit)
-- description（150）：copper and zinc electrowinning — low power factor and harmonic limits (legacy rectifier retrofit): 26,500 A at 200 V (1000 kW × 6 cabinets (6,000 kW i
-- h1：Cu/Zn electrowinning: low power factor and harmonic (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1492-3657.html
+## /products/vacuum-coating/nh-vac80-50.html
+- title（65）：NH-VAC80-50 4 kW 80 V / 50 A Vacuum Coating &amp; Beam Rectifiers
+- description（161）：NH-VAC80-50 4 kW 80 V / 50 A Vacuum Coating &amp; Beam Rectifiers: 4 kW, 80 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4 kW 80 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-50.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
 
-## /news/maint/maint-ec-1312-6674.html
-- title（56）：electrocoagulation: low power factor and harmonic limits
-- description（150）：electrochemical water treatment — low power factor and harmonic limits: 3,700 A at 60 V (300 kW single cabinet) for a 1844 dm² load at 20.0, with proc
-- h1：electrocoagulation: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1312-6674.html
+## /products/vacuum-coating/nh-vac150000-0p5a-4.html
+- title（59）：NH-VAC150000-0.5A-4 150000 V 0.5 A laser supplies rectifier
+- description（153）：NH-VAC150000-0.5A-4 150000 V 0.5 A laser supplies rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：150000 V 0.5 A laser supplies rectifier (NH-VAC150000-0.5A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p5a-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
 
-## /news/maint/maint-alu-1427-6591.html
-- title（62）：Al smelting: cabinet over-temperature or high water (retrofit)
-- description（149）：aluminium smelting — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000
-- h1：Al smelting: cabinet over-temperature or high water (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1427-6591.html
+## /products/vacuum-coating/nh-vac800-200-4.html
+- title（52）：NH-VAC800-200-4 800 V 200 A vacuum coating rectifier
+- description（158）：NH-VAC800-200-4 800 V 200 A vacuum coating rectifier: 160.0 kW, 800.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 200 A vacuum coating rectifier (NH-VAC800-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-200-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
 
-## /news/maint/maint-battery-1742-6591.html
-- title（62）：battery formation: cabinet over-temperature or high (retrofit)
-- description（149）：battery formation and cycling — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 250 A at 300 V (75 kW single cabinet)
-- h1：battery formation: cabinet over-temperature or high (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1742-6591.html
+## /products/vacuum-coating/nh-vac800-20-3.html
+- title（50）：NH-VAC800-20-3 800 V 20 A vacuum coating rectifier
+- description（148）：NH-VAC800-20-3 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
 
-## /news/maint/maint-battery-2669-1209.html
-- title（53）：100 A 5 V high-frequency switching for cell formation
-- description（130）：battery formation: 100 A 5 V high-frequency switching for cell formation. 320 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
-- h1：100 A 5 V high-frequency switching for cell formation
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2669-1209.html
+## /products/vacuum-coating/nh-vac48-200-24.html
+- title（51）：NH-VAC48-200-24 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-24 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-24.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
 
-## /news/maint/maint-pcb-1222-6674.html
-- title（49）：PCB plating: low power factor and harmonic limits
-- description（150）：PCB copper plating — low power factor and harmonic limits: 5,500 A at 18 V (100 kW single cabinet) for a 1574 dm² load at 3.5, with process window, se
-- h1：PCB plating: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1222-6674.html
+## /products/vacuum-coating/nh-vac1000-100ma-3.html
+- title（66）：NH-VAC1000-100mA-3 0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC1000-100mA-3 0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam: 0.1 kW, 1000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-100mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
 
-## /news/maint/maint-cu-3134-7314.html
-- title（60）：15000 A 350 V IGBT water-cooled for zinc EW: fault checklist
-- description（123）：zinc electrowinning: 15000 A 350 V IGBT water-cooled for zinc EW: fault checklist. 44,100 A at 200 V DC (1000 kW x 9 units)
-- h1：15000 A 350 V IGBT water-cooled for zinc EW: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3134-7314.html
+## /products/vacuum-coating/nh-vac100-300-7.html
+- title（58）：NH-VAC100-300-7 100 V 300 A magnetron sputtering rectifier
+- description（155）：NH-VAC100-300-7 100 V 300 A magnetron sputtering rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 300 A magnetron sputtering rectifier (NH-VAC100-300-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
 
-## /news/maint/maint-cu-3101-5689.html
-- title（62）：15000 A 150 V IGBT water-cooled for copper EW: fault checklist
-- description（128）：copper electrowinning: 15000 A 150 V IGBT water-cooled for copper EW: fault checklist. 58,900 A at 200 V DC (1000 kW x 12 units)
-- h1：15000 A 150 V IGBT water-cooled for copper EW: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3101-5689.html
+## /products/vacuum-coating/nh-vac1500-100ma.html
+- title（65）：NH-VAC1500-100mA 0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC1500-100mA 0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam: 0.15 kW, 1500 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-100ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
 
-## /news/maint/maint-h2-1552-7078.html
-- title（61）：H2 electrolysis: low DC voltage with rising ripple (retrofit)
-- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in t
-- h1：H2 electrolysis: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1552-7078.html
+## /products/vacuum-coating/nh-vac100000-20ma.html
+- title（66）：NH-VAC100000-20mA 2 kW 100000 V / 0.02 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC100000-20mA 2 kW 100000 V / 0.02 A Vacuum Coating &amp; Beam: 2 kW, 100000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：2 kW 100000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-20ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
 
-## /news/maint/maint-battery-1750-451.html
-- title（55）：battery formation: current display disagrees (retrofit)
-- description（150）：battery formation and cycling — current display disagrees with measurement (legacy rectifier retrofit): 350 A at 300 V (100 kW single cabinet) for a 3
-- h1：battery formation: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1750-451.html
+## /products/vacuum-coating/nh-vac1500-50.html
+- title（59）：NH-VAC1500-50 75 kW 1500 V / 50 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC1500-50 75 kW 1500 V / 50 A Vacuum Coating &amp; Beam: 75 kW, 1500 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：75 kW 1500 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
 
-## /news/maint/maint-cu-1472-6591.html
-- title（57）：Cu/Zn electrowinning: cabinet over-temperature (retrofit)
-- description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 32,800 A at 200 V (1000 kW × 7 cabine
-- h1：Cu/Zn electrowinning: cabinet over-temperature (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1472-6591.html
+## /products/vacuum-coating/nh-vac1000-500ma-3.html
+- title（66）：NH-VAC1000-500mA-3 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC1000-500mA-3 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam: 0.5 kW, 1000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
 
-## /news/maint/maint-battery-1327-7257.html
-- title（52）：battery formation: low DC voltage with rising ripple
-- description（150）：battery formation and cycling — low DC voltage with rising ripple: 250 A at 300 V (75 kW single cabinet) for a 25 通道 load at 0.1, with process window,
-- h1：battery formation: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1327-7257.html
+## /products/vacuum-coating/nh-vac50000-1000ma.html
+- title（64）：NH-VAC50000-1000mA 50 kW 50000 V / 1 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC50000-1000mA 50 kW 50000 V / 1 A Vacuum Coating &amp; Beam: 50 kW, 50000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50 kW 50000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-1000ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
 
-## /news/maint/maint-battery-2836-1378.html
-- title（53）：50 A 1000 V SCR phase-control for burn-in test: fault
-- description（146）：burn-in testing: 50 A 1000 V SCR phase-control for burn-in test: fault checklist. 390 A at 300 V DC (150 kW cabinet), sized at 5–50 A per channel.
-- h1：50 A 1000 V SCR phase-control for burn-in test: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2836-1378.html
+## /products/vacuum-coating/nh-vac100-100-2.html
+- title（53）：NH-VAC100-100-2 100 V 100 A plasma spraying rectifier
+- description（158）：NH-VAC100-100-2 100 V 100 A plasma spraying rectifier: 10.0 kW, 100.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 100 A plasma spraying rectifier (NH-VAC100-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-100-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
 
-## /news/maint/maint-plating-1598-6591.html
-- title（58）：plating: cabinet over-temperature or high water (retrofit)
-- description（150）：hardware electroplating — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 1,500 A at 12 V (20 kW single cabinet) for a
-- h1：plating: cabinet over-temperature or high water (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1598-6591.html
+## /products/vacuum-coating/nh-vac48-200-14.html
+- title（51）：NH-VAC48-200-14 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-14 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-14.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/maint/maint-anodizing-3792-3672.html
-- title（62）：10000 A 22 V high-frequency switching for profile anodising #8
-- description（127）：aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #8. 2,500 A at 18 V DC (50 kW cabinet)
-- h1：10000 A 22 V high-frequency switching for profile anodising #8
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3792-3672.html
+## /products/vacuum-coating/nh-vac24-200-20.html
+- title（52）：NH-VAC24-200-20 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-20 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-20.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
 
-## /news/maint/maint-foil-3218-5623.html
-- title（57）：500 A 15 V high-frequency switching for electroforming #6
-- description（127）：electroforming: 500 A 15 V high-frequency switching for electroforming #6. 880 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
-- h1：500 A 15 V high-frequency switching for electroforming #6
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3218-5623.html
+## /products/vacuum-coating/nh-vac400-500-7.html
+- title（58）：NH-VAC400-500-7 400 V 500 A magnetron sputtering rectifier
+- description（152）：NH-VAC400-500-7 400 V 500 A magnetron sputtering rectifier: 200.0 kW, 400.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：400 V 500 A magnetron sputtering rectifier (NH-VAC400-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
 
-## /news/maint/maint-battery-1347-9016.html
-- title（61）：battery formation: current display disagrees with measurement
-- description（150）：battery formation and cycling — current display disagrees with measurement: 210 A at 300 V (75 kW single cabinet) for a 93 通道 load at 0.1, with proces
-- h1：battery formation: current display disagrees with measurement
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1347-9016.html
+## /products/vacuum-coating/nh-vac30-150-6.html
+- title（51）：NH-VAC30-150-6 30 V 150 A xenon UV curing rectifier
+- description（150）：NH-VAC30-150-6 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
 
-## /news/maint/maint-ec-1302-9016.html
-- title（62）：electrocoagulation: current display disagrees with measurement
-- description（150）：electrochemical water treatment — current display disagrees with measurement: 2,900 A at 60 V (200 kW single cabinet) for a 1474 dm² load at 20.0, wit
-- h1：electrocoagulation: current display disagrees with measurement
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1302-9016.html
+## /products/vacuum-coating/nh-vac600-30-5.html
+- title（50）：NH-VAC600-30-5 600 V 30 A vacuum coating rectifier
+- description（148）：NH-VAC600-30-5 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
 
-## /news/maint/maint-cu-3196-7432.html
-- title（54）：6000 A 250 V IGBT water-cooled for nickel-cobalt EW #3
-- description（130）：nickel and cobalt electrowinning: 6000 A 250 V IGBT water-cooled for nickel-cobalt EW #3. 13,000 A at 200 V DC (1000 kW x 3 units)
-- h1：6000 A 250 V IGBT water-cooled for nickel-cobalt EW #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3196-7432.html
+## /products/vacuum-coating/nh-vac800-20-23.html
+- title（52）：NH-VAC800-20-23 800 V 20 A plasma spraying rectifier
+- description（156）：NH-VAC800-20-23 800 V 20 A plasma spraying rectifier: 16.0 kW, 800.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A plasma spraying rectifier (NH-VAC800-20-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-23.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
 
-## /news/maint/maint-ec-3895-1200.html
-- title（58）：50 A 50 V modular for cathodic protection: fault checklist
-- description（150）：cathodic protection: 50 A 50 V modular for cathodic protection: fault checklist. 180 A at 60 V DC (10 kW cabinet), sized at 0.5–2 mA/cm² protection cu
-- h1：50 A 50 V modular for cathodic protection: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3895-1200.html
+## /products/vacuum-coating/nh-vac5000-5a.html
+- title（49）：NH-VAC5000-5A 5000 V 5 A laser supplies rectifier
+- description（153）：NH-VAC5000-5A 5000 V 5 A laser supplies rectifier: 25.0 kW, 5000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 5 A laser supplies rectifier (NH-VAC5000-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-5a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
 
-## /news/maint/maint-h2-2951-8963.html
-- title（60）：3000 A 100 V SCR phase-control for hydrogen: fault checklist
-- description（125）：hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: fault checklist. 12,000 A at 300 V DC (1000 kW x 4 units)
-- h1：3000 A 100 V SCR phase-control for hydrogen: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2951-8963.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/maint/maint-anodizing-1662-7078.html
-- title（55）：anodising: low DC voltage with rising ripple (retrofit)
-- description（150）：aluminium anodising — low DC voltage with rising ripple (legacy rectifier retrofit): 440 A at 18 V (10 kW single cabinet) for a 294 dm² load at 1.5, w
-- h1：anodising: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1662-7078.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/page-10.html
-- title（49）：Fault &amp; Maintenance - page 10 - Nenghua Power
-- description（162）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 10, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 10
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-10.html
+## /products/vacuum-coating/page-5.html
+- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.5 | Nenghua Power
+- description（158）：Page 5. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
+- h1：Vacuum Coating &amp; Beam Rectifiers - page 5
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2348；图片：3
-
-## /news/maint/maint-plating-2185-2420.html
-- title（50）：2000 A 18 V IGBT water-cooled for plastics plating
-- description（150）：plating on plastics: 2000 A 18 V IGBT water-cooled for plastics plating. 5,000 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm²
-- h1：2000 A 18 V IGBT water-cooled for plastics plating
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2185-2420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-plating-1936-2016.html
-- title（55）：plating: thyristor failure and blown fuses (multi-tank)
-- description（149）：hardware electroplating — thyristor failure and blown fuses (multi-tank parallel line): 4,500 A at 12 V (50 kW single cabinet) for a 1132 dm² load at
-- h1：plating: thyristor failure and blown fuses (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1936-2016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-alu-1417-7078.html
-- title（57）：Al smelting: low DC voltage with rising ripple (retrofit)
-- description（150）：aluminium smelting — low DC voltage with rising ripple (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
-- h1：Al smelting: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1417-7078.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
-
-## /news/maint/maint-plating-2053-5254.html
-- title（55）：1500 A 24 V pulse for hardware plating: fault checklist
-- description（149）：hardware plating: 1500 A 24 V pulse for hardware plating: fault checklist. 2,200 A at 12 V DC (30 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm²
-- h1：1500 A 24 V pulse for hardware plating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2053-5254.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-plating-2357-1435.html
-- title（53）：2000 A 12 V modular for hypochlorite: fault checklist
-- description（124）：sodium hypochlorite generation: 2000 A 12 V modular for hypochlorite: fault checklist. 67,300 A at 12 V DC (1000 kW cabinet)
-- h1：2000 A 12 V modular for hypochlorite: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2357-1435.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
-
-## /news/maint/maint-battery-2615-1156.html
-- title（56）：500 A 100 V high-frequency switching for pack testing #3
-- description（150）：battery pack testing: 500 A 100 V high-frequency switching for pack testing #3. 220 A at 300 V DC (75 kW cabinet), sized at 0.5–2 C charge and dischar
-- h1：500 A 100 V high-frequency switching for pack testing #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2615-1156.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/maint/maint-foil-1794-3657.html
-- title（60）：copper foil: low power factor and harmonic limits (retrofit)
-- description（150）：copper foil electrodeposition — low power factor and harmonic limits (legacy rectifier retrofit): 19,100 A at 6 V (150 kW single cabinet) for a 478 dm
-- h1：copper foil: low power factor and harmonic limits (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1794-3657.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：958；图片：3
-
-## /news/maint/maint-alu-1806-3097.html
-- title（59）：Al smelting: low DC voltage with rising ripple (multi-tank)
-- description（149）：aluminium smelting — low DC voltage with rising ripple (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for
-- h1：Al smelting: low DC voltage with rising ripple (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1806-3097.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/maint/maint-pcb-1217-340.html
-- title（54）：PCB plating: reversing faults and shoot-through alarms
-- description（150）：PCB copper plating — reversing faults and shoot-through alarms: 4,900 A at 18 V (100 kW single cabinet) for a 1389 dm² load at 3.5, with process windo
-- h1：PCB plating: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1217-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/maint/maint-h2-1562-6591.html
-- title（60）：H2 electrolysis: cabinet over-temperature or high (retrofit)
-- description（150）：water electrolysis for hydrogen — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabine
-- h1：H2 electrolysis: cabinet over-temperature or high (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1562-6591.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/maint/maint-battery-1352-340.html
-- title（60）：battery formation: reversing faults and shoot-through alarms
-- description（150）：battery formation and cycling — reversing faults and shoot-through alarms: 280 A at 300 V (100 kW single cabinet) for a 56 通道 load at 0.1, with proces
-- h1：battery formation: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1352-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/maint/maint-chlor-1092-9177.html
-- title（41）：chlor-alkali: fan noise and dust build-up
-- description（150）：chlor-alkali electrolysis — fan noise and dust build-up: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with proc
-- h1：chlor-alkali: fan noise and dust build-up
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1092-9177.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/maint/maint-pcb-1989-7775.html
-- title（61）：1000 A 6 V SCR phase-control for PCB plating: fault checklist
-- description（149）：PCB plating: 1000 A 6 V SCR phase-control for PCB plating: fault checklist. 3,900 A at 18 V DC (75 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm²
-- h1：1000 A 6 V SCR phase-control for PCB plating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1989-7775.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/maint/maint-cu-1487-1174.html
-- title（49）：Cu/Zn electrowinning: reversing faults (retrofit)
-- description（149）：copper and zinc electrowinning — reversing faults and shoot-through alarms (legacy rectifier retrofit): 15,400 A at 200 V (800 kW × 4 cabinets (3,200
-- h1：Cu/Zn electrowinning: reversing faults (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1487-1174.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-foil-3746-7546.html
-- title（62）：20000 A 15 V SCR phase-control for copper foil (8,100 A / 6 V)
-- description（135）：copper foil electrodeposition: 20000 A 15 V SCR phase-control for copper foil. 7,300 A at 6 V DC (50 kW cabinet), sized at 30–50 A/dm².
-- h1：20000 A 15 V SCR phase-control for copper foil (8,100 A / 6 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3746-7546.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/maint/maint-h2-1102-7257.html
-- title（50）：H2 electrolysis: low DC voltage with rising ripple
-- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.
-- h1：H2 electrolysis: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1102-7257.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/maint-battery-3662-7107.html
-- title（59）：100 A 48 V high-frequency switching for battery charging #7
-- description（134）：battery charging: 100 A 48 V high-frequency switching for battery charging #7. 330 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
-- h1：100 A 48 V high-frequency switching for battery charging #7
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3662-7107.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
-
-## /news/maint/maint-battery-3558-6079.html
-- title（58）：40 A 600 V pulse for magnetron sputtering: fault checklist
-- description（145）：magnetron sputtering: 40 A 600 V pulse for magnetron sputtering: fault checklist. 170 A at 300 V DC (50 kW cabinet), sized at 5–100 A per target.
-- h1：40 A 600 V pulse for magnetron sputtering: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3558-6079.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/maint/maint-cu-1047-9177.html
-- title（49）：Cu/Zn electrowinning: fan noise and dust build-up
-- description（150）：copper and zinc electrowinning — fan noise and dust build-up: 53,200 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 169 m² load at 315.
-- h1：Cu/Zn electrowinning: fan noise and dust build-up
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1047-9177.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-chlor-2417-5726.html
-- title（48）：20000 A 400 V IGBT water-cooled for chlor-alkali
-- description（138）：chlor-alkali electrolysis: 20000 A 400 V IGBT water-cooled for chlor-alkali. 13,500 A at 400 V DC (1000 kW x 6 units), sized at 3–6 kA/m².
-- h1：20000 A 400 V IGBT water-cooled for chlor-alkali
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-2417-5726.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/maint/maint-battery-3626-8940.html
-- title（60）：50 A 1000 V modular for plasma applications: fault checklist
-- description（144）：plasma applications: 50 A 1000 V modular for plasma applications: fault checklist. 160 A at 300 V DC (50 kW cabinet), sized at 1–20 A discharge.
-- h1：50 A 1000 V modular for plasma applications: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3626-8940.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/maint/maint-foil-3771-5604.html
-- title（62）：10000 A 18 V SCR phase-control for copper foil (5,100 A / 6 V)
-- description（135）：copper foil electrodeposition: 10000 A 18 V SCR phase-control for copper foil. 4,300 A at 6 V DC (30 kW cabinet), sized at 30–50 A/dm².
-- h1：10000 A 18 V SCR phase-control for copper foil (5,100 A / 6 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3771-5604.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-ec-1282-7257.html
-- title（53）：electrocoagulation: low DC voltage with rising ripple
-- description（149）：electrochemical water treatment — low DC voltage with rising ripple: 1,500 A at 60 V (100 kW single cabinet) for a 734 dm² load at 20.0, with process
-- h1：electrocoagulation: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1282-7257.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/maint/maint-anodizing-1682-1174.html
-- title（56）：anodising: reversing faults and shoot-through (retrofit)
-- description（150）：aluminium anodising — reversing faults and shoot-through alarms (legacy rectifier retrofit): 1,600 A at 18 V (30 kW single cabinet) for a 1034 dm² loa
-- h1：anodising: reversing faults and shoot-through (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1682-1174.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/maint/maint-foil-3240-3882.html
-- title（54）：300 A 12 V SCR phase-control for electroforming: fault
-- description（137）：electroforming: 300 A 12 V SCR phase-control for electroforming: fault checklist. 2,800 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V SCR phase-control for electroforming: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3240-3882.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/maint/maint-plating-2133-4824.html
-- title（52）：500 A 12 V SCR phase-control for hardware plating #2
-- description（150）：hardware plating: 500 A 12 V SCR phase-control for hardware plating #2. 2,300 A at 12 V DC (30 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chr
-- h1：500 A 12 V SCR phase-control for hardware plating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2133-4824.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/maint/maint-pcb-1192-7257.html
-- title（46）：PCB plating: low DC voltage with rising ripple
-- description（150）：PCB copper plating — low DC voltage with rising ripple: 1,600 A at 18 V (30 kW single cabinet) for a 464 dm² load at 3.5, with process window, setting
-- h1：PCB plating: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1192-7257.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/maint-foil-3762-452.html
-- title（53）：15000 A 12 V IGBT water-cooled for copper foil: fault
-- description（130）：copper foil electrodeposition: 15000 A 12 V IGBT water-cooled for copper foil: fault checklist. 11,000 A at 6 V DC (75 kW cabinet)
-- h1：15000 A 12 V IGBT water-cooled for copper foil: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3762-452.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/maint/maint-chlor-1874-4681.html
-- title（55）：chlor-alkali: output current will not rise (multi-tank)
-- description（150）：chlor-alkali electrolysis — output current will not rise (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a
-- h1：chlor-alkali: output current will not rise (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1874-4681.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/maint/maint-anodizing-2292-4949.html
-- title（57）：1000 A 30 V IGBT water-cooled for small-part anodising #3
-- description（137）：small-part anodising: 1000 A 30 V IGBT water-cooled for small-part anodising #3. 100 A at 18 V DC (5 kW cabinet), sized at 1.0–1.5 A/dm².
-- h1：1000 A 30 V IGBT water-cooled for small-part anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-2292-4949.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/maint/maint-ec-2910-7013.html
-- title（56）：200 A 48 V pulse for electrocoagulation: fault checklist
-- description（121）：electrocoagulation wastewater: 200 A 48 V pulse for electrocoagulation: fault checklist. 300 A at 60 V DC (20 kW cabinet)
-- h1：200 A 48 V pulse for electrocoagulation: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2910-7013.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/maint/maint-plating-3716-3987.html
-- title（61）：150 A 15 V high-frequency switching for diamond wheel plating
-- description（139）：diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheel plating. 700 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm².
-- h1：150 A 15 V high-frequency switching for diamond wheel plating
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3716-3987.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
-
-## /news/maint/maint-plating-3856-7924.html
-- title（53）：5000 A 20 V SCR phase-control for foil etching: fault
-- description（125）：aluminium foil etching: 5000 A 20 V SCR phase-control for foil etching: fault checklist. 32,400 A at 12 V DC (500 kW cabinet)
-- h1：5000 A 20 V SCR phase-control for foil etching: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3856-7924.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/maint/maint-ec-2517-7191.html
-- title（60）：800 A 24 V high-frequency switching for electro-oxidation #5
-- description（126）：electro-catalytic oxidation: 800 A 24 V high-frequency switching for electro-oxidation #5. 3,600 A at 60 V DC (200 kW cabinet)
-- h1：800 A 24 V high-frequency switching for electro-oxidation #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2517-7191.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
-
-## /news/maint/maint-cu-1027-1368.html
-- title（59）：Cu/Zn electrowinning: poor current sharing between parallel
-- description（149）：copper and zinc electrowinning — poor current sharing between parallel cabinets: 59,500 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a
-- h1：Cu/Zn electrowinning: poor current sharing between parallel
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1027-1368.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/maint/maint-h2-1127-340.html
-- title（58）：H2 electrolysis: reversing faults and shoot-through alarms
-- description（150）：water electrolysis for hydrogen — reversing faults and shoot-through alarms: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² l
-- h1：H2 electrolysis: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1127-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/maint/maint-chlor-1542-3059.html
-- title（52）：chlor-alkali: fan noise and dust build-up (retrofit)
-- description（150）：chlor-alkali electrolysis — fan noise and dust build-up (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a
-- h1：chlor-alkali: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1542-3059.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/maint/maint-ec-2533-7267.html
-- title（58）：1000 A 12 V modular for electro-oxidation: fault checklist
-- description（124）：electro-catalytic oxidation: 1000 A 12 V modular for electro-oxidation: fault checklist. 5,400 A at 60 V DC (300 kW cabinet)
-- h1：1000 A 12 V modular for electro-oxidation: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2533-7267.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：895；图片：3
-
-## /news/maint/maint-battery-3347-259.html
-- title（55）：200 A 350 V IGBT water-cooled for resistance heating #2
-- description（140）：resistance heating: 200 A 350 V IGBT water-cooled for resistance heating #2. 130 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
-- h1：200 A 350 V IGBT water-cooled for resistance heating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3347-259.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
-
-## /news/maint/maint-chlor-1885-1281.html
-- title（59）：chlor-alkali: cabinet over-temperature or high (multi-tank)
-- description（150）：chlor-alkali electrolysis — cabinet over-temperature or high water temperature (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,
-- h1：chlor-alkali: cabinet over-temperature or high (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1885-1281.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/maint/maint-ec-1277-4339.html
-- title（48）：electrocoagulation: output current will not rise
-- description（150）：electrochemical water treatment — output current will not rise: 1,100 A at 60 V (75 kW single cabinet) for a 549 dm² load at 20.0, with process window
-- h1：electrocoagulation: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1277-4339.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/maint/maint-anodizing-2272-9768.html
-- title（51）：2000 A 24 V high-frequency switching (980 A / 18 V)
-- description（122）：small-part anodising: 2000 A 24 V high-frequency switching for small-part anodising #2. 2,200 A at 18 V DC (50 kW cabinet)
-- h1：2000 A 24 V high-frequency switching (980 A / 18 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-2272-9768.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：898；图片：3
-
-## /news/maint/maint-anodizing-1690-3059.html
-- title（49）：anodising: fan noise and dust build-up (retrofit)
-- description（150）：aluminium anodising — fan noise and dust build-up (legacy rectifier retrofit): 2,000 A at 18 V (50 kW single cabinet) for a 1330 dm² load at 1.5, with
-- h1：anodising: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1690-3059.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/maint/maint-h2-1547-3148.html
-- title（56）：H2 electrolysis: output current will not rise (retrofit)
-- description（150）：water electrolysis for hydrogen — output current will not rise (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total
-- h1：H2 electrolysis: output current will not rise (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1547-3148.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/maint-battery-1357-6674.html
-- title（55）：battery formation: low power factor and harmonic limits
-- description（150）：battery formation and cycling — low power factor and harmonic limits: 340 A at 300 V (100 kW single cabinet) for a 91 通道 load at 0.1, with process win
-- h1：battery formation: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1357-6674.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/maint/maint-plating-2122-2215.html
-- title（53）：1000 A 12 V SCR phase-control for hardware plating #6
-- description（150）：hardware plating: 1000 A 12 V SCR phase-control for hardware plating #6. 700 A at 12 V DC (10 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chro
-- h1：1000 A 12 V SCR phase-control for hardware plating #6
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2122-2215.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/maint/maint-chlor-1067-105.html
-- title（52）：chlor-alkali: cabinet over-temperature or high water
-- description（150）：chlor-alkali electrolysis — cabinet over-temperature or high water temperature: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m
-- h1：chlor-alkali: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1067-105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/maint/maint-alu-0972-3242.html
-- title（46）：Al smelting: thyristor failure and blown fuses
-- description（150）：aluminium smelting — thyristor failure and blown fuses: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with pr
-- h1：Al smelting: thyristor failure and blown fuses
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0972-3242.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-foil-1397-340.html
-- title（54）：copper foil: reversing faults and shoot-through alarms
-- description（150）：copper foil electrodeposition — reversing faults and shoot-through alarms: 11,600 A at 6 V (75 kW single cabinet) for a 289 dm² load at 40.0, with pro
-- h1：copper foil: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1397-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/maint/maint-h2-1909-2016.html
-- title（57）：H2 electrolysis: thyristor failure and blown (multi-tank)
-- description（150）：water electrolysis for hydrogen — thyristor failure and blown fuses (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in t
-- h1：H2 electrolysis: thyristor failure and blown (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1909-2016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/maint/maint-battery-2174-7608.html
-- title（52）：3000 A 40 V IGBT water-cooled for crystal growing #4
-- description（150）：single-crystal furnace heating: 3000 A 40 V IGBT water-cooled for crystal growing #4. 180 A at 300 V DC (50 kW cabinet), sized at 1,000–6,000 A heater
-- h1：3000 A 40 V IGBT water-cooled for crystal growing #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2174-7608.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/maint/maint-plating-2207-7531.html
-- title（53）：1200 A 15 V IGBT water-cooled for plastics plating #4
-- description（150）：plating on plastics: 1200 A 15 V IGBT water-cooled for plastics plating #4. 760 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm
-- h1：1200 A 15 V IGBT water-cooled for plastics plating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2207-7531.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-anodizing-3833-6758.html
-- title（51）：5000 A 24 V SCR phase-control for profile anodising
-- description（141）：aluminium profile anodising: 5000 A 24 V SCR phase-control for profile anodising. 1,100 A at 18 V DC (20 kW cabinet), sized at 1.2–1.8 A/dm².
-- h1：5000 A 24 V SCR phase-control for profile anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3833-6758.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
-
-## /news/maint/maint-cu-1022-105.html
-- title（60）：Cu/Zn electrowinning: cabinet over-temperature or high water
-- description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature: 48,500 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) fo
-- h1：Cu/Zn electrowinning: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1022-105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-pcb-1650-3657.html
-- title（60）：PCB plating: low power factor and harmonic limits (retrofit)
-- description（150）：PCB copper plating — low power factor and harmonic limits (legacy rectifier retrofit): 880 A at 18 V (20 kW single cabinet) for a 250 dm² load at 3.5,
-- h1：PCB plating: low power factor and harmonic limits (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1650-3657.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
-
-## /news/maint/maint-battery-3551-2046.html
-- title（51）：40 A 600 V high-frequency switching (360 A / 300 V)
-- description（121）：magnetron sputtering: 40 A 600 V high-frequency switching for magnetron sputtering #2. 380 A at 300 V DC (150 kW cabinet)
-- h1：40 A 600 V high-frequency switching (360 A / 300 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3551-2046.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
-
-## /news/maint/maint-battery-2468-2195.html
-- title（52）：20 A 1000 V SCR phase-control for laser power supply
-- description（130）：laser power supply: 20 A 1000 V SCR phase-control for laser power supply. 100 A at 300 V DC (30 kW cabinet), sized at 5–60 A pump.
-- h1：20 A 1000 V SCR phase-control for laser power supply
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2468-2195.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/maint/maint-foil-3246-7666.html
-- title（57）：300 A 12 V high-frequency switching for electroforming #4
-- description（130）：electroforming: 300 A 12 V high-frequency switching for electroforming #4. 1,100 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V high-frequency switching for electroforming #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3246-7666.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/maint/maint-cu-2454-8157.html
-- title（50）：5000 A 200 V IGBT water-cooled for hydrometallurgy
-- description（133）：hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy. 41,400 A at 200 V DC (1000 kW x 9 units), sized at 250–350 A/m².
-- h1：5000 A 200 V IGBT water-cooled for hydrometallurgy
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-2454-8157.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
-
-## /news/maint/maint-plating-2956-1190.html
-- title（57）：3000 A 20 V high-frequency switching for electropolishing
-- description（136）：electropolishing: 3000 A 20 V high-frequency switching for electropolishing. 44,900 A at 12 V DC (500 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V high-frequency switching for electropolishing
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2956-1190.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：888；图片：3
-
-## /news/maint/maint-chlor-1878-3097.html
-- title（60）：chlor-alkali: low DC voltage with rising ripple (multi-tank)
-- description（149）：chlor-alkali electrolysis — low DC voltage with rising ripple (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: low DC voltage with rising ripple (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1878-3097.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-ec-1726-3059.html
-- title（58）：electrocoagulation: fan noise and dust build-up (retrofit)
-- description（150）：electrochemical water treatment — fan noise and dust build-up (legacy rectifier retrofit): 3,100 A at 60 V (200 kW single cabinet) for a 1562 dm² load
-- h1：electrocoagulation: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1726-3059.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/maint/maint-pcb-1638-7921.html
-- title（61）：PCB plating: poor current sharing between parallel (retrofit)
-- description（150）：PCB copper plating — poor current sharing between parallel cabinets (legacy rectifier retrofit): 4,800 A at 18 V (100 kW single cabinet) for a 1366 dm
-- h1：PCB plating: poor current sharing between parallel (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1638-7921.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/maint/maint-cu-1497-3059.html
-- title（60）：Cu/Zn electrowinning: fan noise and dust build-up (retrofit)
-- description（150）：copper and zinc electrowinning — fan noise and dust build-up (legacy rectifier retrofit): 37,500 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total))
-- h1：Cu/Zn electrowinning: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1497-3059.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/maint/maint-pcb-1626-7078.html
-- title（57）：PCB plating: low DC voltage with rising ripple (retrofit)
-- description（149）：PCB copper plating — low DC voltage with rising ripple (legacy rectifier retrofit): 3,200 A at 18 V (75 kW single cabinet) for a 922 dm² load at 3.5,
-- h1：PCB plating: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1626-7078.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
-
-## /news/maint/maint-battery-3606-3288.html
-- title（47）：8000 A 36 V IGBT water-cooled for rare-earth EW
-- description（136）：rare-earth electrolysis: 8000 A 36 V IGBT water-cooled for rare-earth EW. 200 A at 300 V DC (75 kW cabinet), sized at 20–60 kA per cell.
-- h1：8000 A 36 V IGBT water-cooled for rare-earth EW
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3606-3288.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/maint/maint-ec-1317-9177.html
-- title（47）：electrocoagulation: fan noise and dust build-up
-- description（150）：electrochemical water treatment — fan noise and dust build-up: 4,100 A at 60 V (300 kW single cabinet) for a 2029 dm² load at 20.0, with process windo
-- h1：electrocoagulation: fan noise and dust build-up
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1317-9177.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/maint/maint-plating-3331-4542.html
-- title（53）：1000 A 15 V high-frequency switching (6,900 A / 12 V)
-- description（120）：zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating #2. 2,000 A at 12 V DC (30 kW cabinet)
-- h1：1000 A 15 V high-frequency switching (6,900 A / 12 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3331-4542.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/maint/maint-h2-1122-9016.html
-- title（59）：H2 electrolysis: current display disagrees with measurement
-- description（150）：water electrolysis for hydrogen — current display disagrees with measurement: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² l
-- h1：H2 electrolysis: current display disagrees with measurement
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1122-9016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-battery-2751-4764.html
-- title（56）：200 A 400 V high-frequency switching for e-coat lines #7
-- description（150）：electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines #7. 180 A at 300 V DC (50 kW cabinet), sized at 0.5–1.5 A/dm² equivalen
-- h1：200 A 400 V high-frequency switching for e-coat lines #7
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2751-4764.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/maint/maint-pcb-1227-9177.html
-- title（40）：PCB plating: fan noise and dust build-up
-- description（150）：PCB copper plating — fan noise and dust build-up: 700 A at 18 V (15 kW single cabinet) for a 199 dm² load at 3.5, with process window, settings and ac
-- h1：PCB plating: fan noise and dust build-up
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1227-9177.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-pcb-1642-451.html
-- title（49）：PCB plating: current display disagrees (retrofit)
-- description（150）：PCB copper plating — current display disagrees with measurement (legacy rectifier retrofit): 5,300 A at 18 V (100 kW single cabinet) for a 1514 dm² lo
-- h1：PCB plating: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1642-451.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-foil-1798-3059.html
-- title（51）：copper foil: fan noise and dust build-up (retrofit)
-- description（150）：copper foil electrodeposition — fan noise and dust build-up (legacy rectifier retrofit): 5,000 A at 6 V (30 kW single cabinet) for a 126 dm² load at 4
-- h1：copper foil: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1798-3059.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/maint/maint-chlor-1082-340.html
-- title（55）：chlor-alkali: reversing faults and shoot-through alarms
-- description（149）：chlor-alkali electrolysis — reversing faults and shoot-through alarms: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at
-- h1：chlor-alkali: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1082-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/maint/maint-battery-2329-3646.html
-- title（52）：30 A 750 V IGBT water-cooled for micro-arc oxidation
-- description（131）：micro-arc oxidation: 30 A 750 V IGBT water-cooled for micro-arc oxidation. 400 A at 300 V DC (150 kW cabinet), sized at 5–15 A/dm².
-- h1：30 A 750 V IGBT water-cooled for micro-arc oxidation
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2329-3646.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
-
-## /news/maint/maint-plating-3265-6541.html
-- title（45）：5000 A 12 V IGBT water-cooled for hard chrome
-- description（127）：hard chrome plating: 5000 A 12 V IGBT water-cooled for hard chrome. 58,700 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
-- h1：5000 A 12 V IGBT water-cooled for hard chrome
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3265-6541.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/maint/maint-pcb-1654-3059.html
-- title（51）：PCB plating: fan noise and dust build-up (retrofit)
-- description（150）：PCB copper plating — fan noise and dust build-up (legacy rectifier retrofit): 1,400 A at 18 V (30 kW single cabinet) for a 398 dm² load at 3.5, with p
-- h1：PCB plating: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1654-3059.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/maint-alu-0977-105.html
-- title（51）：Al smelting: cabinet over-temperature or high water
-- description（150）：aluminium smelting — cabinet over-temperature or high water temperature: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² loa
-- h1：Al smelting: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0977-105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-ec-2879-5015.html
-- title（61）：500 A 24 V high-frequency switching for electrocoagulation #3
-- description（129）：electrocoagulation wastewater: 500 A 24 V high-frequency switching for electrocoagulation #3. 5,800 A at 60 V DC (500 kW cabinet)
-- h1：500 A 24 V high-frequency switching for electrocoagulation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2879-5015.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：896；图片：3
-
-## /news/maint/maint-h2-1912-1281.html
-- title（62）：H2 electrolysis: cabinet over-temperature or high (multi-tank)
-- description（150）：water electrolysis for hydrogen — cabinet over-temperature or high water temperature (multi-tank parallel line): 6,000 A at 300 V (1000 kW × 2 cabinet
-- h1：H2 electrolysis: cabinet over-temperature or high (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1912-1281.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/maint/maint-anodizing-1232-4339.html
-- title（39）：anodising: output current will not rise
-- description（150）：aluminium anodising — output current will not rise: 2,300 A at 18 V (50 kW single cabinet) for a 1534 dm² load at 1.5, with process window, settings a
-- h1：anodising: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1232-4339.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/maint/maint-battery-1730-3148.html
-- title（58）：battery formation: output current will not rise (retrofit)
-- description（150）：battery formation and cycling — output current will not rise (legacy rectifier retrofit): 390 A at 300 V (150 kW single cabinet) for a 38 通道 load at 0
-- h1：battery formation: output current will not rise (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1730-3148.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/maint/maint-alu-1802-4681.html
-- title（54）：Al smelting: output current will not rise (multi-tank)
-- description（150）：aluminium smelting — output current will not rise (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m
-- h1：Al smelting: output current will not rise (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1802-4681.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/maint/maint-plating-2049-7261.html
-- title（57）：1500 A 24 V high-frequency switching for hardware plating
-- description（150）：hardware plating: 1500 A 24 V high-frequency switching for hardware plating. 1,700 A at 12 V DC (20 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm
-- h1：1500 A 24 V high-frequency switching for hardware plating
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2049-7261.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/maint/maint-battery-2621-9116.html
-- title（53）：500 A 100 V SCR phase-control for pack testing: fault
-- description（121）：battery pack testing: 500 A 100 V SCR phase-control for pack testing: fault checklist. 290 A at 300 V DC (100 kW cabinet)
-- h1：500 A 100 V SCR phase-control for pack testing: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2621-9116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/maint/maint-plating-1172-340.html
-- title（50）：plating: reversing faults and shoot-through alarms
-- description（149）：hardware electroplating — reversing faults and shoot-through alarms: 9,100 A at 12 V (150 kW single cabinet) for a 2264 dm² load at 4.0, with process
-- h1：plating: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1172-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/maint/maint-anodizing-3042-7394.html
-- title（53）：2000 A 24 V SCR phase-control for colour anodising #3
-- description（136）：electrolytic colouring: 2000 A 24 V SCR phase-control for colour anodising #3. 530 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：2000 A 24 V SCR phase-control for colour anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3042-7394.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/maint/maint-plating-2982-1843.html
-- title（60）：2000 A 30 V high-frequency switching for electropolishing #2
-- description（140）：electropolishing: 2000 A 30 V high-frequency switching for electropolishing #2. 71,300 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
-- h1：2000 A 30 V high-frequency switching for electropolishing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2982-1843.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
-
-## /news/maint/maint-cu-1838-4681.html
-- title（58）：Cu/Zn electrowinning: output current will not (multi-tank)
-- description（150）：copper and zinc electrowinning — output current will not rise (multi-tank parallel line): 33,400 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total))
-- h1：Cu/Zn electrowinning: output current will not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1838-4681.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/maint-battery-3577-8220.html
-- title（60）：25 A 800 V modular for magnetron sputtering: fault checklist
-- description（147）：magnetron sputtering: 25 A 800 V modular for magnetron sputtering: fault checklist. 120 A at 300 V DC (50 kW cabinet), sized at 5–100 A per target.
-- h1：25 A 800 V modular for magnetron sputtering: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3577-8220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/maint/maint-battery-2639-2034.html
-- title（60）：50 A 600 V modular for battery pack testing: fault checklist
-- description（150）：battery pack testing: 50 A 600 V modular for battery pack testing: fault checklist. 230 A at 300 V DC (75 kW cabinet), sized at 0.5–2 C charge and dis
-- h1：50 A 600 V modular for battery pack testing: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2639-2034.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-battery-2301-9959.html
-- title（52）：100 A 500 V high-frequency switching (310 A / 300 V)
-- description（120）：micro-arc oxidation: 100 A 500 V high-frequency switching for micro-arc oxidation #2. 330 A at 300 V DC (100 kW cabinet)
-- h1：100 A 500 V high-frequency switching (310 A / 300 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2301-9959.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/maint/maint-pcb-1187-4339.html
-- title（41）：PCB plating: output current will not rise
-- description（150）：PCB copper plating — output current will not rise: 980 A at 18 V (20 kW single cabinet) for a 279 dm² load at 3.5, with process window, settings and a
-- h1：PCB plating: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1187-4339.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/maint/maint-alu-1826-9682.html
-- title（60）：Al smelting: reversing faults and shoot-through (multi-tank)
-- description（150）：aluminium smelting — reversing faults and shoot-through alarms (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in tota
-- h1：Al smelting: reversing faults and shoot-through (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1826-9682.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/maint/maint-anodizing-1257-9016.html
-- title（53）：anodising: current display disagrees with measurement
-- description（150）：aluminium anodising — current display disagrees with measurement: 3,700 A at 18 V (75 kW single cabinet) for a 2459 dm² load at 1.5, with process wind
-- h1：anodising: current display disagrees with measurement
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1257-9016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/maint/maint-anodizing-3014-6903.html
-- title（56）：3000 A 20 V IGBT water-cooled for electrolytic colouring
-- description（141）：electrolytic colouring: 3000 A 20 V IGBT water-cooled for electrolytic colouring. 1,400 A at 18 V DC (30 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：3000 A 20 V IGBT water-cooled for electrolytic colouring
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3014-6903.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
-
-## /news/maint/maint-chlor-1522-7921.html
-- title（62）：chlor-alkali: poor current sharing between parallel (retrofit)
-- description（149）：chlor-alkali electrolysis — poor current sharing between parallel cabinets (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000
-- h1：chlor-alkali: poor current sharing between parallel (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1522-7921.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/maint/maint-plating-2252-2471.html
-- title（55）：50 A 60 V SCR phase-control for laboratory electrolysis
-- description（144）：laboratory electrolysis: 50 A 60 V SCR phase-control for laboratory electrolysis. 10,200 A at 12 V DC (150 kW cabinet), sized at 0.1–100 mA/cm².
-- h1：50 A 60 V SCR phase-control for laboratory electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2252-2471.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/maint/maint-chlor-1537-3657.html
-- title（61）：chlor-alkali: low power factor and harmonic limits (retrofit)
-- description（150）：chlor-alkali electrolysis — low power factor and harmonic limits (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in tot
-- h1：chlor-alkali: low power factor and harmonic limits (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1537-3657.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/maint/maint-ec-3891-5865.html
-- title（61）：50 A 50 V high-frequency switching for cathodic protection #4
-- description（150）：cathodic protection: 50 A 50 V high-frequency switching for cathodic protection #4. 160 A at 60 V DC (10 kW cabinet), sized at 0.5–2 mA/cm² protection
-- h1：50 A 50 V high-frequency switching for cathodic protection #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3891-5865.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-battery-2473-2195.html
-- title（48）：20 A 1000 V SCR phase-control for laser supplies
-- description（126）：laser power supply: 20 A 1000 V SCR phase-control for laser supplies. 170 A at 300 V DC (50 kW cabinet), sized at 5–60 A pump.
-- h1：20 A 1000 V SCR phase-control for laser supplies
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2473-2195.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/maint/maint-anodizing-3814-3495.html
-- title（61）：6000 A 20 V SCR phase-control for aluminium profile anodising
-- description（126）：aluminium profile anodising: 6000 A 20 V SCR phase-control for aluminium profile anodising. 3,700 A at 18 V DC (75 kW cabinet)
-- h1：6000 A 20 V SCR phase-control for aluminium profile anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3814-3495.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：902；图片：3
-
-## /news/maint/maint-battery-3425-8025.html
-- title（54）：30 A 600 V high-frequency switching for vacuum coating
-- description（136）：vacuum coating: 30 A 600 V high-frequency switching for vacuum coating. 240 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
-- h1：30 A 600 V high-frequency switching for vacuum coating
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3425-8025.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
-
-## /news/maint/maint-cu-1467-5106.html
-- title（60）：Cu/Zn electrowinning: thyristor failure and blown (retrofit)
-- description（150）：copper and zinc electrowinning — thyristor failure and blown fuses (legacy rectifier retrofit): 21,700 A at 200 V (1000 kW × 5 cabinets (5,000 kW in t
-- h1：Cu/Zn electrowinning: thyristor failure and blown (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1467-5106.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
-
-## /news/maint/maint-alu-1432-7921.html
-- title（61）：Al smelting: poor current sharing between parallel (retrofit)
-- description（150）：aluminium smelting — poor current sharing between parallel cabinets (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW i
-- h1：Al smelting: poor current sharing between parallel (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1432-7921.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/maint/page-6.html
-- title（48）：Fault &amp; Maintenance - page 6 - Nenghua Power
-- description（161）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 6, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 6
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-6.html
+- 词数：2003；图片：51
+
+## /products/vacuum-coating/nh-vac30000-0p5a.html
+- title（52）：NH-VAC30000-0.5A 30000 V 0.5 A X-ray tubes rectifier
+- description（157）：NH-VAC30000-0.5A 30000 V 0.5 A X-ray tubes rectifier: 15.0 kW, 30000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 0.5 A X-ray tubes rectifier (NH-VAC30000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/vacuum-coating/nh-vac400-300-7.html
+- title（49）：NH-VAC400-300-7 400 V 300 A ion plating rectifier
+- description（155）：NH-VAC400-300-7 400 V 300 A ion plating rectifier: 120.0 kW, 400.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 300 A ion plating rectifier (NH-VAC400-300-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20ma-4.html
+- title（56）：NH-VAC1000-20mA-4 0.02 kW 1000 V / 0.02 A Vacuum Coating
+- description（158）：NH-VAC1000-20mA-4 0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-20mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-27.html
+- title（51）：NH-VAC800-80-27 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-27 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/vacuum-coating/nh-vac3000-200ma-4.html
+- title（66）：NH-VAC3000-200mA-4 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC3000-200mA-4 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam: 0.6 kW, 3000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-200mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-200ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/vacuum-coating/nh-vac200-100.html
+- title（59）：NH-VAC200-100 20 kW 200 V / 100 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC200-100 20 kW 200 V / 100 A Vacuum Coating &amp; Beam: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20 kW 200 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-5.html
+- title（50）：NH-VAC800-80-5 800 V 80 A plasma systems rectifier
+- description（148）：NH-VAC800-80-5 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/vacuum-coating/nh-vac1000-10-3.html
+- title（52）：NH-VAC1000-10-3 1000 V 10 A vacuum coating rectifier
+- description（151）：NH-VAC1000-10-3 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac100-800-2.html
+- title（61）：NH-VAC100-800-2 80 kW 100 V / 800 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC100-800-2 80 kW 100 V / 800 A Vacuum Coating &amp; Beam: 80 kW, 100 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 100 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1485；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-3.html
+- title（52）：NH-VAC1000-50-3 1000 V 50 A plasma systems rectifier
+- description（151）：NH-VAC1000-50-3 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/vacuum-coating/nh-vac30000-2000ma-2.html
+- title（66）：NH-VAC30000-2000mA-2 60 kW 30000 V / 2 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC30000-2000mA-2 60 kW 30000 V / 2 A Vacuum Coating &amp; Beam: 60 kW, 30000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 kW 30000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-2000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-2000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-17.html
+- title（51）：NH-VAC800-20-17 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-17 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-18.html
+- title（53）：NH-VAC1000-50-18 1000 V 50 A plasma systems rectifier
+- description（152）：NH-VAC1000-50-18 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-11.html
+- title（53）：NH-VAC1000-20-11 1000 V 20 A laser supplies rectifier
+- description（152）：NH-VAC1000-20-11 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-15.html
+- title（51）：NH-VAC800-80-15 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-15 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac3000-0p2a.html
+- title（50）：NH-VAC3000-0.2A 3000 V 0.2 A X-ray tubes rectifier
+- description（153）：NH-VAC3000-0.2A 3000 V 0.2 A X-ray tubes rectifier: 0.6 kW, 3000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 0.2 A X-ray tubes rectifier (NH-VAC3000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/vacuum-coating/nh-vac100000-100ma.html
+- title（56）：NH-VAC100000-100mA 10 kW 100000 V / 0.1 A Vacuum Coating
+- description（157）：NH-VAC100000-100mA 10 kW 100000 V / 0.1 A Vacuum Coating &amp; Beam: 10 kW, 100000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：10 kW 100000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/vacuum-coating/nh-vac100000-1000ma.html
+- title（56）：NH-VAC100000-1000mA 100 kW 100000 V / 1 A Vacuum Coating
+- description（155）：NH-VAC100000-1000mA 100 kW 100000 V / 1 A Vacuum Coating &amp; Beam: 100 kW, 100000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
+- h1：100 kW 100000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1484；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-30.html
+- title（57）：NH-VAC800-25-30 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-30 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-17.html
+- title（51）：NH-VAC600-30-17 600 V 30 A vacuum coating rectifier
+- description（149）：NH-VAC600-30-17 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/vacuum-coating/nh-vac800-50-4.html
+- title（59）：NH-VAC800-50-4 40 kW 800 V / 50 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC800-50-4 40 kW 800 V / 50 A Vacuum Coating &amp; Beam: 40 kW, 800 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 800 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac100000-100ma-3.html
+- title（58）：NH-VAC100000-100mA-3 10 kW 100000 V / 0.1 A Vacuum Coating
+- description（152）：NH-VAC100000-100mA-3 10 kW 100000 V / 0.1 A Vacuum Coating: 10 kW, 100000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 100000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-100mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-100ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/vacuum-coating/page-15.html
+- title（59）：Vacuum Coating &amp; Beam Rectifiers — p.15 | Nenghua Power
+- description（158）：Page 15. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by powe
+- h1：Vacuum Coating &amp; Beam Rectifiers - page 15
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2118；图片：3
+- 词数：1760；图片：51
 
-## /news/maint/maint-h2-1097-4339.html
-- title（45）：H2 electrolysis: output current will not rise
-- description（150）：water electrolysis for hydrogen — output current will not rise: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, w
-- h1：H2 electrolysis: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1097-4339.html
+## /products/vacuum-coating/nh-vac50000-3a.html
+- title（48）：NH-VAC50000-3A 50000 V 3 A X-ray tubes rectifier
+- description（154）：NH-VAC50000-3A 50000 V 3 A X-ray tubes rectifier: 150.0 kW, 50000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 3 A X-ray tubes rectifier (NH-VAC50000-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-3a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
 
-## /news/maint/maint-ec-1307-340.html
-- title（61）：electrocoagulation: reversing faults and shoot-through alarms
-- description（150）：electrochemical water treatment — reversing faults and shoot-through alarms: 3,300 A at 60 V (200 kW single cabinet) for a 1659 dm² load at 20.0, with
-- h1：electrocoagulation: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1307-340.html
+## /products/vacuum-coating/nh-vac80-100-6.html
+- title（50）：NH-VAC80-100-6 80 V 100 A vacuum coating rectifier
+- description（153）：NH-VAC80-100-6 80 V 100 A vacuum coating rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 100 A vacuum coating rectifier (NH-VAC80-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
 
-## /news/maint/maint-h2-1906-3097.html
-- title（56）：H2 electrolysis: low DC voltage with rising (multi-tank)
-- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple (multi-tank parallel line): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in to
-- h1：H2 electrolysis: low DC voltage with rising (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1906-3097.html
+## /products/vacuum-coating/nh-vac50000-100ma.html
+- title（64）：NH-VAC50000-100mA 5 kW 50000 V / 0.1 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC50000-100mA 5 kW 50000 V / 0.1 A Vacuum Coating &amp; Beam: 5 kW, 50000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：5 kW 50000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-100ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
 
-## /news/maint/maint-cu-1482-451.html
-- title（58）：Cu/Zn electrowinning: current display disagrees (retrofit)
-- description（150）：copper and zinc electrowinning — current display disagrees with measurement (legacy rectifier retrofit): 54,800 A at 200 V (1000 kW × 11 cabinets (11,
-- h1：Cu/Zn electrowinning: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1482-451.html
+## /products/vacuum-coating/nh-vac1000-10-10.html
+- title（53）：NH-VAC1000-10-10 1000 V 10 A vacuum coating rectifier
+- description（152）：NH-VAC1000-10-10 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
 
-## /news/maint/maint-h2-1578-3657.html
-- title（57）：H2 electrolysis: low power factor and harmonic (retrofit)
-- description（150）：water electrolysis for hydrogen — low power factor and harmonic limits (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW i
-- h1：H2 electrolysis: low power factor and harmonic (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1578-3657.html
+## /products/vacuum-coating/nh-vac80-2a.html
+- title（39）：NH-VAC80-2A 80 V 2 A E-chucks rectifier
+- description（141）：NH-VAC80-2A 80 V 2 A E-chucks rectifier: 0.16 kW, 80.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 2 A E-chucks rectifier (NH-VAC80-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-2a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
 
-## /news/maint/maint-anodizing-1252-1368.html
-- title（57）：anodising: poor current sharing between parallel cabinets
-- description（149）：aluminium anodising — poor current sharing between parallel cabinets: 3,400 A at 18 V (75 kW single cabinet) for a 2274 dm² load at 1.5, with process
-- h1：anodising: poor current sharing between parallel cabinets
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1252-1368.html
+## /products/vacuum-coating/nh-vac2000-3000ma-4.html
+- title（63）：NH-VAC2000-3000mA-4 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC2000-3000mA-4 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam: 6 kW, 2000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 2000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-3000mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-3000ma-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
 
-## /news/maint/maint-plating-1167-9016.html
-- title（51）：plating: current display disagrees with measurement
-- description（150）：hardware electroplating — current display disagrees with measurement: 8,300 A at 12 V (100 kW single cabinet) for a 2079 dm² load at 4.0, with process
-- h1：plating: current display disagrees with measurement
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1167-9016.html
+## /products/vacuum-coating/nh-vac80-100.html
+- title（56）：NH-VAC80-100 8 kW 80 V / 100 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC80-100 8 kW 80 V / 100 A Vacuum Coating &amp; Beam Rectifiers: 8 kW, 80 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：8 kW 80 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
 
-## /news/maint/maint-battery-3598-3288.html
-- title（54）：8000 A 36 V IGBT water-cooled for rare-earth EW: fault
-- description（125）：rare-earth electrolysis: 8000 A 36 V IGBT water-cooled for rare-earth EW: fault checklist. 390 A at 300 V DC (150 kW cabinet)
-- h1：8000 A 36 V IGBT water-cooled for rare-earth EW: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3598-3288.html
+## /products/vacuum-coating/nh-vac1500-20ma-2.html
+- title（56）：NH-VAC1500-20mA-2 0.03 kW 1500 V / 0.02 A Vacuum Coating
+- description（158）：NH-VAC1500-20mA-2 0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
 
-## /news/maint/maint-chlor-1900-6624.html
-- title（54）：chlor-alkali: fan noise and dust build-up (multi-tank)
-- description（149）：chlor-alkali electrolysis — fan noise and dust build-up (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a
-- h1：chlor-alkali: fan noise and dust build-up (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1900-6624.html
+## /products/vacuum-coating/nh-vac600-100.html
+- title（59）：NH-VAC600-100 60 kW 600 V / 100 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC600-100 60 kW 600 V / 100 A Vacuum Coating &amp; Beam: 60 kW, 600 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 kW 600 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC600-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-100.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
 
-## /news/maint/maint-battery-2482-548.html
-- title（54）：200 A 48 V SCR phase-control for laser supplies: fault
-- description（120）：laser power supply: 200 A 48 V SCR phase-control for laser supplies: fault checklist. 290 A at 300 V DC (100 kW cabinet)
-- h1：200 A 48 V SCR phase-control for laser supplies: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2482-548.html
+## /products/vacuum-coating/nh-vac50000-10ma.html
+- title（66）：NH-VAC50000-10mA 0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC50000-10mA 0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam: 0.5 kW, 50000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
 
-## /news/maint/maint-h2-1915-6171.html
-- title（58）：H2 electrolysis: poor current sharing between (multi-tank)
-- description（150）：water electrolysis for hydrogen — poor current sharing between parallel cabinets (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (
-- h1：H2 electrolysis: poor current sharing between (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1915-6171.html
+## /products/vacuum-coating/nh-vac2000-10-6.html
+- title（61）：NH-VAC2000-10-6 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC2000-10-6 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam: 20 kW, 2000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20 kW 2000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
 
-## /news/maint/maint-foil-3766-5604.html
-- title（53）：10000 A 18 V SCR phase-control for copper foil: fault
-- description（131）：copper foil electrodeposition: 10000 A 18 V SCR phase-control for copper foil: fault checklist. 16,900 A at 6 V DC (100 kW cabinet)
-- h1：10000 A 18 V SCR phase-control for copper foil: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3766-5604.html
+## /products/vacuum-coating/nh-vac200-500.html
+- title（60）：NH-VAC200-500 100 kW 200 V / 500 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC200-500 100 kW 200 V / 500 A Vacuum Coating &amp; Beam: 100 kW, 200 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 kW 200 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-500.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
 
-## /news/maint/maint-foil-1387-1368.html
-- title（59）：copper foil: poor current sharing between parallel cabinets
-- description（150）：copper foil electrodeposition — poor current sharing between parallel cabinets: 16,800 A at 6 V (100 kW single cabinet) for a 419 dm² load at 40.0, wi
-- h1：copper foil: poor current sharing between parallel cabinets
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1387-1368.html
+## /products/vacuum-coating/nh-vac80-20.html
+- title（46）：NH-VAC80-20 80 V 20 A plasma cutting rectifier
+- description（148）：NH-VAC80-20 80 V 20 A plasma cutting rectifier: 1.6 kW, 80.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 20 A plasma cutting rectifier (NH-VAC80-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-20.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
 
-## /news/maint/maint-pcb-1630-5106.html
-- title（57）：PCB plating: thyristor failure and blown fuses (retrofit)
-- description（150）：PCB copper plating — thyristor failure and blown fuses (legacy rectifier retrofit): 3,700 A at 18 V (75 kW single cabinet) for a 1070 dm² load at 3.5,
-- h1：PCB plating: thyristor failure and blown fuses (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1630-5106.html
+## /products/vacuum-coating/nh-vac5000-1a-2.html
+- title（50）：NH-VAC5000-1A-2 5000 V 1 A electron guns rectifier
+- description（153）：NH-VAC5000-1A-2 5000 V 1 A electron guns rectifier: 5.0 kW, 5000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 1 A electron guns rectifier (NH-VAC5000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1a-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
 
-## /news/maint/maint-cu-3148-8841.html
-- title（43）：12000 A 400 V SCR phase-control for zinc EW
-- description（131）：zinc electrowinning: 12000 A 400 V SCR phase-control for zinc EW. 88,200 A at 200 V DC (1000 kW x 18 units), sized at 400–500 A/m².
-- h1：12000 A 400 V SCR phase-control for zinc EW
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3148-8841.html
+## /products/vacuum-coating/nh-vac5000-1000ma-2.html
+- title（63）：NH-VAC5000-1000mA-2 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC5000-1000mA-2 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam: 5 kW, 5000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 5000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1471；图片：6
 
-## /news/maint/maint-cu-3100-1804.html
-- title（61）：8000 A 300 V IGBT water-cooled for copper EW: fault checklist
-- description（127）：copper electrowinning: 8000 A 300 V IGBT water-cooled for copper EW: fault checklist. 56,700 A at 200 V DC (1000 kW x 12 units)
-- h1：8000 A 300 V IGBT water-cooled for copper EW: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3100-1804.html
+## /products/vacuum-coating/nh-vac1000-20-12.html
+- title（53）：NH-VAC1000-20-12 1000 V 20 A laser supplies rectifier
+- description（152）：NH-VAC1000-20-12 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-12.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
 
-## /news/maint/maint-plating-3272-2243.html
-- title（62）：3000 A 15 V SCR phase-control for hard chrome: fault checklist
-- description（122）：hard chrome plating: 3000 A 15 V SCR phase-control for hard chrome: fault checklist. 70,400 A at 12 V DC (1000 kW cabinet)
-- h1：3000 A 15 V SCR phase-control for hard chrome: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3272-2243.html
+## /products/vacuum-coating/nh-vac1000-20.html
+- title（59）：NH-VAC1000-20 20 kW 1000 V / 20 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC1000-20 20 kW 1000 V / 20 A Vacuum Coating &amp; Beam: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20 kW 1000 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
 
-## /news/maint/maint-anodizing-1237-7257.html
-- title（44）：anodising: low DC voltage with rising ripple
-- description（150）：aluminium anodising — low DC voltage with rising ripple: 2,600 A at 18 V (50 kW single cabinet) for a 1719 dm² load at 1.5, with process window, setti
-- h1：anodising: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1237-7257.html
+## /products/vacuum-coating/nh-vac1000-200-3.html
+- title（64）：NH-VAC1000-200-3 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC1000-200-3 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam: 200 kW, 1000 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 kW 1000 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
 
-## /news/maint/maint-chlor-1057-7257.html
-- title（47）：chlor-alkali: low DC voltage with rising ripple
-- description（150）：chlor-alkali electrolysis — low DC voltage with rising ripple: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, wi
-- h1：chlor-alkali: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1057-7257.html
+## /products/vacuum-coating/nh-vac50000-0p01a.html
+- title（56）：NH-VAC50000-0.01A 50000 V 0.01 A electron guns rectifier
+- description（153）：NH-VAC50000-0.01A 50000 V 0.01 A electron guns rectifier: 0.5 kW, 50000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.01 A electron guns rectifier (NH-VAC50000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-0p01a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
 
-## /news/maint/maint-h2-1112-105.html
-- title（55）：H2 electrolysis: cabinet over-temperature or high water
-- description（149）：water electrolysis for hydrogen — cabinet over-temperature or high water temperature: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for
-- h1：H2 electrolysis: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1112-105.html
+## /products/vacuum-coating/nh-vac1500-0p2a-2.html
+- title（54）：NH-VAC1500-0.2A-2 1500 V 0.2 A electron guns rectifier
+- description（157）：NH-VAC1500-0.2A-2 1500 V 0.2 A electron guns rectifier: 0.3 kW, 1500.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 0.2 A electron guns rectifier (NH-VAC1500-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-0p2a-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
 
-## /news/maint/maint-ec-3914-5404.html
-- title（62）：100 A 24 V high-frequency switching for cathodic protection #7
-- description（150）：cathodic protection: 100 A 24 V high-frequency switching for cathodic protection #7. 260 A at 60 V DC (20 kW cabinet), sized at 0.5–2 mA/cm² protectio
-- h1：100 A 24 V high-frequency switching for cathodic protection #7
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3914-5404.html
+## /products/vacuum-coating/nh-vac5000-1000ma-4.html
+- title（63）：NH-VAC5000-1000mA-4 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC5000-1000mA-4 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam: 5 kW, 5000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 5000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-1000mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
 
-## /news/maint/maint-battery-3946-9033.html
-- title（53）：100 A 220 V SCR phase-control for magnetic separation
-- description（144）：electromagnetic separation: 100 A 220 V SCR phase-control for magnetic separation. 120 A at 300 V DC (50 kW cabinet), sized at 200–2,000 A coil.
-- h1：100 A 220 V SCR phase-control for magnetic separation
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3946-9033.html
+## /products/vacuum-coating/nh-vac200000-20ma.html
+- title（66）：NH-VAC200000-20mA 4 kW 200000 V / 0.02 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC200000-20mA 4 kW 200000 V / 0.02 A Vacuum Coating &amp; Beam: 4 kW, 200000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：4 kW 200000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-20ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
 
-## /news/maint/page-8.html
-- title（48）：Fault &amp; Maintenance - page 8 - Nenghua Power
-- description（161）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 8, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 8
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-8.html
+## /products/vacuum-coating/nh-vac800-50-3.html
+- title（59）：NH-VAC800-50-3 40 kW 800 V / 50 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC800-50-3 40 kW 800 V / 50 A Vacuum Coating &amp; Beam: 40 kW, 800 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 800 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/vacuum-coating/nh-vac800-20.html
+- title（57）：NH-VAC800-20 16 kW 800 V / 20 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC800-20 16 kW 800 V / 20 A Vacuum Coating &amp; Beam Rectifiers: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：16 kW 800 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-29.html
+- title（57）：NH-VAC800-25-29 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-29 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-6.html
+- title（56）：NH-VAC600-40-6 600 V 40 A magnetron sputtering rectifier
+- description（154）：NH-VAC600-40-6 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/vacuum-coating/nh-vac5000-200ma.html
+- title（62）：NH-VAC5000-200mA 1 kW 5000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（161）：NH-VAC5000-200mA 1 kW 5000 V / 0.2 A Vacuum Coating &amp; Beam: 1 kW, 5000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1 kW 5000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1470；图片：6
+
+## /products/vacuum-coating/nh-vac2000-0p02a-2.html
+- title（56）：NH-VAC2000-0.02A-2 2000 V 0.02 A electron guns rectifier
+- description（153）：NH-VAC2000-0.02A-2 2000 V 0.02 A electron guns rectifier: 0.04 kW, 2000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2000 V 0.02 A electron guns rectifier (NH-VAC2000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/vacuum-coating/nh-vac100-50.html
+- title（56）：NH-VAC100-50 5 kW 100 V / 50 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC100-50 5 kW 100 V / 50 A Vacuum Coating &amp; Beam Rectifiers: 5 kW, 100 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：5 kW 100 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/vacuum-coating/nh-vac1500-20-8.html
+- title（52）：NH-VAC1500-20-8 1500 V 20 A vacuum coating rectifier
+- description（157）：NH-VAC1500-20-8 1500 V 20 A vacuum coating rectifier: 30.0 kW, 1500.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 20 A vacuum coating rectifier (NH-VAC1500-20-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/vacuum-coating/nh-vac3000-20ma-2.html
+- title（56）：NH-VAC3000-20mA-2 0.06 kW 3000 V / 0.02 A Vacuum Coating
+- description（157）：NH-VAC3000-20mA-2 0.06 kW 3000 V / 0.02 A Vacuum Coating &amp; Beam: 0.06 kW, 3000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
+- h1：0.06 kW 3000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-20mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-20ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-5.html
+- title（51）：NH-VAC24-200-5 24 V 200 A xenon UV curing rectifier
+- description（150）：NH-VAC24-200-5 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac30000-1000ma-2.html
+- title（66）：NH-VAC30000-1000mA-2 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC30000-1000mA-2 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam: 30 kW, 30000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30 kW 30000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-17.html
+- title（53）：NH-VAC1000-50-17 1000 V 50 A plasma systems rectifier
+- description（152）：NH-VAC1000-50-17 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/vacuum-coating/nh-vac50000-1a.html
+- title（48）：NH-VAC50000-1A 50000 V 1 A X-ray tubes rectifier
+- description（153）：NH-VAC50000-1A 50000 V 1 A X-ray tubes rectifier: 50.0 kW, 50000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 1 A X-ray tubes rectifier (NH-VAC50000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac1500-10-3.html
+- title（61）：NH-VAC1500-10-3 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1500-10-3 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 1500 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-2.html
+- title（50）：NH-VAC600-30-2 600 V 30 A vacuum coating rectifier
+- description（148）：NH-VAC600-30-2 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/vacuum-coating/nh-vac200-300-4.html
+- title（58）：NH-VAC200-300-4 200 V 300 A magnetron sputtering rectifier
+- description（155）：NH-VAC200-300-4 200 V 300 A magnetron sputtering rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 300 A magnetron sputtering rectifier (NH-VAC200-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/vacuum-coating/nh-vac400-100-3.html
+- title（58）：NH-VAC400-100-3 400 V 100 A magnetron sputtering rectifier
+- description（155）：NH-VAC400-100-3 400 V 100 A magnetron sputtering rectifier: 40.0 kW, 400.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 V 100 A magnetron sputtering rectifier (NH-VAC400-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-20.html
+- title（51）：NH-VAC48-200-20 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-20 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/vacuum-coating/nh-vac5000-1a.html
+- title（48）：NH-VAC5000-1A 5000 V 1 A electron guns rectifier
+- description（151）：NH-VAC5000-1A 5000 V 1 A electron guns rectifier: 5.0 kW, 5000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 1 A electron guns rectifier (NH-VAC5000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac200-800-2.html
+- title（58）：NH-VAC200-800-2 200 V 800 A magnetron sputtering rectifier
+- description（152）：NH-VAC200-800-2 200 V 800 A magnetron sputtering rectifier: 160.0 kW, 200.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：200 V 800 A magnetron sputtering rectifier (NH-VAC200-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac100-20-5.html
+- title（56）：NH-VAC100-20-5 100 V 20 A magnetron sputtering rectifier
+- description（151）：NH-VAC100-20-5 100 V 20 A magnetron sputtering rectifier: 2.0 kW, 100.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 20 A magnetron sputtering rectifier (NH-VAC100-20-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-20-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-18.html
+- title（57）：NH-VAC800-25-18 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-18 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac150000-0p5a-2.html
+- title（58）：NH-VAC150000-0.5A-2 150000 V 0.5 A electron guns rectifier
+- description（152）：NH-VAC150000-0.5A-2 150000 V 0.5 A electron guns rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：150000 V 0.5 A electron guns rectifier (NH-VAC150000-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/vacuum-coating/nh-vac2000-50ma-4.html
+- title（66）：NH-VAC2000-50mA-4 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC2000-50mA-4 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam: 0.1 kW, 2000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-50mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-50ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/vacuum-coating/nh-vac100000-0p05a.html
+- title（58）：NH-VAC100000-0.05A 100000 V 0.05 A electron guns rectifier
+- description（152）：NH-VAC100000-0.05A 100000 V 0.05 A electron guns rectifier: 5.0 kW, 100000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：100000 V 0.05 A electron guns rectifier (NH-VAC100000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-25.html
+- title（54）：NH-VAC1000-20-25 1000 V 20 A plasma spraying rectifier
+- description（151）：NH-VAC1000-20-25 1000 V 20 A plasma spraying rectifier: 20.0 kW, 1000.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 20 A plasma spraying rectifier (NH-VAC1000-20-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac1000-500ma.html
+- title（64）：NH-VAC1000-500mA 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC1000-500mA 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam: 0.5 kW, 1000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/vacuum-coating/nh-vac200-100-2.html
+- title（53）：NH-VAC200-100-2 200 V 100 A plasma spraying rectifier
+- description（158）：NH-VAC200-100-2 200 V 100 A plasma spraying rectifier: 20.0 kW, 200.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A plasma spraying rectifier (NH-VAC200-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/vacuum-coating/nh-vac400-500-3.html
+- title（62）：NH-VAC400-500-3 200 kW 400 V / 500 A Vacuum Coating &amp; Beam
+- description（162）：NH-VAC400-500-3 200 kW 400 V / 500 A Vacuum Coating &amp; Beam: 200 kW, 400 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 kW 400 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/vacuum-coating/nh-vac3000-200ma-5.html
+- title（66）：NH-VAC3000-200mA-5 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC3000-200mA-5 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam: 0.6 kW, 3000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-200mA-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-200ma-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/vacuum-coating/nh-vac80-800-2.html
+- title（59）：NH-VAC80-800-2 64 kW 80 V / 800 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC80-800-2 64 kW 80 V / 800 A Vacuum Coating &amp; Beam: 64 kW, 80 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：64 kW 80 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac80-800-6.html
+- title（50）：NH-VAC80-800-6 80 V 800 A vacuum coating rectifier
+- description（154）：NH-VAC80-800-6 80 V 800 A vacuum coating rectifier: 64.0 kW, 80.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 800 A vacuum coating rectifier (NH-VAC80-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-800-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-19.html
+- title（51）：NH-VAC600-30-19 600 V 30 A vacuum coating rectifier
+- description（149）：NH-VAC600-30-19 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/vacuum-coating/nh-vac5000-100ma.html
+- title（64）：NH-VAC5000-100mA 0.5 kW 5000 V / 0.1 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC5000-100mA 0.5 kW 5000 V / 0.1 A Vacuum Coating &amp; Beam: 0.5 kW, 5000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 5000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-9.html
+- title（52）：NH-VAC1000-50-9 1000 V 50 A plasma systems rectifier
+- description（151）：NH-VAC1000-50-9 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/nh-vac20000-20ma.html
+- title（66）：NH-VAC20000-20mA 0.4 kW 20000 V / 0.02 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC20000-20mA 0.4 kW 20000 V / 0.02 A Vacuum Coating &amp; Beam: 0.4 kW, 20000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.4 kW 20000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac80-1000.html
+- title（46）：NH-VAC80-1000 80 V 1000 A EB melting rectifier
+- description（151）：NH-VAC80-1000 80 V 1000 A EB melting rectifier: 80.0 kW, 80.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 1000 A EB melting rectifier (NH-VAC80-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac300-3a.html
+- title（41）：NH-VAC300-3A 300 V 3 A E-chucks rectifier
+- description（143）：NH-VAC300-3A 300 V 3 A E-chucks rectifier: 0.9 kW, 300.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 3 A E-chucks rectifier (NH-VAC300-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac300-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/vacuum-coating/nh-vac50000-0p05a.html
+- title（56）：NH-VAC50000-0.05A 50000 V 0.05 A electron guns rectifier
+- description（153）：NH-VAC50000-0.05A 50000 V 0.05 A electron guns rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.05 A electron guns rectifier (NH-VAC50000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac48-200.html
+- title（48）：NH-VAC48-200 48 V 200 A laser supplies rectifier
+- description（147）：NH-VAC48-200 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-10.html
+- title（52）：NH-VAC30-150-10 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-10 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-17.html
+- title（53）：NH-VAC1000-20-17 1000 V 20 A laser supplies rectifier
+- description（152）：NH-VAC1000-20-17 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac80000-100ma-2.html
+- title（66）：NH-VAC80000-100mA-2 8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC80000-100mA-2 8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam: 8 kW, 80000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-100mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/vacuum-coating/nh-vac80000-50ma.html
+- title（64）：NH-VAC80000-50mA 4 kW 80000 V / 0.05 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC80000-50mA 4 kW 80000 V / 0.05 A Vacuum Coating &amp; Beam: 4 kW, 80000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：4 kW 80000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/vacuum-coating/nh-vac80-2000.html
+- title（46）：NH-VAC80-2000 80 V 2000 A EB melting rectifier
+- description（152）：NH-VAC80-2000 80 V 2000 A EB melting rectifier: 160.0 kW, 80.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 2000 A EB melting rectifier (NH-VAC80-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-9.html
+- title（50）：NH-VAC800-20-9 800 V 20 A vacuum coating rectifier
+- description（148）：NH-VAC800-20-9 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/vacuum-coating/nh-vac80000-0p02a.html
+- title（57）：NH-VAC80000-0.02A 80000 V 0.02 A laser supplies rectifier
+- description（154）：NH-VAC80000-0.02A 80000 V 0.02 A laser supplies rectifier: 1.6 kW, 80000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：80000 V 0.02 A laser supplies rectifier (NH-VAC80000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/vacuum-coating/nh-vac2000-3000ma-3.html
+- title（63）：NH-VAC2000-3000mA-3 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC2000-3000mA-3 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam: 6 kW, 2000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 2000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-3000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-3000ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-22.html
+- title（51）：NH-VAC48-200-22 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-22 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-27.html
+- title（57）：NH-VAC800-25-27 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-27 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/vacuum-coating/nh-vac400-20.html
+- title（56）：NH-VAC400-20 8 kW 400 V / 20 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC400-20 8 kW 400 V / 20 A Vacuum Coating &amp; Beam Rectifiers: 8 kW, 400 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：8 kW 400 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-11.html
+- title（52）：NH-VAC30-150-11 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-11 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/vacuum-coating/nh-vac200000-10ma-5.html
+- title（57）：NH-VAC200000-10mA-5 2 kW 200000 V / 0.01 A Vacuum Coating
+- description（151）：NH-VAC200000-10mA-5 2 kW 200000 V / 0.01 A Vacuum Coating: 2 kW, 200000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-10mA-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-10ma-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
+
+## /products/vacuum-coating/nh-vac80000-100ma.html
+- title（64）：NH-VAC80000-100mA 8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC80000-100mA 8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam: 8 kW, 80000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/vacuum-coating/nh-vac100-50-5.html
+- title（50）：NH-VAC100-50-5 100 V 50 A plasma cutting rectifier
+- description（153）：NH-VAC100-50-5 100 V 50 A plasma cutting rectifier: 5.0 kW, 100.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 50 A plasma cutting rectifier (NH-VAC100-50-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/vacuum-coating/nh-vac150000-20ma-2.html
+- title（57）：NH-VAC150000-20mA-2 3 kW 150000 V / 0.02 A Vacuum Coating
+- description（151）：NH-VAC150000-20mA-2 3 kW 150000 V / 0.02 A Vacuum Coating: 3 kW, 150000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：3 kW 150000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-20mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-20ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-4.html
+- title（50）：NH-VAC800-20-4 800 V 20 A vacuum coating rectifier
+- description（148）：NH-VAC800-20-4 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-22.html
+- title（57）：NH-VAC800-25-22 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-22 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-14.html
+- title（57）：NH-VAC600-40-14 600 V 40 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-40-14 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/vacuum-coating/nh-vac10000-1000ma-2.html
+- title（66）：NH-VAC10000-1000mA-2 10 kW 10000 V / 1 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC10000-1000mA-2 10 kW 10000 V / 1 A Vacuum Coating &amp; Beam: 10 kW, 10000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 10000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1468；图片：6
+
+## /products/vacuum-coating/nh-vac100-100.html
+- title（59）：NH-VAC100-100 10 kW 100 V / 100 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC100-100 10 kW 100 V / 100 A Vacuum Coating &amp; Beam: 10 kW, 100 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 100 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/vacuum-coating/nh-vac800-50-8.html
+- title（50）：NH-VAC800-50-8 800 V 50 A vacuum coating rectifier
+- description（154）：NH-VAC800-50-8 800 V 50 A vacuum coating rectifier: 40.0 kW, 800.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 50 A vacuum coating rectifier (NH-VAC800-50-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/vacuum-coating/nh-vac200-300-5.html
+- title（58）：NH-VAC200-300-5 200 V 300 A magnetron sputtering rectifier
+- description（155）：NH-VAC200-300-5 200 V 300 A magnetron sputtering rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 300 A magnetron sputtering rectifier (NH-VAC200-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac3000-200ma-3.html
+- title（66）：NH-VAC3000-200mA-3 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC3000-200mA-3 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam: 0.6 kW, 3000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-200mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-200ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-11.html
+- title（52）：NH-VAC24-200-11 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-11 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac20000-500ma.html
+- title（65）：NH-VAC20000-500mA 10 kW 20000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC20000-500mA 10 kW 20000 V / 0.5 A Vacuum Coating &amp; Beam: 10 kW, 20000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 20000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac1500-1000ma-2.html
+- title（65）：NH-VAC1500-1000mA-2 1.5 kW 1500 V / 1 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC1500-1000mA-2 1.5 kW 1500 V / 1 A Vacuum Coating &amp; Beam: 1.5 kW, 1500 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.5 kW 1500 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-17.html
+- title（52）：NH-VAC24-200-17 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-17 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/vacuum-coating/nh-vac80-300-2.html
+- title（59）：NH-VAC80-300-2 24 kW 80 V / 300 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC80-300-2 24 kW 80 V / 300 A Vacuum Coating &amp; Beam: 24 kW, 80 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 kW 80 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-4.html
+- title（50）：NH-VAC600-30-4 600 V 30 A vacuum coating rectifier
+- description（148）：NH-VAC600-30-4 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/vacuum-coating/nh-vac2000-5000ma-3.html
+- title（64）：NH-VAC2000-5000mA-3 10 kW 2000 V / 5 A Vacuum Coating &amp; Beam
+- description（162）：NH-VAC2000-5000mA-3 10 kW 2000 V / 5 A Vacuum Coating &amp; Beam: 10 kW, 2000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 2000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-5000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-5000ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-14.html
+- title（52）：NH-VAC30-150-14 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-14 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/vacuum-coating/nh-vac100-1000.html
+- title（48）：NH-VAC100-1000 100 V 1000 A EB melting rectifier
+- description（155）：NH-VAC100-1000 100 V 1000 A EB melting rectifier: 100.0 kW, 100.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 1000 A EB melting rectifier (NH-VAC100-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-14.html
+- title（51）：NH-VAC600-30-14 600 V 30 A vacuum coating rectifier
+- description（149）：NH-VAC600-30-14 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/vacuum-coating/nh-vac120-2a.html
+- title（41）：NH-VAC120-2A 120 V 2 A E-chucks rectifier
+- description（144）：NH-VAC120-2A 120 V 2 A E-chucks rectifier: 0.24 kW, 120.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 V 2 A E-chucks rectifier (NH-VAC120-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac120-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-16.html
+- title（53）：NH-VAC1000-50-16 1000 V 50 A plasma systems rectifier
+- description（152）：NH-VAC1000-50-16 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac800-100-7.html
+- title（52）：NH-VAC800-100-7 800 V 100 A vacuum coating rectifier
+- description（157）：NH-VAC800-100-7 800 V 100 A vacuum coating rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 100 A vacuum coating rectifier (NH-VAC800-100-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-22.html
+- title（57）：NH-VAC600-40-22 600 V 40 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-40-22 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-4.html
+- title（51）：NH-VAC30-150-4 30 V 150 A xenon UV curing rectifier
+- description（150）：NH-VAC30-150-4 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-4.html
+- title（50）：NH-VAC800-80-4 800 V 80 A plasma systems rectifier
+- description（148）：NH-VAC800-80-4 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac80000-20ma-4.html
+- title（57）：NH-VAC80000-20mA-4 1.6 kW 80000 V / 0.02 A Vacuum Coating
+- description（152）：NH-VAC80000-20mA-4 1.6 kW 80000 V / 0.02 A Vacuum Coating: 1.6 kW, 80000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.6 kW 80000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-20mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-20ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-9.html
+- title（50）：NH-VAC800-80-9 800 V 80 A plasma systems rectifier
+- description（148）：NH-VAC800-80-9 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac30000-1000ma-3.html
+- title（66）：NH-VAC30000-1000mA-3 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC30000-1000mA-3 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam: 30 kW, 30000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30 kW 30000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-1000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1000ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/vacuum-coating/nh-vac100-800.html
+- title（59）：NH-VAC100-800 80 kW 100 V / 800 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC100-800 80 kW 100 V / 800 A Vacuum Coating &amp; Beam: 80 kW, 100 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 100 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/vacuum-coating/nh-vac200000-10ma.html
+- title（66）：NH-VAC200000-10mA 2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC200000-10mA 2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam: 2 kW, 200000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/vacuum-coating/nh-vac30-200.html
+- title（44）：NH-VAC30-200 30 V 200 A EB melting rectifier
+- description（147）：NH-VAC30-200 30 V 200 A EB melting rectifier: 6.0 kW, 30.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 200 A EB melting rectifier (NH-VAC30-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/vacuum-coating/nh-vac800-100-2.html
+- title（61）：NH-VAC800-100-2 80 kW 800 V / 100 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC800-100-2 80 kW 800 V / 100 A Vacuum Coating &amp; Beam: 80 kW, 800 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 800 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/vacuum-coating/nh-vac80-100-4.html
+- title（50）：NH-VAC80-100-4 80 V 100 A vacuum coating rectifier
+- description（153）：NH-VAC80-100-4 80 V 100 A vacuum coating rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 100 A vacuum coating rectifier (NH-VAC80-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/vacuum-coating/nh-vac100000-50ma-2.html
+- title（57）：NH-VAC100000-50mA-2 5 kW 100000 V / 0.05 A Vacuum Coating
+- description（151）：NH-VAC100000-50mA-2 5 kW 100000 V / 0.05 A Vacuum Coating: 5 kW, 100000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：5 kW 100000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-50mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/vacuum-coating/nh-vac1000-500ma-6.html
+- title（66）：NH-VAC1000-500mA-6 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC1000-500mA-6 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam: 0.5 kW, 1000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500mA-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac30000-1000ma-5.html
+- title（66）：NH-VAC30000-1000mA-5 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC30000-1000mA-5 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam: 30 kW, 30000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30 kW 30000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-1000mA-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1000ma-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-15.html
+- title（52）：NH-VAC30-150-15 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-15 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac1000-200ma-2.html
+- title（66）：NH-VAC1000-200mA-2 0.2 kW 1000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC1000-200mA-2 0.2 kW 1000 V / 0.2 A Vacuum Coating &amp; Beam: 0.2 kW, 1000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.2 kW 1000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-8.html
+- title（56）：NH-VAC600-40-8 600 V 40 A magnetron sputtering rectifier
+- description（154）：NH-VAC600-40-8 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/vacuum-coating/nh-vac600-100-4.html
+- title（58）：NH-VAC600-100-4 600 V 100 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-100-4 600 V 100 A magnetron sputtering rectifier: 60.0 kW, 600.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 V 100 A magnetron sputtering rectifier (NH-VAC600-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/vacuum-coating/nh-vac80-300-3.html
+- title（50）：NH-VAC80-300-3 80 V 300 A plasma cutting rectifier
+- description（154）：NH-VAC80-300-3 80 V 300 A plasma cutting rectifier: 24.0 kW, 80.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 300 A plasma cutting rectifier (NH-VAC80-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-3.html
+- title（50）：NH-VAC48-200-3 48 V 200 A laser supplies rectifier
+- description（149）：NH-VAC48-200-3 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/vacuum-coating/nh-vac1000-300-6.html
+- title（54）：NH-VAC1000-300-6 1000 V 300 A vacuum coating rectifier
+- description（153）：NH-VAC1000-300-6 1000 V 300 A vacuum coating rectifier: 300.0 kW, 1000.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 300 A vacuum coating rectifier (NH-VAC1000-300-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/vacuum-coating/nh-vac1000-500.html
+- title（62）：NH-VAC1000-500 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC1000-500 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam: 500 kW, 1000 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：500 kW 1000 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/vacuum-coating/nh-vac100-200-2.html
+- title（48）：NH-VAC100-200-2 100 V 200 A EB melting rectifier
+- description（153）：NH-VAC100-200-2 100 V 200 A EB melting rectifier: 20.0 kW, 100.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 200 A EB melting rectifier (NH-VAC100-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-5.html
+- title（50）：NH-VAC800-20-5 800 V 20 A vacuum coating rectifier
+- description（148）：NH-VAC800-20-5 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac1500-200-6.html
+- title（60）：NH-VAC1500-200-6 1500 V 200 A magnetron sputtering rectifier
+- description（155）：NH-VAC1500-200-6 1500 V 200 A magnetron sputtering rectifier: 300.0 kW, 1500.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：1500 V 200 A magnetron sputtering rectifier (NH-VAC1500-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-19.html
+- title（51）：NH-VAC800-20-19 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-19 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-13.html
+- title（52）：NH-VAC30-150-13 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-13 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac1000-3000ma-2.html
+- title（63）：NH-VAC1000-3000mA-2 3 kW 1000 V / 3 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1000-3000mA-2 3 kW 1000 V / 3 A Vacuum Coating &amp; Beam: 3 kW, 1000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 kW 1000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-3000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-3000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-25.html
+- title（52）：NH-VAC30-150-25 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-25 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/vacuum-coating/nh-vac200-800.html
+- title（60）：NH-VAC200-800 160 kW 200 V / 800 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC200-800 160 kW 200 V / 800 A Vacuum Coating &amp; Beam: 160 kW, 200 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：160 kW 200 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/vacuum-coating/nh-vac150000-50ma.html
+- title（57）：NH-VAC150000-50mA 7.5 kW 150000 V / 0.05 A Vacuum Coating
+- description（153）：NH-VAC150000-50mA 7.5 kW 150000 V / 0.05 A Vacuum Coating: 7.5 kW, 150000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：7.5 kW 150000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac5000-2a-2.html
+- title（50）：NH-VAC5000-2A-2 5000 V 2 A electron guns rectifier
+- description（154）：NH-VAC5000-2A-2 5000 V 2 A electron guns rectifier: 10.0 kW, 5000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 2 A electron guns rectifier (NH-VAC5000-2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac30000-1000ma.html
+- title（64）：NH-VAC30000-1000mA 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC30000-1000mA 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam: 30 kW, 30000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30 kW 30000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-8.html
+- title（52）：NH-VAC1000-50-8 1000 V 50 A plasma systems rectifier
+- description（151）：NH-VAC1000-50-8 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/vacuum-coating/nh-vac100-200.html
+- title（59）：NH-VAC100-200 20 kW 100 V / 200 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC100-200 20 kW 100 V / 200 A Vacuum Coating &amp; Beam: 20 kW, 100 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20 kW 100 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/vacuum-coating/nh-vac100000-1a.html
+- title（53）：NH-VAC100000-1A 100000 V 1 A laser supplies rectifier
+- description（154）：NH-VAC100000-1A 100000 V 1 A laser supplies rectifier: 100.0 kW, 100000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：100000 V 1 A laser supplies rectifier (NH-VAC100000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac400-20-2.html
+- title（50）：NH-VAC400-20-2 400 V 20 A vacuum coating rectifier
+- description（153）：NH-VAC400-20-2 400 V 20 A vacuum coating rectifier: 8.0 kW, 400.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 20 A vacuum coating rectifier (NH-VAC400-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-20.html
+- title（57）：NH-VAC800-25-20 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-20 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac10000-10ma.html
+- title（66）：NH-VAC10000-10mA 0.1 kW 10000 V / 0.01 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC10000-10mA 0.1 kW 10000 V / 0.01 A Vacuum Coating &amp; Beam: 0.1 kW, 10000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.1 kW 10000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/vacuum-coating/nh-vac600-200-2.html
+- title（49）：NH-VAC600-200-2 600 V 200 A ion plating rectifier
+- description（155）：NH-VAC600-200-2 600 V 200 A ion plating rectifier: 120.0 kW, 600.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 200 A ion plating rectifier (NH-VAC600-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-22.html
+- title（51）：NH-VAC600-30-22 600 V 30 A vacuum coating rectifier
+- description（149）：NH-VAC600-30-22 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/vacuum-coating/nh-vac10000-500ma.html
+- title（64）：NH-VAC10000-500mA 5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC10000-500mA 5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam: 5 kW, 10000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-11.html
+- title（51）：NH-VAC600-30-11 600 V 30 A vacuum coating rectifier
+- description（149）：NH-VAC600-30-11 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/vacuum-coating/nh-vac1500-50-2.html
+- title（58）：NH-VAC1500-50-2 1500 V 50 A magnetron sputtering rectifier
+- description（155）：NH-VAC1500-50-2 1500 V 50 A magnetron sputtering rectifier: 75.0 kW, 1500.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1500 V 50 A magnetron sputtering rectifier (NH-VAC1500-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/vacuum-coating/nh-vac30000-5a.html
+- title（51）：NH-VAC30000-5A 30000 V 5 A laser supplies rectifier
+- description（157）：NH-VAC30000-5A 30000 V 5 A laser supplies rectifier: 150.0 kW, 30000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 5 A laser supplies rectifier (NH-VAC30000-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac80-100-2.html
+- title（58）：NH-VAC80-100-2 8 kW 80 V / 100 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC80-100-2 8 kW 80 V / 100 A Vacuum Coating &amp; Beam: 8 kW, 80 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：8 kW 80 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-17.html
+- title（52）：NH-VAC30-150-17 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-17 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-7.html
+- title（51）：NH-VAC30-150-7 30 V 150 A xenon UV curing rectifier
+- description（150）：NH-VAC30-150-7 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac1000-10-2.html
+- title（61）：NH-VAC1000-10-2 10 kW 1000 V / 10 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1000-10-2 10 kW 1000 V / 10 A Vacuum Coating &amp; Beam: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 1000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-4.html
+- title（52）：NH-VAC1000-50-4 1000 V 50 A plasma systems rectifier
+- description（151）：NH-VAC1000-50-4 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-19.html
+- title（53）：NH-VAC1000-20-19 1000 V 20 A laser supplies rectifier
+- description（152）：NH-VAC1000-20-19 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/vacuum-coating/nh-vac100-200-3.html
+- title（52）：NH-VAC100-200-3 100 V 200 A vacuum coating rectifier
+- description（157）：NH-VAC100-200-3 100 V 200 A vacuum coating rectifier: 20.0 kW, 100.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 200 A vacuum coating rectifier (NH-VAC100-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/vacuum-coating/nh-vac5000-2000ma.html
+- title（62）：NH-VAC5000-2000mA 10 kW 5000 V / 2 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC5000-2000mA 10 kW 5000 V / 2 A Vacuum Coating &amp; Beam: 10 kW, 5000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 5000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-20.html
+- title（52）：NH-VAC30-150-20 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-20 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-12.html
+- title（51）：NH-VAC600-30-12 600 V 30 A vacuum coating rectifier
+- description（149）：NH-VAC600-30-12 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/vacuum-coating/page-9.html
+- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.9 | Nenghua Power
+- description（158）：Page 9. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
+- h1：Vacuum Coating &amp; Beam Rectifiers - page 9
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2316；图片：3
+- 词数：1763；图片：51
 
-## /news/maint/maint-foil-3214-6764.html
-- title（54）：500 A 15 V SCR phase-control for electroforming: fault
-- description（137）：electroforming: 500 A 15 V SCR phase-control for electroforming: fault checklist. 3,000 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
-- h1：500 A 15 V SCR phase-control for electroforming: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3214-6764.html
+## /products/vacuum-coating/nh-vac5000-1000ma-3.html
+- title（63）：NH-VAC5000-1000mA-3 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC5000-1000mA-3 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam: 5 kW, 5000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 5000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-1000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
 
-## /news/maint/maint-plating-1177-6674.html
-- title（45）：plating: low power factor and harmonic limits
-- description（150）：hardware electroplating — low power factor and harmonic limits: 9,800 A at 12 V (150 kW single cabinet) for a 2449 dm² load at 4.0, with process windo
-- h1：plating: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1177-6674.html
+## /products/vacuum-coating/nh-vac800-80-2.html
+- title（50）：NH-VAC800-80-2 800 V 80 A plasma systems rectifier
+- description（148）：NH-VAC800-80-2 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
 
-## /news/maint/maint-anodizing-1674-7921.html
-- title（59）：anodising: poor current sharing between parallel (retrofit)
-- description（150）：aluminium anodising — poor current sharing between parallel cabinets (legacy rectifier retrofit): 1,100 A at 18 V (20 kW single cabinet) for a 738 dm²
-- h1：anodising: poor current sharing between parallel (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1674-7921.html
+## /products/vacuum-coating/nh-vac100000-1000ma-2.html
+- title（58）：NH-VAC100000-1000mA-2 100 kW 100000 V / 1 A Vacuum Coating
+- description（151）：NH-VAC100000-1000mA-2 100 kW 100000 V / 1 A Vacuum Coating: 100 kW, 100000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 100000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
 
-## /news/maint/maint-alu-1822-6414.html
-- title（51）：Al smelting: current display disagrees (multi-tank)
-- description（150）：aluminium smelting — current display disagrees with measurement (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in tot
-- h1：Al smelting: current display disagrees (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1822-6414.html
+## /products/vacuum-coating/nh-vac1000-20-5.html
+- title（52）：NH-VAC1000-20-5 1000 V 20 A laser supplies rectifier
+- description（151）：NH-VAC1000-20-5 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
 
-## /news/maint/maint-plating-1142-4339.html
-- title（62）：plating: output current will not rise - Rectifier Power Supply
-- description（150）：hardware electroplating — output current will not rise: 4,600 A at 12 V (75 kW single cabinet) for a 1154 dm² load at 4.0, with process window, settin
-- h1：plating: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1142-4339.html
+## /products/vacuum-coating/nh-vac600-40-20.html
+- title（57）：NH-VAC600-40-20 600 V 40 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-40-20 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-20.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
 
-## /news/maint/maint-plating-1152-3242.html
-- title（42）：plating: thyristor failure and blown fuses
-- description（150）：hardware electroplating — thyristor failure and blown fuses: 6,100 A at 12 V (75 kW single cabinet) for a 1524 dm² load at 4.0, with process window, s
-- h1：plating: thyristor failure and blown fuses
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1152-3242.html
+## /products/vacuum-coating/nh-vac1000-300-3.html
+- title（64）：NH-VAC1000-300-3 300 kW 1000 V / 300 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC1000-300-3 300 kW 1000 V / 300 A Vacuum Coating &amp; Beam: 300 kW, 1000 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 1000 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1479；图片：6
 
-## /news/maint/maint-cu-1870-6624.html
-- title（62）：Cu/Zn electrowinning: fan noise and dust build-up (multi-tank)
-- description（150）：copper and zinc electrowinning — fan noise and dust build-up (multi-tank parallel line): 53,600 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)
-- h1：Cu/Zn electrowinning: fan noise and dust build-up (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1870-6624.html
+## /products/vacuum-coating/nh-vac2000-1000ma-2.html
+- title（63）：NH-VAC2000-1000mA-2 2 kW 2000 V / 1 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC2000-1000mA-2 2 kW 2000 V / 1 A Vacuum Coating &amp; Beam: 2 kW, 2000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 2000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
 
-## /news/maint/maint-cu-1842-3097.html
-- title（61）：Cu/Zn electrowinning: low DC voltage with rising (multi-tank)
-- description（150）：copper and zinc electrowinning — low DC voltage with rising ripple (multi-tank parallel line): 42,200 A at 200 V (1000 kW × 9 cabinets (9,000 kW in to
-- h1：Cu/Zn electrowinning: low DC voltage with rising (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1842-3097.html
+## /products/vacuum-coating/nh-vac150000-500ma-2.html
+- title（58）：NH-VAC150000-500mA-2 75 kW 150000 V / 0.5 A Vacuum Coating
+- description（152）：NH-VAC150000-500mA-2 75 kW 150000 V / 0.5 A Vacuum Coating: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：75 kW 150000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-500mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
 
-## /news/maint/maint-chlor-1052-4339.html
-- title（42）：chlor-alkali: output current will not rise
-- description（150）：chlor-alkali electrolysis — output current will not rise: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with pro
-- h1：chlor-alkali: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1052-4339.html
+## /products/vacuum-coating/nh-vac1000-50-11.html
+- title（53）：NH-VAC1000-50-11 1000 V 50 A plasma systems rectifier
+- description（152）：NH-VAC1000-50-11 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-11.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
 
-## /news/maint/maint-plating-1939-1281.html
-- title（60）：plating: cabinet over-temperature or high water (multi-tank)
-- description（149）：hardware electroplating — cabinet over-temperature or high water temperature (multi-tank parallel line): 5,000 A at 12 V (75 kW single cabinet) for a
-- h1：plating: cabinet over-temperature or high water (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1939-1281.html
+## /products/vacuum-coating/nh-vac800-20-16.html
+- title（51）：NH-VAC800-20-16 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-16 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-16.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
 
-## /news/maint/maint-ec-1292-105.html
-- title（58）：electrocoagulation: cabinet over-temperature or high water
-- description（150）：electrochemical water treatment — cabinet over-temperature or high water temperature: 2,200 A at 60 V (150 kW single cabinet) for a 1104 dm² load at 2
-- h1：electrocoagulation: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1292-105.html
+## /products/vacuum-coating/nh-vac20000-1000ma-2.html
+- title（66）：NH-VAC20000-1000mA-2 20 kW 20000 V / 1 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC20000-1000mA-2 20 kW 20000 V / 1 A Vacuum Coating &amp; Beam: 20 kW, 20000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20 kW 20000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
 
-## /news/maint/maint-anodizing-3809-7306.html
-- title（61）：8000 A 24 V high-frequency switching for profile anodising #5
-- description（126）：aluminium profile anodising: 8000 A 24 V high-frequency switching for profile anodising #5. 3,500 A at 18 V DC (75 kW cabinet)
-- h1：8000 A 24 V high-frequency switching for profile anodising #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3809-7306.html
+## /products/vacuum-coating/nh-vac10000-1000ma.html
+- title（64）：NH-VAC10000-1000mA 10 kW 10000 V / 1 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC10000-1000mA 10 kW 10000 V / 1 A Vacuum Coating &amp; Beam: 10 kW, 10000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 10000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-1000ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：898；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
 
-## /news/maint/maint-foil-3737-7546.html
-- title（53）：20000 A 15 V SCR phase-control for copper foil: fault
-- description（131）：copper foil electrodeposition: 20000 A 15 V SCR phase-control for copper foil: fault checklist. 14,000 A at 6 V DC (100 kW cabinet)
-- h1：20000 A 15 V SCR phase-control for copper foil: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3737-7546.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/maint/maint-plating-1942-6171.html
-- title（59）：plating: poor current sharing between parallel (multi-tank)
-- description（150）：hardware electroplating — poor current sharing between parallel cabinets (multi-tank parallel line): 5,400 A at 12 V (75 kW single cabinet) for a 1354
-- h1：plating: poor current sharing between parallel (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1942-6171.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/maint/maint-battery-3596-251.html
-- title（51）：10000 A 30 V SCR phase-control for rare-earth EW #3
-- description（141）：rare-earth electrolysis: 10000 A 30 V SCR phase-control for rare-earth EW #3. 370 A at 300 V DC (150 kW cabinet), sized at 20–60 kA per cell.
-- h1：10000 A 30 V SCR phase-control for rare-earth EW #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3596-251.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/maint/maint-anodizing-1247-105.html
-- title（61）：anodising: cabinet over-temperature or high water temperature
-- description（150）：aluminium anodising — cabinet over-temperature or high water temperature: 3,100 A at 18 V (75 kW single cabinet) for a 2089 dm² load at 1.5, with proc
-- h1：anodising: cabinet over-temperature or high water temperature
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1247-105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/maint/maint-plating-1930-4681.html
-- title（50）：plating: output current will not rise (multi-tank)
-- description（150）：hardware electroplating — output current will not rise (multi-tank parallel line): 3,600 A at 12 V (50 kW single cabinet) for a 910 dm² load at 4.0, w
-- h1：plating: output current will not rise (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1930-4681.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-plating-3003-1174.html
-- title（53）：1000 A 24 V IGBT water-cooled for electropolishing #3
-- description（132）：electropolishing: 1000 A 24 V IGBT water-cooled for electropolishing #3. 11,900 A at 12 V DC (150 kW cabinet), sized at 15–40 A/dm².
-- h1：1000 A 24 V IGBT water-cooled for electropolishing #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3003-1174.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
-
-## /news/maint/maint-cu-3203-6823.html
-- title（54）：6000 A 250 V SCR phase-control for nickel-cobalt EW #7
-- description（130）：nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #7. 25,200 A at 200 V DC (1000 kW x 6 units)
-- h1：6000 A 250 V SCR phase-control for nickel-cobalt EW #7
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3203-6823.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/maint/maint-foil-1382-105.html
-- title（51）：copper foil: cabinet over-temperature or high water
-- description（149）：copper foil electrodeposition — cabinet over-temperature or high water temperature: 9,400 A at 6 V (75 kW single cabinet) for a 234 dm² load at 40.0,
-- h1：copper foil: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1382-105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/maint/maint-h2-1582-3059.html
-- title（55）：H2 electrolysis: fan noise and dust build-up (retrofit)
-- description（150）：water electrolysis for hydrogen — fan noise and dust build-up (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total))
-- h1：H2 electrolysis: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1582-3059.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/maint-battery-3466-3777.html
-- title（53）：10 A 1000 V pulse for vacuum coating: fault checklist
-- description（135）：vacuum coating: 10 A 1000 V pulse for vacuum coating: fault checklist. 180 A at 300 V DC (50 kW cabinet), sized at 10–200 A per target.
-- h1：10 A 1000 V pulse for vacuum coating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3466-3777.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/maint/maint-foil-1790-1174.html
-- title（58）：copper foil: reversing faults and shoot-through (retrofit)
-- description（150）：copper foil electrodeposition — reversing faults and shoot-through alarms (legacy rectifier retrofit): 13,200 A at 6 V (100 kW single cabinet) for a 3
-- h1：copper foil: reversing faults and shoot-through (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1790-1174.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-cu-3179-9583.html
-- title（51）：8000 A 220 V IGBT water-cooled for nickel-cobalt EW
-- description（127）：nickel and cobalt electrowinning: 8000 A 220 V IGBT water-cooled for nickel-cobalt EW. 23,200 A at 200 V DC (1000 kW x 5 units)
-- h1：8000 A 220 V IGBT water-cooled for nickel-cobalt EW
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3179-9583.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/maint/maint-alu-1437-451.html
-- title（49）：Al smelting: current display disagrees (retrofit)
-- description（150）：aluminium smelting — current display disagrees with measurement (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in to
-- h1：Al smelting: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1437-451.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/maint/maint-plating-3252-6541.html
-- title（62）：5000 A 12 V IGBT water-cooled for hard chrome: fault checklist
-- description（121）：hard chrome plating: 5000 A 12 V IGBT water-cooled for hard chrome: fault checklist. 37,100 A at 12 V DC (500 kW cabinet)
-- h1：5000 A 12 V IGBT water-cooled for hard chrome: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3252-6541.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/maint/page-2.html
-- title（48）：Fault &amp; Maintenance - page 2 - Nenghua Power
-- description（161）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 2, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-2.html
+## /products/vacuum-coating/page-2.html
+- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.2 | Nenghua Power
+- description（158）：Page 2. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
+- h1：Vacuum Coating &amp; Beam Rectifiers - page 2
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1894；图片：3
+- 词数：2002；图片：51
 
-## /news/maint/maint-h2-1921-9682.html
-- title（46）：H2 electrolysis: reversing faults (multi-tank)
-- description（150）：water electrolysis for hydrogen — reversing faults and shoot-through alarms (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000
-- h1：H2 electrolysis: reversing faults (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1921-9682.html
+## /products/vacuum-coating/nh-vac5000-1000ma.html
+- title（61）：NH-VAC5000-1000mA 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC5000-1000mA 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam: 5 kW, 5000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 5000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
 
-## /news/maint/maint-alu-1452-3059.html
-- title（51）：Al smelting: fan noise and dust build-up (retrofit)
-- description（150）：aluminium smelting — fan noise and dust build-up (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m
-- h1：Al smelting: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1452-3059.html
+## /products/vacuum-coating/nh-vac30000-2000ma.html
+- title（64）：NH-VAC30000-2000mA 60 kW 30000 V / 2 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC30000-2000mA 60 kW 30000 V / 2 A Vacuum Coating &amp; Beam: 60 kW, 30000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 kW 30000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-2000ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
 
-## /news/maint/maint-battery-3950-8267.html
-- title（53）：100 A 220 V IGBT water-cooled for magnetic separation
-- description（144）：electromagnetic separation: 100 A 220 V IGBT water-cooled for magnetic separation. 170 A at 300 V DC (50 kW cabinet), sized at 200–2,000 A coil.
-- h1：100 A 220 V IGBT water-cooled for magnetic separation
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3950-8267.html
+## /products/vacuum-coating/nh-vac50000-10ma-2.html
+- title（57）：NH-VAC50000-10mA-2 0.5 kW 50000 V / 0.01 A Vacuum Coating
+- description（152）：NH-VAC50000-10mA-2 0.5 kW 50000 V / 0.01 A Vacuum Coating: 0.5 kW, 50000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
 
-## /news/maint/maint-plating-1945-6414.html
-- title（47）：plating: current display disagrees (multi-tank)
-- description（150）：hardware electroplating — current display disagrees with measurement (multi-tank parallel line): 5,900 A at 12 V (75 kW single cabinet) for a 1465 dm²
-- h1：plating: current display disagrees (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1945-6414.html
+## /products/vacuum-coating/nh-vac5000-500ma.html
+- title（64）：NH-VAC5000-500mA 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC5000-500mA 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam: 2.5 kW, 5000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-500ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
 
-## /news/maint/maint-ec-3525-6428.html
-- title（48）：1500 A 80 V SCR phase-control for hard anodising
-- description（124）：hard anodising: 1500 A 80 V SCR phase-control for hard anodising. 9,500 A at 60 V DC (800 kW cabinet), sized at 2–3.5 A/dm².
-- h1：1500 A 80 V SCR phase-control for hard anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3525-6428.html
+## /products/vacuum-coating/nh-vac80000-0p01a-3.html
+- title（58）：NH-VAC80000-0.01A-3 80000 V 0.01 A electron guns rectifier
+- description（155）：NH-VAC80000-0.01A-3 80000 V 0.01 A electron guns rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：80000 V 0.01 A electron guns rectifier (NH-VAC80000-0.01A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p01a-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/maint/maint-ec-2874-2801.html
-- title（58）：500 A 24 V modular for electrocoagulation: fault checklist
-- description（126）：electrocoagulation wastewater: 500 A 24 V modular for electrocoagulation: fault checklist. 5,400 A at 60 V DC (300 kW cabinet)
-- h1：500 A 24 V modular for electrocoagulation: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2874-2801.html
+## /products/vacuum-coating/nh-vac1000-0p1a-3.html
+- title（52）：NH-VAC1000-0.1A-3 1000 V 0.1 A X-ray tubes rectifier
+- description（155）：NH-VAC1000-0.1A-3 1000 V 0.1 A X-ray tubes rectifier: 0.1 kW, 1000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.1 A X-ray tubes rectifier (NH-VAC1000-0.1A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p1a-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
 
-## /news/maint/maint-plating-3076-8540.html
-- title（61）：1000 A 12 V pulse for electrolytic stripping: fault checklist
-- description（121）：electrolytic stripping: 1000 A 12 V pulse for electrolytic stripping: fault checklist. 1,200 A at 12 V DC (15 kW cabinet)
-- h1：1000 A 12 V pulse for electrolytic stripping: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3076-8540.html
+## /products/vacuum-coating/nh-vac1500-500ma.html
+- title（65）：NH-VAC1500-500mA 0.75 kW 1500 V / 0.5 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC1500-500mA 0.75 kW 1500 V / 0.5 A Vacuum Coating &amp; Beam: 0.75 kW, 1500 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.75 kW 1500 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-500ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
 
-## /news/maint/maint-foil-1770-7078.html
-- title（57）：copper foil: low DC voltage with rising ripple (retrofit)
-- description（150）：copper foil electrodeposition — low DC voltage with rising ripple (legacy rectifier retrofit): 23,600 A at 6 V (150 kW single cabinet) for a 590 dm² l
-- h1：copper foil: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1770-7078.html
+## /products/vacuum-coating/nh-vac24-200.html
+- title（49）：NH-VAC24-200 24 V 200 A xenon UV curing rectifier
+- description（148）：NH-VAC24-200 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：958；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
 
-## /news/maint/maint-plating-2132-8871.html
-- title（54）：500 A 12 V pulse for hardware plating: fault checklist
-- description（150）：hardware plating: 500 A 12 V pulse for hardware plating: fault checklist. 2,200 A at 12 V DC (30 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² c
-- h1：500 A 12 V pulse for hardware plating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2132-8871.html
+## /products/vacuum-coating/nh-vac30000-20ma.html
+- title（66）：NH-VAC30000-20mA 0.6 kW 30000 V / 0.02 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC30000-20mA 0.6 kW 30000 V / 0.02 A Vacuum Coating &amp; Beam: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.6 kW 30000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-20ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
 
-## /news/maint/maint-plating-2361-9557.html
-- title（53）：1500 A 15 V modular for hypochlorite: fault checklist
-- description（121）：sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: fault checklist. 4,400 A at 12 V DC (50 kW cabinet)
-- h1：1500 A 15 V modular for hypochlorite: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2361-9557.html
+## /products/vacuum-coating/nh-vac1000-10-8.html
+- title（52）：NH-VAC1000-10-8 1000 V 10 A vacuum coating rectifier
+- description（151）：NH-VAC1000-10-8 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
 
-## /news/maint/maint-battery-1734-7078.html
-- title（56）：battery formation: low DC voltage with rising (retrofit)
-- description（149）：battery formation and cycling — low DC voltage with rising ripple (legacy rectifier retrofit): 140 A at 300 V (50 kW single cabinet) for a 66 通道 load
-- h1：battery formation: low DC voltage with rising (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1734-7078.html
+## /products/vacuum-coating/nh-vac600-30-3.html
+- title（50）：NH-VAC600-30-3 600 V 30 A vacuum coating rectifier
+- description（148）：NH-VAC600-30-3 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：964；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
 
-## /news/maint/maint-battery-3349-1509.html
-- title（52）：200 A 350 V SCR phase-control for resistance heating
-- description（137）：resistance heating: 200 A 350 V SCR phase-control for resistance heating. 160 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
-- h1：200 A 350 V SCR phase-control for resistance heating
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3349-1509.html
+## /products/vacuum-coating/nh-vac150000-200ma.html
+- title（56）：NH-VAC150000-200mA 30 kW 150000 V / 0.2 A Vacuum Coating
+- description（157）：NH-VAC150000-200mA 30 kW 150000 V / 0.2 A Vacuum Coating &amp; Beam: 30 kW, 150000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：30 kW 150000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-200ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
 
-## /news/maint/maint-plating-2117-2215.html
-- title（53）：1000 A 12 V SCR phase-control for hardware plating #5
-- description（149）：hardware plating: 1000 A 12 V SCR phase-control for hardware plating #5. 11,700 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm²
-- h1：1000 A 12 V SCR phase-control for hardware plating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2117-2215.html
+## /products/vacuum-coating/nh-vac80-10.html
+- title（56）：NH-VAC80-10 0.8 kW 80 V / 10 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC80-10 0.8 kW 80 V / 10 A Vacuum Coating &amp; Beam Rectifiers: 0.8 kW, 80 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.8 kW 80 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
 
-## /news/maint/maint-plating-1618-3059.html
-- title（47）：plating: fan noise and dust build-up (retrofit)
-- description（149）：hardware electroplating — fan noise and dust build-up (legacy rectifier retrofit): 4,500 A at 12 V (50 kW single cabinet) for a 1126 dm² load at 4.0,
-- h1：plating: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1618-3059.html
+## /products/vacuum-coating/nh-vac80000-200ma-2.html
+- title（56）：NH-VAC80000-200mA-2 16 kW 80000 V / 0.2 A Vacuum Coating
+- description（156）：NH-VAC80000-200mA-2 16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam: 16 kW, 80000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-200ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
 
-## /news/maint/maint-battery-2388-8829.html
-- title（48）：200 A 24 V SCR phase-control for xenon UV curing
-- description（129）：xenon and UV curing: 200 A 24 V SCR phase-control for xenon UV curing. 260 A at 300 V DC (100 kW cabinet), sized at 20–150 A arc.
-- h1：200 A 24 V SCR phase-control for xenon UV curing
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2388-8829.html
+## /products/vacuum-coating/nh-vac10000-0p5a.html
+- title（55）：NH-VAC10000-0.5A 10000 V 0.5 A laser supplies rectifier
+- description（151）：NH-VAC10000-0.5A 10000 V 0.5 A laser supplies rectifier: 5.0 kW, 10000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.5 A laser supplies rectifier (NH-VAC10000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-0p5a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
 
-## /news/maint/maint-plating-1610-1174.html
-- title（61）：plating: reversing faults and shoot-through alarms (retrofit)
-- description（149）：hardware electroplating — reversing faults and shoot-through alarms (legacy rectifier retrofit): 3,300 A at 12 V (50 kW single cabinet) for a 830 dm²
-- h1：plating: reversing faults and shoot-through alarms (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1610-1174.html
+## /products/vacuum-coating/nh-vac1500-3000ma-3.html
+- title（65）：NH-VAC1500-3000mA-3 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC1500-3000mA-3 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam: 4.5 kW, 1500 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-3000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3000ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
 
-## /news/maint/maint-cu-1854-6171.html
-- title（55）：Cu/Zn electrowinning: poor current sharing (multi-tank)
-- description（150）：copper and zinc electrowinning — poor current sharing between parallel cabinets (multi-tank parallel line): 18,300 A at 200 V (1000 kW × 4 cabinets (4
-- h1：Cu/Zn electrowinning: poor current sharing (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1854-6171.html
+## /products/vacuum-coating/nh-vac30-100.html
+- title（44）：NH-VAC30-100 30 V 100 A EB melting rectifier
+- description（147）：NH-VAC30-100 30 V 100 A EB melting rectifier: 3.0 kW, 30.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A EB melting rectifier (NH-VAC30-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-100.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
 
-## /news/maint/maint-alu-0992-340.html
-- title（54）：Al smelting: reversing faults and shoot-through alarms
-- description（150）：aluminium smelting — reversing faults and shoot-through alarms: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8,
-- h1：Al smelting: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0992-340.html
+## /products/vacuum-coating/nh-vac800-20-20.html
+- title（51）：NH-VAC800-20-20 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-20 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-20.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
 
-## /news/maint/maint-battery-1746-7921.html
-- title（58）：battery formation: poor current sharing between (retrofit)
-- description（150）：battery formation and cycling — poor current sharing between parallel cabinets (legacy rectifier retrofit): 300 A at 300 V (100 kW single cabinet) for
-- h1：battery formation: poor current sharing between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1746-7921.html
+## /products/vacuum-coating/nh-vac2000-10ma-2.html
+- title（56）：NH-VAC2000-10mA-2 0.02 kW 2000 V / 0.01 A Vacuum Coating
+- description（158）：NH-VAC2000-10mA-2 0.02 kW 2000 V / 0.01 A Vacuum Coating &amp; Beam: 0.02 kW, 2000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.02 kW 2000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
 
-## /news/maint/maint-battery-2395-7652.html
-- title（59）：150 A 30 V modular for xenon and UV curing: fault checklist
-- description（140）：xenon and UV curing: 150 A 30 V modular for xenon and UV curing: fault checklist. 360 A at 300 V DC (100 kW cabinet), sized at 20–150 A arc.
-- h1：150 A 30 V modular for xenon and UV curing: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2395-7652.html
+## /products/vacuum-coating/nh-vac400-200-2.html
+- title（48）：NH-VAC400-200-2 400 V 200 A EB melting rectifier
+- description（153）：NH-VAC400-200-2 400 V 200 A EB melting rectifier: 80.0 kW, 400.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 200 A EB melting rectifier (NH-VAC400-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-200-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
 
-## /news/maint/maint-battery-2742-9129.html
-- title（53）：200 A 400 V IGBT water-cooled for e-coat lines: fault
-- description（124）：electrophoretic coating: 200 A 400 V IGBT water-cooled for e-coat lines: fault checklist. 370 A at 300 V DC (150 kW cabinet)
-- h1：200 A 400 V IGBT water-cooled for e-coat lines: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2742-9129.html
+## /products/vacuum-coating/nh-vac800-20-12.html
+- title（51）：NH-VAC800-20-12 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-12 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-12.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/maint/maint-cu-1462-7078.html
-- title（59）：Cu/Zn electrowinning: low DC voltage with rising (retrofit)
-- description（150）：copper and zinc electrowinning — low DC voltage with rising ripple (legacy rectifier retrofit): 61,100 A at 200 V (1000 kW × 13 cabinets (13,000 kW in
-- h1：Cu/Zn electrowinning: low DC voltage with rising (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1462-7078.html
+## /products/vacuum-coating/nh-vac200-50-2.html
+- title（47）：NH-VAC200-50-2 200 V 50 A ion plating rectifier
+- description（151）：NH-VAC200-50-2 200 V 50 A ion plating rectifier: 10.0 kW, 200.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 50 A ion plating rectifier (NH-VAC200-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-50-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
 
-## /news/maint/maint-battery-1332-3242.html
-- title（52）：battery formation: thyristor failure and blown fuses
-- description（150）：battery formation and cycling — thyristor failure and blown fuses: 320 A at 300 V (100 kW single cabinet) for a 60 通道 load at 0.1, with process window
-- h1：battery formation: thyristor failure and blown fuses
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1332-3242.html
+## /products/vacuum-coating/nh-vac50-5000.html
+- title（46）：NH-VAC50-5000 50 V 5000 A EB melting rectifier
+- description（152）：NH-VAC50-5000 50 V 5000 A EB melting rectifier: 250.0 kW, 50.0 V, 5000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50 V 5000 A EB melting rectifier (NH-VAC50-5000)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50-5000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
 
-## /news/maint/maint-plating-3712-4495.html
-- title（52）：200 A 12 V pulse for diamond wheels: fault checklist
-- description（129）：diamond wheel plating: 200 A 12 V pulse for diamond wheels: fault checklist. 410 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm².
-- h1：200 A 12 V pulse for diamond wheels: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3712-4495.html
+## /products/vacuum-coating/nh-vac100000-0p5a.html
+- title（56）：NH-VAC100000-0.5A 100000 V 0.5 A electron guns rectifier
+- description（154）：NH-VAC100000-0.5A 100000 V 0.5 A electron guns rectifier: 50.0 kW, 100000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.5 A electron guns rectifier (NH-VAC100000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p5a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
 
-## /news/maint/maint-plating-2241-9096.html
-- title（56）：100 A 30 V high-frequency switching for lab electrolysis
-- description（144）：laboratory electrolysis: 100 A 30 V high-frequency switching for lab electrolysis. 8,200 A at 12 V DC (100 kW cabinet), sized at 0.1–100 mA/cm².
-- h1：100 A 30 V high-frequency switching for lab electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2241-9096.html
+## /products/vacuum-coating/nh-vac80-200-3.html
+- title（47）：NH-VAC80-200-3 80 V 200 A ion plating rectifier
+- description（151）：NH-VAC80-200-3 80 V 200 A ion plating rectifier: 16.0 kW, 80.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 200 A ion plating rectifier (NH-VAC80-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
 
-## /news/maint/maint-pcb-1202-105.html
-- title（51）：PCB plating: cabinet over-temperature or high water
-- description（150）：PCB copper plating — cabinet over-temperature or high water temperature: 2,900 A at 18 V (50 kW single cabinet) for a 834 dm² load at 3.5, with proces
-- h1：PCB plating: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1202-105.html
+## /products/vacuum-coating/nh-vac50-500.html
+- title（44）：NH-VAC50-500 50 V 500 A EB melting rectifier
+- description（148）：NH-VAC50-500 50 V 500 A EB melting rectifier: 25.0 kW, 50.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50 V 500 A EB melting rectifier (NH-VAC50-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50-500.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
 
-## /news/maint/page-9.html
-- title（48）：Fault &amp; Maintenance - page 9 - Nenghua Power
-- description（161）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 9, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 9
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-9.html
+## /products/vacuum-coating/nh-vac200-500-4.html
+- title（53）：NH-VAC200-500-4 200 V 500 A plasma spraying rectifier
+- description（151）：NH-VAC200-500-4 200 V 500 A plasma spraying rectifier: 100.0 kW, 200.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 500 A plasma spraying rectifier (NH-VAC200-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac600-100-3.html
+- title（52）：NH-VAC600-100-3 600 V 100 A vacuum coating rectifier
+- description（157）：NH-VAC600-100-3 600 V 100 A vacuum coating rectifier: 60.0 kW, 600.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 100 A vacuum coating rectifier (NH-VAC600-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-18.html
+- title（51）：NH-VAC800-80-18 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-18 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-6.html
+- title（52）：NH-VAC1000-50-6 1000 V 50 A plasma systems rectifier
+- description（151）：NH-VAC1000-50-6 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/page-6.html
+- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.6 | Nenghua Power
+- description（158）：Page 6. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
+- h1：Vacuum Coating &amp; Beam Rectifiers - page 6
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2168；图片：3
+- 词数：2003；图片：51
 
-## /news/maint/maint-foil-1782-7921.html
-- title（61）：copper foil: poor current sharing between parallel (retrofit)
-- description（150）：copper foil electrodeposition — poor current sharing between parallel cabinets (legacy rectifier retrofit): 21,400 A at 6 V (150 kW single cabinet) fo
-- h1：copper foil: poor current sharing between parallel (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1782-7921.html
+## /products/vacuum-coating/nh-vac400-300-4.html
+- title（58）：NH-VAC400-300-4 400 V 300 A magnetron sputtering rectifier
+- description（152）：NH-VAC400-300-4 400 V 300 A magnetron sputtering rectifier: 120.0 kW, 400.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：400 V 300 A magnetron sputtering rectifier (NH-VAC400-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：956；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
 
-## /news/maint/maint-plating-3296-9430.html
-- title（55）：2000 A 18 V high-frequency switching for hard chrome #2
-- description（140）：hard chrome plating: 2000 A 18 V high-frequency switching for hard chrome #2. 110,300 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
-- h1：2000 A 18 V high-frequency switching for hard chrome #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3296-9430.html
+## /products/vacuum-coating/nh-vac200000-10ma-3.html
+- title（57）：NH-VAC200000-10mA-3 2 kW 200000 V / 0.01 A Vacuum Coating
+- description（151）：NH-VAC200000-10mA-3 2 kW 200000 V / 0.01 A Vacuum Coating: 2 kW, 200000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-10mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-10ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
 
-## /news/maint/maint-chlor-1897-4857.html
-- title（56）：chlor-alkali: low power factor and harmonic (multi-tank)
-- description（150）：chlor-alkali electrolysis — low power factor and harmonic limits (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in tota
-- h1：chlor-alkali: low power factor and harmonic (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1897-4857.html
+## /products/vacuum-coating/nh-vac24-200-8.html
+- title（51）：NH-VAC24-200-8 24 V 200 A xenon UV curing rectifier
+- description（150）：NH-VAC24-200-8 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
 
-## /news/maint/maint-battery-3408-183.html
-- title（54）：100 A 220 V SCR phase-control for station DC panels #2
-- description（149）：station DC panels: 100 A 220 V SCR phase-control for station DC panels #2. 320 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：100 A 220 V SCR phase-control for station DC panels #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3408-183.html
+## /products/vacuum-coating/nh-vac600-200-3.html
+- title（53）：NH-VAC600-200-3 600 V 200 A plasma spraying rectifier
+- description（151）：NH-VAC600-200-3 600 V 200 A plasma spraying rectifier: 120.0 kW, 600.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 V 200 A plasma spraying rectifier (NH-VAC600-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-200-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
 
-## /news/maint/maint-h2-1132-6674.html
-- title（53）：H2 electrolysis: low power factor and harmonic limits
-- description（150）：water electrolysis for hydrogen — low power factor and harmonic limits: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at
-- h1：H2 electrolysis: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1132-6674.html
+## /products/vacuum-coating/nh-vac1000-20-13.html
+- title（53）：NH-VAC1000-20-13 1000 V 20 A laser supplies rectifier
+- description（152）：NH-VAC1000-20-13 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-13.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
 
-## /news/maint/maint-battery-1754-1174.html
-- title（46）：battery formation: reversing faults (retrofit)
-- description（149）：battery formation and cycling — reversing faults and shoot-through alarms (legacy rectifier retrofit): 100 A at 300 V (30 kW single cabinet) for a 62
-- h1：battery formation: reversing faults (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1754-1174.html
+## /products/vacuum-coating/nh-vac100000-200ma.html
+- title（56）：NH-VAC100000-200mA 20 kW 100000 V / 0.2 A Vacuum Coating
+- description（157）：NH-VAC100000-200mA 20 kW 100000 V / 0.2 A Vacuum Coating &amp; Beam: 20 kW, 100000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：20 kW 100000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-200ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
 
-## /news/maint/maint-foil-1367-4339.html
-- title（41）：copper foil: output current will not rise
-- description（150）：copper foil electrodeposition — output current will not rise: 7,200 A at 6 V (50 kW single cabinet) for a 179 dm² load at 40.0, with process window, s
-- h1：copper foil: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1367-4339.html
+## /products/vacuum-coating/nh-vac100-50-4.html
+- title（50）：NH-VAC100-50-4 100 V 50 A plasma cutting rectifier
+- description（153）：NH-VAC100-50-4 100 V 50 A plasma cutting rectifier: 5.0 kW, 100.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 50 A plasma cutting rectifier (NH-VAC100-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
 
-## /news/maint/maint-battery-3696-4126.html
-- title（58）：500 A 2 V high-frequency switching for battery charging #7
-- description（132）：battery charging: 500 A 2 V high-frequency switching for battery charging #7. 170 A at 300 V DC (50 kW cabinet), sized at 0.1–0.3 C.
-- h1：500 A 2 V high-frequency switching for battery charging #7
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3696-4126.html
+## /products/vacuum-coating/nh-vac100-800-6.html
+- title（52）：NH-VAC100-800-6 100 V 800 A vacuum coating rectifier
+- description（157）：NH-VAC100-800-6 100 V 800 A vacuum coating rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 800 A vacuum coating rectifier (NH-VAC100-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-800-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
 
-## /news/maint/maint-battery-2599-5293.html
-- title（56）：200 A 300 V high-frequency switching for pack testing #4
-- description（150）：battery pack testing: 200 A 300 V high-frequency switching for pack testing #4. 310 A at 300 V DC (100 kW cabinet), sized at 0.5–2 C charge and discha
-- h1：200 A 300 V high-frequency switching for pack testing #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2599-5293.html
+## /products/vacuum-coating/nh-vac200-3000.html
+- title（48）：NH-VAC200-3000 200 V 3000 A EB melting rectifier
+- description（155）：NH-VAC200-3000 200 V 3000 A EB melting rectifier: 600.0 kW, 200.0 V, 3000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 3000 A EB melting rectifier (NH-VAC200-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-3000.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
 
-## /news/maint/maint-battery-2306-9464.html
-- title（56）：100 A 500 V IGBT water-cooled for micro-arc oxidation #2
-- description（135）：micro-arc oxidation: 100 A 500 V IGBT water-cooled for micro-arc oxidation #2. 400 A at 300 V DC (150 kW cabinet), sized at 5–15 A/dm².
-- h1：100 A 500 V IGBT water-cooled for micro-arc oxidation #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2306-9464.html
+## /products/vacuum-coating/nh-vac50000-10ma-3.html
+- title（57）：NH-VAC50000-10mA-3 0.5 kW 50000 V / 0.01 A Vacuum Coating
+- description（152）：NH-VAC50000-10mA-3 0.5 kW 50000 V / 0.01 A Vacuum Coating: 0.5 kW, 50000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
 
-## /news/maint/maint-h2-1574-1174.html
-- title（62）：H2 electrolysis: reversing faults and shoot-through (retrofit)
-- description（150）：water electrolysis for hydrogen — reversing faults and shoot-through alarms (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000
-- h1：H2 electrolysis: reversing faults and shoot-through (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1574-1174.html
+## /products/vacuum-coating/nh-vac1000-20-3.html
+- title（52）：NH-VAC1000-20-3 1000 V 20 A laser supplies rectifier
+- description（151）：NH-VAC1000-20-3 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
 
-## /news/maint/maint-plating-2075-22.html
-- title（54）：5000 A 6 V pulse for hardware plating: fault checklist
-- description（150）：hardware plating: 5000 A 6 V pulse for hardware plating: fault checklist. 5,500 A at 12 V DC (75 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² c
-- h1：5000 A 6 V pulse for hardware plating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2075-22.html
+## /products/vacuum-coating/nh-vac1000-100-4.html
+- title（54）：NH-VAC1000-100-4 1000 V 100 A plasma cutting rectifier
+- description（153）：NH-VAC1000-100-4 1000 V 100 A plasma cutting rectifier: 100.0 kW, 1000.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 100 A plasma cutting rectifier (NH-VAC1000-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
 
-## /news/maint/maint-chlor-2425-6237.html
-- title（61）：16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis
-- description（130）：chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis. 13,500 A at 400 V DC (1000 kW x 6 units)
-- h1：16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-2425-6237.html
+## /products/vacuum-coating/nh-vac30-150-3.html
+- title（51）：NH-VAC30-150-3 30 V 150 A xenon UV curing rectifier
+- description（150）：NH-VAC30-150-3 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/maint/maint-battery-3504-295.html
-- title（57）：30000 A 60 V SCR phase-control for graphitisation furnace
-- description（147）：graphitisation furnace: 30000 A 60 V SCR phase-control for graphitisation furnace. 370 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
-- h1：30000 A 60 V SCR phase-control for graphitisation furnace
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3504-295.html
+## /products/vacuum-coating/nh-vac100000-0p2a.html
+- title（56）：NH-VAC100000-0.2A 100000 V 0.2 A electron guns rectifier
+- description（154）：NH-VAC100000-0.2A 100000 V 0.2 A electron guns rectifier: 20.0 kW, 100000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.2 A electron guns rectifier (NH-VAC100000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p2a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
 
-## /news/maint/maint-cu-1042-6674.html
-- title（58）：Cu/Zn electrowinning: low power factor and harmonic limits
-- description（149）：copper and zinc electrowinning — low power factor and harmonic limits: 42,200 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 134 m² load
-- h1：Cu/Zn electrowinning: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1042-6674.html
+## /products/vacuum-coating/nh-vac80-100-3.html
+- title（44）：NH-VAC80-100-3 80 V 100 A E-chucks rectifier
+- description（147）：NH-VAC80-100-3 80 V 100 A E-chucks rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 100 A E-chucks rectifier (NH-VAC80-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
 
-## /news/maint/maint-battery-2653-9393.html
-- title（56）：200 A 3 V high-frequency switching for cell formation #2
-- description（132）：battery formation: 200 A 3 V high-frequency switching for cell formation #2. 110 A at 300 V DC (30 kW cabinet), sized at 0.05–0.2 C.
-- h1：200 A 3 V high-frequency switching for cell formation #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2653-9393.html
+## /products/vacuum-coating/nh-vac24-200-15.html
+- title（52）：NH-VAC24-200-15 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-15 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-15.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
 
-## /news/maint/maint-foil-1778-6591.html
-- title（62）：copper foil: cabinet over-temperature or high water (retrofit)
-- description（150）：copper foil electrodeposition — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 15,400 A at 6 V (100 kW single cabinet
-- h1：copper foil: cabinet over-temperature or high water (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1778-6591.html
+## /products/vacuum-coating/nh-vac1500-3000ma.html
+- title（63）：NH-VAC1500-3000mA 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam
+- description（162）：NH-VAC1500-3000mA 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam: 4.5 kW, 1500 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3000ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
 
-## /news/maint/maint-h2-1924-4857.html
-- title（59）：H2 electrolysis: low power factor and harmonic (multi-tank)
-- description（150）：water electrolysis for hydrogen — low power factor and harmonic limits (multi-tank parallel line): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in
-- h1：H2 electrolysis: low power factor and harmonic (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1924-4857.html
+## /products/vacuum-coating/nh-vac1500-3a.html
+- title（48）：NH-VAC1500-3A 1500 V 3 A electron guns rectifier
+- description（151）：NH-VAC1500-3A 1500 V 3 A electron guns rectifier: 4.5 kW, 1500.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 3 A electron guns rectifier (NH-VAC1500-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
 
-## /news/maint/maint-battery-2719-7219.html
-- title（51）：300 A 300 V pulse for e-coat lines: fault checklist
-- description（148）：electrophoretic coating: 300 A 300 V pulse for e-coat lines: fault checklist. 370 A at 300 V DC (150 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
-- h1：300 A 300 V pulse for e-coat lines: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2719-7219.html
+## /products/vacuum-coating/nh-vac400-300-2.html
+- title（62）：NH-VAC400-300-2 120 kW 400 V / 300 A Vacuum Coating &amp; Beam
+- description（162）：NH-VAC400-300-2 120 kW 400 V / 300 A Vacuum Coating &amp; Beam: 120 kW, 400 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 kW 400 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
 
-## /news/maint/maint-chlor-1062-3242.html
-- title（47）：chlor-alkali: thyristor failure and blown fuses
-- description（150）：chlor-alkali electrolysis — thyristor failure and blown fuses: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, wit
-- h1：chlor-alkali: thyristor failure and blown fuses
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1062-3242.html
+## /products/vacuum-coating/nh-vac600-200.html
+- title（60）：NH-VAC600-200 120 kW 600 V / 200 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC600-200 120 kW 600 V / 200 A Vacuum Coating &amp; Beam: 120 kW, 600 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 kW 600 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC600-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-200.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
 
-## /news/maint/maint-chlor-1882-2016.html
-- title（60）：chlor-alkali: thyristor failure and blown fuses (multi-tank)
-- description（149）：chlor-alkali electrolysis — thyristor failure and blown fuses (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: thyristor failure and blown fuses (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1882-2016.html
+## /products/vacuum-coating/nh-vac1500-20ma-4.html
+- title（56）：NH-VAC1500-20mA-4 0.03 kW 1500 V / 0.02 A Vacuum Coating
+- description（158）：NH-VAC1500-20mA-4 0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20ma-4.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
 
-## /news/maint/maint-plating-2965-698.html
-- title（50）：3000 A 20 V SCR phase-control for electropolishing
-- description（129）：electropolishing: 3000 A 20 V SCR phase-control for electropolishing. 54,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V SCR phase-control for electropolishing
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2965-698.html
+## /products/vacuum-coating/nh-vac30000-200ma-2.html
+- title（66）：NH-VAC30000-200mA-2 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC30000-200mA-2 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam: 6 kW, 30000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-200ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：892；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
 
-## /news/maint/maint-ec-1710-7921.html
-- title（59）：electrocoagulation: poor current sharing between (retrofit)
-- description（149）：electrochemical water treatment — poor current sharing between parallel cabinets (legacy rectifier retrofit): 1,900 A at 60 V (150 kW single cabinet)
-- h1：electrocoagulation: poor current sharing between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1710-7921.html
+## /products/vacuum-coating/nh-vac2000-10.html
+- title（59）：NH-VAC2000-10 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC2000-10 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam: 20 kW, 2000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20 kW 2000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
 
-## /news/maint/maint-alu-0987-9016.html
-- title（55）：Al smelting: current display disagrees with measurement
-- description（150）：aluminium smelting — current display disagrees with measurement: 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8
-- h1：Al smelting: current display disagrees with measurement
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0987-9016.html
+## /products/vacuum-coating/nh-vac1000-10.html
+- title（59）：NH-VAC1000-10 10 kW 1000 V / 10 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC1000-10 10 kW 1000 V / 10 A Vacuum Coating &amp; Beam: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 1000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
 
-## /news/maint/maint-battery-1337-105.html
-- title（57）：battery formation: cabinet over-temperature or high water
-- description（150）：battery formation and cycling — cabinet over-temperature or high water temperature: 380 A at 300 V (150 kW single cabinet) for a 95 通道 load at 0.1, wi
-- h1：battery formation: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1337-105.html
+## /products/vacuum-coating/nh-vac150000-1000ma-2.html
+- title（58）：NH-VAC150000-1000mA-2 150 kW 150000 V / 1 A Vacuum Coating
+- description（151）：NH-VAC150000-1000mA-2 150 kW 150000 V / 1 A Vacuum Coating: 150 kW, 150000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 150000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-1000ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
 
-## /news/maint/maint-ec-2534-3987.html
-- title（61）：1000 A 12 V high-frequency switching for electro-oxidation #5
-- description（127）：electro-catalytic oxidation: 1000 A 12 V high-frequency switching for electro-oxidation #5. 5,500 A at 60 V DC (300 kW cabinet)
-- h1：1000 A 12 V high-frequency switching for electro-oxidation #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2534-3987.html
+## /products/vacuum-coating/nh-vac1500-10-5.html
+- title（61）：NH-VAC1500-10-5 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1500-10-5 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 1500 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-10-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：895；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
 
-## /news/maint/maint-ec-3879-5928.html
-- title（58）：80 A 36 V modular for cathodic protection: fault checklist
-- description（150）：cathodic protection: 80 A 36 V modular for cathodic protection: fault checklist. 110 A at 60 V DC (10 kW cabinet), sized at 0.5–2 mA/cm² protection cu
-- h1：80 A 36 V modular for cathodic protection: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3879-5928.html
+## /products/vacuum-coating/nh-vac800-25-5.html
+- title（56）：NH-VAC800-25-5 800 V 25 A magnetron sputtering rectifier
+- description（154）：NH-VAC800-25-5 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
 
-## /news/maint/maint-cu-1032-9016.html
-- title（47）：Cu/Zn electrowinning: current display disagrees
-- description（149）：copper and zinc electrowinning — current display disagrees with measurement: 20,200 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 64 m²
-- h1：Cu/Zn electrowinning: current display disagrees
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1032-9016.html
+## /products/vacuum-coating/nh-vac50000-3000ma-2.html
+- title（56）：NH-VAC50000-3000mA-2 150 kW 50000 V / 3 A Vacuum Coating
+- description（159）：NH-VAC50000-3000mA-2 150 kW 50000 V / 3 A Vacuum Coating &amp; Beam: 150 kW, 50000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 50000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-3000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-3000ma-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1470；图片：6
 
-## /news/maint/maint-plating-3322-7664.html
-- title（53）：1500 A 12 V high-frequency switching (6,100 A / 12 V)
-- description（120）：zinc-nickel plating: 1500 A 12 V high-frequency switching for zinc-nickel plating #3. 1,200 A at 12 V DC (15 kW cabinet)
-- h1：1500 A 12 V high-frequency switching (6,100 A / 12 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3322-7664.html
+## /products/vacuum-coating/nh-vac800-500-2.html
+- title（53）：NH-VAC800-500-2 800 V 500 A plasma spraying rectifier
+- description（151）：NH-VAC800-500-2 800 V 500 A plasma spraying rectifier: 400.0 kW, 800.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：800 V 500 A plasma spraying rectifier (NH-VAC800-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-500-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
 
-## /news/maint/maint-battery-2396-4689.html
-- title（52）：150 A 30 V SCR phase-control for xenon and UV curing
-- description（133）：xenon and UV curing: 150 A 30 V SCR phase-control for xenon and UV curing. 370 A at 300 V DC (150 kW cabinet), sized at 20–150 A arc.
-- h1：150 A 30 V SCR phase-control for xenon and UV curing
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2396-4689.html
+## /products/vacuum-coating/nh-vac2000-2000ma.html
+- title（61）：NH-VAC2000-2000mA 4 kW 2000 V / 2 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC2000-2000mA 4 kW 2000 V / 2 A Vacuum Coating &amp; Beam: 4 kW, 2000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4 kW 2000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-2000ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
 
-## /news/maint/maint-plating-1948-9682.html
-- title（56）：plating: reversing faults and shoot-through (multi-tank)
-- description（149）：hardware electroplating — reversing faults and shoot-through alarms (multi-tank parallel line): 6,300 A at 12 V (75 kW single cabinet) for a 1576 dm²
-- h1：plating: reversing faults and shoot-through (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1948-9682.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-chlor-1517-6591.html
-- title（57）：chlor-alkali: cabinet over-temperature or high (retrofit)
-- description（150）：chlor-alkali electrolysis — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6
-- h1：chlor-alkali: cabinet over-temperature or high (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1517-6591.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/maint/maint-alu-0997-6674.html
-- title（49）：Al smelting: low power factor and harmonic limits
-- description（150）：aluminium smelting — low power factor and harmonic limits: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with
-- h1：Al smelting: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0997-6674.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/maint/maint-foil-1372-7257.html
-- title（46）：copper foil: low DC voltage with rising ripple
-- description（150）：copper foil electrodeposition — low DC voltage with rising ripple: 14,600 A at 6 V (100 kW single cabinet) for a 364 dm² load at 40.0, with process wi
-- h1：copper foil: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1372-7257.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/maint/maint-battery-2498-2393.html
-- title（57）：200 A 48 V high-frequency switching for laser supplies #5
-- description（135）：laser power supply: 200 A 48 V high-frequency switching for laser supplies #5. 190 A at 300 V DC (75 kW cabinet), sized at 5–60 A pump.
-- h1：200 A 48 V high-frequency switching for laser supplies #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2498-2393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/maint/maint-alu-1442-1174.html
-- title（58）：Al smelting: reversing faults and shoot-through (retrofit)
-- description（150）：aluminium smelting — reversing faults and shoot-through alarms (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in tot
-- h1：Al smelting: reversing faults and shoot-through (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1442-1174.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/maint/maint-h2-1566-7921.html
-- title（56）：H2 electrolysis: poor current sharing between (retrofit)
-- description（150）：water electrolysis for hydrogen — poor current sharing between parallel cabinets (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (
-- h1：H2 electrolysis: poor current sharing between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1566-7921.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
-
-## /news/maint/page-7.html
-- title（48）：Fault &amp; Maintenance - page 7 - Nenghua Power
-- description（161）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 7, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 7
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-7.html
+## /products/vacuum-coating/page-7.html
+- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.7 | Nenghua Power
+- description（158）：Page 7. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
+- h1：Vacuum Coating &amp; Beam Rectifiers - page 7
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2111；图片：3
+- 词数：1927；图片：51
 
-## /news/maint/maint-anodizing-1658-3148.html
-- title（50）：anodising: output current will not rise (retrofit)
-- description（150）：aluminium anodising — output current will not rise (legacy rectifier retrofit): 220 A at 18 V (5 kW single cabinet) for a 146 dm² load at 1.5, with pr
-- h1：anodising: output current will not rise (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1658-3148.html
+## /products/vacuum-coating/nh-vac1000-800-3.html
+- title（54）：NH-VAC1000-800-3 1000 V 800 A plasma cutting rectifier
+- description（153）：NH-VAC1000-800-3 1000 V 800 A plasma cutting rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 800 A plasma cutting rectifier (NH-VAC1000-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-800-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
 
-## /news/maint/maint-plating-1614-3657.html
-- title（56）：plating: low power factor and harmonic limits (retrofit)
-- description（149）：hardware electroplating — low power factor and harmonic limits (legacy rectifier retrofit): 3,900 A at 12 V (50 kW single cabinet) for a 978 dm² load
-- h1：plating: low power factor and harmonic limits (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1614-3657.html
+## /products/vacuum-coating/nh-vac200-5a.html
+- title（41）：NH-VAC200-5A 200 V 5 A E-chucks rectifier
+- description（143）：NH-VAC200-5A 200 V 5 A E-chucks rectifier: 1.0 kW, 200.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 5 A E-chucks rectifier (NH-VAC200-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-5a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
 
-## /news/maint/maint-anodizing-2267-5974.html
-- title（57）：2000 A 24 V SCR phase-control for small-part anodising #2
-- description（140）：small-part anodising: 2000 A 24 V SCR phase-control for small-part anodising #2. 1,900 A at 18 V DC (30 kW cabinet), sized at 1.0–1.5 A/dm².
-- h1：2000 A 24 V SCR phase-control for small-part anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-2267-5974.html
+## /products/vacuum-coating/nh-vac1000-0p02a-2.html
+- title（57）：NH-VAC1000-0.02A-2 1000 V 0.02 A laser supplies rectifier
+- description（154）：NH-VAC1000-0.02A-2 1000 V 0.02 A laser supplies rectifier: 0.02 kW, 1000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 0.02 A laser supplies rectifier (NH-VAC1000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
 
-## /news/maint/maint-alu-1834-6624.html
-- title（53）：Al smelting: fan noise and dust build-up (multi-tank)
-- description（150）：aluminium smelting — fan noise and dust build-up (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m²
-- h1：Al smelting: fan noise and dust build-up (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1834-6624.html
+## /products/vacuum-coating/nh-vac3000-0p02a-2.html
+- title（56）：NH-VAC3000-0.02A-2 3000 V 0.02 A electron guns rectifier
+- description（155）：NH-VAC3000-0.02A-2 3000 V 0.02 A electron guns rectifier: 0.06 kW, 3000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：3000 V 0.02 A electron guns rectifier (NH-VAC3000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
 
-## /news/maint/maint-cu-1850-1281.html
-- title（59）：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
-- description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature (multi-tank parallel line): 59,800 A at 200 V (1000 kW × 12 cabine
-- h1：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1850-1281.html
+## /products/vacuum-coating/nh-vac1000-200-6.html
+- title（51）：NH-VAC1000-200-6 1000 V 200 A ion plating rectifier
+- description（158）：NH-VAC1000-200-6 1000 V 200 A ion plating rectifier: 200.0 kW, 1000.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 200 A ion plating rectifier (NH-VAC1000-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
 
-## /news/maint/maint-cu-1858-6414.html
-- title（60）：Cu/Zn electrowinning: current display disagrees (multi-tank)
-- description（150）：copper and zinc electrowinning — current display disagrees with measurement (multi-tank parallel line): 27,100 A at 200 V (1000 kW × 6 cabinets (6,000
-- h1：Cu/Zn electrowinning: current display disagrees (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1858-6414.html
+## /products/vacuum-coating/nh-vac3000-50ma.html
+- title（65）：NH-VAC3000-50mA 0.15 kW 3000 V / 0.05 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC3000-50mA 0.15 kW 3000 V / 0.05 A Vacuum Coating &amp; Beam: 0.15 kW, 3000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.15 kW 3000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-50ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
 
-## /news/maint/maint-plating-2183-3787.html
-- title（53）：2000 A 18 V SCR phase-control for plating on plastics
-- description（150）：plating on plastics: 2000 A 18 V SCR phase-control for plating on plastics. 4,900 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/
-- h1：2000 A 18 V SCR phase-control for plating on plastics
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2183-3787.html
+## /products/vacuum-coating/nh-vac48-200-25.html
+- title（51）：NH-VAC48-200-25 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-25 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-25.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
 
-## /news/maint/maint-ec-1694-3148.html
-- title（59）：electrocoagulation: output current will not rise (retrofit)
-- description（150）：electrochemical water treatment — output current will not rise (legacy rectifier retrofit): 760 A at 60 V (50 kW single cabinet) for a 378 dm² load at
-- h1：electrocoagulation: output current will not rise (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1694-3148.html
+## /products/vacuum-coating/nh-vac30000-5a-2.html
+- title（52）：NH-VAC30000-5A-2 30000 V 5 A electron guns rectifier
+- description（158）：NH-VAC30000-5A-2 30000 V 5 A electron guns rectifier: 150.0 kW, 30000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 5 A electron guns rectifier (NH-VAC30000-5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5a-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
 
-## /news/maint/maint-h2-2953-459.html
-- title（60）：3000 A 100 V IGBT water-cooled for hydrogen: fault checklist
-- description（125）：hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: fault checklist. 12,000 A at 300 V DC (1000 kW x 4 units)
-- h1：3000 A 100 V IGBT water-cooled for hydrogen: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2953-459.html
+## /products/vacuum-coating/nh-vac600-40-5.html
+- title（56）：NH-VAC600-40-5 600 V 40 A magnetron sputtering rectifier
+- description（154）：NH-VAC600-40-5 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-5.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
 
-## /news/maint/maint-plating-1586-3148.html
-- title（48）：plating: output current will not rise (retrofit)
-- description（150）：hardware electroplating — output current will not rise (legacy rectifier retrofit): 11,500 A at 12 V (150 kW single cabinet) for a 2882 dm² load at 4.
-- h1：plating: output current will not rise (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1586-3148.html
+## /products/vacuum-coating/nh-vac200000-100ma.html
+- title（56）：NH-VAC200000-100mA 20 kW 200000 V / 0.1 A Vacuum Coating
+- description（157）：NH-VAC200000-100mA 20 kW 200000 V / 0.1 A Vacuum Coating &amp; Beam: 20 kW, 200000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：20 kW 200000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-100ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
 
-## /news/maint/maint-h2-1117-1368.html
-- title（54）：H2 electrolysis: poor current sharing between parallel
-- description（150）：water electrolysis for hydrogen — poor current sharing between parallel cabinets: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2
-- h1：H2 electrolysis: poor current sharing between parallel
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1117-1368.html
+## /products/vacuum-coating/nh-vac1500-20ma-3.html
+- title（56）：NH-VAC1500-20mA-3 0.03 kW 1500 V / 0.02 A Vacuum Coating
+- description（158）：NH-VAC1500-20mA-3 0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
 
-## /news/maint/maint-alu-1447-3657.html
-- title（60）：Al smelting: low power factor and harmonic limits (retrofit)
-- description（149）：aluminium smelting — low power factor and harmonic limits (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total))
-- h1：Al smelting: low power factor and harmonic limits (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1447-3657.html
+## /products/vacuum-coating/nh-vac400-300-8.html
+- title（58）：NH-VAC400-300-8 400 V 300 A magnetron sputtering rectifier
+- description（152）：NH-VAC400-300-8 400 V 300 A magnetron sputtering rectifier: 120.0 kW, 400.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：400 V 300 A magnetron sputtering rectifier (NH-VAC400-300-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-8.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
 
-## /news/maint/maint-h2-2938-1317.html
-- title（59）：4000 A 75 V IGBT water-cooled for hydrogen: fault checklist
-- description（123）：hydrogen electrolysis: 4000 A 75 V IGBT water-cooled for hydrogen: fault checklist. 6,000 A at 300 V DC (1000 kW x 2 units)
-- h1：4000 A 75 V IGBT water-cooled for hydrogen: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2938-1317.html
+## /products/vacuum-coating/nh-vac1000-200-7.html
+- title（51）：NH-VAC1000-200-7 1000 V 200 A ion plating rectifier
+- description（158）：NH-VAC1000-200-7 1000 V 200 A ion plating rectifier: 200.0 kW, 1000.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 200 A ion plating rectifier (NH-VAC1000-200-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-7.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
 
-## /news/maint/maint-chlor-1502-3148.html
-- title（53）：chlor-alkali: output current will not rise (retrofit)
-- description（149）：chlor-alkali electrolysis — output current will not rise (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for
-- h1：chlor-alkali: output current will not rise (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1502-3148.html
+## /products/vacuum-coating/nh-vac50000-50ma-3.html
+- title（57）：NH-VAC50000-50mA-3 2.5 kW 50000 V / 0.05 A Vacuum Coating
+- description（152）：NH-VAC50000-50mA-3 2.5 kW 50000 V / 0.05 A Vacuum Coating: 2.5 kW, 50000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2.5 kW 50000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-50mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-50ma-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
 
-## /news/maint/maint-anodizing-1686-3657.html
-- title（58）：anodising: low power factor and harmonic limits (retrofit)
-- description（149）：aluminium anodising — low power factor and harmonic limits (legacy rectifier retrofit): 1,800 A at 18 V (30 kW single cabinet) for a 1182 dm² load at
-- h1：anodising: low power factor and harmonic limits (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1686-3657.html
+## /products/vacuum-coating/nh-vac10000-0p05a.html
+- title（54）：NH-VAC10000-0.05A 10000 V 0.05 A X-ray tubes rectifier
+- description（151）：NH-VAC10000-0.05A 10000 V 0.05 A X-ray tubes rectifier: 0.5 kW, 10000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.05 A X-ray tubes rectifier (NH-VAC10000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-0p05a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
 
-## /news/maint/maint-cu-1017-3242.html
-- title（55）：Cu/Zn electrowinning: thyristor failure and blown fuses
-- description（149）：copper and zinc electrowinning — thyristor failure and blown fuses: 37,500 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for a 119 m² load at
-- h1：Cu/Zn electrowinning: thyristor failure and blown fuses
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1017-3242.html
+## /products/vacuum-coating/nh-vac600-30-15.html
+- title（51）：NH-VAC600-30-15 600 V 30 A vacuum coating rectifier
+- description（149）：NH-VAC600-30-15 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-15.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
 
-## /news/maint/maint-battery-3374-2268.html
-- title（61）：200 A 220 V high-frequency switching for station DC panels #3
-- description（150）：station DC panels: 200 A 220 V high-frequency switching for station DC panels #3. 180 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C f
-- h1：200 A 220 V high-frequency switching for station DC panels #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3374-2268.html
+## /products/vacuum-coating/nh-vac5000-0p02a.html
+- title（55）：NH-VAC5000-0.02A 5000 V 0.02 A laser supplies rectifier
+- description（151）：NH-VAC5000-0.02A 5000 V 0.02 A laser supplies rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：5000 V 0.02 A laser supplies rectifier (NH-VAC5000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-0p02a.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
 
-## /news/maint/maint-battery-3620-3175.html
-- title（57）：80 A 800 V high-frequency switching for plasma systems #4
-- description（142）：plasma applications: 80 A 800 V high-frequency switching for plasma systems #4. 380 A at 300 V DC (150 kW cabinet), sized at 1–20 A discharge.
-- h1：80 A 800 V high-frequency switching for plasma systems #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3620-3175.html
+## /products/vacuum-coating/nh-vac1000-800-2.html
+- title（55）：NH-VAC1000-800-2 1000 V 800 A plasma spraying rectifier
+- description（154）：NH-VAC1000-800-2 1000 V 800 A plasma spraying rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 800 A plasma spraying rectifier (NH-VAC1000-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-800-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
 
-## /news/maint/maint-battery-2710-5449.html
-- title（62）：300 A 300 V pulse for electrophoretic coating: fault checklist
-- description（122）：electrophoretic coating: 300 A 300 V pulse for electrophoretic coating: fault checklist. 250 A at 300 V DC (75 kW cabinet)
-- h1：300 A 300 V pulse for electrophoretic coating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2710-5449.html
+## /products/vacuum-coating/nh-vac800-80-22.html
+- title（51）：NH-VAC800-80-22 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-22 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-22.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
 
-## /news/maint/maint-anodizing-1666-5106.html
-- title（55）：anodising: thyristor failure and blown fuses (retrofit)
-- description（150）：aluminium anodising — thyristor failure and blown fuses (legacy rectifier retrofit): 660 A at 18 V (15 kW single cabinet) for a 442 dm² load at 1.5, w
-- h1：anodising: thyristor failure and blown fuses (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1666-5106.html
+## /products/vacuum-coating/nh-vac1500-20-6.html
+- title（58）：NH-VAC1500-20-6 1500 V 20 A magnetron sputtering rectifier
+- description（155）：NH-VAC1500-20-6 1500 V 20 A magnetron sputtering rectifier: 30.0 kW, 1500.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1500 V 20 A magnetron sputtering rectifier (NH-VAC1500-20-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-6.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
 
-## /news/maint/maint-battery-3440-8634.html
-- title（52）：20 A 800 V pulse for vacuum coating: fault checklist
-- description（134）：vacuum coating: 20 A 800 V pulse for vacuum coating: fault checklist. 140 A at 300 V DC (50 kW cabinet), sized at 10–200 A per target.
-- h1：20 A 800 V pulse for vacuum coating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3440-8634.html
+## /products/vacuum-coating/nh-vac50000-50ma.html
+- title（66）：NH-VAC50000-50mA 2.5 kW 50000 V / 0.05 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC50000-50mA 2.5 kW 50000 V / 0.05 A Vacuum Coating &amp; Beam: 2.5 kW, 50000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：2.5 kW 50000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-50ma.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
 
-## /news/maint/maint-cu-1477-7921.html
-- title（61）：Cu/Zn electrowinning: poor current sharing between (retrofit)
-- description（150）：copper and zinc electrowinning — poor current sharing between parallel cabinets (legacy rectifier retrofit): 43,800 A at 200 V (1000 kW × 9 cabinets (
-- h1：Cu/Zn electrowinning: poor current sharing between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1477-7921.html
+## /products/vacuum-coating/nh-vac1000-100-2.html
+- title（64）：NH-VAC1000-100-2 100 kW 1000 V / 100 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC1000-100-2 100 kW 1000 V / 100 A Vacuum Coating &amp; Beam: 100 kW, 1000 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 1000 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100-2.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
 
-## /news/maint/maint-cu-1862-9682.html
-- title（51）：Cu/Zn electrowinning: reversing faults (multi-tank)
-- description（149）：copper and zinc electrowinning — reversing faults and shoot-through alarms (multi-tank parallel line): 35,900 A at 200 V (1000 kW × 8 cabinets (8,000
-- h1：Cu/Zn electrowinning: reversing faults (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1862-9682.html
+## /products/vacuum-coating/nh-vac400-800-3.html
+- title（49）：NH-VAC400-800-3 400 V 800 A ion plating rectifier
+- description（155）：NH-VAC400-800-3 400 V 800 A ion plating rectifier: 320.0 kW, 400.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 800 A ion plating rectifier (NH-VAC400-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-800-3.html
 - hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
 
-## /news/maint/page-3.html
-- title（48）：Fault &amp; Maintenance - page 3 - Nenghua Power
-- description（161）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 3, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-3.html
+## /products/vacuum-coating/nh-vac80-800.html
+- title（57）：NH-VAC80-800 64 kW 80 V / 800 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC80-800 64 kW 80 V / 800 A Vacuum Coating &amp; Beam Rectifiers: 64 kW, 80 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：64 kW 80 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/vacuum-coating/nh-vac30000-5000ma-2.html
+- title（56）：NH-VAC30000-5000mA-2 150 kW 30000 V / 5 A Vacuum Coating
+- description（159）：NH-VAC30000-5000mA-2 150 kW 30000 V / 5 A Vacuum Coating &amp; Beam: 150 kW, 30000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 30000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-5000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/vacuum-coating/nh-vac1000-500-5.html
+- title（51）：NH-VAC1000-500-5 1000 V 500 A ion plating rectifier
+- description（158）：NH-VAC1000-500-5 1000 V 500 A ion plating rectifier: 500.0 kW, 1000.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 500 A ion plating rectifier (NH-VAC1000-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac30-5000.html
+- title（46）：NH-VAC30-5000 30 V 5000 A EB melting rectifier
+- description（152）：NH-VAC30-5000 30 V 5000 A EB melting rectifier: 150.0 kW, 30.0 V, 5000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 5000 A EB melting rectifier (NH-VAC30-5000)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-5000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/vacuum-coating/nh-vac400-200-3.html
+- title（53）：NH-VAC400-200-3 400 V 200 A plasma spraying rectifier
+- description（158）：NH-VAC400-200-3 400 V 200 A plasma spraying rectifier: 80.0 kW, 400.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 200 A plasma spraying rectifier (NH-VAC400-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/vacuum-coating/nh-vac1000-100-5.html
+- title（60）：NH-VAC1000-100-5 1000 V 100 A magnetron sputtering rectifier
+- description（155）：NH-VAC1000-100-5 1000 V 100 A magnetron sputtering rectifier: 100.0 kW, 1000.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：1000 V 100 A magnetron sputtering rectifier (NH-VAC1000-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac1500-2a.html
+- title（48）：NH-VAC1500-2A 1500 V 2 A electron guns rectifier
+- description（151）：NH-VAC1500-2A 1500 V 2 A electron guns rectifier: 3.0 kW, 1500.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 2 A electron guns rectifier (NH-VAC1500-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/vacuum-coating/nh-vac1500-50ma-3.html
+- title（56）：NH-VAC1500-50mA-3 0.07 kW 1500 V / 0.05 A Vacuum Coating
+- description（158）：NH-VAC1500-50mA-3 0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam: 0.07 kW, 1500 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-50mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/vacuum-coating/nh-vac600-30.html
+- title（48）：NH-VAC600-30 600 V 30 A vacuum coating rectifier
+- description（146）：NH-VAC600-30 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-24.html
+- title（52）：NH-VAC30-150-24 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-24 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/vacuum-coating/nh-vac200-20-3.html
+- title（47）：NH-VAC200-20-3 200 V 20 A ion plating rectifier
+- description（150）：NH-VAC200-20-3 200 V 20 A ion plating rectifier: 4.0 kW, 200.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 20 A ion plating rectifier (NH-VAC200-20-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-20-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/vacuum-coating/nh-vac150000-1000ma.html
+- title（56）：NH-VAC150000-1000mA 150 kW 150000 V / 1 A Vacuum Coating
+- description（156）：NH-VAC150000-1000mA 150 kW 150000 V / 1 A Vacuum Coating &amp; Beam: 150 kW, 150000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：150 kW 150000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-8.html
+- title（52）：NH-VAC1000-20-8 1000 V 20 A laser supplies rectifier
+- description（151）：NH-VAC1000-20-8 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/vacuum-coating/nh-vac30-150-16.html
+- title（52）：NH-VAC30-150-16 30 V 150 A xenon UV curing rectifier
+- description（151）：NH-VAC30-150-16 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/vacuum-coating/nh-vac50000-500ma.html
+- title（65）：NH-VAC50000-500mA 25 kW 50000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC50000-500mA 25 kW 50000 V / 0.5 A Vacuum Coating &amp; Beam: 25 kW, 50000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：25 kW 50000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/vacuum-coating/nh-vac1500-1a.html
+- title（46）：NH-VAC1500-1A 1500 V 1 A X-ray tubes rectifier
+- description（149）：NH-VAC1500-1A 1500 V 1 A X-ray tubes rectifier: 1.5 kW, 1500.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 1 A X-ray tubes rectifier (NH-VAC1500-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac80000-0p05a-2.html
+- title（56）：NH-VAC80000-0.05A-2 80000 V 0.05 A X-ray tubes rectifier
+- description（155）：NH-VAC80000-0.05A-2 80000 V 0.05 A X-ray tubes rectifier: 4.0 kW, 80000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：80000 V 0.05 A X-ray tubes rectifier (NH-VAC80000-0.05A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p05a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20ma.html
+- title（65）：NH-VAC1000-20mA 0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC1000-20mA 0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac600-10.html
+- title（56）：NH-VAC600-10 6 kW 600 V / 10 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC600-10 6 kW 600 V / 10 A Vacuum Coating &amp; Beam Rectifiers: 6 kW, 600 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 600 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC600-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
+
+## /products/vacuum-coating/nh-vac1500-0p02a.html
+- title（52）：NH-VAC1500-0.02A 1500 V 0.02 A X-ray tubes rectifier
+- description（157）：NH-VAC1500-0.02A 1500 V 0.02 A X-ray tubes rectifier: 0.03 kW, 1500.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 0.02 A X-ray tubes rectifier (NH-VAC1500-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-2.html
+- title（59）：NH-VAC800-20-2 16 kW 800 V / 20 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC800-20-2 16 kW 800 V / 20 A Vacuum Coating &amp; Beam: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：16 kW 800 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/vacuum-coating/nh-vac100000-0p01a.html
+- title（56）：NH-VAC100000-0.01A 100000 V 0.01 A X-ray tubes rectifier
+- description（154）：NH-VAC100000-0.01A 100000 V 0.01 A X-ray tubes rectifier: 1.0 kW, 100000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.01 A X-ray tubes rectifier (NH-VAC100000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-15.html
+- title（57）：NH-VAC800-25-15 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-15 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-14.html
+- title（57）：NH-VAC800-25-14 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-14 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac2000-5000ma-2.html
+- title（64）：NH-VAC2000-5000mA-2 10 kW 2000 V / 5 A Vacuum Coating &amp; Beam
+- description（162）：NH-VAC2000-5000mA-2 10 kW 2000 V / 5 A Vacuum Coating &amp; Beam: 10 kW, 2000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 2000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-5000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-5000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/vacuum-coating/nh-vac3000-5a.html
+- title（49）：NH-VAC3000-5A 3000 V 5 A laser supplies rectifier
+- description（151）：NH-VAC3000-5A 3000 V 5 A laser supplies rectifier: 15.0 kW, 3000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：3000 V 5 A laser supplies rectifier (NH-VAC3000-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-26.html
+- title（57）：NH-VAC600-40-26 600 V 40 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-40-26 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac2000-50ma-2.html
+- title（66）：NH-VAC2000-50mA-2 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC2000-50mA-2 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam: 0.1 kW, 2000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-50mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/vacuum-coating/nh-vac100000-10ma.html
+- title（66）：NH-VAC100000-10mA 1 kW 100000 V / 0.01 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC100000-10mA 1 kW 100000 V / 0.01 A Vacuum Coating &amp; Beam: 1 kW, 100000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：1 kW 100000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/vacuum-coating/nh-vac30000-10ma.html
+- title（66）：NH-VAC30000-10mA 0.3 kW 30000 V / 0.01 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC30000-10mA 0.3 kW 30000 V / 0.01 A Vacuum Coating &amp; Beam: 0.3 kW, 30000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.3 kW 30000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/vacuum-coating/nh-vac200-500-2.html
+- title（49）：NH-VAC200-500-2 200 V 500 A ion plating rectifier
+- description（155）：NH-VAC200-500-2 200 V 500 A ion plating rectifier: 100.0 kW, 200.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 500 A ion plating rectifier (NH-VAC200-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/vacuum-coating/nh-vac1000-10-15.html
+- title（53）：NH-VAC1000-10-15 1000 V 10 A vacuum coating rectifier
+- description（152）：NH-VAC1000-10-15 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-15.html
+- title（53）：NH-VAC1000-20-15 1000 V 20 A laser supplies rectifier
+- description（152）：NH-VAC1000-20-15 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/vacuum-coating/nh-vac1500-20ma.html
+- title（65）：NH-VAC1500-20mA 0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC1500-20mA 0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/vacuum-coating/nh-vac200-20-2.html
+- title（50）：NH-VAC200-20-2 200 V 20 A plasma cutting rectifier
+- description（153）：NH-VAC200-20-2 200 V 20 A plasma cutting rectifier: 4.0 kW, 200.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 20 A plasma cutting rectifier (NH-VAC200-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-7.html
+- title（50）：NH-VAC800-20-7 800 V 20 A vacuum coating rectifier
+- description（148）：NH-VAC800-20-7 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/vacuum-coating/nh-vac1000-500ma-2.html
+- title（66）：NH-VAC1000-500mA-2 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC1000-500mA-2 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam: 0.5 kW, 1000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-8.html
+- title（50）：NH-VAC48-200-8 48 V 200 A laser supplies rectifier
+- description（149）：NH-VAC48-200-8 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/vacuum-coating/nh-vac100-500-2.html
+- title（52）：NH-VAC100-500-2 100 V 500 A vacuum coating rectifier
+- description（157）：NH-VAC100-500-2 100 V 500 A vacuum coating rectifier: 50.0 kW, 100.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A vacuum coating rectifier (NH-VAC100-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-8.html
+- title（50）：NH-VAC600-30-8 600 V 30 A vacuum coating rectifier
+- description（148）：NH-VAC600-30-8 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/vacuum-coating/nh-vac1000-500-6.html
+- title（54）：NH-VAC1000-500-6 1000 V 500 A vacuum coating rectifier
+- description（153）：NH-VAC1000-500-6 1000 V 500 A vacuum coating rectifier: 500.0 kW, 1000.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 500 A vacuum coating rectifier (NH-VAC1000-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac1000-0p5a-2.html
+- title（52）：NH-VAC1000-0.5A-2 1000 V 0.5 A X-ray tubes rectifier
+- description（153）：NH-VAC1000-0.5A-2 1000 V 0.5 A X-ray tubes rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：1000 V 0.5 A X-ray tubes rectifier (NH-VAC1000-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-15.html
+- title（57）：NH-VAC600-40-15 600 V 40 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-40-15 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-12.html
+- title（52）：NH-VAC24-200-12 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-12 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/nh-vac1500-500-4.html
+- title（54）：NH-VAC1500-500-4 1500 V 500 A plasma cutting rectifier
+- description（153）：NH-VAC1500-500-4 1500 V 500 A plasma cutting rectifier: 750.0 kW, 1500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1500 V 500 A plasma cutting rectifier (NH-VAC1500-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-28.html
+- title（57）：NH-VAC800-25-28 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-28 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/vacuum-coating/nh-vac10000-0p02a.html
+- title（56）：NH-VAC10000-0.02A 10000 V 0.02 A electron guns rectifier
+- description（153）：NH-VAC10000-0.02A 10000 V 0.02 A electron guns rectifier: 0.2 kW, 10000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.02 A electron guns rectifier (NH-VAC10000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/vacuum-coating/nh-vac1500-300.html
+- title（52）：NH-VAC1500-300 1500 V 300 A plasma cutting rectifier
+- description（151）：NH-VAC1500-300 1500 V 300 A plasma cutting rectifier: 450.0 kW, 1500.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1500 V 300 A plasma cutting rectifier (NH-VAC1500-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-6.html
+- title（52）：NH-VAC1000-20-6 1000 V 20 A laser supplies rectifier
+- description（151）：NH-VAC1000-20-6 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac1000-0p1a-2.html
+- title（55）：NH-VAC1000-0.1A-2 1000 V 0.1 A laser supplies rectifier
+- description（158）：NH-VAC1000-0.1A-2 1000 V 0.1 A laser supplies rectifier: 0.1 kW, 1000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.1 A laser supplies rectifier (NH-VAC1000-0.1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-7.html
+- title（52）：NH-VAC1000-20-7 1000 V 20 A laser supplies rectifier
+- description（151）：NH-VAC1000-20-7 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac30000-5000ma-3.html
+- title（56）：NH-VAC30000-5000mA-3 150 kW 30000 V / 5 A Vacuum Coating
+- description（159）：NH-VAC30000-5000mA-3 150 kW 30000 V / 5 A Vacuum Coating &amp; Beam: 150 kW, 30000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 30000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-5000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5000ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-9.html
+- title（56）：NH-VAC800-25-9 800 V 25 A magnetron sputtering rectifier
+- description（154）：NH-VAC800-25-9 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/vacuum-coating/nh-vac200000-200ma-2.html
+- title（58）：NH-VAC200000-200mA-2 40 kW 200000 V / 0.2 A Vacuum Coating
+- description（152）：NH-VAC200000-200mA-2 40 kW 200000 V / 0.2 A Vacuum Coating: 40 kW, 200000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：40 kW 200000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-200ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/vacuum-coating/nh-vac3000-0p2a-3.html
+- title（54）：NH-VAC3000-0.2A-3 3000 V 0.2 A electron guns rectifier
+- description（157）：NH-VAC3000-0.2A-3 3000 V 0.2 A electron guns rectifier: 0.6 kW, 3000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 0.2 A electron guns rectifier (NH-VAC3000-0.2A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-0p2a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/vacuum-coating/nh-vac200000-50ma.html
+- title（56）：NH-VAC200000-50mA 10 kW 200000 V / 0.05 A Vacuum Coating
+- description（158）：NH-VAC200000-50mA 10 kW 200000 V / 0.05 A Vacuum Coating &amp; Beam: 10 kW, 200000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：10 kW 200000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-2.html
+- title（51）：NH-VAC24-200-2 24 V 200 A xenon UV curing rectifier
+- description（150）：NH-VAC24-200-2 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/vacuum-coating/nh-vac1000-100.html
+- title（62）：NH-VAC1000-100 100 kW 1000 V / 100 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC1000-100 100 kW 1000 V / 100 A Vacuum Coating &amp; Beam: 100 kW, 1000 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 1000 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1468；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-13.html
+- title（51）：NH-VAC48-200-13 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-13 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/vacuum-coating/nh-vac1000-0p5a-3.html
+- title（55）：NH-VAC1000-0.5A-3 1000 V 0.5 A laser supplies rectifier
+- description（158）：NH-VAC1000-0.5A-3 1000 V 0.5 A laser supplies rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.5 A laser supplies rectifier (NH-VAC1000-0.5A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/vacuum-coating/nh-vac80-200-2.html
+- title（59）：NH-VAC80-200-2 16 kW 80 V / 200 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC80-200-2 16 kW 80 V / 200 A Vacuum Coating &amp; Beam: 16 kW, 80 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：16 kW 80 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/vacuum-coating/nh-vac150000-1000ma-4.html
+- title（58）：NH-VAC150000-1000mA-4 150 kW 150000 V / 1 A Vacuum Coating
+- description（151）：NH-VAC150000-1000mA-4 150 kW 150000 V / 1 A Vacuum Coating: 150 kW, 150000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 150000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-1000mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-1000ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/vacuum-coating/nh-vac5000-100ma-2.html
+- title（66）：NH-VAC5000-100mA-2 0.5 kW 5000 V / 0.1 A Vacuum Coating &amp; Beam
+- description（159）：NH-VAC5000-100mA-2 0.5 kW 5000 V / 0.1 A Vacuum Coating &amp; Beam: 0.5 kW, 5000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 5000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-100mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/vacuum-coating/nh-vac150-0p5a.html
+- title（45）：NH-VAC150-0.5A 150 V 0.5 A E-chucks rectifier
+- description（148）：NH-VAC150-0.5A 150 V 0.5 A E-chucks rectifier: 0.07 kW, 150.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 0.5 A E-chucks rectifier (NH-VAC150-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/vacuum-coating/nh-vac5000-3000ma.html
+- title（62）：NH-VAC5000-3000mA 15 kW 5000 V / 3 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC5000-3000mA 15 kW 5000 V / 3 A Vacuum Coating &amp; Beam: 15 kW, 5000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 5000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-10.html
+- title（51）：NH-VAC800-20-10 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-10 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/vacuum-coating/nh-vac1000-10-14.html
+- title（53）：NH-VAC1000-10-14 1000 V 10 A vacuum coating rectifier
+- description（152）：NH-VAC1000-10-14 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-15.html
+- title（51）：NH-VAC800-20-15 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-15 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac30000-10.html
+- title（62）：NH-VAC30000-10 300 kW 30000 V / 10 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC30000-10 300 kW 30000 V / 10 A Vacuum Coating &amp; Beam: 300 kW, 30000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 30000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/vacuum-coating/nh-vac1000-10-4.html
+- title（52）：NH-VAC1000-10-4 1000 V 10 A vacuum coating rectifier
+- description（151）：NH-VAC1000-10-4 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac5000-10.html
+- title（59）：NH-VAC5000-10 50 kW 5000 V / 10 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC5000-10 50 kW 5000 V / 10 A Vacuum Coating &amp; Beam: 50 kW, 5000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50 kW 5000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/vacuum-coating/nh-vac200000-200ma.html
+- title（56）：NH-VAC200000-200mA 40 kW 200000 V / 0.2 A Vacuum Coating
+- description（157）：NH-VAC200000-200mA 40 kW 200000 V / 0.2 A Vacuum Coating &amp; Beam: 40 kW, 200000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：40 kW 200000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac10000-500ma-2.html
+- title（66）：NH-VAC10000-500mA-2 5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC10000-500mA-2 5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam: 5 kW, 10000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-500mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-500ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac2000-50ma-3.html
+- title（66）：NH-VAC2000-50mA-3 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC2000-50mA-3 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam: 0.1 kW, 2000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-50mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-50ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/vacuum-coating/nh-vac30000-1a.html
+- title（51）：NH-VAC30000-1A 30000 V 1 A laser supplies rectifier
+- description（156）：NH-VAC30000-1A 30000 V 1 A laser supplies rectifier: 30.0 kW, 30000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 1 A laser supplies rectifier (NH-VAC30000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/vacuum-coating/nh-vac50000-1000ma-3.html
+- title（66）：NH-VAC50000-1000mA-3 50 kW 50000 V / 1 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC50000-1000mA-3 50 kW 50000 V / 1 A Vacuum Coating &amp; Beam: 50 kW, 50000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50 kW 50000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-1000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-1000ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/vacuum-coating/nh-vac100-800-5.html
+- title（52）：NH-VAC100-800-5 100 V 800 A vacuum coating rectifier
+- description（157）：NH-VAC100-800-5 100 V 800 A vacuum coating rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 800 A vacuum coating rectifier (NH-VAC100-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/vacuum-coating/nh-vac1500-2000ma.html
+- title（61）：NH-VAC1500-2000mA 3 kW 1500 V / 2 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC1500-2000mA 3 kW 1500 V / 2 A Vacuum Coating &amp; Beam: 3 kW, 1500 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 kW 1500 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/vacuum-coating/nh-vac1000-100-3.html
+- title（51）：NH-VAC1000-100-3 1000 V 100 A ion plating rectifier
+- description（158）：NH-VAC1000-100-3 1000 V 100 A ion plating rectifier: 100.0 kW, 1000.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 100 A ion plating rectifier (NH-VAC1000-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-20.html
+- title（51）：NH-VAC800-80-20 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-20 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-19.html
+- title（52）：NH-VAC24-200-19 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-19 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac400-50-3.html
+- title（56）：NH-VAC400-50-3 400 V 50 A magnetron sputtering rectifier
+- description（152）：NH-VAC400-50-3 400 V 50 A magnetron sputtering rectifier: 20.0 kW, 400.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 V 50 A magnetron sputtering rectifier (NH-VAC400-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-24.html
+- title（51）：NH-VAC800-80-24 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-24 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac1500-5000ma.html
+- title（63）：NH-VAC1500-5000mA 7.5 kW 1500 V / 5 A Vacuum Coating &amp; Beam
+- description（162）：NH-VAC1500-5000mA 7.5 kW 1500 V / 5 A Vacuum Coating &amp; Beam: 7.5 kW, 1500 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.5 kW 1500 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/vacuum-coating/nh-vac400-500.html
+- title（60）：NH-VAC400-500 200 kW 400 V / 500 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC400-500 200 kW 400 V / 500 A Vacuum Coating &amp; Beam: 200 kW, 400 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 kW 400 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-25.html
+- title（57）：NH-VAC800-25-25 800 V 25 A magnetron sputtering rectifier
+- description（155）：NH-VAC800-25-25 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/vacuum-coating/nh-vac80000-500ma.html
+- title（65）：NH-VAC80000-500mA 40 kW 80000 V / 0.5 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC80000-500mA 40 kW 80000 V / 0.5 A Vacuum Coating &amp; Beam: 40 kW, 80000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：40 kW 80000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-14.html
+- title（51）：NH-VAC800-20-14 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-14 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-24.html
+- title（52）：NH-VAC24-200-24 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-24 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/vacuum-coating/nh-vac1000-500-3.html
+- title（64）：NH-VAC1000-500-3 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC1000-500-3 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam: 500 kW, 1000 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：500 kW 1000 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/vacuum-coating/nh-vac150000-500ma-3.html
+- title（58）：NH-VAC150000-500mA-3 75 kW 150000 V / 0.5 A Vacuum Coating
+- description（152）：NH-VAC150000-500mA-3 75 kW 150000 V / 0.5 A Vacuum Coating: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：75 kW 150000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-500mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/vacuum-coating/nh-vac800-100-6.html
+- title（52）：NH-VAC800-100-6 800 V 100 A vacuum coating rectifier
+- description（157）：NH-VAC800-100-6 800 V 100 A vacuum coating rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 100 A vacuum coating rectifier (NH-VAC800-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/vacuum-coating/nh-vac100-50-2.html
+- title（56）：NH-VAC100-50-2 100 V 50 A magnetron sputtering rectifier
+- description（151）：NH-VAC100-50-2 100 V 50 A magnetron sputtering rectifier: 5.0 kW, 100.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 50 A magnetron sputtering rectifier (NH-VAC100-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-15.html
+- title（51）：NH-VAC48-200-15 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-15 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-15.html
+- title（53）：NH-VAC1000-50-15 1000 V 50 A plasma systems rectifier
+- description（152）：NH-VAC1000-50-15 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-9.html
+- title（50）：NH-VAC48-200-9 48 V 200 A laser supplies rectifier
+- description（149）：NH-VAC48-200-9 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-11.html
+- title（57）：NH-VAC600-40-11 600 V 40 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-40-11 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/vacuum-coating/nh-vac2000-10-7.html
+- title（49）：NH-VAC2000-10-7 2000 V 10 A X-ray tubes rectifier
+- description（154）：NH-VAC2000-10-7 2000 V 10 A X-ray tubes rectifier: 20.0 kW, 2000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 10 A X-ray tubes rectifier (NH-VAC2000-10-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/vacuum-coating/nh-vac100-50-3.html
+- title（44）：NH-VAC100-50-3 100 V 50 A E-chucks rectifier
+- description（147）：NH-VAC100-50-3 100 V 50 A E-chucks rectifier: 5.0 kW, 100.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 50 A E-chucks rectifier (NH-VAC100-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-17.html
+- title（51）：NH-VAC48-200-17 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-17 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-6.html
+- title（50）：NH-VAC48-200-6 48 V 200 A laser supplies rectifier
+- description（149）：NH-VAC48-200-6 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-5.html
+- title（52）：NH-VAC1000-50-5 1000 V 50 A plasma systems rectifier
+- description（151）：NH-VAC1000-50-5 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/vacuum-coating/nh-vac100000-500ma.html
+- title（56）：NH-VAC100000-500mA 50 kW 100000 V / 0.5 A Vacuum Coating
+- description（157）：NH-VAC100000-500mA 50 kW 100000 V / 0.5 A Vacuum Coating &amp; Beam: 50 kW, 100000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：50 kW 100000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/vacuum-coating/nh-vac10000-10.html
+- title（62）：NH-VAC10000-10 100 kW 10000 V / 10 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC10000-10 100 kW 10000 V / 10 A Vacuum Coating &amp; Beam: 100 kW, 10000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 10000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac20000-0p5a-2.html
+- title（57）：NH-VAC20000-0.5A-2 20000 V 0.5 A laser supplies rectifier
+- description（154）：NH-VAC20000-0.5A-2 20000 V 0.5 A laser supplies rectifier: 10.0 kW, 20000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.5 A laser supplies rectifier (NH-VAC20000-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/vacuum-coating/nh-vac80-50-3.html
+- title（48）：NH-VAC80-50-3 80 V 50 A vacuum coating rectifier
+- description（150）：NH-VAC80-50-3 80 V 50 A vacuum coating rectifier: 4.0 kW, 80.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 50 A vacuum coating rectifier (NH-VAC80-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac1000-200-10.html
+- title（51）：NH-VAC1000-200-10 1000 V 200 A EB melting rectifier
+- description（158）：NH-VAC1000-200-10 1000 V 200 A EB melting rectifier: 200.0 kW, 1000.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 200 A EB melting rectifier (NH-VAC1000-200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/vacuum-coating/nh-vac80000-0p2a.html
+- title（54）：NH-VAC80000-0.2A 80000 V 0.2 A electron guns rectifier
+- description（151）：NH-VAC80000-0.2A 80000 V 0.2 A electron guns rectifier: 16.0 kW, 80000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：80000 V 0.2 A electron guns rectifier (NH-VAC80000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-7.html
+- title（50）：NH-VAC600-30-7 600 V 30 A vacuum coating rectifier
+- description（148）：NH-VAC600-30-7 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/vacuum-coating/nh-vac100000-10ma-2.html
+- title（57）：NH-VAC100000-10mA-2 1 kW 100000 V / 0.01 A Vacuum Coating
+- description（151）：NH-VAC100000-10mA-2 1 kW 100000 V / 0.01 A Vacuum Coating: 1 kW, 100000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1 kW 100000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-10mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-10ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/vacuum-coating/nh-vac80000-200ma.html
+- title（65）：NH-VAC80000-200mA 16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC80000-200mA 16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam: 16 kW, 80000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/vacuum-coating/nh-vac80000-10ma.html
+- title（66）：NH-VAC80000-10mA 0.8 kW 80000 V / 0.01 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC80000-10mA 0.8 kW 80000 V / 0.01 A Vacuum Coating &amp; Beam: 0.8 kW, 80000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.8 kW 80000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-24.html
+- title（57）：NH-VAC600-40-24 600 V 40 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-40-24 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/vacuum-coating/nh-vac1500-20-3.html
+- title（61）：NH-VAC1500-20-3 30 kW 1500 V / 20 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1500-20-3 30 kW 1500 V / 20 A Vacuum Coating &amp; Beam: 30 kW, 1500 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 1500 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/vacuum-coating/nh-vac800-500.html
+- title（60）：NH-VAC800-500 400 kW 800 V / 500 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC800-500 400 kW 800 V / 500 A Vacuum Coating &amp; Beam: 400 kW, 800 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 kW 800 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/vacuum-coating/nh-vac200-0p5a.html
+- title（45）：NH-VAC200-0.5A 200 V 0.5 A E-chucks rectifier
+- description（147）：NH-VAC200-0.5A 200 V 0.5 A E-chucks rectifier: 0.1 kW, 200.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 0.5 A E-chucks rectifier (NH-VAC200-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20ma-3.html
+- title（56）：NH-VAC1000-20mA-3 0.02 kW 1000 V / 0.02 A Vacuum Coating
+- description（157）：NH-VAC1000-20mA-3 0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
+- h1：0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-20mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/vacuum-coating/nh-vac1500-100-3.html
+- title（54）：NH-VAC1500-100-3 1500 V 100 A vacuum coating rectifier
+- description（153）：NH-VAC1500-100-3 1500 V 100 A vacuum coating rectifier: 150.0 kW, 1500.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1500 V 100 A vacuum coating rectifier (NH-VAC1500-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/vacuum-coating/nh-vac2000-0p05a-2.html
+- title（56）：NH-VAC2000-0.05A-2 2000 V 0.05 A electron guns rectifier
+- description（152）：NH-VAC2000-0.05A-2 2000 V 0.05 A electron guns rectifier: 0.1 kW, 2000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2000 V 0.05 A electron guns rectifier (NH-VAC2000-0.05A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p05a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/vacuum-coating/nh-vac100-20.html
+- title（56）：NH-VAC100-20 2 kW 100 V / 20 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC100-20 2 kW 100 V / 20 A Vacuum Coating &amp; Beam Rectifiers: 2 kW, 100 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2 kW 100 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac1000-20-24.html
+- title（59）：NH-VAC1000-20-24 1000 V 20 A magnetron sputtering rectifier
+- description（152）：NH-VAC1000-20-24 1000 V 20 A magnetron sputtering rectifier: 20.0 kW, 1000.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：1000 V 20 A magnetron sputtering rectifier (NH-VAC1000-20-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac200-500-3.html
+- title（48）：NH-VAC200-500-3 200 V 500 A EB melting rectifier
+- description（154）：NH-VAC200-500-3 200 V 500 A EB melting rectifier: 100.0 kW, 200.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 500 A EB melting rectifier (NH-VAC200-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-16.html
+- title（57）：NH-VAC600-40-16 600 V 40 A magnetron sputtering rectifier
+- description（155）：NH-VAC600-40-16 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/vacuum-coating/nh-vac2000-0p05a.html
+- title（52）：NH-VAC2000-0.05A 2000 V 0.05 A X-ray tubes rectifier
+- description（156）：NH-VAC2000-0.05A 2000 V 0.05 A X-ray tubes rectifier: 0.1 kW, 2000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 0.05 A X-ray tubes rectifier (NH-VAC2000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/vacuum-coating/nh-vac1000-300-4.html
+- title（54）：NH-VAC1000-300-4 1000 V 300 A vacuum coating rectifier
+- description（153）：NH-VAC1000-300-4 1000 V 300 A vacuum coating rectifier: 300.0 kW, 1000.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 300 A vacuum coating rectifier (NH-VAC1000-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/page-13.html
+- title（59）：Vacuum Coating &amp; Beam Rectifiers — p.13 | Nenghua Power
+- description（158）：Page 13. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by powe
+- h1：Vacuum Coating &amp; Beam Rectifiers - page 13
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1798；图片：3
-
-## /news/maint/maint-alu-0967-7257.html
-- title（46）：Al smelting: low DC voltage with rising ripple
-- description（150）：aluminium smelting — low DC voltage with rising ripple: 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with pr
-- h1：Al smelting: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0967-7257.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/maint/
-- title（39）：Fault &amp; Maintenance - Nenghua Power
-- description（160）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. 408 articles with parameter tables, worked examples and acceptance criteria.
-- h1：Fault &amp; Maintenance
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1857；图片：3
-
-## /news/maint/maint-chlor-1894-9682.html
-- title（61）：chlor-alkali: reversing faults and shoot-through (multi-tank)
-- description（149）：chlor-alkali electrolysis — reversing faults and shoot-through alarms (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in
-- h1：chlor-alkali: reversing faults and shoot-through (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1894-9682.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/maint/maint-foil-3757-5907.html
-- title（53）：15000 A 12 V SCR phase-control for copper foil: fault
-- description（131）：copper foil electrodeposition: 15000 A 12 V SCR phase-control for copper foil: fault checklist. 23,600 A at 6 V DC (150 kW cabinet)
-- h1：15000 A 12 V SCR phase-control for copper foil: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3757-5907.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/maint/maint-battery-3396-4140.html
-- title（54）：200 A 110 V SCR phase-control for station DC panels #4
-- description（148）：station DC panels: 200 A 110 V SCR phase-control for station DC panels #4. 170 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：200 A 110 V SCR phase-control for station DC panels #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3396-4140.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/maint/maint-plating-3710-3571.html
-- title（59）：200 A 12 V pulse for diamond wheel plating: fault checklist
-- description（136）：diamond wheel plating: 200 A 12 V pulse for diamond wheel plating: fault checklist. 260 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm².
-- h1：200 A 12 V pulse for diamond wheel plating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3710-3571.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/maint/maint-battery-3646-408.html
-- title（52）：100 A 48 V SCR phase-control for battery charging #3
-- description（126）：battery charging: 100 A 48 V SCR phase-control for battery charging #3. 120 A at 300 V DC (50 kW cabinet), sized at 0.1–0.3 C.
-- h1：100 A 48 V SCR phase-control for battery charging #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3646-408.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/maint/maint-battery-2594-1299.html
-- title（61）：200 A 300 V modular for battery pack testing: fault checklist
-- description（150）：battery pack testing: 200 A 300 V modular for battery pack testing: fault checklist. 240 A at 300 V DC (75 kW cabinet), sized at 0.5–2 C charge and di
-- h1：200 A 300 V modular for battery pack testing: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2594-1299.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-h2-1557-5106.html
-- title（61）：H2 electrolysis: thyristor failure and blown fuses (retrofit)
-- description（149）：water electrolysis for hydrogen — thyristor failure and blown fuses (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in
-- h1：H2 electrolysis: thyristor failure and blown fuses (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1557-5106.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
-
-## /news/maint/maint-battery-2778-6210.html
-- title（61）：80 A 250 V modular for electrodialysis: maintenance intervals
-- description（140）：electrodialysis: 80 A 250 V modular for electrodialysis: maintenance intervals. 230 A at 300 V DC (75 kW cabinet), sized at 100–800 A stack.
-- h1：80 A 250 V modular for electrodialysis: maintenance intervals
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2778-6210.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/maint/maint-pcb-1634-6591.html
-- title（62）：PCB plating: cabinet over-temperature or high water (retrofit)
-- description（150）：PCB copper plating — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 4,300 A at 18 V (100 kW single cabinet) for a 121
-- h1：PCB plating: cabinet over-temperature or high water (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1634-6591.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/maint/maint-battery-3576-3453.html
-- title（51）：25 A 800 V high-frequency switching (390 A / 300 V)
-- description（120）：magnetron sputtering: 25 A 800 V high-frequency switching for magnetron sputtering #5. 110 A at 300 V DC (30 kW cabinet)
-- h1：25 A 800 V high-frequency switching (390 A / 300 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3576-3453.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/maint/maint-battery-1322-4339.html
-- title（47）：battery formation: output current will not rise
-- description（150）：battery formation and cycling — output current will not rise: 190 A at 300 V (75 kW single cabinet) for a 62 通道 load at 0.1, with process window, sett
-- h1：battery formation: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1322-4339.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/guide/guide-plating-5481-2224.html
-- title（42）：72 V 30 A modular rectifier for laboratory
-- description（103）：72 V 30 A modular rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 30 A modular rectifier for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5481-2224.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：845；图片：3
-
-## /news/guide/guide-plating-2106-9835.html
-- title（58）：1000 A 12 V IGBT water-cooled for hardware plating: sizing
-- description（120）：hardware plating: 1000 A 12 V IGBT water-cooled for hardware plating: sizing notes. 10,100 A at 12 V DC (150 kW cabinet)
-- h1：1000 A 12 V IGBT water-cooled for hardware plating: sizing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2106-9835.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
-
-## /news/guide/guide-battery-2624-1103.html
-- title（52）：500 A 100 V modular for battery pack testing: rating
-- description（122）：battery pack testing: 500 A 100 V modular for battery pack testing: rating and reserve. 330 A at 300 V DC (100 kW cabinet)
-- h1：500 A 100 V modular for battery pack testing: rating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2624-1103.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
-
-## /news/guide/guide-battery-2849-8057.html
-- title（44）：500 A 30 V IGBT water-cooled for EM stirring
-- description（134）：electromagnetic stirring: 500 A 30 V IGBT water-cooled for EM stirring. 260 A at 300 V DC (100 kW cabinet), sized at 200–2,000 A coil.
-- h1：500 A 30 V IGBT water-cooled for EM stirring
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2849-8057.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/guide/guide-battery-2578-4791.html
-- title（62）：800 A 110 V high-frequency switching for machine excitation #3
-- description（130）：motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #3. 330 A at 300 V DC (100 kW cabinet)
-- h1：800 A 110 V high-frequency switching for machine excitation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2578-4791.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/guide/guide-battery-3615-3175.html
-- title（54）：80 A 800 V high-frequency switching for plasma systems
-- description（139）：plasma applications: 80 A 800 V high-frequency switching for plasma systems. 320 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
-- h1：80 A 800 V high-frequency switching for plasma systems
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3615-3175.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-battery-6384-4297.html
-- title（48）：12 V 200 A battery charger for electric vehicles
-- description（109）：12 V 200 A battery charger for electric vehicles: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 200 A battery charger for electric vehicles
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6384-4297.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/guide/guide-anodizing-4738-2402.html
-- title（40）：380 V 20 A smart rectifier for anodising
-- description（101）：380 V 20 A smart rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 20 A smart rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-4738-2402.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：845；图片：3
-
-## /news/guide/guide-battery-1365-4677.html
-- title（43）：battery formation rectifier: output voltage
-- description（150）：battery formation and cycling — output voltage: 140 A at 300 V (50 kW single cabinet) for a 75 通道 load at 0.1, with process window, settings and accep
-- h1：battery formation rectifier: output voltage
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1365-4677.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/guide/guide-h2-4496-1253.html
-- title（57）：72 V 3,000 A high-power rectifier for hydrogen production
-- description（118）：72 V 3,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 3,000 A high-power rectifier for hydrogen production
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-4496-1253.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/guide/guide-battery-1380-3792.html
-- title（41）：battery formation rectifier: power margin
-- description（150）：battery formation and cycling — power margin: 340 A at 300 V (100 kW single cabinet) for a 36 通道 load at 0.1, with process window, settings and accept
-- h1：battery formation rectifier: power margin
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1380-3792.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/guide/guide-plating-2958-6903.html
-- title（50）：3000 A 20 V IGBT water-cooled for electropolishing
-- description（129）：electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing. 46,900 A at 12 V DC (500 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V IGBT water-cooled for electropolishing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2958-6903.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/guide/guide-plating-2110-2215.html
-- title（58）：1000 A 12 V SCR phase-control for hardware plating: sizing
-- description（120）：hardware plating: 1000 A 12 V SCR phase-control for hardware plating: sizing notes. 10,700 A at 12 V DC (150 kW cabinet)
-- h1：1000 A 12 V SCR phase-control for hardware plating: sizing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2110-2215.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/guide/guide-battery-3485-3625.html
-- title（59）：25000 A 80 V IGBT water-cooled for graphitising furnaces #7
-- description（148）：graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #7. 120 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
-- h1：25000 A 80 V IGBT water-cooled for graphitising furnaces #7
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3485-3625.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/guide/page-41.html
-- title（42）：Selection Guides - page 41 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 41, newest first. 1922 articles with parameter tables, worked examples and a
-- h1：Selection Guides — page 41
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/page-41.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1969；图片：3
-
-## /news/guide/guide-battery-4307-5585.html
-- title（50）：110 V 500 A thyristor rectifier for heat treatment
-- description（111）：110 V 500 A thyristor rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 500 A thyristor rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4307-5585.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
-
-## /news/guide/guide-battery-2770-8721.html
-- title（59）：100 A 200 V high-frequency switching for electrodialysis #7
-- description（138）：electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #7. 130 A at 300 V DC (50 kW cabinet), sized at 100–800 A stack.
-- h1：100 A 200 V high-frequency switching for electrodialysis #7
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2770-8721.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/guide/guide-anodizing-3778-3672.html
-- title（62）：10000 A 22 V high-frequency switching for profile anodising #2
-- description（127）：aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #2. 1,700 A at 18 V DC (30 kW cabinet)
-- h1：10000 A 22 V high-frequency switching for profile anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3778-3672.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/guide/guide-battery-3604-3288.html
-- title（57）：8000 A 36 V IGBT water-cooled for rare-earth electrolysis
-- description（146）：rare-earth electrolysis: 8000 A 36 V IGBT water-cooled for rare-earth electrolysis. 170 A at 300 V DC (50 kW cabinet), sized at 20–60 kA per cell.
-- h1：8000 A 36 V IGBT water-cooled for rare-earth electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3604-3288.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/guide/guide-battery-3400-5311.html
-- title（61）：200 A 110 V high-frequency switching for station DC panels #4
-- description（150）：station DC panels: 200 A 110 V high-frequency switching for station DC panels #4. 220 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C f
-- h1：200 A 110 V high-frequency switching for station DC panels #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3400-5311.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/guide/page-13.html
-- title（42）：Selection Guides - page 13 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 13, newest first. 1922 articles with parameter tables, worked examples and a
-- h1：Selection Guides — page 13
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/page-13.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1588；图片：3
-
-## /news/guide/guide-cu-3164-9079.html
-- title（61）：8000 A 300 V IGBT water-cooled for manganese EW: sizing notes
-- description（130）：manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW: sizing notes. 59,200 A at 200 V DC (1000 kW x 12 units)
-- h1：8000 A 300 V IGBT water-cooled for manganese EW: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3164-9079.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/guide/guide-ec-6725-9972.html
-- title（61）：1,500 V 50 A high-voltage rectifier for seawater desalination
-- description（122）：1,500 V 50 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
-- h1：1,500 V 50 A high-voltage rectifier for seawater desalination
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6725-9972.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：845；图片：3
-
-## /news/guide/guide-battery-2768-7104.html
-- title（62）：100 A 200 V pulse for electrodialysis - Rectifier Power Supply
-- description（116）：electrodialysis: 100 A 200 V pulse for electrodialysis. 100 A at 300 V DC (30 kW cabinet), sized at 100–800 A stack.
-- h1：100 A 200 V pulse for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2768-7104.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/guide/guide-chlor-4551-6318.html
-- title（51）：110 V 5,000 A high-power rectifier for chlor-alkali
-- description（112）：110 V 5,000 A high-power rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 5,000 A high-power rectifier for chlor-alkali
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-4551-6318.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
-
-## /news/guide/guide-battery-6697-3787.html
-- title（58）：1,200V 50A high-voltage rectifier - Rectifier Power Supply
-- description（94）：1,200V 50A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：1,200V 50A high-voltage rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6697-3787.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：844；图片：3
-
-## /news/guide/guide-battery-4096-1432.html
-- title（53）：110 V 30 A high-frequency rectifier for cable testing
-- description（114）：110 V 30 A high-frequency rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 30 A high-frequency rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4096-1432.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/guide/guide-plating-3294-9430.html
-- title（52）：2000 A 18 V high-frequency switching for hard chrome
-- description（137）：hard chrome plating: 2000 A 18 V high-frequency switching for hard chrome. 107,000 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
-- h1：2000 A 18 V high-frequency switching for hard chrome
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3294-9430.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/guide/guide-plating-3852-7924.html
-- title（49）：5000 A 20 V SCR phase-control for foil etching #3
-- description（133）：aluminium foil etching: 5000 A 20 V SCR phase-control for foil etching #3. 30,600 A at 12 V DC (500 kW cabinet), sized at 5–20 A/dm².
-- h1：5000 A 20 V SCR phase-control for foil etching #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3852-7924.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/guide/guide-foil-3249-3882.html
-- title（50）：300 A 12 V SCR phase-control for electroforming #5
-- description（123）：electroforming: 300 A 12 V SCR phase-control for electroforming #5. 1,800 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V SCR phase-control for electroforming #5
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3249-3882.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/guide/guide-anodizing-1260-8664.html
-- title（59）：anodising rectifier: rated current - Rectifier Power Supply
-- description（150）：aluminium anodising — rated current: 180 A at 18 V (5 kW single cabinet) for a 120 dm² load at 1.5, with process window, settings and acceptance crite
-- h1：anodising rectifier: rated current
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1260-8664.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/guide/guide-pcb-1240-4195.html
-- title（40）：PCB plating rectifier: control interface
-- description（150）：PCB copper plating — control interface: 2,400 A at 18 V (50 kW single cabinet) for a 680 dm² load at 3.5, with process window, settings and acceptance
-- h1：PCB plating rectifier: control interface
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1240-4195.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
-
-## /news/guide/guide-battery-2166-8493.html
-- title（56）：3000 A 40 V SCR phase-control for single-crystal furnace
-- description（132）：single-crystal furnace heating: 3000 A 40 V SCR phase-control for single-crystal furnace heating. 380 A at 300 V DC (150 kW cabinet)
-- h1：3000 A 40 V SCR phase-control for single-crystal furnace
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2166-8493.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/guide/guide-ec-3906-5404.html
-- title（62）：100 A 24 V high-frequency switching for cathodic protection #3
-- description（150）：cathodic protection: 100 A 24 V high-frequency switching for cathodic protection #3. 230 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protectio
-- h1：100 A 24 V high-frequency switching for cathodic protection #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3906-5404.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/guide/guide-battery-1808-7001.html
-- title（52）：battery formation rectifier: pulse number (retrofit)
-- description（150）：battery formation and cycling — pulse number and ripple (legacy rectifier retrofit): 200 A at 300 V (75 kW single cabinet) for a 80 通道 load at 0.1, wi
-- h1：battery formation rectifier: pulse number (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1808-7001.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
-
-## /news/guide/guide-ec-3510-8873.html
-- title（62）：2000 A 60 V SCR phase-control for hard anodising: sizing notes
-- description（138）：hard anodising: 2000 A 60 V SCR phase-control for hard anodising: sizing notes. 8,000 A at 60 V DC (500 kW cabinet), sized at 2–3.5 A/dm².
-- h1：2000 A 60 V SCR phase-control for hard anodising: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3510-8873.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/guide/guide-ec-2892-1907.html
-- title（58）：300 A 36 V pulse for electrocoagulation wastewater: sizing
-- description（132）：electrocoagulation wastewater: 300 A 36 V pulse for electrocoagulation wastewater: sizing notes. 6,800 A at 60 V DC (500 kW cabinet)
-- h1：300 A 36 V pulse for electrocoagulation wastewater: sizing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2892-1907.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
-
-## /news/guide/guide-chlor-1949-8278.html
-- title（54）：chlor-alkali rectifier: current stability (multi-tank)
-- description（150）：chlor-alkali electrolysis — current stability (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load
-- h1：chlor-alkali rectifier: current stability (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1949-8278.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/guide/guide-foil-1848-7001.html
-- title（57）：copper foil rectifier: pulse number and ripple (retrofit)
-- description（150）：copper foil electrodeposition — pulse number and ripple (legacy rectifier retrofit): 19,000 A at 6 V (150 kW single cabinet) for a 476 dm² load at 40.
-- h1：copper foil rectifier: pulse number and ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-1848-7001.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：958；图片：3
-
-## /news/guide/guide-battery-3579-8220.html
-- title（51）：25 A 800 V modular for magnetron sputtering: rating
-- description（120）：magnetron sputtering: 25 A 800 V modular for magnetron sputtering: rating and reserve. 150 A at 300 V DC (50 kW cabinet)
-- h1：25 A 800 V modular for magnetron sputtering: rating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3579-8220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/guide/guide-plating-3081-6569.html
-- title（52）：1000 A 12 V IGBT water-cooled for metal stripping #2
-- description（134）：electrolytic stripping: 1000 A 12 V IGBT water-cooled for metal stripping #2. 2,400 A at 12 V DC (30 kW cabinet), sized at 3–10 A/dm².
-- h1：1000 A 12 V IGBT water-cooled for metal stripping #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3081-6569.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/guide/guide-plating-5384-3353.html
-- title（47）：12 V 500 A modular rectifier for electroplating
-- description（108）：12 V 500 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 500 A modular rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5384-3353.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
-
-## /news/guide/guide-ec-2510-6809.html
-- title（48）：800 A 24 V pulse for electro-catalytic oxidation
-- description（138）：electro-catalytic oxidation: 800 A 24 V pulse for electro-catalytic oxidation. 2,800 A at 60 V DC (200 kW cabinet), sized at 10–50 mA/cm².
-- h1：800 A 24 V pulse for electro-catalytic oxidation
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2510-6809.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/guide/guide-anodizing-3047-7394.html
-- title（53）：2000 A 24 V SCR phase-control for colour anodising #7
-- description（136）：electrolytic colouring: 2000 A 24 V SCR phase-control for colour anodising #7. 640 A at 18 V DC (15 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：2000 A 24 V SCR phase-control for colour anodising #7
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3047-7394.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-plating-2062-4160.html
-- title（53）：1500 A 24 V IGBT water-cooled for hardware plating #4
-- description（150）：hardware plating: 1500 A 24 V IGBT water-cooled for hardware plating #4. 3,600 A at 12 V DC (50 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² ch
-- h1：1500 A 24 V IGBT water-cooled for hardware plating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2062-4160.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/guide/guide-battery-2161-6683.html
-- title（52）：4000 A 36 V SCR phase-control for crystal growing #5
-- description（120）：single-crystal furnace heating: 4000 A 36 V SCR phase-control for crystal growing #5. 310 A at 300 V DC (100 kW cabinet)
-- h1：4000 A 36 V SCR phase-control for crystal growing #5
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2161-6683.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/guide/guide-battery-3401-4140.html
-- title（54）：200 A 110 V SCR phase-control for station DC panels #7
-- description（148）：station DC panels: 200 A 110 V SCR phase-control for station DC panels #7. 230 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：200 A 110 V SCR phase-control for station DC panels #7
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3401-4140.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：969；图片：3
-
-## /news/guide/guide-foil-1860-4110.html
-- title（48）：copper foil rectifier: cooling method (retrofit)
-- description（150）：copper foil electrodeposition — cooling method (legacy rectifier retrofit): 16,800 A at 6 V (100 kW single cabinet) for a 420 dm² load at 40.0, with p
-- h1：copper foil rectifier: cooling method (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-1860-4110.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/guide/guide-foil-3241-3882.html
-- title（50）：300 A 12 V SCR phase-control for electroforming #2
-- description（123）：electroforming: 300 A 12 V SCR phase-control for electroforming #2. 3,000 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V SCR phase-control for electroforming #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3241-3882.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/guide/guide-plating-4909-6158.html
-- title（53）：60 V 2,000 A water-cooled rectifier for metal surface
-- description（124）：60 V 2,000 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 2,000 A water-cooled rectifier for metal surface
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4909-6158.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/guide/guide-battery-4932-1882.html
-- title（54）：72 V 1,500 A water-cooled rectifier for heat treatment
-- description（115）：72 V 1,500 A water-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 1,500 A water-cooled rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4932-1882.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/guide/guide-battery-5039-7671.html
-- title（53）：48 V 500 A air-cooled rectifier for induction heating
-- description（114）：48 V 500 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 500 A air-cooled rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5039-7671.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/guide/guide-foil-1876-8455.html
-- title（61）：copper foil rectifier: efficiency and power factor (retrofit)
-- description（150）：copper foil electrodeposition — efficiency and power factor (legacy rectifier retrofit): 20,500 A at 6 V (150 kW single cabinet) for a 512 dm² load at
-- h1：copper foil rectifier: efficiency and power factor (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-1876-8455.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/guide/guide-ec-2919-3721.html
-- title（39）：200 A 48 V pulse for electrocoagulation
-- description（128）：electrocoagulation wastewater: 200 A 48 V pulse for electrocoagulation. 970 A at 60 V DC (75 kW cabinet), sized at 10–30 mA/cm².
-- h1：200 A 48 V pulse for electrocoagulation
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2919-3721.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/guide/guide-cu-1530-8165.html
-- title（55）：Cu/Zn electrowinning rectifier: power margin (retrofit)
-- description（150）：copper and zinc electrowinning — power margin (legacy rectifier retrofit): 59,800 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 190 m²
-- h1：Cu/Zn electrowinning rectifier: power margin (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1530-8165.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/guide/guide-battery-2797-3610.html
-- title（59）：200 A 300 V modular for burn-in testing: rating and reserve
-- description（141）：burn-in testing: 200 A 300 V modular for burn-in testing: rating and reserve. 180 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
-- h1：200 A 300 V modular for burn-in testing: rating and reserve
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2797-3610.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/guide/guide-ec-1310-8664.html
-- title（43）：electrocoagulation rectifier: rated current
-- description（150）：electrochemical water treatment — rated current: 3,500 A at 60 V (200 kW single cabinet) for a 1770 dm² load at 20.0, with process window, settings an
-- h1：electrocoagulation rectifier: rated current
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-1310-8664.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/guide/guide-plating-5038-1957.html
-- title（46）：48 V 500 A air-cooled rectifier for laboratory
-- description（107）：48 V 500 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 500 A air-cooled rectifier for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5038-1957.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：844；图片：3
-
-## /news/guide/guide-battery-2579-4791.html
-- title（62）：800 A 110 V high-frequency switching for machine excitation #4
-- description（130）：motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #4. 350 A at 300 V DC (100 kW cabinet)
-- h1：800 A 110 V high-frequency switching for machine excitation #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2579-4791.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/guide/guide-plating-3278-2243.html
-- title（53）：3000 A 15 V SCR phase-control for hard chrome plating
-- description（136）：hard chrome plating: 3000 A 15 V SCR phase-control for hard chrome plating. 80,400 A at 12 V DC (1000 kW cabinet), sized at 30–60 A/dm².
-- h1：3000 A 15 V SCR phase-control for hard chrome plating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3278-2243.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/guide/guide-anodizing-4784-1758.html
-- title（47）：12 V 500 A water-cooled rectifier for anodising
-- description（108）：12 V 500 A water-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 500 A water-cooled rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-4784-1758.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
-
-## /news/guide/guide-battery-1360-8664.html
-- title（42）：battery formation rectifier: rated current
-- description（150）：battery formation and cycling — rated current: 380 A at 300 V (150 kW single cabinet) for a 40 通道 load at 0.1, with process window, settings and accep
-- h1：battery formation rectifier: rated current
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1360-8664.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/guide/guide-cu-4661-2820.html
-- title（42）：60 V 50 A smart rectifier for electrolysis
-- description（103）：60 V 50 A smart rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 50 A smart rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4661-2820.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：852；图片：3
-
-## /news/guide/guide-ec-4638-1319.html
-- title（50）：48 V 50 A smart rectifier for wastewater treatment
-- description（111）：48 V 50 A smart rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 50 A smart rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4638-1319.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：843；图片：3
-
-## /news/guide/guide-alu-0975-8112.html
-- title（40）：Al smelting rectifier: current stability
-- description（150）：aluminium smelting — current stability: 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with process window, se
-- h1：Al smelting rectifier: current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-0975-8112.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/guide/guide-anodizing-3793-3397.html
-- title（55）：10000 A 22 V SCR phase-control for profile anodising #4
-- description（120）：aluminium profile anodising: 10000 A 22 V SCR phase-control for profile anodising #4. 2,600 A at 18 V DC (50 kW cabinet)
-- h1：10000 A 22 V SCR phase-control for profile anodising #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3793-3397.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/guide/guide-pcb-5575-8804.html
-- title（53）：12 V 200 A stabilised rectifier for PCB manufacturing
-- description（114）：12 V 200 A stabilised rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 200 A stabilised rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-5575-8804.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/guide/guide-battery-2561-4726.html
-- title（55）：300 A 300 V SCR phase-control for machine excitation #3
-- description（122）：motor and generator excitation: 300 A 300 V SCR phase-control for machine excitation #3. 110 A at 300 V DC (30 kW cabinet)
-- h1：300 A 300 V SCR phase-control for machine excitation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2561-4726.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/guide/guide-anodizing-3021-1190.html
-- title（60）：3000 A 20 V high-frequency switching for colour anodising #2
-- description（141）：electrolytic colouring: 3000 A 20 V high-frequency switching for colour anodising #2. 64 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：3000 A 20 V high-frequency switching for colour anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3021-1190.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-pcb-1210-8664.html
-- title（61）：PCB plating rectifier: rated current - Rectifier Power Supply
-- description（150）：PCB copper plating — rated current: 4,000 A at 18 V (75 kW single cabinet) for a 1130 dm² load at 3.5, with process window, settings and acceptance cr
-- h1：PCB plating rectifier: rated current
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1210-8664.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/guide/guide-battery-3597-7635.html
-- title（51）：10000 A 30 V IGBT water-cooled for rare-earth EW #7
-- description（141）：rare-earth electrolysis: 10000 A 30 V IGBT water-cooled for rare-earth EW #7. 380 A at 300 V DC (150 kW cabinet), sized at 20–60 kA per cell.
-- h1：10000 A 30 V IGBT water-cooled for rare-earth EW #7
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3597-7635.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/guide/guide-foil-3749-5652.html
-- title（49）：20000 A 15 V IGBT water-cooled for copper foil #2
-- description（139）：copper foil electrodeposition: 20000 A 15 V IGBT water-cooled for copper foil #2. 11,700 A at 6 V DC (75 kW cabinet), sized at 30–50 A/dm².
-- h1：20000 A 15 V IGBT water-cooled for copper foil #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3749-5652.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/guide/guide-ec-4476-6512.html
-- title（61）：72 V 800 A high-power rectifier for electrochemical synthesis
-- description（122）：72 V 800 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 800 A high-power rectifier for electrochemical synthesis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-4476-6512.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：843；图片：3
-
-## /news/guide/guide-plating-3863-2177.html
-- title（56）：4000 A 24 V SCR phase-control for aluminium foil etching
-- description（140）：aluminium foil etching: 4000 A 24 V SCR phase-control for aluminium foil etching. 35,600 A at 12 V DC (500 kW cabinet), sized at 5–20 A/dm².
-- h1：4000 A 24 V SCR phase-control for aluminium foil etching
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3863-2177.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/guide/guide-ec-5521-9810.html
-- title（53）：220 V 50 A modular rectifier for wastewater treatment
-- description（114）：220 V 50 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 50 A modular rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5521-9810.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：845；图片：3
-
-## /news/guide/guide-chlor-2413-7362.html
-- title（61）：20000 A 400 V SCR phase-control for chlor-alkali electrolysis
-- description（130）：chlor-alkali electrolysis: 20000 A 400 V SCR phase-control for chlor-alkali electrolysis. 13,500 A at 400 V DC (1000 kW x 6 units)
-- h1：20000 A 400 V SCR phase-control for chlor-alkali electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2413-7362.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/guide/guide-anodizing-1744-6162.html
-- title（49）：anodising rectifier: control interface (retrofit)
-- description（150）：aluminium anodising — control interface (legacy rectifier retrofit): 1,300 A at 18 V (30 kW single cabinet) for a 878 dm² load at 1.5, with process wi
-- h1：anodising rectifier: control interface (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1744-6162.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-anodizing-1275-8112.html
-- title（38）：anodising rectifier: current stability
-- description（150）：aluminium anodising — current stability: 1,000 A at 18 V (20 kW single cabinet) for a 675 dm² load at 1.5, with process window, settings and acceptanc
-- h1：anodising rectifier: current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1275-8112.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/guide/guide-ec-3515-5870.html
-- title（51）：2000 A 60 V IGBT water-cooled for hard anodising #3
-- description（127）：hard anodising: 2000 A 60 V IGBT water-cooled for hard anodising #3. 8,500 A at 60 V DC (500 kW cabinet), sized at 2–3.5 A/dm².
-- h1：2000 A 60 V IGBT water-cooled for hard anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3515-5870.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/guide/guide-battery-2619-9116.html
-- title（46）：500 A 100 V SCR phase-control for pack testing
-- description（144）：battery pack testing: 500 A 100 V SCR phase-control for pack testing. 270 A at 300 V DC (100 kW cabinet), sized at 0.5–2 C charge and discharge.
-- h1：500 A 100 V SCR phase-control for pack testing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2619-9116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/guide/guide-cu-1045-1833.html
-- title（44）：Cu/Zn electrowinning rectifier: shared tanks
-- description（150）：copper and zinc electrowinning — shared tanks: 48,800 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) for a 155 m² load at 315.0, with process
-- h1：Cu/Zn electrowinning rectifier: shared tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1045-1833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/guide/guide-chlor-6211-471.html
-- title（47）：15 V 3,000 A plating rectifier for chlor-alkali
-- description（108）：15 V 3,000 A plating rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 3,000 A plating rectifier for chlor-alkali
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-6211-471.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：846；图片：3
-
-## /news/guide/guide-battery-2476-1480.html
-- title（58）：20 A 1000 V high-frequency switching for laser supplies #4
-- description（136）：laser power supply: 20 A 1000 V high-frequency switching for laser supplies #4. 210 A at 300 V DC (75 kW cabinet), sized at 5–60 A pump.
-- h1：20 A 1000 V high-frequency switching for laser supplies #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2476-1480.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-anodizing-3026-6044.html
-- title（53）：3000 A 20 V IGBT water-cooled for colour anodising #2
-- description（135）：electrolytic colouring: 3000 A 20 V IGBT water-cooled for colour anodising #2. 180 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：3000 A 20 V IGBT water-cooled for colour anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3026-6044.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-battery-3582-7635.html
-- title（58）：10000 A 30 V IGBT water-cooled for rare-earth electrolysis
-- description（147）：rare-earth electrolysis: 10000 A 30 V IGBT water-cooled for rare-earth electrolysis. 190 A at 300 V DC (75 kW cabinet), sized at 20–60 kA per cell.
-- h1：10000 A 30 V IGBT water-cooled for rare-earth electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3582-7635.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/guide/guide-cu-3090-1804.html
-- title（58）：8000 A 300 V IGBT water-cooled for copper EW: sizing notes
-- description（123）：copper electrowinning: 8000 A 300 V IGBT water-cooled for copper EW: sizing notes. 34,600 A at 200 V DC (1000 kW x 7 units)
-- h1：8000 A 300 V IGBT water-cooled for copper EW: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3090-1804.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/guide/guide-battery-3380-2268.html
-- title（61）：200 A 220 V high-frequency switching for station DC panels #8
-- description（149）：station DC panels: 200 A 220 V high-frequency switching for station DC panels #8. 260 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C
-- h1：200 A 220 V high-frequency switching for station DC panels #8
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3380-2268.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：965；图片：3
-
-## /news/guide/guide-anodizing-3034-7466.html
-- title（58）：2000 A 24 V IGBT water-cooled for colour anodising: sizing
-- description（121）：electrolytic colouring: 2000 A 24 V IGBT water-cooled for colour anodising: sizing notes. 350 A at 18 V DC (5 kW cabinet)
-- h1：2000 A 24 V IGBT water-cooled for colour anodising: sizing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3034-7466.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/guide/guide-battery-4282-9577.html
-- title（52）：72 V 300 A thyristor rectifier for charging stations
-- description（113）：72 V 300 A thyristor rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 300 A thyristor rectifier for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4282-9577.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/guide/guide-battery-2772-6210.html
-- title（58）：80 A 250 V modular for electrodialysis: rating and reserve
-- description（137）：electrodialysis: 80 A 250 V modular for electrodialysis: rating and reserve. 160 A at 300 V DC (50 kW cabinet), sized at 100–800 A stack.
-- h1：80 A 250 V modular for electrodialysis: rating and reserve
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2772-6210.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/guide/guide-battery-5563-7506.html
-- title（44）：12 V 30 A stabilised rectifier for DC panels
-- description（105）：12 V 30 A stabilised rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 30 A stabilised rectifier for DC panels
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5563-7506.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：870；图片：3
-
-## /news/guide/guide-battery-5031-9944.html
-- title（49）：48 V 200 A air-cooled rectifier for photovoltaics
-- description（110）：48 V 200 A air-cooled rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 200 A air-cooled rectifier for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5031-9944.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/guide/guide-ec-5969-506.html
-- title（58）：6 V 2,000 A electrolysis rectifier for cathodic protection
-- description（119）：6 V 2,000 A electrolysis rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
-- h1：6 V 2,000 A electrolysis rectifier for cathodic protection
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5969-506.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
-
-## /news/guide/guide-chlor-4852-8872.html
-- title（52）：24 V 5,000 A water-cooled rectifier for chlor-alkali
-- description（113）：24 V 5,000 A water-cooled rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 5,000 A water-cooled rectifier for chlor-alkali
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-4852-8872.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：847；图片：3
-
-## /news/guide/guide-battery-1370-9447.html
-- title（52）：battery formation rectifier: pulse number and ripple
-- description（149）：battery formation and cycling — pulse number and ripple: 210 A at 300 V (75 kW single cabinet) for a 38 通道 load at 0.1, with process window, settings
-- h1：battery formation rectifier: pulse number and ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-1370-9447.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
-
-## /news/guide/guide-foil-6070-6444.html
-- title（60）：48 V 500 A electrolysis rectifier for copper foil production
-- description（121）：48 V 500 A electrolysis rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 500 A electrolysis rectifier for copper foil production
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-6070-6444.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/guide/guide-battery-6759-4881.html
-- title（58）：2,000V 80A high-voltage rectifier - Rectifier Power Supply
-- description（94）：2,000V 80A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
-- h1：2,000V 80A high-voltage rectifier
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6759-4881.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：844；图片：3
-
-## /news/guide/guide-pcb-5933-9706.html
-- title（49）：220 V 30 A pulsed rectifier for PCB manufacturing
-- description（110）：220 V 30 A pulsed rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 30 A pulsed rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-5933-9706.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/guide/guide-battery-3368-4790.html
-- title（55）：150 A 400 V IGBT water-cooled for resistance heating #6
-- description（140）：resistance heating: 150 A 400 V IGBT water-cooled for resistance heating #6. 100 A at 300 V DC (30 kW cabinet), sized at 500–5,000 A heater.
-- h1：150 A 400 V IGBT water-cooled for resistance heating #6
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3368-4790.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/guide/guide-chlor-1065-4677.html
-- title（38）：chlor-alkali rectifier: output voltage
-- description（149）：chlor-alkali electrolysis — output voltage: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window,
-- h1：chlor-alkali rectifier: output voltage
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1065-4677.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/guide/guide-pcb-5539-1919.html
-- title（50）：380 V 30 A modular rectifier for PCB manufacturing
-- description（111）：380 V 30 A modular rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 30 A modular rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-5539-1919.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/guide/guide-plating-6453-8162.html
-- title（40）：72 V 10 A battery charger for laboratory
-- description（101）：72 V 10 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 10 A battery charger for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6453-8162.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：842；图片：3
-
-## /news/guide/page-46.html
-- title（42）：Selection Guides - page 46 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 46, newest first. 1922 articles with parameter tables, worked examples and a
-- h1：Selection Guides — page 46
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/page-46.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2133；图片：3
-
-## /news/guide/guide-pcb-1969-7593.html
-- title（54）：800 A 18 V high-frequency switching for PCB plating #3
-- description（150）：PCB plating: 800 A 18 V high-frequency switching for PCB plating #3. 1,300 A at 18 V DC (30 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole
-- h1：800 A 18 V high-frequency switching for PCB plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1969-7593.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/guide/guide-h2-2932-1317.html
-- title（55）：4000 A 75 V IGBT water-cooled for hydrogen electrolysis
-- description（141）：hydrogen electrolysis: 4000 A 75 V IGBT water-cooled for hydrogen electrolysis. 6,000 A at 300 V DC (1000 kW x 2 units), sized at 2–10 kA/m².
-- h1：4000 A 75 V IGBT water-cooled for hydrogen electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2932-1317.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/guide/guide-alu-1460-1899.html
-- title（47）：Al smelting rectifier: rated current (retrofit)
-- description（150）：aluminium smelting — rated current (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8,
-- h1：Al smelting rectifier: rated current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1460-1899.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/guide/guide-plating-2959-5993.html
-- title（58）：3000 A 20 V pulse for electropolishing: rating and reserve
-- description（137）：electropolishing: 3000 A 20 V pulse for electropolishing: rating and reserve. 47,900 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V pulse for electropolishing: rating and reserve
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2959-5993.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/guide/guide-cu-3121-1402.html
-- title（59）：10000 A 200 V IGBT water-cooled for copper EW: sizing notes
-- description（125）：copper electrowinning: 10000 A 200 V IGBT water-cooled for copper EW: sizing notes. 52,600 A at 200 V DC (1000 kW x 11 units)
-- h1：10000 A 200 V IGBT water-cooled for copper EW: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3121-1402.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/guide/guide-cu-3174-9079.html
-- title（50）：8000 A 300 V IGBT water-cooled for manganese EW #4
-- description（142）：manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW #4. 23,200 A at 200 V DC (1000 kW x 5 units), sized at 350–450 A/m².
-- h1：8000 A 300 V IGBT water-cooled for manganese EW #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3174-9079.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/guide/guide-ec-3921-7033.html
-- title（45）：100 A 24 V modular for cathodic protection #3
-- description（150）：cathodic protection: 100 A 24 V modular for cathodic protection #3. 290 A at 60 V DC (20 kW cabinet), sized at 0.5–2 mA/cm² protection current density
-- h1：100 A 24 V modular for cathodic protection #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3921-7033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/guide/guide-cu-1015-4677.html
-- title（46）：Cu/Zn electrowinning rectifier: output voltage
-- description（150）：copper and zinc electrowinning — output voltage: 33,100 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) for a 105 m² load at 315.0, with process
-- h1：Cu/Zn electrowinning rectifier: output voltage
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1015-4677.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/guide/guide-anodizing-2294-6255.html
-- title（53）：1000 A 30 V high-frequency switching (2,000 A / 18 V)
-- description（144）：small-part anodising: 1000 A 30 V high-frequency switching for small-part anodising #5. 190 A at 18 V DC (5 kW cabinet), sized at 1.0–1.5 A/dm².
-- h1：1000 A 30 V high-frequency switching (2,000 A / 18 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2294-6255.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/guide/guide-ec-2905-8752.html
-- title（58）：200 A 48 V pulse for electrocoagulation wastewater: sizing
-- description（132）：electrocoagulation wastewater: 200 A 48 V pulse for electrocoagulation wastewater: sizing notes. 7,700 A at 60 V DC (500 kW cabinet)
-- h1：200 A 48 V pulse for electrocoagulation wastewater: sizing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2905-8752.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
-
-## /news/guide/guide-battery-3406-8017.html
-- title（55）：100 A 220 V modular for station DC panels: sizing notes
-- description（150）：station DC panels: 100 A 220 V modular for station DC panels: sizing notes. 300 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：100 A 220 V modular for station DC panels: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3406-8017.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：959；图片：3
-
-## /news/guide/guide-battery-5379-3936.html
-- title（48）：12 V 300 A modular rectifier for electrodialysis
-- description（109）：12 V 300 A modular rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 300 A modular rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5379-3936.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
-
-## /news/guide/guide-anodizing-2281-1095.html
-- title（54）：1000 A 30 V SCR phase-control for small-part anodising
-- description（137）：small-part anodising: 1000 A 30 V SCR phase-control for small-part anodising. 2,600 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
-- h1：1000 A 30 V SCR phase-control for small-part anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-2281-1095.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/guide/guide-plating-4456-3171.html
-- title（52）：60 V 2,000 A high-power rectifier for electroplating
-- description（113）：60 V 2,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 2,000 A high-power rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4456-3171.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：850；图片：3
-
-## /news/guide/guide-plating-4882-1235.html
-- title（53）：48 V 2,000 A water-cooled rectifier for metal surface
-- description（124）：48 V 2,000 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 2,000 A water-cooled rectifier for metal surface
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-4882-1235.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/guide/guide-ec-6721-2633.html
-- title（59）：1,500 V 30 A high-voltage rectifier for cathodic protection
-- description（120）：1,500 V 30 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
-- h1：1,500 V 30 A high-voltage rectifier for cathodic protection
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6721-2633.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：851；图片：3
-
-## /news/guide/guide-plating-2076-7586.html
-- title（52）：5000 A 6 V SCR phase-control for hardware plating #3
-- description（150）：hardware plating: 5000 A 6 V SCR phase-control for hardware plating #3. 5,600 A at 12 V DC (75 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chr
-- h1：5000 A 6 V SCR phase-control for hardware plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2076-7586.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：959；图片：3
-
-## /news/guide/guide-chlor-1572-6918.html
-- title（52）：chlor-alkali rectifier: current stability (retrofit)
-- description（150）：chlor-alkali electrolysis — current stability (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load
-- h1：chlor-alkali rectifier: current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1572-6918.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/guide/guide-battery-4491-213.html
-- title（52）：72 V 1,500 A high-power rectifier for graphitisation
-- description（113）：72 V 1,500 A high-power rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 1,500 A high-power rectifier for graphitisation
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4491-213.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/guide/guide-anodizing-3027-2739.html
-- title（53）：3000 A 20 V SCR phase-control for colour anodising #5
-- description（135）：electrolytic colouring: 3000 A 20 V SCR phase-control for colour anodising #5. 200 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：3000 A 20 V SCR phase-control for colour anodising #5
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3027-2739.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/guide/guide-alu-0990-4195.html
-- title（40）：Al smelting rectifier: control interface
-- description（150）：aluminium smelting — control interface: 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process window, se
-- h1：Al smelting rectifier: control interface
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-0990-4195.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/guide/guide-battery-3622-3175.html
-- title（57）：80 A 800 V high-frequency switching for plasma systems #5
-- description（141）：plasma applications: 80 A 800 V high-frequency switching for plasma systems #5. 110 A at 300 V DC (30 kW cabinet), sized at 1–20 A discharge.
-- h1：80 A 800 V high-frequency switching for plasma systems #5
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3622-3175.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/guide/guide-battery-3500-1198.html
-- title（57）：30000 A 60 V IGBT water-cooled for graphitisation furnace
-- description（147）：graphitisation furnace: 30000 A 60 V IGBT water-cooled for graphitisation furnace. 320 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
-- h1：30000 A 60 V IGBT water-cooled for graphitisation furnace
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3500-1198.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/guide/guide-pcb-1680-1899.html
-- title（47）：PCB plating rectifier: rated current (retrofit)
-- description（150）：PCB copper plating — rated current (legacy rectifier retrofit): 4,800 A at 18 V (100 kW single cabinet) for a 1360 dm² load at 3.5, with process windo
-- h1：PCB plating rectifier: rated current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1680-1899.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/guide/guide-plating-6905-230.html
-- title（39）：110 V 300 A DC rectifier for laboratory
-- description（100）：110 V 300 A DC rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 300 A DC rectifier for laboratory
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6905-230.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：837；图片：3
-
-## /news/guide/guide-battery-5073-3207.html
-- title（49）：72 V 150 A air-cooled rectifier for cable testing
-- description（110）：72 V 150 A air-cooled rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 150 A air-cooled rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5073-3207.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/guide/guide-plating-3864-8984.html
-- title（60）：4000 A 24 V IGBT water-cooled for foil etching: sizing notes
-- description（122）：aluminium foil etching: 4000 A 24 V IGBT water-cooled for foil etching: sizing notes. 36,100 A at 12 V DC (500 kW cabinet)
-- h1：4000 A 24 V IGBT water-cooled for foil etching: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3864-8984.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/guide/guide-battery-3363-8005.html
-- title（55）：150 A 400 V SCR phase-control for resistance heating #4
-- description（141）：resistance heating: 150 A 400 V SCR phase-control for resistance heating #4. 340 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
-- h1：150 A 400 V SCR phase-control for resistance heating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3363-8005.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-battery-5748-3278.html
-- title（49）：380 V 150 A stabilised rectifier for rail transit
-- description（110）：380 V 150 A stabilised rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 150 A stabilised rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5748-3278.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：860；图片：3
-
-## /news/guide/guide-plating-2998-4844.html
-- title（57）：1000 A 24 V high-frequency switching for electropolishing
-- description（135）：electropolishing: 1000 A 24 V high-frequency switching for electropolishing. 6,800 A at 12 V DC (100 kW cabinet), sized at 15–40 A/dm².
-- h1：1000 A 24 V high-frequency switching for electropolishing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2998-4844.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：902；图片：3
-
-## /news/guide/guide-battery-2410-6066.html
-- title（51）：150 A 30 V SCR phase-control for xenon UV curing #2
-- description（131）：xenon and UV curing: 150 A 30 V SCR phase-control for xenon UV curing #2. 250 A at 300 V DC (75 kW cabinet), sized at 20–150 A arc.
-- h1：150 A 30 V SCR phase-control for xenon UV curing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2410-6066.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/guide/guide-battery-2158-6683.html
-- title（52）：4000 A 36 V SCR phase-control for crystal growing #4
-- description（120）：single-crystal furnace heating: 4000 A 36 V SCR phase-control for crystal growing #4. 270 A at 300 V DC (100 kW cabinet)
-- h1：4000 A 36 V SCR phase-control for crystal growing #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2158-6683.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/guide/guide-anodizing-6023-6494.html
-- title（53）：24V 800A electrolysis rectifier for aluminium profile
-- description（124）：24V 800A electrolysis rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：24V 800A electrolysis rectifier for aluminium profile
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-6023-6494.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：847；图片：3
-
-## /news/guide/guide-pcb-1973-7696.html
-- title（52）：800 A 18 V pulse for PCB plating: rating and reserve
-- description（149）：PCB plating: 800 A 18 V pulse for PCB plating: rating and reserve. 1,800 A at 18 V DC (30 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole.
-- h1：800 A 18 V pulse for PCB plating: rating and reserve
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1973-7696.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/guide/guide-h2-2928-1317.html
-- title（56）：4000 A 75 V IGBT water-cooled for hydrogen: sizing notes
-- description（120）：hydrogen electrolysis: 4000 A 75 V IGBT water-cooled for hydrogen: sizing notes. 6,000 A at 300 V DC (1000 kW x 2 units)
-- h1：4000 A 75 V IGBT water-cooled for hydrogen: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2928-1317.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/guide/guide-battery-4983-6742.html
-- title（52）：24 V 30 A air-cooled rectifier for charging stations
-- description（113）：24 V 30 A air-cooled rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 30 A air-cooled rectifier for charging stations
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4983-6742.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：865；图片：3
-
-## /news/guide/guide-ec-2505-3811.html
-- title（58）：800 A 24 V modular for electro-catalytic oxidation: sizing
-- description（130）：electro-catalytic oxidation: 800 A 24 V modular for electro-catalytic oxidation: sizing notes. 2,300 A at 60 V DC (150 kW cabinet)
-- h1：800 A 24 V modular for electro-catalytic oxidation: sizing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2505-3811.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
-
-## /news/guide/guide-anodizing-5214-6893.html
-- title（46）：36 V 150 A three-phase rectifier for anodising
-- description（107）：36 V 150 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 150 A three-phase rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-5214-6893.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：845；图片：3
-
-## /news/guide/guide-battery-2325-4851.html
-- title（55）：50 A 600 V IGBT water-cooled for micro-arc oxidation #4
-- description（134）：micro-arc oxidation: 50 A 600 V IGBT water-cooled for micro-arc oxidation #4. 340 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
-- h1：50 A 600 V IGBT water-cooled for micro-arc oxidation #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2325-4851.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/guide/guide-anodizing-3843-3541.html
-- title（61）：5000 A 24 V high-frequency switching for profile anodising #4
-- description（126）：aluminium profile anodising: 5000 A 24 V high-frequency switching for profile anodising #4. 1,700 A at 18 V DC (30 kW cabinet)
-- h1：5000 A 24 V high-frequency switching for profile anodising #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3843-3541.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/guide/guide-alu-1898-1266.html
-- title（53）：Al smelting rectifier: control interface (multi-tank)
-- description（150）：aluminium smelting — control interface (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0
-- h1：Al smelting rectifier: control interface (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-alu-1898-1266.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/guide/guide-battery-2542-4233.html
-- title（59）：500 A 200 V high-frequency switching for machine excitation
-- description（126）：motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation. 170 A at 300 V DC (50 kW cabinet)
-- h1：500 A 200 V high-frequency switching for machine excitation
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2542-4233.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/guide/guide-chlor-2433-8318.html
-- title（51）：16000 A 500 V SCR phase-control for chlor-alkali #4
-- description（120）：chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali #4. 13,500 A at 400 V DC (1000 kW x 6 units)
-- h1：16000 A 500 V SCR phase-control for chlor-alkali #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2433-8318.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/guide/guide-plating-2365-8700.html
-- title（54）：1500 A 15 V pulse for hypochlorite: rating and reserve
-- description（123）：sodium hypochlorite generation: 1500 A 15 V pulse for hypochlorite: rating and reserve. 7,800 A at 12 V DC (100 kW cabinet)
-- h1：1500 A 15 V pulse for hypochlorite: rating and reserve
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2365-8700.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/guide/guide-plating-3334-5742.html
-- title（55）：1000 A 15 V pulse for zinc-nickel plating: sizing notes
-- description（133）：zinc-nickel plating: 1000 A 15 V pulse for zinc-nickel plating: sizing notes. 2,300 A at 12 V DC (30 kW cabinet), sized at 1–4 A/dm².
-- h1：1000 A 15 V pulse for zinc-nickel plating: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3334-5742.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/guide/guide-battery-5884-4030.html
-- title（45）：72 V 100 A pulsed rectifier for photovoltaics
-- description（106）：72 V 100 A pulsed rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 100 A pulsed rectifier for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5884-4030.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/guide/guide-battery-6232-5845.html
-- title（58）：24 V 1,500 A plating rectifier for electrophoretic coating
-- description（119）：24 V 1,500 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 1,500 A plating rectifier for electrophoretic coating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6232-5845.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/guide/guide-battery-3390-6318.html
-- title（61）：200 A 110 V modular for station DC panels: rating and reserve
-- description（149）：station DC panels: 200 A 110 V modular for station DC panels: rating and reserve. 390 A at 300 V DC (150 kW cabinet), sized at 0.1 C equalise, 0.01 C
-- h1：200 A 110 V modular for station DC panels: rating and reserve
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3390-6318.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：967；图片：3
-
-## /news/guide/guide-battery-3484-3625.html
-- title（59）：25000 A 80 V IGBT water-cooled for graphitising furnaces #6
-- description（148）：graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #6. 110 A at 300 V DC (30 kW cabinet), sized at 500–5,000 A heater.
-- h1：25000 A 80 V IGBT water-cooled for graphitising furnaces #6
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3484-3625.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/guide/guide-plating-6262-2098.html
-- title（56）：48 V 500 A plating rectifier for metal surface finishing
-- description（117）：48 V 500 A plating rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 500 A plating rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6262-2098.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/guide/guide-plating-2201-537.html
-- title（53）：1200 A 15 V IGBT water-cooled for plating on plastics
-- description（150）：plating on plastics: 1200 A 15 V IGBT water-cooled for plating on plastics. 310 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm²
-- h1：1200 A 15 V IGBT water-cooled for plating on plastics
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2201-537.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：963；图片：3
-
-## /news/guide/guide-battery-4259-2295.html
-- title（47）：60 V 100 A thyristor rectifier for rail transit
-- description（108）：60 V 100 A thyristor rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 100 A thyristor rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4259-2295.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：861；图片：3
-
-## /news/guide/guide-cu-3197-6823.html
-- title（54）：6000 A 250 V SCR phase-control for nickel-cobalt EW #3
-- description（130）：nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #3. 14,800 A at 200 V DC (1000 kW x 3 units)
-- h1：6000 A 250 V SCR phase-control for nickel-cobalt EW #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3197-6823.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/guide/guide-battery-2632-5975.html
-- title（53）：50 A 600 V SCR phase-control for battery pack testing
-- description（150）：battery pack testing: 50 A 600 V SCR phase-control for battery pack testing. 140 A at 300 V DC (50 kW cabinet), sized at 0.5–2 C charge and discharge.
-- h1：50 A 600 V SCR phase-control for battery pack testing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2632-5975.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/guide/guide-battery-2543-4233.html
-- title（62）：500 A 200 V high-frequency switching for machine excitation #2
-- description（129）：motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #2. 180 A at 300 V DC (50 kW cabinet)
-- h1：500 A 200 V high-frequency switching for machine excitation #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2543-4233.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/guide/guide-battery-5927-1353.html
-- title（45）：110 V 500 A pulsed rectifier for rail transit
-- description（106）：110 V 500 A pulsed rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 500 A pulsed rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5927-1353.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
-
-## /news/guide/page-11.html
-- title（42）：Selection Guides - page 11 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 11, newest first. 1922 articles with parameter tables, worked examples and a
-- h1：Selection Guides — page 11
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/page-11.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1625；图片：3
-
-## /news/guide/guide-ec-2878-6354.html
-- title（53）：500 A 24 V pulse for electrocoagulation: sizing notes
-- description（121）：electrocoagulation wastewater: 500 A 24 V pulse for electrocoagulation: sizing notes. 5,700 A at 60 V DC (300 kW cabinet)
-- h1：500 A 24 V pulse for electrocoagulation: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-2878-6354.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
-
-## /news/guide/guide-plating-2245-3955.html
-- title（60）：100 A 30 V modular for laboratory electrolysis: sizing notes
-- description（122）：laboratory electrolysis: 100 A 30 V modular for laboratory electrolysis: sizing notes. 8,900 A at 12 V DC (100 kW cabinet)
-- h1：100 A 30 V modular for laboratory electrolysis: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2245-3955.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/guide/guide-foil-3211-686.html
-- title（61）：500 A 15 V IGBT water-cooled for electroforming: sizing notes
-- description（134）：electroforming: 500 A 15 V IGBT water-cooled for electroforming: sizing notes. 2,300 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
-- h1：500 A 15 V IGBT water-cooled for electroforming: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3211-686.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/guide/guide-plating-6331-4520.html
-- title（58）：72 V 3,000 A plating rectifier for metal surface finishing
-- description（119）：72 V 3,000 A plating rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 3,000 A plating rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-6331-4520.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/guide/guide-plating-2259-4571.html
-- title（55）：50 A 60 V high-frequency switching for lab electrolysis
-- description（144）：laboratory electrolysis: 50 A 60 V high-frequency switching for lab electrolysis. 11,500 A at 12 V DC (150 kW cabinet), sized at 0.1–100 mA/cm².
-- h1：50 A 60 V high-frequency switching for lab electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2259-4571.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/guide/guide-chlor-2429-8318.html
-- title（51）：16000 A 500 V SCR phase-control for chlor-alkali #3
-- description（120）：chlor-alkali electrolysis: 16000 A 500 V SCR phase-control for chlor-alkali #3. 13,500 A at 400 V DC (1000 kW x 6 units)
-- h1：16000 A 500 V SCR phase-control for chlor-alkali #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2429-8318.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/guide/guide-foil-3244-3882.html
-- title（50）：300 A 12 V SCR phase-control for electroforming #3
-- description（120）：electroforming: 300 A 12 V SCR phase-control for electroforming #3. 650 A at 6 V DC (5 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V SCR phase-control for electroforming #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-3244-3882.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/guide/page-40.html
-- title（42）：Selection Guides - page 40 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 40, newest first. 1922 articles with parameter tables, worked examples and a
-- h1：Selection Guides — page 40
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/page-40.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1933；图片：3
-
-## /news/guide/guide-battery-3357-4790.html
-- title（55）：150 A 400 V IGBT water-cooled for resistance heating #2
-- description（141）：resistance heating: 150 A 400 V IGBT water-cooled for resistance heating #2. 260 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
-- h1：150 A 400 V IGBT water-cooled for resistance heating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3357-4790.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-battery-3651-408.html
-- title（52）：100 A 48 V SCR phase-control for battery charging #5
-- description（126）：battery charging: 100 A 48 V SCR phase-control for battery charging #5. 180 A at 300 V DC (50 kW cabinet), sized at 0.1–0.3 C.
-- h1：100 A 48 V SCR phase-control for battery charging #5
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3651-408.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/guide/guide-battery-4622-3363.html
-- title（43）：36 V 150 A smart rectifier for rail transit
-- description（104）：36 V 150 A smart rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 150 A smart rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4622-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：859；图片：3
-
-## /news/guide/guide-plating-2249-9096.html
-- title（59）：100 A 30 V high-frequency switching for lab electrolysis #3
-- description（121）：laboratory electrolysis: 100 A 30 V high-frequency switching for lab electrolysis #3. 9,700 A at 12 V DC (150 kW cabinet)
-- h1：100 A 30 V high-frequency switching for lab electrolysis #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2249-9096.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/guide/guide-battery-3501-1198.html
-- title（56）：30000 A 60 V IGBT water-cooled for graphitising furnaces
-- description（146）：graphitisation furnace: 30000 A 60 V IGBT water-cooled for graphitising furnaces. 330 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
-- h1：30000 A 60 V IGBT water-cooled for graphitising furnaces
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3501-1198.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/guide/guide-plating-5801-8099.html
-- title（55）：24 V 200 A pulsed rectifier for metal surface finishing
-- description（116）：24 V 200 A pulsed rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 200 A pulsed rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5801-8099.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/guide/guide-chlor-1095-1833.html
-- title（61）：chlor-alkali rectifier: shared tanks - Rectifier Power Supply
-- description（150）：chlor-alkali electrolysis — shared tanks: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, se
-- h1：chlor-alkali rectifier: shared tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-1095-1833.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/guide/page-27.html
-- title（42）：Selection Guides - page 27 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 27, newest first. 1922 articles with parameter tables, worked examples and a
-- h1：Selection Guides — page 27
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/page-27.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1796；图片：3
-
-## /news/guide/guide-battery-4143-8464.html
-- title（53）：380 V 30 A high-frequency rectifier for cable testing
-- description（114）：380 V 30 A high-frequency rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 30 A high-frequency rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4143-8464.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/guide/guide-plating-5399-9568.html
-- title（47）：24 V 200 A modular rectifier for electroplating
-- description（108）：24 V 200 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 200 A modular rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-5399-9568.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：849；图片：3
-
-## /news/guide/guide-plating-3084-8540.html
-- title（52）：1000 A 12 V pulse for electrolytic stripping: rating
-- description（124）：electrolytic stripping: 1000 A 12 V pulse for electrolytic stripping: rating and reserve. 3,200 A at 12 V DC (50 kW cabinet)
-- h1：1000 A 12 V pulse for electrolytic stripping: rating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3084-8540.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/guide/guide-battery-6120-3279.html
-- title（52）：72 V 500 A electrolysis rectifier for heat treatment
-- description（113）：72 V 500 A electrolysis rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 500 A electrolysis rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-6120-3279.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/guide/guide-plating-3306-1474.html
-- title（48）：2000 A 18 V SCR phase-control for hard chrome #5
-- description（133）：hard chrome plating: 2000 A 18 V SCR phase-control for hard chrome #5. 127,000 A at 12 V DC (800 kW x 2 units), sized at 30–60 A/dm².
-- h1：2000 A 18 V SCR phase-control for hard chrome #5
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3306-1474.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/guide/guide-battery-2628-9116.html
-- title（49）：500 A 100 V SCR phase-control for pack testing #3
-- description（147）：battery pack testing: 500 A 100 V SCR phase-control for pack testing #3. 380 A at 300 V DC (150 kW cabinet), sized at 0.5–2 C charge and discharge.
-- h1：500 A 100 V SCR phase-control for pack testing #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2628-9116.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/guide/guide-battery-4232-2048.html
-- title（51）：48 V 50 A thyristor rectifier for battery formation
-- description（112）：48 V 50 A thyristor rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 50 A thyristor rectifier for battery formation
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4232-2048.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/guide/guide-plating-2986-8148.html
-- title（38）：2000 A 30 V pulse for electropolishing
-- description（118）：electropolishing: 2000 A 30 V pulse for electropolishing. 75,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
-- h1：2000 A 30 V pulse for electropolishing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2986-8148.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/guide/guide-cu-1913-6162.html
-- title（59）：Cu/Zn electrowinning rectifier: output voltage (multi-tank)
-- description（150）：copper and zinc electrowinning — output voltage (multi-tank parallel line): 47,600 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) for a 151 m
-- h1：Cu/Zn electrowinning rectifier: output voltage (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1913-6162.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/guide/guide-cu-4464-2033.html
-- title（50）：60 V 3,000 A high-power rectifier for electrolysis
-- description（111）：60 V 3,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 3,000 A high-power rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-4464-2033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：855；图片：3
-
-## /news/guide/guide-battery-5731-9983.html
-- title（49）：380 V 30 A stabilised rectifier for machine tools
-- description（110）：380 V 30 A stabilised rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 30 A stabilised rectifier for machine tools
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5731-9983.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
-
-## /news/guide/guide-plating-1644-7520.html
-- title（44）：plating rectifier: output voltage (retrofit)
-- description（150）：hardware electroplating — output voltage (legacy rectifier retrofit): 8,400 A at 12 V (100 kW single cabinet) for a 2088 dm² load at 4.0, with process
-- h1：plating rectifier: output voltage (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-1644-7520.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/guide/guide-battery-5193-9664.html
-- title（50）：24 V 200 A three-phase rectifier for photovoltaics
-- description（111）：24 V 200 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 200 A three-phase rectifier for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5193-9664.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：853；图片：3
-
-## /news/guide/guide-pcb-1235-9467.html
-- title（62）：PCB plating rectifier: cooling method - Rectifier Power Supply
-- description（150）：PCB copper plating — cooling method: 1,700 A at 18 V (30 kW single cabinet) for a 495 dm² load at 3.5, with process window, settings and acceptance cr
-- h1：PCB plating rectifier: cooling method
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-pcb-1235-9467.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/guide/guide-foil-1840-1899.html
-- title（47）：copper foil rectifier: rated current (retrofit)
-- description（150）：copper foil electrodeposition — rated current (legacy rectifier retrofit): 7,200 A at 6 V (50 kW single cabinet) for a 180 dm² load at 40.0, with proc
-- h1：copper foil rectifier: rated current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-foil-1840-1899.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/guide/guide-plating-3329-1078.html
-- title（53）：1000 A 15 V SCR phase-control for zinc-nickel plating
-- description（131）：zinc-nickel plating: 1000 A 15 V SCR phase-control for zinc-nickel plating. 1,800 A at 12 V DC (20 kW cabinet), sized at 1–4 A/dm².
-- h1：1000 A 15 V SCR phase-control for zinc-nickel plating
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3329-1078.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/guide/guide-battery-2568-7894.html
-- title（56）：800 A 110 V modular for machine excitation: sizing notes
-- description（123）：motor and generator excitation: 800 A 110 V modular for machine excitation: sizing notes. 200 A at 300 V DC (75 kW cabinet)
-- h1：800 A 110 V modular for machine excitation: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2568-7894.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/guide/guide-battery-3688-4126.html
-- title（58）：500 A 2 V high-frequency switching for battery charging #5
-- description（133）：battery charging: 500 A 2 V high-frequency switching for battery charging #5. 360 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
-- h1：500 A 2 V high-frequency switching for battery charging #5
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3688-4126.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/guide/guide-h2-6258-6939.html
-- title（54）：36 V 3,000 A plating rectifier for hydrogen production
-- description（115）：36 V 3,000 A plating rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
-- h1：36 V 3,000 A plating rectifier for hydrogen production
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-6258-6939.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：857；图片：3
-
-## /news/guide/guide-plating-3733-3079.html
-- title（61）：150 A 15 V IGBT water-cooled for diamond wheels: sizing notes
-- description（120）：diamond wheel plating: 150 A 15 V IGBT water-cooled for diamond wheels: sizing notes. 2,000 A at 12 V DC (30 kW cabinet)
-- h1：150 A 15 V IGBT water-cooled for diamond wheels: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3733-3079.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/guide/guide-cu-5529-9086.html
-- title（46）：220 V 200 A modular rectifier for electrolysis
-- description（107）：220 V 200 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 200 A modular rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5529-9086.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：854；图片：3
-
-## /news/guide/guide-plating-3282-8440.html
-- title（53）：3000 A 15 V pulse for hard chrome: rating and reserve
-- description（137）：hard chrome plating: 3000 A 15 V pulse for hard chrome: rating and reserve. 87,000 A at 12 V DC (500 kW x 2 units), sized at 30–60 A/dm².
-- h1：3000 A 15 V pulse for hard chrome: rating and reserve
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3282-8440.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/guide/guide-plating-3335-1078.html
-- title（56）：1000 A 15 V SCR phase-control for zinc-nickel plating #2
-- description（134）：zinc-nickel plating: 1000 A 15 V SCR phase-control for zinc-nickel plating #2. 2,400 A at 12 V DC (30 kW cabinet), sized at 1–4 A/dm².
-- h1：1000 A 15 V SCR phase-control for zinc-nickel plating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3335-1078.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/guide/guide-battery-4814-2566.html
-- title（59）：15 V 1,000 A water-cooled rectifier for rare earth smelting
-- description（120）：15 V 1,000 A water-cooled rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
-- h1：15 V 1,000 A water-cooled rectifier for rare earth smelting
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-4814-2566.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：856；图片：3
-
-## /news/guide/guide-battery-3587-251.html
-- title（58）：10000 A 30 V SCR phase-control for rare-earth electrolysis
-- description（147）：rare-earth electrolysis: 10000 A 30 V SCR phase-control for rare-earth electrolysis. 250 A at 300 V DC (75 kW cabinet), sized at 20–60 kA per cell.
-- h1：10000 A 30 V SCR phase-control for rare-earth electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3587-251.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/guide/guide-cu-3175-3317.html
-- title（47）：8000 A 300 V SCR phase-control for manganese EW
-- description（139）：manganese electrowinning: 8000 A 300 V SCR phase-control for manganese EW. 26,000 A at 200 V DC (1000 kW x 6 units), sized at 350–450 A/m².
-- h1：8000 A 300 V SCR phase-control for manganese EW
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-3175-3317.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/guide/guide-chlor-2415-5726.html
-- title（62）：20000 A 400 V IGBT water-cooled for chlor-alkali: sizing notes
-- description（131）：chlor-alkali electrolysis: 20000 A 400 V IGBT water-cooled for chlor-alkali: sizing notes. 13,500 A at 400 V DC (1000 kW x 6 units)
-- h1：20000 A 400 V IGBT water-cooled for chlor-alkali: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-chlor-2415-5726.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/guide/guide-battery-5100-9674.html
-- title（51）：110 V 200 A air-cooled rectifier for heat treatment
-- description（112）：110 V 200 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 200 A air-cooled rectifier for heat treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5100-9674.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/guide/guide-plating-2964-1190.html
-- title（60）：3000 A 20 V high-frequency switching for electropolishing #4
-- description（139）：electropolishing: 3000 A 20 V high-frequency switching for electropolishing #4. 53,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V high-frequency switching for electropolishing #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2964-1190.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/guide/guide-anodizing-3781-3672.html
-- title（62）：10000 A 22 V high-frequency switching for profile anodising #3
-- description（127）：aluminium profile anodising: 10000 A 22 V high-frequency switching for profile anodising #3. 1,900 A at 18 V DC (30 kW cabinet)
-- h1：10000 A 22 V high-frequency switching for profile anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-3781-3672.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/guide/guide-battery-3444-9277.html
-- title（55）：20 A 800 V pulse for vacuum coating: rating and reserve
-- description（137）：vacuum coating: 20 A 800 V pulse for vacuum coating: rating and reserve. 190 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
-- h1：20 A 800 V pulse for vacuum coating: rating and reserve
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3444-9277.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
+- 词数：1757；图片：51
+
+## /products/vacuum-coating/nh-vac2000-200ma.html
+- title（64）：NH-VAC2000-200mA 0.4 kW 2000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC2000-200mA 0.4 kW 2000 V / 0.2 A Vacuum Coating &amp; Beam: 0.4 kW, 2000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.4 kW 2000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1475；图片：6
+
+## /products/vacuum-coating/nh-vac1000-5000ma-2.html
+- title（63）：NH-VAC1000-5000mA-2 5 kW 1000 V / 5 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1000-5000mA-2 5 kW 1000 V / 5 A Vacuum Coating &amp; Beam: 5 kW, 1000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 1000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-5000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-5000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/vacuum-coating/nh-vac1500-20-5.html
+- title（49）：NH-VAC1500-20-5 1500 V 20 A ion plating rectifier
+- description（154）：NH-VAC1500-20-5 1500 V 20 A ion plating rectifier: 30.0 kW, 1500.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 20 A ion plating rectifier (NH-VAC1500-20-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/vacuum-coating/nh-vac600-40-4.html
+- title（56）：NH-VAC600-40-4 600 V 40 A magnetron sputtering rectifier
+- description（154）：NH-VAC600-40-4 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/vacuum-coating/nh-vac1500-200-2.html
+- title（64）：NH-VAC1500-200-2 300 kW 1500 V / 200 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC1500-200-2 300 kW 1500 V / 200 A Vacuum Coating &amp; Beam: 300 kW, 1500 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 1500 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/vacuum-coating/nh-vac20000-3000ma.html
+- title（64）：NH-VAC20000-3000mA 60 kW 20000 V / 3 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC20000-3000mA 60 kW 20000 V / 3 A Vacuum Coating &amp; Beam: 60 kW, 20000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 kW 20000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/vacuum-coating/nh-vac1000-1000ma-2.html
+- title（63）：NH-VAC1000-1000mA-2 1 kW 1000 V / 1 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1000-1000mA-2 1 kW 1000 V / 1 A Vacuum Coating &amp; Beam: 1 kW, 1000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1 kW 1000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-4.html
+- title（50）：NH-VAC48-200-4 48 V 200 A laser supplies rectifier
+- description（149）：NH-VAC48-200-4 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/vacuum-coating/nh-vac400-200.html
+- title（59）：NH-VAC400-200 80 kW 400 V / 200 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC400-200 80 kW 400 V / 200 A Vacuum Coating &amp; Beam: 80 kW, 400 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 400 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/vacuum-coating/nh-vac2000-3000ma-2.html
+- title（63）：NH-VAC2000-3000mA-2 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC2000-3000mA-2 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam: 6 kW, 2000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 2000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-3000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-3000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-2.html
+- title（56）：NH-VAC800-25-2 800 V 25 A magnetron sputtering rectifier
+- description（154）：NH-VAC800-25-2 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/vacuum-coating/nh-vac1500-10-2.html
+- title（61）：NH-VAC1500-10-2 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1500-10-2 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 1500 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/vacuum-coating/nh-vac1000-10-11.html
+- title（53）：NH-VAC1000-10-11 1000 V 10 A vacuum coating rectifier
+- description（152）：NH-VAC1000-10-11 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/nh-vac80000-0p1a.html
+- title（54）：NH-VAC80000-0.1A 80000 V 0.1 A electron guns rectifier
+- description（158）：NH-VAC80000-0.1A 80000 V 0.1 A electron guns rectifier: 8.0 kW, 80000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80000 V 0.1 A electron guns rectifier (NH-VAC80000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/vacuum-coating/nh-vac1000-0p5a.html
+- title（52）：NH-VAC1000-0.5A 1000 V 0.5 A electron guns rectifier
+- description（155）：NH-VAC1000-0.5A 1000 V 0.5 A electron guns rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.5 A electron guns rectifier (NH-VAC1000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/vacuum-coating/nh-vac400-200-4.html
+- title（58）：NH-VAC400-200-4 400 V 200 A magnetron sputtering rectifier
+- description（155）：NH-VAC400-200-4 400 V 200 A magnetron sputtering rectifier: 80.0 kW, 400.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 V 200 A magnetron sputtering rectifier (NH-VAC400-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-26.html
+- title（51）：NH-VAC800-80-26 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-26 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/vacuum-coating/nh-vac1000-10-16.html
+- title（53）：NH-VAC1000-10-16 1000 V 10 A vacuum coating rectifier
+- description（152）：NH-VAC1000-10-16 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/vacuum-coating/nh-vac80000-10.html
+- title（62）：NH-VAC80000-10 800 kW 80000 V / 10 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC80000-10 800 kW 80000 V / 10 A Vacuum Coating &amp; Beam: 800 kW, 80000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：800 kW 80000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/vacuum-coating/nh-vac10000-100ma.html
+- title（64）：NH-VAC10000-100mA 1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC10000-100mA 1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam: 1 kW, 10000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/vacuum-coating/nh-vac10000-50ma-2.html
+- title（57）：NH-VAC10000-50mA-2 0.5 kW 10000 V / 0.05 A Vacuum Coating
+- description（152）：NH-VAC10000-50mA-2 0.5 kW 10000 V / 0.05 A Vacuum Coating: 0.5 kW, 10000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.5 kW 10000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-50mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/vacuum-coating/nh-vac600-500-2.html
+- title（52）：NH-VAC600-500-2 600 V 500 A vacuum coating rectifier
+- description（158）：NH-VAC600-500-2 600 V 500 A vacuum coating rectifier: 300.0 kW, 600.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 500 A vacuum coating rectifier (NH-VAC600-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/vacuum-coating/nh-vac800-0p5a.html
+- title（45）：NH-VAC800-0.5A 800 V 0.5 A E-chucks rectifier
+- description（147）：NH-VAC800-0.5A 800 V 0.5 A E-chucks rectifier: 0.4 kW, 800.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 0.5 A E-chucks rectifier (NH-VAC800-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac72-20.html
+- title（40）：NH-VAC72-20 72 V 20 A E-chucks rectifier
+- description（143）：NH-VAC72-20 72 V 20 A E-chucks rectifier: 1.44 kW, 72.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 V 20 A E-chucks rectifier (NH-VAC72-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac72-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/vacuum-coating/nh-vac5000-20ma.html
+- title（64）：NH-VAC5000-20mA 0.1 kW 5000 V / 0.02 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC5000-20mA 0.1 kW 5000 V / 0.02 A Vacuum Coating &amp; Beam: 0.1 kW, 5000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.1 kW 5000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/vacuum-coating/nh-vac80-300-5.html
+- title（50）：NH-VAC80-300-5 80 V 300 A vacuum coating rectifier
+- description（154）：NH-VAC80-300-5 80 V 300 A vacuum coating rectifier: 24.0 kW, 80.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 300 A vacuum coating rectifier (NH-VAC80-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/vacuum-coating/nh-vac500-5a.html
+- title（41）：NH-VAC500-5A 500 V 5 A E-chucks rectifier
+- description（143）：NH-VAC500-5A 500 V 5 A E-chucks rectifier: 2.5 kW, 500.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 5 A E-chucks rectifier (NH-VAC500-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac500-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac50000-10.html
+- title（62）：NH-VAC50000-10 500 kW 50000 V / 10 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC50000-10 500 kW 50000 V / 10 A Vacuum Coating &amp; Beam: 500 kW, 50000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：500 kW 50000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac1000-200.html
+- title（62）：NH-VAC1000-200 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC1000-200 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam: 200 kW, 1000 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 kW 1000 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-16.html
+- title（51）：NH-VAC800-80-16 800 V 80 A plasma systems rectifier
+- description（149）：NH-VAC800-80-16 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/vacuum-coating/nh-vac80000-0p01a-2.html
+- title（59）：NH-VAC80000-0.01A-2 80000 V 0.01 A laser supplies rectifier
+- description（152）：NH-VAC80000-0.01A-2 80000 V 0.01 A laser supplies rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：80000 V 0.01 A laser supplies rectifier (NH-VAC80000-0.01A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p01a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/vacuum-coating/nh-vac600-40.html
+- title（54）：NH-VAC600-40 600 V 40 A magnetron sputtering rectifier
+- description（152）：NH-VAC600-40 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/vacuum-coating/nh-vac100-300-6.html
+- title（58）：NH-VAC100-300-6 100 V 300 A magnetron sputtering rectifier
+- description（155）：NH-VAC100-300-6 100 V 300 A magnetron sputtering rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 300 A magnetron sputtering rectifier (NH-VAC100-300-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/vacuum-coating/nh-vac50000-1a-2.html
+- title（53）：NH-VAC50000-1A-2 50000 V 1 A laser supplies rectifier
+- description（158）：NH-VAC50000-1A-2 50000 V 1 A laser supplies rectifier: 50.0 kW, 50000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 1 A laser supplies rectifier (NH-VAC50000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/vacuum-coating/nh-vac800-100-3.html
+- title（61）：NH-VAC800-100-3 80 kW 800 V / 100 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC800-100-3 80 kW 800 V / 100 A Vacuum Coating &amp; Beam: 80 kW, 800 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 800 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac400-800-2.html
+- title（62）：NH-VAC400-800-2 320 kW 400 V / 800 A Vacuum Coating &amp; Beam
+- description（162）：NH-VAC400-800-2 320 kW 400 V / 800 A Vacuum Coating &amp; Beam: 320 kW, 400 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：320 kW 400 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac150000-500ma-4.html
+- title（58）：NH-VAC150000-500mA-4 75 kW 150000 V / 0.5 A Vacuum Coating
+- description（152）：NH-VAC150000-500mA-4 75 kW 150000 V / 0.5 A Vacuum Coating: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：75 kW 150000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-500mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
+
+## /products/vacuum-coating/nh-vac1500-10-4.html
+- title（61）：NH-VAC1500-10-4 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam
+- description（160）：NH-VAC1500-10-4 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 1500 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-10-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/vacuum-coating/nh-vac100-20-2.html
+- title（58）：NH-VAC100-20-2 2 kW 100 V / 20 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC100-20-2 2 kW 100 V / 20 A Vacuum Coating &amp; Beam: 2 kW, 100 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 100 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/vacuum-coating/nh-vac10000-200ma.html
+- title（64）：NH-VAC10000-200mA 2 kW 10000 V / 0.2 A Vacuum Coating &amp; Beam
+- description（156）：NH-VAC10000-200mA 2 kW 10000 V / 0.2 A Vacuum Coating &amp; Beam: 2 kW, 10000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2 kW 10000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/vacuum-coating/nh-vac30000-5000ma.html
+- title（65）：NH-VAC30000-5000mA 150 kW 30000 V / 5 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC30000-5000mA 150 kW 30000 V / 5 A Vacuum Coating &amp; Beam: 150 kW, 30000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 30000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/vacuum-coating/nh-vac1000-1000ma.html
+- title（61）：NH-VAC1000-1000mA 1 kW 1000 V / 1 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC1000-1000mA 1 kW 1000 V / 1 A Vacuum Coating &amp; Beam: 1 kW, 1000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1 kW 1000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/vacuum-coating/nh-vac10000-0p2a.html
+- title（55）：NH-VAC10000-0.2A 10000 V 0.2 A laser supplies rectifier
+- description（151）：NH-VAC10000-0.2A 10000 V 0.2 A laser supplies rectifier: 2.0 kW, 10000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.2 A laser supplies rectifier (NH-VAC10000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/vacuum-coating/nh-vac1000-300.html
+- title（62）：NH-VAC1000-300 300 kW 1000 V / 300 A Vacuum Coating &amp; Beam
+- description（155）：NH-VAC1000-300 300 kW 1000 V / 300 A Vacuum Coating &amp; Beam: 300 kW, 1000 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 1000 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/vacuum-coating/nh-vac150000-500ma-5.html
+- title（58）：NH-VAC150000-500mA-5 75 kW 150000 V / 0.5 A Vacuum Coating
+- description（152）：NH-VAC150000-500mA-5 75 kW 150000 V / 0.5 A Vacuum Coating: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：75 kW 150000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-500mA-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/vacuum-coating/nh-vac1500-50ma-2.html
+- title（56）：NH-VAC1500-50mA-2 0.07 kW 1500 V / 0.05 A Vacuum Coating
+- description（158）：NH-VAC1500-50mA-2 0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam: 0.07 kW, 1500 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-50mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/vacuum-coating/nh-vac600-30-25.html
+- title（51）：NH-VAC600-30-25 600 V 30 A vacuum coating rectifier
+- description（149）：NH-VAC600-30-25 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/vacuum-coating/nh-vac150000-100ma.html
+- title（56）：NH-VAC150000-100mA 15 kW 150000 V / 0.1 A Vacuum Coating
+- description（157）：NH-VAC150000-100mA 15 kW 150000 V / 0.1 A Vacuum Coating &amp; Beam: 15 kW, 150000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：15 kW 150000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac150000-0p02a.html
+- title（59）：NH-VAC150000-0.02A 150000 V 0.02 A laser supplies rectifier
+- description（152）：NH-VAC150000-0.02A 150000 V 0.02 A laser supplies rectifier: 3.0 kW, 150000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
+- h1：150000 V 0.02 A laser supplies rectifier (NH-VAC150000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/vacuum-coating/nh-vac1000-10-19.html
+- title（53）：NH-VAC1000-10-19 1000 V 10 A vacuum coating rectifier
+- description（152）：NH-VAC1000-10-19 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/vacuum-coating/nh-vac1000-300-5.html
+- title（54）：NH-VAC1000-300-5 1000 V 300 A vacuum coating rectifier
+- description（153）：NH-VAC1000-300-5 1000 V 300 A vacuum coating rectifier: 300.0 kW, 1000.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 300 A vacuum coating rectifier (NH-VAC1000-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/vacuum-coating/nh-vac1000-0p02a-3.html
+- title（57）：NH-VAC1000-0.02A-3 1000 V 0.02 A laser supplies rectifier
+- description（149）：NH-VAC1000-0.02A-3 1000 V 0.02 A laser supplies rectifier: 0.02 kW, 1000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
+- h1：1000 V 0.02 A laser supplies rectifier (NH-VAC1000-0.02A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p02a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/vacuum-coating/nh-vac20000-0p5a.html
+- title（55）：NH-VAC20000-0.5A 20000 V 0.5 A laser supplies rectifier
+- description（152）：NH-VAC20000-0.5A 20000 V 0.5 A laser supplies rectifier: 10.0 kW, 20000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.5 A laser supplies rectifier (NH-VAC20000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/vacuum-coating/nh-vac1000-200-4.html
+- title（64）：NH-VAC1000-200-4 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam
+- description（157）：NH-VAC1000-200-4 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam: 200 kW, 1000 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 kW 1000 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/vacuum-coating/nh-vac2000-2a.html
+- title（48）：NH-VAC2000-2A 2000 V 2 A electron guns rectifier
+- description（151）：NH-VAC2000-2A 2000 V 2 A electron guns rectifier: 4.0 kW, 2000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 2 A electron guns rectifier (NH-VAC2000-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/vacuum-coating/nh-vac60-200.html
+- title（42）：NH-VAC60-200 60 V 200 A E-chucks rectifier
+- description（146）：NH-VAC60-200 60 V 200 A E-chucks rectifier: 12.0 kW, 60.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 200 A E-chucks rectifier (NH-VAC60-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac60-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/vacuum-coating/nh-vac400-500-2.html
+- title（62）：NH-VAC400-500-2 200 kW 400 V / 500 A Vacuum Coating &amp; Beam
+- description（162）：NH-VAC400-500-2 200 kW 400 V / 500 A Vacuum Coating &amp; Beam: 200 kW, 400 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 kW 400 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/vacuum-coating/nh-vac24-200-13.html
+- title（52）：NH-VAC24-200-13 24 V 200 A xenon UV curing rectifier
+- description（151）：NH-VAC24-200-13 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/vacuum-coating/nh-vac1500-20.html
+- title（59）：NH-VAC1500-20 30 kW 1500 V / 20 A Vacuum Coating &amp; Beam
+- description（158）：NH-VAC1500-20 30 kW 1500 V / 20 A Vacuum Coating &amp; Beam: 30 kW, 1500 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 1500 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/vacuum-coating/nh-vac600-800.html
+- title（50）：NH-VAC600-800 600 V 800 A vacuum coating rectifier
+- description（156）：NH-VAC600-800 600 V 800 A vacuum coating rectifier: 480.0 kW, 600.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 800 A vacuum coating rectifier (NH-VAC600-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/vacuum-coating/nh-vac200-100-3.html
+- title（48）：NH-VAC200-100-3 200 V 100 A EB melting rectifier
+- description（153）：NH-VAC200-100-3 200 V 100 A EB melting rectifier: 20.0 kW, 200.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A EB melting rectifier (NH-VAC200-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/vacuum-coating/nh-vac800-25-8.html
+- title（56）：NH-VAC800-25-8 800 V 25 A magnetron sputtering rectifier
+- description（154）：NH-VAC800-25-8 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-21.html
+- title（51）：NH-VAC48-200-21 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-21 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-11.html
+- title（51）：NH-VAC800-20-11 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-11 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/vacuum-coating/nh-vac1000-50-7.html
+- title（52）：NH-VAC1000-50-7 1000 V 50 A plasma systems rectifier
+- description（151）：NH-VAC1000-50-7 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25

@@ -81,7 +81,7 @@
 ## 1000 V 50 A plasma cutting rectifier (NH-VAC1000-50-22)
 - URL: https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-22.html
 - Category: Vacuum Coating & Beam Rectifiers; application: plasma cutting
-- Ratings: 50.0 kW / 1000.0 V / 50.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 50.0 kW / 1000.0 V / 50.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 60 V 300 A cathodic protection rectifier (NH-CPR60-300-7)
@@ -165,7 +165,7 @@
 ## 12 V 3000 A profile anodising rectifier (NH-PLT12-3000-8)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-3000-8.html
 - Category: Plating & Surface Finishing Rectifiers; application: aluminium profile anodising
-- Ratings: 36.0 kW / 12.0 V / 3000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 36.0 kW / 12.0 V / 3000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 400 V 1500 A lifting magnets rectifier (NH-TRC400-1500-6)
@@ -663,7 +663,7 @@
 ## 200 V 8000 A non-ferrous EW rectifier (NH-MET200-8000-4)
 - URL: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met200-8000-4.html
 - Category: Metals Electrowinning Rectifiers; application: non-ferrous electrowinning
-- Ratings: 1600.0 kW / 200.0 V / 8000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 1600.0 kW / 200.0 V / 8000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 600 V 200 A shore power rectifier (NH-TRC600-200-5)
@@ -1617,7 +1617,7 @@
 ## 15 V 5000 A hardware plating rectifier (NH-PLT15-5000-7)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-5000-7.html
 - Category: Plating & Surface Finishing Rectifiers; application: hardware plating
-- Ratings: 75.0 kW / 15.0 V / 5000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 75.0 kW / 15.0 V / 5000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 80 V 100 A vacuum melting rectifier (NH-CRY80-100-6)
@@ -1821,7 +1821,7 @@
 ## 48 V 500 A hard anodising rectifier (NH-PLT48-500-5)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-500-5.html
 - Category: Plating & Surface Finishing Rectifiers; application: hard anodising
-- Ratings: 24.0 kW / 48.0 V / 500.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 24.0 kW / 48.0 V / 500.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 1500 V 0.1 A cap charging rectifier (NH-ESS1500-0.1A-2)
@@ -1905,7 +1905,7 @@
 ## 1000 V 200 A machine excitation rectifier (NH-EXC1000-200-3)
 - URL: https://zhengliu.nhpwr.com/en/products/generator-excitation/nh-exc1000-200-3.html
 - Category: Generator & Motor Excitation Rectifiers; application: motor and generator excitation
-- Ratings: 200.0 kW / 1000.0 V / 200.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 200.0 kW / 1000.0 V / 200.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 750 V 1500 A traction rectifier (NH-TRC750-1500-8)
@@ -2283,7 +2283,7 @@
 ## 80000 V 0.02 A laser supplies rectifier (NH-VAC80000-0.02A)
 - URL: https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p02a.html
 - Category: Vacuum Coating & Beam Rectifiers; application: laser power supply
-- Ratings: 1.6 kW / 80000.0 V / 0.02 A; air-cooled; 紧凑型落地柜
+- Ratings: 1.6 kW / 80000.0 V / 0.02 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 150 V 5000 A non-ferrous EW rectifier (NH-MET150-5000-9)
@@ -2493,7 +2493,7 @@
 ## 440 V 50 A machine excitation rectifier (NH-EXC440-50-3)
 - URL: https://zhengliu.nhpwr.com/en/products/generator-excitation/nh-exc440-50-3.html
 - Category: Generator & Motor Excitation Rectifiers; application: motor and generator excitation
-- Ratings: 22.0 kW / 440.0 V / 50.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 22.0 kW / 440.0 V / 50.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 200 V 500 A pack testing rectifier (NH-ESS200-500-8)
@@ -2541,7 +2541,7 @@
 ## 48 V 3000 A hard anodising rectifier (NH-PLT48-3000-10)
 - URL: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-3000-10.html
 - Category: Plating & Surface Finishing Rectifiers; application: hard anodising
-- Ratings: 144.0 kW / 48.0 V / 3000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 144.0 kW / 48.0 V / 3000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 80 V 5000 A copper EW rectifier (NH-MET80-5000-7)
@@ -2583,7 +2583,7 @@
 ## 30 V 5000 A mono-Si growth rectifier (NH-CRY30-5000-15)
 - URL: https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-15.html
 - Category: Crystal Growth & High-Temperature Rectifiers; application: mono-silicon growth
-- Ratings: 150.0 kW / 30.0 V / 5000.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 150.0 kW / 30.0 V / 5000.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 220 V 300 A machine excitation rectifier (NH-EXC220-300-4)
@@ -2841,7 +2841,7 @@
 ## 80 V 300 A vacuum coating rectifier (NH-VAC80-300-5)
 - URL: https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-5.html
 - Category: Vacuum Coating & Beam Rectifiers; application: vacuum coating
-- Ratings: 24.0 kW / 80.0 V / 300.0 A; air-cooled; 紧凑型落地柜
+- Ratings: 24.0 kW / 80.0 V / 300.0 A; air-cooled; compact floor-standing cabinet
 - Features: 紧凑型
 
 ## 48 V 3000 A manganese EW rectifier (NH-MET48-3000-8)
