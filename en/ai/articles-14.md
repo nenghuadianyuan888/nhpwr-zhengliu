@@ -1001,4 +1001,4 @@
 - Summary: burn-in testing: 200 A 300 V high-frequency switching for burn-in test #2. 210 A at 300 V DC (75 kW cabinet), sized at 5–50 A per channel.
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

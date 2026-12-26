@@ -1001,4 +1001,4 @@
 - Summary: rare-earth electrolysis: 8000 A 36 V SCR phase-control for rare-earth EW: sizing notes. 110 A at 300 V DC (30 kW cabinet)
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

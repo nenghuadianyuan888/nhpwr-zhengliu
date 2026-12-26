@@ -1001,4 +1001,4 @@
 - Summary: plating on plastics: 1200 A 15 V high-frequency switching for plating on plastics. 170 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm² acid copper.
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

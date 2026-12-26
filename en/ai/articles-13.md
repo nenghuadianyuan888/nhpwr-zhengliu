@@ -1001,4 +1001,4 @@
 - Summary: battery pack testing: 200 A 300 V high-frequency switching for pack testing #4. 310 A at 300 V DC (100 kW cabinet), sized at 0.5–2 C charge and discharge.
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

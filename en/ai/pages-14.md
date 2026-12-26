@@ -1001,4 +1001,4 @@
 - /news/case/case-anodizing-3048-7394.html（news）
 - /news/guide/guide-anodizing-3049-9768.html（news）
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

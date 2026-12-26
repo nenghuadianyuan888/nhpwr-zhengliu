@@ -1001,4 +1001,4 @@
 - Summary: station DC panels: 200 A 110 V high-frequency switching for station DC panels #3. 210 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

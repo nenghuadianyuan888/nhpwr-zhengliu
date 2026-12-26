@@ -1001,4 +1001,4 @@
 - Summary: 24 V 500 A three-phase rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

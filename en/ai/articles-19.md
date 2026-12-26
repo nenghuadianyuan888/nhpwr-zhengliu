@@ -1001,4 +1001,4 @@
 - Summary: aluminium profile anodising: 8000 A 24 V SCR phase-control for profile anodising. 2,900 A at 18 V DC (50 kW cabinet), sized at 1.2–1.8 A/dm².
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

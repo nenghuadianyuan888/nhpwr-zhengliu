@@ -1,4504 +1,4504 @@
 # Rectifier Power Supply — seo-pages (28/36)
 
-## /products/vacuum-coating/nh-vac72-10.html
-- title（40）：NH-VAC72-10 72 V 10 A E-chucks rectifier
-- description（143）：NH-VAC72-10 72 V 10 A E-chucks rectifier: 0.72 kW, 72.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：72 V 10 A E-chucks rectifier (NH-VAC72-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac72-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac1000-100.html
-- title（62）：NH-VAC1000-100 100 kW 1000 V / 100 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC1000-100 100 kW 1000 V / 100 A Vacuum Coating &amp; Beam: 100 kW, 1000 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 kW 1000 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-13.html
-- title（51）：NH-VAC800-80-13 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-13 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-21.html
-- title（51）：NH-VAC800-20-21 800 V 20 A vacuum coating rectifier
-- description（155）：NH-VAC800-20-21 800 V 20 A vacuum coating rectifier: 16.0 kW, 800.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac1000-200-2.html
-- title（64）：NH-VAC1000-200-2 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC1000-200-2 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam: 200 kW, 1000 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：200 kW 1000 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/vacuum-coating/nh-vac1000-500ma-5.html
-- title（66）：NH-VAC1000-500mA-5 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（154）：NH-VAC1000-500mA-5 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam: 0.5 kW, 1000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
-- h1：0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500mA-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac1000-100-2.html
-- title（64）：NH-VAC1000-100-2 100 kW 1000 V / 100 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC1000-100-2 100 kW 1000 V / 100 A Vacuum Coating &amp; Beam: 100 kW, 1000 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 kW 1000 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/vacuum-coating/nh-vac60-200.html
-- title（42）：NH-VAC60-200 60 V 200 A E-chucks rectifier
-- description（146）：NH-VAC60-200 60 V 200 A E-chucks rectifier: 12.0 kW, 60.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 200 A E-chucks rectifier (NH-VAC60-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac60-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac200000-10ma-4.html
-- title（57）：NH-VAC200000-10mA-4 2 kW 200000 V / 0.01 A Vacuum Coating
-- description（151）：NH-VAC200000-10mA-4 2 kW 200000 V / 0.01 A Vacuum Coating: 2 kW, 200000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-10mA-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-10ma-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/vacuum-coating/nh-vac100-1a.html
-- title（41）：NH-VAC100-1A 100 V 1 A E-chucks rectifier
-- description（143）：NH-VAC100-1A 100 V 1 A E-chucks rectifier: 0.1 kW, 100.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 1 A E-chucks rectifier (NH-VAC100-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/vacuum-coating/nh-vac80000-100ma-2.html
-- title（66）：NH-VAC80000-100mA-2 8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC80000-100mA-2 8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam: 8 kW, 80000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-100mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-100ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac100000-0p2a-2.html
-- title（59）：NH-VAC100000-0.2A-2 100000 V 0.2 A laser supplies rectifier
-- description（153）：NH-VAC100000-0.2A-2 100000 V 0.2 A laser supplies rectifier: 20.0 kW, 100000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100000 V 0.2 A laser supplies rectifier (NH-VAC100000-0.2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac800-100-5.html
-- title（52）：NH-VAC800-100-5 800 V 100 A vacuum coating rectifier
-- description（157）：NH-VAC800-100-5 800 V 100 A vacuum coating rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 100 A vacuum coating rectifier (NH-VAC800-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac1000-300-6.html
-- title（54）：NH-VAC1000-300-6 1000 V 300 A vacuum coating rectifier
-- description（153）：NH-VAC1000-300-6 1000 V 300 A vacuum coating rectifier: 300.0 kW, 1000.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1000 V 300 A vacuum coating rectifier (NH-VAC1000-300-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-13.html
-- title（53）：NH-VAC1000-50-13 1000 V 50 A plasma systems rectifier
-- description（152）：NH-VAC1000-50-13 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-14.html
-- title（51）：NH-VAC800-20-14 800 V 20 A vacuum coating rectifier
-- description（149）：NH-VAC800-20-14 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac200-500-3.html
-- title（48）：NH-VAC200-500-3 200 V 500 A EB melting rectifier
-- description（154）：NH-VAC200-500-3 200 V 500 A EB melting rectifier: 100.0 kW, 200.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：200 V 500 A EB melting rectifier (NH-VAC200-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-500-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac200-50-2.html
-- title（47）：NH-VAC200-50-2 200 V 50 A ion plating rectifier
-- description（151）：NH-VAC200-50-2 200 V 50 A ion plating rectifier: 10.0 kW, 200.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：200 V 50 A ion plating rectifier (NH-VAC200-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-50-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-8.html
-- title（50）：NH-VAC600-30-8 600 V 30 A vacuum coating rectifier
-- description（148）：NH-VAC600-30-8 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1409；图片：6
-
-## /products/vacuum-coating/nh-vac150000-200ma.html
-- title（56）：NH-VAC150000-200mA 30 kW 150000 V / 0.2 A Vacuum Coating
-- description（157）：NH-VAC150000-200mA 30 kW 150000 V / 0.2 A Vacuum Coating &amp; Beam: 30 kW, 150000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：30 kW 150000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-20.html
-- title（51）：NH-VAC800-20-20 800 V 20 A vacuum coating rectifier
-- description（149）：NH-VAC800-20-20 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac2000-0p01a.html
-- title（52）：NH-VAC2000-0.01A 2000 V 0.01 A X-ray tubes rectifier
-- description（157）：NH-VAC2000-0.01A 2000 V 0.01 A X-ray tubes rectifier: 0.02 kW, 2000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：2000 V 0.01 A X-ray tubes rectifier (NH-VAC2000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/vacuum-coating/nh-vac1000-500ma-3.html
-- title（66）：NH-VAC1000-500mA-3 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC1000-500mA-3 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam: 0.5 kW, 1000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac2000-50ma.html
-- title（64）：NH-VAC2000-50mA 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC2000-50mA 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam: 0.1 kW, 2000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-50mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/vacuum-coating/nh-vac1500-0p02a.html
-- title（52）：NH-VAC1500-0.02A 1500 V 0.02 A X-ray tubes rectifier
-- description（157）：NH-VAC1500-0.02A 1500 V 0.02 A X-ray tubes rectifier: 0.03 kW, 1500.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 0.02 A X-ray tubes rectifier (NH-VAC1500-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/vacuum-coating/page-8.html
-- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.8 | Nenghua Power
-- description（158）：Page 8. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 8
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-8.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1796；图片：51
-
-## /products/vacuum-coating/nh-vac20000-5000ma-2.html
-- title（56）：NH-VAC20000-5000mA-2 100 kW 20000 V / 5 A Vacuum Coating
-- description（159）：NH-VAC20000-5000mA-2 100 kW 20000 V / 5 A Vacuum Coating &amp; Beam: 100 kW, 20000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 kW 20000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-5000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-5000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/vacuum-coating/nh-vac1000-300-4.html
-- title（54）：NH-VAC1000-300-4 1000 V 300 A vacuum coating rectifier
-- description（153）：NH-VAC1000-300-4 1000 V 300 A vacuum coating rectifier: 300.0 kW, 1000.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1000 V 300 A vacuum coating rectifier (NH-VAC1000-300-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-5.html
-- title（50）：NH-VAC800-80-5 800 V 80 A plasma systems rectifier
-- description（148）：NH-VAC800-80-5 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
-
-## /products/vacuum-coating/nh-vac5000-5a.html
-- title（49）：NH-VAC5000-5A 5000 V 5 A laser supplies rectifier
-- description（153）：NH-VAC5000-5A 5000 V 5 A laser supplies rectifier: 25.0 kW, 5000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5000 V 5 A laser supplies rectifier (NH-VAC5000-5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac1000-200-8.html
-- title（54）：NH-VAC1000-200-8 1000 V 200 A plasma cutting rectifier
-- description（153）：NH-VAC1000-200-8 1000 V 200 A plasma cutting rectifier: 200.0 kW, 1000.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1000 V 200 A plasma cutting rectifier (NH-VAC1000-200-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac1500-50ma.html
-- title（65）：NH-VAC1500-50mA 0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC1500-50mA 0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam: 0.07 kW, 1500 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-50mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1474；图片：6
-
-## /products/vacuum-coating/nh-vac80-200-2.html
-- title（59）：NH-VAC80-200-2 16 kW 80 V / 200 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC80-200-2 16 kW 80 V / 200 A Vacuum Coating &amp; Beam: 16 kW, 80 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：16 kW 80 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/vacuum-coating/nh-vac1500-2000ma.html
-- title（61）：NH-VAC1500-2000mA 3 kW 1500 V / 2 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC1500-2000mA 3 kW 1500 V / 2 A Vacuum Coating &amp; Beam: 3 kW, 1500 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3 kW 1500 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-27.html
-- title（52）：NH-VAC24-200-27 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-27 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-27)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-27.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/vacuum-coating/nh-vac150000-500ma-5.html
-- title（58）：NH-VAC150000-500mA-5 75 kW 150000 V / 0.5 A Vacuum Coating
-- description（152）：NH-VAC150000-500mA-5 75 kW 150000 V / 0.5 A Vacuum Coating: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：75 kW 150000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-500mA-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/vacuum-coating/nh-vac800-100-8.html
-- title（49）：NH-VAC800-100-8 800 V 100 A ion plating rectifier
-- description（154）：NH-VAC800-100-8 800 V 100 A ion plating rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 100 A ion plating rectifier (NH-VAC800-100-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p05a-2.html
-- title（56）：NH-VAC80000-0.05A-2 80000 V 0.05 A X-ray tubes rectifier
-- description（155）：NH-VAC80000-0.05A-2 80000 V 0.05 A X-ray tubes rectifier: 4.0 kW, 80000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
-- h1：80000 V 0.05 A X-ray tubes rectifier (NH-VAC80000-0.05A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p05a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/page-18.html
-- title（59）：Vacuum Coating &amp; Beam Rectifiers — p.18 | Nenghua Power
-- description（158）：Page 18. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by powe
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 18
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-18.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1757；图片：51
-
-## /products/vacuum-coating/nh-vac2000-10ma-2.html
-- title（56）：NH-VAC2000-10mA-2 0.02 kW 2000 V / 0.01 A Vacuum Coating
-- description（158）：NH-VAC2000-10mA-2 0.02 kW 2000 V / 0.01 A Vacuum Coating &amp; Beam: 0.02 kW, 2000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.02 kW 2000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-20.html
-- title（52）：NH-VAC24-200-20 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-20 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/vacuum-coating/nh-vac10000-100ma-2.html
-- title（66）：NH-VAC10000-100mA-2 1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC10000-100mA-2 1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam: 1 kW, 10000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-100mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-100ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac80-300-3.html
-- title（50）：NH-VAC80-300-3 80 V 300 A plasma cutting rectifier
-- description（154）：NH-VAC80-300-3 80 V 300 A plasma cutting rectifier: 24.0 kW, 80.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 300 A plasma cutting rectifier (NH-VAC80-300-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac100-50-2.html
-- title（56）：NH-VAC100-50-2 100 V 50 A magnetron sputtering rectifier
-- description（151）：NH-VAC100-50-2 100 V 50 A magnetron sputtering rectifier: 5.0 kW, 100.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 V 50 A magnetron sputtering rectifier (NH-VAC100-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/nh-vac80000-200ma.html
-- title（65）：NH-VAC80000-200mA 16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC80000-200mA 16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam: 16 kW, 80000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/vacuum-coating/nh-vac10000-2000ma.html
-- title（64）：NH-VAC10000-2000mA 20 kW 10000 V / 2 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC10000-2000mA 20 kW 10000 V / 2 A Vacuum Coating &amp; Beam: 20 kW, 10000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：20 kW 10000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac150000-0p5a-2.html
-- title（58）：NH-VAC150000-0.5A-2 150000 V 0.5 A electron guns rectifier
-- description（152）：NH-VAC150000-0.5A-2 150000 V 0.5 A electron guns rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：150000 V 0.5 A electron guns rectifier (NH-VAC150000-0.5A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p5a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/vacuum-coating/nh-vac2000-10-5.html
-- title（61）：NH-VAC2000-10-5 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC2000-10-5 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam: 20 kW, 2000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：20 kW 2000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-19.html
-- title（57）：NH-VAC600-40-19 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-19 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-12.html
-- title（57）：NH-VAC800-25-12 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-12 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-22.html
-- title（53）：NH-VAC1000-20-22 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-22 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/vacuum-coating/nh-vac50-500.html
-- title（44）：NH-VAC50-500 50 V 500 A EB melting rectifier
-- description（148）：NH-VAC50-500 50 V 500 A EB melting rectifier: 25.0 kW, 50.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 V 500 A EB melting rectifier (NH-VAC50-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/vacuum-coating/nh-vac100-20-5.html
-- title（56）：NH-VAC100-20-5 100 V 20 A magnetron sputtering rectifier
-- description（151）：NH-VAC100-20-5 100 V 20 A magnetron sputtering rectifier: 2.0 kW, 100.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 V 20 A magnetron sputtering rectifier (NH-VAC100-20-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-20-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-22.html
-- title（52）：NH-VAC30-150-22 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-22 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-4.html
-- title（51）：NH-VAC30-150-4 30 V 150 A xenon UV curing rectifier
-- description（150）：NH-VAC30-150-4 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/vacuum-coating/nh-vac80-2a.html
-- title（39）：NH-VAC80-2A 80 V 2 A E-chucks rectifier
-- description（141）：NH-VAC80-2A 80 V 2 A E-chucks rectifier: 0.16 kW, 80.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 2 A E-chucks rectifier (NH-VAC80-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/vacuum-coating/nh-vac800-100-3.html
-- title（61）：NH-VAC800-100-3 80 kW 800 V / 100 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC800-100-3 80 kW 800 V / 100 A Vacuum Coating &amp; Beam: 80 kW, 800 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 kW 800 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/vacuum-coating/nh-vac5000-1000ma-2.html
-- title（63）：NH-VAC5000-1000mA-2 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC5000-1000mA-2 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam: 5 kW, 5000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5 kW 5000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-1000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1471；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-11.html
-- title（53）：NH-VAC1000-10-11 1000 V 10 A vacuum coating rectifier
-- description（152）：NH-VAC1000-10-11 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac1000-800-2.html
-- title（55）：NH-VAC1000-800-2 1000 V 800 A plasma spraying rectifier
-- description（154）：NH-VAC1000-800-2 1000 V 800 A plasma spraying rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1000 V 800 A plasma spraying rectifier (NH-VAC1000-800-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-800-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-10.html
-- title（57）：NH-VAC600-40-10 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-10 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p2a.html
-- title（54）：NH-VAC80000-0.2A 80000 V 0.2 A electron guns rectifier
-- description（151）：NH-VAC80000-0.2A 80000 V 0.2 A electron guns rectifier: 16.0 kW, 80000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80000 V 0.2 A electron guns rectifier (NH-VAC80000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/vacuum-coating/nh-vac1500-1000ma.html
-- title（63）：NH-VAC1500-1000mA 1.5 kW 1500 V / 1 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC1500-1000mA 1.5 kW 1500 V / 1 A Vacuum Coating &amp; Beam: 1.5 kW, 1500 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1.5 kW 1500 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac50000-3a.html
-- title（48）：NH-VAC50000-3A 50000 V 3 A X-ray tubes rectifier
-- description（154）：NH-VAC50000-3A 50000 V 3 A X-ray tubes rectifier: 150.0 kW, 50000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50000 V 3 A X-ray tubes rectifier (NH-VAC50000-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/vacuum-coating/nh-vac80-100-5.html
-- title（46）：NH-VAC80-100-5 80 V 100 A EB melting rectifier
-- description（149）：NH-VAC80-100-5 80 V 100 A EB melting rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 100 A EB melting rectifier (NH-VAC80-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/vacuum-coating/nh-vac10000-50ma-2.html
-- title（57）：NH-VAC10000-50mA-2 0.5 kW 10000 V / 0.05 A Vacuum Coating
-- description（152）：NH-VAC10000-50mA-2 0.5 kW 10000 V / 0.05 A Vacuum Coating: 0.5 kW, 10000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.5 kW 10000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-50mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-50ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/vacuum-coating/nh-vac800-100-4.html
-- title（61）：NH-VAC800-100-4 80 kW 800 V / 100 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC800-100-4 80 kW 800 V / 100 A Vacuum Coating &amp; Beam: 80 kW, 800 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 kW 800 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-25.html
-- title（52）：NH-VAC30-150-25 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-25 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/vacuum-coating/nh-vac10000-0p1a.html
-- title（52）：NH-VAC10000-0.1A 10000 V 0.1 A X-ray tubes rectifier
-- description（156）：NH-VAC10000-0.1A 10000 V 0.1 A X-ray tubes rectifier: 1.0 kW, 10000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10000 V 0.1 A X-ray tubes rectifier (NH-VAC10000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/vacuum-coating/nh-vac80-2000.html
-- title（46）：NH-VAC80-2000 80 V 2000 A EB melting rectifier
-- description（152）：NH-VAC80-2000 80 V 2000 A EB melting rectifier: 160.0 kW, 80.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 2000 A EB melting rectifier (NH-VAC80-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-17.html
-- title（57）：NH-VAC800-25-17 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-17 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac50000-3000ma.html
-- title（65）：NH-VAC50000-3000mA 150 kW 50000 V / 3 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC50000-3000mA 150 kW 50000 V / 3 A Vacuum Coating &amp; Beam: 150 kW, 50000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：150 kW 50000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-25.html
-- title（57）：NH-VAC600-40-25 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-25 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac1000-500ma-6.html
-- title（66）：NH-VAC1000-500mA-6 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC1000-500mA-6 0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam: 0.5 kW, 1000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.5 kW 1000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500mA-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500ma-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac150000-500ma-4.html
-- title（58）：NH-VAC150000-500mA-4 75 kW 150000 V / 0.5 A Vacuum Coating
-- description（152）：NH-VAC150000-500mA-4 75 kW 150000 V / 0.5 A Vacuum Coating: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：75 kW 150000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-500mA-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-19.html
-- title（51）：NH-VAC800-20-19 800 V 20 A vacuum coating rectifier
-- description（149）：NH-VAC800-20-19 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/vacuum-coating/nh-vac200000-20ma.html
-- title（66）：NH-VAC200000-20mA 4 kW 200000 V / 0.02 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC200000-20mA 4 kW 200000 V / 0.02 A Vacuum Coating &amp; Beam: 4 kW, 200000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：4 kW 200000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-18.html
-- title（53）：NH-VAC1000-10-18 1000 V 10 A vacuum coating rectifier
-- description（152）：NH-VAC1000-10-18 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac30000-2000ma.html
-- title（64）：NH-VAC30000-2000mA 60 kW 30000 V / 2 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC30000-2000mA 60 kW 30000 V / 2 A Vacuum Coating &amp; Beam: 60 kW, 30000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：60 kW 30000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/vacuum-coating/nh-vac10000-500ma.html
-- title（64）：NH-VAC10000-500mA 5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC10000-500mA 5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam: 5 kW, 10000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
-- h1：5 kW 10000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac100-20-3.html
-- title（50）：NH-VAC100-20-3 100 V 20 A plasma cutting rectifier
-- description（153）：NH-VAC100-20-3 100 V 20 A plasma cutting rectifier: 2.0 kW, 100.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 20 A plasma cutting rectifier (NH-VAC100-20-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-20-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/vacuum-coating/nh-vac50000-50ma-4.html
-- title（57）：NH-VAC50000-50mA-4 2.5 kW 50000 V / 0.05 A Vacuum Coating
-- description（152）：NH-VAC50000-50mA-4 2.5 kW 50000 V / 0.05 A Vacuum Coating: 2.5 kW, 50000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2.5 kW 50000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-50mA-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-50ma-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/vacuum-coating/nh-vac30000-2a.html
-- title（48）：NH-VAC30000-2A 30000 V 2 A X-ray tubes rectifier
-- description（153）：NH-VAC30000-2A 30000 V 2 A X-ray tubes rectifier: 60.0 kW, 30000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30000 V 2 A X-ray tubes rectifier (NH-VAC30000-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-13.html
-- title（51）：NH-VAC800-20-13 800 V 20 A vacuum coating rectifier
-- description（149）：NH-VAC800-20-13 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac600-40.html
-- title（54）：NH-VAC600-40 600 V 40 A magnetron sputtering rectifier
-- description（152）：NH-VAC600-40 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac600-30.html
-- title（48）：NH-VAC600-30 600 V 30 A vacuum coating rectifier
-- description（146）：NH-VAC600-30 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/vacuum-coating/nh-vac3000-2a.html
-- title（46）：NH-VAC3000-2A 3000 V 2 A X-ray tubes rectifier
-- description（149）：NH-VAC3000-2A 3000 V 2 A X-ray tubes rectifier: 6.0 kW, 3000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3000 V 2 A X-ray tubes rectifier (NH-VAC3000-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/vacuum-coating/nh-vac500-5a.html
-- title（41）：NH-VAC500-5A 500 V 5 A E-chucks rectifier
-- description（143）：NH-VAC500-5A 500 V 5 A E-chucks rectifier: 2.5 kW, 500.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：500 V 5 A E-chucks rectifier (NH-VAC500-5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac500-5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/vacuum-coating/nh-vac1000-500-4.html
-- title（60）：NH-VAC1000-500-4 1000 V 500 A magnetron sputtering rectifier
-- description（155）：NH-VAC1000-500-4 1000 V 500 A magnetron sputtering rectifier: 500.0 kW, 1000.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1000 V 500 A magnetron sputtering rectifier (NH-VAC1000-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac80-300-6.html
-- title（51）：NH-VAC80-300-6 80 V 300 A plasma spraying rectifier
-- description（155）：NH-VAC80-300-6 80 V 300 A plasma spraying rectifier: 24.0 kW, 80.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 300 A plasma spraying rectifier (NH-VAC80-300-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/vacuum-coating/nh-vac400-500-2.html
-- title（62）：NH-VAC400-500-2 200 kW 400 V / 500 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC400-500-2 200 kW 400 V / 500 A Vacuum Coating &amp; Beam: 200 kW, 400 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：200 kW 400 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/vacuum-coating/page-6.html
-- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.6 | Nenghua Power
-- description（158）：Page 6. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 6
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-6.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2003；图片：51
-
-## /products/vacuum-coating/nh-vac600-30-5.html
-- title（50）：NH-VAC600-30-5 600 V 30 A vacuum coating rectifier
-- description（148）：NH-VAC600-30-5 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac3000-0p02a.html
-- title（55）：NH-VAC3000-0.02A 3000 V 0.02 A laser supplies rectifier
-- description（152）：NH-VAC3000-0.02A 3000 V 0.02 A laser supplies rectifier: 0.06 kW, 3000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：3000 V 0.02 A laser supplies rectifier (NH-VAC3000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/vacuum-coating/nh-vac200000-10ma-3.html
-- title（57）：NH-VAC200000-10mA-3 2 kW 200000 V / 0.01 A Vacuum Coating
-- description（151）：NH-VAC200000-10mA-3 2 kW 200000 V / 0.01 A Vacuum Coating: 2 kW, 200000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-10mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-10ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac10000-200ma.html
-- title（64）：NH-VAC10000-200mA 2 kW 10000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC10000-200mA 2 kW 10000 V / 0.2 A Vacuum Coating &amp; Beam: 2 kW, 10000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2 kW 10000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-7.html
-- title（50）：NH-VAC48-200-7 48 V 200 A laser supplies rectifier
-- description（149）：NH-VAC48-200-7 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-27.html
-- title（57）：NH-VAC800-25-27 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-27 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-27)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-27.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/vacuum-coating/nh-vac1500-20-7.html
-- title（49）：NH-VAC1500-20-7 1500 V 20 A ion plating rectifier
-- description（154）：NH-VAC1500-20-7 1500 V 20 A ion plating rectifier: 30.0 kW, 1500.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 20 A ion plating rectifier (NH-VAC1500-20-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac800-500-3.html
-- title（52）：NH-VAC800-500-3 800 V 500 A vacuum coating rectifier
-- description（158）：NH-VAC800-500-3 800 V 500 A vacuum coating rectifier: 400.0 kW, 800.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 500 A vacuum coating rectifier (NH-VAC800-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-500-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-25.html
-- title（57）：NH-VAC800-25-25 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-25 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/vacuum-coating/nh-vac72-20.html
-- title（40）：NH-VAC72-20 72 V 20 A E-chucks rectifier
-- description（143）：NH-VAC72-20 72 V 20 A E-chucks rectifier: 1.44 kW, 72.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：72 V 20 A E-chucks rectifier (NH-VAC72-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac72-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/vacuum-coating/nh-vac150-50.html
-- title（42）：NH-VAC150-50 150 V 50 A E-chucks rectifier
-- description（145）：NH-VAC150-50 150 V 50 A E-chucks rectifier: 7.5 kW, 150.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：150 V 50 A E-chucks rectifier (NH-VAC150-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-23.html
-- title（53）：NH-VAC1000-20-23 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-23 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-23)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-23.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac200000-10ma.html
-- title（66）：NH-VAC200000-10mA 2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC200000-10mA 2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam: 2 kW, 200000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-10mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-10ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/vacuum-coating/nh-vac5000-2000ma-3.html
-- title（64）：NH-VAC5000-2000mA-3 10 kW 5000 V / 2 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC5000-2000mA-3 10 kW 5000 V / 2 A Vacuum Coating &amp; Beam: 10 kW, 5000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10 kW 5000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-2000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-2000ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/vacuum-coating/nh-vac80000-200ma-2.html
-- title（56）：NH-VAC80000-200mA-2 16 kW 80000 V / 0.2 A Vacuum Coating
-- description（156）：NH-VAC80000-200mA-2 16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam: 16 kW, 80000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：16 kW 80000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-200mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-200ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/vacuum-coating/nh-vac1500-100ma.html
-- title（65）：NH-VAC1500-100mA 0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC1500-100mA 0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam: 0.15 kW, 1500 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-21.html
-- title（53）：NH-VAC1000-20-21 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-21 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac3000-200ma-3.html
-- title（66）：NH-VAC3000-200mA-3 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC3000-200mA-3 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam: 0.6 kW, 3000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-200mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-200ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-10.html
-- title（53）：NH-VAC1000-10-10 1000 V 10 A vacuum coating rectifier
-- description（152）：NH-VAC1000-10-10 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-16.html
-- title（51）：NH-VAC800-80-16 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-16 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/vacuum-coating/nh-vac400-500-5.html
-- title（52）：NH-VAC400-500-5 400 V 500 A plasma cutting rectifier
-- description（158）：NH-VAC400-500-5 400 V 500 A plasma cutting rectifier: 200.0 kW, 400.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：400 V 500 A plasma cutting rectifier (NH-VAC400-500-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-20.html
-- title（51）：NH-VAC600-30-20 600 V 30 A vacuum coating rectifier
-- description（149）：NH-VAC600-30-20 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/vacuum-coating/nh-vac1000-800-3.html
-- title（54）：NH-VAC1000-800-3 1000 V 800 A plasma cutting rectifier
-- description（153）：NH-VAC1000-800-3 1000 V 800 A plasma cutting rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1000 V 800 A plasma cutting rectifier (NH-VAC1000-800-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-800-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac1000-500-2.html
-- title（64）：NH-VAC1000-500-2 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC1000-500-2 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam: 500 kW, 1000 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：500 kW 1000 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/vacuum-coating/nh-vac5000-0p02a.html
-- title（55）：NH-VAC5000-0.02A 5000 V 0.02 A laser supplies rectifier
-- description（151）：NH-VAC5000-0.02A 5000 V 0.02 A laser supplies rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：5000 V 0.02 A laser supplies rectifier (NH-VAC5000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/vacuum-coating/nh-vac5000-20ma.html
-- title（64）：NH-VAC5000-20mA 0.1 kW 5000 V / 0.02 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC5000-20mA 0.1 kW 5000 V / 0.02 A Vacuum Coating &amp; Beam: 0.1 kW, 5000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.1 kW 5000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/vacuum-coating/nh-vac400-500-7.html
-- title（58）：NH-VAC400-500-7 400 V 500 A magnetron sputtering rectifier
-- description（152）：NH-VAC400-500-7 400 V 500 A magnetron sputtering rectifier: 200.0 kW, 400.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：400 V 500 A magnetron sputtering rectifier (NH-VAC400-500-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1472；图片：6
-
-## /products/vacuum-coating/nh-vac400-300-5.html
-- title（53）：NH-VAC400-300-5 400 V 300 A plasma spraying rectifier
-- description（151）：NH-VAC400-300-5 400 V 300 A plasma spraying rectifier: 120.0 kW, 400.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：400 V 300 A plasma spraying rectifier (NH-VAC400-300-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/vacuum-coating/nh-vac3000-0p2a.html
-- title（50）：NH-VAC3000-0.2A 3000 V 0.2 A X-ray tubes rectifier
-- description（153）：NH-VAC3000-0.2A 3000 V 0.2 A X-ray tubes rectifier: 0.6 kW, 3000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3000 V 0.2 A X-ray tubes rectifier (NH-VAC3000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/vacuum-coating/nh-vac1500-10-6.html
-- title（49）：NH-VAC1500-10-6 1500 V 10 A X-ray tubes rectifier
-- description（154）：NH-VAC1500-10-6 1500 V 10 A X-ray tubes rectifier: 15.0 kW, 1500.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 10 A X-ray tubes rectifier (NH-VAC1500-10-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/vacuum-coating/nh-vac200000-0p01a.html
-- title（56）：NH-VAC200000-0.01A 200000 V 0.01 A X-ray tubes rectifier
-- description（154）：NH-VAC200000-0.01A 200000 V 0.01 A X-ray tubes rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：200000 V 0.01 A X-ray tubes rectifier (NH-VAC200000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-3.html
-- title（52）：NH-VAC1000-50-3 1000 V 50 A plasma systems rectifier
-- description（151）：NH-VAC1000-50-3 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-29.html
-- title（57）：NH-VAC800-25-29 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-29 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-29)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-29.html
+## /products/research-test/nh-rsc20000-5000ma.html
+- title（55）：NH-RSC20000-5000mA 100 kW 20000 V / 5 A Research & Test
+- description（155）：NH-RSC20000-5000mA 100 kW 20000 V / 5 A Research & Test: 100 kW, 20000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 kW 20000 V / 5 A Research & Test Rectifiers (NH-RSC20000-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-5000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1439；图片：6
 
-## /products/vacuum-coating/nh-vac80-50-2.html
-- title（48）：NH-VAC80-50-2 80 V 50 A plasma cutting rectifier
-- description（150）：NH-VAC80-50-2 80 V 50 A plasma cutting rectifier: 4.0 kW, 80.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 50 A plasma cutting rectifier (NH-VAC80-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-50-2.html
+## /products/research-test/nh-rsc30-100-6.html
+- title（52）：NH-RSC30-100-6 30 V 100 A lab electrolysis rectifier
+- description（149）：NH-RSC30-100-6 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
+- 词数：1435；图片：6
 
-## /products/vacuum-coating/nh-vac200-0p5a.html
-- title（45）：NH-VAC200-0.5A 200 V 0.5 A E-chucks rectifier
-- description（147）：NH-VAC200-0.5A 200 V 0.5 A E-chucks rectifier: 0.1 kW, 200.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：200 V 0.5 A E-chucks rectifier (NH-VAC200-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-0p5a.html
+## /products/research-test/nh-rsc400-500.html
+- title（39）：NH-RSC400-500 400 V 500 A EDM rectifier
+- description（145）：NH-RSC400-500 400 V 500 A EDM rectifier: 200.0 kW, 400.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 500 A EDM rectifier (NH-RSC400-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc400-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
+- 词数：1443；图片：6
 
-## /products/vacuum-coating/nh-vac1500-100-4.html
-- title（54）：NH-VAC1500-100-4 1500 V 100 A plasma cutting rectifier
-- description（153）：NH-VAC1500-100-4 1500 V 100 A plasma cutting rectifier: 150.0 kW, 1500.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1500 V 100 A plasma cutting rectifier (NH-VAC1500-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-14.html
-- title（52）：NH-VAC24-200-14 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-14 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-8.html
-- title（52）：NH-VAC1000-10-8 1000 V 10 A vacuum coating rectifier
-- description（151）：NH-VAC1000-10-8 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-9.html
-- title（56）：NH-VAC600-40-9 600 V 40 A magnetron sputtering rectifier
-- description（154）：NH-VAC600-40-9 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac5000-0p5a-2.html
-- title（54）：NH-VAC5000-0.5A-2 5000 V 0.5 A electron guns rectifier
-- description（157）：NH-VAC5000-0.5A-2 5000 V 0.5 A electron guns rectifier: 2.5 kW, 5000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5000 V 0.5 A electron guns rectifier (NH-VAC5000-0.5A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-0p5a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac200-800.html
-- title（60）：NH-VAC200-800 160 kW 200 V / 800 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC200-800 160 kW 200 V / 800 A Vacuum Coating &amp; Beam: 160 kW, 200 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：160 kW 200 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200-800)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac80-800-4.html
-- title（47）：NH-VAC80-800-4 80 V 800 A ion plating rectifier
-- description（151）：NH-VAC80-800-4 80 V 800 A ion plating rectifier: 64.0 kW, 80.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 800 A ion plating rectifier (NH-VAC80-800-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-800-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac150000-1000ma-3.html
-- title（58）：NH-VAC150000-1000mA-3 150 kW 150000 V / 1 A Vacuum Coating
-- description（151）：NH-VAC150000-1000mA-3 150 kW 150000 V / 1 A Vacuum Coating: 150 kW, 150000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：150 kW 150000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-1000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-1000ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/vacuum-coating/nh-vac400-100.html
-- title（59）：NH-VAC400-100 40 kW 400 V / 100 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC400-100 40 kW 400 V / 100 A Vacuum Coating &amp; Beam: 40 kW, 400 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：40 kW 400 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/vacuum-coating/nh-vac80-100-3.html
-- title（44）：NH-VAC80-100-3 80 V 100 A E-chucks rectifier
-- description（147）：NH-VAC80-100-3 80 V 100 A E-chucks rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 100 A E-chucks rectifier (NH-VAC80-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-16.html
-- title（57）：NH-VAC600-40-16 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-16 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac50000-1a-2.html
-- title（53）：NH-VAC50000-1A-2 50000 V 1 A laser supplies rectifier
-- description（158）：NH-VAC50000-1A-2 50000 V 1 A laser supplies rectifier: 50.0 kW, 50000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50000 V 1 A laser supplies rectifier (NH-VAC50000-1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac1000-0p5a-2.html
-- title（52）：NH-VAC1000-0.5A-2 1000 V 0.5 A X-ray tubes rectifier
-- description（153）：NH-VAC1000-0.5A-2 1000 V 0.5 A X-ray tubes rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
-- h1：1000 V 0.5 A X-ray tubes rectifier (NH-VAC1000-0.5A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p5a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p02a.html
-- title（57）：NH-VAC80000-0.02A 80000 V 0.02 A laser supplies rectifier
-- description（154）：NH-VAC80000-0.02A 80000 V 0.02 A laser supplies rectifier: 1.6 kW, 80000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80000 V 0.02 A laser supplies rectifier (NH-VAC80000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p02a.html
+## /products/research-test/nh-rsc60-50-2.html
+- title（50）：NH-RSC60-50-2 60 V 50 A lab electrolysis rectifier
+- description（146）：NH-RSC60-50-2 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1412；图片：6
 
-## /products/vacuum-coating/nh-vac100-300.html
-- title（59）：NH-VAC100-300 30 kW 100 V / 300 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC100-300 30 kW 100 V / 300 A Vacuum Coating &amp; Beam: 30 kW, 100 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 kW 100 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300.html
+## /products/research-test/nh-rsc1000-10-2.html
+- title（48）：NH-RSC1000-10-2 1000 V 10 A hipot sets rectifier
+- description（153）：NH-RSC1000-10-2 1000 V 10 A hipot sets rectifier: 10.0 kW, 1000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 10 A hipot sets rectifier (NH-RSC1000-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-10-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
+- 词数：1418；图片：6
 
-## /products/vacuum-coating/nh-vac100000-10ma-3.html
-- title（57）：NH-VAC100000-10mA-3 1 kW 100000 V / 0.01 A Vacuum Coating
-- description（151）：NH-VAC100000-10mA-3 1 kW 100000 V / 0.01 A Vacuum Coating: 1 kW, 100000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1 kW 100000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-10mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-10ma-3.html
+## /products/research-test/nh-rsc30-100-17.html
+- title（53）：NH-RSC30-100-17 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-17 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-17.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
+- 词数：1403；图片：6
 
-## /products/vacuum-coating/nh-vac600-30-24.html
-- title（51）：NH-VAC600-30-24 600 V 30 A vacuum coating rectifier
-- description（149）：NH-VAC600-30-24 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-24.html
+## /products/research-test/nh-rsc30000-0p05a-3.html
+- title（55）：NH-RSC30000-0.05A-3 30000 V 0.05 A SC magnets rectifier
+- description（152）：NH-RSC30000-0.05A-3 30000 V 0.05 A SC magnets rectifier: 1.5 kW, 30000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 0.05 A SC magnets rectifier (NH-RSC30000-0.05A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p05a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
+- 词数：1411；图片：6
 
-## /products/vacuum-coating/nh-vac80-20.html
-- title（46）：NH-VAC80-20 80 V 20 A plasma cutting rectifier
-- description（148）：NH-VAC80-20 80 V 20 A plasma cutting rectifier: 1.6 kW, 80.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 20 A plasma cutting rectifier (NH-VAC80-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-20.html
+## /products/research-test/nh-rsc150000-1a-2.html
+- title（51）：NH-RSC150000-1A-2 150000 V 1 A cable test rectifier
+- description（158）：NH-RSC150000-1A-2 150000 V 1 A cable test rectifier: 150.0 kW, 150000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150000 V 1 A cable test rectifier (NH-RSC150000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
+- 词数：1453；图片：6
 
-## /products/vacuum-coating/nh-vac600-40-15.html
-- title（57）：NH-VAC600-40-15 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-15 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-15.html
+## /products/research-test/nh-rsc1500-1a.html
+- title（45）：NH-RSC1500-1A 1500 V 1 A hipot sets rectifier
+- description（148）：NH-RSC1500-1A 1500 V 1 A hipot sets rectifier: 1.5 kW, 1500.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 1 A hipot sets rectifier (NH-RSC1500-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/research-test/nh-rsc1000-0p5a.html
+- title（51）：NH-RSC1000-0.5A 1000 V 0.5 A lab supplies rectifier
+- description（154）：NH-RSC1000-0.5A 1000 V 0.5 A lab supplies rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.5 A lab supplies rectifier (NH-RSC1000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/research-test/nh-rsc1000-0p02a-2.html
+- title（53）：NH-RSC1000-0.02A-2 1000 V 0.02 A cable test rectifier
+- description（158）：NH-RSC1000-0.02A-2 1000 V 0.02 A cable test rectifier: 0.02 kW, 1000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.02 A cable test rectifier (NH-RSC1000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/research-test/nh-rsc30-100-5.html
+- title（52）：NH-RSC30-100-5 30 V 100 A lab electrolysis rectifier
+- description（149）：NH-RSC30-100-5 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/research-test/nh-rsc5000-0p02a-3.html
+- title（53）：NH-RSC5000-0.02A-3 5000 V 0.02 A cable test rectifier
+- description（157）：NH-RSC5000-0.02A-3 5000 V 0.02 A cable test rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.02 A cable test rectifier (NH-RSC5000-0.02A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p02a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1423；图片：6
 
-## /products/vacuum-coating/nh-vac80000-20ma-3.html
-- title（57）：NH-VAC80000-20mA-3 1.6 kW 80000 V / 0.02 A Vacuum Coating
-- description（152）：NH-VAC80000-20mA-3 1.6 kW 80000 V / 0.02 A Vacuum Coating: 1.6 kW, 80000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.6 kW 80000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-20mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-20ma-3.html
+## /products/research-test/nh-rsc100000-100ma.html
+- title（57）：NH-RSC100000-100mA 10 kW 100000 V / 0.1 A Research & Test
+- description（151）：NH-RSC100000-100mA 10 kW 100000 V / 0.1 A Research & Test: 10 kW, 100000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 100000 V / 0.1 A Research & Test Rectifiers (NH-RSC100000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
+- 词数：1419；图片：6
 
-## /products/vacuum-coating/nh-vac30000-5000ma-2.html
-- title（56）：NH-VAC30000-5000mA-2 150 kW 30000 V / 5 A Vacuum Coating
-- description（159）：NH-VAC30000-5000mA-2 150 kW 30000 V / 5 A Vacuum Coating &amp; Beam: 150 kW, 30000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：150 kW 30000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-5000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5000ma-2.html
+## /products/research-test/nh-rsc30000-0p2a-2.html
+- title（54）：NH-RSC30000-0.2A-2 30000 V 0.2 A xenon lamps rectifier
+- description（158）：NH-RSC30000-0.2A-2 30000 V 0.2 A xenon lamps rectifier: 6.0 kW, 30000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 0.2 A xenon lamps rectifier (NH-RSC30000-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p2a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
+- 词数：1430；图片：6
 
-## /products/vacuum-coating/nh-vac2000-200ma.html
-- title（64）：NH-VAC2000-200mA 0.4 kW 2000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC2000-200mA 0.4 kW 2000 V / 0.2 A Vacuum Coating &amp; Beam: 0.4 kW, 2000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.4 kW 2000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1475；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-2.html
-- title（56）：NH-VAC800-25-2 800 V 25 A magnetron sputtering rectifier
-- description（154）：NH-VAC800-25-2 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac600-2000.html
-- title（48）：NH-VAC600-2000 600 V 2000 A EB melting rectifier
-- description（156）：NH-VAC600-2000 600 V 2000 A EB melting rectifier: 1200.0 kW, 600.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 2000 A EB melting rectifier (NH-VAC600-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac1000-500.html
-- title（62）：NH-VAC1000-500 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC1000-500 500 kW 1000 V / 500 A Vacuum Coating &amp; Beam: 500 kW, 1000 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：500 kW 1000 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac50000-500ma.html
-- title（65）：NH-VAC50000-500mA 25 kW 50000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC50000-500mA 25 kW 50000 V / 0.5 A Vacuum Coating &amp; Beam: 25 kW, 50000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：25 kW 50000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/vacuum-coating/nh-vac2000-1000ma.html
-- title（61）：NH-VAC2000-1000mA 2 kW 2000 V / 1 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC2000-1000mA 2 kW 2000 V / 1 A Vacuum Coating &amp; Beam: 2 kW, 2000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：2 kW 2000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac3000-0p02a-2.html
-- title（56）：NH-VAC3000-0.02A-2 3000 V 0.02 A electron guns rectifier
-- description（155）：NH-VAC3000-0.02A-2 3000 V 0.02 A electron guns rectifier: 0.06 kW, 3000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
-- h1：3000 V 0.02 A electron guns rectifier (NH-VAC3000-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/vacuum-coating/nh-vac80-800-6.html
-- title（50）：NH-VAC80-800-6 80 V 800 A vacuum coating rectifier
-- description（154）：NH-VAC80-800-6 80 V 800 A vacuum coating rectifier: 64.0 kW, 80.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 800 A vacuum coating rectifier (NH-VAC80-800-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-800-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-5.html
-- title（50）：NH-VAC800-20-5 800 V 20 A vacuum coating rectifier
-- description（148）：NH-VAC800-20-5 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac800-50-5.html
-- title（47）：NH-VAC800-50-5 800 V 50 A ion plating rectifier
-- description（151）：NH-VAC800-50-5 800 V 50 A ion plating rectifier: 40.0 kW, 800.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 50 A ion plating rectifier (NH-VAC800-50-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-8.html
-- title（51）：NH-VAC24-200-8 24 V 200 A xenon UV curing rectifier
-- description（150）：NH-VAC24-200-8 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-14.html
-- title（57）：NH-VAC600-40-14 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-14 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10.html
-- title（59）：NH-VAC1000-10 10 kW 1000 V / 10 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC1000-10 10 kW 1000 V / 10 A Vacuum Coating &amp; Beam: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10 kW 1000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10.html
+## /products/research-test/nh-rsc1500-1000ma.html
+- title（53）：NH-RSC1500-1000mA 1.5 kW 1500 V / 1 A Research & Test
+- description（155）：NH-RSC1500-1000mA 1.5 kW 1500 V / 1 A Research & Test Rectifiers: 1.5 kW, 1500 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.5 kW 1500 V / 1 A Research & Test Rectifiers (NH-RSC1500-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-1000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1452；图片：6
 
-## /products/vacuum-coating/nh-vac48-200-25.html
-- title（51）：NH-VAC48-200-25 48 V 200 A laser supplies rectifier
-- description（150）：NH-VAC48-200-25 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
-
-## /products/vacuum-coating/nh-vac1500-2a.html
-- title（48）：NH-VAC1500-2A 1500 V 2 A electron guns rectifier
-- description（151）：NH-VAC1500-2A 1500 V 2 A electron guns rectifier: 3.0 kW, 1500.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 2 A electron guns rectifier (NH-VAC1500-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-2.html
-- title（52）：NH-VAC1000-50-2 1000 V 50 A plasma systems rectifier
-- description（151）：NH-VAC1000-50-2 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac600-100-3.html
-- title（52）：NH-VAC600-100-3 600 V 100 A vacuum coating rectifier
-- description（157）：NH-VAC600-100-3 600 V 100 A vacuum coating rectifier: 60.0 kW, 600.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 100 A vacuum coating rectifier (NH-VAC600-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-100-3.html
+## /products/research-test/nh-rsc30000-5000ma-2.html
+- title（57）：NH-RSC30000-5000mA-2 150 kW 30000 V / 5 A Research & Test
+- description（157）：NH-RSC30000-5000mA-2 150 kW 30000 V / 5 A Research & Test: 150 kW, 30000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 kW 30000 V / 5 A Research & Test Rectifiers (NH-RSC30000-5000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-5000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1432；图片：6
 
-## /products/vacuum-coating/nh-vac1500-500.html
-- title（62）：NH-VAC1500-500 750 kW 1500 V / 500 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC1500-500 750 kW 1500 V / 500 A Vacuum Coating &amp; Beam: 750 kW, 1500 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：750 kW 1500 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-500.html
+## /products/research-test/page-8.html
+- title（48）：Research & Test Rectifiers — p.8 | Nenghua Power
+- description（157）：Page 8. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
+- h1：Research & Test Rectifiers - page 8
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-8.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1697；图片：51
+
+## /products/research-test/nh-rsc2000-0p1a-3.html
+- title（52）：NH-RSC2000-0.1A-3 2000 V 0.1 A xenon lamps rectifier
+- description（155）：NH-RSC2000-0.1A-3 2000 V 0.1 A xenon lamps rectifier: 0.2 kW, 2000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 0.1 A xenon lamps rectifier (NH-RSC2000-0.1A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p1a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1476；图片：6
+- 词数：1427；图片：6
 
-## /products/vacuum-coating/nh-vac24-200-12.html
-- title（52）：NH-VAC24-200-12 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-12 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-12.html
+## /products/research-test/nh-rsc100000-1a-2.html
+- title（51）：NH-RSC100000-1A-2 100000 V 1 A SC magnets rectifier
+- description（158）：NH-RSC100000-1A-2 100000 V 1 A SC magnets rectifier: 100.0 kW, 100000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100000 V 1 A SC magnets rectifier (NH-RSC100000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-1a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
+- 词数：1399；图片：6
 
-## /products/vacuum-coating/nh-vac400-200-4.html
-- title（58）：NH-VAC400-200-4 400 V 200 A magnetron sputtering rectifier
-- description（155）：NH-VAC400-200-4 400 V 200 A magnetron sputtering rectifier: 80.0 kW, 400.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：400 V 200 A magnetron sputtering rectifier (NH-VAC400-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-200-4.html
+## /products/research-test/nh-rsc10000-200ma.html
+- title（54）：NH-RSC10000-200mA 2 kW 10000 V / 0.2 A Research & Test
+- description（154）：NH-RSC10000-200mA 2 kW 10000 V / 0.2 A Research & Test: 2 kW, 10000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 10000 V / 0.2 A Research & Test Rectifiers (NH-RSC10000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
+- 词数：1421；图片：6
 
-## /products/vacuum-coating/nh-vac120-20.html
-- title（42）：NH-VAC120-20 120 V 20 A E-chucks rectifier
-- description（145）：NH-VAC120-20 120 V 20 A E-chucks rectifier: 2.4 kW, 120.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：120 V 20 A E-chucks rectifier (NH-VAC120-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac120-20.html
+## /products/research-test/nh-rsc5000-3a-3.html
+- title（48）：NH-RSC5000-3A-3 5000 V 3 A xenon lamps rectifier
+- description（152）：NH-RSC5000-3A-3 5000 V 3 A xenon lamps rectifier: 15.0 kW, 5000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 3 A xenon lamps rectifier (NH-RSC5000-3A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-3a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
+- 词数：1419；图片：6
 
-## /products/vacuum-coating/nh-vac10000-0p2a.html
-- title（55）：NH-VAC10000-0.2A 10000 V 0.2 A laser supplies rectifier
-- description（151）：NH-VAC10000-0.2A 10000 V 0.2 A laser supplies rectifier: 2.0 kW, 10000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：10000 V 0.2 A laser supplies rectifier (NH-VAC10000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-0p2a.html
+## /products/research-test/nh-rsc800-50.html
+- title（37）：NH-RSC800-50 800 V 50 A EDM rectifier
+- description（141）：NH-RSC800-50 800 V 50 A EDM rectifier: 40.0 kW, 800.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 50 A EDM rectifier (NH-RSC800-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc800-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
+- 词数：1420；图片：6
 
-## /products/vacuum-coating/nh-vac200000-10ma-2.html
-- title（57）：NH-VAC200000-10mA-2 2 kW 200000 V / 0.01 A Vacuum Coating
-- description（151）：NH-VAC200000-10mA-2 2 kW 200000 V / 0.01 A Vacuum Coating: 2 kW, 200000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2 kW 200000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-10mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-10ma-2.html
+## /products/research-test/nh-rsc3000-0p01a-3.html
+- title（55）：NH-RSC3000-0.01A-3 3000 V 0.01 A lab supplies rectifier
+- description（152）：NH-RSC3000-0.01A-3 3000 V 0.01 A lab supplies rectifier: 0.03 kW, 3000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：3000 V 0.01 A lab supplies rectifier (NH-RSC3000-0.01A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p01a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
+- 词数：1419；图片：6
 
-## /products/vacuum-coating/nh-vac50000-200ma.html
-- title（65）：NH-VAC50000-200mA 10 kW 50000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC50000-200mA 10 kW 50000 V / 0.2 A Vacuum Coating &amp; Beam: 10 kW, 50000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：10 kW 50000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-200ma.html
+## /products/research-test/nh-rsc150000-200ma.html
+- title（57）：NH-RSC150000-200mA 30 kW 150000 V / 0.2 A Research & Test
+- description（151）：NH-RSC150000-200mA 30 kW 150000 V / 0.2 A Research & Test: 30 kW, 150000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30 kW 150000 V / 0.2 A Research & Test Rectifiers (NH-RSC150000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-200ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
+- 词数：1453；图片：6
 
-## /products/vacuum-coating/nh-vac800-25-22.html
-- title（57）：NH-VAC800-25-22 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-22 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-20.html
-- title（53）：NH-VAC1000-20-20 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-20 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac80000-100ma-3.html
-- title（66）：NH-VAC80000-100mA-3 8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC80000-100mA-3 8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam: 8 kW, 80000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：8 kW 80000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-100mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-100ma-3.html
+## /products/research-test/nh-rsc30000-20ma-2.html
+- title（58）：NH-RSC30000-20mA-2 0.6 kW 30000 V / 0.02 A Research & Test
+- description（153）：NH-RSC30000-20mA-2 0.6 kW 30000 V / 0.02 A Research & Test: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 30000 V / 0.02 A Research & Test Rectifiers (NH-RSC30000-20mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-20ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1445；图片：6
 
-## /products/vacuum-coating/nh-vac80-100-6.html
-- title（50）：NH-VAC80-100-6 80 V 100 A vacuum coating rectifier
-- description（153）：NH-VAC80-100-6 80 V 100 A vacuum coating rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 100 A vacuum coating rectifier (NH-VAC80-100-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-6.html
+## /products/research-test/nh-rsc5000-200ma-2.html
+- title（54）：NH-RSC5000-200mA-2 1 kW 5000 V / 0.2 A Research & Test
+- description（153）：NH-RSC5000-200mA-2 1 kW 5000 V / 0.2 A Research & Test: 1 kW, 5000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1 kW 5000 V / 0.2 A Research & Test Rectifiers (NH-RSC5000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-200ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/research-test/nh-rsc30000-0p01a.html
+- title（53）：NH-RSC30000-0.01A 30000 V 0.01 A cable test rectifier
+- description（158）：NH-RSC30000-0.01A 30000 V 0.01 A cable test rectifier: 0.3 kW, 30000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 0.01 A cable test rectifier (NH-RSC30000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/research-test/nh-rsc20000-3a-2.html
+- title（51）：NH-RSC20000-3A-2 20000 V 3 A lab supplies rectifier
+- description（156）：NH-RSC20000-3A-2 20000 V 3 A lab supplies rectifier: 60.0 kW, 20000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 3 A lab supplies rectifier (NH-RSC20000-3A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/research-test/nh-rsc5000-3a-2.html
+- title（49）：NH-RSC5000-3A-2 5000 V 3 A lab supplies rectifier
+- description（153）：NH-RSC5000-3A-2 5000 V 3 A lab supplies rectifier: 15.0 kW, 5000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 3 A lab supplies rectifier (NH-RSC5000-3A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-3a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/research-test/nh-rsc10000-0p02a-2.html
+- title（57）：NH-RSC10000-0.02A-2 10000 V 0.02 A lab supplies rectifier
+- description（154）：NH-RSC10000-0.02A-2 10000 V 0.02 A lab supplies rectifier: 0.2 kW, 10000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.02 A lab supplies rectifier (NH-RSC10000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/research-test/nh-rsc2000-50ma.html
+- title（54）：NH-RSC2000-50mA 0.1 kW 2000 V / 0.05 A Research & Test
+- description（156）：NH-RSC2000-50mA 0.1 kW 2000 V / 0.05 A Research & Test: 0.1 kW, 2000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.1 kW 2000 V / 0.05 A Research & Test Rectifiers (NH-RSC2000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
+
+## /products/research-test/nh-rsc1000-0p1a.html
+- title（49）：NH-RSC1000-0.1A 1000 V 0.1 A SC magnets rectifier
+- description（152）：NH-RSC1000-0.1A 1000 V 0.1 A SC magnets rectifier: 0.1 kW, 1000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.1 A SC magnets rectifier (NH-RSC1000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/research-test/nh-rsc200-800.html
+- title（39）：NH-RSC200-800 200 V 800 A EDM rectifier
+- description（145）：NH-RSC200-800 200 V 800 A EDM rectifier: 160.0 kW, 200.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 800 A EDM rectifier (NH-RSC200-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/research-test/nh-rsc50000-2000ma-2.html
+- title（57）：NH-RSC50000-2000mA-2 100 kW 50000 V / 2 A Research & Test
+- description（155）：NH-RSC50000-2000mA-2 100 kW 50000 V / 2 A Research & Test: 100 kW, 50000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：100 kW 50000 V / 2 A Research & Test Rectifiers (NH-RSC50000-2000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-2000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/research-test/nh-rsc100000-0p05a-3.html
+- title（57）：NH-RSC100000-0.05A-3 100000 V 0.05 A hipot sets rectifier
+- description（155）：NH-RSC100000-0.05A-3 100000 V 0.05 A hipot sets rectifier: 5.0 kW, 100000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.05 A hipot sets rectifier (NH-RSC100000-0.05A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p05a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/research-test/nh-rsc5000-10.html
+- title（60）：NH-RSC5000-10 50 kW 5000 V / 10 A Research & Test Rectifiers
+- description（151）：NH-RSC5000-10 50 kW 5000 V / 10 A Research & Test Rectifiers: 50 kW, 5000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50 kW 5000 V / 10 A Research & Test Rectifiers (NH-RSC5000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/research-test/nh-rsc30-100-14.html
+- title（53）：NH-RSC30-100-14 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-14 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/research-test/nh-rsc200000-10.html
+- title（55）：NH-RSC200000-10 2000 kW 200000 V / 10 A Research & Test
+- description（158）：NH-RSC200000-10 2000 kW 200000 V / 10 A Research & Test: 2000 kW, 200000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 kW 200000 V / 10 A Research & Test Rectifiers (NH-RSC200000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/research-test/nh-rsc100-800.html
+- title（39）：NH-RSC100-800 100 V 800 A EDM rectifier
+- description（144）：NH-RSC100-800 100 V 800 A EDM rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 800 A EDM rectifier (NH-RSC100-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/research-test/nh-rsc600-50-2.html
+- title（39）：NH-RSC600-50-2 600 V 50 A EDM rectifier
+- description（143）：NH-RSC600-50-2 600 V 50 A EDM rectifier: 30.0 kW, 600.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 50 A EDM rectifier (NH-RSC600-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc600-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/research-test/nh-rsc10000-0p2a-3.html
+- title（58）：NH-RSC10000-0.2A-3 10000 V 0.2 A fusion supplies rectifier
+- description（154）：NH-RSC10000-0.2A-3 10000 V 0.2 A fusion supplies rectifier: 2.0 kW, 10000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.2 A fusion supplies rectifier (NH-RSC10000-0.2A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p2a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/research-test/nh-rsc50000-0p2a-2.html
+- title（58）：NH-RSC50000-0.2A-2 50000 V 0.2 A fusion supplies rectifier
+- description（155）：NH-RSC50000-0.2A-2 50000 V 0.2 A fusion supplies rectifier: 10.0 kW, 50000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.2 A fusion supplies rectifier (NH-RSC50000-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/research-test/nh-rsc150000-20ma.html
+- title（56）：NH-RSC150000-20mA 3 kW 150000 V / 0.02 A Research & Test
+- description（158）：NH-RSC150000-20mA 3 kW 150000 V / 0.02 A Research & Test: 3 kW, 150000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 kW 150000 V / 0.02 A Research & Test Rectifiers (NH-RSC150000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/research-test/page-9.html
+- title（48）：Research & Test Rectifiers — p.9 | Nenghua Power
+- description（157）：Page 9. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
+- h1：Research & Test Rectifiers - page 9
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-9.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1694；图片：51
+
+## /products/research-test/nh-rsc20000-3000ma.html
+- title（54）：NH-RSC20000-3000mA 60 kW 20000 V / 3 A Research & Test
+- description（153）：NH-RSC20000-3000mA 60 kW 20000 V / 3 A Research & Test: 60 kW, 20000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 kW 20000 V / 3 A Research & Test Rectifiers (NH-RSC20000-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/research-test/nh-rsc30-100-22.html
+- title（53）：NH-RSC30-100-22 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-22 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc10000-0p02a.html
+- title（53）：NH-RSC10000-0.02A 10000 V 0.02 A SC magnets rectifier
+- description（158）：NH-RSC10000-0.02A 10000 V 0.02 A SC magnets rectifier: 0.2 kW, 10000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 0.02 A SC magnets rectifier (NH-RSC10000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc1500-5a-3.html
+- title（47）：NH-RSC1500-5A-3 1500 V 5 A cable test rectifier
+- description（150）：NH-RSC1500-5A-3 1500 V 5 A cable test rectifier: 7.5 kW, 1500.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 5 A cable test rectifier (NH-RSC1500-5A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/research-test/nh-rsc2000-3a.html
+- title（50）：NH-RSC2000-3A 2000 V 3 A fusion supplies rectifier
+- description（153）：NH-RSC2000-3A 2000 V 3 A fusion supplies rectifier: 6.0 kW, 2000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 3 A fusion supplies rectifier (NH-RSC2000-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/research-test/nh-rsc5000-5000ma-2.html
+- title（54）：NH-RSC5000-5000mA-2 25 kW 5000 V / 5 A Research & Test
+- description（152）：NH-RSC5000-5000mA-2 25 kW 5000 V / 5 A Research & Test: 25 kW, 5000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：25 kW 5000 V / 5 A Research & Test Rectifiers (NH-RSC5000-5000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-5000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/research-test/nh-rsc20000-0p02a-3.html
+- title（56）：NH-RSC20000-0.02A-3 20000 V 0.02 A xenon lamps rectifier
+- description（153）：NH-RSC20000-0.02A-3 20000 V 0.02 A xenon lamps rectifier: 0.4 kW, 20000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.02 A xenon lamps rectifier (NH-RSC20000-0.02A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p02a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/research-test/nh-rsc1000-2000ma-4.html
+- title（53）：NH-RSC1000-2000mA-4 2 kW 1000 V / 2 A Research & Test
+- description（153）：NH-RSC1000-2000mA-4 2 kW 1000 V / 2 A Research & Test Rectifiers: 2 kW, 1000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2 kW 1000 V / 2 A Research & Test Rectifiers (NH-RSC1000-2000mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2000ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/research-test/nh-rsc10000-20ma.html
+- title（56）：NH-RSC10000-20mA 0.2 kW 10000 V / 0.02 A Research & Test
+- description（151）：NH-RSC10000-20mA 0.2 kW 10000 V / 0.02 A Research & Test: 0.2 kW, 10000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.2 kW 10000 V / 0.02 A Research & Test Rectifiers (NH-RSC10000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc30000-5a-2.html
+- title（49）：NH-RSC30000-5A-2 30000 V 5 A cable test rectifier
+- description（155）：NH-RSC30000-5A-2 30000 V 5 A cable test rectifier: 150.0 kW, 30000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 5 A cable test rectifier (NH-RSC30000-5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/research-test/nh-rsc20000-0p05a-2.html
+- title（55）：NH-RSC20000-0.05A-2 20000 V 0.05 A cable test rectifier
+- description（152）：NH-RSC20000-0.05A-2 20000 V 0.05 A cable test rectifier: 1.0 kW, 20000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.05 A cable test rectifier (NH-RSC20000-0.05A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p05a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/research-test/nh-rsc1000-3a.html
+- title（50）：NH-RSC1000-3A 1000 V 3 A fusion supplies rectifier
+- description（153）：NH-RSC1000-3A 1000 V 3 A fusion supplies rectifier: 3.0 kW, 1000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 3 A fusion supplies rectifier (NH-RSC1000-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/research-test/nh-rsc100000-0p01a.html
+- title（55）：NH-RSC100000-0.01A 100000 V 0.01 A cable test rectifier
+- description（153）：NH-RSC100000-0.01A 100000 V 0.01 A cable test rectifier: 1.0 kW, 100000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.01 A cable test rectifier (NH-RSC100000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/research-test/nh-rsc30000-0p5a-2.html
+- title（53）：NH-RSC30000-0.5A-2 30000 V 0.5 A cable test rectifier
+- description（158）：NH-RSC30000-0.5A-2 30000 V 0.5 A cable test rectifier: 15.0 kW, 30000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 0.5 A cable test rectifier (NH-RSC30000-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/research-test/nh-rsc80000-0p01a-2.html
+- title（57）：NH-RSC80000-0.01A-2 80000 V 0.01 A lab supplies rectifier
+- description（154）：NH-RSC80000-0.01A-2 80000 V 0.01 A lab supplies rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：80000 V 0.01 A lab supplies rectifier (NH-RSC80000-0.01A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p01a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/research-test/nh-rsc5000-200ma.html
+- title（52）：NH-RSC5000-200mA 1 kW 5000 V / 0.2 A Research & Test
+- description（154）：NH-RSC5000-200mA 1 kW 5000 V / 0.2 A Research & Test Rectifiers: 1 kW, 5000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1 kW 5000 V / 0.2 A Research & Test Rectifiers (NH-RSC5000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/research-test/nh-rsc30000-50ma.html
+- title（56）：NH-RSC30000-50mA 1.5 kW 30000 V / 0.05 A Research & Test
+- description（151）：NH-RSC30000-50mA 1.5 kW 30000 V / 0.05 A Research & Test: 1.5 kW, 30000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.5 kW 30000 V / 0.05 A Research & Test Rectifiers (NH-RSC30000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/research-test/nh-rsc150000-0p5a-3.html
+- title（55）：NH-RSC150000-0.5A-3 150000 V 0.5 A hipot sets rectifier
+- description（153）：NH-RSC150000-0.5A-3 150000 V 0.5 A hipot sets rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.5 A hipot sets rectifier (NH-RSC150000-0.5A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/research-test/nh-rsc5000-0p05a-3.html
+- title（58）：NH-RSC5000-0.05A-3 5000 V 0.05 A fusion supplies rectifier
+- description（155）：NH-RSC5000-0.05A-3 5000 V 0.05 A fusion supplies rectifier: 0.25 kW, 5000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：5000 V 0.05 A fusion supplies rectifier (NH-RSC5000-0.05A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p05a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/research-test/nh-rsc100000-0p02a-3.html
+- title（59）：NH-RSC100000-0.02A-3 100000 V 0.02 A lab supplies rectifier
+- description（153）：NH-RSC100000-0.02A-3 100000 V 0.02 A lab supplies rectifier: 2.0 kW, 100000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：100000 V 0.02 A lab supplies rectifier (NH-RSC100000-0.02A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p02a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/research-test/nh-rsc50000-0p02a.html
+- title（54）：NH-RSC50000-0.02A 50000 V 0.02 A xenon lamps rectifier
+- description（151）：NH-RSC50000-0.02A 50000 V 0.02 A xenon lamps rectifier: 1.0 kW, 50000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.02 A xenon lamps rectifier (NH-RSC50000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/research-test/nh-rsc1500-0p1a-2.html
+- title（56）：NH-RSC1500-0.1A-2 1500 V 0.1 A fusion supplies rectifier
+- description（152）：NH-RSC1500-0.1A-2 1500 V 0.1 A fusion supplies rectifier: 0.15 kW, 1500.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1500 V 0.1 A fusion supplies rectifier (NH-RSC1500-0.1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc30000-0p02a-3.html
+- title（60）：NH-RSC30000-0.02A-3 30000 V 0.02 A fusion supplies rectifier
+- description（153）：NH-RSC30000-0.02A-3 30000 V 0.02 A fusion supplies rectifier: 0.6 kW, 30000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：30000 V 0.02 A fusion supplies rectifier (NH-RSC30000-0.02A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p02a-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1400；图片：6
 
-## /products/vacuum-coating/nh-vac30-150-5.html
-- title（51）：NH-VAC30-150-5 30 V 150 A xenon UV curing rectifier
-- description（150）：NH-VAC30-150-5 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-5.html
+## /products/research-test/nh-rsc800-200.html
+- title（39）：NH-RSC800-200 800 V 200 A EDM rectifier
+- description（145）：NH-RSC800-200 800 V 200 A EDM rectifier: 160.0 kW, 800.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 200 A EDM rectifier (NH-RSC800-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc800-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
+- 词数：1416；图片：6
 
-## /products/vacuum-coating/nh-vac150000-1000ma.html
-- title（56）：NH-VAC150000-1000mA 150 kW 150000 V / 1 A Vacuum Coating
-- description（156）：NH-VAC150000-1000mA 150 kW 150000 V / 1 A Vacuum Coating &amp; Beam: 150 kW, 150000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：150 kW 150000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-1000ma.html
+## /products/research-test/nh-rsc60-50-23.html
+- title（51）：NH-RSC60-50-23 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-23 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-23.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
+- 词数：1415；图片：6
 
-## /products/vacuum-coating/nh-vac800-25-23.html
-- title（57）：NH-VAC800-25-23 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-23 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-23)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-23.html
+## /products/research-test/nh-rsc5000-3000ma-2.html
+- title（54）：NH-RSC5000-3000mA-2 15 kW 5000 V / 3 A Research & Test
+- description（152）：NH-RSC5000-3000mA-2 15 kW 5000 V / 3 A Research & Test: 15 kW, 5000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 5000 V / 3 A Research & Test Rectifiers (NH-RSC5000-3000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-3000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
+- 词数：1466；图片：6
 
-## /products/vacuum-coating/nh-vac1500-500-3.html
-- title（60）：NH-VAC1500-500-3 1500 V 500 A magnetron sputtering rectifier
-- description（155）：NH-VAC1500-500-3 1500 V 500 A magnetron sputtering rectifier: 750.0 kW, 1500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1500 V 500 A magnetron sputtering rectifier (NH-VAC1500-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-500-3.html
+## /products/research-test/nh-rsc30-100-11.html
+- title（53）：NH-RSC30-100-11 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-11 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
+- 词数：1395；图片：6
 
-## /products/vacuum-coating/nh-vac80-300-5.html
-- title（50）：NH-VAC80-300-5 80 V 300 A vacuum coating rectifier
-- description（154）：NH-VAC80-300-5 80 V 300 A vacuum coating rectifier: 24.0 kW, 80.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 300 A vacuum coating rectifier (NH-VAC80-300-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-5.html
+## /products/research-test/nh-rsc20000-1a.html
+- title（48）：NH-RSC20000-1A 20000 V 1 A xenon lamps rectifier
+- description（153）：NH-RSC20000-1A 20000 V 1 A xenon lamps rectifier: 20.0 kW, 20000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 1 A xenon lamps rectifier (NH-RSC20000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-1a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
+- 词数：1404；图片：6
 
-## /products/vacuum-coating/nh-vac30000-0p01a.html
-- title（54）：NH-VAC30000-0.01A 30000 V 0.01 A X-ray tubes rectifier
-- description（151）：NH-VAC30000-0.01A 30000 V 0.01 A X-ray tubes rectifier: 0.3 kW, 30000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：30000 V 0.01 A X-ray tubes rectifier (NH-VAC30000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/vacuum-coating/nh-vac3000-200ma-5.html
-- title（66）：NH-VAC3000-200mA-5 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC3000-200mA-5 0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam: 0.6 kW, 3000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.6 kW 3000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-200mA-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-200ma-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/vacuum-coating/nh-vac20000-50ma.html
-- title（64）：NH-VAC20000-50mA 1 kW 20000 V / 0.05 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC20000-50mA 1 kW 20000 V / 0.05 A Vacuum Coating &amp; Beam: 1 kW, 20000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1 kW 20000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-50mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/vacuum-coating/nh-vac30000-5000ma-3.html
-- title（56）：NH-VAC30000-5000mA-3 150 kW 30000 V / 5 A Vacuum Coating
-- description（159）：NH-VAC30000-5000mA-3 150 kW 30000 V / 5 A Vacuum Coating &amp; Beam: 150 kW, 30000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：150 kW 30000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-5000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5000ma-3.html
+## /products/research-test/nh-rsc60-50-27.html
+- title（51）：NH-RSC60-50-27 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-27 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-27.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1432；图片：6
 
-## /products/vacuum-coating/nh-vac120-2a.html
-- title（41）：NH-VAC120-2A 120 V 2 A E-chucks rectifier
-- description（144）：NH-VAC120-2A 120 V 2 A E-chucks rectifier: 0.24 kW, 120.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：120 V 2 A E-chucks rectifier (NH-VAC120-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac120-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-9.html
-- title（50）：NH-VAC600-30-9 600 V 30 A vacuum coating rectifier
-- description（148）：NH-VAC600-30-9 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/vacuum-coating/nh-vac2000-20ma-3.html
-- title（56）：NH-VAC2000-20mA-3 0.04 kW 2000 V / 0.02 A Vacuum Coating
-- description（158）：NH-VAC2000-20mA-3 0.04 kW 2000 V / 0.02 A Vacuum Coating &amp; Beam: 0.04 kW, 2000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.04 kW 2000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-20mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-20ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/vacuum-coating/nh-vac100000-1a.html
-- title（53）：NH-VAC100000-1A 100000 V 1 A laser supplies rectifier
-- description（154）：NH-VAC100000-1A 100000 V 1 A laser supplies rectifier: 100.0 kW, 100000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
-- h1：100000 V 1 A laser supplies rectifier (NH-VAC100000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac150000-500ma-2.html
-- title（58）：NH-VAC150000-500mA-2 75 kW 150000 V / 0.5 A Vacuum Coating
-- description（152）：NH-VAC150000-500mA-2 75 kW 150000 V / 0.5 A Vacuum Coating: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：75 kW 150000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-500mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-11.html
-- title（57）：NH-VAC800-25-11 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-11 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-10.html
-- title（52）：NH-VAC30-150-10 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-10 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/vacuum-coating/nh-vac500-1a.html
-- title（41）：NH-VAC500-1A 500 V 1 A E-chucks rectifier
-- description（143）：NH-VAC500-1A 500 V 1 A E-chucks rectifier: 0.5 kW, 500.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：500 V 1 A E-chucks rectifier (NH-VAC500-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac500-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/vacuum-coating/nh-vac1500-50ma-2.html
-- title（56）：NH-VAC1500-50mA-2 0.07 kW 1500 V / 0.05 A Vacuum Coating
-- description（158）：NH-VAC1500-50mA-2 0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam: 0.07 kW, 1500 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-50mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-21.html
-- title（51）：NH-VAC600-30-21 600 V 30 A vacuum coating rectifier
-- description（149）：NH-VAC600-30-21 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1402；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-24.html
-- title（52）：NH-VAC24-200-24 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-24 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-24.html
+## /products/research-test/nh-rsc20000-0p2a.html
+- title（51）：NH-RSC20000-0.2A 20000 V 0.2 A hipot sets rectifier
+- description（155）：NH-RSC20000-0.2A 20000 V 0.2 A hipot sets rectifier: 4.0 kW, 20000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 0.2 A hipot sets rectifier (NH-RSC20000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p2a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1434；图片：6
 
-## /products/vacuum-coating/nh-vac800-25-21.html
-- title（57）：NH-VAC800-25-21 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-21 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-21.html
+## /products/research-test/nh-rsc10000-10-4.html
+- title（50）：NH-RSC10000-10-4 10000 V 10 A cable test rectifier
+- description（157）：NH-RSC10000-10-4 10000 V 10 A cable test rectifier: 100.0 kW, 10000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 10 A cable test rectifier (NH-RSC10000-10-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
+- 词数：1412；图片：6
 
-## /products/vacuum-coating/nh-vac50000-50ma.html
-- title（66）：NH-VAC50000-50mA 2.5 kW 50000 V / 0.05 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC50000-50mA 2.5 kW 50000 V / 0.05 A Vacuum Coating &amp; Beam: 2.5 kW, 50000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：2.5 kW 50000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-50mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/vacuum-coating/nh-vac2000-0p05a-2.html
-- title（56）：NH-VAC2000-0.05A-2 2000 V 0.05 A electron guns rectifier
-- description（152）：NH-VAC2000-0.05A-2 2000 V 0.05 A electron guns rectifier: 0.1 kW, 2000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2000 V 0.05 A electron guns rectifier (NH-VAC2000-0.05A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p05a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p01a-2.html
-- title（59）：NH-VAC80000-0.01A-2 80000 V 0.01 A laser supplies rectifier
-- description（152）：NH-VAC80000-0.01A-2 80000 V 0.01 A laser supplies rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：80000 V 0.01 A laser supplies rectifier (NH-VAC80000-0.01A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p01a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/vacuum-coating/nh-vac48-200.html
-- title（48）：NH-VAC48-200 48 V 200 A laser supplies rectifier
-- description（147）：NH-VAC48-200 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac800-100-6.html
-- title（52）：NH-VAC800-100-6 800 V 100 A vacuum coating rectifier
-- description（157）：NH-VAC800-100-6 800 V 100 A vacuum coating rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 100 A vacuum coating rectifier (NH-VAC800-100-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-23.html
-- title（51）：NH-VAC800-80-23 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-23 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-23)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-23.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-7.html
-- title（51）：NH-VAC30-150-7 30 V 150 A xenon UV curing rectifier
-- description（150）：NH-VAC30-150-7 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-7.html
+## /products/research-test/nh-rsc150000-0p02a-2.html
+- title（58）：NH-RSC150000-0.02A-2 150000 V 0.02 A xenon lamps rectifier
+- description（152）：NH-RSC150000-0.02A-2 150000 V 0.02 A xenon lamps rectifier: 3.0 kW, 150000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：150000 V 0.02 A xenon lamps rectifier (NH-RSC150000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1425；图片：6
 
-## /products/vacuum-coating/nh-vac5000-200ma.html
-- title（62）：NH-VAC5000-200mA 1 kW 5000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（161）：NH-VAC5000-200mA 1 kW 5000 V / 0.2 A Vacuum Coating &amp; Beam: 1 kW, 5000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1 kW 5000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1470；图片：6
-
-## /products/vacuum-coating/nh-vac80-200.html
-- title（57）：NH-VAC80-200 16 kW 80 V / 200 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC80-200 16 kW 80 V / 200 A Vacuum Coating &amp; Beam Rectifiers: 16 kW, 80 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：16 kW 80 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-17.html
-- title（52）：NH-VAC30-150-17 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-17 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-2.html
-- title（50）：NH-VAC600-30-2 600 V 30 A vacuum coating rectifier
-- description（148）：NH-VAC600-30-2 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/vacuum-coating/nh-vac150-2a.html
-- title（41）：NH-VAC150-2A 150 V 2 A E-chucks rectifier
-- description（143）：NH-VAC150-2A 150 V 2 A E-chucks rectifier: 0.3 kW, 150.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：150 V 2 A E-chucks rectifier (NH-VAC150-2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150-2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac80000-1000ma-2.html
-- title（66）：NH-VAC80000-1000mA-2 80 kW 80000 V / 1 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC80000-1000mA-2 80 kW 80000 V / 1 A Vacuum Coating &amp; Beam: 80 kW, 80000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80 kW 80000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-1000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-1000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/vacuum-coating/nh-vac100-300-6.html
-- title（58）：NH-VAC100-300-6 100 V 300 A magnetron sputtering rectifier
-- description（155）：NH-VAC100-300-6 100 V 300 A magnetron sputtering rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 V 300 A magnetron sputtering rectifier (NH-VAC100-300-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/vacuum-coating/nh-vac10000-1000ma.html
-- title（64）：NH-VAC10000-1000mA 10 kW 10000 V / 1 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC10000-1000mA 10 kW 10000 V / 1 A Vacuum Coating &amp; Beam: 10 kW, 10000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：10 kW 10000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/vacuum-coating/nh-vac2000-0p02a-2.html
-- title（56）：NH-VAC2000-0.02A-2 2000 V 0.02 A electron guns rectifier
-- description（153）：NH-VAC2000-0.02A-2 2000 V 0.02 A electron guns rectifier: 0.04 kW, 2000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2000 V 0.02 A electron guns rectifier (NH-VAC2000-0.02A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p02a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-20.html
-- title（53）：NH-VAC1000-50-20 1000 V 50 A plasma systems rectifier
-- description（152）：NH-VAC1000-50-20 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/vacuum-coating/nh-vac800-300-2.html
-- title（58）：NH-VAC800-300-2 800 V 300 A magnetron sputtering rectifier
-- description（152）：NH-VAC800-300-2 800 V 300 A magnetron sputtering rectifier: 240.0 kW, 800.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：800 V 300 A magnetron sputtering rectifier (NH-VAC800-300-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-300-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac1000-0p2a.html
-- title（52）：NH-VAC1000-0.2A 1000 V 0.2 A electron guns rectifier
-- description（155）：NH-VAC1000-0.2A 1000 V 0.2 A electron guns rectifier: 0.2 kW, 1000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 0.2 A electron guns rectifier (NH-VAC1000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-20.html
-- title（51）：NH-VAC800-80-20 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-20 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac20000-1000ma.html
-- title（64）：NH-VAC20000-1000mA 20 kW 20000 V / 1 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC20000-1000mA 20 kW 20000 V / 1 A Vacuum Coating &amp; Beam: 20 kW, 20000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：20 kW 20000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-16.html
-- title（57）：NH-VAC800-25-16 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-16 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac200-50.html
-- title（57）：NH-VAC200-50 10 kW 200 V / 50 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC200-50 10 kW 200 V / 50 A Vacuum Coating &amp; Beam Rectifiers: 10 kW, 200 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：10 kW 200 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-16.html
-- title（53）：NH-VAC1000-20-16 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-16 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/vacuum-coating/nh-vac1500-200-4.html
-- title（54）：NH-VAC1500-200-4 1500 V 200 A vacuum coating rectifier
-- description（153）：NH-VAC1500-200-4 1500 V 200 A vacuum coating rectifier: 300.0 kW, 1500.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1500 V 200 A vacuum coating rectifier (NH-VAC1500-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-200-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-18.html
-- title（51）：NH-VAC600-30-18 600 V 30 A vacuum coating rectifier
-- description（149）：NH-VAC600-30-18 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-3.html
-- title（50）：NH-VAC800-80-3 800 V 80 A plasma systems rectifier
-- description（148）：NH-VAC800-80-3 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/vacuum-coating/nh-vac1500-20ma-4.html
-- title（56）：NH-VAC1500-20mA-4 0.03 kW 1500 V / 0.02 A Vacuum Coating
-- description（158）：NH-VAC1500-20mA-4 0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20mA-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20ma-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-17.html
-- title（51）：NH-VAC600-30-17 600 V 30 A vacuum coating rectifier
-- description（149）：NH-VAC600-30-17 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/vacuum-coating/nh-vac800-20.html
-- title（57）：NH-VAC800-20 16 kW 800 V / 20 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC800-20 16 kW 800 V / 20 A Vacuum Coating &amp; Beam Rectifiers: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：16 kW 800 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac80-200-3.html
-- title（47）：NH-VAC80-200-3 80 V 200 A ion plating rectifier
-- description（151）：NH-VAC80-200-3 80 V 200 A ion plating rectifier: 16.0 kW, 80.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 200 A ion plating rectifier (NH-VAC80-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/vacuum-coating/nh-vac80-800.html
-- title（57）：NH-VAC80-800 64 kW 80 V / 800 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC80-800 64 kW 80 V / 800 A Vacuum Coating &amp; Beam Rectifiers: 64 kW, 80 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：64 kW 80 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-800)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/vacuum-coating/nh-vac1500-20-6.html
-- title（58）：NH-VAC1500-20-6 1500 V 20 A magnetron sputtering rectifier
-- description（155）：NH-VAC1500-20-6 1500 V 20 A magnetron sputtering rectifier: 30.0 kW, 1500.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1500 V 20 A magnetron sputtering rectifier (NH-VAC1500-20-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac100000-500ma.html
-- title（56）：NH-VAC100000-500mA 50 kW 100000 V / 0.5 A Vacuum Coating
-- description（157）：NH-VAC100000-500mA 50 kW 100000 V / 0.5 A Vacuum Coating &amp; Beam: 50 kW, 100000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：50 kW 100000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/vacuum-coating/nh-vac10000-3000ma.html
-- title（64）：NH-VAC10000-3000mA 30 kW 10000 V / 3 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC10000-3000mA 30 kW 10000 V / 3 A Vacuum Coating &amp; Beam: 30 kW, 10000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：30 kW 10000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/vacuum-coating/nh-vac1000-100ma-2.html
-- title（66）：NH-VAC1000-100mA-2 0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC1000-100mA-2 0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam: 0.1 kW, 1000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-100mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1471；图片：6
-
-## /products/vacuum-coating/nh-vac800-500-2.html
-- title（53）：NH-VAC800-500-2 800 V 500 A plasma spraying rectifier
-- description（151）：NH-VAC800-500-2 800 V 500 A plasma spraying rectifier: 400.0 kW, 800.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：800 V 500 A plasma spraying rectifier (NH-VAC800-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-12.html
-- title（51）：NH-VAC800-80-12 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-12 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/vacuum-coating/nh-vac600-3a.html
-- title（41）：NH-VAC600-3A 600 V 3 A E-chucks rectifier
-- description（143）：NH-VAC600-3A 600 V 3 A E-chucks rectifier: 1.8 kW, 600.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 3 A E-chucks rectifier (NH-VAC600-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
-
-## /products/vacuum-coating/nh-vac80000-10ma-3.html
-- title（57）：NH-VAC80000-10mA-3 0.8 kW 80000 V / 0.01 A Vacuum Coating
-- description（152）：NH-VAC80000-10mA-3 0.8 kW 80000 V / 0.01 A Vacuum Coating: 0.8 kW, 80000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.8 kW 80000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-10mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-10ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/vacuum-coating/nh-vac400-300.html
-- title（60）：NH-VAC400-300 120 kW 400 V / 300 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC400-300 120 kW 400 V / 300 A Vacuum Coating &amp; Beam: 120 kW, 400 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：120 kW 400 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1472；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-9.html
-- title（50）：NH-VAC800-20-9 800 V 20 A vacuum coating rectifier
-- description（148）：NH-VAC800-20-9 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/vacuum-coating/nh-vac100-200.html
-- title（59）：NH-VAC100-200 20 kW 100 V / 200 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC100-200 20 kW 100 V / 200 A Vacuum Coating &amp; Beam: 20 kW, 100 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：20 kW 100 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/nh-vac400-50-3.html
-- title（56）：NH-VAC400-50-3 400 V 50 A magnetron sputtering rectifier
-- description（152）：NH-VAC400-50-3 400 V 50 A magnetron sputtering rectifier: 20.0 kW, 400.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：400 V 50 A magnetron sputtering rectifier (NH-VAC400-50-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/vacuum-coating/nh-vac30000-200ma-2.html
-- title（66）：NH-VAC30000-200mA-2 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC30000-200mA-2 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam: 6 kW, 30000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-200mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-200ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac1500-200.html
-- title（62）：NH-VAC1500-200 300 kW 1500 V / 200 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC1500-200 300 kW 1500 V / 200 A Vacuum Coating &amp; Beam: 300 kW, 1500 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：300 kW 1500 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/vacuum-coating/nh-vac1000-0p1a-3.html
-- title（52）：NH-VAC1000-0.1A-3 1000 V 0.1 A X-ray tubes rectifier
-- description（155）：NH-VAC1000-0.1A-3 1000 V 0.1 A X-ray tubes rectifier: 0.1 kW, 1000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 0.1 A X-ray tubes rectifier (NH-VAC1000-0.1A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p1a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/vacuum-coating/nh-vac100000-50ma-2.html
-- title（57）：NH-VAC100000-50mA-2 5 kW 100000 V / 0.05 A Vacuum Coating
-- description（151）：NH-VAC100000-50mA-2 5 kW 100000 V / 0.05 A Vacuum Coating: 5 kW, 100000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：5 kW 100000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-50mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-50ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/vacuum-coating/nh-vac20000-500ma-2.html
-- title（56）：NH-VAC20000-500mA-2 10 kW 20000 V / 0.5 A Vacuum Coating
-- description（156）：NH-VAC20000-500mA-2 10 kW 20000 V / 0.5 A Vacuum Coating &amp; Beam: 10 kW, 20000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：10 kW 20000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-500mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-500ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/vacuum-coating/nh-vac80000-10.html
-- title（62）：NH-VAC80000-10 800 kW 80000 V / 10 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC80000-10 800 kW 80000 V / 10 A Vacuum Coating &amp; Beam: 800 kW, 80000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：800 kW 80000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p01a.html
-- title（56）：NH-VAC80000-0.01A 80000 V 0.01 A electron guns rectifier
-- description（153）：NH-VAC80000-0.01A 80000 V 0.01 A electron guns rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80000 V 0.01 A electron guns rectifier (NH-VAC80000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/vacuum-coating/nh-vac80-50.html
-- title（65）：NH-VAC80-50 4 kW 80 V / 50 A Vacuum Coating &amp; Beam Rectifiers
-- description（161）：NH-VAC80-50 4 kW 80 V / 50 A Vacuum Coating &amp; Beam Rectifiers: 4 kW, 80 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：4 kW 80 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac800-100-7.html
-- title（52）：NH-VAC800-100-7 800 V 100 A vacuum coating rectifier
-- description（157）：NH-VAC800-100-7 800 V 100 A vacuum coating rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 100 A vacuum coating rectifier (NH-VAC800-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/vacuum-coating/nh-vac2000-10-2.html
-- title（61）：NH-VAC2000-10-2 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC2000-10-2 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam: 20 kW, 2000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：20 kW 2000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac50000-10-2.html
-- title（64）：NH-VAC50000-10-2 500 kW 50000 V / 10 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC50000-10-2 500 kW 50000 V / 10 A Vacuum Coating &amp; Beam: 500 kW, 50000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：500 kW 50000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-18.html
-- title（53）：NH-VAC1000-20-18 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-18 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/vacuum-coating/nh-vac1000-200-3.html
-- title（64）：NH-VAC1000-200-3 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC1000-200-3 200 kW 1000 V / 200 A Vacuum Coating &amp; Beam: 200 kW, 1000 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：200 kW 1000 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/vacuum-coating/nh-vac1000-800.html
-- title（53）：NH-VAC1000-800 1000 V 800 A plasma spraying rectifier
-- description（152）：NH-VAC1000-800 1000 V 800 A plasma spraying rectifier: 800.0 kW, 1000.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1000 V 800 A plasma spraying rectifier (NH-VAC1000-800)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac100-300-2.html
-- title（61）：NH-VAC100-300-2 30 kW 100 V / 300 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC100-300-2 30 kW 100 V / 300 A Vacuum Coating &amp; Beam: 30 kW, 100 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 kW 100 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-300-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac400-500-4.html
-- title（49）：NH-VAC400-500-4 400 V 500 A ion plating rectifier
-- description（155）：NH-VAC400-500-4 400 V 500 A ion plating rectifier: 200.0 kW, 400.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：400 V 500 A ion plating rectifier (NH-VAC400-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/vacuum-coating/nh-vac1000-2000.html
-- title（50）：NH-VAC1000-2000 1000 V 2000 A EB melting rectifier
-- description（151）：NH-VAC1000-2000 1000 V 2000 A EB melting rectifier: 2000.0 kW, 1000.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1000 V 2000 A EB melting rectifier (NH-VAC1000-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac200000-0p01a-2.html
-- title（61）：NH-VAC200000-0.01A-2 200000 V 0.01 A laser supplies rectifier
-- description（155）：NH-VAC200000-0.01A-2 200000 V 0.01 A laser supplies rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：200000 V 0.01 A laser supplies rectifier (NH-VAC200000-0.01A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-0p01a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-27.html
-- title（51）：NH-VAC800-80-27 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-27 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-27)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-27.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/vacuum-coating/nh-vac400-200.html
-- title（59）：NH-VAC400-200 80 kW 400 V / 200 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC400-200 80 kW 400 V / 200 A Vacuum Coating &amp; Beam: 80 kW, 400 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 kW 400 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/vacuum-coating/page-4.html
-- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.4 | Nenghua Power
-- description（158）：Page 4. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 4
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-4.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2003；图片：51
-
-## /products/vacuum-coating/nh-vac1000-10-15.html
-- title（53）：NH-VAC1000-10-15 1000 V 10 A vacuum coating rectifier
-- description（152）：NH-VAC1000-10-15 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/vacuum-coating/nh-vac80000-1000ma.html
-- title（64）：NH-VAC80000-1000mA 80 kW 80000 V / 1 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC80000-1000mA 80 kW 80000 V / 1 A Vacuum Coating &amp; Beam: 80 kW, 80000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80 kW 80000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-3.html
-- title（51）：NH-VAC24-200-3 24 V 200 A xenon UV curing rectifier
-- description（156）：NH-VAC24-200-3 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac100000-200ma.html
-- title（56）：NH-VAC100000-200mA 20 kW 100000 V / 0.2 A Vacuum Coating
-- description（157）：NH-VAC100000-200mA 20 kW 100000 V / 0.2 A Vacuum Coating &amp; Beam: 20 kW, 100000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：20 kW 100000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac100000-0p5a.html
-- title（56）：NH-VAC100000-0.5A 100000 V 0.5 A electron guns rectifier
-- description（154）：NH-VAC100000-0.5A 100000 V 0.5 A electron guns rectifier: 50.0 kW, 100000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100000 V 0.5 A electron guns rectifier (NH-VAC100000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/vacuum-coating/page-12.html
-- title（59）：Vacuum Coating &amp; Beam Rectifiers — p.12 | Nenghua Power
-- description（158）：Page 12. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by powe
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 12
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-12.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1763；图片：51
-
-## /products/vacuum-coating/nh-vac2000-50ma-4.html
-- title（66）：NH-VAC2000-50mA-4 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC2000-50mA-4 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam: 0.1 kW, 2000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-50mA-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-50ma-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/vacuum-coating/nh-vac10000-3a.html
-- title（50）：NH-VAC10000-3A 10000 V 3 A electron guns rectifier
-- description（155）：NH-VAC10000-3A 10000 V 3 A electron guns rectifier: 30.0 kW, 10000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10000 V 3 A electron guns rectifier (NH-VAC10000-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-6.html
-- title（56）：NH-VAC800-25-6 800 V 25 A magnetron sputtering rectifier
-- description（154）：NH-VAC800-25-6 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-6.html
+## /products/research-test/nh-rsc50000-0p05a-5.html
+- title（55）：NH-RSC50000-0.05A-5 50000 V 0.05 A SC magnets rectifier
+- description（152）：NH-RSC50000-0.05A-5 50000 V 0.05 A SC magnets rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.05 A SC magnets rectifier (NH-RSC50000-0.05A-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p05a-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1411；图片：6
 
-## /products/vacuum-coating/nh-vac24-200-19.html
-- title（52）：NH-VAC24-200-19 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-19 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/vacuum-coating/nh-vac20000-20ma.html
-- title（66）：NH-VAC20000-20mA 0.4 kW 20000 V / 0.02 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC20000-20mA 0.4 kW 20000 V / 0.02 A Vacuum Coating &amp; Beam: 0.4 kW, 20000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.4 kW 20000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC20000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac20000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-6.html
-- title（50）：NH-VAC48-200-6 48 V 200 A laser supplies rectifier
-- description（149）：NH-VAC48-200-6 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/vacuum-coating/nh-vac10000-100ma.html
-- title（64）：NH-VAC10000-100mA 1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC10000-100mA 1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam: 1 kW, 10000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1 kW 10000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-20.html
-- title（57）：NH-VAC800-25-20 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-20 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac1500-200-3.html
-- title（64）：NH-VAC1500-200-3 300 kW 1500 V / 200 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC1500-200-3 300 kW 1500 V / 200 A Vacuum Coating &amp; Beam: 300 kW, 1500 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：300 kW 1500 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-25.html
-- title（51）：NH-VAC600-30-25 600 V 30 A vacuum coating rectifier
-- description（149）：NH-VAC600-30-25 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-20.html
-- title（50）：NH-VAC1000-10-20 1000 V 10 A X-ray tubes rectifier
-- description（155）：NH-VAC1000-10-20 1000 V 10 A X-ray tubes rectifier: 10.0 kW, 1000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A X-ray tubes rectifier (NH-VAC1000-10-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/vacuum-coating/nh-vac100-5000.html
-- title（48）：NH-VAC100-5000 100 V 5000 A EB melting rectifier
-- description（155）：NH-VAC100-5000 100 V 5000 A EB melting rectifier: 500.0 kW, 100.0 V, 5000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 5000 A EB melting rectifier (NH-VAC100-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-23.html
-- title（51）：NH-VAC48-200-23 48 V 200 A laser supplies rectifier
-- description（150）：NH-VAC48-200-23 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-23)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-23.html
+## /products/research-test/nh-rsc30-100.html
+- title（50）：NH-RSC30-100 30 V 100 A lab electrolysis rectifier
+- description（147）：NH-RSC30-100 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1436；图片：6
 
-## /products/vacuum-coating/nh-vac100000-100ma.html
-- title（56）：NH-VAC100000-100mA 10 kW 100000 V / 0.1 A Vacuum Coating
-- description（157）：NH-VAC100000-100mA 10 kW 100000 V / 0.1 A Vacuum Coating &amp; Beam: 10 kW, 100000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：10 kW 100000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-100ma.html
+## /products/research-test/nh-rsc1500-200.html
+- title（41）：NH-RSC1500-200 1500 V 200 A EDM rectifier
+- description（148）：NH-RSC1500-200 1500 V 200 A EDM rectifier: 300.0 kW, 1500.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 200 A EDM rectifier (NH-RSC1500-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-200.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
+- 词数：1414；图片：6
 
-## /products/vacuum-coating/nh-vac800-20-3.html
-- title（50）：NH-VAC800-20-3 800 V 20 A vacuum coating rectifier
-- description（148）：NH-VAC800-20-3 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-3.html
+## /products/research-test/nh-rsc30000-0p05a-2.html
+- title（55）：NH-RSC30000-0.05A-2 30000 V 0.05 A SC magnets rectifier
+- description（152）：NH-RSC30000-0.05A-2 30000 V 0.05 A SC magnets rectifier: 1.5 kW, 30000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 0.05 A SC magnets rectifier (NH-RSC30000-0.05A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p05a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/research-test/nh-rsc100000-20ma.html
+- title（56）：NH-RSC100000-20mA 2 kW 100000 V / 0.02 A Research & Test
+- description（158）：NH-RSC100000-20mA 2 kW 100000 V / 0.02 A Research & Test: 2 kW, 100000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 100000 V / 0.02 A Research & Test Rectifiers (NH-RSC100000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/research-test/nh-rsc1500-10ma-2.html
+- title（57）：NH-RSC1500-10mA-2 0.01 kW 1500 V / 0.01 A Research & Test
+- description（152）：NH-RSC1500-10mA-2 0.01 kW 1500 V / 0.01 A Research & Test: 0.01 kW, 1500 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.01 kW 1500 V / 0.01 A Research & Test Rectifiers (NH-RSC1500-10mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-10ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/research-test/nh-rsc3000-3a.html
+- title（45）：NH-RSC3000-3A 3000 V 3 A cable test rectifier
+- description（148）：NH-RSC3000-3A 3000 V 3 A cable test rectifier: 9.0 kW, 3000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 3 A cable test rectifier (NH-RSC3000-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/research-test/nh-rsc20000-500ma-2.html
+- title（57）：NH-RSC20000-500mA-2 10 kW 20000 V / 0.5 A Research & Test
+- description（158）：NH-RSC20000-500mA-2 10 kW 20000 V / 0.5 A Research & Test: 10 kW, 20000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 20000 V / 0.5 A Research & Test Rectifiers (NH-RSC20000-500mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-500ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/research-test/nh-rsc80000-1a-2.html
+- title（51）：NH-RSC80000-1A-2 80000 V 1 A accelerators rectifier
+- description（156）：NH-RSC80000-1A-2 80000 V 1 A accelerators rectifier: 80.0 kW, 80000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80000 V 1 A accelerators rectifier (NH-RSC80000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/research-test/nh-rsc3000-0p1a.html
+- title（49）：NH-RSC3000-0.1A 3000 V 0.1 A hipot sets rectifier
+- description（152）：NH-RSC3000-0.1A 3000 V 0.1 A hipot sets rectifier: 0.3 kW, 3000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 0.1 A hipot sets rectifier (NH-RSC3000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/research-test/nh-rsc30-100-21.html
+- title（53）：NH-RSC30-100-21 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-21 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/research-test/nh-rsc10000-1a.html
+- title（49）：NH-RSC10000-1A 10000 V 1 A accelerators rectifier
+- description（154）：NH-RSC10000-1A 10000 V 1 A accelerators rectifier: 10.0 kW, 10000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 1 A accelerators rectifier (NH-RSC10000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/research-test/nh-rsc200000-0p1a-2.html
+- title（55）：NH-RSC200000-0.1A-2 200000 V 0.1 A cable test rectifier
+- description（153）：NH-RSC200000-0.1A-2 200000 V 0.1 A cable test rectifier: 20.0 kW, 200000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200000 V 0.1 A cable test rectifier (NH-RSC200000-0.1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/research-test/nh-rsc200000-10-2.html
+- title（57）：NH-RSC200000-10-2 2000 kW 200000 V / 10 A Research & Test
+- description（152）：NH-RSC200000-10-2 2000 kW 200000 V / 10 A Research & Test: 2000 kW, 200000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2000 kW 200000 V / 10 A Research & Test Rectifiers (NH-RSC200000-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/research-test/nh-rsc1000-0p5a-3.html
+- title（52）：NH-RSC1000-0.5A-3 1000 V 0.5 A xenon lamps rectifier
+- description（155）：NH-RSC1000-0.5A-3 1000 V 0.5 A xenon lamps rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.5 A xenon lamps rectifier (NH-RSC1000-0.5A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/research-test/nh-rsc200000-0p01a-3.html
+- title（58）：NH-RSC200000-0.01A-3 200000 V 0.01 A xenon lamps rectifier
+- description（152）：NH-RSC200000-0.01A-3 200000 V 0.01 A xenon lamps rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：200000 V 0.01 A xenon lamps rectifier (NH-RSC200000-0.01A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p01a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc150000-0p5a-2.html
+- title（57）：NH-RSC150000-0.5A-2 150000 V 0.5 A accelerators rectifier
+- description（155）：NH-RSC150000-0.5A-2 150000 V 0.5 A accelerators rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.5 A accelerators rectifier (NH-RSC150000-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/research-test/nh-rsc1500-10.html
+- title（60）：NH-RSC1500-10 15 kW 1500 V / 10 A Research & Test Rectifiers
+- description（151）：NH-RSC1500-10 15 kW 1500 V / 10 A Research & Test Rectifiers: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：15 kW 1500 V / 10 A Research & Test Rectifiers (NH-RSC1500-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/research-test/nh-rsc5000-2a-2.html
+- title（48）：NH-RSC5000-2A-2 5000 V 2 A xenon lamps rectifier
+- description（152）：NH-RSC5000-2A-2 5000 V 2 A xenon lamps rectifier: 10.0 kW, 5000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 2 A xenon lamps rectifier (NH-RSC5000-2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/research-test/nh-rsc100000-0p5a.html
+- title（55）：NH-RSC100000-0.5A 100000 V 0.5 A lab supplies rectifier
+- description（153）：NH-RSC100000-0.5A 100000 V 0.5 A lab supplies rectifier: 50.0 kW, 100000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.5 A lab supplies rectifier (NH-RSC100000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc30000-0p02a.html
+- title（58）：NH-RSC30000-0.02A 30000 V 0.02 A fusion supplies rectifier
+- description（155）：NH-RSC30000-0.02A 30000 V 0.02 A fusion supplies rectifier: 0.6 kW, 30000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 0.02 A fusion supplies rectifier (NH-RSC30000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/research-test/nh-rsc1500-5000ma.html
+- title（53）：NH-RSC1500-5000mA 7.5 kW 1500 V / 5 A Research & Test
+- description（155）：NH-RSC1500-5000mA 7.5 kW 1500 V / 5 A Research & Test Rectifiers: 7.5 kW, 1500 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：7.5 kW 1500 V / 5 A Research & Test Rectifiers (NH-RSC1500-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/research-test/nh-rsc5000-0p02a-2.html
+- title（53）：NH-RSC5000-0.02A-2 5000 V 0.02 A SC magnets rectifier
+- description（157）：NH-RSC5000-0.02A-2 5000 V 0.02 A SC magnets rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.02 A SC magnets rectifier (NH-RSC5000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/research-test/nh-rsc10000-20ma-2.html
+- title（58）：NH-RSC10000-20mA-2 0.2 kW 10000 V / 0.02 A Research & Test
+- description（153）：NH-RSC10000-20mA-2 0.2 kW 10000 V / 0.02 A Research & Test: 0.2 kW, 10000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.2 kW 10000 V / 0.02 A Research & Test Rectifiers (NH-RSC10000-20mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-20ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/research-test/nh-rsc60-50-22.html
+- title（51）：NH-RSC60-50-22 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-22 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1388；图片：6
+
+## /products/research-test/nh-rsc50000-0p1a.html
+- title（53）：NH-RSC50000-0.1A 50000 V 0.1 A accelerators rectifier
+- description（157）：NH-RSC50000-0.1A 50000 V 0.1 A accelerators rectifier: 5.0 kW, 50000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 0.1 A accelerators rectifier (NH-RSC50000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/research-test/nh-rsc1500-100ma-2.html
+- title（57）：NH-RSC1500-100mA-2 0.15 kW 1500 V / 0.1 A Research & Test
+- description（151）：NH-RSC1500-100mA-2 0.15 kW 1500 V / 0.1 A Research & Test: 0.15 kW, 1500 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.15 kW 1500 V / 0.1 A Research & Test Rectifiers (NH-RSC1500-100mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/research-test/nh-rsc80-500.html
+- title（37）：NH-RSC80-500 80 V 500 A EDM rectifier
+- description（141）：NH-RSC80-500 80 V 500 A EDM rectifier: 40.0 kW, 80.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 500 A EDM rectifier (NH-RSC80-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80-500.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1409；图片：6
 
-## /products/vacuum-coating/nh-vac50000-0p05a.html
-- title（56）：NH-VAC50000-0.05A 50000 V 0.05 A electron guns rectifier
-- description（153）：NH-VAC50000-0.05A 50000 V 0.05 A electron guns rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：50000 V 0.05 A electron guns rectifier (NH-VAC50000-0.05A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-0p05a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-8.html
-- title（50）：NH-VAC48-200-8 48 V 200 A laser supplies rectifier
-- description（149）：NH-VAC48-200-8 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-12.html
-- title（57）：NH-VAC600-40-12 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-12 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac100-300-5.html
-- title（53）：NH-VAC100-300-5 100 V 300 A plasma spraying rectifier
-- description（158）：NH-VAC100-300-5 100 V 300 A plasma spraying rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 300 A plasma spraying rectifier (NH-VAC100-300-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/vacuum-coating/nh-vac100-500.html
-- title（59）：NH-VAC100-500 50 kW 100 V / 500 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC100-500 50 kW 100 V / 500 A Vacuum Coating &amp; Beam: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50 kW 100 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/vacuum-coating/nh-vac50000-10ma.html
-- title（66）：NH-VAC50000-10mA 0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC50000-10mA 0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam: 0.5 kW, 50000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac1000-1000.html
-- title（50）：NH-VAC1000-1000 1000 V 1000 A EB melting rectifier
-- description（151）：NH-VAC1000-1000 1000 V 1000 A EB melting rectifier: 1000.0 kW, 1000.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1000 V 1000 A EB melting rectifier (NH-VAC1000-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/page-5.html
-- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.5 | Nenghua Power
-- description（158）：Page 5. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 5
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-5.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2003；图片：51
-
-## /products/vacuum-coating/nh-vac1000-10-16.html
-- title（53）：NH-VAC1000-10-16 1000 V 10 A vacuum coating rectifier
-- description（152）：NH-VAC1000-10-16 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-10.html
-- title（51）：NH-VAC600-30-10 600 V 30 A vacuum coating rectifier
-- description（149）：NH-VAC600-30-10 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac2000-10-3.html
-- title（61）：NH-VAC2000-10-3 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC2000-10-3 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam: 20 kW, 2000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：20 kW 2000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/vacuum-coating/nh-vac150000-20ma-2.html
-- title（57）：NH-VAC150000-20mA-2 3 kW 150000 V / 0.02 A Vacuum Coating
-- description（151）：NH-VAC150000-20mA-2 3 kW 150000 V / 0.02 A Vacuum Coating: 3 kW, 150000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：3 kW 150000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-20mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-20ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac1500-3a.html
-- title（48）：NH-VAC1500-3A 1500 V 3 A electron guns rectifier
-- description（151）：NH-VAC1500-3A 1500 V 3 A electron guns rectifier: 4.5 kW, 1500.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 3 A electron guns rectifier (NH-VAC1500-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/vacuum-coating/nh-vac400-50.html
-- title（57）：NH-VAC400-50 20 kW 400 V / 50 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC400-50 20 kW 400 V / 50 A Vacuum Coating &amp; Beam Rectifiers: 20 kW, 400 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：20 kW 400 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1471；图片：6
-
-## /products/vacuum-coating/nh-vac400-200-2.html
-- title（48）：NH-VAC400-200-2 400 V 200 A EB melting rectifier
-- description（153）：NH-VAC400-200-2 400 V 200 A EB melting rectifier: 80.0 kW, 400.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：400 V 200 A EB melting rectifier (NH-VAC400-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p5a.html
-- title（54）：NH-VAC80000-0.5A 80000 V 0.5 A electron guns rectifier
-- description（151）：NH-VAC80000-0.5A 80000 V 0.5 A electron guns rectifier: 40.0 kW, 80000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80000 V 0.5 A electron guns rectifier (NH-VAC80000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-9.html
-- title（50）：NH-VAC48-200-9 48 V 200 A laser supplies rectifier
-- description（149）：NH-VAC48-200-9 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/vacuum-coating/nh-vac1500-0p2a.html
-- title（50）：NH-VAC1500-0.2A 1500 V 0.2 A X-ray tubes rectifier
-- description（153）：NH-VAC1500-0.2A 1500 V 0.2 A X-ray tubes rectifier: 0.3 kW, 1500.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 0.2 A X-ray tubes rectifier (NH-VAC1500-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-24.html
-- title（52）：NH-VAC30-150-24 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-24 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-15.html
-- title（51）：NH-VAC800-20-15 800 V 20 A vacuum coating rectifier
-- description（149）：NH-VAC800-20-15 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-15.html
-- title（53）：NH-VAC1000-20-15 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-15 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-6.html
-- title（52）：NH-VAC1000-10-6 1000 V 10 A vacuum coating rectifier
-- description（151）：NH-VAC1000-10-6 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-22.html
-- title（53）：NH-VAC1000-50-22 1000 V 50 A plasma cutting rectifier
-- description（158）：NH-VAC1000-50-22 1000 V 50 A plasma cutting rectifier: 50.0 kW, 1000.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma cutting rectifier (NH-VAC1000-50-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-24.html
-- title（51）：NH-VAC48-200-24 48 V 200 A laser supplies rectifier
-- description（150）：NH-VAC48-200-24 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-15.html
-- title（52）：NH-VAC24-200-15 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-15 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac2000-3000ma-2.html
-- title（63）：NH-VAC2000-3000mA-2 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC2000-3000mA-2 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam: 6 kW, 2000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：6 kW 2000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-3000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-3000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac500-100.html
-- title（44）：NH-VAC500-100 500 V 100 A E-chucks rectifier
-- description（149）：NH-VAC500-100 500 V 100 A E-chucks rectifier: 50.0 kW, 500.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：500 V 100 A E-chucks rectifier (NH-VAC500-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac500-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac100-50-3.html
-- title（44）：NH-VAC100-50-3 100 V 50 A E-chucks rectifier
-- description（147）：NH-VAC100-50-3 100 V 50 A E-chucks rectifier: 5.0 kW, 100.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 50 A E-chucks rectifier (NH-VAC100-50-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-7.html
-- title（56）：NH-VAC800-25-7 800 V 25 A magnetron sputtering rectifier
-- description（154）：NH-VAC800-25-7 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-24.html
-- title（51）：NH-VAC800-80-24 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-24 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-25.html
-- title（52）：NH-VAC24-200-25 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-25 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac300-100.html
-- title（44）：NH-VAC300-100 300 V 100 A E-chucks rectifier
-- description（149）：NH-VAC300-100 300 V 100 A E-chucks rectifier: 30.0 kW, 300.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：300 V 100 A E-chucks rectifier (NH-VAC300-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac300-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac150000-0p1a.html
-- title（54）：NH-VAC150000-0.1A 150000 V 0.1 A X-ray tubes rectifier
-- description（152）：NH-VAC150000-0.1A 150000 V 0.1 A X-ray tubes rectifier: 15.0 kW, 150000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：150000 V 0.1 A X-ray tubes rectifier (NH-VAC150000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac2000-10-4.html
-- title（61）：NH-VAC2000-10-4 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC2000-10-4 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam: 20 kW, 2000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：20 kW 2000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/vacuum-coating/nh-vac400-300-8.html
-- title（58）：NH-VAC400-300-8 400 V 300 A magnetron sputtering rectifier
-- description（152）：NH-VAC400-300-8 400 V 300 A magnetron sputtering rectifier: 120.0 kW, 400.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：400 V 300 A magnetron sputtering rectifier (NH-VAC400-300-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-9.html
-- title（51）：NH-VAC24-200-9 24 V 200 A xenon UV curing rectifier
-- description（150）：NH-VAC24-200-9 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-21.html
-- title（52）：NH-VAC30-150-21 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-21 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac2000-10-6.html
-- title（61）：NH-VAC2000-10-6 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC2000-10-6 20 kW 2000 V / 10 A Vacuum Coating &amp; Beam: 20 kW, 2000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：20 kW 2000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-10-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/vacuum-coating/nh-vac1500-20ma-2.html
-- title（56）：NH-VAC1500-20mA-2 0.03 kW 1500 V / 0.02 A Vacuum Coating
-- description（158）：NH-VAC1500-20mA-2 0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.03 kW 1500 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac100-100-5.html
-- title（48）：NH-VAC100-100-5 100 V 100 A EB melting rectifier
-- description（153）：NH-VAC100-100-5 100 V 100 A EB melting rectifier: 10.0 kW, 100.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 100 A EB melting rectifier (NH-VAC100-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/vacuum-coating/nh-vac30000-20ma.html
-- title（66）：NH-VAC30000-20mA 0.6 kW 30000 V / 0.02 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC30000-20mA 0.6 kW 30000 V / 0.02 A Vacuum Coating &amp; Beam: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.6 kW 30000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-16.html
-- title（53）：NH-VAC1000-50-16 1000 V 50 A plasma systems rectifier
-- description（152）：NH-VAC1000-50-16 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p1a.html
-- title（54）：NH-VAC80000-0.1A 80000 V 0.1 A electron guns rectifier
-- description（158）：NH-VAC80000-0.1A 80000 V 0.1 A electron guns rectifier: 8.0 kW, 80000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80000 V 0.1 A electron guns rectifier (NH-VAC80000-0.1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/vacuum-coating/nh-vac100-200-3.html
-- title（52）：NH-VAC100-200-3 100 V 200 A vacuum coating rectifier
-- description（157）：NH-VAC100-200-3 100 V 200 A vacuum coating rectifier: 20.0 kW, 100.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 200 A vacuum coating rectifier (NH-VAC100-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/vacuum-coating/page-2.html
-- title（58）：Vacuum Coating &amp; Beam Rectifiers — p.2 | Nenghua Power
-- description（158）：Page 2. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 2
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-2.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2002；图片：51
-
-## /products/vacuum-coating/nh-vac600-40-11.html
-- title（57）：NH-VAC600-40-11 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-11 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac200000-500ma.html
-- title（57）：NH-VAC200000-500mA 100 kW 200000 V / 0.5 A Vacuum Coating
-- description（152）：NH-VAC200000-500mA 100 kW 200000 V / 0.5 A Vacuum Coating: 100 kW, 200000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 kW 200000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/page-11.html
-- title（59）：Vacuum Coating &amp; Beam Rectifiers — p.11 | Nenghua Power
-- description（158）：Page 11. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by powe
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 11
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-11.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1763；图片：51
-
-## /products/vacuum-coating/nh-vac150000-10ma.html
-- title（57）：NH-VAC150000-10mA 1.5 kW 150000 V / 0.01 A Vacuum Coating
-- description（153）：NH-VAC150000-10mA 1.5 kW 150000 V / 0.01 A Vacuum Coating: 1.5 kW, 150000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.5 kW 150000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-10mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-10ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac100-50-6.html
-- title（51）：NH-VAC100-50-6 100 V 50 A plasma spraying rectifier
-- description（154）：NH-VAC100-50-6 100 V 50 A plasma spraying rectifier: 5.0 kW, 100.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 50 A plasma spraying rectifier (NH-VAC100-50-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-50-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-10.html
-- title（53）：NH-VAC1000-50-10 1000 V 50 A plasma systems rectifier
-- description（152）：NH-VAC1000-50-10 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac30000-5000ma.html
-- title（65）：NH-VAC30000-5000mA 150 kW 30000 V / 5 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC30000-5000mA 150 kW 30000 V / 5 A Vacuum Coating &amp; Beam: 150 kW, 30000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：150 kW 30000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-5000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-13.html
-- title（51）：NH-VAC48-200-13 48 V 200 A laser supplies rectifier
-- description（150）：NH-VAC48-200-13 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/vacuum-coating/nh-vac200-3000.html
-- title（48）：NH-VAC200-3000 200 V 3000 A EB melting rectifier
-- description（155）：NH-VAC200-3000 200 V 3000 A EB melting rectifier: 600.0 kW, 200.0 V, 3000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：200 V 3000 A EB melting rectifier (NH-VAC200-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/vacuum-coating/nh-vac600-10.html
-- title（56）：NH-VAC600-10 6 kW 600 V / 10 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC600-10 6 kW 600 V / 10 A Vacuum Coating &amp; Beam Rectifiers: 6 kW, 600 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：6 kW 600 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC600-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-18.html
-- title（51）：NH-VAC800-20-18 800 V 20 A vacuum coating rectifier
-- description（149）：NH-VAC800-20-18 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/nh-vac1500-100ma-2.html
-- title（56）：NH-VAC1500-100mA-2 0.15 kW 1500 V / 0.1 A Vacuum Coating
-- description（157）：NH-VAC1500-100mA-2 0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam: 0.15 kW, 1500 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-100mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-100ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/vacuum-coating/
-- title（52）：Vacuum Coating &amp; Beam Rectifiers - Nenghua Power
-- description（158）：High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by power and vol
-- h1：Vacuum Coating &amp; Beam Rectifiers
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：1995；图片：51
-
-## /products/vacuum-coating/nh-vac100000-0p01a.html
-- title（56）：NH-VAC100000-0.01A 100000 V 0.01 A X-ray tubes rectifier
-- description（154）：NH-VAC100000-0.01A 100000 V 0.01 A X-ray tubes rectifier: 1.0 kW, 100000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100000 V 0.01 A X-ray tubes rectifier (NH-VAC100000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-19.html
-- title（53）：NH-VAC1000-50-19 1000 V 50 A plasma systems rectifier
-- description（152）：NH-VAC1000-50-19 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/vacuum-coating/nh-vac2000-5000ma-2.html
-- title（64）：NH-VAC2000-5000mA-2 10 kW 2000 V / 5 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC2000-5000mA-2 10 kW 2000 V / 5 A Vacuum Coating &amp; Beam: 10 kW, 2000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10 kW 2000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-5000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-5000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac80000-20ma.html
-- title（66）：NH-VAC80000-20mA 1.6 kW 80000 V / 0.02 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC80000-20mA 1.6 kW 80000 V / 0.02 A Vacuum Coating &amp; Beam: 1.6 kW, 80000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1.6 kW 80000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac30000-1000ma-3.html
-- title（66）：NH-VAC30000-1000mA-3 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC30000-1000mA-3 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam: 30 kW, 30000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：30 kW 30000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-1000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1000ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/vacuum-coating/nh-vac10000-0p01a.html
-- title（54）：NH-VAC10000-0.01A 10000 V 0.01 A X-ray tubes rectifier
-- description（151）：NH-VAC10000-0.01A 10000 V 0.01 A X-ray tubes rectifier: 0.1 kW, 10000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：10000 V 0.01 A X-ray tubes rectifier (NH-VAC10000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/vacuum-coating/nh-vac100000-200ma-2.html
-- title（58）：NH-VAC100000-200mA-2 20 kW 100000 V / 0.2 A Vacuum Coating
-- description（152）：NH-VAC100000-200mA-2 20 kW 100000 V / 0.2 A Vacuum Coating: 20 kW, 100000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：20 kW 100000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-200mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-200ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/vacuum-coating/nh-vac3000-5a.html
-- title（49）：NH-VAC3000-5A 3000 V 5 A laser supplies rectifier
-- description（151）：NH-VAC3000-5A 3000 V 5 A laser supplies rectifier: 15.0 kW, 3000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
-- h1：3000 V 5 A laser supplies rectifier (NH-VAC3000-5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/vacuum-coating/nh-vac1500-200-5.html
-- title（51）：NH-VAC1500-200-5 1500 V 200 A ion plating rectifier
-- description（158）：NH-VAC1500-200-5 1500 V 200 A ion plating rectifier: 300.0 kW, 1500.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 200 A ion plating rectifier (NH-VAC1500-200-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-200-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac600-20-2.html
-- title（50）：NH-VAC600-20-2 600 V 20 A vacuum coating rectifier
-- description（154）：NH-VAC600-20-2 600 V 20 A vacuum coating rectifier: 12.0 kW, 600.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 20 A vacuum coating rectifier (NH-VAC600-20-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-20-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/vacuum-coating/nh-vac5000-500ma-2.html
-- title（66）：NH-VAC5000-500mA-2 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC5000-500mA-2 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam: 2.5 kW, 5000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-500mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-500ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac5000-1000ma-3.html
-- title（63）：NH-VAC5000-1000mA-3 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC5000-1000mA-3 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam: 5 kW, 5000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5 kW 5000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-1000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/nh-vac800-50-3.html
-- title（59）：NH-VAC800-50-3 40 kW 800 V / 50 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC800-50-3 40 kW 800 V / 50 A Vacuum Coating &amp; Beam: 40 kW, 800 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：40 kW 800 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-50-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/vacuum-coating/nh-vac1500-100ma-3.html
-- title（56）：NH-VAC1500-100mA-3 0.15 kW 1500 V / 0.1 A Vacuum Coating
-- description（157）：NH-VAC1500-100mA-3 0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam: 0.15 kW, 1500 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.15 kW 1500 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-100mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-100ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/vacuum-coating/nh-vac5000-2a-2.html
-- title（50）：NH-VAC5000-2A-2 5000 V 2 A electron guns rectifier
-- description（154）：NH-VAC5000-2A-2 5000 V 2 A electron guns rectifier: 10.0 kW, 5000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5000 V 2 A electron guns rectifier (NH-VAC5000-2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac600-200-3.html
-- title（53）：NH-VAC600-200-3 600 V 200 A plasma spraying rectifier
-- description（151）：NH-VAC600-200-3 600 V 200 A plasma spraying rectifier: 120.0 kW, 600.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：600 V 200 A plasma spraying rectifier (NH-VAC600-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-8.html
-- title（50）：NH-VAC800-80-8 800 V 80 A plasma systems rectifier
-- description（148）：NH-VAC800-80-8 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-10.html
-- title（51）：NH-VAC800-20-10 800 V 20 A vacuum coating rectifier
-- description（149）：NH-VAC800-20-10 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac80000-50ma-2.html
-- title（66）：NH-VAC80000-50mA-2 4 kW 80000 V / 0.05 A Vacuum Coating &amp; Beam
-- description（154）：NH-VAC80000-50mA-2 4 kW 80000 V / 0.05 A Vacuum Coating &amp; Beam: 4 kW, 80000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
-- h1：4 kW 80000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-50mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-50ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac50000-100ma.html
-- title（64）：NH-VAC50000-100mA 5 kW 50000 V / 0.1 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC50000-100mA 5 kW 50000 V / 0.1 A Vacuum Coating &amp; Beam: 5 kW, 50000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：5 kW 50000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-100mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-100ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac100-800-3.html
-- title（61）：NH-VAC100-800-3 80 kW 100 V / 800 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC100-800-3 80 kW 100 V / 800 A Vacuum Coating &amp; Beam: 80 kW, 100 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 kW 100 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-800-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-800-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac1000-3000ma.html
-- title（61）：NH-VAC1000-3000mA 3 kW 1000 V / 3 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC1000-3000mA 3 kW 1000 V / 3 A Vacuum Coating &amp; Beam: 3 kW, 1000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3 kW 1000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1475；图片：6
-
-## /products/vacuum-coating/nh-vac1500-20-5.html
-- title（49）：NH-VAC1500-20-5 1500 V 20 A ion plating rectifier
-- description（154）：NH-VAC1500-20-5 1500 V 20 A ion plating rectifier: 30.0 kW, 1500.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 20 A ion plating rectifier (NH-VAC1500-20-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/vacuum-coating/nh-vac30-150.html
-- title（49）：NH-VAC30-150 30 V 150 A xenon UV curing rectifier
-- description（148）：NH-VAC30-150 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/vacuum-coating/page-13.html
-- title（59）：Vacuum Coating &amp; Beam Rectifiers — p.13 | Nenghua Power
-- description（158）：Page 13. High-voltage low-current supply for sputtering, ion plating, e-guns, X-ray tubes, accelerators, lasers and radar transmitters. Pre-configured by powe
-- h1：Vacuum Coating &amp; Beam Rectifiers - page 13
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/page-13.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1757；图片：51
-
-## /products/vacuum-coating/nh-vac800-80-25.html
-- title（51）：NH-VAC800-80-25 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-25 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac100000-0p05a.html
-- title（58）：NH-VAC100000-0.05A 100000 V 0.05 A electron guns rectifier
-- description（152）：NH-VAC100000-0.05A 100000 V 0.05 A electron guns rectifier: 5.0 kW, 100000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：100000 V 0.05 A electron guns rectifier (NH-VAC100000-0.05A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p05a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1391；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-8.html
-- title（52）：NH-VAC1000-50-8 1000 V 50 A plasma systems rectifier
-- description（151）：NH-VAC1000-50-8 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
-
-## /products/vacuum-coating/nh-vac50000-10.html
-- title（62）：NH-VAC50000-10 500 kW 50000 V / 10 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC50000-10 500 kW 50000 V / 10 A Vacuum Coating &amp; Beam: 500 kW, 50000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：500 kW 50000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/vacuum-coating/nh-vac1000-5000ma-2.html
-- title（63）：NH-VAC1000-5000mA-2 5 kW 1000 V / 5 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC1000-5000mA-2 5 kW 1000 V / 5 A Vacuum Coating &amp; Beam: 5 kW, 1000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5 kW 1000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-5000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-5000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/vacuum-coating/nh-vac1500-10-4.html
-- title（61）：NH-VAC1500-10-4 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC1500-10-4 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：15 kW 1500 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-10-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac80-200-4.html
-- title（51）：NH-VAC80-200-4 80 V 200 A plasma spraying rectifier
-- description（155）：NH-VAC80-200-4 80 V 200 A plasma spraying rectifier: 16.0 kW, 80.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 200 A plasma spraying rectifier (NH-VAC80-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac150000-0p5a.html
-- title（57）：NH-VAC150000-0.5A 150000 V 0.5 A laser supplies rectifier
-- description（155）：NH-VAC150000-0.5A 150000 V 0.5 A laser supplies rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：150000 V 0.5 A laser supplies rectifier (NH-VAC150000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac1000-100ma-3.html
-- title（66）：NH-VAC1000-100mA-3 0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC1000-100mA-3 0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam: 0.1 kW, 1000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.1 kW 1000 V / 0.1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-100mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/vacuum-coating/nh-vac300-3a.html
-- title（41）：NH-VAC300-3A 300 V 3 A E-chucks rectifier
-- description（143）：NH-VAC300-3A 300 V 3 A E-chucks rectifier: 0.9 kW, 300.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：300 V 3 A E-chucks rectifier (NH-VAC300-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac300-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/vacuum-coating/nh-vac100-100-4.html
-- title（58）：NH-VAC100-100-4 100 V 100 A magnetron sputtering rectifier
-- description（155）：NH-VAC100-100-4 100 V 100 A magnetron sputtering rectifier: 10.0 kW, 100.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 V 100 A magnetron sputtering rectifier (NH-VAC100-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/vacuum-coating/nh-vac800-25.html
-- title（54）：NH-VAC800-25 800 V 25 A magnetron sputtering rectifier
-- description（152）：NH-VAC800-25 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-18.html
-- title（53）：NH-VAC1000-50-18 1000 V 50 A plasma systems rectifier
-- description（152）：NH-VAC1000-50-18 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-12.html
-- title（53）：NH-VAC1000-20-12 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-12 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-12.html
-- title（53）：NH-VAC1000-50-12 1000 V 50 A plasma systems rectifier
-- description（152）：NH-VAC1000-50-12 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac800-20-16.html
-- title（51）：NH-VAC800-20-16 800 V 20 A vacuum coating rectifier
-- description（149）：NH-VAC800-20-16 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-4.html
-- title（56）：NH-VAC800-25-4 800 V 25 A magnetron sputtering rectifier
-- description（154）：NH-VAC800-25-4 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-8.html
-- title（56）：NH-VAC600-40-8 600 V 40 A magnetron sputtering rectifier
-- description（154）：NH-VAC600-40-8 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20ma.html
-- title（65）：NH-VAC1000-20mA 0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC1000-20mA 0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/vacuum-coating/nh-vac80-200-5.html
-- title（50）：NH-VAC80-200-5 80 V 200 A plasma cutting rectifier
-- description（154）：NH-VAC80-200-5 80 V 200 A plasma cutting rectifier: 16.0 kW, 80.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 200 A plasma cutting rectifier (NH-VAC80-200-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-200-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac24-200.html
-- title（49）：NH-VAC24-200 24 V 200 A xenon UV curing rectifier
-- description（148）：NH-VAC24-200 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/vacuum-coating/nh-vac5000-2000ma-2.html
-- title（64）：NH-VAC5000-2000mA-2 10 kW 5000 V / 2 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC5000-2000mA-2 10 kW 5000 V / 2 A Vacuum Coating &amp; Beam: 10 kW, 5000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10 kW 5000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-2000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-2000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/vacuum-coating/nh-vac1500-5000ma.html
-- title（63）：NH-VAC1500-5000mA 7.5 kW 1500 V / 5 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC1500-5000mA 7.5 kW 1500 V / 5 A Vacuum Coating &amp; Beam: 7.5 kW, 1500 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：7.5 kW 1500 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-5000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-5000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-12.html
-- title（53）：NH-VAC1000-10-12 1000 V 10 A vacuum coating rectifier
-- description（152）：NH-VAC1000-10-12 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1407；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p01a-3.html
-- title（58）：NH-VAC80000-0.01A-3 80000 V 0.01 A electron guns rectifier
-- description（155）：NH-VAC80000-0.01A-3 80000 V 0.01 A electron guns rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80000 V 0.01 A electron guns rectifier (NH-VAC80000-0.01A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p01a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-3.html
-- title（52）：NH-VAC1000-20-3 1000 V 20 A laser supplies rectifier
-- description（151）：NH-VAC1000-20-3 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/vacuum-coating/nh-vac150000-500ma-3.html
-- title（58）：NH-VAC150000-500mA-3 75 kW 150000 V / 0.5 A Vacuum Coating
-- description（152）：NH-VAC150000-500mA-3 75 kW 150000 V / 0.5 A Vacuum Coating: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：75 kW 150000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-500mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-500ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/vacuum-coating/nh-vac400-300-2.html
-- title（62）：NH-VAC400-300-2 120 kW 400 V / 300 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC400-300-2 120 kW 400 V / 300 A Vacuum Coating &amp; Beam: 120 kW, 400 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：120 kW 400 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC400-300-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-300-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/vacuum-coating/nh-vac2000-3000ma-3.html
-- title（63）：NH-VAC2000-3000mA-3 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC2000-3000mA-3 6 kW 2000 V / 3 A Vacuum Coating &amp; Beam: 6 kW, 2000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：6 kW 2000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-3000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-3000ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20ma-3.html
-- title（56）：NH-VAC1000-20mA-3 0.02 kW 1000 V / 0.02 A Vacuum Coating
-- description（157）：NH-VAC1000-20mA-3 0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
-- h1：0.02 kW 1000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-20mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/vacuum-coating/nh-vac1000-50-17.html
-- title（53）：NH-VAC1000-50-17 1000 V 50 A plasma systems rectifier
-- description（152）：NH-VAC1000-50-17 1000 V 50 A plasma systems rectifier: 50 kW, 1000 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 50 A plasma systems rectifier (NH-VAC1000-50-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-50-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac150000-1000ma-2.html
-- title（58）：NH-VAC150000-1000mA-2 150 kW 150000 V / 1 A Vacuum Coating
-- description（151）：NH-VAC150000-1000mA-2 150 kW 150000 V / 1 A Vacuum Coating: 150 kW, 150000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：150 kW 150000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-1000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-1000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/vacuum-coating/nh-vac400-5000.html
-- title（48）：NH-VAC400-5000 400 V 5000 A EB melting rectifier
-- description（156）：NH-VAC400-5000 400 V 5000 A EB melting rectifier: 2000.0 kW, 400.0 V, 5000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：400 V 5000 A EB melting rectifier (NH-VAC400-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/vacuum-coating/nh-vac3000-1000ma.html
-- title（61）：NH-VAC3000-1000mA 3 kW 3000 V / 1 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC3000-1000mA 3 kW 3000 V / 1 A Vacuum Coating &amp; Beam: 3 kW, 3000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3 kW 3000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-14.html
-- title（51）：NH-VAC48-200-14 48 V 200 A laser supplies rectifier
-- description（150）：NH-VAC48-200-14 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-15.html
-- title（51）：NH-VAC800-80-15 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-15 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/vacuum-coating/nh-vac600-50.html
-- title（42）：NH-VAC600-50 600 V 50 A E-chucks rectifier
-- description（146）：NH-VAC600-50 600 V 50 A E-chucks rectifier: 30.0 kW, 600.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 50 A E-chucks rectifier (NH-VAC600-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-26.html
-- title（51）：NH-VAC800-80-26 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-26 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-26)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/vacuum-coating/nh-vac200-300-4.html
-- title（58）：NH-VAC200-300-4 200 V 300 A magnetron sputtering rectifier
-- description（155）：NH-VAC200-300-4 200 V 300 A magnetron sputtering rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：200 V 300 A magnetron sputtering rectifier (NH-VAC200-300-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-300-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-30.html
-- title（57）：NH-VAC800-25-30 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-30 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-30)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-30.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/vacuum-coating/nh-vac200-100.html
-- title（59）：NH-VAC200-100 20 kW 200 V / 100 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC200-100 20 kW 200 V / 100 A Vacuum Coating &amp; Beam: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：20 kW 200 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac150000-20ma.html
-- title（66）：NH-VAC150000-20mA 3 kW 150000 V / 0.02 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC150000-20mA 3 kW 150000 V / 0.02 A Vacuum Coating &amp; Beam: 3 kW, 150000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
-- h1：3 kW 150000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC150000-20mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-20ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-22.html
-- title（57）：NH-VAC600-40-22 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-22 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac80-100.html
-- title（56）：NH-VAC80-100 8 kW 80 V / 100 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC80-100 8 kW 80 V / 100 A Vacuum Coating &amp; Beam Rectifiers: 8 kW, 80 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：8 kW 80 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac800-100-2.html
-- title（61）：NH-VAC800-100-2 80 kW 800 V / 100 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC800-100-2 80 kW 800 V / 100 A Vacuum Coating &amp; Beam: 80 kW, 800 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 kW 800 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC800-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/vacuum-coating/nh-vac1000-200ma.html
-- title（64）：NH-VAC1000-200mA 0.2 kW 1000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC1000-200mA 0.2 kW 1000 V / 0.2 A Vacuum Coating &amp; Beam: 0.2 kW, 1000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.2 kW 1000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1478；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-7.html
-- title（56）：NH-VAC600-40-7 600 V 40 A magnetron sputtering rectifier
-- description（154）：NH-VAC600-40-7 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-17.html
-- title（51）：NH-VAC48-200-17 48 V 200 A laser supplies rectifier
-- description（150）：NH-VAC48-200-17 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac80-100-4.html
-- title（50）：NH-VAC80-100-4 80 V 100 A vacuum coating rectifier
-- description（153）：NH-VAC80-100-4 80 V 100 A vacuum coating rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 100 A vacuum coating rectifier (NH-VAC80-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-17.html
-- title（52）：NH-VAC24-200-17 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-17 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac200-300-2.html
-- title（61）：NH-VAC200-300-2 60 kW 200 V / 300 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC200-300-2 60 kW 200 V / 300 A Vacuum Coating &amp; Beam: 60 kW, 200 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 kW 200 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200-300-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-300-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/vacuum-coating/nh-vac600-40-17.html
-- title（57）：NH-VAC600-40-17 600 V 40 A magnetron sputtering rectifier
-- description（155）：NH-VAC600-40-17 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac30000-3000ma.html
-- title（64）：NH-VAC30000-3000mA 90 kW 30000 V / 3 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC30000-3000mA 90 kW 30000 V / 3 A Vacuum Coating &amp; Beam: 90 kW, 30000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：90 kW 30000 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/vacuum-coating/nh-vac10000-50ma.html
-- title（66）：NH-VAC10000-50mA 0.5 kW 10000 V / 0.05 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC10000-50mA 0.5 kW 10000 V / 0.05 A Vacuum Coating &amp; Beam: 0.5 kW, 10000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.5 kW 10000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-50mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/vacuum-coating/nh-vac5000-500ma-3.html
-- title（66）：NH-VAC5000-500mA-3 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（159）：NH-VAC5000-500mA-3 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam: 2.5 kW, 5000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-500mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-500ma-3.html
+## /products/research-test/nh-rsc5000-5000ma.html
+- title（52）：NH-RSC5000-5000mA 25 kW 5000 V / 5 A Research & Test
+- description（153）：NH-RSC5000-5000mA 25 kW 5000 V / 5 A Research & Test Rectifiers: 25 kW, 5000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：25 kW 5000 V / 5 A Research & Test Rectifiers (NH-RSC5000-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-5000ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1457；图片：6
 
-## /products/vacuum-coating/nh-vac5000-5000ma-2.html
-- title（64）：NH-VAC5000-5000mA-2 25 kW 5000 V / 5 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC5000-5000mA-2 25 kW 5000 V / 5 A Vacuum Coating &amp; Beam: 25 kW, 5000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：25 kW 5000 V / 5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-5000mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-5000ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/vacuum-coating/nh-vac1000-100-5.html
-- title（60）：NH-VAC1000-100-5 1000 V 100 A magnetron sputtering rectifier
-- description（155）：NH-VAC1000-100-5 1000 V 100 A magnetron sputtering rectifier: 100.0 kW, 1000.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：1000 V 100 A magnetron sputtering rectifier (NH-VAC1000-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac1000-0p5a-3.html
-- title（55）：NH-VAC1000-0.5A-3 1000 V 0.5 A laser supplies rectifier
-- description（158）：NH-VAC1000-0.5A-3 1000 V 0.5 A laser supplies rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 0.5 A laser supplies rectifier (NH-VAC1000-0.5A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p5a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac5000-500ma.html
-- title（64）：NH-VAC5000-500mA 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC5000-500mA 2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam: 2.5 kW, 5000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2.5 kW 5000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/vacuum-coating/nh-vac800-800-2.html
-- title（52）：NH-VAC800-800-2 800 V 800 A vacuum coating rectifier
-- description（158）：NH-VAC800-800-2 800 V 800 A vacuum coating rectifier: 640.0 kW, 800.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 800 A vacuum coating rectifier (NH-VAC800-800-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-800-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
-
-## /products/vacuum-coating/nh-vac3000-20ma-2.html
-- title（56）：NH-VAC3000-20mA-2 0.06 kW 3000 V / 0.02 A Vacuum Coating
-- description（157）：NH-VAC3000-20mA-2 0.06 kW 3000 V / 0.02 A Vacuum Coating &amp; Beam: 0.06 kW, 3000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%.
-- h1：0.06 kW 3000 V / 0.02 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-20mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-20ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac50000-10ma-2.html
-- title（57）：NH-VAC50000-10mA-2 0.5 kW 50000 V / 0.01 A Vacuum Coating
-- description（152）：NH-VAC50000-10mA-2 0.5 kW 50000 V / 0.01 A Vacuum Coating: 0.5 kW, 50000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac100-300-4.html
-- title（52）：NH-VAC100-300-4 100 V 300 A vacuum coating rectifier
-- description（157）：NH-VAC100-300-4 100 V 300 A vacuum coating rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 V 300 A vacuum coating rectifier (NH-VAC100-300-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-300-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/vacuum-coating/nh-vac5000-1a.html
-- title（48）：NH-VAC5000-1A 5000 V 1 A electron guns rectifier
-- description（151）：NH-VAC5000-1A 5000 V 1 A electron guns rectifier: 5.0 kW, 5000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5000 V 1 A electron guns rectifier (NH-VAC5000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-6.html
-- title（51）：NH-VAC30-150-6 30 V 150 A xenon UV curing rectifier
-- description（150）：NH-VAC30-150-6 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/vacuum-coating/nh-vac800-25-28.html
-- title（57）：NH-VAC800-25-28 800 V 25 A magnetron sputtering rectifier
-- description（155）：NH-VAC800-25-28 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 25 A magnetron sputtering rectifier (NH-VAC800-25-28)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-25-28.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-19.html
-- title（52）：NH-VAC30-150-19 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-19 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/vacuum-coating/nh-vac2000-0p05a.html
-- title（52）：NH-VAC2000-0.05A 2000 V 0.05 A X-ray tubes rectifier
-- description（156）：NH-VAC2000-0.05A 2000 V 0.05 A X-ray tubes rectifier: 0.1 kW, 2000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：2000 V 0.05 A X-ray tubes rectifier (NH-VAC2000-0.05A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-0p05a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-15.html
-- title（52）：NH-VAC30-150-15 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-15 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-5.html
-- title（50）：NH-VAC48-200-5 48 V 200 A laser supplies rectifier
-- description（149）：NH-VAC48-200-5 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac2000-10-7.html
-- title（49）：NH-VAC2000-10-7 2000 V 10 A X-ray tubes rectifier
-- description（154）：NH-VAC2000-10-7 2000 V 10 A X-ray tubes rectifier: 20.0 kW, 2000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：2000 V 10 A X-ray tubes rectifier (NH-VAC2000-10-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-10-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-11.html
-- title（52）：NH-VAC30-150-11 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-11 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-7.html
-- title（50）：NH-VAC800-80-7 800 V 80 A plasma systems rectifier
-- description（148）：NH-VAC800-80-7 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/vacuum-coating/nh-vac1500-20-2.html
-- title（61）：NH-VAC1500-20-2 30 kW 1500 V / 20 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC1500-20-2 30 kW 1500 V / 20 A Vacuum Coating &amp; Beam: 30 kW, 1500 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 kW 1500 V / 20 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-20-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-20-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/vacuum-coating/nh-vac100000-200ma-3.html
-- title（58）：NH-VAC100000-200mA-3 20 kW 100000 V / 0.2 A Vacuum Coating
-- description（152）：NH-VAC100000-200mA-3 20 kW 100000 V / 0.2 A Vacuum Coating: 20 kW, 100000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：20 kW 100000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100000-200mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-200ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/vacuum-coating/nh-vac80-500-3.html
-- title（51）：NH-VAC80-500-3 80 V 500 A plasma spraying rectifier
-- description（155）：NH-VAC80-500-3 80 V 500 A plasma spraying rectifier: 40.0 kW, 80.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 V 500 A plasma spraying rectifier (NH-VAC80-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-500-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/vacuum-coating/nh-vac30000-1a-3.html
-- title（50）：NH-VAC30000-1A-3 30000 V 1 A X-ray tubes rectifier
-- description（155）：NH-VAC30000-1A-3 30000 V 1 A X-ray tubes rectifier: 30.0 kW, 30000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30000 V 1 A X-ray tubes rectifier (NH-VAC30000-1A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/vacuum-coating/nh-vac1500-3000ma-3.html
-- title（65）：NH-VAC1500-3000mA-3 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC1500-3000mA-3 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam: 4.5 kW, 1500 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-3000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3000ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac80-300.html
-- title（57）：NH-VAC80-300 24 kW 80 V / 300 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC80-300 24 kW 80 V / 300 A Vacuum Coating &amp; Beam Rectifiers: 24 kW, 80 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：24 kW 80 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/vacuum-coating/nh-vac400-20-2.html
-- title（50）：NH-VAC400-20-2 400 V 20 A vacuum coating rectifier
-- description（153）：NH-VAC400-20-2 400 V 20 A vacuum coating rectifier: 8.0 kW, 400.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：400 V 20 A vacuum coating rectifier (NH-VAC400-20-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-20-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac48-200-3.html
-- title（50）：NH-VAC48-200-3 48 V 200 A laser supplies rectifier
-- description（149）：NH-VAC48-200-3 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/vacuum-coating/nh-vac1000-1a.html
-- title（49）：NH-VAC1000-1A 1000 V 1 A laser supplies rectifier
-- description（152）：NH-VAC1000-1A 1000 V 1 A laser supplies rectifier: 1.0 kW, 1000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 1 A laser supplies rectifier (NH-VAC1000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/vacuum-coating/nh-vac5000-0p5a.html
-- title（53）：NH-VAC5000-0.5A 5000 V 0.5 A laser supplies rectifier
-- description（156）：NH-VAC5000-0.5A 5000 V 0.5 A laser supplies rectifier: 2.5 kW, 5000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5000 V 0.5 A laser supplies rectifier (NH-VAC5000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-0p5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/vacuum-coating/nh-vac3000-50ma.html
-- title（65）：NH-VAC3000-50mA 0.15 kW 3000 V / 0.05 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC3000-50mA 0.15 kW 3000 V / 0.05 A Vacuum Coating &amp; Beam: 0.15 kW, 3000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.15 kW 3000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC3000-50mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-14.html
-- title（51）：NH-VAC800-80-14 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-14 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/vacuum-coating/nh-vac150-0p5a.html
-- title（45）：NH-VAC150-0.5A 150 V 0.5 A E-chucks rectifier
-- description（148）：NH-VAC150-0.5A 150 V 0.5 A E-chucks rectifier: 0.07 kW, 150.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：150 V 0.5 A E-chucks rectifier (NH-VAC150-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150-0p5a.html
+## /products/research-test/nh-rsc30-100-4.html
+- title（52）：NH-RSC30-100-4 30 V 100 A lab electrolysis rectifier
+- description（149）：NH-RSC30-100-4 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-4.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1417；图片：6
 
-## /products/vacuum-coating/nh-vac100-800.html
-- title（59）：NH-VAC100-800 80 kW 100 V / 800 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC100-800 80 kW 100 V / 800 A Vacuum Coating &amp; Beam: 80 kW, 100 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：80 kW 100 V / 800 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC100-800)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-2.html
-- title（61）：NH-VAC1000-10-2 10 kW 1000 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC1000-10-2 10 kW 1000 V / 10 A Vacuum Coating &amp; Beam: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10 kW 1000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac1000-300.html
-- title（62）：NH-VAC1000-300 300 kW 1000 V / 300 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC1000-300 300 kW 1000 V / 300 A Vacuum Coating &amp; Beam: 300 kW, 1000 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：300 kW 1000 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/vacuum-coating/nh-vac80000-500ma.html
-- title（65）：NH-VAC80000-500mA 40 kW 80000 V / 0.5 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC80000-500mA 40 kW 80000 V / 0.5 A Vacuum Coating &amp; Beam: 40 kW, 80000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：40 kW 80000 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac600-100.html
-- title（59）：NH-VAC600-100 60 kW 600 V / 100 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC600-100 60 kW 600 V / 100 A Vacuum Coating &amp; Beam: 60 kW, 600 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 kW 600 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC600-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-16.html
-- title（52）：NH-VAC30-150-16 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-16 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/vacuum-coating/nh-vac600-30-14.html
-- title（51）：NH-VAC600-30-14 600 V 30 A vacuum coating rectifier
-- description（149）：NH-VAC600-30-14 600 V 30 A vacuum coating rectifier: 18 kW, 600 V, 30 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 30 A vacuum coating rectifier (NH-VAC600-30-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-30-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/vacuum-coating/nh-vac3000-1a.html
-- title（49）：NH-VAC3000-1A 3000 V 1 A laser supplies rectifier
-- description（152）：NH-VAC3000-1A 3000 V 1 A laser supplies rectifier: 3.0 kW, 3000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3000 V 1 A laser supplies rectifier (NH-VAC3000-1A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac3000-1a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/vacuum-coating/nh-vac1500-10-7.html
-- title（51）：NH-VAC1500-10-7 1500 V 10 A electron guns rectifier
-- description（156）：NH-VAC1500-10-7 1500 V 10 A electron guns rectifier: 15.0 kW, 1500.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1500 V 10 A electron guns rectifier (NH-VAC1500-10-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/vacuum-coating/nh-vac1500-50.html
-- title（59）：NH-VAC1500-50 75 kW 1500 V / 50 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC1500-50 75 kW 1500 V / 50 A Vacuum Coating &amp; Beam: 75 kW, 1500 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：75 kW 1500 V / 50 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-50)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/vacuum-coating/nh-vac1000-20-17.html
-- title（53）：NH-VAC1000-20-17 1000 V 20 A laser supplies rectifier
-- description（152）：NH-VAC1000-20-17 1000 V 20 A laser supplies rectifier: 20 kW, 1000 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 20 A laser supplies rectifier (NH-VAC1000-20-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-20-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac400-1000.html
-- title（48）：NH-VAC400-1000 400 V 1000 A EB melting rectifier
-- description（155）：NH-VAC400-1000 400 V 1000 A EB melting rectifier: 400.0 kW, 400.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：400 V 1000 A EB melting rectifier (NH-VAC400-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/vacuum-coating/nh-vac1500-500ma-2.html
-- title（56）：NH-VAC1500-500mA-2 0.75 kW 1500 V / 0.5 A Vacuum Coating
-- description（157）：NH-VAC1500-500mA-2 0.75 kW 1500 V / 0.5 A Vacuum Coating &amp; Beam: 0.75 kW, 1500 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.75 kW 1500 V / 0.5 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-500mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-500ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/vacuum-coating/nh-vac30000-200ma.html
-- title（64）：NH-VAC30000-200mA 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC30000-200mA 6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam: 6 kW, 30000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：6 kW 30000 V / 0.2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-200mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-200ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/vacuum-coating/nh-vac150-3a.html
-- title（41）：NH-VAC150-3A 150 V 3 A E-chucks rectifier
-- description（144）：NH-VAC150-3A 150 V 3 A E-chucks rectifier: 0.45 kW, 150.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：150 V 3 A E-chucks rectifier (NH-VAC150-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1406；图片：6
-
-## /products/vacuum-coating/nh-vac10000-10ma.html
-- title（66）：NH-VAC10000-10mA 0.1 kW 10000 V / 0.01 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC10000-10mA 0.1 kW 10000 V / 0.01 A Vacuum Coating &amp; Beam: 0.1 kW, 10000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.1 kW 10000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-10mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-10ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/vacuum-coating/nh-vac200-500.html
-- title（60）：NH-VAC200-500 100 kW 200 V / 500 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC200-500 100 kW 200 V / 500 A Vacuum Coating &amp; Beam: 100 kW, 200 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：100 kW 200 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC200-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/vacuum-coating/nh-vac30-150-18.html
-- title（52）：NH-VAC30-150-18 30 V 150 A xenon UV curing rectifier
-- description（151）：NH-VAC30-150-18 30 V 150 A xenon UV curing rectifier: 4.5 kW, 30 V, 150 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 150 A xenon UV curing rectifier (NH-VAC30-150-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-150-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/vacuum-coating/nh-vac800-80-18.html
-- title（51）：NH-VAC800-80-18 800 V 80 A plasma systems rectifier
-- description（149）：NH-VAC800-80-18 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/vacuum-coating/nh-vac1500-10-3.html
-- title（61）：NH-VAC1500-10-3 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC1500-10-3 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：15 kW 1500 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-3.html
-- title（52）：NH-VAC1000-10-3 1000 V 10 A vacuum coating rectifier
-- description（151）：NH-VAC1000-10-3 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/vacuum-coating/nh-vac100000-0p2a.html
-- title（56）：NH-VAC100000-0.2A 100000 V 0.2 A electron guns rectifier
-- description（154）：NH-VAC100000-0.2A 100000 V 0.2 A electron guns rectifier: 20.0 kW, 100000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100000 V 0.2 A electron guns rectifier (NH-VAC100000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/vacuum-coating/nh-vac1000-1000ma-3.html
-- title（63）：NH-VAC1000-1000mA-3 1 kW 1000 V / 1 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC1000-1000mA-3 1 kW 1000 V / 1 A Vacuum Coating &amp; Beam: 1 kW, 1000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1 kW 1000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1000-1000mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-1000ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac200-5a.html
-- title（41）：NH-VAC200-5A 200 V 5 A E-chucks rectifier
-- description（143）：NH-VAC200-5A 200 V 5 A E-chucks rectifier: 1.0 kW, 200.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：200 V 5 A E-chucks rectifier (NH-VAC200-5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac200-5a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/vacuum-coating/nh-vac30000-5a-2.html
-- title（52）：NH-VAC30000-5A-2 30000 V 5 A electron guns rectifier
-- description（158）：NH-VAC30000-5A-2 30000 V 5 A electron guns rectifier: 150.0 kW, 30000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30000 V 5 A electron guns rectifier (NH-VAC30000-5A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-5a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/vacuum-coating/nh-vac5000-1000ma.html
-- title（61）：NH-VAC5000-1000mA 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC5000-1000mA 5 kW 5000 V / 1 A Vacuum Coating &amp; Beam: 5 kW, 5000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5 kW 5000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC5000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac5000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/vacuum-coating/nh-vac10000-10-2.html
-- title（64）：NH-VAC10000-10-2 100 kW 10000 V / 10 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC10000-10-2 100 kW 10000 V / 10 A Vacuum Coating &amp; Beam: 100 kW, 10000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 kW 10000 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC10000-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/vacuum-coating/nh-vac400-100-4.html
-- title（49）：NH-VAC400-100-4 400 V 100 A ion plating rectifier
-- description（154）：NH-VAC400-100-4 400 V 100 A ion plating rectifier: 40.0 kW, 400.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：400 V 100 A ion plating rectifier (NH-VAC400-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/vacuum-coating/nh-vac2000-2000ma.html
-- title（61）：NH-VAC2000-2000mA 4 kW 2000 V / 2 A Vacuum Coating &amp; Beam
-- description（158）：NH-VAC2000-2000mA 4 kW 2000 V / 2 A Vacuum Coating &amp; Beam: 4 kW, 2000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：4 kW 2000 V / 2 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/vacuum-coating/nh-vac30000-0p5a.html
-- title（52）：NH-VAC30000-0.5A 30000 V 0.5 A X-ray tubes rectifier
-- description（157）：NH-VAC30000-0.5A 30000 V 0.5 A X-ray tubes rectifier: 15.0 kW, 30000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30000 V 0.5 A X-ray tubes rectifier (NH-VAC30000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-0p5a.html
+## /products/research-test/nh-rsc60-50-12.html
+- title（51）：NH-RSC60-50-12 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-12 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-12.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1416；图片：6
 
-## /products/vacuum-coating/nh-vac30-100.html
-- title（44）：NH-VAC30-100 30 V 100 A EB melting rectifier
-- description（147）：NH-VAC30-100 30 V 100 A EB melting rectifier: 3.0 kW, 30.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 V 100 A EB melting rectifier (NH-VAC30-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30-100.html
+## /products/research-test/nh-rsc2000-10-3.html
+- title（50）：NH-RSC2000-10-3 2000 V 10 A accelerators rectifier
+- description（155）：NH-RSC2000-10-3 2000 V 10 A accelerators rectifier: 20.0 kW, 2000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 10 A accelerators rectifier (NH-RSC2000-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-10-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
+- 词数：1400；图片：6
 
-## /products/vacuum-coating/nh-vac1500-10-5.html
-- title（61）：NH-VAC1500-10-5 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC1500-10-5 15 kW 1500 V / 10 A Vacuum Coating &amp; Beam: 15 kW, 1500 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：15 kW 1500 V / 10 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-10-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-10-5.html
+## /products/research-test/nh-rsc1500-0p02a-2.html
+- title（58）：NH-RSC1500-0.02A-2 1500 V 0.02 A fusion supplies rectifier
+- description（155）：NH-RSC1500-0.02A-2 1500 V 0.02 A fusion supplies rectifier: 0.03 kW, 1500.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1500 V 0.02 A fusion supplies rectifier (NH-RSC1500-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p02a-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
+- 词数：1419；图片：6
 
-## /products/vacuum-coating/nh-vac1500-50ma-3.html
-- title（56）：NH-VAC1500-50mA-3 0.07 kW 1500 V / 0.05 A Vacuum Coating
-- description（158）：NH-VAC1500-50mA-3 0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam: 0.07 kW, 1500 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.07 kW 1500 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-50mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50ma-3.html
+## /products/research-test/nh-rsc200000-10ma.html
+- title（56）：NH-RSC200000-10mA 2 kW 200000 V / 0.01 A Research & Test
+- description（158）：NH-RSC200000-10mA 2 kW 200000 V / 0.01 A Research & Test: 2 kW, 200000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 200000 V / 0.01 A Research & Test Rectifiers (NH-RSC200000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/research-test/nh-rsc200000-200ma.html
+- title（57）：NH-RSC200000-200mA 40 kW 200000 V / 0.2 A Research & Test
+- description（151）：NH-RSC200000-200mA 40 kW 200000 V / 0.2 A Research & Test: 40 kW, 200000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：40 kW 200000 V / 0.2 A Research & Test Rectifiers (NH-RSC200000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/research-test/nh-rsc30000-10.html
+- title（52）：NH-RSC30000-10 300 kW 30000 V / 10 A Research & Test
+- description（152）：NH-RSC30000-10 300 kW 30000 V / 10 A Research & Test Rectifiers: 300 kW, 30000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：300 kW 30000 V / 10 A Research & Test Rectifiers (NH-RSC30000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/research-test/nh-rsc100-300.html
+- title（39）：NH-RSC100-300 100 V 300 A EDM rectifier
+- description（144）：NH-RSC100-300 100 V 300 A EDM rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 300 A EDM rectifier (NH-RSC100-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc800-100.html
+- title（39）：NH-RSC800-100 800 V 100 A EDM rectifier
+- description（144）：NH-RSC800-100 800 V 100 A EDM rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 100 A EDM rectifier (NH-RSC800-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc800-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/research-test/nh-rsc150000-100ma.html
+- title（57）：NH-RSC150000-100mA 15 kW 150000 V / 0.1 A Research & Test
+- description（151）：NH-RSC150000-100mA 15 kW 150000 V / 0.1 A Research & Test: 15 kW, 150000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：15 kW 150000 V / 0.1 A Research & Test Rectifiers (NH-RSC150000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1458；图片：6
 
-## /products/vacuum-coating/nh-vac600-40-5.html
-- title（56）：NH-VAC600-40-5 600 V 40 A magnetron sputtering rectifier
-- description（154）：NH-VAC600-40-5 600 V 40 A magnetron sputtering rectifier: 24 kW, 600 V, 40 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 40 A magnetron sputtering rectifier (NH-VAC600-40-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-40-5.html
+## /products/research-test/nh-rsc2000-100ma.html
+- title（54）：NH-RSC2000-100mA 0.2 kW 2000 V / 0.1 A Research & Test
+- description（155）：NH-RSC2000-100mA 0.2 kW 2000 V / 0.1 A Research & Test: 0.2 kW, 2000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.2 kW 2000 V / 0.1 A Research & Test Rectifiers (NH-RSC2000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-100ma.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
+- 词数：1445；图片：6
 
-## /products/vacuum-coating/nh-vac2000-50ma-3.html
-- title（66）：NH-VAC2000-50mA-3 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam
-- description（156）：NH-VAC2000-50mA-3 0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam: 0.1 kW, 2000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：0.1 kW 2000 V / 0.05 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC2000-50mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac2000-50ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/vacuum-coating/nh-vac400-50-2.html
-- title（51）：NH-VAC400-50-2 400 V 50 A plasma spraying rectifier
-- description（155）：NH-VAC400-50-2 400 V 50 A plasma spraying rectifier: 20.0 kW, 400.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：400 V 50 A plasma spraying rectifier (NH-VAC400-50-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-50-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/vacuum-coating/nh-vac80000-0p05a.html
-- title（57）：NH-VAC80000-0.05A 80000 V 0.05 A laser supplies rectifier
-- description（154）：NH-VAC80000-0.05A 80000 V 0.05 A laser supplies rectifier: 4.0 kW, 80000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80000 V 0.05 A laser supplies rectifier (NH-VAC80000-0.05A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80000-0p05a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/vacuum-coating/nh-vac80-300-2.html
-- title（59）：NH-VAC80-300-2 24 kW 80 V / 300 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC80-300-2 24 kW 80 V / 300 A Vacuum Coating &amp; Beam: 24 kW, 80 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 kW 80 V / 300 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC80-300-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac80-300-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/vacuum-coating/nh-vac600-100-2.html
-- title（61）：NH-VAC600-100-2 60 kW 600 V / 100 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC600-100-2 60 kW 600 V / 100 A Vacuum Coating &amp; Beam: 60 kW, 600 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 kW 600 V / 100 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC600-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac30000-1000ma.html
-- title（64）：NH-VAC30000-1000mA 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam
-- description（155）：NH-VAC30000-1000mA 30 kW 30000 V / 1 A Vacuum Coating &amp; Beam: 30 kW, 30000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：30 kW 30000 V / 1 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC30000-1000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac30000-1000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/vacuum-coating/nh-vac50000-10ma-3.html
-- title（57）：NH-VAC50000-10mA-3 0.5 kW 50000 V / 0.01 A Vacuum Coating
-- description（152）：NH-VAC50000-10mA-3 0.5 kW 50000 V / 0.01 A Vacuum Coating: 0.5 kW, 50000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：0.5 kW 50000 V / 0.01 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC50000-10mA-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac50000-10ma-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/vacuum-coating/nh-vac1500-3000ma.html
-- title（63）：NH-VAC1500-3000mA 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam
-- description（162）：NH-VAC1500-3000mA 4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam: 4.5 kW, 1500 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：4.5 kW 1500 V / 3 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/vacuum-coating/nh-vac600-500.html
-- title（60）：NH-VAC600-500 300 kW 600 V / 500 A Vacuum Coating &amp; Beam
-- description（160）：NH-VAC600-500 300 kW 600 V / 500 A Vacuum Coating &amp; Beam: 300 kW, 600 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：300 kW 600 V / 500 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC600-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1470；图片：6
-
-## /products/vacuum-coating/nh-vac1500-200-2.html
-- title（64）：NH-VAC1500-200-2 300 kW 1500 V / 200 A Vacuum Coating &amp; Beam
-- description（157）：NH-VAC1500-200-2 300 kW 1500 V / 200 A Vacuum Coating &amp; Beam: 300 kW, 1500 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：300 kW 1500 V / 200 A Vacuum Coating &amp; Beam Rectifiers (NH-VAC1500-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-17.html
-- title（53）：NH-VAC1000-10-17 1000 V 10 A vacuum coating rectifier
-- description（152）：NH-VAC1000-10-17 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/vacuum-coating/nh-vac24-200-21.html
-- title（52）：NH-VAC24-200-21 24 V 200 A xenon UV curing rectifier
-- description（151）：NH-VAC24-200-21 24 V 200 A xenon UV curing rectifier: 4.8 kW, 24 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 200 A xenon UV curing rectifier (NH-VAC24-200-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac24-200-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/vacuum-coating/nh-vac1000-10-14.html
-- title（53）：NH-VAC1000-10-14 1000 V 10 A vacuum coating rectifier
-- description（152）：NH-VAC1000-10-14 1000 V 10 A vacuum coating rectifier: 10 kW, 1000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 10 A vacuum coating rectifier (NH-VAC1000-10-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-10-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/vacuum-coating/nh-vac1000-0p5a.html
-- title（52）：NH-VAC1000-0.5A 1000 V 0.5 A electron guns rectifier
-- description（155）：NH-VAC1000-0.5A 1000 V 0.5 A electron guns rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 0.5 A electron guns rectifier (NH-VAC1000-0.5A)
-- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1000-0p5a.html
+## /products/research-test/nh-rsc80000-0p01a.html
+- title（53）：NH-RSC80000-0.01A 80000 V 0.01 A SC magnets rectifier
+- description（158）：NH-RSC80000-0.01A 80000 V 0.01 A SC magnets rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80000 V 0.01 A SC magnets rectifier (NH-RSC80000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p01a.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1410；图片：6
 
+## /products/research-test/nh-rsc5000-3000ma.html
+- title（52）：NH-RSC5000-3000mA 15 kW 5000 V / 3 A Research & Test
+- description（153）：NH-RSC5000-3000mA 15 kW 5000 V / 3 A Research & Test Rectifiers: 15 kW, 5000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：15 kW 5000 V / 3 A Research & Test Rectifiers (NH-RSC5000-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+## /products/research-test/nh-rsc1500-0p01a.html
+- title（51）：NH-RSC1500-0.01A 1500 V 0.01 A hipot sets rectifier
+- description（156）：NH-RSC1500-0.01A 1500 V 0.01 A hipot sets rectifier: 0.01 kW, 1500.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 0.01 A hipot sets rectifier (NH-RSC1500-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/research-test/nh-rsc600-100.html
+- title（39）：NH-RSC600-100 600 V 100 A EDM rectifier
+- description（144）：NH-RSC600-100 600 V 100 A EDM rectifier: 60.0 kW, 600.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 100 A EDM rectifier (NH-RSC600-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc600-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/research-test/nh-rsc80000-1a.html
+- title（52）：NH-RSC80000-1A 80000 V 1 A fusion supplies rectifier
+- description（157）：NH-RSC80000-1A 80000 V 1 A fusion supplies rectifier: 80.0 kW, 80000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80000 V 1 A fusion supplies rectifier (NH-RSC80000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/research-test/nh-rsc50000-2a.html
+- title（47）：NH-RSC50000-2A 50000 V 2 A SC magnets rectifier
+- description（153）：NH-RSC50000-2A 50000 V 2 A SC magnets rectifier: 100.0 kW, 50000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 2 A SC magnets rectifier (NH-RSC50000-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/research-test/nh-rsc50000-0p2a.html
+- title（53）：NH-RSC50000-0.2A 50000 V 0.2 A lab supplies rectifier
+- description（158）：NH-RSC50000-0.2A 50000 V 0.2 A lab supplies rectifier: 10.0 kW, 50000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 0.2 A lab supplies rectifier (NH-RSC50000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/research-test/nh-rsc20000-0p1a-2.html
+- title（53）：NH-RSC20000-0.1A-2 20000 V 0.1 A hipot sets rectifier
+- description（157）：NH-RSC20000-0.1A-2 20000 V 0.1 A hipot sets rectifier: 2.0 kW, 20000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 0.1 A hipot sets rectifier (NH-RSC20000-0.1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/research-test/nh-rsc5000-5a.html
+- title（45）：NH-RSC5000-5A 5000 V 5 A SC magnets rectifier
+- description（149）：NH-RSC5000-5A 5000 V 5 A SC magnets rectifier: 25.0 kW, 5000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 5 A SC magnets rectifier (NH-RSC5000-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/research-test/nh-rsc1000-2000ma-3.html
+- title（53）：NH-RSC1000-2000mA-3 2 kW 1000 V / 2 A Research & Test
+- description（153）：NH-RSC1000-2000mA-3 2 kW 1000 V / 2 A Research & Test Rectifiers: 2 kW, 1000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2 kW 1000 V / 2 A Research & Test Rectifiers (NH-RSC1000-2000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2000ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/research-test/nh-rsc60-50.html
+- title（48）：NH-RSC60-50 60 V 50 A lab electrolysis rectifier
+- description（144）：NH-RSC60-50 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/research-test/nh-rsc1000-20ma.html
+- title（55）：NH-RSC1000-20mA 0.02 kW 1000 V / 0.02 A Research & Test
+- description（158）：NH-RSC1000-20mA 0.02 kW 1000 V / 0.02 A Research & Test: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.02 kW 1000 V / 0.02 A Research & Test Rectifiers (NH-RSC1000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/research-test/nh-rsc80000-20ma.html
+- title（56）：NH-RSC80000-20mA 1.6 kW 80000 V / 0.02 A Research & Test
+- description（151）：NH-RSC80000-20mA 1.6 kW 80000 V / 0.02 A Research & Test: 1.6 kW, 80000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.6 kW 80000 V / 0.02 A Research & Test Rectifiers (NH-RSC80000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/research-test/nh-rsc150000-0p05a-2.html
+- title（57）：NH-RSC150000-0.05A-2 150000 V 0.05 A cable test rectifier
+- description（155）：NH-RSC150000-0.05A-2 150000 V 0.05 A cable test rectifier: 7.5 kW, 150000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.05 A cable test rectifier (NH-RSC150000-0.05A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p05a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc30-100-3.html
+- title（52）：NH-RSC30-100-3 30 V 100 A lab electrolysis rectifier
+- description（149）：NH-RSC30-100-3 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/research-test/nh-rsc2000-100ma-2.html
+- title（56）：NH-RSC2000-100mA-2 0.2 kW 2000 V / 0.1 A Research & Test
+- description（157）：NH-RSC2000-100mA-2 0.2 kW 2000 V / 0.1 A Research & Test: 0.2 kW, 2000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.2 kW 2000 V / 0.1 A Research & Test Rectifiers (NH-RSC2000-100mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/research-test/nh-rsc60-50-16.html
+- title（51）：NH-RSC60-50-16 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-16 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/research-test/nh-rsc10000-2a.html
+- title（48）：NH-RSC10000-2A 10000 V 2 A xenon lamps rectifier
+- description（153）：NH-RSC10000-2A 10000 V 2 A xenon lamps rectifier: 20.0 kW, 10000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 2 A xenon lamps rectifier (NH-RSC10000-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/research-test/nh-rsc60-50-14.html
+- title（51）：NH-RSC60-50-14 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-14 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/research-test/nh-rsc50000-500ma.html
+- title（55）：NH-RSC50000-500mA 25 kW 50000 V / 0.5 A Research & Test
+- description（156）：NH-RSC50000-500mA 25 kW 50000 V / 0.5 A Research & Test: 25 kW, 50000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：25 kW 50000 V / 0.5 A Research & Test Rectifiers (NH-RSC50000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/research-test/nh-rsc30000-20ma-3.html
+- title（58）：NH-RSC30000-20mA-3 0.6 kW 30000 V / 0.02 A Research & Test
+- description（153）：NH-RSC30000-20mA-3 0.6 kW 30000 V / 0.02 A Research & Test: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 30000 V / 0.02 A Research & Test Rectifiers (NH-RSC30000-20mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-20ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/research-test/nh-rsc5000-20ma-2.html
+- title（56）：NH-RSC5000-20mA-2 0.1 kW 5000 V / 0.02 A Research & Test
+- description（158）：NH-RSC5000-20mA-2 0.1 kW 5000 V / 0.02 A Research & Test: 0.1 kW, 5000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.1 kW 5000 V / 0.02 A Research & Test Rectifiers (NH-RSC5000-20mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-20ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/research-test/nh-rsc30000-0p2a-4.html
+- title（53）：NH-RSC30000-0.2A-4 30000 V 0.2 A cable test rectifier
+- description（157）：NH-RSC30000-0.2A-4 30000 V 0.2 A cable test rectifier: 6.0 kW, 30000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 0.2 A cable test rectifier (NH-RSC30000-0.2A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p2a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc5000-10-2.html
+- title（48）：NH-RSC5000-10-2 5000 V 10 A cable test rectifier
+- description（153）：NH-RSC5000-10-2 5000 V 10 A cable test rectifier: 50.0 kW, 5000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 10 A cable test rectifier (NH-RSC5000-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/research-test/nh-rsc800-100-2.html
+- title（41）：NH-RSC800-100-2 800 V 100 A EDM rectifier
+- description（146）：NH-RSC800-100-2 800 V 100 A EDM rectifier: 80.0 kW, 800.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 100 A EDM rectifier (NH-RSC800-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc800-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/research-test/nh-rsc1000-2a-4.html
+- title（47）：NH-RSC1000-2A-4 1000 V 2 A hipot sets rectifier
+- description（150）：NH-RSC1000-2A-4 1000 V 2 A hipot sets rectifier: 2.0 kW, 1000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 2 A hipot sets rectifier (NH-RSC1000-2A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/research-test/nh-rsc50000-1000ma.html
+- title（54）：NH-RSC50000-1000mA 50 kW 50000 V / 1 A Research & Test
+- description（153）：NH-RSC50000-1000mA 50 kW 50000 V / 1 A Research & Test: 50 kW, 50000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50 kW 50000 V / 1 A Research & Test Rectifiers (NH-RSC50000-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/research-test/nh-rsc1000-0p02a-3.html
+- title（55）：NH-RSC1000-0.02A-3 1000 V 0.02 A accelerators rectifier
+- description（152）：NH-RSC1000-0.02A-3 1000 V 0.02 A accelerators rectifier: 0.02 kW, 1000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1000 V 0.02 A accelerators rectifier (NH-RSC1000-0.02A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p02a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc100000-10.html
+- title（55）：NH-RSC100000-10 1000 kW 100000 V / 10 A Research & Test
+- description（158）：NH-RSC100000-10 1000 kW 100000 V / 10 A Research & Test: 1000 kW, 100000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 kW 100000 V / 10 A Research & Test Rectifiers (NH-RSC100000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/research-test/nh-rsc3000-0p2a.html
+- title（51）：NH-RSC3000-0.2A 3000 V 0.2 A accelerators rectifier
+- description（154）：NH-RSC3000-0.2A 3000 V 0.2 A accelerators rectifier: 0.6 kW, 3000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 0.2 A accelerators rectifier (NH-RSC3000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc400-800.html
+- title（39）：NH-RSC400-800 400 V 800 A EDM rectifier
+- description（145）：NH-RSC400-800 400 V 800 A EDM rectifier: 320.0 kW, 400.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 800 A EDM rectifier (NH-RSC400-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc400-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/research-test/nh-rsc1000-20.html
+- title（39）：NH-RSC1000-20 1000 V 20 A EDM rectifier
+- description（144）：NH-RSC1000-20 1000 V 20 A EDM rectifier: 20.0 kW, 1000.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 20 A EDM rectifier (NH-RSC1000-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/research-test/nh-rsc150000-50ma-2.html
+- title（60）：NH-RSC150000-50mA-2 7.5 kW 150000 V / 0.05 A Research & Test
+- description（152）：NH-RSC150000-50mA-2 7.5 kW 150000 V / 0.05 A Research & Test: 7.5 kW, 150000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：7.5 kW 150000 V / 0.05 A Research & Test Rectifiers (NH-RSC150000-50mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/research-test/nh-rsc100000-1a.html
+- title（49）：NH-RSC100000-1A 100000 V 1 A SC magnets rectifier
+- description（156）：NH-RSC100000-1A 100000 V 1 A SC magnets rectifier: 100.0 kW, 100000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100000 V 1 A SC magnets rectifier (NH-RSC100000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/research-test/nh-rsc150000-500ma-2.html
+- title（59）：NH-RSC150000-500mA-2 75 kW 150000 V / 0.5 A Research & Test
+- description（153）：NH-RSC150000-500mA-2 75 kW 150000 V / 0.5 A Research & Test: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：75 kW 150000 V / 0.5 A Research & Test Rectifiers (NH-RSC150000-500mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-500ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/research-test/nh-rsc5000-0p5a-2.html
+- title（51）：NH-RSC5000-0.5A-2 5000 V 0.5 A SC magnets rectifier
+- description（154）：NH-RSC5000-0.5A-2 5000 V 0.5 A SC magnets rectifier: 2.5 kW, 5000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.5 A SC magnets rectifier (NH-RSC5000-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/research-test/nh-rsc3000-2a.html
+- title（47）：NH-RSC3000-2A 3000 V 2 A lab supplies rectifier
+- description（150）：NH-RSC3000-2A 3000 V 2 A lab supplies rectifier: 6.0 kW, 3000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 2 A lab supplies rectifier (NH-RSC3000-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/research-test/nh-rsc30000-20ma-4.html
+- title（58）：NH-RSC30000-20mA-4 0.6 kW 30000 V / 0.02 A Research & Test
+- description（153）：NH-RSC30000-20mA-4 0.6 kW 30000 V / 0.02 A Research & Test: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 30000 V / 0.02 A Research & Test Rectifiers (NH-RSC30000-20mA-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-20ma-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/research-test/nh-rsc30-100-20.html
+- title（53）：NH-RSC30-100-20 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-20 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/research-test/nh-rsc30000-0p02a-2.html
+- title（56）：NH-RSC30000-0.02A-2 30000 V 0.02 A xenon lamps rectifier
+- description（153）：NH-RSC30000-0.02A-2 30000 V 0.02 A xenon lamps rectifier: 0.6 kW, 30000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 0.02 A xenon lamps rectifier (NH-RSC30000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/research-test/nh-rsc100000-0p01a-2.html
+- title（59）：NH-RSC100000-0.01A-2 100000 V 0.01 A accelerators rectifier
+- description（153）：NH-RSC100000-0.01A-2 100000 V 0.01 A accelerators rectifier: 1.0 kW, 100000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：100000 V 0.01 A accelerators rectifier (NH-RSC100000-0.01A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p01a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/research-test/nh-rsc30-100-27.html
+- title（53）：NH-RSC30-100-27 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-27 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/research-test/nh-rsc30000-5a.html
+- title（49）：NH-RSC30000-5A 30000 V 5 A lab supplies rectifier
+- description（155）：NH-RSC30000-5A 30000 V 5 A lab supplies rectifier: 150.0 kW, 30000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 5 A lab supplies rectifier (NH-RSC30000-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/research-test/nh-rsc1000-1a.html
+- title（47）：NH-RSC1000-1A 1000 V 1 A accelerators rectifier
+- description（150）：NH-RSC1000-1A 1000 V 1 A accelerators rectifier: 1.0 kW, 1000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 1 A accelerators rectifier (NH-RSC1000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc60-50-13.html
+- title（51）：NH-RSC60-50-13 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-13 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/research-test/nh-rsc30000-0p1a.html
+- title（53）：NH-RSC30000-0.1A 30000 V 0.1 A lab supplies rectifier
+- description（157）：NH-RSC30000-0.1A 30000 V 0.1 A lab supplies rectifier: 3.0 kW, 30000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 0.1 A lab supplies rectifier (NH-RSC30000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/research-test/nh-rsc5000-0p02a-4.html
+- title（53）：NH-RSC5000-0.02A-4 5000 V 0.02 A cable test rectifier
+- description（157）：NH-RSC5000-0.02A-4 5000 V 0.02 A cable test rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.02 A cable test rectifier (NH-RSC5000-0.02A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p02a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/research-test/nh-rsc30000-200ma-2.html
+- title（56）：NH-RSC30000-200mA-2 6 kW 30000 V / 0.2 A Research & Test
+- description（156）：NH-RSC30000-200mA-2 6 kW 30000 V / 0.2 A Research & Test: 6 kW, 30000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 30000 V / 0.2 A Research & Test Rectifiers (NH-RSC30000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-200ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/research-test/nh-rsc150000-0p01a.html
+- title（57）：NH-RSC150000-0.01A 150000 V 0.01 A accelerators rectifier
+- description（155）：NH-RSC150000-0.01A 150000 V 0.01 A accelerators rectifier: 1.5 kW, 150000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.01 A accelerators rectifier (NH-RSC150000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/research-test/nh-rsc30000-100ma.html
+- title（54）：NH-RSC30000-100mA 3 kW 30000 V / 0.1 A Research & Test
+- description（154）：NH-RSC30000-100mA 3 kW 30000 V / 0.1 A Research & Test: 3 kW, 30000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 kW 30000 V / 0.1 A Research & Test Rectifiers (NH-RSC30000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/research-test/nh-rsc400-200.html
+- title（39）：NH-RSC400-200 400 V 200 A EDM rectifier
+- description（144）：NH-RSC400-200 400 V 200 A EDM rectifier: 80.0 kW, 400.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 200 A EDM rectifier (NH-RSC400-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc400-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/research-test/nh-rsc10000-10-3.html
+- title（54）：NH-RSC10000-10-3 100 kW 10000 V / 10 A Research & Test
+- description（155）：NH-RSC10000-10-3 100 kW 10000 V / 10 A Research & Test: 100 kW, 10000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 kW 10000 V / 10 A Research & Test Rectifiers (NH-RSC10000-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/research-test/nh-rsc2000-0p1a-4.html
+- title（56）：NH-RSC2000-0.1A-4 2000 V 0.1 A fusion supplies rectifier
+- description（151）：NH-RSC2000-0.1A-4 2000 V 0.1 A fusion supplies rectifier: 0.2 kW, 2000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2000 V 0.1 A fusion supplies rectifier (NH-RSC2000-0.1A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p1a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/research-test/nh-rsc5000-20ma-3.html
+- title（56）：NH-RSC5000-20mA-3 0.1 kW 5000 V / 0.02 A Research & Test
+- description（158）：NH-RSC5000-20mA-3 0.1 kW 5000 V / 0.02 A Research & Test: 0.1 kW, 5000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.1 kW 5000 V / 0.02 A Research & Test Rectifiers (NH-RSC5000-20mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-20ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/research-test/nh-rsc30000-5000ma.html
+- title（55）：NH-RSC30000-5000mA 150 kW 30000 V / 5 A Research & Test
+- description（155）：NH-RSC30000-5000mA 150 kW 30000 V / 5 A Research & Test: 150 kW, 30000 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 kW 30000 V / 5 A Research & Test Rectifiers (NH-RSC30000-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/research-test/nh-rsc2000-0p1a.html
+- title（49）：NH-RSC2000-0.1A 2000 V 0.1 A cable test rectifier
+- description（152）：NH-RSC2000-0.1A 2000 V 0.1 A cable test rectifier: 0.2 kW, 2000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 0.1 A cable test rectifier (NH-RSC2000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/research-test/nh-rsc3000-2000ma.html
+- title（62）：NH-RSC3000-2000mA 6 kW 3000 V / 2 A Research & Test Rectifiers
+- description（151）：NH-RSC3000-2000mA 6 kW 3000 V / 2 A Research & Test Rectifiers: 6 kW, 3000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 3000 V / 2 A Research & Test Rectifiers (NH-RSC3000-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/research-test/nh-rsc5000-0p01a.html
+- title（51）：NH-RSC5000-0.01A 5000 V 0.01 A hipot sets rectifier
+- description（156）：NH-RSC5000-0.01A 5000 V 0.01 A hipot sets rectifier: 0.05 kW, 5000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.01 A hipot sets rectifier (NH-RSC5000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1385；图片：6
+
+## /products/research-test/nh-rsc400-300.html
+- title（39）：NH-RSC400-300 400 V 300 A EDM rectifier
+- description（145）：NH-RSC400-300 400 V 300 A EDM rectifier: 120.0 kW, 400.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 300 A EDM rectifier (NH-RSC400-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc400-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/research-test/nh-rsc80000-0p5a.html
+- title（51）：NH-RSC80000-0.5A 80000 V 0.5 A hipot sets rectifier
+- description（156）：NH-RSC80000-0.5A 80000 V 0.5 A hipot sets rectifier: 40.0 kW, 80000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80000 V 0.5 A hipot sets rectifier (NH-RSC80000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/research-test/nh-rsc30000-3a.html
+- title（48）：NH-RSC30000-3A 30000 V 3 A xenon lamps rectifier
+- description（153）：NH-RSC30000-3A 30000 V 3 A xenon lamps rectifier: 90.0 kW, 30000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 3 A xenon lamps rectifier (NH-RSC30000-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc30-100-8.html
+- title（52）：NH-RSC30-100-8 30 V 100 A lab electrolysis rectifier
+- description（149）：NH-RSC30-100-8 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/research-test/nh-rsc1500-500.html
+- title（41）：NH-RSC1500-500 1500 V 500 A EDM rectifier
+- description（148）：NH-RSC1500-500 1500 V 500 A EDM rectifier: 750.0 kW, 1500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 500 A EDM rectifier (NH-RSC1500-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/research-test/nh-rsc60-50-9.html
+- title（50）：NH-RSC60-50-9 60 V 50 A lab electrolysis rectifier
+- description（146）：NH-RSC60-50-9 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/research-test/nh-rsc1000-0p5a-4.html
+- title（53）：NH-RSC1000-0.5A-4 1000 V 0.5 A accelerators rectifier
+- description（156）：NH-RSC1000-0.5A-4 1000 V 0.5 A accelerators rectifier: 0.5 kW, 1000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 0.5 A accelerators rectifier (NH-RSC1000-0.5A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p5a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/research-test/nh-rsc80000-10ma-2.html
+- title（58）：NH-RSC80000-10mA-2 0.8 kW 80000 V / 0.01 A Research & Test
+- description（153）：NH-RSC80000-10mA-2 0.8 kW 80000 V / 0.01 A Research & Test: 0.8 kW, 80000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.8 kW 80000 V / 0.01 A Research & Test Rectifiers (NH-RSC80000-10mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-10ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/research-test/nh-rsc30000-20ma.html
+- title（56）：NH-RSC30000-20mA 0.6 kW 30000 V / 0.02 A Research & Test
+- description（151）：NH-RSC30000-20mA 0.6 kW 30000 V / 0.02 A Research & Test: 0.6 kW, 30000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 30000 V / 0.02 A Research & Test Rectifiers (NH-RSC30000-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/research-test/nh-rsc50000-0p1a-3.html
+- title（55）：NH-RSC50000-0.1A-3 50000 V 0.1 A accelerators rectifier
+- description（151）：NH-RSC50000-0.1A-3 50000 V 0.1 A accelerators rectifier: 5.0 kW, 50000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.1 A accelerators rectifier (NH-RSC50000-0.1A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p1a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/research-test/nh-rsc80000-500ma.html
+- title（55）：NH-RSC80000-500mA 40 kW 80000 V / 0.5 A Research & Test
+- description（156）：NH-RSC80000-500mA 40 kW 80000 V / 0.5 A Research & Test: 40 kW, 80000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 80000 V / 0.5 A Research & Test Rectifiers (NH-RSC80000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/research-test/nh-rsc30000-10ma.html
+- title（56）：NH-RSC30000-10mA 0.3 kW 30000 V / 0.01 A Research & Test
+- description（151）：NH-RSC30000-10mA 0.3 kW 30000 V / 0.01 A Research & Test: 0.3 kW, 30000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.3 kW 30000 V / 0.01 A Research & Test Rectifiers (NH-RSC30000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/research-test/nh-rsc20000-2000ma.html
+- title（54）：NH-RSC20000-2000mA 40 kW 20000 V / 2 A Research & Test
+- description（153）：NH-RSC20000-2000mA 40 kW 20000 V / 2 A Research & Test: 40 kW, 20000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 20000 V / 2 A Research & Test Rectifiers (NH-RSC20000-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/research-test/nh-rsc5000-0p1a.html
+- title（51）：NH-RSC5000-0.1A 5000 V 0.1 A accelerators rectifier
+- description（154）：NH-RSC5000-0.1A 5000 V 0.1 A accelerators rectifier: 0.5 kW, 5000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.1 A accelerators rectifier (NH-RSC5000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/research-test/nh-rsc30000-1a.html
+- title（49）：NH-RSC30000-1A 30000 V 1 A accelerators rectifier
+- description（154）：NH-RSC30000-1A 30000 V 1 A accelerators rectifier: 30.0 kW, 30000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 1 A accelerators rectifier (NH-RSC30000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/research-test/nh-rsc1500-0p5a.html
+- title（49）：NH-RSC1500-0.5A 1500 V 0.5 A cable test rectifier
+- description（153）：NH-RSC1500-0.5A 1500 V 0.5 A cable test rectifier: 0.75 kW, 1500.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 0.5 A cable test rectifier (NH-RSC1500-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/research-test/nh-rsc80-500-2.html
+- title（39）：NH-RSC80-500-2 80 V 500 A EDM rectifier
+- description（143）：NH-RSC80-500-2 80 V 500 A EDM rectifier: 40.0 kW, 80.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 500 A EDM rectifier (NH-RSC80-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/research-test/nh-rsc5000-0p2a-3.html
+- title（56）：NH-RSC5000-0.2A-3 5000 V 0.2 A fusion supplies rectifier
+- description（151）：NH-RSC5000-0.2A-3 5000 V 0.2 A fusion supplies rectifier: 1.0 kW, 5000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：5000 V 0.2 A fusion supplies rectifier (NH-RSC5000-0.2A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p2a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/research-test/nh-rsc3000-0p01a.html
+- title（51）：NH-RSC3000-0.01A 3000 V 0.01 A SC magnets rectifier
+- description（156）：NH-RSC3000-0.01A 3000 V 0.01 A SC magnets rectifier: 0.03 kW, 3000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 0.01 A SC magnets rectifier (NH-RSC3000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/research-test/nh-rsc200000-0p01a-5.html
+- title（62）：NH-RSC200000-0.01A-5 200000 V 0.01 A fusion supplies rectifier
+- description（149）：NH-RSC200000-0.01A-5 200000 V 0.01 A fusion supplies rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple.
+- h1：200000 V 0.01 A fusion supplies rectifier (NH-RSC200000-0.01A-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p01a-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/research-test/nh-rsc10000-0p5a.html
+- title（53）：NH-RSC10000-0.5A 10000 V 0.5 A lab supplies rectifier
+- description（157）：NH-RSC10000-0.5A 10000 V 0.5 A lab supplies rectifier: 5.0 kW, 10000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 0.5 A lab supplies rectifier (NH-RSC10000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/research-test/nh-rsc30000-1a-2.html
+- title（51）：NH-RSC30000-1A-2 30000 V 1 A accelerators rectifier
+- description（156）：NH-RSC30000-1A-2 30000 V 1 A accelerators rectifier: 30.0 kW, 30000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30000 V 1 A accelerators rectifier (NH-RSC30000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/research-test/nh-rsc200000-0p05a.html
+- title（57）：NH-RSC200000-0.05A 200000 V 0.05 A accelerators rectifier
+- description（152）：NH-RSC200000-0.05A 200000 V 0.05 A accelerators rectifier: 10.0 kW, 200000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：200000 V 0.05 A accelerators rectifier (NH-RSC200000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/research-test/nh-rsc50000-200ma-2.html
+- title（57）：NH-RSC50000-200mA-2 10 kW 50000 V / 0.2 A Research & Test
+- description（158）：NH-RSC50000-200mA-2 10 kW 50000 V / 0.2 A Research & Test: 10 kW, 50000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 50000 V / 0.2 A Research & Test Rectifiers (NH-RSC50000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-200ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/research-test/nh-rsc400-50.html
+- title（37）：NH-RSC400-50 400 V 50 A EDM rectifier
+- description（141）：NH-RSC400-50 400 V 50 A EDM rectifier: 20.0 kW, 400.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：400 V 50 A EDM rectifier (NH-RSC400-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc400-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/research-test/nh-rsc30000-200ma.html
+- title（54）：NH-RSC30000-200mA 6 kW 30000 V / 0.2 A Research & Test
+- description（154）：NH-RSC30000-200mA 6 kW 30000 V / 0.2 A Research & Test: 6 kW, 30000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 30000 V / 0.2 A Research & Test Rectifiers (NH-RSC30000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/research-test/nh-rsc1500-3a-2.html
+- title（49）：NH-RSC1500-3A-2 1500 V 3 A lab supplies rectifier
+- description（152）：NH-RSC1500-3A-2 1500 V 3 A lab supplies rectifier: 4.5 kW, 1500.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 3 A lab supplies rectifier (NH-RSC1500-3A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-3a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/research-test/nh-rsc50000-0p02a-2.html
+- title（55）：NH-RSC50000-0.02A-2 50000 V 0.02 A SC magnets rectifier
+- description（152）：NH-RSC50000-0.02A-2 50000 V 0.02 A SC magnets rectifier: 1.0 kW, 50000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.02 A SC magnets rectifier (NH-RSC50000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/research-test/nh-rsc20000-0p2a-2.html
+- title（53）：NH-RSC20000-0.2A-2 20000 V 0.2 A cable test rectifier
+- description（157）：NH-RSC20000-0.2A-2 20000 V 0.2 A cable test rectifier: 4.0 kW, 20000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 0.2 A cable test rectifier (NH-RSC20000-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/research-test/nh-rsc50000-50ma.html
+- title（56）：NH-RSC50000-50mA 2.5 kW 50000 V / 0.05 A Research & Test
+- description（151）：NH-RSC50000-50mA 2.5 kW 50000 V / 0.05 A Research & Test: 2.5 kW, 50000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2.5 kW 50000 V / 0.05 A Research & Test Rectifiers (NH-RSC50000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/research-test/nh-rsc10000-10.html
+- title（52）：NH-RSC10000-10 100 kW 10000 V / 10 A Research & Test
+- description（152）：NH-RSC10000-10 100 kW 10000 V / 10 A Research & Test Rectifiers: 100 kW, 10000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：100 kW 10000 V / 10 A Research & Test Rectifiers (NH-RSC10000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/research-test/nh-rsc150000-0p5a.html
+- title（53）：NH-RSC150000-0.5A 150000 V 0.5 A hipot sets rectifier
+- description（151）：NH-RSC150000-0.5A 150000 V 0.5 A hipot sets rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.5 A hipot sets rectifier (NH-RSC150000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/research-test/nh-rsc5000-0p2a.html
+- title（51）：NH-RSC5000-0.2A 5000 V 0.2 A lab supplies rectifier
+- description（154）：NH-RSC5000-0.2A 5000 V 0.2 A lab supplies rectifier: 1.0 kW, 5000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.2 A lab supplies rectifier (NH-RSC5000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/research-test/nh-rsc50000-100ma.html
+- title（54）：NH-RSC50000-100mA 5 kW 50000 V / 0.1 A Research & Test
+- description（154）：NH-RSC50000-100mA 5 kW 50000 V / 0.1 A Research & Test: 5 kW, 50000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 50000 V / 0.1 A Research & Test Rectifiers (NH-RSC50000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/research-test/nh-rsc2000-1a.html
+- title（46）：NH-RSC2000-1A 2000 V 1 A xenon lamps rectifier
+- description（149）：NH-RSC2000-1A 2000 V 1 A xenon lamps rectifier: 2.0 kW, 2000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 1 A xenon lamps rectifier (NH-RSC2000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/research-test/nh-rsc1500-0p1a-4.html
+- title（56）：NH-RSC1500-0.1A-4 1500 V 0.1 A fusion supplies rectifier
+- description（152）：NH-RSC1500-0.1A-4 1500 V 0.1 A fusion supplies rectifier: 0.15 kW, 1500.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1500 V 0.1 A fusion supplies rectifier (NH-RSC1500-0.1A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p1a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/research-test/nh-rsc20000-0p02a-2.html
+- title（57）：NH-RSC20000-0.02A-2 20000 V 0.02 A accelerators rectifier
+- description（154）：NH-RSC20000-0.02A-2 20000 V 0.02 A accelerators rectifier: 0.4 kW, 20000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.02 A accelerators rectifier (NH-RSC20000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/research-test/nh-rsc30000-500ma-2.html
+- title（57）：NH-RSC30000-500mA-2 15 kW 30000 V / 0.5 A Research & Test
+- description（158）：NH-RSC30000-500mA-2 15 kW 30000 V / 0.5 A Research & Test: 15 kW, 30000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 30000 V / 0.5 A Research & Test Rectifiers (NH-RSC30000-500mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-500ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/research-test/nh-rsc20000-0p05a-3.html
+- title（56）：NH-RSC20000-0.05A-3 20000 V 0.05 A xenon lamps rectifier
+- description（153）：NH-RSC20000-0.05A-3 20000 V 0.05 A xenon lamps rectifier: 1.0 kW, 20000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.05 A xenon lamps rectifier (NH-RSC20000-0.05A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p05a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/research-test/nh-rsc1500-500ma.html
+- title（55）：NH-RSC1500-500mA 0.75 kW 1500 V / 0.5 A Research & Test
+- description（157）：NH-RSC1500-500mA 0.75 kW 1500 V / 0.5 A Research & Test: 0.75 kW, 1500 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.75 kW 1500 V / 0.5 A Research & Test Rectifiers (NH-RSC1500-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/research-test/nh-rsc20000-0p1a-3.html
+- title（55）：NH-RSC20000-0.1A-3 20000 V 0.1 A lab supplies rectifier
+- description（151）：NH-RSC20000-0.1A-3 20000 V 0.1 A lab supplies rectifier: 2.0 kW, 20000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.1 A lab supplies rectifier (NH-RSC20000-0.1A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p1a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/research-test/nh-rsc20000-0p5a-3.html
+- title（53）：NH-RSC20000-0.5A-3 20000 V 0.5 A cable test rectifier
+- description（158）：NH-RSC20000-0.5A-3 20000 V 0.5 A cable test rectifier: 10.0 kW, 20000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 0.5 A cable test rectifier (NH-RSC20000-0.5A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/research-test/nh-rsc60-50-7.html
+- title（50）：NH-RSC60-50-7 60 V 50 A lab electrolysis rectifier
+- description（146）：NH-RSC60-50-7 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/research-test/nh-rsc30000-500ma.html
+- title（55）：NH-RSC30000-500mA 15 kW 30000 V / 0.5 A Research & Test
+- description（156）：NH-RSC30000-500mA 15 kW 30000 V / 0.5 A Research & Test: 15 kW, 30000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 30000 V / 0.5 A Research & Test Rectifiers (NH-RSC30000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/research-test/nh-rsc100000-0p05a-2.html
+- title（58）：NH-RSC100000-0.05A-2 100000 V 0.05 A xenon lamps rectifier
+- description（152）：NH-RSC100000-0.05A-2 100000 V 0.05 A xenon lamps rectifier: 5.0 kW, 100000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：100000 V 0.05 A xenon lamps rectifier (NH-RSC100000-0.05A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p05a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/research-test/nh-rsc2000-10-2.html
+- title（48）：NH-RSC2000-10-2 2000 V 10 A hipot sets rectifier
+- description（153）：NH-RSC2000-10-2 2000 V 10 A hipot sets rectifier: 20.0 kW, 2000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 10 A hipot sets rectifier (NH-RSC2000-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/research-test/nh-rsc1500-20ma.html
+- title（55）：NH-RSC1500-20mA 0.03 kW 1500 V / 0.02 A Research & Test
+- description（158）：NH-RSC1500-20mA 0.03 kW 1500 V / 0.02 A Research & Test: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.03 kW 1500 V / 0.02 A Research & Test Rectifiers (NH-RSC1500-20mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-20ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/research-test/nh-rsc200000-0p01a-4.html
+- title（58）：NH-RSC200000-0.01A-4 200000 V 0.01 A xenon lamps rectifier
+- description（152）：NH-RSC200000-0.01A-4 200000 V 0.01 A xenon lamps rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：200000 V 0.01 A xenon lamps rectifier (NH-RSC200000-0.01A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p01a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/research-test/nh-rsc10000-0p2a-2.html
+- title（53）：NH-RSC10000-0.2A-2 10000 V 0.2 A SC magnets rectifier
+- description（157）：NH-RSC10000-0.2A-2 10000 V 0.2 A SC magnets rectifier: 2.0 kW, 10000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 0.2 A SC magnets rectifier (NH-RSC10000-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/research-test/nh-rsc1500-10ma.html
+- title（55）：NH-RSC1500-10mA 0.01 kW 1500 V / 0.01 A Research & Test
+- description（158）：NH-RSC1500-10mA 0.01 kW 1500 V / 0.01 A Research & Test: 0.01 kW, 1500 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.01 kW 1500 V / 0.01 A Research & Test Rectifiers (NH-RSC1500-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
+
+## /products/research-test/nh-rsc10000-0p05a.html
+- title（53）：NH-RSC10000-0.05A 10000 V 0.05 A SC magnets rectifier
+- description（158）：NH-RSC10000-0.05A 10000 V 0.05 A SC magnets rectifier: 0.5 kW, 10000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 0.05 A SC magnets rectifier (NH-RSC10000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/research-test/nh-rsc50000-1a-3.html
+- title（49）：NH-RSC50000-1A-3 50000 V 1 A SC magnets rectifier
+- description（154）：NH-RSC50000-1A-3 50000 V 1 A SC magnets rectifier: 50.0 kW, 50000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 1 A SC magnets rectifier (NH-RSC50000-1A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-1a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/research-test/nh-rsc10000-0p1a.html
+- title（52）：NH-RSC10000-0.1A 10000 V 0.1 A xenon lamps rectifier
+- description（156）：NH-RSC10000-0.1A 10000 V 0.1 A xenon lamps rectifier: 1.0 kW, 10000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 0.1 A xenon lamps rectifier (NH-RSC10000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/research-test/nh-rsc2000-0p2a.html
+- title（50）：NH-RSC2000-0.2A 2000 V 0.2 A xenon lamps rectifier
+- description（153）：NH-RSC2000-0.2A 2000 V 0.2 A xenon lamps rectifier: 0.4 kW, 2000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 0.2 A xenon lamps rectifier (NH-RSC2000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/research-test/nh-rsc1500-3000ma-2.html
+- title（55）：NH-RSC1500-3000mA-2 4.5 kW 1500 V / 3 A Research & Test
+- description（154）：NH-RSC1500-3000mA-2 4.5 kW 1500 V / 3 A Research & Test: 4.5 kW, 1500 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.5 kW 1500 V / 3 A Research & Test Rectifiers (NH-RSC1500-3000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-3000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/research-test/nh-rsc1000-3000ma.html
+- title（62）：NH-RSC1000-3000mA 3 kW 1000 V / 3 A Research & Test Rectifiers
+- description（151）：NH-RSC1000-3000mA 3 kW 1000 V / 3 A Research & Test Rectifiers: 3 kW, 1000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：3 kW 1000 V / 3 A Research & Test Rectifiers (NH-RSC1000-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/research-test/nh-rsc3000-0p2a-2.html
+- title（51）：NH-RSC3000-0.2A-2 3000 V 0.2 A hipot sets rectifier
+- description（154）：NH-RSC3000-0.2A-2 3000 V 0.2 A hipot sets rectifier: 0.6 kW, 3000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 0.2 A hipot sets rectifier (NH-RSC3000-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/research-test/nh-rsc20000-5a.html
+- title（47）：NH-RSC20000-5A 20000 V 5 A cable test rectifier
+- description（153）：NH-RSC20000-5A 20000 V 5 A cable test rectifier: 100.0 kW, 20000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 5 A cable test rectifier (NH-RSC20000-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/research-test/nh-rsc60-50-18.html
+- title（51）：NH-RSC60-50-18 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-18 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/research-test/nh-rsc50000-2a-2.html
+- title（49）：NH-RSC50000-2A-2 50000 V 2 A hipot sets rectifier
+- description（155）：NH-RSC50000-2A-2 50000 V 2 A hipot sets rectifier: 100.0 kW, 50000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 2 A hipot sets rectifier (NH-RSC50000-2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/research-test/nh-rsc50000-200ma.html
+- title（55）：NH-RSC50000-200mA 10 kW 50000 V / 0.2 A Research & Test
+- description（156）：NH-RSC50000-200mA 10 kW 50000 V / 0.2 A Research & Test: 10 kW, 50000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 50000 V / 0.2 A Research & Test Rectifiers (NH-RSC50000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc1500-500-4.html
+- title（43）：NH-RSC1500-500-4 1500 V 500 A EDM rectifier
+- description（150）：NH-RSC1500-500-4 1500 V 500 A EDM rectifier: 750.0 kW, 1500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 500 A EDM rectifier (NH-RSC1500-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/research-test/nh-rsc30000-0p05a.html
+- title（55）：NH-RSC30000-0.05A 30000 V 0.05 A lab supplies rectifier
+- description（152）：NH-RSC30000-0.05A 30000 V 0.05 A lab supplies rectifier: 1.5 kW, 30000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 0.05 A lab supplies rectifier (NH-RSC30000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/research-test/nh-rsc150000-500ma.html
+- title（57）：NH-RSC150000-500mA 75 kW 150000 V / 0.5 A Research & Test
+- description（151）：NH-RSC150000-500mA 75 kW 150000 V / 0.5 A Research & Test: 75 kW, 150000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：75 kW 150000 V / 0.5 A Research & Test Rectifiers (NH-RSC150000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/research-test/nh-rsc30-100-16.html
+- title（53）：NH-RSC30-100-16 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-16 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/research-test/nh-rsc1500-0p01a-3.html
+- title（53）：NH-RSC1500-0.01A-3 1500 V 0.01 A hipot sets rectifier
+- description（158）：NH-RSC1500-0.01A-3 1500 V 0.01 A hipot sets rectifier: 0.01 kW, 1500.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 0.01 A hipot sets rectifier (NH-RSC1500-0.01A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p01a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/research-test/nh-rsc3000-0p05a-2.html
+- title（58）：NH-RSC3000-0.05A-2 3000 V 0.05 A fusion supplies rectifier
+- description（155）：NH-RSC3000-0.05A-2 3000 V 0.05 A fusion supplies rectifier: 0.15 kW, 3000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：3000 V 0.05 A fusion supplies rectifier (NH-RSC3000-0.05A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p05a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/research-test/nh-rsc20000-2a.html
+- title（47）：NH-RSC20000-2A 20000 V 2 A cable test rectifier
+- description（152）：NH-RSC20000-2A 20000 V 2 A cable test rectifier: 40.0 kW, 20000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 2 A cable test rectifier (NH-RSC20000-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/research-test/nh-rsc30000-0p02a-4.html
+- title（60）：NH-RSC30000-0.02A-4 30000 V 0.02 A fusion supplies rectifier
+- description（153）：NH-RSC30000-0.02A-4 30000 V 0.02 A fusion supplies rectifier: 0.6 kW, 30000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：30000 V 0.02 A fusion supplies rectifier (NH-RSC30000-0.02A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p02a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/research-test/nh-rsc50000-0p05a-2.html
+- title（57）：NH-RSC50000-0.05A-2 50000 V 0.05 A accelerators rectifier
+- description（154）：NH-RSC50000-0.05A-2 50000 V 0.05 A accelerators rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.05 A accelerators rectifier (NH-RSC50000-0.05A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p05a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/research-test/nh-rsc1500-0p05a.html
+- title（52）：NH-RSC1500-0.05A 1500 V 0.05 A xenon lamps rectifier
+- description（157）：NH-RSC1500-0.05A 1500 V 0.05 A xenon lamps rectifier: 0.07 kW, 1500.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 0.05 A xenon lamps rectifier (NH-RSC1500-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/research-test/nh-rsc1000-2a-2.html
+- title（47）：NH-RSC1000-2A-2 1000 V 2 A hipot sets rectifier
+- description（150）：NH-RSC1000-2A-2 1000 V 2 A hipot sets rectifier: 2.0 kW, 1000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1000 V 2 A hipot sets rectifier (NH-RSC1000-2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/research-test/nh-rsc2000-10ma.html
+- title（55）：NH-RSC2000-10mA 0.02 kW 2000 V / 0.01 A Research & Test
+- description（158）：NH-RSC2000-10mA 0.02 kW 2000 V / 0.01 A Research & Test: 0.02 kW, 2000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.02 kW 2000 V / 0.01 A Research & Test Rectifiers (NH-RSC2000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/research-test/nh-rsc60-50-17.html
+- title（51）：NH-RSC60-50-17 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-17 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/research-test/nh-rsc20000-1a-2.html
+- title（50）：NH-RSC20000-1A-2 20000 V 1 A xenon lamps rectifier
+- description（155）：NH-RSC20000-1A-2 20000 V 1 A xenon lamps rectifier: 20.0 kW, 20000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 1 A xenon lamps rectifier (NH-RSC20000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/research-test/nh-rsc1500-5000ma-2.html
+- title（55）：NH-RSC1500-5000mA-2 7.5 kW 1500 V / 5 A Research & Test
+- description（154）：NH-RSC1500-5000mA-2 7.5 kW 1500 V / 5 A Research & Test: 7.5 kW, 1500 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.5 kW 1500 V / 5 A Research & Test Rectifiers (NH-RSC1500-5000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-5000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/research-test/nh-rsc5000-5a-3.html
+- title（47）：NH-RSC5000-5A-3 5000 V 5 A hipot sets rectifier
+- description（151）：NH-RSC5000-5A-3 5000 V 5 A hipot sets rectifier: 25.0 kW, 5000.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 5 A hipot sets rectifier (NH-RSC5000-5A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1387；图片：6
+
+## /products/research-test/nh-rsc200000-0p2a-2.html
+- title（57）：NH-RSC200000-0.2A-2 200000 V 0.2 A lab supplies rectifier
+- description（155）：NH-RSC200000-0.2A-2 200000 V 0.2 A lab supplies rectifier: 40.0 kW, 200000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200000 V 0.2 A lab supplies rectifier (NH-RSC200000-0.2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/research-test/nh-rsc150000-0p1a.html
+- title（53）：NH-RSC150000-0.1A 150000 V 0.1 A hipot sets rectifier
+- description（151）：NH-RSC150000-0.1A 150000 V 0.1 A hipot sets rectifier: 15.0 kW, 150000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.1 A hipot sets rectifier (NH-RSC150000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/research-test/nh-rsc10000-0p02a-3.html
+- title（57）：NH-RSC10000-0.02A-3 10000 V 0.02 A accelerators rectifier
+- description（154）：NH-RSC10000-0.02A-3 10000 V 0.02 A accelerators rectifier: 0.2 kW, 10000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.02 A accelerators rectifier (NH-RSC10000-0.02A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p02a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc20000-200ma-2.html
+- title（56）：NH-RSC20000-200mA-2 4 kW 20000 V / 0.2 A Research & Test
+- description（156）：NH-RSC20000-200mA-2 4 kW 20000 V / 0.2 A Research & Test: 4 kW, 20000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4 kW 20000 V / 0.2 A Research & Test Rectifiers (NH-RSC20000-200mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-200ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/research-test/nh-rsc30-100-23.html
+- title（53）：NH-RSC30-100-23 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-23 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/research-test/nh-rsc20000-100ma.html
+- title（54）：NH-RSC20000-100mA 2 kW 20000 V / 0.1 A Research & Test
+- description（154）：NH-RSC20000-100mA 2 kW 20000 V / 0.1 A Research & Test: 2 kW, 20000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 20000 V / 0.1 A Research & Test Rectifiers (NH-RSC20000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/research-test/nh-rsc200000-0p01a-2.html
+- title（57）：NH-RSC200000-0.01A-2 200000 V 0.01 A cable test rectifier
+- description（155）：NH-RSC200000-0.01A-2 200000 V 0.01 A cable test rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200000 V 0.01 A cable test rectifier (NH-RSC200000-0.01A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p01a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/research-test/nh-rsc60-50-25.html
+- title（51）：NH-RSC60-50-25 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-25 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/research-test/nh-rsc10000-1a-2.html
+- title（49）：NH-RSC10000-1A-2 10000 V 1 A cable test rectifier
+- description（154）：NH-RSC10000-1A-2 10000 V 1 A cable test rectifier: 10.0 kW, 10000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 1 A cable test rectifier (NH-RSC10000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/research-test/nh-rsc30000-200ma-3.html
+- title（56）：NH-RSC30000-200mA-3 6 kW 30000 V / 0.2 A Research & Test
+- description（156）：NH-RSC30000-200mA-3 6 kW 30000 V / 0.2 A Research & Test: 6 kW, 30000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 30000 V / 0.2 A Research & Test Rectifiers (NH-RSC30000-200mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-200ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/research-test/nh-rsc150000-0p01a-2.html
+- title（57）：NH-RSC150000-0.01A-2 150000 V 0.01 A cable test rectifier
+- description（155）：NH-RSC150000-0.01A-2 150000 V 0.01 A cable test rectifier: 1.5 kW, 150000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150000 V 0.01 A cable test rectifier (NH-RSC150000-0.01A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p01a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/research-test/nh-rsc5000-0p02a.html
+- title（51）：NH-RSC5000-0.02A 5000 V 0.02 A cable test rectifier
+- description（155）：NH-RSC5000-0.02A 5000 V 0.02 A cable test rectifier: 0.1 kW, 5000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.02 A cable test rectifier (NH-RSC5000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc20000-3a-4.html
+- title（51）：NH-RSC20000-3A-4 20000 V 3 A lab supplies rectifier
+- description（154）：NH-RSC20000-3A-4 20000 V 3 A lab supplies rectifier: 60.0 kW, 20000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：20000 V 3 A lab supplies rectifier (NH-RSC20000-3A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/research-test/page-5.html
+- title（48）：Research & Test Rectifiers — p.5 | Nenghua Power
+- description（157）：Page 5. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
+- h1：Research & Test Rectifiers - page 5
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-5.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1696；图片：51
+
+## /products/research-test/nh-rsc30-100-24.html
+- title（53）：NH-RSC30-100-24 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-24 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/research-test/nh-rsc1500-0p01a-2.html
+- title（53）：NH-RSC1500-0.01A-2 1500 V 0.01 A hipot sets rectifier
+- description（158）：NH-RSC1500-0.01A-2 1500 V 0.01 A hipot sets rectifier: 0.01 kW, 1500.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 0.01 A hipot sets rectifier (NH-RSC1500-0.01A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p01a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/research-test/nh-rsc20000-2000ma-2.html
+- title（56）：NH-RSC20000-2000mA-2 40 kW 20000 V / 2 A Research & Test
+- description（155）：NH-RSC20000-2000mA-2 40 kW 20000 V / 2 A Research & Test: 40 kW, 20000 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 20000 V / 2 A Research & Test Rectifiers (NH-RSC20000-2000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-2000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/research-test/nh-rsc2000-0p1a-2.html
+- title（56）：NH-RSC2000-0.1A-2 2000 V 0.1 A fusion supplies rectifier
+- description（151）：NH-RSC2000-0.1A-2 2000 V 0.1 A fusion supplies rectifier: 0.2 kW, 2000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2000 V 0.1 A fusion supplies rectifier (NH-RSC2000-0.1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/research-test/nh-rsc80000-0p05a.html
+- title（55）：NH-RSC80000-0.05A 80000 V 0.05 A lab supplies rectifier
+- description（152）：NH-RSC80000-0.05A 80000 V 0.05 A lab supplies rectifier: 4.0 kW, 80000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：80000 V 0.05 A lab supplies rectifier (NH-RSC80000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/research-test/nh-rsc1500-500-2.html
+- title（43）：NH-RSC1500-500-2 1500 V 500 A EDM rectifier
+- description（150）：NH-RSC1500-500-2 1500 V 500 A EDM rectifier: 750.0 kW, 1500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 500 A EDM rectifier (NH-RSC1500-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/research-test/nh-rsc100000-50ma.html
+- title（56）：NH-RSC100000-50mA 5 kW 100000 V / 0.05 A Research & Test
+- description（158）：NH-RSC100000-50mA 5 kW 100000 V / 0.05 A Research & Test: 5 kW, 100000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 100000 V / 0.05 A Research & Test Rectifiers (NH-RSC100000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/research-test/nh-rsc20000-0p02a.html
+- title（55）：NH-RSC20000-0.02A 20000 V 0.02 A lab supplies rectifier
+- description（152）：NH-RSC20000-0.02A 20000 V 0.02 A lab supplies rectifier: 0.4 kW, 20000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.02 A lab supplies rectifier (NH-RSC20000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/research-test/nh-rsc200000-100ma.html
+- title（57）：NH-RSC200000-100mA 20 kW 200000 V / 0.1 A Research & Test
+- description（151）：NH-RSC200000-100mA 20 kW 200000 V / 0.1 A Research & Test: 20 kW, 200000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20 kW 200000 V / 0.1 A Research & Test Rectifiers (NH-RSC200000-100mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-100ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/research-test/nh-rsc200000-0p01a.html
+- title（55）：NH-RSC200000-0.01A 200000 V 0.01 A cable test rectifier
+- description（153）：NH-RSC200000-0.01A 200000 V 0.01 A cable test rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200000 V 0.01 A cable test rectifier (NH-RSC200000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/research-test/nh-rsc10000-500ma.html
+- title（54）：NH-RSC10000-500mA 5 kW 10000 V / 0.5 A Research & Test
+- description（154）：NH-RSC10000-500mA 5 kW 10000 V / 0.5 A Research & Test: 5 kW, 10000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 10000 V / 0.5 A Research & Test Rectifiers (NH-RSC10000-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/research-test/nh-rsc1500-10-3.html
+- title（48）：NH-RSC1500-10-3 1500 V 10 A cable test rectifier
+- description（153）：NH-RSC1500-10-3 1500 V 10 A cable test rectifier: 15.0 kW, 1500.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 10 A cable test rectifier (NH-RSC1500-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/research-test/nh-rsc60-50-3.html
+- title（50）：NH-RSC60-50-3 60 V 50 A lab electrolysis rectifier
+- description（146）：NH-RSC60-50-3 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/research-test/nh-rsc50000-0p05a.html
+- title（58）：NH-RSC50000-0.05A 50000 V 0.05 A fusion supplies rectifier
+- description（155）：NH-RSC50000-0.05A 50000 V 0.05 A fusion supplies rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.05 A fusion supplies rectifier (NH-RSC50000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/research-test/nh-rsc1500-20ma-2.html
+- title（57）：NH-RSC1500-20mA-2 0.03 kW 1500 V / 0.02 A Research & Test
+- description（152）：NH-RSC1500-20mA-2 0.03 kW 1500 V / 0.02 A Research & Test: 0.03 kW, 1500 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.03 kW 1500 V / 0.02 A Research & Test Rectifiers (NH-RSC1500-20mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-20ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/research-test/nh-rsc80000-10ma.html
+- title（56）：NH-RSC80000-10mA 0.8 kW 80000 V / 0.01 A Research & Test
+- description（151）：NH-RSC80000-10mA 0.8 kW 80000 V / 0.01 A Research & Test: 0.8 kW, 80000 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.8 kW 80000 V / 0.01 A Research & Test Rectifiers (NH-RSC80000-10mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-10ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/research-test/nh-rsc20000-3000ma-3.html
+- title（56）：NH-RSC20000-3000mA-3 60 kW 20000 V / 3 A Research & Test
+- description（153）：NH-RSC20000-3000mA-3 60 kW 20000 V / 3 A Research & Test: 60 kW, 20000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：60 kW 20000 V / 3 A Research & Test Rectifiers (NH-RSC20000-3000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3000ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/research-test/nh-rsc60-50-21.html
+- title（51）：NH-RSC60-50-21 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-21 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/research-test/nh-rsc100000-0p2a.html
+- title（55）：NH-RSC100000-0.2A 100000 V 0.2 A accelerators rectifier
+- description（153）：NH-RSC100000-0.2A 100000 V 0.2 A accelerators rectifier: 20.0 kW, 100000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.2 A accelerators rectifier (NH-RSC100000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/research-test/nh-rsc30-100-25.html
+- title（53）：NH-RSC30-100-25 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-25 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/research-test/nh-rsc30000-0p2a.html
+- title（56）：NH-RSC30000-0.2A 30000 V 0.2 A fusion supplies rectifier
+- description（152）：NH-RSC30000-0.2A 30000 V 0.2 A fusion supplies rectifier: 6.0 kW, 30000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 0.2 A fusion supplies rectifier (NH-RSC30000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/research-test/nh-rsc1500-0p02a.html
+- title（53）：NH-RSC1500-0.02A 1500 V 0.02 A accelerators rectifier
+- description（158）：NH-RSC1500-0.02A 1500 V 0.02 A accelerators rectifier: 0.03 kW, 1500.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 0.02 A accelerators rectifier (NH-RSC1500-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/research-test/nh-rsc150000-50ma.html
+- title（58）：NH-RSC150000-50mA 7.5 kW 150000 V / 0.05 A Research & Test
+- description（154）：NH-RSC150000-50mA 7.5 kW 150000 V / 0.05 A Research & Test: 7.5 kW, 150000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：7.5 kW 150000 V / 0.05 A Research & Test Rectifiers (NH-RSC150000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/research-test/nh-rsc30-100-28.html
+- title（53）：NH-RSC30-100-28 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-28 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/research-test/nh-rsc30000-1a-3.html
+- title（54）：NH-RSC30000-1A-3 30000 V 1 A fusion supplies rectifier
+- description（151）：NH-RSC30000-1A-3 30000 V 1 A fusion supplies rectifier: 30.0 kW, 30000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 1 A fusion supplies rectifier (NH-RSC30000-1A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-1a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/research-test/nh-rsc60-50-4.html
+- title（50）：NH-RSC60-50-4 60 V 50 A lab electrolysis rectifier
+- description（146）：NH-RSC60-50-4 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/research-test/nh-rsc20000-100ma-3.html
+- title（56）：NH-RSC20000-100mA-3 2 kW 20000 V / 0.1 A Research & Test
+- description（156）：NH-RSC20000-100mA-3 2 kW 20000 V / 0.1 A Research & Test: 2 kW, 20000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 20000 V / 0.1 A Research & Test Rectifiers (NH-RSC20000-100mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-100ma-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/research-test/nh-rsc50000-0p1a-2.html
+- title（55）：NH-RSC50000-0.1A-2 50000 V 0.1 A lab supplies rectifier
+- description（151）：NH-RSC50000-0.1A-2 50000 V 0.1 A lab supplies rectifier: 5.0 kW, 50000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：50000 V 0.1 A lab supplies rectifier (NH-RSC50000-0.1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/research-test/nh-rsc100-50.html
+- title（37）：NH-RSC100-50 100 V 50 A EDM rectifier
+- description（140）：NH-RSC100-50 100 V 50 A EDM rectifier: 5.0 kW, 100.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 50 A EDM rectifier (NH-RSC100-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/research-test/nh-rsc3000-0p02a.html
+- title（53）：NH-RSC3000-0.02A 3000 V 0.02 A lab supplies rectifier
+- description（158）：NH-RSC3000-0.02A 3000 V 0.02 A lab supplies rectifier: 0.06 kW, 3000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3000 V 0.02 A lab supplies rectifier (NH-RSC3000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/research-test/nh-rsc60-50-20.html
+- title（51）：NH-RSC60-50-20 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-20 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/research-test/nh-rsc5000-50ma-2.html
+- title（57）：NH-RSC5000-50mA-2 0.25 kW 5000 V / 0.05 A Research & Test
+- description（152）：NH-RSC5000-50mA-2 0.25 kW 5000 V / 0.05 A Research & Test: 0.25 kW, 5000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.25 kW 5000 V / 0.05 A Research & Test Rectifiers (NH-RSC5000-50mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc10000-10-2.html
+- title（54）：NH-RSC10000-10-2 100 kW 10000 V / 10 A Research & Test
+- description（155）：NH-RSC10000-10-2 100 kW 10000 V / 10 A Research & Test: 100 kW, 10000 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 kW 10000 V / 10 A Research & Test Rectifiers (NH-RSC10000-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/research-test/nh-rsc50000-1a.html
+- title（52）：NH-RSC50000-1A 50000 V 1 A fusion supplies rectifier
+- description（157）：NH-RSC50000-1A 50000 V 1 A fusion supplies rectifier: 50.0 kW, 50000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 1 A fusion supplies rectifier (NH-RSC50000-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/research-test/nh-rsc20000-200ma.html
+- title（54）：NH-RSC20000-200mA 4 kW 20000 V / 0.2 A Research & Test
+- description（154）：NH-RSC20000-200mA 4 kW 20000 V / 0.2 A Research & Test: 4 kW, 20000 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4 kW 20000 V / 0.2 A Research & Test Rectifiers (NH-RSC20000-200mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-200ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/research-test/nh-rsc5000-0p5a-3.html
+- title（53）：NH-RSC5000-0.5A-3 5000 V 0.5 A accelerators rectifier
+- description（156）：NH-RSC5000-0.5A-3 5000 V 0.5 A accelerators rectifier: 2.5 kW, 5000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.5 A accelerators rectifier (NH-RSC5000-0.5A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/research-test/nh-rsc20000-0p05a.html
+- title（53）：NH-RSC20000-0.05A 20000 V 0.05 A SC magnets rectifier
+- description（158）：NH-RSC20000-0.05A 20000 V 0.05 A SC magnets rectifier: 1.0 kW, 20000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 0.05 A SC magnets rectifier (NH-RSC20000-0.05A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p05a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/research-test/nh-rsc5000-0p5a.html
+- title（49）：NH-RSC5000-0.5A 5000 V 0.5 A SC magnets rectifier
+- description（152）：NH-RSC5000-0.5A 5000 V 0.5 A SC magnets rectifier: 2.5 kW, 5000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5000 V 0.5 A SC magnets rectifier (NH-RSC5000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc5000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/research-test/nh-rsc1000-20ma-2.html
+- title（57）：NH-RSC1000-20mA-2 0.02 kW 1000 V / 0.02 A Research & Test
+- description（152）：NH-RSC1000-20mA-2 0.02 kW 1000 V / 0.02 A Research & Test: 0.02 kW, 1000 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.02 kW 1000 V / 0.02 A Research & Test Rectifiers (NH-RSC1000-20mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-20ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/research-test/nh-rsc80000-0p2a.html
+- title（53）：NH-RSC80000-0.2A 80000 V 0.2 A accelerators rectifier
+- description（158）：NH-RSC80000-0.2A 80000 V 0.2 A accelerators rectifier: 16.0 kW, 80000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80000 V 0.2 A accelerators rectifier (NH-RSC80000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/research-test/nh-rsc50000-1000ma-2.html
+- title（56）：NH-RSC50000-1000mA-2 50 kW 50000 V / 1 A Research & Test
+- description（155）：NH-RSC50000-1000mA-2 50 kW 50000 V / 1 A Research & Test: 50 kW, 50000 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50 kW 50000 V / 1 A Research & Test Rectifiers (NH-RSC50000-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-1000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/research-test/page-7.html
+- title（48）：Research & Test Rectifiers — p.7 | Nenghua Power
+- description（157）：Page 7. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
+- h1：Research & Test Rectifiers - page 7
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-7.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1696；图片：51
+
+## /products/research-test/nh-rsc100-500.html
+- title（39）：NH-RSC100-500 100 V 500 A EDM rectifier
+- description（144）：NH-RSC100-500 100 V 500 A EDM rectifier: 50.0 kW, 100.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A EDM rectifier (NH-RSC100-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/research-test/nh-rsc2000-0p02a.html
+- title（52）：NH-RSC2000-0.02A 2000 V 0.02 A xenon lamps rectifier
+- description（157）：NH-RSC2000-0.02A 2000 V 0.02 A xenon lamps rectifier: 0.04 kW, 2000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2000 V 0.02 A xenon lamps rectifier (NH-RSC2000-0.02A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/research-test/nh-rsc800-800.html
+- title（39）：NH-RSC800-800 800 V 800 A EDM rectifier
+- description（145）：NH-RSC800-800 800 V 800 A EDM rectifier: 640.0 kW, 800.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 800 A EDM rectifier (NH-RSC800-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc800-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/research-test/nh-rsc10000-10-5.html
+- title（50）：NH-RSC10000-10-5 10000 V 10 A hipot sets rectifier
+- description（157）：NH-RSC10000-10-5 10000 V 10 A hipot sets rectifier: 100.0 kW, 10000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 10 A hipot sets rectifier (NH-RSC10000-10-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/research-test/nh-rsc30000-0p02a-5.html
+- title（55）：NH-RSC30000-0.02A-5 30000 V 0.02 A hipot sets rectifier
+- description（152）：NH-RSC30000-0.02A-5 30000 V 0.02 A hipot sets rectifier: 0.6 kW, 30000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30000 V 0.02 A hipot sets rectifier (NH-RSC30000-0.02A-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30000-0p02a-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/research-test/nh-rsc20000-0p5a-2.html
+- title（58）：NH-RSC20000-0.5A-2 20000 V 0.5 A fusion supplies rectifier
+- description（155）：NH-RSC20000-0.5A-2 20000 V 0.5 A fusion supplies rectifier: 10.0 kW, 20000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20000 V 0.5 A fusion supplies rectifier (NH-RSC20000-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/research-test/nh-rsc2000-3000ma.html
+- title（62）：NH-RSC2000-3000mA 6 kW 2000 V / 3 A Research & Test Rectifiers
+- description（151）：NH-RSC2000-3000mA 6 kW 2000 V / 3 A Research & Test Rectifiers: 6 kW, 2000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 2000 V / 3 A Research & Test Rectifiers (NH-RSC2000-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/research-test/nh-rsc10000-0p02a-4.html
+- title（55）：NH-RSC10000-0.02A-4 10000 V 0.02 A cable test rectifier
+- description（152）：NH-RSC10000-0.02A-4 10000 V 0.02 A cable test rectifier: 0.2 kW, 10000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10000 V 0.02 A cable test rectifier (NH-RSC10000-0.02A-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p02a-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/research-test/nh-rsc60-50-15.html
+- title（51）：NH-RSC60-50-15 60 V 50 A lab electrolysis rectifier
+- description（147）：NH-RSC60-50-15 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/research-test/nh-rsc1500-500-5.html
+- title（43）：NH-RSC1500-500-5 1500 V 500 A EDM rectifier
+- description（150）：NH-RSC1500-500-5 1500 V 500 A EDM rectifier: 750.0 kW, 1500.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1500 V 500 A EDM rectifier (NH-RSC1500-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/research-test/nh-rsc200000-100ma-2.html
+- title（59）：NH-RSC200000-100mA-2 20 kW 200000 V / 0.1 A Research & Test
+- description（153）：NH-RSC200000-100mA-2 20 kW 200000 V / 0.1 A Research & Test: 20 kW, 200000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：20 kW 200000 V / 0.1 A Research & Test Rectifiers (NH-RSC200000-100mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/research-test/nh-rsc3000-50ma-2.html
+- title（57）：NH-RSC3000-50mA-2 0.15 kW 3000 V / 0.05 A Research & Test
+- description（152）：NH-RSC3000-50mA-2 0.15 kW 3000 V / 0.05 A Research & Test: 0.15 kW, 3000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.15 kW 3000 V / 0.05 A Research & Test Rectifiers (NH-RSC3000-50mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc3000-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/research-test/nh-rsc80000-1a-3.html
+- title（49）：NH-RSC80000-1A-3 80000 V 1 A SC magnets rectifier
+- description（154）：NH-RSC80000-1A-3 80000 V 1 A SC magnets rectifier: 80.0 kW, 80000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80000 V 1 A SC magnets rectifier (NH-RSC80000-1A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-1a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/research-test/nh-rsc50000-0p5a.html
+- title（53）：NH-RSC50000-0.5A 50000 V 0.5 A lab supplies rectifier
+- description（158）：NH-RSC50000-0.5A 50000 V 0.5 A lab supplies rectifier: 25.0 kW, 50000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 0.5 A lab supplies rectifier (NH-RSC50000-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc50000-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/research-test/nh-rsc10000-0p2a.html
+- title（53）：NH-RSC10000-0.2A 10000 V 0.2 A lab supplies rectifier
+- description（157）：NH-RSC10000-0.2A 10000 V 0.2 A lab supplies rectifier: 2.0 kW, 10000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10000 V 0.2 A lab supplies rectifier (NH-RSC10000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/research-test/nh-rsc20000-3a-3.html
+- title（51）：NH-RSC20000-3A-3 20000 V 3 A lab supplies rectifier
+- description（156）：NH-RSC20000-3A-3 20000 V 3 A lab supplies rectifier: 60.0 kW, 20000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20000 V 3 A lab supplies rectifier (NH-RSC20000-3A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/research-test/page-10.html
+- title（49）：Research & Test Rectifiers — p.10 | Nenghua Power
+- description（158）：Page 10. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
+- h1：Research & Test Rectifiers - page 10
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-10.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1174；图片：30
+
+## /products/research-test/nh-rsc100000-0p02a-2.html
+- title（62）：NH-RSC100000-0.02A-2 100000 V 0.02 A fusion supplies rectifier
+- description（149）：NH-RSC100000-0.02A-2 100000 V 0.02 A fusion supplies rectifier: 2.0 kW, 100000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple.
+- h1：100000 V 0.02 A fusion supplies rectifier (NH-RSC100000-0.02A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-0p02a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/research-test/nh-rsc30-100-12.html
+- title（53）：NH-RSC30-100-12 30 V 100 A lab electrolysis rectifier
+- description（150）：NH-RSC30-100-12 30 V 100 A lab electrolysis rectifier: 3 kW, 30 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 V 100 A lab electrolysis rectifier (NH-RSC30-100-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/crystal-growth/nh-cry400-200-5.html
+- title（52）：NH-CRY400-200-5 400 V 200 A crystal growth rectifier
+- description（146）：NH-CRY400-200-5 400 V 200 A crystal growth rectifier: 80.0 kW, 400.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 200 A crystal growth rectifier (NH-CRY400-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/crystal-growth/nh-cry20-5000-4.html
+- title（53）：NH-CRY20-5000-4 20 V 5000 A SiC rod heating rectifier
+- description（148）：NH-CRY20-5000-4 20 V 5000 A SiC rod heating rectifier: 100.0 kW, 20.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 V 5000 A SiC rod heating rectifier (NH-CRY20-5000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/crystal-growth/nh-cry80-15000.html
+- title（52）：NH-CRY80-15000 1200 kW 80 V / 15000 A Crystal Growth
+- description（144）：NH-CRY80-15000 1200 kW 80 V / 15000 A Crystal Growth: 1200 kW, 80 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1200 kW 80 V / 15000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY80-15000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/crystal-growth/nh-cry80-20000-3.html
+- title（54）：NH-CRY80-20000-3 1600 kW 80 V / 20000 A Crystal Growth
+- description（146）：NH-CRY80-20000-3 1600 kW 80 V / 20000 A Crystal Growth: 1600 kW, 80 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1600 kW 80 V / 20000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY80-20000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-20000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/crystal-growth/nh-cry100-2000-4.html
+- title（53）：NH-CRY100-2000-4 200 kW 100 V / 2000 A Crystal Growth
+- description（144）：NH-CRY100-2000-4 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 kW 100 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
+
+## /products/crystal-growth/nh-cry50-20000-4.html
+- title（61）：NH-CRY50-20000-4 50 V 20000 A graphitising furnaces rectifier
+- description（151）：NH-CRY50-20000-4 50 V 20000 A graphitising furnaces rectifier: 1000.0 kW, 50.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air.
+- h1：50 V 20000 A graphitising furnaces rectifier (NH-CRY50-20000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/crystal-growth/nh-cry50-20000.html
+- title（52）：NH-CRY50-20000 1000 kW 50 V / 20000 A Crystal Growth
+- description（144）：NH-CRY50-20000 1000 kW 50 V / 20000 A Crystal Growth: 1000 kW, 50 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 kW 50 V / 20000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-20000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-18.html
+- title（55）：NH-CRY1000-100-18 1000 V 100 A vacuum melting rectifier
+- description（151）：NH-CRY1000-100-18 1000 V 100 A vacuum melting rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 V 100 A vacuum melting rectifier (NH-CRY1000-100-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/crystal-growth/nh-cry10-15000.html
+- title（51）：NH-CRY10-15000 150 kW 10 V / 15000 A Crystal Growth
+- description（141）：NH-CRY10-15000 150 kW 10 V / 15000 A Crystal Growth: 150 kW, 10 V, 15000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：150 kW 10 V / 15000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY10-15000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1495；图片：6
+
+## /products/crystal-growth/nh-cry40-15000-4.html
+- title（56）：NH-CRY40-15000-4 40 V 15000 A graphite heating rectifier
+- description（153）：NH-CRY40-15000-4 40 V 15000 A graphite heating rectifier: 600.0 kW, 40.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 15000 A graphite heating rectifier (NH-CRY40-15000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-15000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/nh-cry100-2000-12.html
+- title（58）：NH-CRY100-2000-12 100 V 2000 A poly-Si reduction rectifier
+- description（155）：NH-CRY100-2000-12 100 V 2000 A poly-Si reduction rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 2000 A poly-Si reduction rectifier (NH-CRY100-2000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-8.html
+- title（53）：NH-CRY1000-100-8 100 kW 1000 V / 100 A Crystal Growth
+- description（143）：NH-CRY1000-100-8 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 kW 1000 V / 100 A Crystal Growth & High-Temperature Rectifiers (NH-CRY1000-100-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-10.html
+- title（62）：NH-CRY80-25000-10 80 V 25000 A graphitising furnaces rectifier
+- description（154）：NH-CRY80-25000-10 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/crystal-growth/nh-cry10-3000-3.html
+- title（50）：NH-CRY10-3000-3 30 kW 10 V / 3000 A Crystal Growth
+- description（138）：NH-CRY10-3000-3 30 kW 10 V / 3000 A Crystal Growth: 30 kW, 10 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 kW 10 V / 3000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY10-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/crystal-growth/nh-cry20-20000-2.html
+- title（53）：NH-CRY20-20000-2 400 kW 20 V / 20000 A Crystal Growth
+- description（144）：NH-CRY20-20000-2 400 kW 20 V / 20000 A Crystal Growth: 400 kW, 20 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 kW 20 V / 20000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY20-20000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-20000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-19.html
+- title（62）：NH-CRY60-30000-19 60 V 30000 A graphitising furnaces rectifier
+- description（154）：NH-CRY60-30000-19 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/crystal-growth/nh-cry50-1000-12.html
+- title（54）：NH-CRY50-1000-12 50 V 1000 A sapphire growth rectifier
+- description（148）：NH-CRY50-1000-12 50 V 1000 A sapphire growth rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：50 V 1000 A sapphire growth rectifier (NH-CRY50-1000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/crystal-growth/nh-cry200-100-3.html
+- title（50）：NH-CRY200-100-3 20 kW 200 V / 100 A Crystal Growth
+- description（138）：NH-CRY200-100-3 20 kW 200 V / 100 A Crystal Growth: 20 kW, 200 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 kW 200 V / 100 A Crystal Growth & High-Temperature Rectifiers (NH-CRY200-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/crystal-growth/nh-cry60-15000-3.html
+- title（53）：NH-CRY60-15000-3 900 kW 60 V / 15000 A Crystal Growth
+- description（144）：NH-CRY60-15000-3 900 kW 60 V / 15000 A Crystal Growth: 900 kW, 60 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：900 kW 60 V / 15000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY60-15000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/crystal-growth/nh-cry600-3000-3.html
+- title（54）：NH-CRY600-3000-3 1800 kW 600 V / 3000 A Crystal Growth
+- description（136）：NH-CRY600-3000-3 1800 kW 600 V / 3000 A Crystal Growth: 1800 kW, 600 V, 3000 A, 12-pulse rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：1800 kW 600 V / 3000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY600-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/nh-cry10-2000-2.html
+- title（50）：NH-CRY10-2000-2 20 kW 10 V / 2000 A Crystal Growth
+- description（138）：NH-CRY10-2000-2 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 kW 10 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY10-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1475；图片：6
+
+## /products/crystal-growth/nh-cry50-500-9.html
+- title（51）：NH-CRY50-500-9 50 V 500 A sapphire growth rectifier
+- description（144）：NH-CRY50-500-9 50 V 500 A sapphire growth rectifier: 25.0 kW, 50.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：50 V 500 A sapphire growth rectifier (NH-CRY50-500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/crystal-growth/nh-cry600-2000-4.html
+- title（54）：NH-CRY600-2000-4 600 V 2000 A mono-Si growth rectifier
+- description（152）：NH-CRY600-2000-4 600 V 2000 A mono-Si growth rectifier: 1200.0 kW, 600.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：600 V 2000 A mono-Si growth rectifier (NH-CRY600-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/crystal-growth/nh-cry350-200-5.html
+- title（56）：NH-CRY350-200-5 350 V 200 A resistance heating rectifier
+- description（144）：NH-CRY350-200-5 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/crystal-growth/nh-cry400-150-6.html
+- title（56）：NH-CRY400-150-6 400 V 150 A resistance heating rectifier
+- description（144）：NH-CRY400-150-6 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/crystal-growth/nh-cry40-3000-3.html
+- title（53）：NH-CRY40-3000-3 40 V 3000 A crystal growing rectifier
+- description（142）：NH-CRY40-3000-3 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/crystal-growth/nh-cry60-25000-4.html
+- title（56）：NH-CRY60-25000-4 60 V 25000 A vacuum sintering rectifier
+- description（154）：NH-CRY60-25000-4 60 V 25000 A vacuum sintering rectifier: 1500.0 kW, 60.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 25000 A vacuum sintering rectifier (NH-CRY60-25000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-25000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/page-4.html
+- title（60）：Crystal Growth & High-Temperature Rectifiers — p.4 | Nenghua
+- description（158）：Page 4. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
+- h1：Crystal Growth & High-Temperature Rectifiers - page 4
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-4.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2008；图片：51
+
+## /products/crystal-growth/nh-cry1000-500-4.html
+- title（55）：NH-CRY1000-500-4 1000 V 500 A sapphire growth rectifier
+- description（152）：NH-CRY1000-500-4 1000 V 500 A sapphire growth rectifier: 500.0 kW, 1000.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 V 500 A sapphire growth rectifier (NH-CRY1000-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/crystal-growth/nh-cry1000-1000-8.html
+- title（52）：NH-CRY1000-1000-8 1000 V 1000 A SiC growth rectifier
+- description（151）：NH-CRY1000-1000-8 1000 V 1000 A SiC growth rectifier: 1000.0 kW, 1000.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 V 1000 A SiC growth rectifier (NH-CRY1000-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/crystal-growth/nh-cry100-8000-5.html
+- title（56）：NH-CRY100-8000-5 100 V 8000 A graphite heating rectifier
+- description（153）：NH-CRY100-8000-5 100 V 8000 A graphite heating rectifier: 800.0 kW, 100.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 8000 A graphite heating rectifier (NH-CRY100-8000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-8000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/crystal-growth/nh-cry30-2000-11.html
+- title（53）：NH-CRY30-2000-11 30 V 2000 A crystal growth rectifier
+- description（147）：NH-CRY30-2000-11 30 V 2000 A crystal growth rectifier: 60.0 kW, 30.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 2000 A crystal growth rectifier (NH-CRY30-2000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/crystal-growth/nh-cry10-8000-4.html
+- title（54）：NH-CRY10-8000-4 10 V 8000 A graphite heating rectifier
+- description（148）：NH-CRY10-8000-4 10 V 8000 A graphite heating rectifier: 80.0 kW, 10.0 V, 8000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：10 V 8000 A graphite heating rectifier (NH-CRY10-8000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-8000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/crystal-growth/nh-cry400-2000-2.html
+- title（53）：NH-CRY400-2000-2 800 kW 400 V / 2000 A Crystal Growth
+- description（144）：NH-CRY400-2000-2 800 kW 400 V / 2000 A Crystal Growth: 800 kW, 400 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：800 kW 400 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY400-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/crystal-growth/nh-cry60-10.html
+- title（45）：NH-CRY60-10 0.6 kW 60 V / 10 A Crystal Growth
+- description（132）：NH-CRY60-10 0.6 kW 60 V / 10 A Crystal Growth: 0.6 kW, 60 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：0.6 kW 60 V / 10 A Crystal Growth & High-Temperature Rectifiers (NH-CRY60-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/crystal-growth/nh-cry40-1000-3.html
+- title（50）：NH-CRY40-1000-3 40 kW 40 V / 1000 A Crystal Growth
+- description（138）：NH-CRY40-1000-3 40 kW 40 V / 1000 A Crystal Growth: 40 kW, 40 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 kW 40 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY40-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/crystal-growth/nh-cry40-20000-2.html
+- title（53）：NH-CRY40-20000-2 800 kW 40 V / 20000 A Crystal Growth
+- description（144）：NH-CRY40-20000-2 800 kW 40 V / 20000 A Crystal Growth: 800 kW, 40 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：800 kW 40 V / 20000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY40-20000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-20000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/crystal-growth/nh-cry10-2000-11.html
+- title（55）：NH-CRY10-2000-11 10 V 2000 A graphite heating rectifier
+- description（149）：NH-CRY10-2000-11 10 V 2000 A graphite heating rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：10 V 2000 A graphite heating rectifier (NH-CRY10-2000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/nh-cry200-2000.html
+- title（51）：NH-CRY200-2000 400 kW 200 V / 2000 A Crystal Growth
+- description（142）：NH-CRY200-2000 400 kW 200 V / 2000 A Crystal Growth: 400 kW, 200 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 kW 200 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY200-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1476；图片：6
+
+## /products/crystal-growth/nh-cry200-1000-8.html
+- title（54）：NH-CRY200-1000-8 200 V 1000 A vacuum melting rectifier
+- description（151）：NH-CRY200-1000-8 200 V 1000 A vacuum melting rectifier: 200.0 kW, 200.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 V 1000 A vacuum melting rectifier (NH-CRY200-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/crystal-growth/nh-cry200-5000-10.html
+- title（55）：NH-CRY200-5000-10 200 V 5000 A crystal growth rectifier
+- description（153）：NH-CRY200-5000-10 200 V 5000 A crystal growth rectifier: 1000.0 kW, 200.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 V 5000 A crystal growth rectifier (NH-CRY200-5000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/crystal-growth/nh-cry60-8000-2.html
+- title（57）：NH-CRY60-8000-2 60 V 8000 A hot-press sintering rectifier
+- description（153）：NH-CRY60-8000-2 60 V 8000 A hot-press sintering rectifier: 480.0 kW, 60.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 8000 A hot-press sintering rectifier (NH-CRY60-8000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-8000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/crystal-growth/nh-cry100-2000-7.html
+- title（53）：NH-CRY100-2000-7 200 kW 100 V / 2000 A Crystal Growth
+- description（144）：NH-CRY100-2000-7 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 kW 100 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/crystal-growth/nh-cry30-2000.html
+- title（48）：NH-CRY30-2000 60 kW 30 V / 2000 A Crystal Growth
+- description（136）：NH-CRY30-2000 60 kW 30 V / 2000 A Crystal Growth: 60 kW, 30 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 kW 30 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY30-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/crystal-growth/nh-cry10-10000.html
+- title（51）：NH-CRY10-10000 100 kW 10 V / 10000 A Crystal Growth
+- description（141）：NH-CRY10-10000 100 kW 10 V / 10000 A Crystal Growth: 100 kW, 10 V, 10000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 kW 10 V / 10000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY10-10000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-10000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1475；图片：6
+
+## /products/crystal-growth/nh-cry20-15000.html
+- title（51）：NH-CRY20-15000 300 kW 20 V / 15000 A Crystal Growth
+- description（142）：NH-CRY20-15000 300 kW 20 V / 15000 A Crystal Growth: 300 kW, 20 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：300 kW 20 V / 15000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY20-15000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1470；图片：6
+
+## /products/crystal-growth/nh-cry200-5000.html
+- title（52）：NH-CRY200-5000 1000 kW 200 V / 5000 A Crystal Growth
+- description（144）：NH-CRY200-5000 1000 kW 200 V / 5000 A Crystal Growth: 1000 kW, 200 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 kW 200 V / 5000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY200-5000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/crystal-growth/nh-cry10-20000-5.html
+- title（59）：NH-CRY10-20000-5 10 V 20000 A hot-press sintering rectifier
+- description（156）：NH-CRY10-20000-5 10 V 20000 A hot-press sintering rectifier: 200.0 kW, 10.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：10 V 20000 A hot-press sintering rectifier (NH-CRY10-20000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-20000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/crystal-growth/page-6.html
+- title（60）：Crystal Growth & High-Temperature Rectifiers — p.6 | Nenghua
+- description（158）：Page 6. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
+- h1：Crystal Growth & High-Temperature Rectifiers - page 6
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-6.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2008；图片：51
+
+## /products/crystal-growth/nh-cry40-10000-4.html
+- title（61）：NH-CRY40-10000-4 40 V 10000 A graphitising furnaces rectifier
+- description（158）：NH-CRY40-10000-4 40 V 10000 A graphitising furnaces rectifier: 400.0 kW, 40.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 10000 A graphitising furnaces rectifier (NH-CRY40-10000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-10000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/crystal-growth/nh-cry40-25000-2.html
+- title（54）：NH-CRY40-25000-2 1000 kW 40 V / 25000 A Crystal Growth
+- description（146）：NH-CRY40-25000-2 1000 kW 40 V / 25000 A Crystal Growth: 1000 kW, 40 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 kW 40 V / 25000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY40-25000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/crystal-growth/page-15.html
+- title（61）：Crystal Growth & High-Temperature Rectifiers — p.15 | Nenghua
+- description（157）：Page 15. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
+- h1：Crystal Growth & High-Temperature Rectifiers - page 15
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-15.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1775；图片：51
+
+## /products/crystal-growth/nh-cry50-500-11.html
+- title（47）：NH-CRY50-500-11 50 V 500 A SiC growth rectifier
+- description（140）：NH-CRY50-500-11 50 V 500 A SiC growth rectifier: 25.0 kW, 50.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：50 V 500 A SiC growth rectifier (NH-CRY50-500-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/crystal-growth/nh-cry80-200-11.html
+- title（47）：NH-CRY80-200-11 80 V 200 A SiC growth rectifier
+- description（140）：NH-CRY80-200-11 80 V 200 A SiC growth rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 200 A SiC growth rectifier (NH-CRY80-200-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/crystal-growth/nh-cry100-20000-8.html
+- title（53）：NH-CRY100-20000-8 100 V 20000 A graphitising furnaces
+- description（156）：NH-CRY100-20000-8 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/crystal-growth/nh-cry20-5000-2.html
+- title（51）：NH-CRY20-5000-2 100 kW 20 V / 5000 A Crystal Growth
+- description（140）：NH-CRY20-5000-2 100 kW 20 V / 5000 A Crystal Growth: 100 kW, 20 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 kW 20 V / 5000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY20-5000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/crystal-growth/nh-cry20-8000-4.html
+- title（53）：NH-CRY20-8000-4 20 V 8000 A SiC rod heating rectifier
+- description（138）：NH-CRY20-8000-4 20 V 8000 A SiC rod heating rectifier: 160.0 kW, 20.0 V, 8000.0 A, 6-pulse rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：20 V 8000 A SiC rod heating rectifier (NH-CRY20-8000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-8000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/crystal-growth/nh-cry10-3000-8.html
+- title（57）：NH-CRY10-3000-8 10 V 3000 A hot-press sintering rectifier
+- description（141）：NH-CRY10-3000-8 10 V 3000 A hot-press sintering rectifier: 30.0 kW, 10.0 V, 3000.0 A, 6-pulse rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：10 V 3000 A hot-press sintering rectifier (NH-CRY10-3000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-3000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/crystal-growth/nh-cry50-1000-10.html
+- title（55）：NH-CRY50-1000-10 50 V 1000 A vacuum sintering rectifier
+- description（149）：NH-CRY50-1000-10 50 V 1000 A vacuum sintering rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：50 V 1000 A vacuum sintering rectifier (NH-CRY50-1000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/crystal-growth/nh-cry100-2000-5.html
+- title（53）：NH-CRY100-2000-5 200 kW 100 V / 2000 A Crystal Growth
+- description（144）：NH-CRY100-2000-5 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 kW 100 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-2000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/crystal-growth/nh-cry400-500-7.html
+- title（52）：NH-CRY400-500-7 400 V 500 A mono-Si growth rectifier
+- description（148）：NH-CRY400-500-7 400 V 500 A mono-Si growth rectifier: 200.0 kW, 400.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 500 A mono-Si growth rectifier (NH-CRY400-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/crystal-growth/nh-cry100-10.html
+- title（45）：NH-CRY100-10 1 kW 100 V / 10 A Crystal Growth
+- description（131）：NH-CRY100-10 1 kW 100 V / 10 A Crystal Growth: 1 kW, 100 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1 kW 100 V / 10 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/crystal-growth/nh-cry60-20000-3.html
+- title（55）：NH-CRY60-20000-3 60 V 20000 A SiC rod heating rectifier
+- description（153）：NH-CRY60-20000-3 60 V 20000 A SiC rod heating rectifier: 1200.0 kW, 60.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 20000 A SiC rod heating rectifier (NH-CRY60-20000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-20000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/crystal-growth/nh-cry30-1000-8.html
+- title（53）：NH-CRY30-1000-8 30 V 1000 A sapphire growth rectifier
+- description（147）：NH-CRY30-1000-8 30 V 1000 A sapphire growth rectifier: 30.0 kW, 30.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 1000 A sapphire growth rectifier (NH-CRY30-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/crystal-growth/nh-cry40-1000.html
+- title（48）：NH-CRY40-1000 40 kW 40 V / 1000 A Crystal Growth
+- description（137）：NH-CRY40-1000 40 kW 40 V / 1000 A Crystal Growth: 40 kW, 40 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 kW 40 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY40-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1477；图片：6
+
+## /products/crystal-growth/nh-cry400-150-7.html
+- title（56）：NH-CRY400-150-7 400 V 150 A resistance heating rectifier
+- description（144）：NH-CRY400-150-7 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/crystal-growth/nh-cry80-20000-5.html
+- title（61）：NH-CRY80-20000-5 80 V 20000 A graphitising furnaces rectifier
+- description（151）：NH-CRY80-20000-5 80 V 20000 A graphitising furnaces rectifier: 1600.0 kW, 80.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air.
+- h1：80 V 20000 A graphitising furnaces rectifier (NH-CRY80-20000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-20000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/crystal-growth/nh-cry400-1000-9.html
+- title（57）：NH-CRY400-1000-9 400 V 1000 A poly-Si reduction rectifier
+- description（154）：NH-CRY400-1000-9 400 V 1000 A poly-Si reduction rectifier: 400.0 kW, 400.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 1000 A poly-Si reduction rectifier (NH-CRY400-1000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/crystal-growth/nh-cry50-3000-4.html
+- title（51）：NH-CRY50-3000-4 150 kW 50 V / 3000 A Crystal Growth
+- description（140）：NH-CRY50-3000-4 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：150 kW 50 V / 3000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-3000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/crystal-growth/nh-cry30-15000-6.html
+- title（56）：NH-CRY30-15000-6 30 V 15000 A graphite heating rectifier
+- description（153）：NH-CRY30-15000-6 30 V 15000 A graphite heating rectifier: 450.0 kW, 30.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 15000 A graphite heating rectifier (NH-CRY30-15000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/crystal-growth/nh-cry600-500-4.html
+- title（53）：NH-CRY600-500-4 600 V 500 A sapphire growth rectifier
+- description（149）：NH-CRY600-500-4 600 V 500 A sapphire growth rectifier: 300.0 kW, 600.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：600 V 500 A sapphire growth rectifier (NH-CRY600-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/crystal-growth/nh-cry80-2000-6.html
+- title（54）：NH-CRY80-2000-6 80 V 2000 A graphite heating rectifier
+- description（149）：NH-CRY80-2000-6 80 V 2000 A graphite heating rectifier: 160.0 kW, 80.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 2000 A graphite heating rectifier (NH-CRY80-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/crystal-growth/nh-cry100-20000-15.html
+- title（54）：NH-CRY100-20000-15 100 V 20000 A graphitising furnaces
+- description（157）：NH-CRY100-20000-15 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-16.html
+- title（56）：NH-CRY1000-100-16 1000 V 100 A sapphire growth rectifier
+- description（152）：NH-CRY1000-100-16 1000 V 100 A sapphire growth rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 V 100 A sapphire growth rectifier (NH-CRY1000-100-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/crystal-growth/nh-cry30-5000-14.html
+- title（54）：NH-CRY30-5000-14 30 V 5000 A sapphire growth rectifier
+- description（149）：NH-CRY30-5000-14 30 V 5000 A sapphire growth rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 5000 A sapphire growth rectifier (NH-CRY30-5000-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/nh-cry80-200-9.html
+- title（46）：NH-CRY80-200-9 80 V 200 A SiC growth rectifier
+- description（139）：NH-CRY80-200-9 80 V 200 A SiC growth rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 200 A SiC growth rectifier (NH-CRY80-200-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/crystal-growth/nh-cry40-20000-9.html
+- title（55）：NH-CRY40-20000-9 40 V 20000 A SiC rod heating rectifier
+- description（152）：NH-CRY40-20000-9 40 V 20000 A SiC rod heating rectifier: 800.0 kW, 40.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 20000 A SiC rod heating rectifier (NH-CRY40-20000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-20000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-8.html
+- title（61）：NH-CRY60-30000-8 60 V 30000 A graphitising furnaces rectifier
+- description（153）：NH-CRY60-30000-8 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/crystal-growth/nh-cry10-2000-4.html
+- title（50）：NH-CRY10-2000-4 20 kW 10 V / 2000 A Crystal Growth
+- description（138）：NH-CRY10-2000-4 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 kW 10 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY10-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/crystal-growth/nh-cry50-20000-3.html
+- title（56）：NH-CRY50-20000-3 50 V 20000 A graphite heating rectifier
+- description（154）：NH-CRY50-20000-3 50 V 20000 A graphite heating rectifier: 1000.0 kW, 50.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：50 V 20000 A graphite heating rectifier (NH-CRY50-20000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/crystal-growth/nh-cry10-2000-10.html
+- title（60）：NH-CRY10-2000-10 10 V 2000 A graphitising furnaces rectifier
+- description（154）：NH-CRY10-2000-10 10 V 2000 A graphitising furnaces rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：10 V 2000 A graphitising furnaces rectifier (NH-CRY10-2000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/crystal-growth/nh-cry50-8000.html
+- title（49）：NH-CRY50-8000 400 kW 50 V / 8000 A Crystal Growth
+- description（139）：NH-CRY50-8000 400 kW 50 V / 8000 A Crystal Growth: 400 kW, 50 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 kW 50 V / 8000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-8000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-8000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
+
+## /products/crystal-growth/nh-cry36-4000.html
+- title（51）：NH-CRY36-4000 36 V 4000 A crystal growing rectifier
+- description（140）：NH-CRY36-4000 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/crystal-growth/nh-cry40-3000-17.html
+- title（54）：NH-CRY40-3000-17 40 V 3000 A crystal growing rectifier
+- description（143）：NH-CRY40-3000-17 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-5.html
+- title（61）：NH-CRY80-25000-5 80 V 25000 A graphitising furnaces rectifier
+- description（153）：NH-CRY80-25000-5 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/crystal-growth/nh-cry10-10000-3.html
+- title（61）：NH-CRY10-10000-3 10 V 10000 A graphitising furnaces rectifier
+- description（157）：NH-CRY10-10000-3 10 V 10000 A graphitising furnaces rectifier: 100.0 kW, 10.0 V, 10000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：10 V 10000 A graphitising furnaces rectifier (NH-CRY10-10000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-10000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/crystal-growth/nh-cry100-20000-6.html
+- title（53）：NH-CRY100-20000-6 100 V 20000 A graphitising furnaces
+- description（156）：NH-CRY100-20000-6 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/crystal-growth/nh-cry400-1000-4.html
+- title（53）：NH-CRY400-1000-4 400 kW 400 V / 1000 A Crystal Growth
+- description（144）：NH-CRY400-1000-4 400 kW 400 V / 1000 A Crystal Growth: 400 kW, 400 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 kW 400 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY400-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
+
+## /products/crystal-growth/nh-cry400-200-3.html
+- title（50）：NH-CRY400-200-3 80 kW 400 V / 200 A Crystal Growth
+- description（138）：NH-CRY400-200-3 80 kW 400 V / 200 A Crystal Growth: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 kW 400 V / 200 A Crystal Growth & High-Temperature Rectifiers (NH-CRY400-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/crystal-growth/nh-cry80-8000-5.html
+- title（54）：NH-CRY80-8000-5 80 V 8000 A vacuum sintering rectifier
+- description（150）：NH-CRY80-8000-5 80 V 8000 A vacuum sintering rectifier: 640.0 kW, 80.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 8000 A vacuum sintering rectifier (NH-CRY80-8000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-8000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/crystal-growth/nh-cry400-150-2.html
+- title（56）：NH-CRY400-150-2 400 V 150 A resistance heating rectifier
+- description（144）：NH-CRY400-150-2 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/crystal-growth/nh-cry30-3000-10.html
+- title（54）：NH-CRY30-3000-10 30 V 3000 A SiC rod heating rectifier
+- description（148）：NH-CRY30-3000-10 30 V 3000 A SiC rod heating rectifier: 90.0 kW, 30.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 3000 A SiC rod heating rectifier (NH-CRY30-3000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/crystal-growth/nh-cry350-200-3.html
+- title（56）：NH-CRY350-200-3 350 V 200 A resistance heating rectifier
+- description（144）：NH-CRY350-200-3 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/crystal-growth/nh-cry10-2000-7.html
+- title（57）：NH-CRY10-2000-7 10 V 2000 A hot-press sintering rectifier
+- description（151）：NH-CRY10-2000-7 10 V 2000 A hot-press sintering rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：10 V 2000 A hot-press sintering rectifier (NH-CRY10-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/crystal-growth/nh-cry400-1000-11.html
+- title（55）：NH-CRY400-1000-11 400 V 1000 A vacuum melting rectifier
+- description（152）：NH-CRY400-1000-11 400 V 1000 A vacuum melting rectifier: 400.0 kW, 400.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 1000 A vacuum melting rectifier (NH-CRY400-1000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/crystal-growth/nh-cry400-3000-6.html
+- title（54）：NH-CRY400-3000-6 400 V 3000 A mono-Si growth rectifier
+- description（152）：NH-CRY400-3000-6 400 V 3000 A mono-Si growth rectifier: 1200.0 kW, 400.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 3000 A mono-Si growth rectifier (NH-CRY400-3000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/crystal-growth/nh-cry30-3000-7.html
+- title（50）：NH-CRY30-3000-7 90 kW 30 V / 3000 A Crystal Growth
+- description（138）：NH-CRY30-3000-7 90 kW 30 V / 3000 A Crystal Growth: 90 kW, 30 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：90 kW 30 V / 3000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY30-3000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/crystal-growth/nh-cry100-10000.html
+- title（54）：NH-CRY100-10000 1000 kW 100 V / 10000 A Crystal Growth
+- description（147）：NH-CRY100-10000 1000 kW 100 V / 10000 A Crystal Growth: 1000 kW, 100 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 kW 100 V / 10000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-10000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-10000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/crystal-growth/nh-cry200-5000-8.html
+- title（57）：NH-CRY200-5000-8 200 V 5000 A poly-Si reduction rectifier
+- description（155）：NH-CRY200-5000-8 200 V 5000 A poly-Si reduction rectifier: 1000.0 kW, 200.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 V 5000 A poly-Si reduction rectifier (NH-CRY200-5000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/crystal-growth/nh-cry60-2000-2.html
+- title（51）：NH-CRY60-2000-2 120 kW 60 V / 2000 A Crystal Growth
+- description（140）：NH-CRY60-2000-2 120 kW 60 V / 2000 A Crystal Growth: 120 kW, 60 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：120 kW 60 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY60-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/crystal-growth/nh-cry100-3000-3.html
+- title（53）：NH-CRY100-3000-3 300 kW 100 V / 3000 A Crystal Growth
+- description（144）：NH-CRY100-3000-3 300 kW 100 V / 3000 A Crystal Growth: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：300 kW 100 V / 3000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-3000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/crystal-growth/nh-cry100-1000-8.html
+- title（53）：NH-CRY100-1000-8 100 kW 100 V / 1000 A Crystal Growth
+- description（143）：NH-CRY100-1000-8 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 kW 100 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/crystal-growth/nh-cry100-500-4.html
+- title（55）：NH-CRY100-500-4 100 V 500 A poly-Si reduction rectifier
+- description（149）：NH-CRY100-500-4 100 V 500 A poly-Si reduction rectifier: 50.0 kW, 100.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 500 A poly-Si reduction rectifier (NH-CRY100-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/crystal-growth/nh-cry50-8000-2.html
+- title（51）：NH-CRY50-8000-2 400 kW 50 V / 8000 A Crystal Growth
+- description（141）：NH-CRY50-8000-2 400 kW 50 V / 8000 A Crystal Growth: 400 kW, 50 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 kW 50 V / 8000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-8000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-8000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/crystal-growth/nh-cry400-3000-5.html
+- title（54）：NH-CRY400-3000-5 1200 kW 400 V / 3000 A Crystal Growth
+- description（146）：NH-CRY400-3000-5 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1200 kW 400 V / 3000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY400-3000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/crystal-growth/nh-cry100-20000-22.html
+- title（54）：NH-CRY100-20000-22 100 V 20000 A graphitising furnaces
+- description（157）：NH-CRY100-20000-22 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/crystal-growth/nh-cry80-200-10.html
+- title（54）：NH-CRY80-200-10 80 V 200 A poly-Si reduction rectifier
+- description（147）：NH-CRY80-200-10 80 V 200 A poly-Si reduction rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 200 A poly-Si reduction rectifier (NH-CRY80-200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/crystal-growth/nh-cry40-3000-10.html
+- title（54）：NH-CRY40-3000-10 40 V 3000 A crystal growing rectifier
+- description（143）：NH-CRY40-3000-10 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/crystal-growth/nh-cry20-3000-9.html
+- title（54）：NH-CRY20-3000-9 20 V 3000 A vacuum sintering rectifier
+- description（148）：NH-CRY20-3000-9 20 V 3000 A vacuum sintering rectifier: 60.0 kW, 20.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 V 3000 A vacuum sintering rectifier (NH-CRY20-3000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/crystal-growth/nh-cry60-1000-2.html
+- title（50）：NH-CRY60-1000-2 60 kW 60 V / 1000 A Crystal Growth
+- description（138）：NH-CRY60-1000-2 60 kW 60 V / 1000 A Crystal Growth: 60 kW, 60 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 kW 60 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY60-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-3.html
+- title（54）：NH-CRY80-25000-3 2000 kW 80 V / 25000 A Crystal Growth
+- description（146）：NH-CRY80-25000-3 2000 kW 80 V / 25000 A Crystal Growth: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：2000 kW 80 V / 25000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY80-25000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/crystal-growth/nh-cry40-1000-10.html
+- title（54）：NH-CRY40-1000-10 40 V 1000 A SiC rod heating rectifier
+- description（148）：NH-CRY40-1000-10 40 V 1000 A SiC rod heating rectifier: 40.0 kW, 40.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 1000 A SiC rod heating rectifier (NH-CRY40-1000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-11.html
+- title（55）：NH-CRY1000-100-11 1000 V 100 A vacuum melting rectifier
+- description（151）：NH-CRY1000-100-11 1000 V 100 A vacuum melting rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 V 100 A vacuum melting rectifier (NH-CRY1000-100-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/crystal-growth/nh-cry10-5000-4.html
+- title（54）：NH-CRY10-5000-4 10 V 5000 A graphite heating rectifier
+- description（148）：NH-CRY10-5000-4 10 V 5000 A graphite heating rectifier: 50.0 kW, 10.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：10 V 5000 A graphite heating rectifier (NH-CRY10-5000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-22.html
+- title（62）：NH-CRY80-25000-22 80 V 25000 A graphitising furnaces rectifier
+- description（154）：NH-CRY80-25000-22 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/crystal-growth/nh-cry100-25000-2.html
+- title（57）：NH-CRY100-25000-2 100 V 25000 A SiC rod heating rectifier
+- description（156）：NH-CRY100-25000-2 100 V 25000 A SiC rod heating rectifier: 2500.0 kW, 100.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 25000 A SiC rod heating rectifier (NH-CRY100-25000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-25000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/crystal-growth/nh-cry60-10000-5.html
+- title（56）：NH-CRY60-10000-5 60 V 10000 A vacuum sintering rectifier
+- description（153）：NH-CRY60-10000-5 60 V 10000 A vacuum sintering rectifier: 600.0 kW, 60.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 10000 A vacuum sintering rectifier (NH-CRY60-10000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/crystal-growth/nh-cry10-25000-2.html
+- title（53）：NH-CRY10-25000-2 250 kW 10 V / 25000 A Crystal Growth
+- description（144）：NH-CRY10-25000-2 250 kW 10 V / 25000 A Crystal Growth: 250 kW, 10 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：250 kW 10 V / 25000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY10-25000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-25000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/crystal-growth/nh-cry40-25000-4.html
+- title（55）：NH-CRY40-25000-4 40 V 25000 A SiC rod heating rectifier
+- description（153）：NH-CRY40-25000-4 40 V 25000 A SiC rod heating rectifier: 1000.0 kW, 40.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 25000 A SiC rod heating rectifier (NH-CRY40-25000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/crystal-growth/nh-cry100-1000-3.html
+- title（53）：NH-CRY100-1000-3 100 kW 100 V / 1000 A Crystal Growth
+- description（143）：NH-CRY100-1000-3 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 kW 100 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/crystal-growth/nh-cry30-2000-7.html
+- title（52）：NH-CRY30-2000-7 30 V 2000 A mono-Si growth rectifier
+- description（146）：NH-CRY30-2000-7 30 V 2000 A mono-Si growth rectifier: 60.0 kW, 30.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 2000 A mono-Si growth rectifier (NH-CRY30-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/crystal-growth/
+- title（60）：Crystal Growth & High-Temperature Rectifiers - Nenghua Power
+- description（158）：Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by power and
+- h1：Crystal Growth & High-Temperature Rectifiers
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
+- 词数：2001；图片：51
+
+## /products/crystal-growth/nh-cry1000-1000-5.html
+- title（56）：NH-CRY1000-1000-5 1000 kW 1000 V / 1000 A Crystal Growth
+- description（149）：NH-CRY1000-1000-5 1000 kW 1000 V / 1000 A Crystal Growth: 1000 kW, 1000 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 kW 1000 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY1000-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/crystal-growth/nh-cry60-10000-6.html
+- title（55）：NH-CRY60-10000-6 60 V 10000 A SiC rod heating rectifier
+- description（152）：NH-CRY60-10000-6 60 V 10000 A SiC rod heating rectifier: 600.0 kW, 60.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 10000 A SiC rod heating rectifier (NH-CRY60-10000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/crystal-growth/nh-cry80-2000-7.html
+- title（48）：NH-CRY80-2000-7 80 V 2000 A SiC growth rectifier
+- description（143）：NH-CRY80-2000-7 80 V 2000 A SiC growth rectifier: 160.0 kW, 80.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 2000 A SiC growth rectifier (NH-CRY80-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/crystal-growth/nh-cry350-200-10.html
+- title（57）：NH-CRY350-200-10 350 V 200 A resistance heating rectifier
+- description（145）：NH-CRY350-200-10 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/crystal-growth/nh-cry60-2000-3.html
+- title（53）：NH-CRY60-2000-3 60 V 2000 A SiC rod heating rectifier
+- description（148）：NH-CRY60-2000-3 60 V 2000 A SiC rod heating rectifier: 120.0 kW, 60.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 2000 A SiC rod heating rectifier (NH-CRY60-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/crystal-growth/nh-cry20-15000-3.html
+- title（55）：NH-CRY20-15000-3 20 V 15000 A SiC rod heating rectifier
+- description（152）：NH-CRY20-15000-3 20 V 15000 A SiC rod heating rectifier: 300.0 kW, 20.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 V 15000 A SiC rod heating rectifier (NH-CRY20-15000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-15000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-18.html
+- title（62）：NH-CRY60-30000-18 60 V 30000 A graphitising furnaces rectifier
+- description（154）：NH-CRY60-30000-18 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/crystal-growth/nh-cry60-15000-5.html
+- title（61）：NH-CRY60-15000-5 60 V 15000 A graphitising furnaces rectifier
+- description（158）：NH-CRY60-15000-5 60 V 15000 A graphitising furnaces rectifier: 900.0 kW, 60.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 15000 A graphitising furnaces rectifier (NH-CRY60-15000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/crystal-growth/nh-cry20-3000-2.html
+- title（50）：NH-CRY20-3000-2 60 kW 20 V / 3000 A Crystal Growth
+- description（138）：NH-CRY20-3000-2 60 kW 20 V / 3000 A Crystal Growth: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 kW 20 V / 3000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY20-3000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/crystal-growth/nh-cry30-2000-10.html
+- title（53）：NH-CRY30-2000-10 30 V 2000 A mono-Si growth rectifier
+- description（147）：NH-CRY30-2000-10 30 V 2000 A mono-Si growth rectifier: 60.0 kW, 30.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 2000 A mono-Si growth rectifier (NH-CRY30-2000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/crystal-growth/nh-cry400-500-2.html
+- title（51）：NH-CRY400-500-2 200 kW 400 V / 500 A Crystal Growth
+- description（141）：NH-CRY400-500-2 200 kW 400 V / 500 A Crystal Growth: 200 kW, 400 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 kW 400 V / 500 A Crystal Growth & High-Temperature Rectifiers (NH-CRY400-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/crystal-growth/nh-cry60-10000-2.html
+- title（53）：NH-CRY60-10000-2 600 kW 60 V / 10000 A Crystal Growth
+- description（144）：NH-CRY60-10000-2 600 kW 60 V / 10000 A Crystal Growth: 600 kW, 60 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：600 kW 60 V / 10000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY60-10000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/crystal-growth/nh-cry80-10000-3.html
+- title（56）：NH-CRY80-10000-3 80 V 10000 A vacuum sintering rectifier
+- description（153）：NH-CRY80-10000-3 80 V 10000 A vacuum sintering rectifier: 800.0 kW, 80.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 10000 A vacuum sintering rectifier (NH-CRY80-10000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-10000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/crystal-growth/nh-cry100-15000-4.html
+- title（61）：NH-CRY100-15000-4 100 V 15000 A hot-press sintering rectifier
+- description（152）：NH-CRY100-15000-4 100 V 15000 A hot-press sintering rectifier: 1500.0 kW, 100.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air.
+- h1：100 V 15000 A hot-press sintering rectifier (NH-CRY100-15000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-15000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/crystal-growth/nh-cry80-200-4.html
+- title（48）：NH-CRY80-200-4 16 kW 80 V / 200 A Crystal Growth
+- description（135）：NH-CRY80-200-4 16 kW 80 V / 200 A Crystal Growth: 16 kW, 80 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：16 kW 80 V / 200 A Crystal Growth & High-Temperature Rectifiers (NH-CRY80-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/crystal-growth/nh-cry80-200-8.html
+- title（50）：NH-CRY80-200-8 80 V 200 A vacuum melting rectifier
+- description（143）：NH-CRY80-200-8 80 V 200 A vacuum melting rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 200 A vacuum melting rectifier (NH-CRY80-200-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/crystal-growth/nh-cry400-100.html
+- title（48）：NH-CRY400-100 40 kW 400 V / 100 A Crystal Growth
+- description（136）：NH-CRY400-100 40 kW 400 V / 100 A Crystal Growth: 40 kW, 400 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 kW 400 V / 100 A Crystal Growth & High-Temperature Rectifiers (NH-CRY400-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1476；图片：6
+
+## /products/crystal-growth/nh-cry200-100-7.html
+- title（52）：NH-CRY200-100-7 200 V 100 A crystal growth rectifier
+- description（146）：NH-CRY200-100-7 200 V 100 A crystal growth rectifier: 20.0 kW, 200.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 V 100 A crystal growth rectifier (NH-CRY200-100-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/crystal-growth/nh-cry30-5000-15.html
+- title（53）：NH-CRY30-5000-15 30 V 5000 A mono-Si growth rectifier
+- description（148）：NH-CRY30-5000-15 30 V 5000 A mono-Si growth rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 5000 A mono-Si growth rectifier (NH-CRY30-5000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/crystal-growth/nh-cry30-3000-2.html
+- title（50）：NH-CRY30-3000-2 90 kW 30 V / 3000 A Crystal Growth
+- description（138）：NH-CRY30-3000-2 90 kW 30 V / 3000 A Crystal Growth: 90 kW, 30 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：90 kW 30 V / 3000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY30-3000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/crystal-growth/nh-cry10-20000-2.html
+- title（53）：NH-CRY10-20000-2 200 kW 10 V / 20000 A Crystal Growth
+- description（144）：NH-CRY10-20000-2 200 kW 10 V / 20000 A Crystal Growth: 200 kW, 10 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 kW 10 V / 20000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY10-20000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-20000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/crystal-growth/nh-cry10-2000-6.html
+- title（50）：NH-CRY10-2000-6 20 kW 10 V / 2000 A Crystal Growth
+- description（138）：NH-CRY10-2000-6 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 kW 10 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY10-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/crystal-growth/nh-cry200-500-2.html
+- title（51）：NH-CRY200-500-2 100 kW 200 V / 500 A Crystal Growth
+- description（140）：NH-CRY200-500-2 100 kW 200 V / 500 A Crystal Growth: 100 kW, 200 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 kW 200 V / 500 A Crystal Growth & High-Temperature Rectifiers (NH-CRY200-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1487；图片：6
+
+## /products/crystal-growth/nh-cry400-500-5.html
+- title（52）：NH-CRY400-500-5 400 V 500 A crystal growth rectifier
+- description（148）：NH-CRY400-500-5 400 V 500 A crystal growth rectifier: 200.0 kW, 400.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 500 A crystal growth rectifier (NH-CRY400-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/crystal-growth/nh-cry30-3000-8.html
+- title（57）：NH-CRY30-3000-8 30 V 3000 A hot-press sintering rectifier
+- description（151）：NH-CRY30-3000-8 30 V 3000 A hot-press sintering rectifier: 90.0 kW, 30.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 3000 A hot-press sintering rectifier (NH-CRY30-3000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/crystal-growth/nh-cry1000-100-5.html
+- title（53）：NH-CRY1000-100-5 100 kW 1000 V / 100 A Crystal Growth
+- description（143）：NH-CRY1000-100-5 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 kW 1000 V / 100 A Crystal Growth & High-Temperature Rectifiers (NH-CRY1000-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/crystal-growth/nh-cry40-15000-2.html
+- title（53）：NH-CRY40-15000-2 600 kW 40 V / 15000 A Crystal Growth
+- description（144）：NH-CRY40-15000-2 600 kW 40 V / 15000 A Crystal Growth: 600 kW, 40 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：600 kW 40 V / 15000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY40-15000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-15000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/crystal-growth/nh-cry30-1000-5.html
+- title（52）：NH-CRY30-1000-5 30 V 1000 A crystal growth rectifier
+- description（146）：NH-CRY30-1000-5 30 V 1000 A crystal growth rectifier: 30.0 kW, 30.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：30 V 1000 A crystal growth rectifier (NH-CRY30-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/nh-cry50-5000-4.html
+- title（51）：NH-CRY50-5000-4 250 kW 50 V / 5000 A Crystal Growth
+- description（141）：NH-CRY50-5000-4 250 kW 50 V / 5000 A Crystal Growth: 250 kW, 50 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：250 kW 50 V / 5000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-5000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/crystal-growth/nh-cry200-1000-7.html
+- title（54）：NH-CRY200-1000-7 200 V 1000 A mono-Si growth rectifier
+- description（151）：NH-CRY200-1000-7 200 V 1000 A mono-Si growth rectifier: 200.0 kW, 200.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：200 V 1000 A mono-Si growth rectifier (NH-CRY200-1000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/nh-cry50-3000-10.html
+- title（55）：NH-CRY50-3000-10 50 V 3000 A graphite heating rectifier
+- description（150）：NH-CRY50-3000-10 50 V 3000 A graphite heating rectifier: 150.0 kW, 50.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：50 V 3000 A graphite heating rectifier (NH-CRY50-3000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/crystal-growth/nh-cry40-20000-6.html
+- title（56）：NH-CRY40-20000-6 40 V 20000 A graphite heating rectifier
+- description（153）：NH-CRY40-20000-6 40 V 20000 A graphite heating rectifier: 800.0 kW, 40.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：40 V 20000 A graphite heating rectifier (NH-CRY40-20000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-20000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/crystal-growth/nh-cry100-15000-2.html
+- title（56）：NH-CRY100-15000-2 1500 kW 100 V / 15000 A Crystal Growth
+- description（149）：NH-CRY100-15000-2 1500 kW 100 V / 15000 A Crystal Growth: 1500 kW, 100 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1500 kW 100 V / 15000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-15000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-15000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1468；图片：6
+
+## /products/crystal-growth/nh-cry80-2000-4.html
+- title（51）：NH-CRY80-2000-4 160 kW 80 V / 2000 A Crystal Growth
+- description（140）：NH-CRY80-2000-4 160 kW 80 V / 2000 A Crystal Growth: 160 kW, 80 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：160 kW 80 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY80-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/crystal-growth/nh-cry400-3000-7.html
+- title（54）：NH-CRY400-3000-7 400 V 3000 A vacuum melting rectifier
+- description（152）：NH-CRY400-3000-7 400 V 3000 A vacuum melting rectifier: 1200.0 kW, 400.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 3000 A vacuum melting rectifier (NH-CRY400-3000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-14.html
+- title（62）：NH-CRY80-25000-14 80 V 25000 A graphitising furnaces rectifier
+- description（154）：NH-CRY80-25000-14 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/crystal-growth/nh-cry100-3000-4.html
+- title（59）：NH-CRY100-3000-4 100 V 3000 A hot-press sintering rectifier
+- description（156）：NH-CRY100-3000-4 100 V 3000 A hot-press sintering rectifier: 300.0 kW, 100.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 3000 A hot-press sintering rectifier (NH-CRY100-3000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/crystal-growth/nh-cry100-20000-19.html
+- title（54）：NH-CRY100-20000-19 100 V 20000 A graphitising furnaces
+- description（157）：NH-CRY100-20000-19 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/crystal-growth/nh-cry60-30000-4.html
+- title（61）：NH-CRY60-30000-4 60 V 30000 A graphitising furnaces rectifier
+- description（153）：NH-CRY60-30000-4 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/crystal-growth/nh-cry30-200-2.html
+- title（47）：NH-CRY30-200-2 6 kW 30 V / 200 A Crystal Growth
+- description（133）：NH-CRY30-200-2 6 kW 30 V / 200 A Crystal Growth: 6 kW, 30 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：6 kW 30 V / 200 A Crystal Growth & High-Temperature Rectifiers (NH-CRY30-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/crystal-growth/nh-cry80-25000.html
+- title（52）：NH-CRY80-25000 2000 kW 80 V / 25000 A Crystal Growth
+- description（144）：NH-CRY80-25000 2000 kW 80 V / 25000 A Crystal Growth: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：2000 kW 80 V / 25000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY80-25000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/crystal-growth/nh-cry1000-2000-4.html
+- title（57）：NH-CRY1000-2000-4 1000 V 2000 A sapphire growth rectifier
+- description（156）：NH-CRY1000-2000-4 1000 V 2000 A sapphire growth rectifier: 2000.0 kW, 1000.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 V 2000 A sapphire growth rectifier (NH-CRY1000-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/crystal-growth/nh-cry40-2000.html
+- title（48）：NH-CRY40-2000 80 kW 40 V / 2000 A Crystal Growth
+- description（136）：NH-CRY40-2000 80 kW 40 V / 2000 A Crystal Growth: 80 kW, 40 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 kW 40 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY40-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/crystal-growth/nh-cry400-2000-4.html
+- title（54）：NH-CRY400-2000-4 400 V 2000 A crystal growth rectifier
+- description（151）：NH-CRY400-2000-4 400 V 2000 A crystal growth rectifier: 800.0 kW, 400.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 2000 A crystal growth rectifier (NH-CRY400-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/crystal-growth/nh-cry50-1000-5.html
+- title（50）：NH-CRY50-1000-5 50 kW 50 V / 1000 A Crystal Growth
+- description（138）：NH-CRY50-1000-5 50 kW 50 V / 1000 A Crystal Growth: 50 kW, 50 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：50 kW 50 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/crystal-growth/nh-cry20-1000-2.html
+- title（54）：NH-CRY20-1000-2 20 V 1000 A graphite heating rectifier
+- description（148）：NH-CRY20-1000-2 20 V 1000 A graphite heating rectifier: 20.0 kW, 20.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 V 1000 A graphite heating rectifier (NH-CRY20-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-9.html
+- title（61）：NH-CRY80-25000-9 80 V 25000 A graphitising furnaces rectifier
+- description（153）：NH-CRY80-25000-9 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/crystal-growth/nh-cry50-5000-3.html
+- title（51）：NH-CRY50-5000-3 250 kW 50 V / 5000 A Crystal Growth
+- description（141）：NH-CRY50-5000-3 250 kW 50 V / 5000 A Crystal Growth: 250 kW, 50 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：250 kW 50 V / 5000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-5000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-16.html
+- title（62）：NH-CRY80-25000-16 80 V 25000 A graphitising furnaces rectifier
+- description（154）：NH-CRY80-25000-16 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/crystal-growth/nh-cry36-4000-8.html
+- title（53）：NH-CRY36-4000-8 36 V 4000 A crystal growing rectifier
+- description（142）：NH-CRY36-4000-8 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/crystal-growth/nh-cry100-5000-3.html
+- title（53）：NH-CRY100-5000-3 500 kW 100 V / 5000 A Crystal Growth
+- description（144）：NH-CRY100-5000-3 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：500 kW 100 V / 5000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-5000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
+
+
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

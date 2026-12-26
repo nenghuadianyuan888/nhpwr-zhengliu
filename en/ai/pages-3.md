@@ -1001,4 +1001,4 @@
 - /products/military-test/nh-mil1500-200.html（products）
 - /products/plating-finishing/nh-plt150-50-2.html（products）
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

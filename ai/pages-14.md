@@ -1001,4 +1001,4 @@
 - /news/case/case-anodizing-3048-3918.html（news）
 - /news/guide/guide-anodizing-3049-4518.html（news）
 
-来源: https://zhengliu.nhpwr.com/  生成: 2026-12-25
+来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

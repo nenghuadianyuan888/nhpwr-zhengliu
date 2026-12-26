@@ -1,4504 +1,4504 @@
 # Rectifier Power Supply — seo-pages (14/36)
 
-## /news/guide/guide-battery-2151-5402.html
-- title（57）：4000 A 36 V IGBT water-cooled for crystal growing: sizing
-- description（130）：single-crystal furnace heating: 4000 A 36 V IGBT water-cooled for crystal growing: sizing notes. 180 A at 300 V DC (50 kW cabinet)
-- h1：4000 A 36 V IGBT water-cooled for crystal growing: sizing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2151-5402.html
+## /news/buying/buying-plating-4237-6630.html
+- title（58）：48 V 300 A thyristor rectifier for metal surface finishing
+- description（119）：48 V 300 A thyristor rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 300 A thyristor rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4237-6630.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
+- 词数：870；图片：3
 
-## /news/guide/guide-anodizing-1280-3792.html
-- title（58）：anodising rectifier: power margin - Rectifier Power Supply
-- description（150）：aluminium anodising — power margin: 1,300 A at 18 V (30 kW single cabinet) for a 860 dm² load at 1.5, with process window, settings and acceptance cri
-- h1：anodising rectifier: power margin
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-1280-3792.html
+## /news/buying/buying-chlor-6123-1783.html
+- title（50）：72 V 800 A electrolysis rectifier for chlor-alkali
+- description（111）：72 V 800 A electrolysis rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 800 A electrolysis rectifier for chlor-alkali
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-6123-1783.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
+- 词数：864；图片：3
 
-## /news/guide/guide-h2-2937-1317.html
-- title（42）：4000 A 75 V IGBT water-cooled for hydrogen
-- description（129）：hydrogen electrolysis: 4000 A 75 V IGBT water-cooled for hydrogen. 12,000 A at 300 V DC (1000 kW x 4 units), sized at 2–10 kA/m².
-- h1：4000 A 75 V IGBT water-cooled for hydrogen
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-h2-2937-1317.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/guide/guide-battery-5546-5441.html
-- title（47）：380 V 150 A modular rectifier for photovoltaics
-- description（108）：380 V 150 A modular rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 150 A modular rectifier for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5546-5441.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/guide/guide-battery-5193-9664.html
-- title（50）：24 V 200 A three-phase rectifier for photovoltaics
-- description（111）：24 V 200 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
-- h1：24 V 200 A three-phase rectifier for photovoltaics
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-5193-9664.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：872；图片：3
-
-## /news/guide/guide-cu-1545-6596.html
-- title（55）：Cu/Zn electrowinning rectifier: shared tanks (retrofit)
-- description（150）：copper and zinc electrowinning — shared tanks (legacy rectifier retrofit): 42,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 135 m² l
-- h1：Cu/Zn electrowinning rectifier: shared tanks (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1545-6596.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/guide/guide-anodizing-4140-6236.html
-- title（49）：380 V 20 A high-frequency rectifier for anodising
-- description（110）：380 V 20 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 20 A high-frequency rectifier for anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-anodizing-4140-6236.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：879；图片：3
-
-## /news/guide/guide-cu-1535-4110.html
-- title（57）：Cu/Zn electrowinning rectifier: cooling method (retrofit)
-- description（149）：copper and zinc electrowinning — cooling method (legacy rectifier retrofit): 20,500 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 65 m²
-- h1：Cu/Zn electrowinning rectifier: cooling method (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1535-4110.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/guide/guide-ec-5693-6565.html
-- title（57）：110 V 150 A stabilised rectifier for wastewater treatment
-- description（118）：110 V 150 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 150 A stabilised rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-5693-6565.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：858；图片：3
-
-## /news/guide/guide-cu-5037-9622.html
-- title（48）：48 V 300 A air-cooled rectifier for electrolysis
-- description（109）：48 V 300 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 300 A air-cooled rectifier for electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-cu-5037-9622.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：890；图片：3
-
-## /news/guide/guide-ec-1776-8165.html
-- title（53）：electrocoagulation rectifier: power margin (retrofit)
-- description（149）：electrochemical water treatment — power margin (legacy rectifier retrofit): 6,800 A at 60 V (500 kW single cabinet) for a 3412 dm² load at 20.0, with
-- h1：electrocoagulation rectifier: power margin (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-ec-1776-8165.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/guide/guide-battery-3363-8005.html
-- title（55）：150 A 400 V SCR phase-control for resistance heating #4
-- description（141）：resistance heating: 150 A 400 V SCR phase-control for resistance heating #4. 340 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
-- h1：150 A 400 V SCR phase-control for resistance heating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3363-8005.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/qa/page-10.html
-- title（43）：Technical Q&amp;A - page 10 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 10, newest first. 372 articles with parameter tables, worked examples and accep
-- h1：Technical Q&amp;A — page 10
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-10.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：819；图片：3
-
-## /news/qa/qa-battery-2538-4569.html
-- title（60）：500 A 200 V modular for machine excitation: common questions
-- description（127）：motor and generator excitation: 500 A 200 V modular for machine excitation: common questions. 110 A at 300 V DC (30 kW cabinet)
-- h1：500 A 200 V modular for machine excitation: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2538-4569.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/qa/qa-battery-3640-7107.html
-- title（56）：100 A 48 V high-frequency switching for battery charging
-- description（131）：battery charging: 100 A 48 V high-frequency switching for battery charging. 340 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
-- h1：100 A 48 V high-frequency switching for battery charging
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3640-7107.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：894；图片：3
-
-## /news/qa/qa-h2-1829-747.html
-- title（62）：H2 electrolysis: water cooling versus air cooling (multi-tank)
-- description（150）：water electrolysis for hydrogen — water cooling versus air cooling (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in to
-- h1：H2 electrolysis: water cooling versus air cooling (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1829-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/qa/qa-battery-3384-4198.html
-- title（54）：200 A 220 V SCR phase-control for station DC panels #3
-- description（149）：station DC panels: 200 A 220 V SCR phase-control for station DC panels #3. 310 A at 300 V DC (100 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：200 A 220 V SCR phase-control for station DC panels #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3384-4198.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
-
-## /news/qa/qa-foil-1705-2510.html
-- title（50）：copper foil: on-load tap changer or not (retrofit)
-- description（150）：copper foil electrodeposition — on-load tap changer or not (legacy rectifier retrofit): 7,400 A at 6 V (50 kW single cabinet) for a 185 dm² load at 40
-- h1：copper foil: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1705-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/qa/qa-pcb-1896-2350.html
-- title（59）：PCB plating: capacity margin over load current (multi-tank)
-- description（150）：PCB copper plating — capacity margin over load current (multi-tank parallel line): 5,400 A at 18 V (100 kW single cabinet) for a 1552 dm² load at 3.5,
-- h1：PCB plating: capacity margin over load current (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1896-2350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-battery-3664-4290.html
-- title（49）：200 A 12 V SCR phase-control for battery charging
-- description（124）：battery charging: 200 A 12 V SCR phase-control for battery charging. 350 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
-- h1：200 A 12 V SCR phase-control for battery charging
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3664-4290.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：902；图片：3
-
-## /news/qa/qa-anodizing-1211-1420.html
-- title（49）：anodising: ripple target - Rectifier Power Supply
-- description（150）：aluminium anodising — ripple target: 1,100 A at 18 V (20 kW single cabinet) for a 757 dm² load at 1.5, with process window, settings and acceptance cr
-- h1：anodising: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1211-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：892；图片：3
-
-## /news/qa/qa-pcb-1171-1420.html
-- title（51）：PCB plating: ripple target - Rectifier Power Supply
-- description（150）：PCB copper plating — ripple target: 4,400 A at 18 V (100 kW single cabinet) for a 1247 dm² load at 3.5, with process window, settings and acceptance c
-- h1：PCB plating: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1171-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/qa/qa-pcb-1962-2672.html
-- title（62）：800 A 18 V IGBT water-cooled for PCB plating: common questions
-- description（150）：PCB plating: 800 A 18 V IGBT water-cooled for PCB plating: common questions. 400 A at 18 V DC (10 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² i
-- h1：800 A 18 V IGBT water-cooled for PCB plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1962-2672.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/qa/qa-battery-3636-528.html
-- title（58）：50 A 1000 V high-frequency switching for plasma systems #3
-- description（143）：plasma applications: 50 A 1000 V high-frequency switching for plasma systems #3. 290 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
-- h1：50 A 1000 V high-frequency switching for plasma systems #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3636-528.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-battery-2308-7032.html
-- title（56）：100 A 500 V SCR phase-control for micro-arc oxidation #4
-- description（134）：micro-arc oxidation: 100 A 500 V SCR phase-control for micro-arc oxidation #4. 120 A at 300 V DC (50 kW cabinet), sized at 5–15 A/dm².
-- h1：100 A 500 V SCR phase-control for micro-arc oxidation #4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2308-7032.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/qa/qa-h2-1516-5840.html
-- title（59）：H2 electrolysis: how to accept current stability (retrofit)
-- description（150）：water electrolysis for hydrogen — how to accept current stability (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in tot
-- h1：H2 electrolysis: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1516-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/qa/qa-h2-1817-2693.html
-- title（56）：H2 electrolysis: rectifier versus switching (multi-tank)
-- description（150）：water electrolysis for hydrogen — rectifier versus switching supply (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in t
-- h1：H2 electrolysis: rectifier versus switching (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1817-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/qa/qa-battery-2602-5635.html
-- title（54）：200 A 300 V SCR phase-control for pack testing: common
-- description（122）：battery pack testing: 200 A 300 V SCR phase-control for pack testing: common questions. 350 A at 300 V DC (100 kW cabinet)
-- h1：200 A 300 V SCR phase-control for pack testing: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2602-5635.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/qa/qa-cu-1036-1094.html
-- title（53）：Cu/Zn electrowinning: how to accept current stability
-- description（150）：copper and zinc electrowinning — how to accept current stability: 29,000 A at 200 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 92 m² load at 315
-- h1：Cu/Zn electrowinning: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1036-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/qa/qa-foil-3234-5623.html
-- title（47）：300 A 12 V IGBT water-cooled for electroforming
-- description（120）：electroforming: 300 A 12 V IGBT water-cooled for electroforming. 1,400 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V IGBT water-cooled for electroforming
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3234-5623.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
-
-## /news/qa/qa-ec-1941-6628.html
-- title（59）：electrocoagulation: on-load tap changer or not (multi-tank)
-- description（150）：electrochemical water treatment — on-load tap changer or not (multi-tank parallel line): 3,400 A at 60 V (200 kW single cabinet) for a 1717 dm² load a
-- h1：electrocoagulation: on-load tap changer or not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1941-6628.html
+## /news/buying/buying-plating-1179-141.html
+- title（60）：plating rectifier: acceptance and burn-in testing (retrofit)
+- description（149）：hardware electroplating — acceptance and burn-in testing (legacy rectifier retrofit): 10,100 A at 12 V (150 kW single cabinet) for a 2523 dm² load at
+- h1：plating rectifier: acceptance and burn-in testing (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1179-141.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：936；图片：3
 
-## /news/qa/qa-plating-3854-1952.html
-- title（54）：5000 A 20 V IGBT water-cooled for foil etching: common
-- description（126）：aluminium foil etching: 5000 A 20 V IGBT water-cooled for foil etching: common questions. 31,500 A at 12 V DC (500 kW cabinet)
-- h1：5000 A 20 V IGBT water-cooled for foil etching: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3854-1952.html
+## /news/buying/buying-battery-6674-6868.html
+- title（58）：1,200V 10A high-voltage rectifier - Rectifier Power Supply
+- description（94）：1,200V 10A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200V 10A high-voltage rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6674-6868.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
+- 词数：853；图片：3
 
-## /news/qa/qa-anodizing-1617-3363.html
-- title（57）：anodising: sharing one rectifier between tanks (retrofit)
-- description（150）：aluminium anodising — sharing one rectifier between tanks (legacy rectifier retrofit): 1,600 A at 18 V (30 kW single cabinet) for a 1079 dm² load at 1
-- h1：anodising: sharing one rectifier between tanks (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1617-3363.html
+## /news/buying/buying-battery-4706-8698.html
+- title（45）：110 V 200 A smart rectifier for machine tools
+- description（106）：110 V 200 A smart rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 200 A smart rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4706-8698.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：884；图片：3
 
-## /news/qa/qa-h2-1101-9380.html
-- title（43）：H2 electrolysis: on-load tap changer or not
-- description（150）：water electrolysis for hydrogen — on-load tap changer or not: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, wit
-- h1：H2 electrolysis: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1101-9380.html
+## /news/buying/buying-battery-6695-7636.html
+- title（55）：1,200 V 50 A high-voltage rectifier for electrodialysis
+- description（116）：1,200 V 50 A high-voltage rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200 V 50 A high-voltage rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6695-7636.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
+- 词数：882；图片：3
 
-## /news/qa/qa-anodizing-1914-747.html
-- title（56）：anodising: water cooling versus air cooling (multi-tank)
-- description（149）：aluminium anodising — water cooling versus air cooling (multi-tank parallel line): 3,400 A at 18 V (75 kW single cabinet) for a 2268 dm² load at 1.5,
-- h1：anodising: water cooling versus air cooling (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1914-747.html
+## /news/buying/buying-plating-5013-6517.html
+- title（50）：36 V 150 A air-cooled rectifier for electroplating
+- description（111）：36 V 150 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 150 A air-cooled rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5013-6517.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
+- 词数：848；图片：3
 
-## /news/qa/qa-foil-3238-7666.html
-- title（57）：300 A 12 V high-frequency switching for electroforming #2
-- description（130）：electroforming: 300 A 12 V high-frequency switching for electroforming #2. 2,300 A at 6 V DC (15 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V high-frequency switching for electroforming #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3238-7666.html
+## /news/buying/buying-plating-6703-536.html
+- title（50）：1,500 V 10 A high-voltage rectifier for laboratory
+- description（111）：1,500 V 10 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：1,500 V 10 A high-voltage rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6703-536.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
+- 词数：869；图片：3
 
-## /news/qa/qa-h2-1496-3043.html
-- title（60）：H2 electrolysis: water cooling versus air cooling (retrofit)
-- description（150）：water electrolysis for hydrogen — water cooling versus air cooling (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in to
-- h1：H2 electrolysis: water cooling versus air cooling (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1496-3043.html
+## /news/buying/buying-h2-6668-7121.html
+- title（59）：1,200 V 10 A high-voltage rectifier for hydrogen production
+- description（120）：1,200 V 10 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200 V 10 A high-voltage rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6668-7121.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- 词数：859；图片：3
 
-## /news/qa/qa-cu-1753-2693.html
-- title（61）：Cu/Zn electrowinning: rectifier versus switching (multi-tank)
-- description（149）：copper and zinc electrowinning — rectifier versus switching supply (multi-tank parallel line): 47,600 A at 200 V (1000 kW × 10 cabinets (10,000 kW in
-- h1：Cu/Zn electrowinning: rectifier versus switching (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1753-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
-
-## /news/qa/qa-h2-1491-8.html
-- title（41）：H2 electrolysis: ripple target (retrofit)
-- description（150）：water electrolysis for hydrogen — ripple target (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² l
-- h1：H2 electrolysis: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1491-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-ec-2896-3416.html
-- title（59）：300 A 36 V modular for electrocoagulation: common questions
-- description（127）：electrocoagulation wastewater: 300 A 36 V modular for electrocoagulation: common questions. 7,100 A at 60 V DC (500 kW cabinet)
-- h1：300 A 36 V modular for electrocoagulation: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2896-3416.html
+## /news/buying/buying-cu-5876-1893.html
+- title（43）：72 V 20 A pulsed rectifier for electrolysis
+- description（104）：72 V 20 A pulsed rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 20 A pulsed rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5876-1893.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：893；图片：3
 
-## /news/qa/qa-ec-1251-1420.html
-- title（58）：electrocoagulation: ripple target - Rectifier Power Supply
-- description（150）：electrochemical water treatment — ripple target: 7,000 A at 60 V (500 kW single cabinet) for a 3487 dm² load at 20.0, with process window, settings an
-- h1：electrocoagulation: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1251-1420.html
+## /news/buying/buying-plating-6729-3096.html
+- title（50）：1,500 V 80 A high-voltage rectifier for laboratory
+- description（111）：1,500 V 80 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：1,500 V 80 A high-voltage rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6729-3096.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
+- 词数：857；图片：3
 
-## /news/qa/qa-anodizing-3032-6044.html
-- title（53）：3000 A 20 V IGBT water-cooled for colour anodising #4
-- description（135）：electrolytic colouring: 3000 A 20 V IGBT water-cooled for colour anodising #4. 310 A at 18 V DC (5 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：3000 A 20 V IGBT water-cooled for colour anodising #4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3032-6044.html
+## /news/buying/buying-anodizing-6803-4586.html
+- title（62）：24 V 500 A DC rectifier for anodising - Rectifier Power Supply
+- description（98）：24 V 500 A DC rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 500 A DC rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-6803-4586.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
+- 词数：874；图片：3
 
-## /news/qa/qa-battery-2547-4233.html
-- title（62）：500 A 200 V high-frequency switching for machine excitation #3
-- description（129）：motor and generator excitation: 500 A 200 V high-frequency switching for machine excitation #3. 230 A at 300 V DC (75 kW cabinet)
-- h1：500 A 200 V high-frequency switching for machine excitation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2547-4233.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/qa/qa-plating-1536-3043.html
-- title（52）：plating: water cooling versus air cooling (retrofit)
-- description（149）：hardware electroplating — water cooling versus air cooling (legacy rectifier retrofit): 4,100 A at 12 V (50 kW single cabinet) for a 1032 dm² load at
-- h1：plating: water cooling versus air cooling (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1536-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/qa/qa-ec-1246-7976.html
-- title（43）：electrocoagulation: 6-pulse versus 12-pulse
-- description（150）：electrochemical water treatment — 6-pulse versus 12-pulse: 6,600 A at 60 V (500 kW single cabinet) for a 3302 dm² load at 20.0, with process window, s
-- h1：electrocoagulation: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1246-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/qa/qa-anodizing-1613-7736.html
-- title（55）：anodising: capacity margin over load current (retrofit)
-- description（150）：aluminium anodising — capacity margin over load current (legacy rectifier retrofit): 1,400 A at 18 V (30 kW single cabinet) for a 931 dm² load at 1.5,
-- h1：anodising: capacity margin over load current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1613-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/qa/qa-cu-2441-5336.html
-- title（53）：8000 A 150 V SCR phase-control for hydrometallurgy #3
-- description（136）：hydrometallurgy: 8000 A 150 V SCR phase-control for hydrometallurgy #3. 14,100 A at 200 V DC (1000 kW x 3 units), sized at 250–350 A/m².
-- h1：8000 A 150 V SCR phase-control for hydrometallurgy #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2441-5336.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-cu-1426-7736.html
-- title（58）：Cu/Zn electrowinning: capacity margin over load (retrofit)
-- description（150）：copper and zinc electrowinning — capacity margin over load current (legacy rectifier retrofit): 32,100 A at 200 V (1000 kW × 7 cabinets (7,000 kW in t
-- h1：Cu/Zn electrowinning: capacity margin over load (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1426-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-alu-1733-747.html
-- title（58）：Al smelting: water cooling versus air cooling (multi-tank)
-- description（150）：aluminium smelting — water cooling versus air cooling (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a
-- h1：Al smelting: water cooling versus air cooling (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1733-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/qa/qa-plating-1156-1094.html
-- title（40）：plating: how to accept current stability
-- description（150）：hardware electroplating — how to accept current stability: 6,700 A at 12 V (100 kW single cabinet) for a 1672 dm² load at 4.0, with process window, se
-- h1：plating: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1156-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-battery-1306-7733.html
-- title（52）：battery formation: capacity margin over load current
-- description（150）：battery formation and cycling — capacity margin over load current: 280 A at 300 V (100 kW single cabinet) for a 94 通道 load at 0.1, with process window
-- h1：battery formation: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1306-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-ec-1653-5840.html
-- title（62）：electrocoagulation: how to accept current stability (retrofit)
-- description（149）：electrochemical water treatment — how to accept current stability (legacy rectifier retrofit): 5,500 A at 60 V (300 kW single cabinet) for a 2761 dm²
-- h1：electrocoagulation: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1653-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-plating-3055-5927.html
-- title（48）：600 A 24 V SCR phase-control for metal stripping
-- description（132）：electrolytic stripping: 600 A 24 V SCR phase-control for metal stripping. 15,300 A at 12 V DC (200 kW cabinet), sized at 3–10 A/dm².
-- h1：600 A 24 V SCR phase-control for metal stripping
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3055-5927.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-pcb-1569-8.html
-- title（62）：PCB plating: ripple target (retrofit) - Rectifier Power Supply
-- description（150）：PCB copper plating — ripple target (legacy rectifier retrofit): 1,300 A at 18 V (30 kW single cabinet) for a 373 dm² load at 3.5, with process window,
-- h1：PCB plating: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1569-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-alu-1725-5118.html
-- title（49）：Al smelting: 6-pulse versus 12-pulse (multi-tank)
-- description（150）：aluminium smelting — 6-pulse versus 12-pulse (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² loa
-- h1：Al smelting: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1725-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-plating-2208-7531.html
-- title（53）：1200 A 15 V IGBT water-cooled for plastics plating #5
-- description（150）：plating on plastics: 1200 A 15 V IGBT water-cooled for plastics plating #5. 830 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm
-- h1：1200 A 15 V IGBT water-cooled for plastics plating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2208-7531.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/qa/qa-alu-1729-3284.html
-- title（39）：Al smelting: ripple target (multi-tank)
-- description（149）：aluminium smelting — ripple target (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8,
-- h1：Al smelting: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1729-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-battery-3566-9940.html
-- title（59）：25 A 800 V pulse for magnetron sputtering: common questions
-- description（147）：magnetron sputtering: 25 A 800 V pulse for magnetron sputtering: common questions. 280 A at 300 V DC (100 kW cabinet), sized at 5–100 A per target.
-- h1：25 A 800 V pulse for magnetron sputtering: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3566-9940.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/qa/qa-plating-3321-8563.html
-- title（59）：1500 A 12 V pulse for zinc-nickel plating: common questions
-- description（137）：zinc-nickel plating: 1500 A 12 V pulse for zinc-nickel plating: common questions. 1,100 A at 12 V DC (15 kW cabinet), sized at 1–4 A/dm².
-- h1：1500 A 12 V pulse for zinc-nickel plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3321-8563.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-chlor-2432-6237.html
-- title（51）：16000 A 500 V IGBT water-cooled for chlor-alkali #2
-- description（140）：chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali #2. 9,000 A at 400 V DC (1000 kW x 4 units), sized at 3–6 kA/m².
-- h1：16000 A 500 V IGBT water-cooled for chlor-alkali #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-2432-6237.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-battery-3427-497.html
-- title（53）：30 A 600 V pulse for vacuum coating: common questions
-- description（136）：vacuum coating: 30 A 600 V pulse for vacuum coating: common questions. 270 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
-- h1：30 A 600 V pulse for vacuum coating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3427-497.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/qa/qa-plating-1146-7733.html
-- title（42）：plating: capacity margin over load current
-- description（150）：hardware electroplating — capacity margin over load current: 5,200 A at 12 V (75 kW single cabinet) for a 1302 dm² load at 4.0, with process window, s
-- h1：plating: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1146-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-plating-2960-6903.html
-- title（53）：3000 A 20 V IGBT water-cooled for electropolishing #2
-- description（132）：electropolishing: 3000 A 20 V IGBT water-cooled for electropolishing #2. 49,000 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V IGBT water-cooled for electropolishing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2960-6903.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
-
-## /news/qa/qa-ec-1256-6815.html
-- title（52）：electrocoagulation: water cooling versus air cooling
-- description（149）：electrochemical water treatment — water cooling versus air cooling: 7,300 A at 60 V (500 kW single cabinet) for a 3672 dm² load at 20.0, with process
-- h1：electrocoagulation: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1256-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-battery-3460-1154.html
-- title（58）：10 A 1000 V high-frequency switching for vacuum coating #5
-- description（140）：vacuum coating: 10 A 1000 V high-frequency switching for vacuum coating #5. 100 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
-- h1：10 A 1000 V high-frequency switching for vacuum coating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3460-1154.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/qa/qa-cu-1001-8624.html
-- title（55）：Cu/Zn electrowinning: rectifier versus switching supply
-- description（150）：copper and zinc electrowinning — rectifier versus switching supply: 52,600 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)) for a 167 m² load a
-- h1：Cu/Zn electrowinning: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1001-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-pcb-1581-7736.html
-- title（57）：PCB plating: capacity margin over load current (retrofit)
-- description（149）：PCB copper plating — capacity margin over load current (legacy rectifier retrofit): 2,900 A at 18 V (50 kW single cabinet) for a 817 dm² load at 3.5,
-- h1：PCB plating: capacity margin over load current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1581-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-plating-1541-2510.html
-- title（46）：plating: on-load tap changer or not (retrofit)
-- description（150）：hardware electroplating — on-load tap changer or not (legacy rectifier retrofit): 4,900 A at 12 V (75 kW single cabinet) for a 1217 dm² load at 4.0, w
-- h1：plating: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1541-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：957；图片：3
-
-## /news/qa/qa-plating-3340-5742.html
-- title（59）：1000 A 15 V pulse for zinc-nickel plating: common questions
-- description（137）：zinc-nickel plating: 1000 A 15 V pulse for zinc-nickel plating: common questions. 2,800 A at 12 V DC (30 kW cabinet), sized at 1–4 A/dm².
-- h1：1000 A 15 V pulse for zinc-nickel plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3340-5742.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
-
-## /news/qa/page-8.html
-- title（42）：Technical Q&amp;A - page 8 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 8, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 8
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-8.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2147；图片：3
-
-## /news/qa/qa-chlor-1476-5840.html
-- title（56）：chlor-alkali: how to accept current stability (retrofit)
-- description（150）：chlor-alkali electrolysis — how to accept current stability (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) f
-- h1：chlor-alkali: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1476-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/qa/qa-battery-2400-6066.html
-- title（48）：150 A 30 V SCR phase-control for xenon UV curing
-- description（128）：xenon and UV curing: 150 A 30 V SCR phase-control for xenon UV curing. 120 A at 300 V DC (50 kW cabinet), sized at 20–150 A arc.
-- h1：150 A 30 V SCR phase-control for xenon UV curing
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2400-6066.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/qa/qa-battery-2843-8057.html
-- title（62）：500 A 30 V IGBT water-cooled for EM stirring: common questions
-- description（123）：electromagnetic stirring: 500 A 30 V IGBT water-cooled for EM stirring: common questions. 180 A at 300 V DC (50 kW cabinet)
-- h1：500 A 30 V IGBT water-cooled for EM stirring: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2843-8057.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-battery-1316-1094.html
-- title（50）：battery formation: how to accept current stability
-- description（150）：battery formation and cycling — how to accept current stability: 110 A at 300 V (30 kW single cabinet) for a 92 通道 load at 0.1, with process window, s
-- h1：battery formation: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1316-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-pcb-1881-2693.html
-- title（59）：PCB plating: rectifier versus switching supply (multi-tank)
-- description（150）：PCB copper plating — rectifier versus switching supply (multi-tank parallel line): 3,500 A at 18 V (75 kW single cabinet) for a 997 dm² load at 3.5, w
-- h1：PCB plating: rectifier versus switching supply (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1881-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-battery-1956-5118.html
-- title（55）：battery formation: 6-pulse versus 12-pulse (multi-tank)
-- description（150）：battery formation and cycling — 6-pulse versus 12-pulse (multi-tank parallel line): 330 A at 300 V (100 kW single cabinet) for a 36 通道 load at 0.1, wi
-- h1：battery formation: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1956-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/qa/qa-cu-3126-7314.html
-- title（61）：15000 A 350 V IGBT water-cooled for zinc EW: common questions
-- description（124）：zinc electrowinning: 15000 A 350 V IGBT water-cooled for zinc EW: common questions. 18,900 A at 200 V DC (1000 kW x 4 units)
-- h1：15000 A 350 V IGBT water-cooled for zinc EW: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3126-7314.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/qa/qa-plating-2973-1190.html
-- title（60）：3000 A 20 V high-frequency switching for electropolishing #5
-- description（139）：electropolishing: 3000 A 20 V high-frequency switching for electropolishing #5. 62,200 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V high-frequency switching for electropolishing #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2973-1190.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/qa/qa-h2-1841-393.html
-- title（59）：H2 electrolysis: sharing one rectifier between (multi-tank)
-- description（150）：water electrolysis for hydrogen — sharing one rectifier between tanks (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in
-- h1：H2 electrolysis: sharing one rectifier between (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1841-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-battery-3948-9033.html
-- title（56）：100 A 220 V SCR phase-control for magnetic separation #3
-- description（147）：electromagnetic separation: 100 A 220 V SCR phase-control for magnetic separation #3. 140 A at 300 V DC (50 kW cabinet), sized at 200–2,000 A coil.
-- h1：100 A 220 V SCR phase-control for magnetic separation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3948-9033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/qa/qa-foil-1701-3043.html
-- title（56）：copper foil: water cooling versus air cooling (retrofit)
-- description（150）：copper foil electrodeposition — water cooling versus air cooling (legacy rectifier retrofit): 21,500 A at 6 V (150 kW single cabinet) for a 537 dm² lo
-- h1：copper foil: water cooling versus air cooling (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1701-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：963；图片：3
-
-## /news/qa/qa-plating-1136-6815.html
-- title（41）：plating: water cooling versus air cooling
-- description（150）：hardware electroplating — water cooling versus air cooling: 3,700 A at 12 V (50 kW single cabinet) for a 932 dm² load at 4.0, with process window, set
-- h1：plating: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1136-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-battery-1669-3043.html
-- title（62）：battery formation: water cooling versus air cooling (retrofit)
-- description（150）：battery formation and cycling — water cooling versus air cooling (legacy rectifier retrofit): 200 A at 300 V (75 kW single cabinet) for a 43 通道 load a
-- h1：battery formation: water cooling versus air cooling (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1669-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/qa/qa-plating-1126-7976.html
-- title（57）：plating: 6-pulse versus 12-pulse - Rectifier Power Supply
-- description（150）：hardware electroplating — 6-pulse versus 12-pulse: 2,200 A at 12 V (30 kW single cabinet) for a 562 dm² load at 4.0, with process window, settings and
-- h1：plating: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1126-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-h2-1511-3363.html
-- title（57）：H2 electrolysis: sharing one rectifier between (retrofit)
-- description（150）：water electrolysis for hydrogen — sharing one rectifier between tanks (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW i
-- h1：H2 electrolysis: sharing one rectifier between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1511-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/qa/qa-alu-1749-3825.html
-- title（57）：Al smelting: how to accept current stability (multi-tank)
-- description（149）：aluminium smelting — how to accept current stability (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a
-- h1：Al smelting: how to accept current stability (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1749-3825.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
-
-## /news/qa/qa-pcb-1166-7976.html
-- title（61）：PCB plating: 6-pulse versus 12-pulse - Rectifier Power Supply
-- description（150）：PCB copper plating — 6-pulse versus 12-pulse: 3,700 A at 18 V (75 kW single cabinet) for a 1062 dm² load at 3.5, with process window, settings and acc
-- h1：PCB plating: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1166-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-alu-1737-6628.html
-- title（52）：Al smelting: on-load tap changer or not (multi-tank)
-- description（149）：aluminium smelting — on-load tap changer or not (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m²
-- h1：Al smelting: on-load tap changer or not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1737-6628.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
-
-## /news/qa/qa-pcb-1893-6628.html
-- title（52）：PCB plating: on-load tap changer or not (multi-tank)
-- description（150）：PCB copper plating — on-load tap changer or not (multi-tank parallel line): 5,000 A at 18 V (100 kW single cabinet) for a 1441 dm² load at 3.5, with p
-- h1：PCB plating: on-load tap changer or not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1893-6628.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
-
-## /news/qa/qa-battery-3350-1509.html
-- title（55）：200 A 350 V SCR phase-control for resistance heating #2
-- description（140）：resistance heating: 200 A 350 V SCR phase-control for resistance heating #2. 170 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
-- h1：200 A 350 V SCR phase-control for resistance heating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3350-1509.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-ec-2511-7191.html
-- title（60）：800 A 24 V high-frequency switching for electro-oxidation #3
-- description（126）：electro-catalytic oxidation: 800 A 24 V high-frequency switching for electro-oxidation #3. 3,000 A at 60 V DC (200 kW cabinet)
-- h1：800 A 24 V high-frequency switching for electro-oxidation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2511-7191.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：893；图片：3
-
-## /news/qa/qa-chlor-1801-6628.html
-- title（53）：chlor-alkali: on-load tap changer or not (multi-tank)
-- description（149）：chlor-alkali electrolysis — on-load tap changer or not (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a
-- h1：chlor-alkali: on-load tap changer or not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1801-6628.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/qa/qa-h2-1096-6815.html
-- title（49）：H2 electrolysis: water cooling versus air cooling
-- description（150）：water electrolysis for hydrogen — water cooling versus air cooling: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0
-- h1：H2 electrolysis: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1096-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/qa/qa-anodizing-3822-7477.html
-- title（61）：6000 A 20 V high-frequency switching for profile anodising #4
-- description（124）：aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising #4. 520 A at 18 V DC (10 kW cabinet)
-- h1：6000 A 20 V high-frequency switching for profile anodising #4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3822-7477.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：896；图片：3
-
-## /news/qa/qa-plating-2125-2215.html
-- title（53）：1000 A 12 V SCR phase-control for hardware plating #7
-- description（150）：hardware plating: 1000 A 12 V SCR phase-control for hardware plating #7. 1,100 A at 12 V DC (15 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² ch
-- h1：1000 A 12 V SCR phase-control for hardware plating #7
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2125-2215.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/qa/qa-foil-1689-8582.html
-- title（57）：copper foil: rectifier versus switching supply (retrofit)
-- description（150）：copper foil electrodeposition — rectifier versus switching supply (legacy rectifier retrofit): 23,700 A at 6 V (150 kW single cabinet) for a 593 dm² l
-- h1：copper foil: rectifier versus switching supply (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1689-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-battery-3564-6079.html
-- title（59）：40 A 600 V pulse for magnetron sputtering: common questions
-- description（146）：magnetron sputtering: 40 A 600 V pulse for magnetron sputtering: common questions. 250 A at 300 V DC (75 kW cabinet), sized at 5–100 A per target.
-- h1：40 A 600 V pulse for magnetron sputtering: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3564-6079.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/qa/qa-battery-2156-6683.html
-- title（52）：4000 A 36 V SCR phase-control for crystal growing #2
-- description（150）：single-crystal furnace heating: 4000 A 36 V SCR phase-control for crystal growing #2. 250 A at 300 V DC (75 kW cabinet), sized at 1,000–6,000 A heater
-- h1：4000 A 36 V SCR phase-control for crystal growing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2156-6683.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/qa/qa-ec-1633-8.html
-- title（44）：electrocoagulation: ripple target (retrofit)
-- description（150）：electrochemical water treatment — ripple target (legacy rectifier retrofit): 4,000 A at 60 V (300 kW single cabinet) for a 2021 dm² load at 20.0, with
-- h1：electrocoagulation: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1633-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-foil-1356-1094.html
-- title（44）：copper foil: how to accept current stability
-- description（150）：copper foil electrodeposition — how to accept current stability: 10,900 A at 6 V (75 kW single cabinet) for a 272 dm² load at 40.0, with process windo
-- h1：copper foil: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1356-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-h2-1106-7733.html
-- title（50）：H2 electrolysis: capacity margin over load current
-- description（150）：water electrolysis for hydrogen — capacity margin over load current: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.
-- h1：H2 electrolysis: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1106-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/page-6.html
-- title（42）：Technical Q&amp;A - page 6 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 6, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 6
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-6.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2055；图片：3
-
-## /news/qa/qa-cu-1769-6628.html
-- title（61）：Cu/Zn electrowinning: on-load tap changer or not (multi-tank)
-- description（150）：copper and zinc electrowinning — on-load tap changer or not (multi-tank parallel line): 32,400 A at 200 V (1000 kW × 7 cabinets (7,000 kW in total)) f
-- h1：Cu/Zn electrowinning: on-load tap changer or not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1769-6628.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：966；图片：3
-
-## /news/qa/qa-anodizing-1621-5840.html
-- title（53）：anodising: how to accept current stability (retrofit)
-- description（149）：aluminium anodising — how to accept current stability (legacy rectifier retrofit): 1,800 A at 18 V (30 kW single cabinet) for a 1227 dm² load at 1.5,
-- h1：anodising: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1621-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-chlor-1461-2510.html
-- title（51）：chlor-alkali: on-load tap changer or not (retrofit)
-- description（150）：chlor-alkali electrolysis — on-load tap changer or not (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a
-- h1：chlor-alkali: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1461-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/qa/qa-chlor-1805-2350.html
-- title（60）：chlor-alkali: capacity margin over load current (multi-tank)
-- description（150）：chlor-alkali electrolysis — capacity margin over load current (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total))
-- h1：chlor-alkali: capacity margin over load current (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1805-2350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-battery-1281-8624.html
-- title（52）：battery formation: rectifier versus switching supply
-- description（150）：battery formation and cycling — rectifier versus switching supply: 250 A at 300 V (75 kW single cabinet) for a 63 通道 load at 0.1, with process window,
-- h1：battery formation: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1281-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-foil-3744-5652.html
-- title（54）：20000 A 15 V IGBT water-cooled for copper foil: common
-- description（130）：copper foil electrodeposition: 20000 A 15 V IGBT water-cooled for copper foil: common questions. 4,300 A at 6 V DC (30 kW cabinet)
-- h1：20000 A 15 V IGBT water-cooled for copper foil: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3744-5652.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-ec-3545-8033.html
-- title（49）：1000 A 100 V SCR phase-control for hard anodising
-- description（122）：hard anodising: 1000 A 100 V SCR phase-control for hard anodising. 690 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
-- h1：1000 A 100 V SCR phase-control for hard anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3545-8033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：888；图片：3
-
-## /news/qa/qa-cu-1406-2697.html
-- title（56）：Cu/Zn electrowinning: 6-pulse versus 12-pulse (retrofit)
-- description（150）：copper and zinc electrowinning — 6-pulse versus 12-pulse (legacy rectifier retrofit): 38,400 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for
-- h1：Cu/Zn electrowinning: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1406-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-chlor-1466-7736.html
-- title（58）：chlor-alkali: capacity margin over load current (retrofit)
-- description（150）：chlor-alkali electrolysis — capacity margin over load current (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: capacity margin over load current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1466-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-anodizing-2265-5974.html
-- title（54）：2000 A 24 V SCR phase-control for small-part anodising
-- description（137）：small-part anodising: 2000 A 24 V SCR phase-control for small-part anodising. 1,800 A at 18 V DC (30 kW cabinet), sized at 1.0–1.5 A/dm².
-- h1：2000 A 24 V SCR phase-control for small-part anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-2265-5974.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：902；图片：3
-
-## /news/qa/qa-anodizing-1206-7976.html
-- title（59）：anodising: 6-pulse versus 12-pulse - Rectifier Power Supply
-- description（150）：aluminium anodising — 6-pulse versus 12-pulse: 860 A at 18 V (20 kW single cabinet) for a 572 dm² load at 1.5, with process window, settings and accep
-- h1：anodising: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1206-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
-
-## /news/qa/qa-ec-1649-3363.html
-- title（60）：electrocoagulation: sharing one rectifier between (retrofit)
-- description（149）：electrochemical water treatment — sharing one rectifier between tanks (legacy rectifier retrofit): 5,200 A at 60 V (300 kW single cabinet) for a 2613
-- h1：electrocoagulation: sharing one rectifier between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1649-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-battery-2805-3610.html
-- title（57）：200 A 300 V modular for burn-in testing: common questions
-- description（140）：burn-in testing: 200 A 300 V modular for burn-in testing: common questions. 280 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
-- h1：200 A 300 V modular for burn-in testing: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2805-3610.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-pcb-1176-6815.html
-- title（45）：PCB plating: water cooling versus air cooling
-- description（150）：PCB copper plating — water cooling versus air cooling: 5,000 A at 18 V (100 kW single cabinet) for a 1432 dm² load at 3.5, with process window, settin
-- h1：PCB plating: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1176-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-ec-1261-9380.html
-- title（46）：electrocoagulation: on-load tap changer or not
-- description（150）：electrochemical water treatment — on-load tap changer or not: 7,700 A at 60 V (500 kW single cabinet) for a 3857 dm² load at 20.0, with process window
-- h1：electrocoagulation: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1261-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/qa/qa-pcb-1890-747.html
-- title（58）：PCB plating: water cooling versus air cooling (multi-tank)
-- description（149）：PCB copper plating — water cooling versus air cooling (multi-tank parallel line): 4,700 A at 18 V (100 kW single cabinet) for a 1330 dm² load at 3.5,
-- h1：PCB plating: water cooling versus air cooling (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1890-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/qa/qa-foil-3763-9894.html
-- title（54）：10000 A 18 V IGBT water-cooled for copper foil: common
-- description（131）：copper foil electrodeposition: 10000 A 18 V IGBT water-cooled for copper foil: common questions. 12,400 A at 6 V DC (75 kW cabinet)
-- h1：10000 A 18 V IGBT water-cooled for copper foil: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3763-9894.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-h2-1091-1420.html
-- title（55）：H2 electrolysis: ripple target - Rectifier Power Supply
-- description（150）：water electrolysis for hydrogen — ripple target: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0, with process win
-- h1：H2 electrolysis: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1091-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
-
-## /news/qa/qa-ec-3917-7033.html
-- title（60）：100 A 24 V modular for cathodic protection: common questions
-- description（149）：cathodic protection: 100 A 24 V modular for cathodic protection: common questions. 280 A at 60 V DC (20 kW cabinet), sized at 0.5–2 mA/cm² protection
-- h1：100 A 24 V modular for cathodic protection: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3917-7033.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-cu-1436-5840.html
-- title（54）：Cu/Zn electrowinning: how to accept current (retrofit)
-- description（150）：copper and zinc electrowinning — how to accept current stability (legacy rectifier retrofit): 54,200 A at 200 V (1000 kW × 11 cabinets (11,000 kW in t
-- h1：Cu/Zn electrowinning: how to accept current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1436-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/qa/qa-alu-1721-2693.html
-- title（59）：Al smelting: rectifier versus switching supply (multi-tank)
-- description（149）：aluminium smelting — rectifier versus switching supply (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
-- h1：Al smelting: rectifier versus switching supply (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1721-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/qa/qa-ec-2532-3860.html
-- title（57）：1000 A 12 V pulse for electro-oxidation: common questions
-- description（123）：electro-catalytic oxidation: 1000 A 12 V pulse for electro-oxidation: common questions. 5,300 A at 60 V DC (300 kW cabinet)
-- h1：1000 A 12 V pulse for electro-oxidation: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2532-3860.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
-
-## /news/qa/qa-cu-2442-3854.html
-- title（53）：8000 A 150 V IGBT water-cooled for hydrometallurgy #2
-- description（136）：hydrometallurgy: 8000 A 150 V IGBT water-cooled for hydrometallurgy #2. 16,200 A at 200 V DC (1000 kW x 4 units), sized at 250–350 A/m².
-- h1：8000 A 150 V IGBT water-cooled for hydrometallurgy #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2442-3854.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/qa/qa-foil-1709-7736.html
-- title（57）：copper foil: capacity margin over load current (retrofit)
-- description（150）：copper foil electrodeposition — capacity margin over load current (legacy rectifier retrofit): 13,300 A at 6 V (100 kW single cabinet) for a 333 dm² l
-- h1：copper foil: capacity margin over load current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1709-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/qa/qa-chlor-1446-2697.html
-- title（48）：chlor-alkali: 6-pulse versus 12-pulse (retrofit)
-- description（150）：chlor-alkali electrolysis — 6-pulse versus 12-pulse (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m
-- h1：chlor-alkali: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1446-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-battery-2674-1209.html
-- title（56）：100 A 5 V high-frequency switching for cell formation #3
-- description（133）：battery formation: 100 A 5 V high-frequency switching for cell formation #3. 380 A at 300 V DC (150 kW cabinet), sized at 0.05–0.2 C.
-- h1：100 A 5 V high-frequency switching for cell formation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2674-1209.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
-
-## /news/qa/qa-alu-1376-3043.html
-- title（56）：Al smelting: water cooling versus air cooling (retrofit)
-- description（149）：aluminium smelting — water cooling versus air cooling (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for
-- h1：Al smelting: water cooling versus air cooling (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1376-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/qa/qa-alu-1386-7736.html
-- title（57）：Al smelting: capacity margin over load current (retrofit)
-- description（150）：aluminium smelting — capacity margin over load current (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for
-- h1：Al smelting: capacity margin over load current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1386-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
-
-## /news/qa/qa-cu-2456-8680.html
-- title（53）：5000 A 200 V SCR phase-control for hydrometallurgy #2
-- description（137）：hydrometallurgy: 5000 A 200 V SCR phase-control for hydrometallurgy #2. 45,600 A at 200 V DC (1000 kW x 10 units), sized at 250–350 A/m².
-- h1：5000 A 200 V SCR phase-control for hydrometallurgy #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2456-8680.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
-
-## /news/qa/qa-h2-1086-7976.html
-- title（40）：H2 electrolysis: 6-pulse versus 12-pulse
-- description（150）：water electrolysis for hydrogen — 6-pulse versus 12-pulse: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0, with pr
-- h1：H2 electrolysis: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1086-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/qa/qa-chlor-1041-8624.html
-- title（47）：chlor-alkali: rectifier versus switching supply
-- description（150）：chlor-alkali electrolysis — rectifier versus switching supply: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, wi
-- h1：chlor-alkali: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1041-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-ec-2912-8342.html
-- title（59）：200 A 48 V modular for electrocoagulation: common questions
-- description（124）：electrocoagulation wastewater: 200 A 48 V modular for electrocoagulation: common questions. 450 A at 60 V DC (30 kW cabinet)
-- h1：200 A 48 V modular for electrocoagulation: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2912-8342.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
-
-## /news/qa/qa-foil-1697-8.html
-- title（62）：copper foil: ripple target (retrofit) - Rectifier Power Supply
-- description（150）：copper foil electrodeposition — ripple target (legacy rectifier retrofit): 15,600 A at 6 V (100 kW single cabinet) for a 389 dm² load at 40.0, with pr
-- h1：copper foil: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1697-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-ec-3527-7853.html
-- title（51）：1500 A 80 V IGBT water-cooled for hard anodising #3
-- description（127）：hard anodising: 1500 A 80 V IGBT water-cooled for hard anodising #3. 9,700 A at 60 V DC (800 kW cabinet), sized at 2–3.5 A/dm².
-- h1：1500 A 80 V IGBT water-cooled for hard anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3527-7853.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：898；图片：3
-
-## /news/qa/qa-battery-3416-8017.html
-- title（59）：100 A 220 V modular for station DC panels: common questions
-- description（150）：station DC panels: 100 A 220 V modular for station DC panels: common questions. 130 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C flo
-- h1：100 A 220 V modular for station DC panels: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3416-8017.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/qa/qa-alu-0996-1094.html
-- title（44）：Al smelting: how to accept current stability
-- description（150）：aluminium smelting — how to accept current stability: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with proc
-- h1：Al smelting: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0996-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-anodizing-1221-9380.html
-- title（62）：anodising: on-load tap changer or not - Rectifier Power Supply
-- description（150）：aluminium anodising — on-load tap changer or not: 1,700 A at 18 V (30 kW single cabinet) for a 1127 dm² load at 1.5, with process window, settings and
-- h1：anodising: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1221-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/qa/qa-anodizing-1917-6628.html
-- title（50）：anodising: on-load tap changer or not (multi-tank)
-- description（150）：aluminium anodising — on-load tap changer or not (multi-tank parallel line): 3,600 A at 18 V (75 kW single cabinet) for a 2379 dm² load at 1.5, with p
-- h1：anodising: on-load tap changer or not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1917-6628.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/qa/qa-battery-2313-9464.html
-- title（56）：100 A 500 V IGBT water-cooled for micro-arc oxidation #5
-- description（134）：micro-arc oxidation: 100 A 500 V IGBT water-cooled for micro-arc oxidation #5. 190 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
-- h1：100 A 500 V IGBT water-cooled for micro-arc oxidation #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2313-9464.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/qa/qa-cu-1026-7733.html
-- title（55）：Cu/Zn electrowinning: capacity margin over load current
-- description（150）：copper and zinc electrowinning — capacity margin over load current: 57,300 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a 182 m² load a
-- h1：Cu/Zn electrowinning: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1026-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/qa/qa-battery-2470-1480.html
-- title（58）：20 A 1000 V high-frequency switching for laser supplies #2
-- description（136）：laser power supply: 20 A 1000 V high-frequency switching for laser supplies #2. 130 A at 300 V DC (50 kW cabinet), sized at 5–60 A pump.
-- h1：20 A 1000 V high-frequency switching for laser supplies #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2470-1480.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-anodizing-3043-9768.html
-- title（60）：2000 A 24 V high-frequency switching for colour anodising #2
-- description（143）：electrolytic colouring: 2000 A 24 V high-frequency switching for colour anodising #2. 550 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：2000 A 24 V high-frequency switching for colour anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3043-9768.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：898；图片：3
-
-## /news/qa/qa-h2-1837-2350.html
-- title（55）：H2 electrolysis: capacity margin over load (multi-tank)
-- description（150）：water electrolysis for hydrogen — capacity margin over load current (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in t
-- h1：H2 electrolysis: capacity margin over load (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1837-2350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
-
-## /news/qa/qa-plating-2356-6047.html
-- title（54）：2000 A 12 V modular for hypochlorite: common questions
-- description（125）：sodium hypochlorite generation: 2000 A 12 V modular for hypochlorite: common questions. 66,400 A at 12 V DC (1000 kW cabinet)
-- h1：2000 A 12 V modular for hypochlorite: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2356-6047.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/qa/qa-battery-3468-586.html
-- title（54）：10 A 1000 V pulse for vacuum coating: common questions
-- description（136）：vacuum coating: 10 A 1000 V pulse for vacuum coating: common questions. 200 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
-- h1：10 A 1000 V pulse for vacuum coating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3468-586.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-battery-1673-2510.html
-- title（56）：battery formation: on-load tap changer or not (retrofit)
-- description（150）：battery formation and cycling — on-load tap changer or not (legacy rectifier retrofit): 250 A at 300 V (75 kW single cabinet) for a 71 通道 load at 0.1,
-- h1：battery formation: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1673-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
-
-## /news/qa/qa-pcb-1902-3825.html
-- title（57）：PCB plating: how to accept current stability (multi-tank)
-- description（149）：PCB copper plating — how to accept current stability (multi-tank parallel line): 750 A at 18 V (15 kW single cabinet) for a 214 dm² load at 3.5, with
-- h1：PCB plating: how to accept current stability (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1902-3825.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/qa/qa-chlor-1793-3284.html
-- title（40）：chlor-alkali: ripple target (multi-tank)
-- description（149）：chlor-alkali electrolysis — ripple target (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at
-- h1：chlor-alkali: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1793-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/qa/qa-anodizing-1905-2693.html
-- title（57）：anodising: rectifier versus switching supply (multi-tank)
-- description（150）：aluminium anodising — rectifier versus switching supply (multi-tank parallel line): 2,900 A at 18 V (50 kW single cabinet) for a 1935 dm² load at 1.5,
-- h1：anodising: rectifier versus switching supply (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1905-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/qa/qa-h2-1481-8582.html
-- title（61）：H2 electrolysis: rectifier versus switching supply (retrofit)
-- description（149）：water electrolysis for hydrogen — rectifier versus switching supply (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in
-- h1：H2 electrolysis: rectifier versus switching supply (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1481-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/qa/qa-battery-1953-2693.html
-- title（58）：battery formation: rectifier versus switching (multi-tank)
-- description（149）：battery formation and cycling — rectifier versus switching supply (multi-tank parallel line): 290 A at 300 V (100 kW single cabinet) for a 87 通道 load
-- h1：battery formation: rectifier versus switching (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1953-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/qa/qa-plating-1556-5840.html
-- title（51）：plating: how to accept current stability (retrofit)
-- description（149）：hardware electroplating — how to accept current stability (legacy rectifier retrofit): 7,100 A at 12 V (100 kW single cabinet) for a 1772 dm² load at
-- h1：plating: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1556-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-plating-3280-4170.html
-- title（55）：3000 A 15 V high-frequency switching for hard chrome #2
-- description（139）：hard chrome plating: 3000 A 15 V high-frequency switching for hard chrome #2. 83,700 A at 12 V DC (500 kW x 2 units), sized at 30–60 A/dm².
-- h1：3000 A 15 V high-frequency switching for hard chrome #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3280-4170.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
-
-## /news/qa/qa-pcb-1161-8624.html
-- title（46）：PCB plating: rectifier versus switching supply
-- description（150）：PCB copper plating — rectifier versus switching supply: 3,100 A at 18 V (75 kW single cabinet) for a 877 dm² load at 3.5, with process window, setting
-- h1：PCB plating: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1161-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-plating-2354-3299.html
-- title（56）：2000 A 12 V high-frequency switching for hypochlorite #5
-- description（126）：sodium hypochlorite generation: 2000 A 12 V high-frequency switching for hypochlorite #5. 64,800 A at 12 V DC (800 kW cabinet)
-- h1：2000 A 12 V high-frequency switching for hypochlorite #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2354-3299.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/qa/qa-plating-1551-3363.html
-- title（55）：plating: sharing one rectifier between tanks (retrofit)
-- description（149）：hardware electroplating — sharing one rectifier between tanks (legacy rectifier retrofit): 6,300 A at 12 V (75 kW single cabinet) for a 1587 dm² load
-- h1：plating: sharing one rectifier between tanks (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1551-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/qa/qa-ec-1637-3043.html
-- title（55）：electrocoagulation: water cooling versus air (retrofit)
-- description（150）：electrochemical water treatment — water cooling versus air cooling (legacy rectifier retrofit): 4,300 A at 60 V (300 kW single cabinet) for a 2169 dm²
-- h1：electrocoagulation: water cooling versus air (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1637-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-anodizing-1605-3043.html
-- title（54）：anodising: water cooling versus air cooling (retrofit)
-- description（150）：aluminium anodising — water cooling versus air cooling (legacy rectifier retrofit): 950 A at 18 V (20 kW single cabinet) for a 635 dm² load at 1.5, wi
-- h1：anodising: water cooling versus air cooling (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1605-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/qa/qa-battery-2868-9332.html
-- title（62）：300 A 45 V SCR phase-control for EM stirring: common questions
-- description（123）：electromagnetic stirring: 300 A 45 V SCR phase-control for EM stirring: common questions. 200 A at 300 V DC (75 kW cabinet)
-- h1：300 A 45 V SCR phase-control for EM stirring: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2868-9332.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/qa/qa-anodizing-3045-7394.html
-- title（53）：2000 A 24 V SCR phase-control for colour anodising #5
-- description（136）：electrolytic colouring: 2000 A 24 V SCR phase-control for colour anodising #5. 600 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：2000 A 24 V SCR phase-control for colour anodising #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3045-7394.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-plating-1849-2693.html
-- title（55）：plating: rectifier versus switching supply (multi-tank)
-- description（150）：hardware electroplating — rectifier versus switching supply (multi-tank parallel line): 3,400 A at 12 V (50 kW single cabinet) for a 853 dm² load at 4
-- h1：plating: rectifier versus switching supply (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1849-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
-
-## /news/qa/qa-foil-1321-8624.html
-- title（46）：copper foil: rectifier versus switching supply
-- description（150）：copper foil electrodeposition — rectifier versus switching supply: 19,100 A at 6 V (150 kW single cabinet) for a 477 dm² load at 40.0, with process wi
-- h1：copper foil: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1321-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/qa/qa-plating-1861-747.html
-- title（54）：plating: water cooling versus air cooling (multi-tank)
-- description（150）：hardware electroplating — water cooling versus air cooling (multi-tank parallel line): 5,200 A at 12 V (75 kW single cabinet) for a 1297 dm² load at 4
-- h1：plating: water cooling versus air cooling (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1861-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：965；图片：3
-
-## /news/qa/qa-ec-3901-1200.html
-- title（59）：50 A 50 V modular for cathodic protection: common questions
-- description（150）：cathodic protection: 50 A 50 V modular for cathodic protection: common questions. 210 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protection c
-- h1：50 A 50 V modular for cathodic protection: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3901-1200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-foil-1326-7976.html
-- title（61）：copper foil: 6-pulse versus 12-pulse - Rectifier Power Supply
-- description（150）：copper foil electrodeposition — 6-pulse versus 12-pulse: 6,500 A at 6 V (50 kW single cabinet) for a 162 dm² load at 40.0, with process window, settin
-- h1：copper foil: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1326-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-plating-1873-393.html
-- title（57）：plating: sharing one rectifier between tanks (multi-tank)
-- description（149）：hardware electroplating — sharing one rectifier between tanks (multi-tank parallel line): 7,000 A at 12 V (100 kW single cabinet) for a 1741 dm² load
-- h1：plating: sharing one rectifier between tanks (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1873-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/qa/qa-h2-2930-3898.html
-- title（60）：4000 A 75 V SCR phase-control for hydrogen: common questions
-- description（124）：hydrogen electrolysis: 4000 A 75 V SCR phase-control for hydrogen: common questions. 6,000 A at 300 V DC (1000 kW x 2 units)
-- h1：4000 A 75 V SCR phase-control for hydrogen: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2930-3898.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/qa/qa-cu-1021-9380.html
-- title（48）：Cu/Zn electrowinning: on-load tap changer or not
-- description（150）：copper and zinc electrowinning — on-load tap changer or not: 46,300 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) for a 147 m² load at 315.0
-- h1：Cu/Zn electrowinning: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1021-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/qa/qa-h2-2949-459.html
-- title（61）：3000 A 100 V IGBT water-cooled for hydrogen: common questions
-- description（126）：hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: common questions. 12,000 A at 300 V DC (1000 kW x 4 units)
-- h1：3000 A 100 V IGBT water-cooled for hydrogen: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2949-459.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-cu-1031-1740.html
-- title（57）：Cu/Zn electrowinning: sharing one rectifier between tanks
-- description（150）：copper and zinc electrowinning — sharing one rectifier between tanks: 18,000 A at 200 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 57 m² load at
-- h1：Cu/Zn electrowinning: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1031-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-battery-2337-3646.html
-- title（55）：30 A 750 V IGBT water-cooled for micro-arc oxidation #3
-- description（133）：micro-arc oxidation: 30 A 750 V IGBT water-cooled for micro-arc oxidation #3. 200 A at 300 V DC (75 kW cabinet), sized at 5–15 A/dm².
-- h1：30 A 750 V IGBT water-cooled for micro-arc oxidation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2337-3646.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/qa/qa-chlor-1456-3043.html
-- title（57）：chlor-alkali: water cooling versus air cooling (retrofit)
-- description（149）：chlor-alkali electrolysis — water cooling versus air cooling (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: water cooling versus air cooling (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1456-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/qa/qa-plating-1877-3825.html
-- title（53）：plating: how to accept current stability (multi-tank)
-- description（150）：hardware electroplating — how to accept current stability (multi-tank parallel line): 7,600 A at 12 V (100 kW single cabinet) for a 1889 dm² load at 4
-- h1：plating: how to accept current stability (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1877-3825.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/qa/qa-pcb-2004-4159.html
-- title（54）：500 A 12 V high-frequency switching for PCB plating #2
-- description（149）：PCB plating: 500 A 12 V high-frequency switching for PCB plating #2. 380 A at 18 V DC (10 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole.
-- h1：500 A 12 V high-frequency switching for PCB plating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-2004-4159.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/qa/qa-cu-1431-3363.html
-- title（62）：Cu/Zn electrowinning: sharing one rectifier between (retrofit)
-- description（150）：copper and zinc electrowinning — sharing one rectifier between tanks (legacy rectifier retrofit): 43,200 A at 200 V (1000 kW × 9 cabinets (9,000 kW in
-- h1：Cu/Zn electrowinning: sharing one rectifier between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1431-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/qa/qa-cu-1401-8582.html
-- title（59）：Cu/Zn electrowinning: rectifier versus switching (retrofit)
-- description（150）：copper and zinc electrowinning — rectifier versus switching supply (legacy rectifier retrofit): 27,400 A at 200 V (1000 kW × 6 cabinets (6,000 kW in t
-- h1：Cu/Zn electrowinning: rectifier versus switching (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1401-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：961；图片：3
-
-## /news/qa/page-4.html
-- title（42）：Technical Q&amp;A - page 4 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 4, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-4.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2019；图片：3
-
-## /news/qa/qa-plating-2988-5636.html
-- title（53）：2000 A 30 V IGBT water-cooled for electropolishing #3
-- description（133）：electropolishing: 2000 A 30 V IGBT water-cooled for electropolishing #3. 77,400 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
-- h1：2000 A 30 V IGBT water-cooled for electropolishing #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2988-5636.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/qa/qa-plating-1121-8624.html
-- title（42）：plating: rectifier versus switching supply
-- description（150）：hardware electroplating — rectifier versus switching supply: 1,500 A at 12 V (20 kW single cabinet) for a 377 dm² load at 4.0, with process window, se
-- h1：plating: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1121-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/qa/qa-plating-3330-4542.html
-- title（60）：1000 A 15 V high-frequency switching for zinc-nickel plating
-- description（138）：zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating. 1,900 A at 12 V DC (30 kW cabinet), sized at 1–4 A/dm².
-- h1：1000 A 15 V high-frequency switching for zinc-nickel plating
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3330-4542.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-cu-1773-2350.html
-- title（60）：Cu/Zn electrowinning: capacity margin over load (multi-tank)
-- description（150）：copper and zinc electrowinning — capacity margin over load current (multi-tank parallel line): 41,300 A at 200 V (1000 kW × 9 cabinets (9,000 kW in to
-- h1：Cu/Zn electrowinning: capacity margin over load (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1773-2350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/qa/qa-battery-2556-3790.html
-- title（60）：300 A 300 V modular for machine excitation: common questions
-- description（128）：motor and generator excitation: 300 A 300 V modular for machine excitation: common questions. 350 A at 300 V DC (100 kW cabinet)
-- h1：300 A 300 V modular for machine excitation: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2556-3790.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-anodizing-1911-3284.html
-- title（62）：anodising: ripple target (multi-tank) - Rectifier Power Supply
-- description（150）：aluminium anodising — ripple target (multi-tank parallel line): 3,200 A at 18 V (75 kW single cabinet) for a 2157 dm² load at 1.5, with process window
-- h1：anodising: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1911-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
-
-## /news/qa/qa-battery-3402-5311.html
-- title（61）：200 A 110 V high-frequency switching for station DC panels #5
-- description（150）：station DC panels: 200 A 110 V high-frequency switching for station DC panels #5. 250 A at 300 V DC (75 kW cabinet), sized at 0.1 C equalise, 0.01 C f
-- h1：200 A 110 V high-frequency switching for station DC panels #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3402-5311.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：958；图片：3
-
-## /news/qa/qa-battery-1685-5840.html
-- title（61）：battery formation: how to accept current stability (retrofit)
-- description（150）：battery formation and cycling — how to accept current stability (legacy rectifier retrofit): 100 A at 300 V (30 kW single cabinet) for a 83 通道 load at
-- h1：battery formation: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1685-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
-
-## /news/qa/qa-battery-2666-5507.html
-- title（57）：100 A 5 V modular for battery formation: common questions
-- description（134）：battery formation: 100 A 5 V modular for battery formation: common questions. 280 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
-- h1：100 A 5 V modular for battery formation: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2666-5507.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/qa/page-5.html
-- title（42）：Technical Q&amp;A - page 5 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 5, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-5.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1975；图片：3
-
-## /news/qa/qa-plating-2179-7549.html
-- title（59）：2000 A 18 V pulse for plating on plastics: common questions
-- description（149）：plating on plastics: 2000 A 18 V pulse for plating on plastics: common questions. 4,600 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm² electroless,
-- h1：2000 A 18 V pulse for plating on plastics: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2179-7549.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：952；图片：3
-
-## /news/qa/qa-chlor-1809-393.html
-- title（62）：chlor-alkali: sharing one rectifier between tanks (multi-tank)
-- description（150）：chlor-alkali electrolysis — sharing one rectifier between tanks (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total
-- h1：chlor-alkali: sharing one rectifier between tanks (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1809-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
-
-## /news/qa/qa-anodizing-1926-3825.html
-- title（55）：anodising: how to accept current stability (multi-tank)
-- description（150）：aluminium anodising — how to accept current stability (multi-tank parallel line): 390 A at 18 V (10 kW single cabinet) for a 262 dm² load at 1.5, with
-- h1：anodising: how to accept current stability (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1926-3825.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-plating-2130-4159.html
-- title（56）：500 A 12 V high-frequency switching for hardware plating
-- description（150）：hardware plating: 500 A 12 V high-frequency switching for hardware plating. 1,900 A at 12 V DC (30 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm²
-- h1：500 A 12 V high-frequency switching for hardware plating
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2130-4159.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/qa/qa-anodizing-1201-8624.html
-- title（44）：anodising: rectifier versus switching supply
-- description（150）：aluminium anodising — rectifier versus switching supply: 580 A at 18 V (10 kW single cabinet) for a 387 dm² load at 1.5, with process window, settings
-- h1：anodising: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1201-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/qa/qa-battery-1311-1740.html
-- title（54）：battery formation: sharing one rectifier between tanks
-- description（150）：battery formation and cycling — sharing one rectifier between tanks: 340 A at 300 V (100 kW single cabinet) for a 57 通道 load at 0.1, with process wind
-- h1：battery formation: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1311-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-pcb-1972-9485.html
-- title（62）：800 A 18 V SCR phase-control for PCB plating: common questions
-- description（150）：PCB plating: 800 A 18 V SCR phase-control for PCB plating: common questions. 1,700 A at 18 V DC (30 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm²
-- h1：800 A 18 V SCR phase-control for PCB plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1972-9485.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-cu-1421-2510.html
-- title（59）：Cu/Zn electrowinning: on-load tap changer or not (retrofit)
-- description（149）：copper and zinc electrowinning — on-load tap changer or not (legacy rectifier retrofit): 21,100 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total))
-- h1：Cu/Zn electrowinning: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1421-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：953；图片：3
-
-## /news/qa/qa-alu-1371-8.html
-- title（62）：Al smelting: ripple target (retrofit) - Rectifier Power Supply
-- description（150）：aluminium smelting — ripple target (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8,
-- h1：Al smelting: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1371-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-battery-1661-2697.html
-- title（53）：battery formation: 6-pulse versus 12-pulse (retrofit)
-- description（150）：battery formation and cycling — 6-pulse versus 12-pulse (legacy rectifier retrofit): 390 A at 300 V (150 kW single cabinet) for a 59 通道 load at 0.1, w
-- h1：battery formation: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1661-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
-
-## /news/qa/qa-anodizing-1593-8582.html
-- title（55）：anodising: rectifier versus switching supply (retrofit)
-- description（150）：aluminium anodising — rectifier versus switching supply (legacy rectifier retrofit): 290 A at 18 V (5 kW single cabinet) for a 191 dm² load at 1.5, wi
-- h1：anodising: rectifier versus switching supply (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1593-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/qa/qa-alu-0971-1420.html
-- title（51）：Al smelting: ripple target - Rectifier Power Supply
-- description（150）：aluminium smelting — ripple target: 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with process window, settin
-- h1：Al smelting: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0971-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/page-2.html
-- title（42）：Technical Q&amp;A - page 2 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 2, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-2.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1742；图片：3
-
-## /news/qa/qa-anodizing-1609-2510.html
-- title（48）：anodising: on-load tap changer or not (retrofit)
-- description（150）：aluminium anodising — on-load tap changer or not (legacy rectifier retrofit): 1,200 A at 18 V (20 kW single cabinet) for a 783 dm² load at 1.5, with p
-- h1：anodising: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1609-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/qa/qa-battery-2702-1097.html
-- title（54）：400 A 250 V SCR phase-control for e-coat lines: common
-- description（124）：electrophoretic coating: 400 A 250 V SCR phase-control for e-coat lines: common questions. 150 A at 300 V DC (50 kW cabinet)
-- h1：400 A 250 V SCR phase-control for e-coat lines: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2702-1097.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-chlor-1071-1740.html
-- title（49）：chlor-alkali: sharing one rectifier between tanks
-- description（149）：chlor-alkali electrolysis — sharing one rectifier between tanks: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5,
-- h1：chlor-alkali: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1071-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-cu-1006-7976.html
-- title（45）：Cu/Zn electrowinning: 6-pulse versus 12-pulse
-- description（150）：copper and zinc electrowinning — 6-pulse versus 12-pulse: 13,200 A at 200 V (1000 kW × 3 cabinets (3,000 kW in total)) for a 42 m² load at 315.0, with
-- h1：Cu/Zn electrowinning: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1006-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-chlor-1441-8582.html
-- title（58）：chlor-alkali: rectifier versus switching supply (retrofit)
-- description（150）：chlor-alkali electrolysis — rectifier versus switching supply (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)
-- h1：chlor-alkali: rectifier versus switching supply (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1441-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/qa/qa-plating-3008-472.html
-- title（56）：1000 A 24 V pulse for electropolishing: common questions
-- description（135）：electropolishing: 1000 A 24 V pulse for electropolishing: common questions. 16,900 A at 12 V DC (200 kW cabinet), sized at 15–40 A/dm².
-- h1：1000 A 24 V pulse for electropolishing: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3008-472.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：898；图片：3
-
-## /news/qa/qa-ec-2893-761.html
-- title（61）：300 A 36 V high-frequency switching for electrocoagulation #2
-- description（129）：electrocoagulation wastewater: 300 A 36 V high-frequency switching for electrocoagulation #2. 6,800 A at 60 V DC (500 kW cabinet)
-- h1：300 A 36 V high-frequency switching for electrocoagulation #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2893-761.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：891；图片：3
-
-## /news/qa/
-- title（33）：Technical Q&amp;A - Nenghua Power
-- description（154）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. 372 articles with parameter tables, worked examples and acceptance criteria.
-- h1：Technical Q&amp;A
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1855；图片：3
-
-## /news/qa/qa-plating-3073-2517.html
-- title（56）：1000 A 12 V SCR phase-control for electrolytic stripping
-- description（135）：electrolytic stripping: 1000 A 12 V SCR phase-control for electrolytic stripping. 530 A at 12 V DC (5 kW cabinet), sized at 3–10 A/dm².
-- h1：1000 A 12 V SCR phase-control for electrolytic stripping
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3073-2517.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-ec-1241-8624.html
-- title（53）：electrocoagulation: rectifier versus switching supply
-- description（150）：electrochemical water treatment — rectifier versus switching supply: 6,200 A at 60 V (500 kW single cabinet) for a 3117 dm² load at 20.0, with process
-- h1：electrocoagulation: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1241-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/qa/qa-battery-2736-6176.html
-- title（54）：200 A 400 V SCR phase-control for e-coat lines: common
-- description（125）：electrophoretic coating: 200 A 400 V SCR phase-control for e-coat lines: common questions. 290 A at 300 V DC (100 kW cabinet)
-- h1：200 A 400 V SCR phase-control for e-coat lines: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2736-6176.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
-
-## /news/qa/qa-battery-3445-6435.html
-- title（57）：20 A 800 V high-frequency switching for vacuum coating #5
-- description（139）：vacuum coating: 20 A 800 V high-frequency switching for vacuum coating #5. 200 A at 300 V DC (75 kW cabinet), sized at 10–200 A per target.
-- h1：20 A 800 V high-frequency switching for vacuum coating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3445-6435.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-cu-1777-393.html
-- title（56）：Cu/Zn electrowinning: sharing one rectifier (multi-tank)
-- description（150）：copper and zinc electrowinning — sharing one rectifier between tanks (multi-tank parallel line): 50,100 A at 200 V (1000 kW × 11 cabinets (11,000 kW i
-- h1：Cu/Zn electrowinning: sharing one rectifier (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1777-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
-
-## /news/qa/qa-alu-1391-3363.html
-- title（59）：Al smelting: sharing one rectifier between tanks (retrofit)
-- description（150）：aluminium smelting — sharing one rectifier between tanks (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) f
-- h1：Al smelting: sharing one rectifier between tanks (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1391-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：956；图片：3
-
-## /news/qa/qa-ec-1266-7733.html
-- title（53）：electrocoagulation: capacity margin over load current
-- description（150）：electrochemical water treatment — capacity margin over load current: 280 A at 60 V (20 kW single cabinet) for a 142 dm² load at 20.0, with process win
-- h1：electrocoagulation: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1266-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/qa/qa-h2-1833-6628.html
-- title（56）：H2 electrolysis: on-load tap changer or not (multi-tank)
-- description（149）：water electrolysis for hydrogen — on-load tap changer or not (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：H2 electrolysis: on-load tap changer or not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1833-6628.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/qa/qa-foil-1717-5840.html
-- title（55）：copper foil: how to accept current stability (retrofit)
-- description（149）：copper foil electrodeposition — how to accept current stability (legacy rectifier retrofit): 5,200 A at 6 V (30 kW single cabinet) for a 129 dm² load
-- h1：copper foil: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1717-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-foil-1713-3363.html
-- title（59）：copper foil: sharing one rectifier between tanks (retrofit)
-- description（150）：copper foil electrodeposition — sharing one rectifier between tanks (legacy rectifier retrofit): 19,200 A at 6 V (150 kW single cabinet) for a 481 dm²
-- h1：copper foil: sharing one rectifier between tanks (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1713-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：963；图片：3
-
-## /news/qa/qa-battery-3426-8025.html
-- title（57）：30 A 600 V high-frequency switching for vacuum coating #2
-- description（140）：vacuum coating: 30 A 600 V high-frequency switching for vacuum coating #2. 260 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
-- h1：30 A 600 V high-frequency switching for vacuum coating #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3426-8025.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-anodizing-2280-8966.html
-- title（57）：2000 A 24 V IGBT water-cooled for small-part anodising #4
-- description（140）：small-part anodising: 2000 A 24 V IGBT water-cooled for small-part anodising #4. 2,500 A at 18 V DC (50 kW cabinet), sized at 1.0–1.5 A/dm².
-- h1：2000 A 24 V IGBT water-cooled for small-part anodising #4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-2280-8966.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-alu-1741-2350.html
-- title（59）：Al smelting: capacity margin over load current (multi-tank)
-- description（149）：aluminium smelting — capacity margin over load current (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
-- h1：Al smelting: capacity margin over load current (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1741-2350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/qa/qa-chlor-1046-7976.html
-- title（62）：chlor-alkali: 6-pulse versus 12-pulse - Rectifier Power Supply
-- description（149）：chlor-alkali electrolysis — 6-pulse versus 12-pulse: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with process
-- h1：chlor-alkali: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1046-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
-
-## /news/qa/qa-chlor-1076-1094.html
-- title（45）：chlor-alkali: how to accept current stability
-- description（149）：chlor-alkali electrolysis — how to accept current stability: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with
-- h1：chlor-alkali: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1076-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-plating-1141-9380.html
-- title（60）：plating: on-load tap changer or not - Rectifier Power Supply
-- description（150）：hardware electroplating — on-load tap changer or not: 4,500 A at 12 V (50 kW single cabinet) for a 1117 dm² load at 4.0, with process window, settings
-- h1：plating: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1141-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/qa/qa-foil-1693-2697.html
-- title（47）：copper foil: 6-pulse versus 12-pulse (retrofit)
-- description（150）：copper foil electrodeposition — 6-pulse versus 12-pulse (legacy rectifier retrofit): 9,600 A at 6 V (75 kW single cabinet) for a 241 dm² load at 40.0,
-- h1：copper foil: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1693-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/qa/qa-foil-3213-686.html
-- title（47）：500 A 15 V IGBT water-cooled for electroforming
-- description（120）：electroforming: 500 A 15 V IGBT water-cooled for electroforming. 2,800 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
-- h1：500 A 15 V IGBT water-cooled for electroforming
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3213-686.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-h2-1825-3284.html
-- title（43）：H2 electrolysis: ripple target (multi-tank)
-- description（150）：water electrolysis for hydrogen — ripple target (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² lo
-- h1：H2 electrolysis: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1825-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/qa/qa-pcb-1884-5118.html
-- title（49）：PCB plating: 6-pulse versus 12-pulse (multi-tank)
-- description（150）：PCB copper plating — 6-pulse versus 12-pulse (multi-tank parallel line): 3,900 A at 18 V (75 kW single cabinet) for a 1108 dm² load at 3.5, with proce
-- h1：PCB plating: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1884-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/qa/qa-alu-1361-8582.html
-- title（57）：Al smelting: rectifier versus switching supply (retrofit)
-- description（150）：aluminium smelting — rectifier versus switching supply (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
-- h1：Al smelting: rectifier versus switching supply (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1361-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/qa/qa-battery-2655-9393.html
-- title（56）：200 A 3 V high-frequency switching for cell formation #3
-- description（132）：battery formation: 200 A 3 V high-frequency switching for cell formation #3. 140 A at 300 V DC (50 kW cabinet), sized at 0.05–0.2 C.
-- h1：200 A 3 V high-frequency switching for cell formation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2655-9393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/qa/qa-battery-2623-1103.html
-- title（62）：500 A 100 V modular for battery pack testing: common questions
-- description（120）：battery pack testing: 500 A 100 V modular for battery pack testing: common questions. 320 A at 300 V DC (100 kW cabinet)
-- h1：500 A 100 V modular for battery pack testing: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2623-1103.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-foil-1336-6815.html
-- title（45）：copper foil: water cooling versus air cooling
-- description（150）：copper foil electrodeposition — water cooling versus air cooling: 21,300 A at 6 V (150 kW single cabinet) for a 532 dm² load at 40.0, with process win
-- h1：copper foil: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1336-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/qa/qa-plating-2363-2356.html
-- title（52）：1500 A 15 V pulse for hypochlorite: common questions
-- description（120）：sodium hypochlorite generation: 1500 A 15 V pulse for hypochlorite: common questions. 6,100 A at 12 V DC (75 kW cabinet)
-- h1：1500 A 15 V pulse for hypochlorite: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2363-2356.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/qa/qa-cu-3145-4248.html
-- title（61）：12000 A 400 V IGBT water-cooled for zinc EW: common questions
-- description（125）：zinc electrowinning: 12000 A 400 V IGBT water-cooled for zinc EW: common questions. 78,800 A at 200 V DC (1000 kW x 16 units)
-- h1：12000 A 400 V IGBT water-cooled for zinc EW: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3145-4248.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-cu-3171-9079.html
-- title（50）：8000 A 300 V IGBT water-cooled for manganese EW #2
-- description（143）：manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW #2. 78,800 A at 200 V DC (1000 kW x 16 units), sized at 350–450 A/m².
-- h1：8000 A 300 V IGBT water-cooled for manganese EW #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3171-9079.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-plating-2042-9101.html
-- title（53）：3000 A 18 V IGBT water-cooled for hardware plating #3
-- description（150）：hardware plating: 3000 A 18 V IGBT water-cooled for hardware plating #3. 620 A at 12 V DC (10 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chro
-- h1：3000 A 18 V IGBT water-cooled for hardware plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2042-9101.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/qa/qa-battery-3680-6696.html
-- title（48）：500 A 2 V SCR phase-control for battery charging
-- description（123）：battery charging: 500 A 2 V SCR phase-control for battery charging. 260 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
-- h1：500 A 2 V SCR phase-control for battery charging
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3680-6696.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/qa/qa-alu-0986-7733.html
-- title（46）：Al smelting: capacity margin over load current
-- description（150）：aluminium smelting — capacity margin over load current: 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with pr
-- h1：Al smelting: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0986-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-anodizing-1216-6815.html
-- title（43）：anodising: water cooling versus air cooling
-- description（150）：aluminium anodising — water cooling versus air cooling: 1,400 A at 18 V (30 kW single cabinet) for a 942 dm² load at 1.5, with process window, setting
-- h1：anodising: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1216-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-cu-1411-8.html
-- title（46）：Cu/Zn electrowinning: ripple target (retrofit)
-- description（150）：copper and zinc electrowinning — ripple target (legacy rectifier retrofit): 49,500 A at 200 V (1000 kW × 10 cabinets (10,000 kW in total)) for a 157 m
-- h1：Cu/Zn electrowinning: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1411-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-anodizing-1236-1094.html
-- title（42）：anodising: how to accept current stability
-- description（150）：aluminium anodising — how to accept current stability: 2,500 A at 18 V (50 kW single cabinet) for a 1682 dm² load at 1.5, with process window, setting
-- h1：anodising: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1236-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-battery-2169-5164.html
-- title（52）：3000 A 40 V SCR phase-control for crystal growing #2
-- description（150）：single-crystal furnace heating: 3000 A 40 V SCR phase-control for crystal growing #2. 120 A at 300 V DC (50 kW cabinet), sized at 1,000–6,000 A heater
-- h1：3000 A 40 V SCR phase-control for crystal growing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2169-5164.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-ec-1932-5118.html
-- title（56）：electrocoagulation: 6-pulse versus 12-pulse (multi-tank)
-- description（150）：electrochemical water treatment — 6-pulse versus 12-pulse (multi-tank parallel line): 2,800 A at 60 V (200 kW single cabinet) for a 1384 dm² load at 2
-- h1：electrocoagulation: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1932-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/qa/qa-battery-3943-6600.html
-- title（56）：200 A 110 V SCR phase-control for magnetic separation #7
-- description（120）：electromagnetic separation: 200 A 110 V SCR phase-control for magnetic separation #7. 380 A at 300 V DC (150 kW cabinet)
-- h1：200 A 110 V SCR phase-control for magnetic separation #7
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3943-6600.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/qa/qa-cu-3156-7769.html
-- title（60）：10000 A 280 V IGBT water-cooled for manganese electrowinning
-- description（128）：manganese electrowinning: 10000 A 280 V IGBT water-cooled for manganese electrowinning. 36,800 A at 200 V DC (1000 kW x 8 units)
-- h1：10000 A 280 V IGBT water-cooled for manganese electrowinning
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3156-7769.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/qa/qa-pcb-1589-5840.html
-- title（55）：PCB plating: how to accept current stability (retrofit)
-- description（150）：PCB copper plating — how to accept current stability (legacy rectifier retrofit): 3,900 A at 18 V (75 kW single cabinet) for a 1113 dm² load at 3.5, w
-- h1：PCB plating: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1589-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-ec-1271-1740.html
-- title（55）：electrocoagulation: sharing one rectifier between tanks
-- description（150）：electrochemical water treatment — sharing one rectifier between tanks: 650 A at 60 V (50 kW single cabinet) for a 327 dm² load at 20.0, with process w
-- h1：electrocoagulation: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1271-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-battery-2326-4851.html
-- title（55）：50 A 600 V IGBT water-cooled for micro-arc oxidation #5
-- description（134）：micro-arc oxidation: 50 A 600 V IGBT water-cooled for micro-arc oxidation #5. 360 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
-- h1：50 A 600 V IGBT water-cooled for micro-arc oxidation #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2326-4851.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-plating-2235-6701.html
-- title（59）：800 A 12 V high-frequency switching for plastics plating #3
-- description（149）：plating on plastics: 800 A 12 V high-frequency switching for plastics plating #3. 2,800 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless,
-- h1：800 A 12 V high-frequency switching for plastics plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2235-6701.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/qa/qa-cu-1416-3043.html
-- title（57）：Cu/Zn electrowinning: water cooling versus air (retrofit)
-- description（149）：copper and zinc electrowinning — water cooling versus air cooling (legacy rectifier retrofit): 60,500 A at 200 V (1000 kW × 13 cabinets (13,000 kW in
-- h1：Cu/Zn electrowinning: water cooling versus air (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1416-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-ec-1947-393.html
-- title（62）：electrocoagulation: sharing one rectifier between (multi-tank)
-- description（150）：electrochemical water treatment — sharing one rectifier between tanks (multi-tank parallel line): 3,900 A at 60 V (300 kW single cabinet) for a 1939 d
-- h1：electrocoagulation: sharing one rectifier between (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1947-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/qa/qa-h2-2942-8963.html
-- title（61）：3000 A 100 V SCR phase-control for hydrogen: common questions
-- description（125）：hydrogen electrolysis: 3000 A 100 V SCR phase-control for hydrogen: common questions. 6,000 A at 300 V DC (1000 kW x 2 units)
-- h1：3000 A 100 V SCR phase-control for hydrogen: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-2942-8963.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/qa/qa-plating-2214-635.html
-- title（59）：1200 A 15 V pulse for plating on plastics: common questions
-- description（149）：plating on plastics: 1200 A 15 V pulse for plating on plastics: common questions. 1,300 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm² electroless,
-- h1：1200 A 15 V pulse for plating on plastics: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2214-635.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：974；图片：3
-
-## /news/qa/qa-chlor-1051-1420.html
-- title（52）：chlor-alkali: ripple target - Rectifier Power Supply
-- description（150）：chlor-alkali electrolysis — ripple target: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with process window, s
-- h1：chlor-alkali: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1051-1420.html
+## /news/buying/buying-foil-4872-901.html
+- title（62）：36 V 3,000 A water-cooled rectifier for copper foil production
+- description（123）：36 V 3,000 A water-cooled rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 3,000 A water-cooled rectifier for copper foil production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-4872-901.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：897；图片：3
 
-## /news/qa/qa-plating-2253-4571.html
-- title（62）：50 A 60 V high-frequency switching for laboratory electrolysis
-- description（125）：laboratory electrolysis: 50 A 60 V high-frequency switching for laboratory electrolysis. 10,400 A at 12 V DC (150 kW cabinet)
-- h1：50 A 60 V high-frequency switching for laboratory electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2253-4571.html
+## /news/buying/buying-plating-6169-8550.html
+- title（48）：6 V 1,000 A plating rectifier for electroplating
+- description（109）：6 V 1,000 A plating rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 1,000 A plating rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6169-8550.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
+- 词数：869；图片：3
 
-## /news/qa/qa-h2-1506-7736.html
-- title（61）：H2 electrolysis: capacity margin over load current (retrofit)
-- description（150）：water electrolysis for hydrogen — capacity margin over load current (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in t
-- h1：H2 electrolysis: capacity margin over load current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1506-7736.html
+## /news/buying/buying-plating-6421-4819.html
+- title（41）：48 V 100 A battery charger for laboratory
+- description（102）：48 V 100 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 100 A battery charger for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6421-4819.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
+- 词数：841；图片：3
 
-## /news/qa/qa-battery-2735-4764.html
-- title（53）：200 A 400 V high-frequency switching for e-coat lines
-- description（150）：electrophoretic coating: 200 A 400 V high-frequency switching for e-coat lines. 280 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivalent.
-- h1：200 A 400 V high-frequency switching for e-coat lines
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2735-4764.html
+## /news/buying/buying-ec-1219-6898.html
+- title（60）：electrocoagulation rectifier: technical agreement (retrofit)
+- description（150）：electrochemical water treatment — technical agreement essentials (legacy rectifier retrofit): 4,600 A at 60 V (300 kW single cabinet) for a 2303 dm² l
+- h1：electrocoagulation rectifier: technical agreement (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1219-6898.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
+- 词数：918；图片：3
 
-## /news/qa/qa-h2-1821-5118.html
-- title（53）：H2 electrolysis: 6-pulse versus 12-pulse (multi-tank)
-- description（150）：water electrolysis for hydrogen — 6-pulse versus 12-pulse (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for
-- h1：H2 electrolysis: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1821-5118.html
+## /news/buying/buying-battery-5354-2280.html
+- title（51）：380 V 200 A three-phase rectifier for machine tools
+- description（112）：380 V 200 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 200 A three-phase rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5354-2280.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
+- 词数：857；图片：3
 
-## /news/qa/qa-battery-1665-8.html
-- title（43）：battery formation: ripple target (retrofit)
-- description（150）：battery formation and cycling — ripple target (legacy rectifier retrofit): 140 A at 300 V (50 kW single cabinet) for a 87 通道 load at 0.1, with process
-- h1：battery formation: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1665-8.html
+## /news/buying/buying-battery-4226-9315.html
+- title（47）：48 V 20 A thyristor rectifier for photovoltaics
+- description（108）：48 V 20 A thyristor rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 20 A thyristor rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4226-9315.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
+- 词数：889；图片：3
 
-## /news/qa/qa-battery-2855-8724.html
-- title（62）：500 A 30 V SCR phase-control for EM stirring: common questions
-- description（124）：electromagnetic stirring: 500 A 30 V SCR phase-control for EM stirring: common questions. 340 A at 300 V DC (100 kW cabinet)
-- h1：500 A 30 V SCR phase-control for EM stirring: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2855-8724.html
+## /news/buying/buying-chlor-6036-4235.html
+- title（52）：24 V 3,000 A electrolysis rectifier for chlor-alkali
+- description（113）：24 V 3,000 A electrolysis rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 3,000 A electrolysis rectifier for chlor-alkali
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-6036-4235.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
+- 词数：863；图片：3
 
-## /news/qa/qa-plating-1521-8582.html
-- title（53）：plating: rectifier versus switching supply (retrofit)
-- description（149）：hardware electroplating — rectifier versus switching supply (legacy rectifier retrofit): 1,900 A at 12 V (30 kW single cabinet) for a 477 dm² load at
-- h1：plating: rectifier versus switching supply (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1521-8582.html
+## /news/buying/buying-battery-5590-3167.html
+- title（49）：24 V 150 A stabilised rectifier for cable testing
+- description（110）：24 V 150 A stabilised rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A stabilised rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5590-3167.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
+- 词数：883；图片：3
 
-## /news/qa/qa-h2-1845-3825.html
-- title（61）：H2 electrolysis: how to accept current stability (multi-tank)
-- description（150）：water electrolysis for hydrogen — how to accept current stability (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in tot
-- h1：H2 electrolysis: how to accept current stability (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1845-3825.html
+## /news/buying/buying-battery-4495-7350.html
+- title（52）：72 V 2,000 A high-power rectifier for graphitisation
+- description（113）：72 V 2,000 A high-power rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 2,000 A high-power rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4495-7350.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
+- 词数：871；图片：3
 
-## /news/qa/qa-pcb-1561-8582.html
-- title（57）：PCB plating: rectifier versus switching supply (retrofit)
-- description（150）：PCB copper plating — rectifier versus switching supply (legacy rectifier retrofit): 270 A at 18 V (5 kW single cabinet) for a 77 dm² load at 3.5, with
-- h1：PCB plating: rectifier versus switching supply (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1561-8582.html
+## /news/buying/buying-plating-5716-4991.html
+- title（51）：220 V 100 A stabilised rectifier for electroplating
+- description（112）：220 V 100 A stabilised rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 100 A stabilised rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5716-4991.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：870；图片：3
 
-## /news/qa/qa-chlor-1789-5118.html
-- title（50）：chlor-alkali: 6-pulse versus 12-pulse (multi-tank)
-- description（150）：chlor-alkali electrolysis — 6-pulse versus 12-pulse (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m
-- h1：chlor-alkali: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1789-5118.html
+## /news/buying/buying-cu-4726-1456.html
+- title（44）：220 V 200 A smart rectifier for electrolysis
+- description（105）：220 V 200 A smart rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 200 A smart rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4726-1456.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
+- 词数：877；图片：3
 
-## /news/qa/qa-ec-1629-2697.html
-- title（54）：electrocoagulation: 6-pulse versus 12-pulse (retrofit)
-- description（149）：electrochemical water treatment — 6-pulse versus 12-pulse (legacy rectifier retrofit): 3,700 A at 60 V (300 kW single cabinet) for a 1873 dm² load at
-- h1：electrocoagulation: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1629-2697.html
+## /news/buying/buying-battery-4265-5084.html
+- title（48）：60 V 200 A thyristor rectifier for cable testing
+- description（109）：60 V 200 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 200 A thyristor rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4265-5084.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
+- 词数：849；图片：3
 
-## /news/qa/qa-battery-1301-9380.html
-- title（45）：battery formation: on-load tap changer or not
-- description（150）：battery formation and cycling — on-load tap changer or not: 210 A at 300 V (75 kW single cabinet) for a 59 通道 load at 0.1, with process window, settin
-- h1：battery formation: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1301-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-battery-3360-4790.html
-- title（55）：150 A 400 V IGBT water-cooled for resistance heating #4
-- description（141）：resistance heating: 150 A 400 V IGBT water-cooled for resistance heating #4. 300 A at 300 V DC (100 kW cabinet), sized at 500–5,000 A heater.
-- h1：150 A 400 V IGBT water-cooled for resistance heating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3360-4790.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/qa/qa-plating-2968-5993.html
-- title（56）：3000 A 20 V pulse for electropolishing: common questions
-- description（135）：electropolishing: 3000 A 20 V pulse for electropolishing: common questions. 57,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V pulse for electropolishing: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2968-5993.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：896；图片：3
-
-## /news/qa/qa-battery-3394-4140.html
-- title（54）：200 A 110 V SCR phase-control for station DC panels #2
-- description（148）：station DC panels: 200 A 110 V SCR phase-control for station DC panels #2. 140 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：200 A 110 V SCR phase-control for station DC panels #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3394-4140.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/qa/qa-anodizing-1226-7733.html
-- title（44）：anodising: capacity margin over load current
-- description（150）：aluminium anodising — capacity margin over load current: 2,000 A at 18 V (50 kW single cabinet) for a 1312 dm² load at 1.5, with process window, setti
-- h1：anodising: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1226-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-pcb-1887-3284.html
-- title（39）：PCB plating: ripple target (multi-tank)
-- description（150）：PCB copper plating — ripple target (multi-tank parallel line): 4,300 A at 18 V (100 kW single cabinet) for a 1219 dm² load at 3.5, with process window
-- h1：PCB plating: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1887-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/qa/qa-pcb-1585-3363.html
-- title（59）：PCB plating: sharing one rectifier between tanks (retrofit)
-- description（150）：PCB copper plating — sharing one rectifier between tanks (legacy rectifier retrofit): 3,400 A at 18 V (75 kW single cabinet) for a 965 dm² load at 3.5
-- h1：PCB plating: sharing one rectifier between tanks (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1585-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/qa/qa-battery-3437-9156.html
-- title（53）：20 A 800 V pulse for vacuum coating: common questions
-- description（135）：vacuum coating: 20 A 800 V pulse for vacuum coating: common questions. 100 A at 300 V DC (30 kW cabinet), sized at 10–200 A per target.
-- h1：20 A 800 V pulse for vacuum coating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3437-9156.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-chlor-1066-7733.html
-- title（47）：chlor-alkali: capacity margin over load current
-- description（150）：chlor-alkali electrolysis — capacity margin over load current: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, wit
-- h1：chlor-alkali: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1066-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-cu-2465-8157.html
-- title（53）：5000 A 200 V IGBT water-cooled for hydrometallurgy #7
-- description（136）：hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #7. 16,500 A at 200 V DC (1000 kW x 4 units), sized at 250–350 A/m².
-- h1：5000 A 200 V IGBT water-cooled for hydrometallurgy #7
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2465-8157.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/qa/qa-plating-1131-1420.html
-- title（47）：plating: ripple target - Rectifier Power Supply
-- description（150）：hardware electroplating — ripple target: 3,000 A at 12 V (50 kW single cabinet) for a 747 dm² load at 4.0, with process window, settings and acceptanc
-- h1：plating: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1131-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-battery-1296-6815.html
-- title（51）：battery formation: water cooling versus air cooling
-- description（149）：battery formation and cycling — water cooling versus air cooling: 150 A at 300 V (50 kW single cabinet) for a 24 通道 load at 0.1, with process window,
-- h1：battery formation: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1296-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/qa/qa-anodizing-1231-1740.html
-- title（46）：anodising: sharing one rectifier between tanks
-- description（150）：aluminium anodising — sharing one rectifier between tanks: 2,200 A at 18 V (50 kW single cabinet) for a 1497 dm² load at 1.5, with process window, set
-- h1：anodising: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1231-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/qa/qa-battery-2152-5402.html
-- title（52）：4000 A 36 V IGBT water-cooled for crystal growing #2
-- description（150）：single-crystal furnace heating: 4000 A 36 V IGBT water-cooled for crystal growing #2. 200 A at 300 V DC (75 kW cabinet), sized at 1,000–6,000 A heater
-- h1：4000 A 36 V IGBT water-cooled for crystal growing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2152-5402.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-chlor-1785-2693.html
-- title（60）：chlor-alkali: rectifier versus switching supply (multi-tank)
-- description（150）：chlor-alkali electrolysis — rectifier versus switching supply (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total))
-- h1：chlor-alkali: rectifier versus switching supply (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1785-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-battery-3489-2343.html
-- title（60）：20000 A 100 V IGBT water-cooled for graphitising furnaces #2
-- description（149）：graphitisation furnace: 20000 A 100 V IGBT water-cooled for graphitising furnaces #2. 180 A at 300 V DC (50 kW cabinet), sized at 500–5,000 A heater.
-- h1：20000 A 100 V IGBT water-cooled for graphitising furnaces #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3489-2343.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/qa/qa-alu-1381-2510.html
-- title（50）：Al smelting: on-load tap changer or not (retrofit)
-- description（150）：aluminium smelting — on-load tap changer or not (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m²
-- h1：Al smelting: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1381-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/qa/qa-alu-0961-8624.html
-- title（46）：Al smelting: rectifier versus switching supply
-- description（150）：aluminium smelting — rectifier versus switching supply: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with pr
-- h1：Al smelting: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0961-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-pcb-2010-3608.html
-- title（50）：500 A 12 V pulse for PCB plating: common questions
-- description（147）：PCB plating: 500 A 12 V pulse for PCB plating: common questions. 1,200 A at 18 V DC (20 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole.
-- h1：500 A 12 V pulse for PCB plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-2010-3608.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-chlor-1056-6815.html
-- title（46）：chlor-alkali: water cooling versus air cooling
-- description（150）：chlor-alkali electrolysis — water cooling versus air cooling: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with
-- h1：chlor-alkali: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1056-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/qa/qa-anodizing-3019-2739.html
-- title（50）：3000 A 20 V SCR phase-control for colour anodising
-- description（135）：electrolytic colouring: 3000 A 20 V SCR phase-control for colour anodising. 1,500 A at 18 V DC (30 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：3000 A 20 V SCR phase-control for colour anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3019-2739.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/qa/qa-battery-2492-2393.html
-- title（57）：200 A 48 V high-frequency switching for laser supplies #3
-- description（135）：laser power supply: 200 A 48 V high-frequency switching for laser supplies #3. 120 A at 300 V DC (50 kW cabinet), sized at 5–60 A pump.
-- h1：200 A 48 V high-frequency switching for laser supplies #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2492-2393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-plating-2080-6029.html
-- title（59）：5000 A 6 V high-frequency switching for hardware plating #3
-- description（150）：hardware plating: 5000 A 6 V high-frequency switching for hardware plating #3. 6,200 A at 12 V DC (75 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/
-- h1：5000 A 6 V high-frequency switching for hardware plating #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2080-6029.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-cu-1011-1420.html
-- title（60）：Cu/Zn electrowinning: ripple target - Rectifier Power Supply
-- description（150）：copper and zinc electrowinning — ripple target: 24,300 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total)) for a 77 m² load at 315.0, with process w
-- h1：Cu/Zn electrowinning: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1011-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/qa/qa-ec-1276-1094.html
-- title（51）：electrocoagulation: how to accept current stability
-- description（150）：electrochemical water treatment — how to accept current stability: 1,000 A at 60 V (75 kW single cabinet) for a 512 dm² load at 20.0, with process win
-- h1：electrocoagulation: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1276-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/qa/qa-ec-1944-2350.html
-- title（58）：electrocoagulation: capacity margin over load (multi-tank)
-- description（150）：electrochemical water treatment — capacity margin over load current (multi-tank parallel line): 3,700 A at 60 V (300 kW single cabinet) for a 1828 dm²
-- h1：electrocoagulation: capacity margin over load (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1944-2350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-anodizing-1923-393.html
-- title（59）：anodising: sharing one rectifier between tanks (multi-tank)
-- description（150）：aluminium anodising — sharing one rectifier between tanks (multi-tank parallel line): 230 A at 18 V (5 kW single cabinet) for a 151 dm² load at 1.5, w
-- h1：anodising: sharing one rectifier between tanks (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1923-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
-
-## /news/qa/qa-foil-1341-9380.html
-- title（39）：copper foil: on-load tap changer or not
-- description（150）：copper foil electrodeposition — on-load tap changer or not: 8,700 A at 6 V (50 kW single cabinet) for a 217 dm² load at 40.0, with process window, set
-- h1：copper foil: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1341-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/qa/qa-anodizing-1601-8.html
-- title（60）：anodising: ripple target (retrofit) - Rectifier Power Supply
-- description（149）：aluminium anodising — ripple target (legacy rectifier retrofit): 730 A at 18 V (15 kW single cabinet) for a 487 dm² load at 1.5, with process window,
-- h1：anodising: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1601-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/qa/qa-battery-2869-863.html
-- title（62）：300 A 45 V IGBT water-cooled for EM stirring: common questions
-- description（123）：electromagnetic stirring: 300 A 45 V IGBT water-cooled for EM stirring: common questions. 220 A at 300 V DC (75 kW cabinet)
-- h1：300 A 45 V IGBT water-cooled for EM stirring: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2869-863.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-plating-2063-4160.html
-- title（53）：1500 A 24 V IGBT water-cooled for hardware plating #5
-- description（150）：hardware plating: 1500 A 24 V IGBT water-cooled for hardware plating #5. 3,700 A at 12 V DC (50 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² ch
-- h1：1500 A 24 V IGBT water-cooled for hardware plating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2063-4160.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-battery-2834-1378.html
-- title（54）：50 A 1000 V SCR phase-control for burn-in test: common
-- description（147）：burn-in testing: 50 A 1000 V SCR phase-control for burn-in test: common questions. 360 A at 300 V DC (100 kW cabinet), sized at 5–50 A per channel.
-- h1：50 A 1000 V SCR phase-control for burn-in test: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2834-1378.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
-
-## /news/qa/qa-h2-1116-1094.html
-- title（48）：H2 electrolysis: how to accept current stability
-- description（150）：water electrolysis for hydrogen — how to accept current stability: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0,
-- h1：H2 electrolysis: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1116-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-plating-2969-698.html
-- title（53）：3000 A 20 V SCR phase-control for electropolishing #2
-- description（132）：electropolishing: 3000 A 20 V SCR phase-control for electropolishing #2. 58,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V SCR phase-control for electropolishing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2969-698.html
+## /news/buying/buying-battery-4160-705.html
+- title（51）：12 V 20 A thyristor rectifier for charging stations
+- description（112）：12 V 20 A thyristor rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 20 A thyristor rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4160-705.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：894；图片：3
 
-## /news/qa/qa-battery-2699-270.html
-- title（54）：400 A 250 V IGBT water-cooled for e-coat lines: common
-- description（124）：electrophoretic coating: 400 A 250 V IGBT water-cooled for e-coat lines: common questions. 110 A at 300 V DC (30 kW cabinet)
-- h1：400 A 250 V IGBT water-cooled for e-coat lines: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2699-270.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
-
-## /news/qa/qa-ec-1641-2510.html
-- title（57）：electrocoagulation: on-load tap changer or not (retrofit)
-- description（149）：electrochemical water treatment — on-load tap changer or not (legacy rectifier retrofit): 4,600 A at 60 V (300 kW single cabinet) for a 2317 dm² load
-- h1：electrocoagulation: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1641-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
-
-## /news/qa/qa-battery-1657-8582.html
-- title（56）：battery formation: rectifier versus switching (retrofit)
-- description（150）：battery formation and cycling — rectifier versus switching supply (legacy rectifier retrofit): 340 A at 300 V (100 kW single cabinet) for a 31 通道 load
-- h1：battery formation: rectifier versus switching (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1657-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/qa/qa-plating-2143-4824.html
-- title（52）：500 A 12 V SCR phase-control for hardware plating #5
-- description（150）：hardware plating: 500 A 12 V SCR phase-control for hardware plating #5. 3,800 A at 12 V DC (50 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² chr
-- h1：500 A 12 V SCR phase-control for hardware plating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2143-4824.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/qa/qa-plating-2037-39.html
-- title（60）：3000 A 18 V high-frequency switching for hardware plating #5
-- description（150）：hardware plating: 3000 A 18 V high-frequency switching for hardware plating #5. 11,600 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60
-- h1：3000 A 18 V high-frequency switching for hardware plating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2037-39.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
-
-## /news/qa/qa-pcb-1191-1740.html
-- title（48）：PCB plating: sharing one rectifier between tanks
-- description（150）：PCB copper plating — sharing one rectifier between tanks: 1,500 A at 18 V (30 kW single cabinet) for a 427 dm² load at 3.5, with process window, setti
-- h1：PCB plating: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1191-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-foil-1331-1420.html
-- title（51）：copper foil: ripple target - Rectifier Power Supply
-- description（150）：copper foil electrodeposition — ripple target: 13,900 A at 6 V (100 kW single cabinet) for a 347 dm² load at 40.0, with process window, settings and a
-- h1：copper foil: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1331-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-cu-3167-3317.html
-- title（59）：8000 A 300 V SCR phase-control for manganese electrowinning
-- description（128）：manganese electrowinning: 8000 A 300 V SCR phase-control for manganese electrowinning. 67,600 A at 200 V DC (1000 kW x 14 units)
-- h1：8000 A 300 V SCR phase-control for manganese electrowinning
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3167-3317.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/page-3.html
-- title（42）：Technical Q&amp;A - page 3 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 3, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-3.html
+## /news/buying/page-23.html
+- title（39）：Buying Guides - page 23 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 23, newest first. 1119 articles with parameter tables, worked examples and acce
+- h1：Buying Guides — page 23
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1780；图片：3
+- 词数：1443；图片：3
 
-## /news/qa/qa-plating-3012-6911.html
-- title（50）：1000 A 24 V SCR phase-control for electropolishing
-- description（129）：electropolishing: 1000 A 24 V SCR phase-control for electropolishing. 21,000 A at 12 V DC (300 kW cabinet), sized at 15–40 A/dm².
-- h1：1000 A 24 V SCR phase-control for electropolishing
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3012-6911.html
+## /news/buying/buying-battery-6391-8435.html
+- title（47）：24 V 30 A battery charger for charging stations
+- description（108）：24 V 30 A battery charger for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 30 A battery charger for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6391-8435.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/buying/buying-chlor-5981-676.html
+- title（50）：12 V 800 A electrolysis rectifier for chlor-alkali
+- description（111）：12 V 800 A electrolysis rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 800 A electrolysis rectifier for chlor-alkali
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-5981-676.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-plating-5201-1213.html
+- title（46）：36 V 20 A three-phase rectifier for laboratory
+- description（107）：36 V 20 A three-phase rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 20 A three-phase rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5201-1213.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：842；图片：3
+
+## /news/buying/buying-battery-5033-4754.html
+- title（53）：48 V 300 A air-cooled rectifier for induction heating
+- description（114）：48 V 300 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 300 A air-cooled rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5033-4754.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：852；图片：3
+
+## /news/buying/buying-alu-1119-141.html
+- title（56）：Al smelting rectifier: acceptance and burn-in (retrofit)
+- description（149）：aluminium smelting — acceptance and burn-in testing (legacy rectifier retrofit): 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a
+- h1：Al smelting rectifier: acceptance and burn-in (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-alu-1119-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/buying/buying-battery-4216-7410.html
+- title（50）：36 V 100 A thyristor rectifier for electrodialysis
+- description（111）：36 V 100 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 100 A thyristor rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4216-7410.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-plating-6832-3524.html
+- title（38）：48 V 200 A DC rectifier for laboratory
+- description（99）：48 V 200 A DC rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 200 A DC rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6832-3524.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-battery-4639-6259.html
+- title（48）：48 V 100 A smart rectifier for charging stations
+- description（109）：48 V 100 A smart rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 100 A smart rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4639-6259.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：893；图片：3
 
-## /news/qa/qa-foil-1346-7733.html
-- title（46）：copper foil: capacity margin over load current
-- description（150）：copper foil electrodeposition — capacity margin over load current: 16,100 A at 6 V (100 kW single cabinet) for a 402 dm² load at 40.0, with process wi
-- h1：copper foil: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1346-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/qa/qa-pcb-1181-9380.html
-- title（39）：PCB plating: on-load tap changer or not
-- description（150）：PCB copper plating — on-load tap changer or not: 200 A at 18 V (5 kW single cabinet) for a 57 dm² load at 3.5, with process window, settings and accep
-- h1：PCB plating: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1181-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/qa/qa-ec-1625-8582.html
-- title（57）：electrocoagulation: rectifier versus switching (retrofit)
-- description（150）：electrochemical water treatment — rectifier versus switching supply (legacy rectifier retrofit): 3,400 A at 60 V (200 kW single cabinet) for a 1725 dm
-- h1：electrocoagulation: rectifier versus switching (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1625-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/qa/qa-battery-2762-8721.html
-- title（59）：100 A 200 V high-frequency switching for electrodialysis #3
-- description（139）：electrodialysis: 100 A 200 V high-frequency switching for electrodialysis #3. 330 A at 300 V DC (100 kW cabinet), sized at 100–800 A stack.
-- h1：100 A 200 V high-frequency switching for electrodialysis #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2762-8721.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/qa/qa-battery-2794-5293.html
-- title（56）：200 A 300 V high-frequency switching for burn-in testing
-- description（138）：burn-in testing: 200 A 300 V high-frequency switching for burn-in testing. 140 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
-- h1：200 A 300 V high-frequency switching for burn-in testing
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2794-5293.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：905；图片：3
-
-## /news/qa/qa-cu-1761-3284.html
-- title（48）：Cu/Zn electrowinning: ripple target (multi-tank)
-- description（150）：copper and zinc electrowinning — ripple target (multi-tank parallel line): 14,800 A at 200 V (1000 kW × 3 cabinets (3,000 kW in total)) for a 47 m² lo
-- h1：Cu/Zn electrowinning: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1761-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/qa/qa-ec-3911-6358.html
-- title（55）：100 A 24 V SCR phase-control for cathodic protection #2
-- description（150）：cathodic protection: 100 A 24 V SCR phase-control for cathodic protection #2. 250 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protection curre
-- h1：100 A 24 V SCR phase-control for cathodic protection #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3911-6358.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-plating-1853-5118.html
-- title（45）：plating: 6-pulse versus 12-pulse (multi-tank)
-- description（149）：hardware electroplating — 6-pulse versus 12-pulse (multi-tank parallel line): 4,000 A at 12 V (50 kW single cabinet) for a 1001 dm² load at 4.0, with
-- h1：plating: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1853-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-chlor-1797-747.html
-- title（59）：chlor-alkali: water cooling versus air cooling (multi-tank)
-- description（149）：chlor-alkali electrolysis — water cooling versus air cooling (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total))
-- h1：chlor-alkali: water cooling versus air cooling (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1797-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/qa/qa-pcb-1573-3043.html
-- title（56）：PCB plating: water cooling versus air cooling (retrofit)
-- description（150）：PCB copper plating — water cooling versus air cooling (legacy rectifier retrofit): 1,800 A at 18 V (30 kW single cabinet) for a 521 dm² load at 3.5, w
-- h1：PCB plating: water cooling versus air cooling (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1573-3043.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/qa/qa-plating-1151-1740.html
-- title（44）：plating: sharing one rectifier between tanks
-- description（150）：hardware electroplating — sharing one rectifier between tanks: 5,900 A at 12 V (75 kW single cabinet) for a 1487 dm² load at 4.0, with process window,
-- h1：plating: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1151-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/qa/qa-ec-2882-2801.html
-- title（59）：500 A 24 V modular for electrocoagulation: common questions
-- description（127）：electrocoagulation wastewater: 500 A 24 V modular for electrocoagulation: common questions. 6,000 A at 60 V DC (500 kW cabinet)
-- h1：500 A 24 V modular for electrocoagulation: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-2882-2801.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：896；图片：3
-
-## /news/qa/qa-battery-3660-408.html
-- title（53）：100 A 48 V SCR phase-control for battery charging #11
-- description（128）：battery charging: 100 A 48 V SCR phase-control for battery charging #11. 300 A at 300 V DC (100 kW cabinet), sized at 0.1–0.3 C.
-- h1：100 A 48 V SCR phase-control for battery charging #11
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3660-408.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-pcb-1983-7775.html
-- title（62）：1000 A 6 V SCR phase-control for PCB plating: common questions
-- description（150）：PCB plating: 1000 A 6 V SCR phase-control for PCB plating: common questions. 3,100 A at 18 V DC (75 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm²
-- h1：1000 A 6 V SCR phase-control for PCB plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1983-7775.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/qa/qa-pcb-1899-393.html
-- title（61）：PCB plating: sharing one rectifier between tanks (multi-tank)
-- description（150）：PCB copper plating — sharing one rectifier between tanks (multi-tank parallel line): 360 A at 18 V (5 kW single cabinet) for a 103 dm² load at 3.5, wi
-- h1：PCB plating: sharing one rectifier between tanks (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1899-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
-
-## /news/qa/qa-plating-3259-9350.html
-- title（52）：5000 A 12 V high-frequency switching for hard chrome
-- description（134）：hard chrome plating: 5000 A 12 V high-frequency switching for hard chrome. 48,700 A at 12 V DC (800 kW cabinet), sized at 30–60 A/dm².
-- h1：5000 A 12 V high-frequency switching for hard chrome
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3259-9350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/qa/qa-battery-1677-7736.html
-- title（55）：battery formation: capacity margin over load (retrofit)
-- description（150）：battery formation and cycling — capacity margin over load current (legacy rectifier retrofit): 300 A at 300 V (100 kW single cabinet) for a 27 通道 load
-- h1：battery formation: capacity margin over load (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1677-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：966；图片：3
-
-## /news/qa/qa-battery-2595-5293.html
-- title（56）：200 A 300 V high-frequency switching for pack testing #3
-- description（150）：battery pack testing: 200 A 300 V high-frequency switching for pack testing #3. 260 A at 300 V DC (100 kW cabinet), sized at 0.5–2 C charge and discha
-- h1：200 A 300 V high-frequency switching for pack testing #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2595-5293.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/qa/qa-battery-2714-7197.html
-- title（56）：300 A 300 V high-frequency switching for e-coat lines #2
-- description（150）：electrophoretic coating: 300 A 300 V high-frequency switching for e-coat lines #2. 300 A at 300 V DC (100 kW cabinet), sized at 0.5–1.5 A/dm² equivale
-- h1：300 A 300 V high-frequency switching for e-coat lines #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2714-7197.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/qa/qa-plating-3702-5074.html
-- title（47）：200 A 12 V SCR phase-control for diamond wheels
-- description（127）：diamond wheel plating: 200 A 12 V SCR phase-control for diamond wheels. 5,500 A at 12 V DC (75 kW cabinet), sized at 1–3 A/dm².
-- h1：200 A 12 V SCR phase-control for diamond wheels
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3702-5074.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-anodizing-1908-5118.html
-- title（47）：anodising: 6-pulse versus 12-pulse (multi-tank)
-- description（150）：aluminium anodising — 6-pulse versus 12-pulse (multi-tank parallel line): 3,100 A at 18 V (75 kW single cabinet) for a 2046 dm² load at 1.5, with proc
-- h1：anodising: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1908-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-cu-1016-6815.html
-- title（54）：Cu/Zn electrowinning: water cooling versus air cooling
-- description（150）：copper and zinc electrowinning — water cooling versus air cooling: 35,300 A at 200 V (1000 kW × 8 cabinets (8,000 kW in total)) for a 112 m² load at 3
-- h1：Cu/Zn electrowinning: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1016-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/qa/qa-plating-2261-7674.html
-- title（53）：50 A 60 V modular for laboratory electrolysis: common
-- description（126）：laboratory electrolysis: 50 A 60 V modular for laboratory electrolysis: common questions. 11,900 A at 12 V DC (150 kW cabinet)
-- h1：50 A 60 V modular for laboratory electrolysis: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2261-7674.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/qa/qa-anodizing-1920-2350.html
-- title（57）：anodising: capacity margin over load current (multi-tank)
-- description（150）：aluminium anodising — capacity margin over load current (multi-tank parallel line): 3,700 A at 18 V (75 kW single cabinet) for a 2490 dm² load at 1.5,
-- h1：anodising: capacity margin over load current (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1920-2350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-alu-1366-2697.html
-- title（47）：Al smelting: 6-pulse versus 12-pulse (retrofit)
-- description（150）：aluminium smelting — 6-pulse versus 12-pulse (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² lo
-- h1：Al smelting: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1366-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-plating-1546-7736.html
-- title（53）：plating: capacity margin over load current (retrofit)
-- description（150）：hardware electroplating — capacity margin over load current (legacy rectifier retrofit): 5,600 A at 12 V (75 kW single cabinet) for a 1402 dm² load at
-- h1：plating: capacity margin over load current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1546-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/qa/qa-plating-2244-9476.html
-- title（52）：100 A 30 V SCR phase-control for lab electrolysis #2
-- description（140）：laboratory electrolysis: 100 A 30 V SCR phase-control for lab electrolysis #2. 8,700 A at 12 V DC (100 kW cabinet), sized at 0.1–100 mA/cm².
-- h1：100 A 30 V SCR phase-control for lab electrolysis #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2244-9476.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
-
-## /news/qa/qa-plating-1531-8.html
-- title（58）：plating: ripple target (retrofit) - Rectifier Power Supply
-- description（150）：hardware electroplating — ripple target (legacy rectifier retrofit): 3,400 A at 12 V (50 kW single cabinet) for a 847 dm² load at 4.0, with process wi
-- h1：plating: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1531-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/qa/qa-ec-1929-2693.html
-- title（59）：electrocoagulation: rectifier versus switching (multi-tank)
-- description（150）：electrochemical water treatment — rectifier versus switching supply (multi-tank parallel line): 2,500 A at 60 V (150 kW single cabinet) for a 1273 dm²
-- h1：electrocoagulation: rectifier versus switching (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1929-2693.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/page-9.html
-- title（42）：Technical Q&amp;A - page 9 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 9, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 9
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-9.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2130；图片：3
-
-## /news/qa/qa-foil-3221-6764.html
-- title（50）：500 A 15 V SCR phase-control for electroforming #2
-- description（123）：electroforming: 500 A 15 V SCR phase-control for electroforming #2. 1,500 A at 6 V DC (10 kW cabinet), sized at 2–10 A/dm².
-- h1：500 A 15 V SCR phase-control for electroforming #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-3221-6764.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-battery-2582-4791.html
-- title（62）：800 A 110 V high-frequency switching for machine excitation #5
-- description（130）：motor and generator excitation: 800 A 110 V high-frequency switching for machine excitation #5. 390 A at 300 V DC (150 kW cabinet)
-- h1：800 A 110 V high-frequency switching for machine excitation #5
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2582-4791.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-chlor-1471-3363.html
-- title（60）：chlor-alkali: sharing one rectifier between tanks (retrofit)
-- description（150）：chlor-alkali electrolysis — sharing one rectifier between tanks (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in tota
-- h1：chlor-alkali: sharing one rectifier between tanks (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1471-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-battery-2319-2882.html
-- title（62）：50 A 600 V high-frequency switching for micro-arc oxidation #3
-- description（141）：micro-arc oxidation: 50 A 600 V high-frequency switching for micro-arc oxidation #3. 270 A at 300 V DC (100 kW cabinet), sized at 5–15 A/dm².
-- h1：50 A 600 V high-frequency switching for micro-arc oxidation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2319-2882.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：902；图片：3
-
-## /news/qa/qa-ec-1645-7736.html
-- title（56）：electrocoagulation: capacity margin over load (retrofit)
-- description（150）：electrochemical water treatment — capacity margin over load current (legacy rectifier retrofit): 4,900 A at 60 V (300 kW single cabinet) for a 2465 dm
-- h1：electrocoagulation: capacity margin over load (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1645-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/qa/qa-pcb-1565-2697.html
-- title（47）：PCB plating: 6-pulse versus 12-pulse (retrofit)
-- description（150）：PCB copper plating — 6-pulse versus 12-pulse (legacy rectifier retrofit): 790 A at 18 V (15 kW single cabinet) for a 225 dm² load at 3.5, with process
-- h1：PCB plating: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1565-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/qa/qa-chlor-1451-8.html
-- title（38）：chlor-alkali: ripple target (retrofit)
-- description（150）：chlor-alkali electrolysis — ripple target (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at
-- h1：chlor-alkali: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1451-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/qa/qa-anodizing-3826-9062.html
-- title（54）：6000 A 20 V SCR phase-control for profile anodising #4
-- description（142）：aluminium profile anodising: 6000 A 20 V SCR phase-control for profile anodising #4. 740 A at 18 V DC (15 kW cabinet), sized at 1.2–1.8 A/dm².
-- h1：6000 A 20 V SCR phase-control for profile anodising #4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3826-9062.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：906；图片：3
-
-## /news/qa/qa-h2-1081-8624.html
-- title（50）：H2 electrolysis: rectifier versus switching supply
-- description（150）：water electrolysis for hydrogen — rectifier versus switching supply: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6
-- h1：H2 electrolysis: rectifier versus switching supply
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1081-8624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/qa/qa-h2-1501-2510.html
-- title（54）：H2 electrolysis: on-load tap changer or not (retrofit)
-- description（150）：water electrolysis for hydrogen — on-load tap changer or not (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：H2 electrolysis: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1501-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/qa/qa-battery-1291-1420.html
-- title（57）：battery formation: ripple target - Rectifier Power Supply
-- description（150）：battery formation and cycling — ripple target: 380 A at 300 V (150 kW single cabinet) for a 61 通道 load at 0.1, with process window, settings and accep
-- h1：battery formation: ripple target
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1291-1420.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-battery-1959-3284.html
-- title（45）：battery formation: ripple target (multi-tank)
-- description（150）：battery formation and cycling — ripple target (multi-tank parallel line): 370 A at 300 V (150 kW single cabinet) for a 57 通道 load at 0.1, with process
-- h1：battery formation: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1959-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：948；图片：3
-
-## /news/qa/qa-ec-1950-3825.html
-- title（54）：electrocoagulation: how to accept current (multi-tank)
-- description（150）：electrochemical water treatment — how to accept current stability (multi-tank parallel line): 4,100 A at 60 V (300 kW single cabinet) for a 2050 dm² l
-- h1：electrocoagulation: how to accept current (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1950-3825.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/qa/qa-pcb-1196-1094.html
-- title（44）：PCB plating: how to accept current stability
-- description（149）：PCB copper plating — how to accept current stability: 2,100 A at 18 V (50 kW single cabinet) for a 612 dm² load at 3.5, with process window, settings
-- h1：PCB plating: how to accept current stability
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1196-1094.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-alu-1745-393.html
-- title（61）：Al smelting: sharing one rectifier between tanks (multi-tank)
-- description（150）：aluminium smelting — sharing one rectifier between tanks (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) fo
-- h1：Al smelting: sharing one rectifier between tanks (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1745-393.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
-
-## /news/qa/qa-battery-1286-7976.html
-- title（42）：battery formation: 6-pulse versus 12-pulse
-- description（150）：battery formation and cycling — 6-pulse versus 12-pulse: 320 A at 300 V (100 kW single cabinet) for a 26 通道 load at 0.1, with process window, settings
-- h1：battery formation: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1286-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-alu-0976-6815.html
-- title（45）：Al smelting: water cooling versus air cooling
-- description（150）：aluminium smelting — water cooling versus air cooling: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with pro
-- h1：Al smelting: water cooling versus air cooling
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0976-6815.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/qa/qa-battery-2819-4279.html
-- title（57）：100 A 600 V modular for burn-in testing: common questions
-- description（139）：burn-in testing: 100 A 600 V modular for burn-in testing: common questions. 170 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
-- h1：100 A 600 V modular for burn-in testing: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2819-4279.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/qa/qa-foil-1351-1740.html
-- title（48）：copper foil: sharing one rectifier between tanks
-- description（149）：copper foil electrodeposition — sharing one rectifier between tanks: 23,500 A at 6 V (150 kW single cabinet) for a 587 dm² load at 40.0, with process
-- h1：copper foil: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1351-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/qa/qa-battery-2708-5449.html
-- title（53）：300 A 300 V pulse for electrophoretic coating: common
-- description（123）：electrophoretic coating: 300 A 300 V pulse for electrophoretic coating: common questions. 220 A at 300 V DC (75 kW cabinet)
-- h1：300 A 300 V pulse for electrophoretic coating: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2708-5449.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/qa/qa-plating-1865-6628.html
-- title（48）：plating: on-load tap changer or not (multi-tank)
-- description（150）：hardware electroplating — on-load tap changer or not (multi-tank parallel line): 5,800 A at 12 V (75 kW single cabinet) for a 1445 dm² load at 4.0, wi
-- h1：plating: on-load tap changer or not (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1865-6628.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
-
-## /news/qa/qa-cu-1781-3825.html
-- title（56）：Cu/Zn electrowinning: how to accept current (multi-tank)
-- description（150）：copper and zinc electrowinning — how to accept current stability (multi-tank parallel line): 58,900 A at 200 V (1000 kW × 12 cabinets (12,000 kW in to
-- h1：Cu/Zn electrowinning: how to accept current (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1781-3825.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：961；图片：3
-
-## /news/qa/qa-chlor-1813-3825.html
-- title（58）：chlor-alkali: how to accept current stability (multi-tank)
-- description（150）：chlor-alkali electrolysis — how to accept current stability (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) f
-- h1：chlor-alkali: how to accept current stability (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1813-3825.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
-
-## /news/qa/qa-cu-1757-5118.html
-- title（58）：Cu/Zn electrowinning: 6-pulse versus 12-pulse (multi-tank)
-- description（150）：copper and zinc electrowinning — 6-pulse versus 12-pulse (multi-tank parallel line): 56,400 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) fo
-- h1：Cu/Zn electrowinning: 6-pulse versus 12-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1757-5118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/qa/qa-plating-2991-2450.html
-- title（53）：2000 A 30 V SCR phase-control for electropolishing #2
-- description（133）：electropolishing: 2000 A 30 V SCR phase-control for electropolishing #2. 80,500 A at 12 V DC (1000 kW cabinet), sized at 15–40 A/dm².
-- h1：2000 A 30 V SCR phase-control for electropolishing #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2991-2450.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/qa/qa-h2-1111-1740.html
-- title（52）：H2 electrolysis: sharing one rectifier between tanks
-- description（150）：water electrolysis for hydrogen — sharing one rectifier between tanks: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at
-- h1：H2 electrolysis: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1111-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/qa/qa-battery-2817-7602.html
-- title（56）：100 A 600 V high-frequency switching for burn-in test #3
-- description（138）：burn-in testing: 100 A 600 V high-frequency switching for burn-in test #3. 140 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
-- h1：100 A 600 V high-frequency switching for burn-in test #3
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2817-7602.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/qa/qa-plating-1869-2350.html
-- title（55）：plating: capacity margin over load current (multi-tank)
-- description（150）：hardware electroplating — capacity margin over load current (multi-tank parallel line): 6,400 A at 12 V (100 kW single cabinet) for a 1593 dm² load at
-- h1：plating: capacity margin over load current (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1869-2350.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
-
-## /news/qa/qa-battery-2665-3294.html
-- title（54）：200 A 3 V SCR phase-control for cell formation: common
-- description（141）：battery formation: 200 A 3 V SCR phase-control for cell formation: common questions. 260 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
-- h1：200 A 3 V SCR phase-control for cell formation: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-2665-3294.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/qa-battery-1681-3363.html
-- title（59）：battery formation: sharing one rectifier between (retrofit)
-- description（150）：battery formation and cycling — sharing one rectifier between tanks (legacy rectifier retrofit): 350 A at 300 V (100 kW single cabinet) for a 55 通道 lo
-- h1：battery formation: sharing one rectifier between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1681-3363.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
-
-## /news/qa/qa-ec-1938-747.html
-- title（57）：electrocoagulation: water cooling versus air (multi-tank)
-- description（149）：electrochemical water treatment — water cooling versus air cooling (multi-tank parallel line): 3,200 A at 60 V (200 kW single cabinet) for a 1606 dm²
-- h1：electrocoagulation: water cooling versus air (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1938-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
-
-## /news/qa/qa-chlor-1061-9380.html
-- title（40）：chlor-alkali: on-load tap changer or not
-- description（150）：chlor-alkali electrolysis — on-load tap changer or not: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, with proc
-- h1：chlor-alkali: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1061-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
-
-## /news/qa/qa-plating-3717-3987.html
-- title（54）：150 A 15 V high-frequency switching for diamond wheels
-- description（132）：diamond wheel plating: 150 A 15 V high-frequency switching for diamond wheels. 780 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm².
-- h1：150 A 15 V high-frequency switching for diamond wheels
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3717-3987.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/qa/qa-alu-0991-1740.html
-- title（48）：Al smelting: sharing one rectifier between tanks
-- description（149）：aluminium smelting — sharing one rectifier between tanks: 24,000 A at 900 V (1000 kW × 22 cabinets (22,000 kW in total)) for a 3 m² load at 0.8, with
-- h1：Al smelting: sharing one rectifier between tanks
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0991-1740.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/qa/qa-h2-1486-2697.html
-- title（51）：H2 electrolysis: 6-pulse versus 12-pulse (retrofit)
-- description（150）：water electrolysis for hydrogen — 6-pulse versus 12-pulse (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for
-- h1：H2 electrolysis: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1486-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
-
-## /news/qa/qa-battery-3592-251.html
-- title（51）：10000 A 30 V SCR phase-control for rare-earth EW #2
-- description（141）：rare-earth electrolysis: 10000 A 30 V SCR phase-control for rare-earth EW #2. 320 A at 300 V DC (100 kW cabinet), sized at 20–60 kA per cell.
-- h1：10000 A 30 V SCR phase-control for rare-earth EW #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3592-251.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-plating-2366-2490.html
-- title（54）：1500 A 15 V modular for hypochlorite: common questions
-- description（123）：sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: common questions. 8,600 A at 12 V DC (100 kW cabinet)
-- h1：1500 A 15 V modular for hypochlorite: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2366-2490.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
-
-## /news/qa/qa-plating-3291-4513.html
-- title（59）：2000 A 18 V pulse for hard chrome plating: common questions
-- description（121）：hard chrome plating: 2000 A 18 V pulse for hard chrome plating: common questions. 102,000 A at 12 V DC (800 kW x 2 units)
-- h1：2000 A 18 V pulse for hard chrome plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3291-4513.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：917；图片：3
-
-## /news/qa/qa-pcb-1186-7733.html
-- title（46）：PCB plating: capacity margin over load current
-- description（149）：PCB copper plating — capacity margin over load current: 850 A at 18 V (20 kW single cabinet) for a 242 dm² load at 3.5, with process window, settings
-- h1：PCB plating: capacity margin over load current
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1186-7733.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/qa/qa-plating-1526-2697.html
-- title（43）：plating: 6-pulse versus 12-pulse (retrofit)
-- description（149）：hardware electroplating — 6-pulse versus 12-pulse (legacy rectifier retrofit): 2,600 A at 12 V (30 kW single cabinet) for a 662 dm² load at 4.0, with
-- h1：plating: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1526-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/qa/qa-cu-1765-747.html
-- title（59）：Cu/Zn electrowinning: water cooling versus air (multi-tank)
-- description（150）：copper and zinc electrowinning — water cooling versus air cooling (multi-tank parallel line): 23,600 A at 200 V (1000 kW × 5 cabinets (5,000 kW in tot
-- h1：Cu/Zn electrowinning: water cooling versus air (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1765-747.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：960；图片：3
-
-## /news/qa/qa-ec-1935-3284.html
-- title（46）：electrocoagulation: ripple target (multi-tank)
-- description（149）：electrochemical water treatment — ripple target (multi-tank parallel line): 3,000 A at 60 V (200 kW single cabinet) for a 1495 dm² load at 20.0, with
-- h1：electrocoagulation: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-1935-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：927；图片：3
-
-## /news/qa/qa-battery-3429-9154.html
-- title（55）：30 A 600 V modular for vacuum coating: common questions
-- description（138）：vacuum coating: 30 A 600 V modular for vacuum coating: common questions. 300 A at 300 V DC (100 kW cabinet), sized at 10–200 A per target.
-- h1：30 A 600 V modular for vacuum coating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3429-9154.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/qa/qa-plating-1857-3284.html
-- title（60）：plating: ripple target (multi-tank) - Rectifier Power Supply
-- description（150）：hardware electroplating — ripple target (multi-tank parallel line): 4,600 A at 12 V (75 kW single cabinet) for a 1149 dm² load at 4.0, with process wi
-- h1：plating: ripple target (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-1857-3284.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/qa/qa-battery-3481-3625.html
-- title（59）：25000 A 80 V IGBT water-cooled for graphitising furnaces #4
-- description（149）：graphitisation furnace: 25000 A 80 V IGBT water-cooled for graphitising furnaces #4. 370 A at 300 V DC (150 kW cabinet), sized at 500–5,000 A heater.
-- h1：25000 A 80 V IGBT water-cooled for graphitising furnaces #4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-3481-3625.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/qa/page-7.html
-- title（42）：Technical Q&amp;A - page 7 - Nenghua Power
-- description（162）：Technical Q&amp;A by industry, with parameter tables and acceptance criteria. Page 7, newest first. 372 articles with parameter tables, worked examples and accept
-- h1：Technical Q&amp;A — page 7
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/page-7.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2133；图片：3
-
-## /news/qa/qa-alu-0981-9380.html
-- title（39）：Al smelting: on-load tap changer or not
-- description（150）：aluminium smelting — on-load tap changer or not: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with process w
-- h1：Al smelting: on-load tap changer or not
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0981-9380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/qa/qa-plating-3859-8984.html
-- title（54）：4000 A 24 V IGBT water-cooled for foil etching: common
-- description（126）：aluminium foil etching: 4000 A 24 V IGBT water-cooled for foil etching: common questions. 33,800 A at 12 V DC (500 kW cabinet)
-- h1：4000 A 24 V IGBT water-cooled for foil etching: common
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-3859-8984.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
-
-## /news/qa/qa-alu-0966-7976.html
-- title（61）：Al smelting: 6-pulse versus 12-pulse - Rectifier Power Supply
-- description（150）：aluminium smelting — 6-pulse versus 12-pulse: 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m² load at 0.8, with process wind
-- h1：Al smelting: 6-pulse versus 12-pulse
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0966-7976.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/qa/qa-anodizing-1597-2697.html
-- title（45）：anodising: 6-pulse versus 12-pulse (retrofit)
-- description（150）：aluminium anodising — 6-pulse versus 12-pulse (legacy rectifier retrofit): 510 A at 18 V (10 kW single cabinet) for a 339 dm² load at 1.5, with proces
-- h1：anodising: 6-pulse versus 12-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-1597-2697.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/qa/qa-plating-2099-3916.html
-- title（56）：2000 A 15 V pulse for hardware plating: common questions
-- description（150）：hardware plating: 2000 A 15 V pulse for hardware plating: common questions. 9,100 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm
-- h1：2000 A 15 V pulse for hardware plating: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2099-3916.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/qa/qa-pcb-1577-2510.html
-- title（50）：PCB plating: on-load tap changer or not (retrofit)
-- description（150）：PCB copper plating — on-load tap changer or not (legacy rectifier retrofit): 2,300 A at 18 V (50 kW single cabinet) for a 669 dm² load at 3.5, with pr
-- h1：PCB plating: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-pcb-1577-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：950；图片：3
-
-## /news/qa/qa-alu-1396-5840.html
-- title（55）：Al smelting: how to accept current stability (retrofit)
-- description（150）：aluminium smelting — how to accept current stability (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a
-- h1：Al smelting: how to accept current stability (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1396-5840.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：962；图片：3
-
-## /news/maint/maint-pcb-1989-7775.html
-- title（61）：1000 A 6 V SCR phase-control for PCB plating: fault checklist
-- description（149）：PCB plating: 1000 A 6 V SCR phase-control for PCB plating: fault checklist. 3,900 A at 18 V DC (75 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm²
-- h1：1000 A 6 V SCR phase-control for PCB plating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1989-7775.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/maint/page-10.html
-- title（49）：Fault &amp; Maintenance - page 10 - Nenghua Power
-- description（162）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 10, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 10
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-10.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2348；图片：3
-
-## /news/maint/maint-cu-1487-1174.html
-- title（49）：Cu/Zn electrowinning: reversing faults (retrofit)
-- description（149）：copper and zinc electrowinning — reversing faults and shoot-through alarms (legacy rectifier retrofit): 15,400 A at 200 V (800 kW × 4 cabinets (3,200
-- h1：Cu/Zn electrowinning: reversing faults (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1487-1174.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/maint/maint-cu-1027-1368.html
-- title（59）：Cu/Zn electrowinning: poor current sharing between parallel
-- description（149）：copper and zinc electrowinning — poor current sharing between parallel cabinets: 59,500 A at 200 V (1000 kW × 12 cabinets (12,000 kW in total)) for a
-- h1：Cu/Zn electrowinning: poor current sharing between parallel
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1027-1368.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/maint/maint-battery-3596-251.html
-- title（51）：10000 A 30 V SCR phase-control for rare-earth EW #3
-- description（141）：rare-earth electrolysis: 10000 A 30 V SCR phase-control for rare-earth EW #3. 370 A at 300 V DC (150 kW cabinet), sized at 20–60 kA per cell.
-- h1：10000 A 30 V SCR phase-control for rare-earth EW #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3596-251.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
-
-## /news/maint/maint-foil-1397-340.html
-- title（54）：copper foil: reversing faults and shoot-through alarms
-- description（150）：copper foil electrodeposition — reversing faults and shoot-through alarms: 11,600 A at 6 V (75 kW single cabinet) for a 289 dm² load at 40.0, with pro
-- h1：copper foil: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1397-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/maint/maint-cu-3148-8841.html
-- title（43）：12000 A 400 V SCR phase-control for zinc EW
-- description（131）：zinc electrowinning: 12000 A 400 V SCR phase-control for zinc EW. 88,200 A at 200 V DC (1000 kW x 18 units), sized at 400–500 A/m².
-- h1：12000 A 400 V SCR phase-control for zinc EW
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3148-8841.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/maint/maint-ec-1317-9177.html
-- title（47）：electrocoagulation: fan noise and dust build-up
-- description（150）：electrochemical water treatment — fan noise and dust build-up: 4,100 A at 60 V (300 kW single cabinet) for a 2029 dm² load at 20.0, with process windo
-- h1：electrocoagulation: fan noise and dust build-up
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1317-9177.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：929；图片：3
-
-## /news/maint/maint-plating-1162-1368.html
-- title（55）：plating: poor current sharing between parallel cabinets
-- description（150）：hardware electroplating — poor current sharing between parallel cabinets: 7,600 A at 12 V (100 kW single cabinet) for a 1894 dm² load at 4.0, with pro
-- h1：plating: poor current sharing between parallel cabinets
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1162-1368.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/maint/maint-plating-1930-4681.html
-- title（50）：plating: output current will not rise (multi-tank)
-- description（150）：hardware electroplating — output current will not rise (multi-tank parallel line): 3,600 A at 12 V (50 kW single cabinet) for a 910 dm² load at 4.0, w
-- h1：plating: output current will not rise (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1930-4681.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-chlor-1077-9016.html
-- title（56）：chlor-alkali: current display disagrees with measurement
-- description（150）：chlor-alkali electrolysis — current display disagrees with measurement: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load a
-- h1：chlor-alkali: current display disagrees with measurement
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1077-9016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/maint/maint-anodizing-3814-3495.html
-- title（61）：6000 A 20 V SCR phase-control for aluminium profile anodising
-- description（126）：aluminium profile anodising: 6000 A 20 V SCR phase-control for aluminium profile anodising. 3,700 A at 18 V DC (75 kW cabinet)
-- h1：6000 A 20 V SCR phase-control for aluminium profile anodising
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3814-3495.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：886；图片：3
-
-## /news/maint/maint-battery-3939-746.html
-- title（56）：200 A 110 V IGBT water-cooled for magnetic separation #3
-- description（120）：electromagnetic separation: 200 A 110 V IGBT water-cooled for magnetic separation #3. 330 A at 300 V DC (100 kW cabinet)
-- h1：200 A 110 V IGBT water-cooled for magnetic separation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3939-746.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/maint/maint-battery-1347-9016.html
-- title（61）：battery formation: current display disagrees with measurement
-- description（150）：battery formation and cycling — current display disagrees with measurement: 210 A at 300 V (75 kW single cabinet) for a 93 通道 load at 0.1, with proces
-- h1：battery formation: current display disagrees with measurement
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1347-9016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-pcb-1187-4339.html
-- title（41）：PCB plating: output current will not rise
-- description（150）：PCB copper plating — output current will not rise: 980 A at 18 V (20 kW single cabinet) for a 279 dm² load at 3.5, with process window, settings and a
-- h1：PCB plating: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1187-4339.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-h2-2939-3898.html
-- title（59）：4000 A 75 V SCR phase-control for hydrogen: fault checklist
-- description（124）：hydrogen electrolysis: 4000 A 75 V SCR phase-control for hydrogen: fault checklist. 12,000 A at 300 V DC (1000 kW x 4 units)
-- h1：4000 A 75 V SCR phase-control for hydrogen: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2939-3898.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
-
-## /news/maint/maint-plating-2361-9557.html
-- title（53）：1500 A 15 V modular for hypochlorite: fault checklist
-- description（121）：sodium hypochlorite generation: 1500 A 15 V modular for hypochlorite: fault checklist. 4,400 A at 12 V DC (50 kW cabinet)
-- h1：1500 A 15 V modular for hypochlorite: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2361-9557.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：903；图片：3
-
-## /news/maint/maint-chlor-1512-5106.html
-- title（58）：chlor-alkali: thyristor failure and blown fuses (retrofit)
-- description（150）：chlor-alkali electrolysis — thyristor failure and blown fuses (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: thyristor failure and blown fuses (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1512-5106.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-plating-2207-7531.html
-- title（53）：1200 A 15 V IGBT water-cooled for plastics plating #4
-- description（150）：plating on plastics: 1200 A 15 V IGBT water-cooled for plastics plating #4. 760 A at 12 V DC (10 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm
-- h1：1200 A 15 V IGBT water-cooled for plastics plating #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2207-7531.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/maint/maint-battery-1758-3657.html
-- title（59）：battery formation: low power factor and harmonic (retrofit)
-- description（150）：battery formation and cycling — low power factor and harmonic limits (legacy rectifier retrofit): 150 A at 300 V (50 kW single cabinet) for a 90 通道 lo
-- h1：battery formation: low power factor and harmonic (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1758-3657.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：965；图片：3
-
-## /news/maint/maint-alu-0997-6674.html
-- title（49）：Al smelting: low power factor and harmonic limits
-- description（150）：aluminium smelting — low power factor and harmonic limits: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² load at 0.8, with
-- h1：Al smelting: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0997-6674.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/maint-plating-3331-4542.html
-- title（53）：1000 A 15 V high-frequency switching (6,900 A / 12 V)
-- description（120）：zinc-nickel plating: 1000 A 15 V high-frequency switching for zinc-nickel plating #2. 2,000 A at 12 V DC (30 kW cabinet)
-- h1：1000 A 15 V high-frequency switching (6,900 A / 12 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3331-4542.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
-
-## /news/maint/maint-cu-1477-7921.html
-- title（61）：Cu/Zn electrowinning: poor current sharing between (retrofit)
-- description（150）：copper and zinc electrowinning — poor current sharing between parallel cabinets (legacy rectifier retrofit): 43,800 A at 200 V (1000 kW × 9 cabinets (
-- h1：Cu/Zn electrowinning: poor current sharing between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1477-7921.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/maint/maint-battery-1327-7257.html
-- title（52）：battery formation: low DC voltage with rising ripple
-- description（150）：battery formation and cycling — low DC voltage with rising ripple: 250 A at 300 V (75 kW single cabinet) for a 25 通道 load at 0.1, with process window,
-- h1：battery formation: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1327-7257.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
-
-## /news/maint/maint-ec-2918-8342.html
-- title（58）：200 A 48 V modular for electrocoagulation: fault checklist
-- description（123）：electrocoagulation wastewater: 200 A 48 V modular for electrocoagulation: fault checklist. 890 A at 60 V DC (50 kW cabinet)
-- h1：200 A 48 V modular for electrocoagulation: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2918-8342.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：894；图片：3
-
-## /news/maint/maint-plating-2117-2215.html
-- title（53）：1000 A 12 V SCR phase-control for hardware plating #5
-- description（149）：hardware plating: 1000 A 12 V SCR phase-control for hardware plating #5. 11,700 A at 12 V DC (150 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm²
-- h1：1000 A 12 V SCR phase-control for hardware plating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2117-2215.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：941；图片：3
-
-## /news/maint/maint-battery-2545-7238.html
-- title（55）：500 A 200 V SCR phase-control for machine excitation #3
-- description（122）：motor and generator excitation: 500 A 200 V SCR phase-control for machine excitation #3. 200 A at 300 V DC (75 kW cabinet)
-- h1：500 A 200 V SCR phase-control for machine excitation #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2545-7238.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/maint/maint-battery-3396-4140.html
-- title（54）：200 A 110 V SCR phase-control for station DC panels #4
-- description（148）：station DC panels: 200 A 110 V SCR phase-control for station DC panels #4. 170 A at 300 V DC (50 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：200 A 110 V SCR phase-control for station DC panels #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3396-4140.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-pcb-1638-7921.html
-- title（61）：PCB plating: poor current sharing between parallel (retrofit)
-- description（150）：PCB copper plating — poor current sharing between parallel cabinets (legacy rectifier retrofit): 4,800 A at 18 V (100 kW single cabinet) for a 1366 dm
-- h1：PCB plating: poor current sharing between parallel (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1638-7921.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/maint/maint-battery-2395-7652.html
-- title（59）：150 A 30 V modular for xenon and UV curing: fault checklist
-- description（140）：xenon and UV curing: 150 A 30 V modular for xenon and UV curing: fault checklist. 360 A at 300 V DC (100 kW cabinet), sized at 20–150 A arc.
-- h1：150 A 30 V modular for xenon and UV curing: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2395-7652.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/maint/maint-plating-2252-2471.html
-- title（55）：50 A 60 V SCR phase-control for laboratory electrolysis
-- description（144）：laboratory electrolysis: 50 A 60 V SCR phase-control for laboratory electrolysis. 10,200 A at 12 V DC (150 kW cabinet), sized at 0.1–100 mA/cm².
-- h1：50 A 60 V SCR phase-control for laboratory electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2252-2471.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/maint/maint-chlor-2425-6237.html
-- title（61）：16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis
-- description（130）：chlor-alkali electrolysis: 16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis. 13,500 A at 400 V DC (1000 kW x 6 units)
-- h1：16000 A 500 V IGBT water-cooled for chlor-alkali electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-2425-6237.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/maint/maint-alu-1830-4857.html
-- title（62）：Al smelting: low power factor and harmonic limits (multi-tank)
-- description（150）：aluminium smelting — low power factor and harmonic limits (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) f
-- h1：Al smelting: low power factor and harmonic limits (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1830-4857.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：964；图片：3
-
-## /news/maint/maint-anodizing-1674-7921.html
-- title（59）：anodising: poor current sharing between parallel (retrofit)
-- description（150）：aluminium anodising — poor current sharing between parallel cabinets (legacy rectifier retrofit): 1,100 A at 18 V (20 kW single cabinet) for a 738 dm²
-- h1：anodising: poor current sharing between parallel (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1674-7921.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/maint/maint-ec-1718-1174.html
-- title（47）：electrocoagulation: reversing faults (retrofit)
-- description（150）：electrochemical water treatment — reversing faults and shoot-through alarms (legacy rectifier retrofit): 2,500 A at 60 V (150 kW single cabinet) for a
-- h1：electrocoagulation: reversing faults (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1718-1174.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：926；图片：3
-
-## /news/maint/maint-pcb-1654-3059.html
-- title（51）：PCB plating: fan noise and dust build-up (retrofit)
-- description（150）：PCB copper plating — fan noise and dust build-up (legacy rectifier retrofit): 1,400 A at 18 V (30 kW single cabinet) for a 398 dm² load at 3.5, with p
-- h1：PCB plating: fan noise and dust build-up (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1654-3059.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/maint/maint-foil-3746-7546.html
-- title（62）：20000 A 15 V SCR phase-control for copper foil (8,100 A / 6 V)
-- description（135）：copper foil electrodeposition: 20000 A 15 V SCR phase-control for copper foil. 7,300 A at 6 V DC (50 kW cabinet), sized at 30–50 A/dm².
-- h1：20000 A 15 V SCR phase-control for copper foil (8,100 A / 6 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3746-7546.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：912；图片：3
-
-## /news/maint/maint-h2-1921-9682.html
-- title（46）：H2 electrolysis: reversing faults (multi-tank)
-- description（150）：water electrolysis for hydrogen — reversing faults and shoot-through alarms (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000
-- h1：H2 electrolysis: reversing faults (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1921-9682.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：913；图片：3
-
-## /news/maint/maint-battery-2669-1209.html
-- title（53）：100 A 5 V high-frequency switching for cell formation
-- description（130）：battery formation: 100 A 5 V high-frequency switching for cell formation. 320 A at 300 V DC (100 kW cabinet), sized at 0.05–0.2 C.
-- h1：100 A 5 V high-frequency switching for cell formation
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2669-1209.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/maint/maint-plating-3710-3571.html
-- title（59）：200 A 12 V pulse for diamond wheel plating: fault checklist
-- description（136）：diamond wheel plating: 200 A 12 V pulse for diamond wheel plating: fault checklist. 260 A at 12 V DC (5 kW cabinet), sized at 1–3 A/dm².
-- h1：200 A 12 V pulse for diamond wheel plating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3710-3571.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/maint/maint-plating-2224-4842.html
-- title（49）：800 A 12 V SCR phase-control for plastics plating
-- description（149）：plating on plastics: 800 A 12 V SCR phase-control for plastics plating. 2,000 A at 12 V DC (30 kW cabinet), sized at 1–3 A/dm² electroless, 2–4 A/dm²
-- h1：800 A 12 V SCR phase-control for plastics plating
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2224-4842.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/maint/maint-alu-0972-3242.html
-- title（46）：Al smelting: thyristor failure and blown fuses
-- description（150）：aluminium smelting — thyristor failure and blown fuses: 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2 m² load at 0.8, with pr
-- h1：Al smelting: thyristor failure and blown fuses
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0972-3242.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/maint/maint-chlor-1882-2016.html
-- title（60）：chlor-alkali: thyristor failure and blown fuses (multi-tank)
-- description（149）：chlor-alkali electrolysis — thyristor failure and blown fuses (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: thyristor failure and blown fuses (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1882-2016.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
-
-## /news/maint/maint-plating-1951-4857.html
-- title（58）：plating: low power factor and harmonic limits (multi-tank)
-- description（150）：hardware electroplating — low power factor and harmonic limits (multi-tank parallel line): 6,700 A at 12 V (100 kW single cabinet) for a 1687 dm² load
-- h1：plating: low power factor and harmonic limits (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1951-4857.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：936；图片：3
-
-## /news/maint/maint-chlor-1878-3097.html
-- title（60）：chlor-alkali: low DC voltage with rising ripple (multi-tank)
-- description（149）：chlor-alkali electrolysis — low DC voltage with rising ripple (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：chlor-alkali: low DC voltage with rising ripple (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1878-3097.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/maint/maint-chlor-1891-6414.html
-- title（52）：chlor-alkali: current display disagrees (multi-tank)
-- description（150）：chlor-alkali electrolysis — current display disagrees with measurement (multi-tank parallel line): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW i
-- h1：chlor-alkali: current display disagrees (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1891-6414.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/maint/maint-alu-1826-9682.html
-- title（60）：Al smelting: reversing faults and shoot-through (multi-tank)
-- description（150）：aluminium smelting — reversing faults and shoot-through alarms (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in tota
-- h1：Al smelting: reversing faults and shoot-through (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1826-9682.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/maint/maint-plating-1172-340.html
-- title（50）：plating: reversing faults and shoot-through alarms
-- description（149）：hardware electroplating — reversing faults and shoot-through alarms: 9,100 A at 12 V (150 kW single cabinet) for a 2264 dm² load at 4.0, with process
-- h1：plating: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1172-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-foil-3757-5907.html
-- title（53）：15000 A 12 V SCR phase-control for copper foil: fault
-- description（131）：copper foil electrodeposition: 15000 A 12 V SCR phase-control for copper foil: fault checklist. 23,600 A at 6 V DC (150 kW cabinet)
-- h1：15000 A 12 V SCR phase-control for copper foil: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3757-5907.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
-
-## /news/maint/maint-cu-3100-1804.html
-- title（61）：8000 A 300 V IGBT water-cooled for copper EW: fault checklist
-- description（127）：copper electrowinning: 8000 A 300 V IGBT water-cooled for copper EW: fault checklist. 56,700 A at 200 V DC (1000 kW x 12 units)
-- h1：8000 A 300 V IGBT water-cooled for copper EW: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3100-1804.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
-
-## /news/maint/maint-alu-1432-7921.html
-- title（61）：Al smelting: poor current sharing between parallel (retrofit)
-- description（150）：aluminium smelting — poor current sharing between parallel cabinets (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW i
-- h1：Al smelting: poor current sharing between parallel (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1432-7921.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：947；图片：3
-
-## /news/maint/maint-ec-1297-1368.html
-- title（57）：electrocoagulation: poor current sharing between parallel
-- description（150）：electrochemical water treatment — poor current sharing between parallel cabinets: 2,600 A at 60 V (200 kW single cabinet) for a 1289 dm² load at 20.0,
-- h1：electrocoagulation: poor current sharing between parallel
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1297-1368.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/maint/maint-battery-2793-5507.html
-- title（53）：200 A 300 V SCR phase-control for burn-in test: fault
-- description（145）：burn-in testing: 200 A 300 V SCR phase-control for burn-in test: fault checklist. 130 A at 300 V DC (50 kW cabinet), sized at 5–50 A per channel.
-- h1：200 A 300 V SCR phase-control for burn-in test: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2793-5507.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/maint/maint-pcb-1642-451.html
-- title（49）：PCB plating: current display disagrees (retrofit)
-- description（150）：PCB copper plating — current display disagrees with measurement (legacy rectifier retrofit): 5,300 A at 18 V (100 kW single cabinet) for a 1514 dm² lo
-- h1：PCB plating: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1642-451.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：922；图片：3
-
-## /news/maint/maint-anodizing-2267-5974.html
-- title（57）：2000 A 24 V SCR phase-control for small-part anodising #2
-- description（140）：small-part anodising: 2000 A 24 V SCR phase-control for small-part anodising #2. 1,900 A at 18 V DC (30 kW cabinet), sized at 1.0–1.5 A/dm².
-- h1：2000 A 24 V SCR phase-control for small-part anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-2267-5974.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：909；图片：3
-
-## /news/maint/maint-battery-3620-3175.html
-- title（57）：80 A 800 V high-frequency switching for plasma systems #4
-- description（142）：plasma applications: 80 A 800 V high-frequency switching for plasma systems #4. 380 A at 300 V DC (150 kW cabinet), sized at 1–20 A discharge.
-- h1：80 A 800 V high-frequency switching for plasma systems #4
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3620-3175.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/maint/maint-plating-1590-7078.html
-- title（53）：plating: low DC voltage with rising ripple (retrofit)
-- description（150）：hardware electroplating — low DC voltage with rising ripple (legacy rectifier retrofit): 360 A at 12 V (5 kW single cabinet) for a 90 dm² load at 4.0,
-- h1：plating: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1590-7078.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/maint/maint-battery-3466-3777.html
-- title（53）：10 A 1000 V pulse for vacuum coating: fault checklist
-- description（135）：vacuum coating: 10 A 1000 V pulse for vacuum coating: fault checklist. 180 A at 300 V DC (50 kW cabinet), sized at 10–200 A per target.
-- h1：10 A 1000 V pulse for vacuum coating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3466-3777.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/maint/maint-plating-3322-7664.html
-- title（53）：1500 A 12 V high-frequency switching (6,100 A / 12 V)
-- description（120）：zinc-nickel plating: 1500 A 12 V high-frequency switching for zinc-nickel plating #3. 1,200 A at 12 V DC (15 kW cabinet)
-- h1：1500 A 12 V high-frequency switching (6,100 A / 12 V)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3322-7664.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/maint/maint-anodizing-1232-4339.html
-- title（39）：anodising: output current will not rise
-- description（150）：aluminium anodising — output current will not rise: 2,300 A at 18 V (50 kW single cabinet) for a 1534 dm² load at 1.5, with process window, settings a
-- h1：anodising: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1232-4339.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/maint/maint-foil-3240-3882.html
-- title（54）：300 A 12 V SCR phase-control for electroforming: fault
-- description（137）：electroforming: 300 A 12 V SCR phase-control for electroforming: fault checklist. 2,800 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
-- h1：300 A 12 V SCR phase-control for electroforming: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3240-3882.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：916；图片：3
-
-## /news/maint/maint-alu-1806-3097.html
-- title（59）：Al smelting: low DC voltage with rising ripple (multi-tank)
-- description（149）：aluminium smelting — low DC voltage with rising ripple (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for
-- h1：Al smelting: low DC voltage with rising ripple (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1806-3097.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：942；图片：3
-
-## /news/maint/maint-foil-1387-1368.html
-- title（59）：copper foil: poor current sharing between parallel cabinets
-- description（150）：copper foil electrodeposition — poor current sharing between parallel cabinets: 16,800 A at 6 V (100 kW single cabinet) for a 419 dm² load at 40.0, wi
-- h1：copper foil: poor current sharing between parallel cabinets
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1387-1368.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：949；图片：3
-
-## /news/maint/maint-plating-3060-9492.html
-- title（48）：600 A 24 V IGBT water-cooled for metal stripping
-- description（132）：electrolytic stripping: 600 A 24 V IGBT water-cooled for metal stripping. 16,500 A at 12 V DC (200 kW cabinet), sized at 3–10 A/dm².
-- h1：600 A 24 V IGBT water-cooled for metal stripping
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3060-9492.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/maint/maint-battery-1750-451.html
-- title（55）：battery formation: current display disagrees (retrofit)
-- description（150）：battery formation and cycling — current display disagrees with measurement (legacy rectifier retrofit): 350 A at 300 V (100 kW single cabinet) for a 3
-- h1：battery formation: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-1750-451.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/maint/maint-battery-2814-6167.html
-- title（53）：100 A 600 V SCR phase-control for burn-in test: fault
-- description（145）：burn-in testing: 100 A 600 V SCR phase-control for burn-in test: fault checklist. 100 A at 300 V DC (30 kW cabinet), sized at 5–50 A per channel.
-- h1：100 A 600 V SCR phase-control for burn-in test: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2814-6167.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：919；图片：3
-
-## /news/maint/maint-foil-1367-4339.html
-- title（41）：copper foil: output current will not rise
-- description（150）：copper foil electrodeposition — output current will not rise: 7,200 A at 6 V (50 kW single cabinet) for a 179 dm² load at 40.0, with process window, s
-- h1：copper foil: output current will not rise
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1367-4339.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：939；图片：3
-
-## /news/maint/maint-plating-2217-2456.html
-- title（57）：800 A 12 V pulse for plating on plastics: fault checklist
-- description（150）：plating on plastics: 800 A 12 V pulse for plating on plastics: fault checklist. 1,500 A at 12 V DC (20 kW cabinet), sized at 1–3 A/dm² electroless, 2–
-- h1：800 A 12 V pulse for plating on plastics: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2217-2456.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：951；图片：3
-
-## /news/maint/maint-h2-1906-3097.html
-- title（56）：H2 electrolysis: low DC voltage with rising (multi-tank)
-- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple (multi-tank parallel line): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in to
-- h1：H2 electrolysis: low DC voltage with rising (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1906-3097.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/maint/maint-chlor-1900-6624.html
-- title（54）：chlor-alkali: fan noise and dust build-up (multi-tank)
-- description（149）：chlor-alkali electrolysis — fan noise and dust build-up (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a
-- h1：chlor-alkali: fan noise and dust build-up (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1900-6624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/maint/maint-battery-3639-2484.html
-- title（55）：50 A 1000 V modular for plasma systems: fault checklist
-- description（140）：plasma applications: 50 A 1000 V modular for plasma systems: fault checklist. 330 A at 300 V DC (100 kW cabinet), sized at 1–20 A discharge.
-- h1：50 A 1000 V modular for plasma systems: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3639-2484.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-alu-0977-105.html
-- title（51）：Al smelting: cabinet over-temperature or high water
-- description（150）：aluminium smelting — cabinet over-temperature or high water temperature: 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m² loa
-- h1：Al smelting: cabinet over-temperature or high water
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0977-105.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/maint/maint-ec-1694-3148.html
-- title（59）：electrocoagulation: output current will not rise (retrofit)
-- description（150）：electrochemical water treatment — output current will not rise (legacy rectifier retrofit): 760 A at 60 V (50 kW single cabinet) for a 378 dm² load at
-- h1：electrocoagulation: output current will not rise (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1694-3148.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-ec-3544-1773.html
-- title（59）：1000 A 100 V high-frequency switching for hard anodising #2
-- description（132）：hard anodising: 1000 A 100 V high-frequency switching for hard anodising #2. 580 A at 60 V DC (50 kW cabinet), sized at 2–3.5 A/dm².
-- h1：1000 A 100 V high-frequency switching for hard anodising #2
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3544-1773.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：885；图片：3
-
-## /news/maint/maint-foil-1786-451.html
-- title（49）：copper foil: current display disagrees (retrofit)
-- description（150）：copper foil electrodeposition — current display disagrees with measurement (legacy rectifier retrofit): 7,300 A at 6 V (50 kW single cabinet) for a 18
-- h1：copper foil: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1786-451.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-anodizing-1252-1368.html
-- title（57）：anodising: poor current sharing between parallel cabinets
-- description（149）：aluminium anodising — poor current sharing between parallel cabinets: 3,400 A at 18 V (75 kW single cabinet) for a 2274 dm² load at 1.5, with process
-- h1：anodising: poor current sharing between parallel cabinets
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-1252-1368.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/maint/maint-battery-2642-4734.html
-- title（62）：50 A 600 V SCR phase-control for pack testing: fault checklist
-- description（120）：battery pack testing: 50 A 600 V SCR phase-control for pack testing: fault checklist. 270 A at 300 V DC (100 kW cabinet)
-- h1：50 A 600 V SCR phase-control for pack testing: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2642-4734.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：920；图片：3
-
-## /news/maint/maint-battery-3413-183.html
-- title（54）：100 A 220 V SCR phase-control for station DC panels #5
-- description（149）：station DC panels: 100 A 220 V SCR phase-control for station DC panels #5. 390 A at 300 V DC (150 kW cabinet), sized at 0.1 C equalise, 0.01 C float.
-- h1：100 A 220 V SCR phase-control for station DC panels #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3413-183.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/maint-anodizing-3042-7394.html
-- title（53）：2000 A 24 V SCR phase-control for colour anodising #3
-- description（136）：electrolytic colouring: 2000 A 24 V SCR phase-control for colour anodising #3. 530 A at 18 V DC (10 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：2000 A 24 V SCR phase-control for colour anodising #3
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3042-7394.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：915；图片：3
-
-## /news/maint/maint-pcb-1634-6591.html
-- title（62）：PCB plating: cabinet over-temperature or high water (retrofit)
-- description（150）：PCB copper plating — cabinet over-temperature or high water temperature (legacy rectifier retrofit): 4,300 A at 18 V (100 kW single cabinet) for a 121
-- h1：PCB plating: cabinet over-temperature or high water (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1634-6591.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：954；图片：3
-
-## /news/maint/maint-h2-2953-459.html
-- title（60）：3000 A 100 V IGBT water-cooled for hydrogen: fault checklist
-- description（125）：hydrogen electrolysis: 3000 A 100 V IGBT water-cooled for hydrogen: fault checklist. 12,000 A at 300 V DC (1000 kW x 4 units)
-- h1：3000 A 100 V IGBT water-cooled for hydrogen: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-2953-459.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：904；图片：3
-
-## /news/maint/maint-cu-1467-5106.html
-- title（60）：Cu/Zn electrowinning: thyristor failure and blown (retrofit)
-- description（150）：copper and zinc electrowinning — thyristor failure and blown fuses (legacy rectifier retrofit): 21,700 A at 200 V (1000 kW × 5 cabinets (5,000 kW in t
-- h1：Cu/Zn electrowinning: thyristor failure and blown (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1467-5106.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：935；图片：3
-
-## /news/maint/page-8.html
-- title（48）：Fault &amp; Maintenance - page 8 - Nenghua Power
-- description（161）：Fault &amp; Maintenance by industry, with parameter tables and acceptance criteria. Page 8, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault &amp; Maintenance — page 8
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-8.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2316；图片：3
-
-## /news/maint/maint-anodizing-3014-6903.html
-- title（56）：3000 A 20 V IGBT water-cooled for electrolytic colouring
-- description（141）：electrolytic colouring: 3000 A 20 V IGBT water-cooled for electrolytic colouring. 1,400 A at 18 V DC (30 kW cabinet), sized at 0.2–1.0 A/dm².
-- h1：3000 A 20 V IGBT water-cooled for electrolytic colouring
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-anodizing-3014-6903.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/maint/maint-h2-1552-7078.html
-- title（61）：H2 electrolysis: low DC voltage with rising ripple (retrofit)
-- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in t
-- h1：H2 electrolysis: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1552-7078.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：956；图片：3
-
-## /news/maint/maint-plating-2132-8871.html
-- title（54）：500 A 12 V pulse for hardware plating: fault checklist
-- description（150）：hardware plating: 500 A 12 V pulse for hardware plating: fault checklist. 2,200 A at 12 V DC (30 kW cabinet), sized at 2–6 A/dm² nickel, 30–60 A/dm² c
-- h1：500 A 12 V pulse for hardware plating: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2132-8871.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
-
-## /news/maint/maint-ec-2534-3987.html
-- title（61）：1000 A 12 V high-frequency switching for electro-oxidation #5
-- description（127）：electro-catalytic oxidation: 1000 A 12 V high-frequency switching for electro-oxidation #5. 5,500 A at 60 V DC (300 kW cabinet)
-- h1：1000 A 12 V high-frequency switching for electro-oxidation #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2534-3987.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：895；图片：3
-
-## /news/maint/maint-ec-2874-2801.html
-- title（58）：500 A 24 V modular for electrocoagulation: fault checklist
-- description（126）：electrocoagulation wastewater: 500 A 24 V modular for electrocoagulation: fault checklist. 5,400 A at 60 V DC (300 kW cabinet)
-- h1：500 A 24 V modular for electrocoagulation: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2874-2801.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：910；图片：3
-
-## /news/maint/maint-cu-1870-6624.html
-- title（62）：Cu/Zn electrowinning: fan noise and dust build-up (multi-tank)
-- description（150）：copper and zinc electrowinning — fan noise and dust build-up (multi-tank parallel line): 53,600 A at 200 V (1000 kW × 11 cabinets (11,000 kW in total)
-- h1：Cu/Zn electrowinning: fan noise and dust build-up (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1870-6624.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：940；图片：3
-
-## /news/maint/maint-ec-2533-7267.html
-- title（58）：1000 A 12 V modular for electro-oxidation: fault checklist
-- description（124）：electro-catalytic oxidation: 1000 A 12 V modular for electro-oxidation: fault checklist. 5,400 A at 60 V DC (300 kW cabinet)
-- h1：1000 A 12 V modular for electro-oxidation: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-2533-7267.html
+## /news/buying/buying-battery-4356-7665.html
+- title（53）：380 V 500 A thyristor rectifier for charging stations
+- description（114）：380 V 500 A thyristor rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 500 A thyristor rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4356-7665.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
+
+## /news/buying/buying-h2-4920-7942.html
+- title（59）：60 V 5,000 A water-cooled rectifier for hydrogen production
+- description（120）：60 V 5,000 A water-cooled rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 5,000 A water-cooled rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4920-7942.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：890；图片：3
 
-## /news/maint/maint-cu-3134-7314.html
-- title（60）：15000 A 350 V IGBT water-cooled for zinc EW: fault checklist
-- description（123）：zinc electrowinning: 15000 A 350 V IGBT water-cooled for zinc EW: fault checklist. 44,100 A at 200 V DC (1000 kW x 9 units)
-- h1：15000 A 350 V IGBT water-cooled for zinc EW: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3134-7314.html
+## /news/buying/buying-battery-4526-4471.html
+- title（58）：110 V 1,000 A high-power rectifier for rare earth smelting
+- description（119）：110 V 1,000 A high-power rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 1,000 A high-power rectifier for rare earth smelting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4526-4471.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
+- 词数：888；图片：3
 
-## /news/maint/maint-pcb-2009-4159.html
-- title（54）：500 A 12 V high-frequency switching for PCB plating #5
-- description（150）：PCB plating: 500 A 12 V high-frequency switching for PCB plating #5. 1,000 A at 18 V DC (20 kW cabinet), sized at 2–5 A/dm² surface, 1–2 A/dm² in hole
-- h1：500 A 12 V high-frequency switching for PCB plating #5
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-2009-4159.html
+## /news/buying/buying-battery-5945-2979.html
+- title（49）：380 V 20 A pulsed rectifier for induction heating
+- description（110）：380 V 20 A pulsed rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 20 A pulsed rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5945-2979.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：925；图片：3
+- 词数：906；图片：3
 
-## /news/maint/maint-h2-1102-7257.html
-- title（50）：H2 electrolysis: low DC voltage with rising ripple
-- description（150）：water electrolysis for hydrogen — low DC voltage with rising ripple: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.
-- h1：H2 electrolysis: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1102-7257.html
+## /news/buying/buying-pcb-5390-8969.html
+- title（49）：24 V 30 A modular rectifier for PCB manufacturing
+- description（110）：24 V 30 A modular rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 30 A modular rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5390-8969.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-plating-4626-9238.html
+- title（41）：36 V 300 A smart rectifier for laboratory
+- description（102）：36 V 300 A smart rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 300 A smart rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4626-9238.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-battery-4729-5059.html
+- title（49）：220 V 300 A smart rectifier for charging stations
+- description（110）：220 V 300 A smart rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 300 A smart rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4729-5059.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-battery-4662-553.html
+- title（42）：60 V 50 A smart rectifier for rail transit
+- description（103）：60 V 50 A smart rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 50 A smart rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4662-553.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
+## /news/buying/buying-battery-6474-6244.html
+- title（48）：72 V 150 A battery charger for electric vehicles
+- description（109）：72 V 150 A battery charger for electric vehicles: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 150 A battery charger for electric vehicles
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6474-6244.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：859；图片：3
+
+## /news/buying/buying-ec-4549-5675.html
+- title（58）：110 V 3,000 A high-power rectifier for cathodic protection
+- description（119）：110 V 3,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 3,000 A high-power rectifier for cathodic protection
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4549-5675.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-anodizing-1204-6898.html
+- title（62）：anodising rectifier: technical agreement essentials (retrofit)
+- description（150）：aluminium anodising — technical agreement essentials (legacy rectifier retrofit): 750 A at 18 V (15 kW single cabinet) for a 498 dm² load at 1.5, with
+- h1：anodising rectifier: technical agreement essentials (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1204-6898.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：922；图片：3
 
-## /news/maint/maint-plating-3856-7924.html
-- title（53）：5000 A 20 V SCR phase-control for foil etching: fault
-- description（125）：aluminium foil etching: 5000 A 20 V SCR phase-control for foil etching: fault checklist. 32,400 A at 12 V DC (500 kW cabinet)
-- h1：5000 A 20 V SCR phase-control for foil etching: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3856-7924.html
+## /news/buying/buying-plating-5635-7869.html
+- title（50）：48 V 300 A stabilised rectifier for electroplating
+- description（111）：48 V 300 A stabilised rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 300 A stabilised rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5635-7869.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：914；图片：3
+- 词数：870；图片：3
 
-## /news/maint/maint-plating-3272-2243.html
-- title（62）：3000 A 15 V SCR phase-control for hard chrome: fault checklist
-- description（122）：hard chrome plating: 3000 A 15 V SCR phase-control for hard chrome: fault checklist. 70,400 A at 12 V DC (1000 kW cabinet)
-- h1：3000 A 15 V SCR phase-control for hard chrome: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3272-2243.html
+## /news/buying/page-8.html
+- title（38）：Buying Guides - page 8 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 8, newest first. 1119 articles with parameter tables, worked examples and accep
+- h1：Buying Guides — page 8
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-8.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1440；图片：3
+
+## /news/buying/buying-ec-6916-9784.html
+- title（48）：220 V 50 A DC rectifier for wastewater treatment
+- description（109）：220 V 50 A DC rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 50 A DC rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6916-9784.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- 词数：858；图片：3
 
-## /news/maint/maint-plating-1606-451.html
-- title（62）：plating: current display disagrees with measurement (retrofit)
-- description（150）：hardware electroplating — current display disagrees with measurement (legacy rectifier retrofit): 2,700 A at 12 V (30 kW single cabinet) for a 682 dm²
-- h1：plating: current display disagrees with measurement (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1606-451.html
+## /news/buying/buying-cu-4016-1613.html
+- title（52）：36 V 200 A high-frequency rectifier for electrolysis
+- description（113）：36 V 200 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 200 A high-frequency rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4016-1613.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：933；图片：3
+- 词数：855；图片：3
 
-## /news/maint/maint-battery-3606-3288.html
-- title（47）：8000 A 36 V IGBT water-cooled for rare-earth EW
-- description（136）：rare-earth electrolysis: 8000 A 36 V IGBT water-cooled for rare-earth EW. 200 A at 300 V DC (75 kW cabinet), sized at 20–60 kA per cell.
-- h1：8000 A 36 V IGBT water-cooled for rare-earth EW
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-3606-3288.html
+## /news/buying/buying-plating-5212-9773.html
+- title（60）：36 V 150 A three-phase rectifier for metal surface finishing
+- description（121）：36 V 150 A three-phase rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 150 A three-phase rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5212-9773.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-battery-4186-1052.html
+- title（48）：12 V 500 A thyristor rectifier for machine tools
+- description（109）：12 V 500 A thyristor rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 500 A thyristor rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4186-1052.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-ec-6177-2456.html
+- title（59）：6 V 3,000 A plating rectifier for electrochemical synthesis
+- description（120）：6 V 3,000 A plating rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 3,000 A plating rectifier for electrochemical synthesis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6177-2456.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-pcb-4068-5541.html
+- title（56）：72 V 20 A high-frequency rectifier for PCB manufacturing
+- description（117）：72 V 20 A high-frequency rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 20 A high-frequency rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-4068-5541.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：877；图片：3
+
+## /news/buying/buying-anodizing-4121-4771.html
+- title（49）：220 V 30 A high-frequency rectifier for anodising
+- description（110）：220 V 30 A high-frequency rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A high-frequency rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4121-4771.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-battery-6749-8766.html
+- title（50）：2,000 V 30 A high-voltage rectifier for capacitors
+- description（111）：2,000 V 30 A high-voltage rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：2,000 V 30 A high-voltage rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6749-8766.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：859；图片：3
+
+## /news/buying/buying-anodizing-1054-4193.html
+- title（51）：anodising rectifier: technical agreement essentials
+- description（150）：aluminium anodising — technical agreement essentials: 3,400 A at 18 V (75 kW single cabinet) for a 2298 dm² load at 1.5, with process window, settings
+- h1：anodising rectifier: technical agreement essentials
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1054-4193.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
+
+## /news/buying/buying-battery-5938-2311.html
+- title（46）：220 V 150 A pulsed rectifier for machine tools
+- description（107）：220 V 150 A pulsed rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 150 A pulsed rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5938-2311.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：898；图片：3
+
+## /news/buying/buying-h2-1164-141.html
+- title（60）：H2 electrolysis rectifier: acceptance and burn-in (retrofit)
+- description（150）：water electrolysis for hydrogen — acceptance and burn-in testing (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in tota
+- h1：H2 electrolysis rectifier: acceptance and burn-in (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1164-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：936；图片：3
+
+## /news/buying/buying-battery-4202-7766.html
+- title（50）：24 V 150 A thyristor rectifier for electrodialysis
+- description（111）：24 V 150 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A thyristor rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4202-7766.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
+## /news/buying/buying-cu-5447-4768.html
+- title（45）：48 V 300 A modular rectifier for electrolysis
+- description（106）：48 V 300 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 300 A modular rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5447-4768.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
+## /news/buying/buying-battery-5872-891.html
+- title（45）：60 V 300 A pulsed rectifier for cable testing
+- description（106）：60 V 300 A pulsed rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 300 A pulsed rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5872-891.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-battery-4844-9469.html
+- title（54）：24 V 2,000 A water-cooled rectifier for heat treatment
+- description（115）：24 V 2,000 A water-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 2,000 A water-cooled rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4844-9469.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：881；图片：3
+
+## /news/buying/buying-battery-6632-5713.html
+- title（49）：800V 50A high-voltage rectifier for electrostatic
+- description（124）：800V 50A high-voltage rectifier for electrostatic precipitation: process window, cable and busbar sizing, acceptance checks.
+- h1：800V 50A high-voltage rectifier for electrostatic
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6632-5713.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
+## /news/buying/buying-plating-4866-5700.html
+- title（53）：36 V 1,500 A water-cooled rectifier for metal surface
+- description（124）：36 V 1,500 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 1,500 A water-cooled rectifier for metal surface
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4866-5700.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：887；图片：3
+
+## /news/buying/buying-pcb-1039-4193.html
+- title（53）：PCB plating rectifier: technical agreement essentials
+- description（149）：PCB copper plating — technical agreement essentials: 3,600 A at 18 V (75 kW single cabinet) for a 1043 dm² load at 3.5, with process window, settings
+- h1：PCB plating rectifier: technical agreement essentials
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1039-4193.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
+
+## /news/buying/buying-plating-4403-703.html
+- title（61）：36 V 5,000 A high-power rectifier for metal surface finishing
+- description（122）：36 V 5,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 5,000 A high-power rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4403-703.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-battery-5383-8027.html
+- title（46）：12 V 500 A modular rectifier for photovoltaics
+- description（107）：12 V 500 A modular rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 500 A modular rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5383-8027.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：860；图片：3
+
+## /news/buying/buying-battery-4157-8574.html
+- title（55）：380 V 500 A high-frequency rectifier for heat treatment
+- description（116）：380 V 500 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 500 A high-frequency rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4157-8574.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：881；图片：3
+
+## /news/buying/buying-battery-5812-9705.html
+- title（45）：36 V 50 A pulsed rectifier for heat treatment
+- description（106）：36 V 50 A pulsed rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 50 A pulsed rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5812-9705.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：901；图片：3
+
+## /news/buying/buying-battery-4875-5167.html
+- title（52）：48 V 500 A water-cooled rectifier for heat treatment
+- description（113）：48 V 500 A water-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A water-cooled rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4875-5167.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-battery-4008-1098.html
+- title（54）：36 V 100 A high-frequency rectifier for heat treatment
+- description（115）：36 V 100 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 100 A high-frequency rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4008-1098.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-6139-998.html
+- title（59）：72 V 5,000 A electrolysis rectifier for rare earth smelting
+- description（120）：72 V 5,000 A electrolysis rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 5,000 A electrolysis rectifier for rare earth smelting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6139-998.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：866；图片：3
+
+## /news/buying/buying-anodizing-4548-1803.html
+- title（48）：110 V 3,000 A high-power rectifier for anodising
+- description（109）：110 V 3,000 A high-power rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 3,000 A high-power rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4548-1803.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：859；图片：3
+
+## /news/buying/buying-anodizing-4203-2881.html
+- title（44）：24 V 200 A thyristor rectifier for anodising
+- description（105）：24 V 200 A thyristor rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 200 A thyristor rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4203-2881.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-battery-5473-1952.html
+- title（50）：60 V 500 A modular rectifier for induction heating
+- description（111）：60 V 500 A modular rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 500 A modular rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5473-1952.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
+
+## /news/buying/buying-ec-5194-6336.html
+- title（57）：24 V 200 A three-phase rectifier for wastewater treatment
+- description（118）：24 V 200 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 200 A three-phase rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5194-6336.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/buying/buying-anodizing-6300-4488.html
+- title（44）：60 V 3,000 A plating rectifier for anodising
+- description（105）：60 V 3,000 A plating rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 3,000 A plating rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-6300-4488.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：849；图片：3
+
+## /news/buying/buying-battery-4654-8005.html
+- title（48）：48 V 500 A smart rectifier for charging stations
+- description（109）：48 V 500 A smart rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A smart rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4654-8005.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：872；图片：3
+
+## /news/buying/buying-pcb-6943-9719.html
+- title（45）：380 V 50 A DC rectifier for PCB manufacturing
+- description（106）：380 V 50 A DC rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A DC rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-6943-9719.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-cu-4134-8552.html
+- title（53）：220 V 200 A high-frequency rectifier for electrolysis
+- description（114）：220 V 200 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 200 A high-frequency rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4134-8552.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-plating-5287-2417.html
+- title（51）：72 V 150 A three-phase rectifier for electroplating
+- description（112）：72 V 150 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 150 A three-phase rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5287-2417.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：877；图片：3
+
+## /news/buying/buying-battery-5578-7254.html
+- title（53）：12 V 500 A stabilised rectifier for induction heating
+- description（114）：12 V 500 A stabilised rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 500 A stabilised rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5578-7254.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/buying-battery-6307-3038.html
+- title（56）：72 V 500 A plating rectifier for electrophoretic coating
+- description（117）：72 V 500 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 500 A plating rectifier for electrophoretic coating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6307-3038.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
+## /news/buying/buying-battery-5178-6804.html
+- title（47）：12 V 500 A three-phase rectifier for capacitors
+- description（108）：12 V 500 A three-phase rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 500 A three-phase rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5178-6804.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-battery-4971-9830.html
+- title（50）：12 V 150 A air-cooled rectifier for heat treatment
+- description（111）：12 V 150 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 150 A air-cooled rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4971-9830.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-battery-4341-6108.html
+- title（48）：380 V 50 A thyristor rectifier for cable testing
+- description（109）：380 V 50 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A thyristor rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4341-6108.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-chlor-6274-1582.html
+- title（47）：48 V 1,500 A plating rectifier for chlor-alkali
+- description（108）：48 V 1,500 A plating rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 1,500 A plating rectifier for chlor-alkali
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-6274-1582.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-pcb-1344-6079.html
+- title（58）：PCB plating rectifier: acceptance and burn-in (multi-tank)
+- description（150）：PCB copper plating — acceptance and burn-in testing (multi-tank parallel line): 4,900 A at 18 V (100 kW single cabinet) for a 1408 dm² load at 3.5, wi
+- h1：PCB plating rectifier: acceptance and burn-in (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1344-6079.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：926；图片：3
 
-## /news/maint/maint-alu-1417-7078.html
-- title（57）：Al smelting: low DC voltage with rising ripple (retrofit)
-- description（150）：aluminium smelting — low DC voltage with rising ripple (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for
-- h1：Al smelting: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1417-7078.html
+## /news/buying/buying-battery-6475-5863.html
+- title（48）：72 V 150 A battery charger for battery formation
+- description（109）：72 V 150 A battery charger for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 150 A battery charger for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6475-5863.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：943；图片：3
+- 词数：891；图片：3
 
-## /news/maint/maint-ec-3879-5928.html
-- title（58）：80 A 36 V modular for cathodic protection: fault checklist
-- description（150）：cathodic protection: 80 A 36 V modular for cathodic protection: fault checklist. 110 A at 60 V DC (10 kW cabinet), sized at 0.5–2 mA/cm² protection cu
-- h1：80 A 36 V modular for cathodic protection: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3879-5928.html
+## /news/buying/buying-battery-4097-6094.html
+- title（50）：110 V 50 A high-frequency rectifier for capacitors
+- description（111）：110 V 50 A high-frequency rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 50 A high-frequency rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4097-6094.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
+- 词数：868；图片：3
 
-## /news/maint/maint-cu-3142-8841.html
-- title（60）：12000 A 400 V SCR phase-control for zinc EW: fault checklist
-- description（124）：zinc electrowinning: 12000 A 400 V SCR phase-control for zinc EW: fault checklist. 69,300 A at 200 V DC (1000 kW x 14 units)
-- h1：12000 A 400 V SCR phase-control for zinc EW: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-3142-8841.html
+## /news/buying/buying-battery-6436-2716.html
+- title（47）：60 V 20 A battery charger for battery formation
+- description（108）：60 V 20 A battery charger for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 20 A battery charger for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6436-2716.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：907；图片：3
+- 词数：879；图片：3
 
-## /news/maint/maint-cu-1850-1281.html
-- title（59）：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
-- description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature (multi-tank parallel line): 59,800 A at 200 V (1000 kW × 12 cabine
-- h1：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1850-1281.html
+## /news/buying/buying-plating-5163-3014.html
+- title（59）：12 V 30 A three-phase rectifier for metal surface finishing
+- description（120）：12 V 30 A three-phase rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 30 A three-phase rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5163-3014.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
+- 词数：882；图片：3
 
-## /news/maint/maint-foil-1770-7078.html
-- title（57）：copper foil: low DC voltage with rising ripple (retrofit)
-- description（150）：copper foil electrodeposition — low DC voltage with rising ripple (legacy rectifier retrofit): 23,600 A at 6 V (150 kW single cabinet) for a 590 dm² l
-- h1：copper foil: low DC voltage with rising ripple (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1770-7078.html
+## /news/buying/buying-plating-4183-9480.html
+- title（45）：12 V 300 A thyristor rectifier for laboratory
+- description（106）：12 V 300 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 300 A thyristor rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4183-9480.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
+- 词数：870；图片：3
 
-## /news/maint/maint-plating-1177-6674.html
-- title（45）：plating: low power factor and harmonic limits
-- description（150）：hardware electroplating — low power factor and harmonic limits: 9,800 A at 12 V (150 kW single cabinet) for a 2449 dm² load at 4.0, with process windo
-- h1：plating: low power factor and harmonic limits
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-1177-6674.html
+## /news/buying/buying-battery-6390-6287.html
+- title（44）：24 V 30 A battery charger for energy storage
+- description（105）：24 V 30 A battery charger for energy storage: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 30 A battery charger for energy storage
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6390-6287.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：928；图片：3
+- 词数：878；图片：3
 
-## /news/maint/maint-h2-1566-7921.html
-- title（56）：H2 electrolysis: poor current sharing between (retrofit)
-- description（150）：water electrolysis for hydrogen — poor current sharing between parallel cabinets (legacy rectifier retrofit): 6,000 A at 300 V (1000 kW × 2 cabinets (
-- h1：H2 electrolysis: poor current sharing between (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1566-7921.html
+## /news/buying/buying-anodizing-6170-3569.html
+- title（61）：6 V 1,000 A plating rectifier for aluminium profile anodising
+- description（122）：6 V 1,000 A plating rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 1,000 A plating rectifier for aluminium profile anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-6170-3569.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：946；图片：3
+- 词数：847；图片：3
 
-## /news/maint/maint-chlor-1888-6171.html
-- title（55）：chlor-alkali: poor current sharing between (multi-tank)
-- description（150）：chlor-alkali electrolysis — poor current sharing between parallel cabinets (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 k
-- h1：chlor-alkali: poor current sharing between (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1888-6171.html
+## /news/buying/buying-ec-4688-4667.html
+- title（51）：72 V 200 A smart rectifier for wastewater treatment
+- description（112）：72 V 200 A smart rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 200 A smart rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4688-4667.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：918；图片：3
+- 词数：880；图片：3
 
-## /news/maint/maint-plating-3076-8540.html
-- title（61）：1000 A 12 V pulse for electrolytic stripping: fault checklist
-- description（121）：electrolytic stripping: 1000 A 12 V pulse for electrolytic stripping: fault checklist. 1,200 A at 12 V DC (15 kW cabinet)
-- h1：1000 A 12 V pulse for electrolytic stripping: fault checklist
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-plating-3076-8540.html
+## /news/buying/buying-battery-6187-7133.html
+- title（58）：12 V 1,000 A plating rectifier for electrophoretic coating
+- description（119）：12 V 1,000 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 1,000 A plating rectifier for electrophoretic coating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6187-7133.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/page-16.html
+- title（39）：Buying Guides - page 16 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 16, newest first. 1119 articles with parameter tables, worked examples and acce
+- h1：Buying Guides — page 16
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-16.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1443；图片：3
+
+## /news/buying/buying-ec-6236-2249.html
+- title（54）：24 V 2,000 A plating rectifier for cathodic protection
+- description（115）：24 V 2,000 A plating rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 2,000 A plating rectifier for cathodic protection
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6236-2249.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-ec-4439-2947.html
+- title（53）：48 V 5,000 A high-power rectifier for electrochemical
+- description（124）：48 V 5,000 A high-power rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 5,000 A high-power rectifier for electrochemical
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4439-2947.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
+## /news/buying/page-25.html
+- title（39）：Buying Guides - page 25 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 25, newest first. 1119 articles with parameter tables, worked examples and acce
+- h1：Buying Guides — page 25
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-25.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1453；图片：3
+
+## /news/buying/buying-ec-6676-1720.html
+- title（60）：1,200 V 20 A high-voltage rectifier for wastewater treatment
+- description（121）：1,200 V 20 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200 V 20 A high-voltage rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6676-1720.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-battery-5629-6544.html
+- title（48）：48 V 50 A stabilised rectifier for cable testing
+- description（109）：48 V 50 A stabilised rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 50 A stabilised rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5629-6544.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/buying-battery-5183-501.html
+- title（49）：24 V 20 A three-phase rectifier for photovoltaics
+- description（110）：24 V 20 A three-phase rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 20 A three-phase rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5183-501.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：852；图片：3
+
+## /news/buying/buying-plating-4453-9971.html
+- title（61）：60 V 2,000 A high-power rectifier for metal surface finishing
+- description（122）：60 V 2,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 2,000 A high-power rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4453-9971.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/page-19.html
+- title（39）：Buying Guides - page 19 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 19, newest first. 1119 articles with parameter tables, worked examples and acce
+- h1：Buying Guides — page 19
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-19.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1442；图片：3
+
+## /news/buying/buying-plating-1034-3881.html
+- title（46）：plating rectifier: spares and service response
+- description（150）：hardware electroplating — spares and service response: 390 A at 12 V (5 kW single cabinet) for a 98 dm² load at 4.0, with process window, settings and
+- h1：plating rectifier: spares and service response
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1034-3881.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/buying/buying-battery-6859-5310.html
+- title（41）：60 V 300 A DC rectifier for photovoltaics
+- description（102）：60 V 300 A DC rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 300 A DC rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6859-5310.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/buying/buying-anodizing-1214-6490.html
+- title（59）：anodising rectifier: spares and service response (retrofit)
+- description（149）：aluminium anodising — spares and service response (legacy rectifier retrofit): 1,300 A at 18 V (30 kW single cabinet) for a 868 dm² load at 1.5, with
+- h1：anodising rectifier: spares and service response (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1214-6490.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：940；图片：3
+
+## /news/buying/buying-battery-4095-1432.html
+- title（55）：110 V 30 A high-frequency rectifier for electrodialysis
+- description（116）：110 V 30 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A high-frequency rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4095-1432.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-4669-8722.html
+- title（45）：60 V 150 A smart rectifier for heat treatment
+- description（106）：60 V 150 A smart rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 150 A smart rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4669-8722.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-ec-1369-4665.html
+- title（62）：electrocoagulation rectifier: technical agreement (multi-tank)
+- description（150）：electrochemical water treatment — technical agreement essentials (multi-tank parallel line): 7,900 A at 60 V (500 kW single cabinet) for a 3953 dm² lo
+- h1：electrocoagulation rectifier: technical agreement (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1369-4665.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：915；图片：3
+
+## /news/buying/buying-battery-4531-9294.html
+- title（57）：110 V 1,500 A high-power rectifier for continuous casting
+- description（118）：110 V 1,500 A high-power rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 1,500 A high-power rectifier for continuous casting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4531-9294.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：895；图片：3
+
+## /news/buying/buying-battery-3987-6973.html
+- title（52）：24 V 30 A high-frequency rectifier for cable testing
+- description（113）：24 V 30 A high-frequency rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 30 A high-frequency rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-3987-6973.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
+## /news/buying/buying-cu-6210-6917.html
+- title（55）：15 V 2,000 A electrolysis rectifier for electrolysis #2
+- description（116）：15 V 2,000 A electrolysis rectifier for electrolysis #2: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 2,000 A electrolysis rectifier for electrolysis #2
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6210-6917.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-anodizing-4279-6704.html
+- title（44）：72 V 100 A thyristor rectifier for anodising
+- description（105）：72 V 100 A thyristor rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 100 A thyristor rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4279-6704.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：856；图片：3
+
+## /news/buying/buying-h2-1014-7012.html
+- title（57）：H2 electrolysis rectifier: acceptance and burn-in testing
+- description（149）：water electrolysis for hydrogen — acceptance and burn-in testing: 6,000 A at 300 V (1000 kW × 2 cabinets (2,000 kW in total)) for a 1 m² load at 6.0,
+- h1：H2 electrolysis rectifier: acceptance and burn-in testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1014-7012.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：919；图片：3
+
+## /news/buying/page-9.html
+- title（38）：Buying Guides - page 9 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 9, newest first. 1119 articles with parameter tables, worked examples and accep
+- h1：Buying Guides — page 9
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-9.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1422；图片：3
+
+## /news/buying/buying-cu-4876-10.html
+- title（50）：48 V 500 A water-cooled rectifier for electrolysis
+- description（111）：48 V 500 A water-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A water-cooled rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4876-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-plating-4742-1384.html
+- title（54）：380 V 50 A smart rectifier for metal surface finishing
+- description（115）：380 V 50 A smart rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A smart rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4742-1384.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：851；图片：3
+
+## /news/buying/buying-battery-3989-394.html
+- title（51）：24 V 30 A high-frequency rectifier for rail transit
+- description（112）：24 V 30 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 30 A high-frequency rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-3989-394.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/buying/buying-plating-4099-6766.html
+- title（54）：110 V 100 A high-frequency rectifier for metal surface
+- description（125）：110 V 100 A high-frequency rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 100 A high-frequency rectifier for metal surface
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4099-6766.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-5667-1965.html
+- title（44）：72 V 50 A stabilised rectifier for DC panels
+- description（105）：72 V 50 A stabilised rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 50 A stabilised rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5667-1965.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-cu-5103-4616.html
+- title（49）：110 V 200 A air-cooled rectifier for electrolysis
+- description（110）：110 V 200 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 200 A air-cooled rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5103-4616.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-plating-5781-7427.html
+- title（46）：12 V 300 A pulsed rectifier for electroplating
+- description（107）：12 V 300 A pulsed rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 300 A pulsed rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5781-7427.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/buying/buying-battery-4382-7409.html
+- title（52）：24 V 5,000 A high-power rectifier for graphitisation
+- description（113）：24 V 5,000 A high-power rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 5,000 A high-power rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4382-7409.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：871；图片：3
+
+## /news/buying/buying-cu-6914-2665.html
+- title（50）：220 V 30 A electrolysis rectifier for electrolysis
+- description（111）：220 V 30 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6914-2665.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：883；图片：3
+
+## /news/buying/buying-battery-5111-4168.html
+- title（49）：110 V 500 A air-cooled rectifier for rail transit
+- description（110）：110 V 500 A air-cooled rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 500 A air-cooled rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5111-4168.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-battery-4656-1369.html
+- title（46）：48 V 500 A smart rectifier for electrodialysis
+- description（107）：48 V 500 A smart rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A smart rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4656-1369.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-ec-1069-4193.html
+- title（60）：electrocoagulation rectifier: technical agreement essentials
+- description（150）：electrochemical water treatment — technical agreement essentials: 1,300 A at 60 V (100 kW single cabinet) for a 653 dm² load at 20.0, with process win
+- h1：electrocoagulation rectifier: technical agreement essentials
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1069-4193.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/buying/buying-battery-4676-5447.html
+- title（47）：72 V 20 A smart rectifier for induction heating
+- description（108）：72 V 20 A smart rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 20 A smart rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4676-5447.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-ec-6687-7886.html
+- title（53）：1,200V 30A high-voltage rectifier for electrochemical
+- description（124）：1,200V 30A high-voltage rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200V 30A high-voltage rectifier for electrochemical
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6687-7886.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：856；图片：3
+
+## /news/buying/buying-battery-4070-1718.html
+- title（51）：72 V 30 A high-frequency rectifier for rail transit
+- description（112）：72 V 30 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 30 A high-frequency rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4070-1718.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-plating-6003-3718.html
+- title（53）：15 V 1,500 A electrolysis rectifier for metal surface
+- description（124）：15 V 1,500 A electrolysis rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 1,500 A electrolysis rectifier for metal surface
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6003-3718.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-battery-4281-1730.html
+- title（49）：72 V 200 A thyristor rectifier for heat treatment
+- description（110）：72 V 200 A thyristor rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 200 A thyristor rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4281-1730.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：889；图片：3
+
+## /news/buying/buying-battery-6460-6874.html
+- title（39）：72 V 20 A battery charger for DC panels
+- description（100）：72 V 20 A battery charger for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 20 A battery charger for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6460-6874.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-cu-5705-8557.html
+- title（48）：220 V 20 A stabilised rectifier for electrolysis
+- description（109）：220 V 20 A stabilised rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 20 A stabilised rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5705-8557.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-battery-5080-6095.html
+- title（49）：72 V 300 A air-cooled rectifier for machine tools
+- description（110）：72 V 300 A air-cooled rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 300 A air-cooled rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5080-6095.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：886；图片：3
 
+## /news/buying/buying-battery-3988-5741.html
+- title（48）：24 V 30 A high-frequency rectifier for DC panels
+- description（109）：24 V 30 A high-frequency rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 30 A high-frequency rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-3988-5741.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+## /news/buying/buying-battery-6427-7993.html
+- title（48）：48 V 200 A battery charger for charging stations
+- description（109）：48 V 200 A battery charger for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 200 A battery charger for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6427-7993.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/buying/buying-battery-6145-1779.html
+- title（62）：110 V 800 A electrolysis rectifier for electrophoretic coating
+- description（123）：110 V 800 A electrolysis rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 800 A electrolysis rectifier for electrophoretic coating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6145-1779.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
+## /news/buying/buying-battery-5057-9863.html
+- title（49）：60 V 300 A air-cooled rectifier for cable testing
+- description（110）：60 V 300 A air-cooled rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 300 A air-cooled rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5057-9863.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-4118-4771.html
+- title（54）：220 V 30 A high-frequency rectifier for heat treatment
+- description（115）：220 V 30 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A high-frequency rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4118-4771.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：897；图片：3
+
+## /news/buying/buying-battery-5338-9942.html
+- title（49）：380 V 20 A three-phase rectifier for rail transit
+- description（110）：380 V 20 A three-phase rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 20 A three-phase rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5338-9942.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-battery-4148-2388.html
+- title（56）：380 V 100 A high-frequency rectifier for electrodialysis
+- description（117）：380 V 100 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 100 A high-frequency rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4148-2388.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/buying/buying-battery-6529-4121.html
+- title（48）：220 V 50 A battery charger for electric vehicles
+- description（109）：220 V 50 A battery charger for electric vehicles: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 50 A battery charger for electric vehicles
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6529-4121.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-plating-4976-2008.html
+- title（59）：12 V 300 A air-cooled rectifier for metal surface finishing
+- description（120）：12 V 300 A air-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 300 A air-cooled rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4976-2008.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：877；图片：3
+
+## /news/buying/buying-battery-3982-9368.html
+- title（56）：24 V 20 A high-frequency rectifier for battery formation
+- description（117）：24 V 20 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 20 A high-frequency rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-3982-9368.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：903；图片：3
+
+## /news/buying/buying-h2-1009-4193.html
+- title（57）：H2 electrolysis rectifier: technical agreement essentials
+- description（150）：water electrolysis for hydrogen — technical agreement essentials: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 6.0,
+- h1：H2 electrolysis rectifier: technical agreement essentials
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1009-4193.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：912；图片：3
+
+## /news/buying/buying-battery-6345-6690.html
+- title（50）：110 V 1,000 A plating rectifier for heat treatment
+- description（111）：110 V 1,000 A plating rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 1,000 A plating rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6345-6690.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：892；图片：3
+
+## /news/buying/buying-anodizing-4649-9855.html
+- title（40）：48 V 200 A smart rectifier for anodising
+- description（101）：48 V 200 A smart rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 200 A smart rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4649-9855.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-battery-6878-1640.html
+- title（62）：72 V 150 A DC rectifier for DC panels - Rectifier Power Supply
+- description（98）：72 V 150 A DC rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 150 A DC rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6878-1640.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/buying-plating-6561-9199.html
+- title（48）：600 V 10 A high-voltage rectifier for laboratory
+- description（109）：600 V 10 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：600 V 10 A high-voltage rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6561-9199.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-4834-823.html
+- title（56）：24 V 800 A water-cooled rectifier for continuous casting
+- description（117）：24 V 800 A water-cooled rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 800 A water-cooled rectifier for continuous casting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4834-823.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
+
+## /news/buying/buying-battery-5090-7225.html
+- title（50）：110 V 50 A air-cooled rectifier for heat treatment
+- description（111）：110 V 50 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 50 A air-cooled rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5090-7225.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
+## /news/buying/buying-battery-6478-7924.html
+- title（44）：72 V 200 A battery charger for photovoltaics
+- description（105）：72 V 200 A battery charger for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 200 A battery charger for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6478-7924.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：845；图片：3
+
+## /news/buying/buying-pcb-5445-7026.html
+- title（50）：48 V 200 A modular rectifier for PCB manufacturing
+- description（111）：48 V 200 A modular rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 200 A modular rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5445-7026.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/buying/buying-chlor-4843-9469.html
+- title（52）：24 V 2,000 A water-cooled rectifier for chlor-alkali
+- description（113）：24 V 2,000 A water-cooled rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 2,000 A water-cooled rectifier for chlor-alkali
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-4843-9469.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/buying/buying-battery-6882-3119.html
+- title（41）：72 V 300 A DC rectifier for photovoltaics
+- description（102）：72 V 300 A DC rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 300 A DC rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6882-3119.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-plating-6060-386.html
+- title（53）：36 V 3,000 A electrolysis rectifier for metal surface
+- description（124）：36 V 3,000 A electrolysis rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 3,000 A electrolysis rectifier for metal surface
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6060-386.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/buying/buying-ec-6894-6890.html
+- title（48）：110 V 30 A DC rectifier for wastewater treatment
+- description（109）：110 V 30 A DC rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A DC rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6894-6890.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-anodizing-5451-975.html
+- title（42）：48 V 500 A modular rectifier for anodising
+- description（103）：48 V 500 A modular rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A modular rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-5451-975.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-plating-5008-5845.html
+- title（46）：36 V 100 A air-cooled rectifier for laboratory
+- description（107）：36 V 100 A air-cooled rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 100 A air-cooled rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5008-5845.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：844；图片：3
+
+## /news/buying/buying-ec-6142-9675.html
+- title（54）：110 V 500 A electrolysis rectifier for electrochemical
+- description（125）：110 V 500 A electrolysis rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 500 A electrolysis rectifier for electrochemical
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6142-9675.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：841；图片：3
+
+## /news/buying/buying-cu-6007-3718.html
+- title（52）：15 V 1,500 A electrolysis rectifier for electrolysis
+- description（113）：15 V 1,500 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 1,500 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6007-3718.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/buying/buying-battery-4053-2664.html
+- title（57）：60 V 150 A high-frequency rectifier for charging stations
+- description（118）：60 V 150 A high-frequency rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 150 A high-frequency rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4053-2664.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：877；图片：3
+
+## /news/buying/buying-pcb-5411-3606.html
+- title（49）：36 V 20 A modular rectifier for PCB manufacturing
+- description（110）：36 V 20 A modular rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 20 A modular rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5411-3606.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-battery-6192-2852.html
+- title（54）：12 V 2,000 A plating rectifier for rare earth smelting
+- description（115）：12 V 2,000 A plating rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 2,000 A plating rectifier for rare earth smelting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6192-2852.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-battery-1539-6463.html
+- title（51）：battery formation rectifier: acceptance (acid mist)
+- description（150）：battery formation and cycling — acceptance and burn-in testing (humid acid-mist plant): 310 A at 300 V (100 kW single cabinet) for a 69 通道 load at 0.1
+- h1：battery formation rectifier: acceptance (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1539-6463.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/buying/buying-battery-4989-4832.html
+- title（53）：24 V 150 A air-cooled rectifier for charging stations
+- description（114）：24 V 150 A air-cooled rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A air-cooled rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4989-4832.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/buying/buying-battery-6657-6125.html
+- title（58）：1,000V 50A high-voltage rectifier - Rectifier Power Supply
+- description（94）：1,000V 50A high-voltage rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：1,000V 50A high-voltage rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6657-6125.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：849；图片：3
+
+## /news/buying/buying-battery-6028-8669.html
+- title（54）：24 V 1,500 A electrolysis rectifier for heat treatment
+- description（115）：24 V 1,500 A electrolysis rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 1,500 A electrolysis rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6028-8669.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-battery-6201-9211.html
+- title（52）：15 V 500 A plating rectifier for rare earth smelting
+- description（113）：15 V 500 A plating rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 500 A plating rectifier for rare earth smelting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6201-9211.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：887；图片：3
+
+## /news/buying/buying-foil-1559-5975.html
+- title（62）：copper foil rectifier: spares and service response (acid mist)
+- description（150）：copper foil electrodeposition — spares and service response (humid acid-mist plant): 11,300 A at 6 V (75 kW single cabinet) for a 283 dm² load at 40.0
+- h1：copper foil rectifier: spares and service response (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-1559-5975.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：939；图片：3
+
+## /news/buying/buying-battery-4314-7448.html
+- title（49）：220 V 30 A thyristor rectifier for heat treatment
+- description（110）：220 V 30 A thyristor rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A thyristor rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4314-7448.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：877；图片：3
+
+## /news/buying/buying-battery-6513-6879.html
+- title（41）：110 V 150 A battery charger for DC panels
+- description（102）：110 V 150 A battery charger for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 150 A battery charger for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6513-6879.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-battery-4972-6559.html
+- title（45）：12 V 150 A air-cooled rectifier for DC panels
+- description（106）：12 V 150 A air-cooled rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 150 A air-cooled rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4972-6559.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-battery-3969-4053.html
+- title（55）：12 V 150 A high-frequency rectifier for electrodialysis
+- description（116）：12 V 150 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 150 A high-frequency rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-3969-4053.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：887；图片：3
+
+## /news/buying/buying-ec-5391-9420.html
+- title（52）：24 V 50 A modular rectifier for wastewater treatment
+- description（113）：24 V 50 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 50 A modular rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5391-9420.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：856；图片：3
+
+## /news/buying/buying-battery-4668-6613.html
+- title（44）：60 V 150 A smart rectifier for photovoltaics
+- description（105）：60 V 150 A smart rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 150 A smart rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4668-6613.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-plating-1174-6898.html
+- title（60）：plating rectifier: technical agreement essentials (retrofit)
+- description（150）：hardware electroplating — technical agreement essentials (legacy rectifier retrofit): 9,400 A at 12 V (150 kW single cabinet) for a 2338 dm² load at 4
+- h1：plating rectifier: technical agreement essentials (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1174-6898.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：918；图片：3
+
+## /news/buying/buying-plating-4119-4771.html
+- title（54）：220 V 30 A high-frequency rectifier for electroplating
+- description（115）：220 V 30 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A high-frequency rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4119-4771.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
+## /news/buying/buying-h2-6649-5910.html
+- title（59）：1,000 V 30 A high-voltage rectifier for hydrogen production
+- description（120）：1,000 V 30 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：1,000 V 30 A high-voltage rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6649-5910.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-cu-5962-1361.html
+- title（49）：6 V 800 A electrolysis rectifier for electrolysis
+- description（110）：6 V 800 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 800 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5962-1361.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
+
+## /news/buying/buying-alu-1114-6898.html
+- title（53）：Al smelting rectifier: technical agreement (retrofit)
+- description（149）：aluminium smelting — technical agreement essentials (legacy rectifier retrofit): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a
+- h1：Al smelting rectifier: technical agreement (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-alu-1114-6898.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/buying/buying-ec-5455-3806.html
+- title（52）：60 V 30 A modular rectifier for wastewater treatment
+- description（113）：60 V 30 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 30 A modular rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5455-3806.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-plating-5897-9816.html
+- title（42）：72 V 500 A pulsed rectifier for laboratory
+- description（103）：72 V 500 A pulsed rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 500 A pulsed rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5897-9816.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：832；图片：3
+
+## /news/buying/buying-ec-4481-7399.html
+- title（55）：72 V 800 A high-power rectifier for cathodic protection
+- description（116）：72 V 800 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 800 A high-power rectifier for cathodic protection
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4481-7399.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-ec-5865-6755.html
+- title（51）：60 V 50 A pulsed rectifier for wastewater treatment
+- description（112）：60 V 50 A pulsed rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 50 A pulsed rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5865-6755.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-battery-4991-7716.html
+- title（49）：24 V 150 A air-cooled rectifier for cable testing
+- description（110）：24 V 150 A air-cooled rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A air-cooled rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4991-7716.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：896；图片：3
+
+## /news/buying/buying-plating-6845-9368.html
+- title（46）：60 V 50 A plating rectifier for electroplating
+- description（107）：60 V 50 A plating rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 50 A plating rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6845-9368.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：848；图片：3
+
+## /news/buying/buying-plating-6904-7658.html
+- title（52）：110 V 300 A DC rectifier for metal surface finishing
+- description（113）：110 V 300 A DC rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 300 A DC rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6904-7658.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/buying/buying-battery-6366-6012.html
+- title（44）：12 V 30 A battery charger for energy storage
+- description（105）：12 V 30 A battery charger for energy storage: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 30 A battery charger for energy storage
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6366-6012.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/buying/buying-pcb-5787-1961.html
+- title（49）：12 V 500 A pulsed rectifier for PCB manufacturing
+- description（110）：12 V 500 A pulsed rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 500 A pulsed rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5787-1961.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：881；图片：3
+
+## /news/buying/buying-battery-6229-814.html
+- title（49）：24 V 1,000 A plating rectifier for graphitisation
+- description（110）：24 V 1,000 A plating rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 1,000 A plating rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6229-814.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/buying-battery-6824-3383.html
+- title（41）：48 V 30 A DC rectifier for heat treatment
+- description（102）：48 V 30 A DC rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 30 A DC rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6824-3383.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：897；图片：3
+
+## /news/buying/buying-plating-5336-8954.html
+- title（51）：380 V 20 A three-phase rectifier for electroplating
+- description（112）：380 V 20 A three-phase rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 20 A three-phase rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5336-8954.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-battery-5625-6649.html
+- title（44）：48 V 30 A stabilised rectifier for DC panels
+- description（105）：48 V 30 A stabilised rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 30 A stabilised rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5625-6649.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：903；图片：3
+
+## /news/buying/buying-h2-1309-4665.html
+- title（59）：H2 electrolysis rectifier: technical agreement (multi-tank)
+- description（150）：water electrolysis for hydrogen — technical agreement essentials (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in tota
+- h1：H2 electrolysis rectifier: technical agreement (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1309-4665.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/buying/buying-battery-5690-1142.html
+- title（47）：110 V 100 A stabilised rectifier for capacitors
+- description（108）：110 V 100 A stabilised rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 100 A stabilised rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5690-1142.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-anodizing-6150-3705.html
+- title（59）：110V 1,500A electrolysis rectifier - Rectifier Power Supply
+- description（95）：110V 1,500A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：110V 1,500A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-6150-3705.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-battery-6012-6917.html
+- title（59）：15 V 2,000 A electrolysis rectifier for rare earth smelting
+- description（120）：15 V 2,000 A electrolysis rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 2,000 A electrolysis rectifier for rare earth smelting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6012-6917.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：883；图片：3
+
+## /news/buying/buying-plating-1329-6079.html
+- title（62）：plating rectifier: acceptance and burn-in testing (multi-tank)
+- description（150）：hardware electroplating — acceptance and burn-in testing (multi-tank parallel line): 8,800 A at 12 V (100 kW single cabinet) for a 2193 dm² load at 4.
+- h1：plating rectifier: acceptance and burn-in testing (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1329-6079.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/buying/buying-battery-4613-363.html
+- title（47）：36 V 50 A smart rectifier for induction heating
+- description（108）：36 V 50 A smart rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 50 A smart rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4613-363.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-plating-6839-6292.html
+- title（47）：48 V 500 A plating rectifier for electroplating
+- description（108）：48 V 500 A plating rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A plating rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6839-6292.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：841；图片：3
+
+## /news/buying/buying-battery-5857-4193.html
+- title（40）：60 V 20 A pulsed rectifier for DC panels
+- description（101）：60 V 20 A pulsed rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 20 A pulsed rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5857-4193.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/buying/buying-battery-4197-5006.html
+- title（49）：24 V 50 A thyristor rectifier for electrodialysis
+- description（110）：24 V 50 A thyristor rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 50 A thyristor rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4197-5006.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/buying-battery-4620-8572.html
+- title（48）：36 V 150 A smart rectifier for battery formation
+- description（109）：36 V 150 A smart rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 150 A smart rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4620-8572.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：883；图片：3
+
+## /news/buying/buying-pcb-5190-7409.html
+- title（53）：24 V 50 A three-phase rectifier for PCB manufacturing
+- description（114）：24 V 50 A three-phase rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 50 A three-phase rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5190-7409.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-plating-6400-2366.html
+- title（41）：24 V 150 A battery charger for laboratory
+- description（102）：24 V 150 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A battery charger for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6400-2366.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：854；图片：3
+
+## /news/buying/buying-alu-1269-6079.html
+- title（58）：Al smelting rectifier: acceptance and burn-in (multi-tank)
+- description（150）：aluminium smelting — acceptance and burn-in testing (multi-tank parallel line): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5
+- h1：Al smelting rectifier: acceptance and burn-in (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-alu-1269-6079.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：963；图片：3
+
+## /news/buying/buying-pcb-5709-7159.html
+- title（53）：220 V 30 A stabilised rectifier for PCB manufacturing
+- description（114）：220 V 30 A stabilised rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A stabilised rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5709-7159.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/buying/buying-ec-5799-8279.html
+- title（52）：24 V 150 A pulsed rectifier for wastewater treatment
+- description（113）：24 V 150 A pulsed rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A pulsed rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5799-8279.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：881；图片：3
+
+## /news/buying/buying-battery-6544-6623.html
+- title（43）：380 V 10 A battery charger for rail transit
+- description（104）：380 V 10 A battery charger for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 10 A battery charger for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6544-6623.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-battery-4189-6228.html
+- title（47）：24 V 20 A thyristor rectifier for cable testing
+- description（108）：24 V 20 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 20 A thyristor rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4189-6228.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：889；图片：3
+
+## /news/buying/buying-plating-4795-9672.html
+- title（54）：12 V 1,500 A water-cooled rectifier for electroplating
+- description（115）：12 V 1,500 A water-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 1,500 A water-cooled rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4795-9672.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-plating-6372-1890.html
+- title（40）：12 V 50 A battery charger for laboratory
+- description（101）：12 V 50 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 50 A battery charger for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6372-1890.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-h2-6148-6761.html
+- title（60）：110 V 1,000 A electrolysis rectifier for hydrogen production
+- description（121）：110 V 1,000 A electrolysis rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 1,000 A electrolysis rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6148-6761.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
+
+## /news/buying/buying-cu-3978-677.html
+- title（52）：12 V 500 A high-frequency rectifier for electrolysis
+- description（113）：12 V 500 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 500 A high-frequency rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-3978-677.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-pcb-5586-929.html
+- title（52）：24 V 50 A stabilised rectifier for PCB manufacturing
+- description（113）：24 V 50 A stabilised rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 50 A stabilised rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5586-929.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-plating-6301-2917.html
+- title（58）：60 V 5,000 A plating rectifier for metal surface finishing
+- description（119）：60 V 5,000 A plating rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 5,000 A plating rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6301-2917.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-pcb-1189-6898.html
+- title（53）：PCB plating rectifier: technical agreement (retrofit)
+- description（150）：PCB copper plating — technical agreement essentials (legacy rectifier retrofit): 1,200 A at 18 V (20 kW single cabinet) for a 353 dm² load at 3.5, wit
+- h1：PCB plating rectifier: technical agreement (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1189-6898.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
+
+## /news/buying/buying-battery-6370-4465.html
+- title（39）：12 V 30 A battery charger for DC panels
+- description（100）：12 V 30 A battery charger for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 30 A battery charger for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6370-4465.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
+
+## /news/buying/buying-battery-4962-7215.html
+- title（49）：12 V 30 A air-cooled rectifier for heat treatment
+- description（110）：12 V 30 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 30 A air-cooled rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4962-7215.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：903；图片：3
+
+## /news/buying/buying-battery-5102-1586.html
+- title（54）：110 V 200 A air-cooled rectifier for battery formation
+- description（115）：110 V 200 A air-cooled rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 200 A air-cooled rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5102-1586.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：881；图片：3
+
+## /news/buying/buying-ec-1524-6463.html
+- title（52）：electrocoagulation rectifier: acceptance (acid mist)
+- description（149）：electrochemical water treatment — acceptance and burn-in testing (humid acid-mist plant): 3,800 A at 60 V (300 kW single cabinet) for a 1888 dm² load
+- h1：electrocoagulation rectifier: acceptance (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1524-6463.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：916；图片：3
+
+## /news/buying/buying-plating-4114-5163.html
+- title（51）：110 V 300 A high-frequency rectifier for laboratory
+- description（112）：110 V 300 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 300 A high-frequency rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4114-5163.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
+## /news/buying/buying-plating-4810-207.html
+- title（61）：15 V 800 A water-cooled rectifier for metal surface finishing
+- description（122）：15 V 800 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 800 A water-cooled rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4810-207.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-battery-4946-2774.html
+- title（59）：110 V 1,500 A water-cooled rectifier for continuous casting
+- description（120）：110 V 1,500 A water-cooled rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 1,500 A water-cooled rectifier for continuous casting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4946-2774.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-battery-5245-3937.html
+- title（54）：48 V 500 A three-phase rectifier for induction heating
+- description（115）：48 V 500 A three-phase rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A three-phase rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5245-3937.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：860；图片：3
+
+## /news/buying/buying-chlor-1294-4665.html
+- title（56）：chlor-alkali rectifier: technical agreement (multi-tank)
+- description（150）：chlor-alkali electrolysis — technical agreement essentials (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for
+- h1：chlor-alkali rectifier: technical agreement (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1294-4665.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/buying/buying-battery-6610-6946.html
+- title（48）：800 V 20 A high-voltage rectifier for capacitors
+- description（109）：800 V 20 A high-voltage rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：800 V 20 A high-voltage rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6610-6946.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-foil-6178-7155.html
+- title（56）：6 V 3,000 A plating rectifier for copper foil production
+- description（117）：6 V 3,000 A plating rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 3,000 A plating rectifier for copper foil production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-6178-7155.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-h2-6316-3226.html
+- title（54）：72 V 1,000 A plating rectifier for hydrogen production
+- description（115）：72 V 1,000 A plating rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,000 A plating rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6316-3226.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-battery-5483-5596.html
+- title（42）：72 V 30 A modular rectifier for capacitors
+- description（103）：72 V 30 A modular rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 30 A modular rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5483-5596.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/buying/buying-battery-6556-3333.html
+- title（49）：380 V 150 A battery charger for battery formation
+- description（110）：380 V 150 A battery charger for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 150 A battery charger for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6556-3333.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/buying/buying-foil-4815-2566.html
+- title（62）：15 V 1,000 A water-cooled rectifier for copper foil production
+- description（123）：15 V 1,000 A water-cooled rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 1,000 A water-cooled rectifier for copper foil production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-4815-2566.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：872；图片：3
+
+## /news/buying/buying-h2-6109-5156.html
+- title（59）：60 V 2,000 A electrolysis rectifier for hydrogen production
+- description（120）：60 V 2,000 A electrolysis rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 2,000 A electrolysis rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6109-5156.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-battery-5298-5906.html
+- title（46）：110 V 20 A three-phase rectifier for DC panels
+- description（107）：110 V 20 A three-phase rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 20 A three-phase rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5298-5906.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-ec-1074-7012.html
+- title（60）：electrocoagulation rectifier: acceptance and burn-in testing
+- description（150）：electrochemical water treatment — acceptance and burn-in testing: 1,700 A at 60 V (100 kW single cabinet) for a 838 dm² load at 20.0, with process win
+- h1：electrocoagulation rectifier: acceptance and burn-in testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1074-7012.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
+
+## /news/buying/buying-plating-6107-4256.html
+- title（54）：60 V 1,500 A electrolysis rectifier for electroplating
+- description（115）：60 V 1,500 A electrolysis rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 1,500 A electrolysis rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6107-4256.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-battery-5028-8026.html
+- title（53）：48 V 100 A air-cooled rectifier for battery formation
+- description（114）：48 V 100 A air-cooled rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 100 A air-cooled rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5028-8026.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/buying/buying-battery-5296-9365.html
+- title（50）：110 V 20 A three-phase rectifier for machine tools
+- description（111）：110 V 20 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 20 A three-phase rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5296-9365.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/buying/buying-anodizing-5567-3343.html
+- title（44）：12 V 50 A stabilised rectifier for anodising
+- description（105）：12 V 50 A stabilised rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 50 A stabilised rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-5567-3343.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/buying/buying-battery-4042-3914.html
+- title（57）：48 V 500 A high-frequency rectifier for battery formation
+- description（118）：48 V 500 A high-frequency rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A high-frequency rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4042-3914.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/buying/buying-battery-5502-5081.html
+- title（46）：72 V 500 A modular rectifier for cable testing
+- description（107）：72 V 500 A modular rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 500 A modular rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5502-5081.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
+## /news/buying/buying-battery-5532-9130.html
+- title（51）：220 V 300 A modular rectifier for charging stations
+- description（112）：220 V 300 A modular rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 300 A modular rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5532-9130.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：896；图片：3
+
+## /news/buying/buying-battery-5400-9044.html
+- title（46）：24 V 300 A modular rectifier for photovoltaics
+- description（107）：24 V 300 A modular rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 300 A modular rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5400-9044.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：850；图片：3
+
+## /news/buying/buying-battery-5235-7741.html
+- title（50）：48 V 150 A three-phase rectifier for machine tools
+- description（111）：48 V 150 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 150 A three-phase rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5235-7741.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
+
+## /news/buying/buying-battery-4975-701.html
+- title（48）：12 V 200 A air-cooled rectifier for rail transit
+- description（109）：12 V 200 A air-cooled rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 200 A air-cooled rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4975-701.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/buying/buying-battery-6405-5531.html
+- title（44）：24 V 200 A battery charger for photovoltaics
+- description（105）：24 V 200 A battery charger for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 200 A battery charger for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6405-5531.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/buying/buying-anodizing-4366-6932.html
+- title（53）：12V 5,000A high-power rectifier for aluminium profile
+- description（124）：12V 5,000A high-power rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：12V 5,000A high-power rectifier for aluminium profile
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4366-6932.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/buying-ec-6152-8129.html
+- title（54）：110V 2,000A electrolysis rectifier for electrochemical
+- description（125）：110V 2,000A electrolysis rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：110V 2,000A electrolysis rectifier for electrochemical
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6152-8129.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：850；图片：3
+
+## /news/buying/buying-battery-6758-6983.html
+- title（53）：2,000 V 80 A high-voltage rectifier for cable testing
+- description（114）：2,000 V 80 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：2,000 V 80 A high-voltage rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6758-6983.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-battery-5946-5807.html
+- title（45）：380 V 20 A pulsed rectifier for machine tools
+- description（106）：380 V 20 A pulsed rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 20 A pulsed rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5946-5807.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：902；图片：3
+
+## /news/buying/buying-battery-5353-7289.html
+- title（55）：380 V 200 A three-phase rectifier for induction heating
+- description（116）：380 V 200 A three-phase rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 200 A three-phase rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5353-7289.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-cu-5514-3407.html
+- title（46）：110 V 200 A modular rectifier for electrolysis
+- description（107）：110 V 200 A modular rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 200 A modular rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5514-3407.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-battery-5816-3134.html
+- title（45）：36 V 100 A pulsed rectifier for cable testing
+- description（106）：36 V 100 A pulsed rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 100 A pulsed rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5816-3134.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：897；图片：3
+
+## /news/buying/buying-ec-4052-5281.html
+- title（60）：60 V 100 A high-frequency rectifier for wastewater treatment
+- description（121）：60 V 100 A high-frequency rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 100 A high-frequency rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4052-5281.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-battery-4181-5888.html
+- title（45）：12 V 200 A thyristor rectifier for capacitors
+- description（106）：12 V 200 A thyristor rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 200 A thyristor rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4181-5888.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-battery-5396-2010.html
+- title（46）：24 V 150 A modular rectifier for machine tools
+- description（107）：24 V 150 A modular rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A modular rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5396-2010.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-ec-4859-1528.html
+- title（53）：36 V 500 A water-cooled rectifier for electrochemical
+- description（124）：36 V 500 A water-cooled rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 500 A water-cooled rectifier for electrochemical
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4859-1528.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：854；图片：3
+
+## /news/buying/buying-foil-4441-740.html
+- title（60）：48 V 5,000 A high-power rectifier for copper foil production
+- description（121）：48 V 5,000 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 5,000 A high-power rectifier for copper foil production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-4441-740.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
+
+## /news/buying/buying-plating-6035-4235.html
+- title（53）：24 V 3,000 A electrolysis rectifier for metal surface
+- description（124）：24 V 3,000 A electrolysis rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 3,000 A electrolysis rectifier for metal surface
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6035-4235.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：871；图片：3
+
+## /news/buying/buying-battery-4733-1154.html
+- title（44）：220 V 300 A smart rectifier for rail transit
+- description（105）：220 V 300 A smart rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 300 A smart rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4733-1154.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-anodizing-5718-631.html
+- title（46）：220 V 100 A stabilised rectifier for anodising
+- description（107）：220 V 100 A stabilised rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 100 A stabilised rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-5718-631.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-battery-4352-4895.html
+- title（49）：380 V 200 A thyristor rectifier for photovoltaics
+- description（110）：380 V 200 A thyristor rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 200 A thyristor rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4352-4895.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-battery-4196-3498.html
+- title（51）：24 V 50 A thyristor rectifier for induction heating
+- description（112）：24 V 50 A thyristor rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 50 A thyristor rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4196-3498.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：898；图片：3
+
+## /news/buying/buying-chlor-5988-4455.html
+- title（52）：12 V 2,000 A electrolysis rectifier for chlor-alkali
+- description（113）：12 V 2,000 A electrolysis rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 2,000 A electrolysis rectifier for chlor-alkali
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-5988-4455.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：872；图片：3
+
+## /news/buying/buying-battery-6856-5659.html
+- title（41）：60 V 200 A DC rectifier for photovoltaics
+- description（102）：60 V 200 A DC rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 200 A DC rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6856-5659.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：866；图片：3
+
+## /news/buying/buying-battery-4577-6293.html
+- title（40）：12 V 200 A smart rectifier for DC panels
+- description（101）：12 V 200 A smart rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 200 A smart rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4577-6293.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/buying/buying-battery-6596-6785.html
+- title（52）：600 V 80 A high-voltage rectifier for graphitisation
+- description（113）：600 V 80 A high-voltage rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：600 V 80 A high-voltage rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6596-6785.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-battery-6457-5233.html
+- title（42）：72 V 10 A battery charger for rail transit
+- description（103）：72 V 10 A battery charger for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 10 A battery charger for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6457-5233.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-battery-6040-9892.html
+- title（54）：24 V 5,000 A electrolysis rectifier for heat treatment
+- description（115）：24 V 5,000 A electrolysis rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 5,000 A electrolysis rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6040-9892.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/buying/buying-plating-4748-9536.html
+- title（55）：380 V 150 A smart rectifier for metal surface finishing
+- description（116）：380 V 150 A smart rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 150 A smart rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4748-9536.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-ec-5592-8408.html
+- title（56）：24 V 200 A stabilised rectifier for wastewater treatment
+- description（117）：24 V 200 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 200 A stabilised rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5592-8408.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：851；图片：3
+
+## /news/buying/buying-plating-5149-8023.html
+- title（51）：380 V 100 A air-cooled rectifier for electroplating
+- description（112）：380 V 100 A air-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 100 A air-cooled rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5149-8023.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：883；图片：3
+
+## /news/buying/buying-h2-1459-3379.html
+- title（58）：H2 electrolysis rectifier: technical agreement (acid mist)
+- description（150）：water electrolysis for hydrogen — technical agreement essentials (humid acid-mist plant): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：H2 electrolysis rectifier: technical agreement (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1459-3379.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/buying/buying-anodizing-6122-6193.html
+- title（47）：72 V 500 A electrolysis rectifier for anodising
+- description（108）：72 V 500 A electrolysis rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 500 A electrolysis rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-6122-6193.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-battery-4562-89.html
+- title（47）：12 V 20 A smart rectifier for battery formation
+- description（108）：12 V 20 A smart rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 20 A smart rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4562-89.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/buying/buying-battery-6783-2629.html
+- title（47）：24 V 20 A battery charger for charging stations
+- description（108）：24 V 20 A battery charger for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 20 A battery charger for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6783-2629.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-battery-4819-9677.html
+- title（54）：15 V 1,500 A water-cooled rectifier for graphitisation
+- description（115）：15 V 1,500 A water-cooled rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 1,500 A water-cooled rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4819-9677.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：892；图片：3
+
+## /news/buying/buying-battery-5901-3674.html
+- title（45）：110 V 20 A pulsed rectifier for machine tools
+- description（106）：110 V 20 A pulsed rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 20 A pulsed rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5901-3674.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：901；图片：3
+
+## /news/buying/buying-h2-6342-2790.html
+- title（53）：110 V 800 A plating rectifier for hydrogen production
+- description（114）：110 V 800 A plating rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 800 A plating rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6342-2790.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-cu-4506-6223.html
+- title（50）：72 V 5,000 A high-power rectifier for electrolysis
+- description（111）：72 V 5,000 A high-power rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 5,000 A high-power rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4506-6223.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：841；图片：3
+
+## /news/buying/buying-battery-1534-3379.html
+- title（60）：battery formation rectifier: technical agreement (acid mist)
+- description（150）：battery formation and cycling — technical agreement essentials (humid acid-mist plant): 240 A at 300 V (75 kW single cabinet) for a 34 通道 load at 0.1,
+- h1：battery formation rectifier: technical agreement (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1534-3379.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/buying/buying-battery-6369-4914.html
+- title（40）：12 V 30 A battery charger for capacitors
+- description（101）：12 V 30 A battery charger for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 30 A battery charger for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6369-4914.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-ec-4411-6110.html
+- title（57）：36 V 5,000 A high-power rectifier for cathodic protection
+- description（118）：36 V 5,000 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 5,000 A high-power rectifier for cathodic protection
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4411-6110.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-battery-4552-7036.html
+- title（53）：110 V 5,000 A high-power rectifier for heat treatment
+- description（114）：110 V 5,000 A high-power rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 5,000 A high-power rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4552-7036.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-battery-6524-6922.html
+- title（43）：220 V 20 A battery charger for rail transit
+- description（104）：220 V 20 A battery charger for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 20 A battery charger for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6524-6922.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-battery-4596-9822.html
+- title（48）：24 V 150 A smart rectifier for charging stations
+- description（109）：24 V 150 A smart rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A smart rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4596-9822.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/buying/buying-ec-4794-7925.html
+- title（59）：12 V 1,000 A water-cooled rectifier for cathodic protection
+- description（120）：12 V 1,000 A water-cooled rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 1,000 A water-cooled rectifier for cathodic protection
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4794-7925.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-plating-4826-8472.html
+- title（53）：15 V 5,000 A water-cooled rectifier for metal surface
+- description（124）：15 V 5,000 A water-cooled rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 5,000 A water-cooled rectifier for metal surface
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4826-8472.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/buying/buying-foil-4865-6040.html
+- title（62）：36 V 1,000 A water-cooled rectifier for copper foil production
+- description（123）：36 V 1,000 A water-cooled rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 1,000 A water-cooled rectifier for copper foil production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-4865-6040.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：896；图片：3
+
+## /news/buying/buying-foil-1549-3379.html
+- title（54）：copper foil rectifier: technical agreement (acid mist)
+- description（149）：copper foil electrodeposition — technical agreement essentials (humid acid-mist plant): 16,500 A at 6 V (100 kW single cabinet) for a 413 dm² load at
+- h1：copper foil rectifier: technical agreement (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-1549-3379.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：921；图片：3
+
+## /news/buying/buying-ec-5099-4012.html
+- title（57）：110 V 200 A air-cooled rectifier for wastewater treatment
+- description（118）：110 V 200 A air-cooled rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 200 A air-cooled rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5099-4012.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-plating-1029-7012.html
+- title（49）：plating rectifier: acceptance and burn-in testing
+- description（150）：hardware electroplating — acceptance and burn-in testing: 11,400 A at 12 V (150 kW single cabinet) for a 2853 dm² load at 4.0, with process window, se
+- h1：plating rectifier: acceptance and burn-in testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1029-7012.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/buying/buying-plating-4296-1911.html
+- title（46）：110 V 150 A thyristor rectifier for laboratory
+- description（107）：110 V 150 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 150 A thyristor rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4296-1911.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-ec-6750-8766.html
+- title（59）：2,000 V 30 A high-voltage rectifier for cathodic protection
+- description（120）：2,000 V 30 A high-voltage rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
+- h1：2,000 V 30 A high-voltage rectifier for cathodic protection
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6750-8766.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/buying/buying-battery-5804-3475.html
+- title（47）：24 V 500 A pulsed rectifier for electrodialysis
+- description（108）：24 V 500 A pulsed rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 500 A pulsed rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5804-3475.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：895；图片：3
+
+## /news/buying/buying-plating-4818-9677.html
+- title（54）：15 V 1,500 A water-cooled rectifier for electroplating
+- description（115）：15 V 1,500 A water-cooled rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：15 V 1,500 A water-cooled rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4818-9677.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：840；图片：3
+
+## /news/buying/page-14.html
+- title（39）：Buying Guides - page 14 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 14, newest first. 1119 articles with parameter tables, worked examples and acce
+- h1：Buying Guides — page 14
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-14.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1453；图片：3
+
+## /news/buying/buying-h2-4438-5640.html
+- title（57）：48 V 5,000 A high-power rectifier for hydrogen production
+- description（118）：48 V 5,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 5,000 A high-power rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4438-5640.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：877；图片：3
+
+## /news/buying/buying-battery-5640-2901.html
+- title（49）：60 V 20 A stabilised rectifier for heat treatment
+- description（110）：60 V 20 A stabilised rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 20 A stabilised rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5640-2901.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-plating-1474-3379.html
+- title（61）：plating rectifier: technical agreement essentials (acid mist)
+- description（149）：hardware electroplating — technical agreement essentials (humid acid-mist plant): 6,700 A at 12 V (100 kW single cabinet) for a 1678 dm² load at 4.0,
+- h1：plating rectifier: technical agreement essentials (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1474-3379.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/buying/buying-battery-5528-9086.html
+- title（49）：220 V 200 A modular rectifier for electrodialysis
+- description（110）：220 V 200 A modular rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 200 A modular rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5528-9086.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
+## /news/buying/buying-battery-6567-6181.html
+- title（49）：600V 10A high-voltage rectifier for electrostatic
+- description（124）：600V 10A high-voltage rectifier for electrostatic precipitation: process window, cable and busbar sizing, acceptance checks.
+- h1：600V 10A high-voltage rectifier for electrostatic
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6567-6181.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-anodizing-5849-6311.html
+- title（41）：48 V 200 A pulsed rectifier for anodising
+- description（102）：48 V 200 A pulsed rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 200 A pulsed rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-5849-6311.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/buying/buying-battery-6189-6547.html
+- title（58）：12 V 1,500 A plating rectifier for electrophoretic coating
+- description（119）：12 V 1,500 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 1,500 A plating rectifier for electrophoretic coating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6189-6547.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
+## /news/buying/buying-battery-6381-6237.html
+- title（43）：12 V 100 A battery charger for rail transit
+- description（104）：12 V 100 A battery charger for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 100 A battery charger for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6381-6237.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/buying/buying-anodizing-4672-4581.html
+- title（40）：60 V 200 A smart rectifier for anodising
+- description（101）：60 V 200 A smart rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 200 A smart rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4672-4581.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：843；图片：3
+
+## /news/buying/buying-plating-6634-100.html
+- title（48）：800 V 80 A high-voltage rectifier for laboratory
+- description（109）：800 V 80 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：800 V 80 A high-voltage rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6634-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-pcb-1044-7012.html
+- title（53）：PCB plating rectifier: acceptance and burn-in testing
+- description（150）：PCB copper plating — acceptance and burn-in testing: 4,300 A at 18 V (100 kW single cabinet) for a 1228 dm² load at 3.5, with process window, settings
+- h1：PCB plating rectifier: acceptance and burn-in testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1044-7012.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
+
+## /news/buying/buying-battery-5762-5485.html
+- title（40）：12 V 20 A pulsed rectifier for DC panels
+- description（101）：12 V 20 A pulsed rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 20 A pulsed rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5762-5485.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：892；图片：3
+
+## /news/buying/buying-battery-4753-6635.html
+- title（44）：380 V 200 A smart rectifier for rail transit
+- description（105）：380 V 200 A smart rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 200 A smart rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4753-6635.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
+
+## /news/buying/buying-battery-5088-4649.html
+- title（49）：110 V 30 A air-cooled rectifier for machine tools
+- description（110）：110 V 30 A air-cooled rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A air-cooled rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5088-4649.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/buying/buying-battery-4145-2481.html
+- title（53）：380 V 50 A high-frequency rectifier for photovoltaics
+- description（114）：380 V 50 A high-frequency rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A high-frequency rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4145-2481.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：872；图片：3
+
+## /news/buying/buying-battery-4162-4149.html
+- title（48）：12 V 20 A thyristor rectifier for heat treatment
+- description（109）：12 V 20 A thyristor rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 20 A thyristor rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4162-4149.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-plating-4047-6661.html
+- title（53）：60 V 30 A high-frequency rectifier for electroplating
+- description（114）：60 V 30 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 30 A high-frequency rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4047-6661.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：871；图片：3
+
+## /news/buying/buying-battery-4603-7451.html
+- title（47）：36 V 20 A smart rectifier for charging stations
+- description（108）：36 V 20 A smart rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 20 A smart rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4603-7451.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-5129-43.html
+- title（54）：220 V 300 A air-cooled rectifier for charging stations
+- description（115）：220 V 300 A air-cooled rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 300 A air-cooled rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5129-43.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-ec-6618-3164.html
+- title（59）：800 V 30 A high-voltage rectifier for seawater desalination
+- description（120）：800 V 30 A high-voltage rectifier for seawater desalination: process window, cable and busbar sizing, acceptance checks.
+- h1：800 V 30 A high-voltage rectifier for seawater desalination
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6618-3164.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-battery-5448-7969.html
+- title（45）：48 V 300 A modular rectifier for rail transit
+- description（106）：48 V 300 A modular rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 300 A modular rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5448-7969.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-pcb-4293-2959.html
+- title（52）：110 V 30 A thyristor rectifier for PCB manufacturing
+- description（113）：110 V 30 A thyristor rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A thyristor rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-4293-2959.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：897；图片：3
+
+## /news/buying/page-22.html
+- title（39）：Buying Guides - page 22 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 22, newest first. 1119 articles with parameter tables, worked examples and acce
+- h1：Buying Guides — page 22
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-22.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1441；图片：3
+
+## /news/buying/buying-foil-1099-4193.html
+- title（53）：copper foil rectifier: technical agreement essentials
+- description（150）：copper foil electrodeposition — technical agreement essentials: 10,500 A at 6 V (75 kW single cabinet) for a 263 dm² load at 40.0, with process window
+- h1：copper foil rectifier: technical agreement essentials
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-1099-4193.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/buying/buying-ec-5574-2334.html
+- title（56）：12 V 200 A stabilised rectifier for wastewater treatment
+- description（117）：12 V 200 A stabilised rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 200 A stabilised rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5574-2334.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/page-26.html
+- title（39）：Buying Guides - page 26 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 26, newest first. 1119 articles with parameter tables, worked examples and acce
+- h1：Buying Guides — page 26
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-26.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2046；图片：3
+
+## /news/buying/buying-foil-4537-5419.html
+- title（61）：110 V 2,000 A high-power rectifier for copper foil production
+- description（122）：110 V 2,000 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 2,000 A high-power rectifier for copper foil production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-4537-5419.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
+
+## /news/buying/buying-cu-1284-6079.html
+- title（55）：Cu/Zn electrowinning rectifier: acceptance (multi-tank)
+- description（150）：copper and zinc electrowinning — acceptance and burn-in testing (multi-tank parallel line): 21,400 A at 200 V (1000 kW × 5 cabinets (5,000 kW in total
+- h1：Cu/Zn electrowinning rectifier: acceptance (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1284-6079.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/buying/buying-battery-6801-2147.html
+- title（41）：24 V 500 A DC rectifier for photovoltaics
+- description（102）：24 V 500 A DC rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 500 A DC rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6801-2147.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：840；图片：3
+
+## /news/buying/buying-battery-4351-6028.html
+- title（45）：380 V 150 A thyristor rectifier for DC panels
+- description（106）：380 V 150 A thyristor rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 150 A thyristor rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4351-6028.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/buying/buying-battery-5063-5067.html
+- title（48）：72 V 30 A air-cooled rectifier for photovoltaics
+- description（109）：72 V 30 A air-cooled rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 30 A air-cooled rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5063-5067.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-battery-6075-9884.html
+- title（57）：48 V 800 A electrolysis rectifier for rare earth smelting
+- description（118）：48 V 800 A electrolysis rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 800 A electrolysis rectifier for rare earth smelting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6075-9884.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-battery-6711-8939.html
+- title（55）：1,500 V 20 A high-voltage rectifier for electrodialysis
+- description（116）：1,500 V 20 A high-voltage rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：1,500 V 20 A high-voltage rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6711-8939.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-battery-6323-9894.html
+- title（58）：72 V 1,500 A plating rectifier for electrophoretic coating
+- description（119）：72 V 1,500 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,500 A plating rectifier for electrophoretic coating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6323-9894.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：889；图片：3
+
+## /news/buying/buying-plating-5534-7034.html
+- title（48）：220 V 500 A modular rectifier for electroplating
+- description（109）：220 V 500 A modular rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 500 A modular rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5534-7034.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：881；图片：3
+
+## /news/buying/buying-alu-1264-4665.html
+- title（55）：Al smelting rectifier: technical agreement (multi-tank)
+- description（150）：aluminium smelting — technical agreement essentials (multi-tank parallel line): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total)) for a 2
+- h1：Al smelting rectifier: technical agreement (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-alu-1264-4665.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/buying/buying-cu-5666-6566.html
+- title（47）：72 V 50 A stabilised rectifier for electrolysis
+- description（108）：72 V 50 A stabilised rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 50 A stabilised rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5666-6566.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：856；图片：3
+
+## /news/buying/buying-anodizing-1209-141.html
+- title（62）：anodising rectifier: acceptance and burn-in testing (retrofit)
+- description（150）：aluminium anodising — acceptance and burn-in testing (legacy rectifier retrofit): 1,000 A at 18 V (20 kW single cabinet) for a 683 dm² load at 1.5, wi
+- h1：anodising rectifier: acceptance and burn-in testing (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1209-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/buying/buying-anodizing-1059-7012.html
+- title（51）：anodising rectifier: acceptance and burn-in testing
+- description（150）：aluminium anodising — acceptance and burn-in testing: 3,700 A at 18 V (75 kW single cabinet) for a 2483 dm² load at 1.5, with process window, settings
+- h1：anodising rectifier: acceptance and burn-in testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1059-7012.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：896；图片：3
+
+## /news/buying/buying-h2-6087-4956.html
+- title（59）：48 V 2,000 A electrolysis rectifier for hydrogen production
+- description（120）：48 V 2,000 A electrolysis rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 2,000 A electrolysis rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-6087-4956.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-anodizing-1504-3379.html
+- title（52）：anodising rectifier: technical agreement (acid mist)
+- description（149）：aluminium anodising — technical agreement essentials (humid acid-mist plant): 2,700 A at 18 V (50 kW single cabinet) for a 1798 dm² load at 1.5, with
+- h1：anodising rectifier: technical agreement (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1504-3379.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：912；图片：3
+
+## /news/buying/buying-battery-4133-8552.html
+- title（56）：220 V 200 A high-frequency rectifier for electrodialysis
+- description（117）：220 V 200 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 200 A high-frequency rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4133-8552.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：848；图片：3
+
+## /news/buying/buying-battery-4286-7348.html
+- title（44）：72 V 500 A thyristor rectifier for DC panels
+- description（105）：72 V 500 A thyristor rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 500 A thyristor rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4286-7348.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-battery-4116-6644.html
+- title（50）：220 V 20 A high-frequency rectifier for capacitors
+- description（111）：220 V 20 A high-frequency rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 20 A high-frequency rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4116-6644.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-cu-5234-9627.html
+- title（49）：48 V 100 A three-phase rectifier for electrolysis
+- description（110）：48 V 100 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 100 A three-phase rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5234-9627.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/buying/buying-battery-4331-1131.html
+- title（48）：220 V 200 A thyristor rectifier for rail transit
+- description（109）：220 V 200 A thyristor rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 200 A thyristor rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4331-1131.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-plating-6590-7019.html
+- title（48）：600 V 80 A high-voltage rectifier for laboratory
+- description（109）：600 V 80 A high-voltage rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：600 V 80 A high-voltage rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6590-7019.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
+## /news/buying/buying-battery-5318-9294.html
+- title（46）：220 V 30 A three-phase rectifier for DC panels
+- description（107）：220 V 30 A three-phase rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A three-phase rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5318-9294.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：902；图片：3
+
+## /news/buying/buying-plating-3970-4053.html
+- title（54）：12 V 150 A high-frequency rectifier for electroplating
+- description（115）：12 V 150 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 150 A high-frequency rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-3970-4053.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-cu-5869-1303.html
+- title（44）：60 V 200 A pulsed rectifier for electrolysis
+- description（105）：60 V 200 A pulsed rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 200 A pulsed rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5869-1303.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/buying/buying-battery-6688-526.html
+- title（55）：1,200 V 30 A high-voltage rectifier for electrodialysis
+- description（116）：1,200 V 30 A high-voltage rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200 V 30 A high-voltage rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6688-526.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/buying-battery-4245-958.html
+- title（51）：60 V 20 A thyristor rectifier for induction heating
+- description（112）：60 V 20 A thyristor rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 20 A thyristor rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4245-958.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/buying/buying-battery-4347-2291.html
+- title（53）：380 V 150 A thyristor rectifier for battery formation
+- description（114）：380 V 150 A thyristor rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 150 A thyristor rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4347-2291.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/buying/buying-plating-5339-1119.html
+- title（60）：380 V 30 A three-phase rectifier for metal surface finishing
+- description（121）：380 V 30 A three-phase rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 30 A three-phase rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5339-1119.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：877；图片：3
+
+## /news/buying/buying-battery-4291-9073.html
+- title（47）：110 V 20 A thyristor rectifier for rail transit
+- description（108）：110 V 20 A thyristor rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 20 A thyristor rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4291-9073.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-plating-6398-2686.html
+- title（41）：24 V 100 A battery charger for laboratory
+- description（102）：24 V 100 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 100 A battery charger for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6398-2686.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：833；图片：3
+
+## /news/buying/buying-battery-6119-7678.html
+- title（58）：60 V 5,000 A electrolysis rectifier for continuous casting
+- description（119）：60 V 5,000 A electrolysis rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 5,000 A electrolysis rectifier for continuous casting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6119-7678.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：848；图片：3
+
+## /news/buying/buying-plating-6084-1937.html
+- title（54）：48 V 1,500 A electrolysis rectifier for electroplating
+- description（115）：48 V 1,500 A electrolysis rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 1,500 A electrolysis rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6084-1937.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：851；图片：3
+
+## /news/buying/buying-battery-5956-804.html
+- title（50）：380 V 200 A pulsed rectifier for battery formation
+- description（111）：380 V 200 A pulsed rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 200 A pulsed rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5956-804.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：904；图片：3
+
+## /news/buying/buying-battery-5544-162.html
+- title（42）：380 V 50 A modular rectifier for DC panels
+- description（103）：380 V 50 A modular rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A modular rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5544-162.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/buying/buying-battery-5809-7893.html
+- title（44）：36 V 20 A pulsed rectifier for cable testing
+- description（105）：36 V 20 A pulsed rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 20 A pulsed rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5809-7893.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-plating-1324-4665.html
+- title（62）：plating rectifier: technical agreement essentials (multi-tank)
+- description（150）：hardware electroplating — technical agreement essentials (multi-tank parallel line): 8,000 A at 12 V (100 kW single cabinet) for a 2008 dm² load at 4.
+- h1：plating rectifier: technical agreement essentials (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1324-4665.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/buying/buying-battery-6030-8669.html
+- title（54）：24 V 1,500 A electrolysis rectifier for graphitisation
+- description（115）：24 V 1,500 A electrolysis rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 1,500 A electrolysis rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6030-8669.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-plating-1334-2920.html
+- title（59）：plating rectifier: spares and service response (multi-tank)
+- description（149）：hardware electroplating — spares and service response (multi-tank parallel line): 9,500 A at 12 V (150 kW single cabinet) for a 2378 dm² load at 4.0,
+- h1：plating rectifier: spares and service response (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1334-2920.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/buying/buying-anodizing-5249-8385.html
+- title（45）：60 V 20 A three-phase rectifier for anodising
+- description（106）：60 V 20 A three-phase rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 20 A three-phase rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-5249-8385.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：882；图片：3
+
+## /news/buying/buying-battery-5420-7093.html
+- title（50）：36 V 150 A modular rectifier for battery formation
+- description（111）：36 V 150 A modular rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 150 A modular rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5420-7093.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-battery-5293-9138.html
+- title（46）：72 V 500 A three-phase rectifier for DC panels
+- description（107）：72 V 500 A three-phase rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 500 A three-phase rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5293-9138.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：907；图片：3
+
+## /news/buying/buying-battery-4692-7828.html
+- title（48）：72 V 500 A smart rectifier for charging stations
+- description（109）：72 V 500 A smart rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 500 A smart rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4692-7828.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-ec-5972-1572.html
+- title（58）：6 V 3,000 A electrolysis rectifier for cathodic protection
+- description（119）：6 V 3,000 A electrolysis rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 3,000 A electrolysis rectifier for cathodic protection
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5972-1572.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
+## /news/buying/buying-foil-1109-3881.html
+- title（50）：copper foil rectifier: spares and service response
+- description（150）：copper foil electrodeposition — spares and service response: 5,300 A at 6 V (30 kW single cabinet) for a 133 dm² load at 40.0, with process window, se
+- h1：copper foil rectifier: spares and service response
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-1109-3881.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：952；图片：3
+
+## /news/buying/buying-chlor-1149-141.html
+- title（57）：chlor-alkali rectifier: acceptance and burn-in (retrofit)
+- description（150）：chlor-alkali electrolysis — acceptance and burn-in testing (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) f
+- h1：chlor-alkali rectifier: acceptance and burn-in (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1149-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：910；图片：3
+
+## /news/buying/buying-battery-5756-3165.html
+- title（50）：380 V 300 A stabilised rectifier for cable testing
+- description（111）：380 V 300 A stabilised rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 300 A stabilised rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5756-3165.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：890；图片：3
+
+## /news/buying/buying-cu-5868-8735.html
+- title（44）：60 V 100 A pulsed rectifier for electrolysis
+- description（105）：60 V 100 A pulsed rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 100 A pulsed rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5868-8735.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
+## /news/buying/buying-plating-4149-2388.html
+- title（55）：380 V 100 A high-frequency rectifier for electroplating
+- description（116）：380 V 100 A high-frequency rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 100 A high-frequency rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4149-2388.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：883；图片：3
+
+## /news/buying/buying-battery-5855-9088.html
+- title（48）：60 V 20 A pulsed rectifier for induction heating
+- description（109）：60 V 20 A pulsed rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 20 A pulsed rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5855-9088.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-battery-6909-4708.html
+- title（38）：110 V 500 A DC rectifier for DC panels
+- description（99）：110 V 500 A DC rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 500 A DC rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6909-4708.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：906；图片：3
+
+## /news/buying/buying-battery-5044-3204.html
+- title（48）：60 V 50 A air-cooled rectifier for photovoltaics
+- description（109）：60 V 50 A air-cooled rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 50 A air-cooled rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5044-3204.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/buying/buying-battery-6288-8831.html
+- title（49）：60 V 1,000 A plating rectifier for graphitisation
+- description（110）：60 V 1,000 A plating rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 1,000 A plating rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6288-8831.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-battery-5255-2199.html
+- title（49）：60 V 50 A three-phase rectifier for cable testing
+- description（110）：60 V 50 A three-phase rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 50 A three-phase rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5255-2199.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-battery-4100-6766.html
+- title（55）：110 V 100 A high-frequency rectifier for heat treatment
+- description（116）：110 V 100 A high-frequency rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 100 A high-frequency rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4100-6766.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-cu-5046-4146.html
+- title（47）：60 V 50 A air-cooled rectifier for electrolysis
+- description（108）：60 V 50 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 50 A air-cooled rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5046-4146.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
+## /news/buying/buying-battery-4787-852.html
+- title（61）：12 V 800 A water-cooled rectifier for electrophoretic coating
+- description（122）：12 V 800 A water-cooled rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 800 A water-cooled rectifier for electrophoretic coating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4787-852.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
+
+## /news/buying/buying-anodizing-4879-2303.html
+- title（49）：48 V 1,000 A water-cooled rectifier for anodising
+- description（110）：48 V 1,000 A water-cooled rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 1,000 A water-cooled rectifier for anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4879-2303.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-anodizing-4897-7972.html
+- title（58）：48V 5,000A water-cooled rectifier - Rectifier Power Supply
+- description（94）：48V 5,000A water-cooled rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：48V 5,000A water-cooled rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4897-7972.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：872；图片：3
+
+## /news/buying/buying-anodizing-6020-6023.html
+- title（58）：15V 5,000A electrolysis rectifier - Rectifier Power Supply
+- description（94）：15V 5,000A electrolysis rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：15V 5,000A electrolysis rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-6020-6023.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：841；图片：3
+
+## /news/buying/buying-battery-5983-7370.html
+- title（52）：12 V 800 A electrolysis rectifier for graphitisation
+- description（113）：12 V 800 A electrolysis rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 800 A electrolysis rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5983-7370.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-battery-4486-8295.html
+- title（52）：72 V 1,000 A high-power rectifier for graphitisation
+- description（113）：72 V 1,000 A high-power rectifier for graphitisation: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,000 A high-power rectifier for graphitisation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4486-8295.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
+## /news/buying/buying-battery-6491-3657.html
+- title（48）：110 V 20 A battery charger for charging stations
+- description（109）：110 V 20 A battery charger for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 20 A battery charger for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6491-3657.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-battery-5684-9024.html
+- title（53）：110 V 30 A stabilised rectifier for battery formation
+- description（114）：110 V 30 A stabilised rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A stabilised rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5684-9024.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-h2-4804-2419.html
+- title（59）：12 V 5,000 A water-cooled rectifier for hydrogen production
+- description（120）：12 V 5,000 A water-cooled rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 5,000 A water-cooled rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4804-2419.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-ec-6339-8859.html
+- title（59）：110 V 500 A plating rectifier for electrochemical synthesis
+- description（120）：110 V 500 A plating rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 500 A plating rectifier for electrochemical synthesis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6339-8859.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-plating-5331-3077.html
+- title（61）：220 V 300 A three-phase rectifier for metal surface finishing
+- description（122）：220 V 300 A three-phase rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 300 A three-phase rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5331-3077.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：859；图片：3
+
+## /news/buying/buying-battery-6915-6921.html
+- title（40）：220 V 30 A DC rectifier for rail transit
+- description（101）：220 V 30 A DC rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 30 A DC rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6915-6921.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
+## /news/buying/buying-battery-5925-4763.html
+- title（46）：110 V 500 A pulsed rectifier for photovoltaics
+- description（107）：110 V 500 A pulsed rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 500 A pulsed rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5925-4763.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：844；图片：3
+
+## /news/buying/buying-battery-5614-9999.html
+- title（53）：36 V 300 A stabilised rectifier for charging stations
+- description（114）：36 V 300 A stabilised rectifier for charging stations: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 300 A stabilised rectifier for charging stations
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5614-9999.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-battery-6689-526.html
+- title（53）：1,200 V 30 A high-voltage rectifier for cable testing
+- description（114）：1,200 V 30 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200 V 30 A high-voltage rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6689-526.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：866；图片：3
+
+## /news/buying/buying-battery-5313-8300.html
+- title（52）：220 V 20 A three-phase rectifier for electrodialysis
+- description（113）：220 V 20 A three-phase rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 20 A three-phase rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5313-8300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：846；图片：3
+
+## /news/buying/buying-ec-6617-9339.html
+- title（58）：800 V 30 A high-voltage rectifier for wastewater treatment
+- description（119）：800 V 30 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：800 V 30 A high-voltage rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6617-9339.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：871；图片：3
+
+## /news/buying/buying-cu-5219-9017.html
+- title（49）：36 V 500 A three-phase rectifier for electrolysis
+- description（110）：36 V 500 A three-phase rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 500 A three-phase rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5219-9017.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-plating-5371-1414.html
+- title（56）：12 V 200 A modular rectifier for metal surface finishing
+- description（117）：12 V 200 A modular rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 200 A modular rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5371-1414.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-battery-6233-2039.html
+- title（49）：24 V 2,000 A plating rectifier for heat treatment
+- description（110）：24 V 2,000 A plating rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 2,000 A plating rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6233-2039.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/buying/buying-battery-5605-2231.html
+- title（48）：36 V 50 A stabilised rectifier for machine tools
+- description（109）：36 V 50 A stabilised rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 50 A stabilised rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5605-2231.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：897；图片：3
+
+## /news/buying/buying-battery-5123-3398.html
+- title（47）：220 V 150 A air-cooled rectifier for capacitors
+- description（108）：220 V 150 A air-cooled rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 150 A air-cooled rectifier for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5123-3398.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-battery-6389-6510.html
+- title（39）：24 V 20 A battery charger for DC panels
+- description（100）：24 V 20 A battery charger for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 20 A battery charger for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6389-6510.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：856；图片：3
+
+## /news/buying/buying-battery-6517-4268.html
+- title（48）：220 V 10 A battery charger for electric vehicles
+- description（109）：220 V 10 A battery charger for electric vehicles: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 10 A battery charger for electric vehicles
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6517-4268.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-h2-4371-1754.html
+- title（57）：24 V 3,000 A high-power rectifier for hydrogen production
+- description（118）：24 V 3,000 A high-power rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 3,000 A high-power rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4371-1754.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
+## /news/buying/buying-battery-4161-223.html
+- title（47）：12 V 20 A thyristor rectifier for machine tools
+- description（108）：12 V 20 A thyristor rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 20 A thyristor rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4161-223.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：883；图片：3
+
+## /news/buying/buying-plating-4040-3914.html
+- title（50）：48 V 500 A high-frequency rectifier for laboratory
+- description（111）：48 V 500 A high-frequency rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A high-frequency rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4040-3914.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：863；图片：3
+
+## /news/buying/buying-battery-6680-1720.html
+- title（53）：1,200 V 20 A high-voltage rectifier for cable testing
+- description（114）：1,200 V 20 A high-voltage rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200 V 20 A high-voltage rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6680-1720.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：869；图片：3
+
+## /news/buying/buying-ec-6562-8175.html
+- title（58）：600 V 10 A high-voltage rectifier for wastewater treatment
+- description（119）：600 V 10 A high-voltage rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：600 V 10 A high-voltage rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6562-8175.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：861；图片：3
+
+## /news/buying/buying-pcb-1339-4665.html
+- title（55）：PCB plating rectifier: technical agreement (multi-tank)
+- description（150）：PCB copper plating — technical agreement essentials (multi-tank parallel line): 4,300 A at 18 V (100 kW single cabinet) for a 1223 dm² load at 3.5, wi
+- h1：PCB plating rectifier: technical agreement (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1339-4665.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：950；图片：3
+
+## /news/buying/buying-battery-4003-5052.html
+- title（48）：36 V 30 A high-frequency rectifier for DC panels
+- description（109）：36 V 30 A high-frequency rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 30 A high-frequency rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4003-5052.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：865；图片：3
+
+## /news/buying/buying-chlor-4894-171.html
+- title（52）：48 V 5,000 A water-cooled rectifier for chlor-alkali
+- description（113）：48 V 5,000 A water-cooled rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 5,000 A water-cooled rectifier for chlor-alkali
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-4894-171.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：855；图片：3
+
+## /news/buying/buying-battery-6784-1705.html
+- title（40）：24 V 30 A DC rectifier for machine tools
+- description（101）：24 V 30 A DC rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 30 A DC rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6784-1705.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：868；图片：3
+
+## /news/buying/buying-chlor-1004-3881.html
+- title（51）：chlor-alkali rectifier: spares and service response
+- description（150）：chlor-alkali electrolysis — spares and service response: 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² load at 4.5, with proc
+- h1：chlor-alkali rectifier: spares and service response
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1004-3881.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：925；图片：3
+
+## /news/buying/buying-battery-6497-3299.html
+- title（48）：110 V 30 A battery charger for electric vehicles
+- description（109）：110 V 30 A battery charger for electric vehicles: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A battery charger for electric vehicles
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6497-3299.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/buying/page-27.html
+- title（39）：Buying Guides - page 27 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 27, newest first. 1119 articles with parameter tables, worked examples and acce
+- h1：Buying Guides — page 27
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-27.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2084；图片：3
+
+## /news/buying/buying-battery-6286-5914.html
+- title（58）：60 V 1,000 A plating rectifier for electrophoretic coating
+- description（119）：60 V 1,000 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 1,000 A plating rectifier for electrophoretic coating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6286-5914.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/buying/buying-cu-4992-8031.html
+- title（48）：24 V 150 A air-cooled rectifier for electrolysis
+- description（109）：24 V 150 A air-cooled rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 150 A air-cooled rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4992-8031.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-ec-1374-6079.html
+- title（53）：electrocoagulation rectifier: acceptance (multi-tank)
+- description（150）：electrochemical water treatment — acceptance and burn-in testing (multi-tank parallel line): 480 A at 60 V (30 kW single cabinet) for a 238 dm² load a
+- h1：electrocoagulation rectifier: acceptance (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1374-6079.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：928；图片：3
+
+## /news/buying/buying-battery-5065-7226.html
+- title（52）：72 V 50 A air-cooled rectifier for battery formation
+- description（113）：72 V 50 A air-cooled rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 50 A air-cooled rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5065-7226.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：903；图片：3
+
+## /news/buying/buying-battery-4320-8476.html
+- title（48）：220 V 50 A thyristor rectifier for cable testing
+- description（109）：220 V 50 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 50 A thyristor rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4320-8476.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：888；图片：3
+
+## /news/buying/buying-battery-5200-7824.html
+- title（50）：24 V 500 A three-phase rectifier for machine tools
+- description（111）：24 V 500 A three-phase rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 500 A three-phase rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5200-7824.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/buying/buying-battery-5054-7849.html
+- title（45）：60 V 200 A air-cooled rectifier for DC panels
+- description（106）：60 V 200 A air-cooled rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 200 A air-cooled rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5054-7849.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：904；图片：3
+
+## /news/buying/buying-chlor-1154-6490.html
+- title（62）：chlor-alkali rectifier: spares and service response (retrofit)
+- description（150）：chlor-alkali electrolysis — spares and service response (legacy rectifier retrofit): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a
+- h1：chlor-alkali rectifier: spares and service response (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1154-6490.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：955；图片：3
+
+## /news/buying/buying-battery-6551-913.html
+- title（41）：380 V 50 A battery charger for capacitors
+- description（102）：380 V 50 A battery charger for capacitors: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A battery charger for capacitors
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6551-913.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：834；图片：3
+
+## /news/buying/buying-battery-6739-8810.html
+- title（55）：2,000 V 10 A high-voltage rectifier for electrodialysis
+- description（116）：2,000 V 10 A high-voltage rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：2,000 V 10 A high-voltage rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6739-8810.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-ec-1224-141.html
+- title（51）：electrocoagulation rectifier: acceptance (retrofit)
+- description（150）：electrochemical water treatment — acceptance and burn-in testing (legacy rectifier retrofit): 5,000 A at 60 V (300 kW single cabinet) for a 2488 dm² l
+- h1：electrocoagulation rectifier: acceptance (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-1224-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：942；图片：3
+
+## /news/buying/buying-h2-4856-5892.html
+- title（57）：36 V 500 A water-cooled rectifier for hydrogen production
+- description（118）：36 V 500 A water-cooled rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 500 A water-cooled rectifier for hydrogen production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-4856-5892.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-h2-1159-6898.html
+- title（57）：H2 electrolysis rectifier: technical agreement (retrofit)
+- description（150）：water electrolysis for hydrogen — technical agreement essentials (legacy rectifier retrofit): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in tot
+- h1：H2 electrolysis rectifier: technical agreement (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1159-6898.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：946；图片：3
+
+## /news/buying/buying-plating-5754-221.html
+- title（47）：380 V 300 A stabilised rectifier for laboratory
+- description（108）：380 V 300 A stabilised rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 300 A stabilised rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5754-221.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：842；图片：3
+
+## /news/buying/buying-battery-5508-9035.html
+- title（45）：110 V 50 A modular rectifier for rail transit
+- description（106）：110 V 50 A modular rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 50 A modular rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5508-9035.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：872；图片：3
+
+## /news/buying/buying-alu-1274-2920.html
+- title（54）：Al smelting rectifier: spares and service (multi-tank)
+- description（150）：aluminium smelting — spares and service response (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m²
+- h1：Al smelting rectifier: spares and service (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-alu-1274-2920.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：943；图片：3
+
+## /news/buying/buying-anodizing-1359-6079.html
+- title（56）：anodising rectifier: acceptance and burn-in (multi-tank)
+- description（150）：aluminium anodising — acceptance and burn-in testing (multi-tank parallel line): 2,000 A at 18 V (50 kW single cabinet) for a 1333 dm² load at 1.5, wi
+- h1：anodising rectifier: acceptance and burn-in (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1359-6079.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：922；图片：3
+
+## /news/buying/buying-battery-5003-3771.html
+- title（48）：36 V 30 A air-cooled rectifier for machine tools
+- description（109）：36 V 30 A air-cooled rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 30 A air-cooled rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5003-3771.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-battery-4963-1776.html
+- title（44）：12 V 30 A air-cooled rectifier for DC panels
+- description（105）：12 V 30 A air-cooled rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 30 A air-cooled rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4963-1776.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-anodizing-6321-8412.html
+- title（62）：72 V 1,000 A plating rectifier for aluminium profile anodising
+- description（123）：72 V 1,000 A plating rectifier for aluminium profile anodising: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,000 A plating rectifier for aluminium profile anodising
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-6321-8412.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：874；图片：3
+
+## /news/buying/buying-foil-1104-7012.html
+- title（53）：copper foil rectifier: acceptance and burn-in testing
+- description（150）：copper foil electrodeposition — acceptance and burn-in testing: 17,900 A at 6 V (100 kW single cabinet) for a 448 dm² load at 40.0, with process windo
+- h1：copper foil rectifier: acceptance and burn-in testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-1104-7012.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
+## /news/buying/buying-chlor-1304-2920.html
+- title（55）：chlor-alkali rectifier: spares and service (multi-tank)
+- description（149）：chlor-alkali electrolysis — spares and service response (multi-tank parallel line): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a
+- h1：chlor-alkali rectifier: spares and service (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1304-2920.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：942；图片：3
+
+## /news/buying/buying-pcb-5017-9800.html
+- title（53）：36 V 200 A air-cooled rectifier for PCB manufacturing
+- description（114）：36 V 200 A air-cooled rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 200 A air-cooled rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5017-9800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：899；图片：3
+
+## /news/buying/buying-cu-4723-8283.html
+- title（44）：220 V 150 A smart rectifier for electrolysis
+- description（105）：220 V 150 A smart rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 150 A smart rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4723-8283.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：884；图片：3
+
+## /news/buying/buying-ec-6173-6322.html
+- title（59）：6 V 1,500 A plating rectifier for electrochemical synthesis
+- description（120）：6 V 1,500 A plating rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：6 V 1,500 A plating rectifier for electrochemical synthesis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6173-6322.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：856；图片：3
+
+## /news/buying/buying-plating-4397-9177.html
+- title（61）：36 V 3,000 A high-power rectifier for metal surface finishing
+- description（122）：36 V 3,000 A high-power rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 3,000 A high-power rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4397-9177.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
+## /news/buying/buying-plating-4711-197.html
+- title（45）：220 V 20 A smart rectifier for electroplating
+- description（106）：220 V 20 A smart rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 20 A smart rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4711-197.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：880；图片：3
+
+## /news/buying/buying-pcb-5330-6371.html
+- title（55）：220 V 200 A three-phase rectifier for PCB manufacturing
+- description（116）：220 V 200 A three-phase rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 200 A three-phase rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5330-6371.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-battery-6197-2964.html
+- title（53）：12 V 3,000 A plating rectifier for continuous casting
+- description（114）：12 V 3,000 A plating rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 3,000 A plating rectifier for continuous casting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6197-2964.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：851；图片：3
+
+## /news/buying/buying-plating-1484-5975.html
+- title（58）：plating rectifier: spares and service response (acid mist)
+- description（150）：hardware electroplating — spares and service response (humid acid-mist plant): 8,200 A at 12 V (100 kW single cabinet) for a 2048 dm² load at 4.0, wit
+- h1：plating rectifier: spares and service response (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1484-5975.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：935；图片：3
+
+## /news/buying/buying-h2-1469-5975.html
+- title（57）：H2 electrolysis rectifier: spares and service (acid mist)
+- description（150）：water electrolysis for hydrogen — spares and service response (humid acid-mist plant): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) fo
+- h1：H2 electrolysis rectifier: spares and service (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1469-5975.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：959；图片：3
+
+## /news/buying/buying-anodizing-4959-9912.html
+- title（59）：110V 5,000A water-cooled rectifier - Rectifier Power Supply
+- description（95）：110V 5,000A water-cooled rectifier: process window, cable and busbar sizing, acceptance checks.
+- h1：110V 5,000A water-cooled rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-4959-9912.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：866；图片：3
+
+## /news/buying/buying-battery-5566-7406.html
+- title（50）：12 V 50 A stabilised rectifier for electrodialysis
+- description（111）：12 V 50 A stabilised rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 50 A stabilised rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5566-7406.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-battery-4712-1630.html
+- title（43）：220 V 20 A smart rectifier for rail transit
+- description（104）：220 V 20 A smart rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 20 A smart rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4712-1630.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-plating-4113-5163.html
+- title（54）：110 V 300 A high-frequency rectifier for metal surface
+- description（125）：110 V 300 A high-frequency rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 300 A high-frequency rectifier for metal surface
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4113-5163.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：871；图片：3
+
+## /news/buying/buying-battery-4229-2956.html
+- title（47）：48 V 20 A thyristor rectifier for cable testing
+- description（108）：48 V 20 A thyristor rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 20 A thyristor rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4229-2956.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
+
+## /news/buying/buying-plating-5571-9560.html
+- title（50）：12 V 150 A stabilised rectifier for electroplating
+- description（111）：12 V 150 A stabilised rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 150 A stabilised rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5571-9560.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：844；图片：3
+
+## /news/buying/buying-ec-6318-4187.html
+- title（60）：72 V 1,000 A plating rectifier for electrochemical synthesis
+- description（121）：72 V 1,000 A plating rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,000 A plating rectifier for electrochemical synthesis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-6318-4187.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-5108-6516.html
+- title（54）：110 V 500 A air-cooled rectifier for battery formation
+- description（115）：110 V 500 A air-cooled rectifier for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 500 A air-cooled rectifier for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5108-6516.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
+
+## /news/buying/buying-chlor-1444-3379.html
+- title（55）：chlor-alkali rectifier: technical agreement (acid mist)
+- description（149）：chlor-alkali electrolysis — technical agreement essentials (humid acid-mist plant): 9,000 A at 400 V (1000 kW × 4 cabinets (4,000 kW in total)) for a
+- h1：chlor-alkali rectifier: technical agreement (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-chlor-1444-3379.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：920；图片：3
+
+## /news/buying/buying-plating-4416-7847.html
+- title（52）：48 V 1,500 A high-power rectifier for electroplating
+- description（113）：48 V 1,500 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 1,500 A high-power rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4416-7847.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：885；图片：3
+
+## /news/buying/buying-battery-6700-9063.html
+- title（55）：1,200 V 80 A high-voltage rectifier for electrodialysis
+- description（116）：1,200 V 80 A high-voltage rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：1,200 V 80 A high-voltage rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6700-9063.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-alu-1414-3379.html
+- title（54）：Al smelting rectifier: technical agreement (acid mist)
+- description（150）：aluminium smelting — technical agreement essentials (humid acid-mist plant): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m²
+- h1：Al smelting rectifier: technical agreement (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-alu-1414-3379.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/buying/buying-pcb-1494-6463.html
+- title（57）：PCB plating rectifier: acceptance and burn-in (acid mist)
+- description（150）：PCB copper plating — acceptance and burn-in testing (humid acid-mist plant): 2,500 A at 18 V (50 kW single cabinet) for a 718 dm² load at 3.5, with pr
+- h1：PCB plating rectifier: acceptance and burn-in (acid mist)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1494-6463.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：929；图片：3
+
+## /news/buying/buying-battery-4793-7925.html
+- title（59）：12 V 1,000 A water-cooled rectifier for rare earth smelting
+- description（120）：12 V 1,000 A water-cooled rectifier for rare earth smelting: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 1,000 A water-cooled rectifier for rare earth smelting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4793-7925.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：854；图片：3
+
+## /news/buying/buying-battery-6471-126.html
+- title（43）：72 V 100 A battery charger for rail transit
+- description（104）：72 V 100 A battery charger for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 100 A battery charger for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6471-126.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/buying/buying-battery-6598-6045.html
+- title（49）：600V 80A high-voltage rectifier for electrostatic
+- description（124）：600V 80A high-voltage rectifier for electrostatic precipitation: process window, cable and busbar sizing, acceptance checks.
+- h1：600V 80A high-voltage rectifier for electrostatic
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6598-6045.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：876；图片：3
+
+## /news/buying/buying-battery-4292-2453.html
+- title（48）：110 V 30 A thyristor rectifier for machine tools
+- description（109）：110 V 30 A thyristor rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A thyristor rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4292-2453.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：895；图片：3
+
+## /news/buying/buying-battery-5866-5775.html
+- title（40）：60 V 50 A pulsed rectifier for DC panels
+- description（101）：60 V 50 A pulsed rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 50 A pulsed rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5866-5775.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
+## /news/buying/buying-battery-6394-7071.html
+- title（39）：24 V 30 A battery charger for DC panels
+- description（100）：24 V 30 A battery charger for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 30 A battery charger for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6394-7071.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/buying/buying-battery-4182-2115.html
+- title（47）：12 V 200 A thyristor rectifier for rail transit
+- description（108）：12 V 200 A thyristor rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 200 A thyristor rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4182-2115.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：879；图片：3
+
+## /news/buying/buying-battery-5416-599.html
+- title（41）：36 V 50 A modular rectifier for DC panels
+- description（102）：36 V 50 A modular rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 50 A modular rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5416-599.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：887；图片：3
+
+## /news/buying/buying-battery-6283-5448.html
+- title（56）：60 V 800 A plating rectifier for electrophoretic coating
+- description（117）：60 V 800 A plating rectifier for electrophoretic coating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 800 A plating rectifier for electrophoretic coating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6283-5448.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-battery-5454-2325.html
+- title（49）：60 V 30 A modular rectifier for induction heating
+- description（110）：60 V 30 A modular rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 30 A modular rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5454-2325.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-battery-4250-4262.html
+- title（43）：60 V 30 A thyristor rectifier for DC panels
+- description（104）：60 V 30 A thyristor rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 30 A thyristor rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4250-4262.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：893；图片：3
+
+## /news/buying/buying-battery-4270-3354.html
+- title（44）：60 V 500 A thyristor rectifier for DC panels
+- description（105）：60 V 500 A thyristor rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 500 A thyristor rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4270-3354.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：917；图片：3
+
+## /news/buying/buying-pcb-1194-141.html
+- title（56）：PCB plating rectifier: acceptance and burn-in (retrofit)
+- description（150）：PCB copper plating — acceptance and burn-in testing (legacy rectifier retrofit): 1,900 A at 18 V (30 kW single cabinet) for a 538 dm² load at 3.5, wit
+- h1：PCB plating rectifier: acceptance and burn-in (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1194-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：933；图片：3
+
+## /news/buying/buying-cu-4090-5791.html
+- title（52）：110 V 20 A high-frequency rectifier for electrolysis
+- description（113）：110 V 20 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 20 A high-frequency rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4090-5791.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
+
+## /news/buying/buying-cu-4144-8464.html
+- title（52）：380 V 30 A high-frequency rectifier for electrolysis
+- description（113）：380 V 30 A high-frequency rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 30 A high-frequency rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4144-8464.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：858；图片：3
+
+## /news/buying/buying-plating-6133-3211.html
+- title（54）：72 V 1,500 A electrolysis rectifier for electroplating
+- description（115）：72 V 1,500 A electrolysis rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,500 A electrolysis rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6133-3211.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：857；图片：3
+
+## /news/buying/buying-ec-4493-8193.html
+- title（57）：72 V 1,500 A high-power rectifier for cathodic protection
+- description（118）：72 V 1,500 A high-power rectifier for cathodic protection: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,500 A high-power rectifier for cathodic protection
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4493-8193.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-cu-6225-8478.html
+- title（50）：24 V 800 A electrolysis rectifier for electrolysis
+- description（111）：24 V 800 A electrolysis rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 800 A electrolysis rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-6225-8478.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-ec-5958-9674.html
+- title（53）：380 V 500 A pulsed rectifier for wastewater treatment
+- description（114）：380 V 500 A pulsed rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 500 A pulsed rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5958-9674.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：859；图片：3
+
+## /news/buying/buying-battery-5711-30.html
+- title（49）：220 V 50 A stabilised rectifier for machine tools
+- description（110）：220 V 50 A stabilised rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 50 A stabilised rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5711-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：867；图片：3
+
+## /news/buying/buying-foil-6312-2288.html
+- title（55）：72 V 800 A plating rectifier for copper foil production
+- description（116）：72 V 800 A plating rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 800 A plating rectifier for copper foil production
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-foil-6312-2288.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：896；图片：3
+
+## /news/buying/buying-battery-6808-2101.html
+- title（41）：36 V 150 A DC rectifier for machine tools
+- description（102）：36 V 150 A DC rectifier for machine tools: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 150 A DC rectifier for machine tools
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6808-2101.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-cu-5595-211.html
+- title（48）：24 V 200 A stabilised rectifier for electrolysis
+- description（109）：24 V 200 A stabilised rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：24 V 200 A stabilised rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-5595-211.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：870；图片：3
+
+## /news/buying/buying-plating-4212-3070.html
+- title（44）：36 V 30 A thyristor rectifier for laboratory
+- description（105）：36 V 30 A thyristor rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：36 V 30 A thyristor rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4212-3070.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：853；图片：3
+
+## /news/buying/buying-battery-5833-2549.html
+- title（45）：48 V 20 A pulsed rectifier for heat treatment
+- description（106）：48 V 20 A pulsed rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 20 A pulsed rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5833-2549.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：909；图片：3
+
+## /news/buying/buying-battery-4055-2664.html
+- title（49）：60 V 150 A high-frequency rectifier for DC panels
+- description（110）：60 V 150 A high-frequency rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 150 A high-frequency rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4055-2664.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：891；图片：3
+
+## /news/buying/buying-plating-4485-9936.html
+- title（52）：72 V 1,000 A high-power rectifier for electroplating
+- description（113）：72 V 1,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,000 A high-power rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4485-9936.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
+
+## /news/buying/buying-ec-4845-5963.html
+- title（53）：24V 2,000A water-cooled rectifier for electrochemical
+- description（124）：24V 2,000A water-cooled rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：24V 2,000A water-cooled rectifier for electrochemical
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4845-5963.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：845；图片：3
+
+## /news/buying/buying-pcb-5862-4699.html
+- title（48）：60 V 30 A pulsed rectifier for PCB manufacturing
+- description（109）：60 V 30 A pulsed rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 30 A pulsed rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5862-4699.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：887；图片：3
+
+## /news/buying/buying-battery-5144-5370.html
+- title（53）：380 V 50 A air-cooled rectifier for induction heating
+- description（114）：380 V 50 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A air-cooled rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5144-5370.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-4132-2557.html
+- title（53）：220 V 150 A high-frequency rectifier for rail transit
+- description（114）：220 V 150 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 150 A high-frequency rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4132-2557.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/buying/buying-cu-1134-141.html
+- title（53）：Cu/Zn electrowinning rectifier: acceptance (retrofit)
+- description（150）：copper and zinc electrowinning — acceptance and burn-in testing (legacy rectifier retrofit): 43,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in tota
+- h1：Cu/Zn electrowinning rectifier: acceptance (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1134-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/buying/buying-battery-1239-141.html
+- title（62）：battery formation rectifier: acceptance and burn-in (retrofit)
+- description（150）：battery formation and cycling — acceptance and burn-in testing (legacy rectifier retrofit): 310 A at 300 V (100 kW single cabinet) for a 57 通道 load at
+- h1：battery formation rectifier: acceptance and burn-in (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1239-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/buying/buying-ec-5378-874.html
+- title（53）：12 V 300 A modular rectifier for wastewater treatment
+- description（114）：12 V 300 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 300 A modular rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5378-874.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-battery-4644-5768.html
+- title（44）：48 V 150 A smart rectifier for cable testing
+- description（105）：48 V 150 A smart rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 150 A smart rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4644-5768.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/buying/buying-plating-6892-7331.html
+- title（51）：110 V 30 A DC rectifier for metal surface finishing
+- description（112）：110 V 30 A DC rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A DC rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6892-7331.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：892；图片：3
+
+## /news/buying/buying-h2-1319-2920.html
+- title（58）：H2 electrolysis rectifier: spares and service (multi-tank)
+- description（150）：water electrolysis for hydrogen — spares and service response (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：H2 electrolysis rectifier: spares and service (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1319-2920.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
+
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

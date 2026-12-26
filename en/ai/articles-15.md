@@ -1001,4 +1001,4 @@
 - Summary: electropolishing: 1000 A 24 V pulse for electropolishing: line upgrade experience. 7,800 A at 12 V DC (100 kW cabinet), sized at 15–40 A/dm².
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

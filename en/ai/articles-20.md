@@ -1001,4 +1001,4 @@
 - Summary: 36 V 20 A high-frequency rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

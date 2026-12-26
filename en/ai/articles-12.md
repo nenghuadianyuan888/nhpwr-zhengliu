@@ -1001,4 +1001,4 @@
 - Summary: xenon and UV curing: 150 A 30 V modular for xenon and UV curing: throughput ramp-up. 110 A at 300 V DC (30 kW cabinet), sized at 20–150 A arc.
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

@@ -1001,4 +1001,4 @@
 - /products/plating-finishing/nh-plt24-20000-6.html（products）
 - /products/plating-finishing/nh-plt100-10000.html（products）
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

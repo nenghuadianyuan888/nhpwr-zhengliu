@@ -1001,4 +1001,4 @@
 - Summary: nickel and cobalt electrowinning: 6000 A 250 V SCR phase-control for nickel-cobalt EW #5. 18,200 A at 200 V DC (1000 kW x 4 units)
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

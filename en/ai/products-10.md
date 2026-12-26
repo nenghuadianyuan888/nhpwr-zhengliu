@@ -3001,4 +3001,4 @@
 - Features: 风冷、高频开关
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

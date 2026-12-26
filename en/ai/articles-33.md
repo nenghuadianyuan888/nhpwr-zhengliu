@@ -1001,4 +1001,4 @@
 - Summary: 800 V 10 A high-voltage rectifier for hydrogen production: process window, cable and busbar sizing, acceptance checks.
 
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

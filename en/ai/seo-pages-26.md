@@ -1,4504 +1,4504 @@
 # Rectifier Power Supply — seo-pages (26/36)
 
-## /products/crystal-growth/nh-cry40-3000-6.html
-- title（53）：NH-CRY40-3000-6 40 V 3000 A crystal growing rectifier
-- description（142）：NH-CRY40-3000-6 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-5.html
-- title（50）：NH-CRY10-2000-5 20 kW 10 V / 2000 A Crystal Growth
-- description（138）：NH-CRY10-2000-5 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 10 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry30-200-4.html
-- title（50）：NH-CRY30-200-4 30 V 200 A vacuum melting rectifier
-- description（142）：NH-CRY30-200-4 30 V 200 A vacuum melting rectifier: 6.0 kW, 30.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 200 A vacuum melting rectifier (NH-CRY30-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-200-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-12.html
-- title（54）：NH-CRY36-4000-12 36 V 4000 A crystal growing rectifier
-- description（143）：NH-CRY36-4000-12 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-10.html
-- title（54）：NH-CRY36-4000-10 36 V 4000 A crystal growing rectifier
-- description（143）：NH-CRY36-4000-10 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry40-8000-4.html
-- title（53）：NH-CRY40-8000-4 40 V 8000 A SiC rod heating rectifier
-- description（149）：NH-CRY40-8000-4 40 V 8000 A SiC rod heating rectifier: 320.0 kW, 40.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 8000 A SiC rod heating rectifier (NH-CRY40-8000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-8000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry200-500-5.html
-- title（52）：NH-CRY200-500-5 200 V 500 A vacuum melting rectifier
-- description（147）：NH-CRY200-500-5 200 V 500 A vacuum melting rectifier: 100.0 kW, 200.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 500 A vacuum melting rectifier (NH-CRY200-500-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-500-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry80-25000.html
-- title（52）：NH-CRY80-25000 2000 kW 80 V / 25000 A Crystal Growth
-- description（144）：NH-CRY80-25000 2000 kW 80 V / 25000 A Crystal Growth: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 80 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-25000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/crystal-growth/nh-cry50-500-10.html
-- title（51）：NH-CRY50-500-10 50 V 500 A vacuum melting rectifier
-- description（144）：NH-CRY50-500-10 50 V 500 A vacuum melting rectifier: 25.0 kW, 50.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 500 A vacuum melting rectifier (NH-CRY50-500-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-6.html
-- title（51）：NH-CRY30-5000-6 150 kW 30 V / 5000 A Crystal Growth
-- description（140）：NH-CRY30-5000-6 150 kW 30 V / 5000 A Crystal Growth: 150 kW, 30 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 30 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-5000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/crystal-growth/nh-cry350-200-9.html
-- title（56）：NH-CRY350-200-9 350 V 200 A resistance heating rectifier
-- description（144）：NH-CRY350-200-9 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry40-1000.html
-- title（48）：NH-CRY40-1000 40 kW 40 V / 1000 A Crystal Growth
-- description（137）：NH-CRY40-1000 40 kW 40 V / 1000 A Crystal Growth: 40 kW, 40 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 kW 40 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1477；图片：6
-
-## /products/crystal-growth/nh-cry1000-1000-4.html
-- title（56）：NH-CRY1000-1000-4 1000 kW 1000 V / 1000 A Crystal Growth
-- description（149）：NH-CRY1000-1000-4 1000 kW 1000 V / 1000 A Crystal Growth: 1000 kW, 1000 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 1000 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-1000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-1000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-9.html
-- title（57）：NH-CRY400-1000-9 400 V 1000 A poly-Si reduction rectifier
-- description（154）：NH-CRY400-1000-9 400 V 1000 A poly-Si reduction rectifier: 400.0 kW, 400.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 1000 A poly-Si reduction rectifier (NH-CRY400-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry50-500-6.html
-- title（48）：NH-CRY50-500-6 25 kW 50 V / 500 A Crystal Growth
-- description（135）：NH-CRY50-500-6 25 kW 50 V / 500 A Crystal Growth: 25 kW, 50 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：25 kW 50 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-500-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1470；图片：6
-
-## /products/crystal-growth/nh-cry200-3000.html
-- title（51）：NH-CRY200-3000 600 kW 200 V / 3000 A Crystal Growth
-- description（142）：NH-CRY200-3000 600 kW 200 V / 3000 A Crystal Growth: 600 kW, 200 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 kW 200 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1471；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-3.html
-- title（51）：NH-CRY50-3000-3 150 kW 50 V / 3000 A Crystal Growth
-- description（140）：NH-CRY50-3000-3 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry60-10000.html
-- title（51）：NH-CRY60-10000 600 kW 60 V / 10000 A Crystal Growth
-- description（142）：NH-CRY60-10000 600 kW 60 V / 10000 A Crystal Growth: 600 kW, 60 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 kW 60 V / 10000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/crystal-growth/nh-cry50-15000.html
-- title（51）：NH-CRY50-15000 750 kW 50 V / 15000 A Crystal Growth
-- description（142）：NH-CRY50-15000 750 kW 50 V / 15000 A Crystal Growth: 750 kW, 50 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：750 kW 50 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/crystal-growth/nh-cry350-200-14.html
-- title（57）：NH-CRY350-200-14 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-14 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-18.html
-- title（54）：NH-CRY50-3000-18 50 V 3000 A sapphire growth rectifier
-- description（149）：NH-CRY50-3000-18 50 V 3000 A sapphire growth rectifier: 150.0 kW, 50.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 3000 A sapphire growth rectifier (NH-CRY50-3000-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/crystal-growth/nh-cry10-5000-3.html
-- title（50）：NH-CRY10-5000-3 50 kW 10 V / 5000 A Crystal Growth
-- description（138）：NH-CRY10-5000-3 50 kW 10 V / 5000 A Crystal Growth: 50 kW, 10 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 kW 10 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry1000-2000.html
-- title（54）：NH-CRY1000-2000 2000 kW 1000 V / 2000 A Crystal Growth
-- description（147）：NH-CRY1000-2000 2000 kW 1000 V / 2000 A Crystal Growth: 2000 kW, 1000 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 1000 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/crystal-growth/nh-cry1000-200-3.html
-- title（53）：NH-CRY1000-200-3 200 kW 1000 V / 200 A Crystal Growth
-- description（144）：NH-CRY1000-200-3 200 kW 1000 V / 200 A Crystal Growth: 200 kW, 1000 V, 200 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 1000 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/crystal-growth/nh-cry100-25000-2.html
-- title（57）：NH-CRY100-25000-2 100 V 25000 A SiC rod heating rectifier
-- description（156）：NH-CRY100-25000-2 100 V 25000 A SiC rod heating rectifier: 2500.0 kW, 100.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 25000 A SiC rod heating rectifier (NH-CRY100-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/crystal-growth/nh-cry20-3000-9.html
-- title（54）：NH-CRY20-3000-9 20 V 3000 A vacuum sintering rectifier
-- description（148）：NH-CRY20-3000-9 20 V 3000 A vacuum sintering rectifier: 60.0 kW, 20.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 3000 A vacuum sintering rectifier (NH-CRY20-3000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-15.html
-- title（62）：NH-CRY80-25000-15 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-15 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/crystal-growth/nh-cry20-5000-4.html
-- title（53）：NH-CRY20-5000-4 20 V 5000 A SiC rod heating rectifier
-- description（148）：NH-CRY20-5000-4 20 V 5000 A SiC rod heating rectifier: 100.0 kW, 20.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 5000 A SiC rod heating rectifier (NH-CRY20-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-7.html
-- title（61）：NH-CRY80-25000-7 80 V 25000 A graphitising furnaces rectifier
-- description（153）：NH-CRY80-25000-7 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry1000-1000-5.html
-- title（56）：NH-CRY1000-1000-5 1000 kW 1000 V / 1000 A Crystal Growth
-- description（149）：NH-CRY1000-1000-5 1000 kW 1000 V / 1000 A Crystal Growth: 1000 kW, 1000 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 1000 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry600-500-6.html
-- title（55）：NH-CRY600-500-6 600 V 500 A poly-Si reduction rectifier
-- description（151）：NH-CRY600-500-6 600 V 500 A poly-Si reduction rectifier: 300.0 kW, 600.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 500 A poly-Si reduction rectifier (NH-CRY600-500-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-500-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry80-8000-4.html
-- title（51）：NH-CRY80-8000-4 640 kW 80 V / 8000 A Crystal Growth
-- description（141）：NH-CRY80-8000-4 640 kW 80 V / 8000 A Crystal Growth: 640 kW, 80 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：640 kW 80 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-8000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-8000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1473；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-19.html
-- title（62）：NH-CRY80-25000-19 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-19 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-16.html
-- title（55）：NH-CRY100-2000-16 100 V 2000 A mono-Si growth rectifier
-- description（152）：NH-CRY100-2000-16 100 V 2000 A mono-Si growth rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 2000 A mono-Si growth rectifier (NH-CRY100-2000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-14.html
-- title（60）：NH-CRY50-3000-14 50 V 3000 A graphitising furnaces rectifier
-- description（155）：NH-CRY50-3000-14 50 V 3000 A graphitising furnaces rectifier: 150.0 kW, 50.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 3000 A graphitising furnaces rectifier (NH-CRY50-3000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/crystal-growth/nh-cry200-5000-2.html
-- title（54）：NH-CRY200-5000-2 1000 kW 200 V / 5000 A Crystal Growth
-- description（146）：NH-CRY200-5000-2 1000 kW 200 V / 5000 A Crystal Growth: 1000 kW, 200 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 200 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/crystal-growth/nh-cry20-3000-8.html
-- title（59）：NH-CRY20-3000-8 20 V 3000 A graphitising furnaces rectifier
-- description（153）：NH-CRY20-3000-8 20 V 3000 A graphitising furnaces rectifier: 60.0 kW, 20.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 3000 A graphitising furnaces rectifier (NH-CRY20-3000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry100-8000.html
-- title（51）：NH-CRY100-8000 800 kW 100 V / 8000 A Crystal Growth
-- description（142）：NH-CRY100-8000 800 kW 100 V / 8000 A Crystal Growth: 800 kW, 100 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：800 kW 100 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry600-10.html
-- title（45）：NH-CRY600-10 6 kW 600 V / 10 A Crystal Growth
-- description（131）：NH-CRY600-10 6 kW 600 V / 10 A Crystal Growth: 6 kW, 600 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：6 kW 600 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1471；图片：6
-
-## /products/crystal-growth/nh-cry600-1000.html
-- title（51）：NH-CRY600-1000 600 kW 600 V / 1000 A Crystal Growth
-- description（132）：NH-CRY600-1000 600 kW 600 V / 1000 A Crystal Growth: 600 kW, 600 V, 1000 A, 12-pulse rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：600 kW 600 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000.html
+## /products/water-treatment/nh-wtr100-1000.html
+- title（58）：NH-WTR100-1000 100 kW 100 V / 1000 A Water Treatment & ESP
+- description（151）：NH-WTR100-1000 100 kW 100 V / 1000 A Water Treatment & ESP: 100 kW, 100 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 100 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR100-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-1000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1448；图片：6
 
-## /products/crystal-growth/nh-cry60-30000-4.html
-- title（61）：NH-CRY60-30000-4 60 V 30000 A graphitising furnaces rectifier
-- description（153）：NH-CRY60-30000-4 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-4.html
+## /products/water-treatment/nh-wtr15-1500-13.html
+- title（51）：NH-WTR15-1500-13 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-13 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
+- 词数：1409；图片：6
 
-## /products/crystal-growth/nh-cry100-100-3.html
-- title（50）：NH-CRY100-100-3 10 kW 100 V / 100 A Crystal Growth
-- description（138）：NH-CRY100-100-3 10 kW 100 V / 100 A Crystal Growth: 10 kW, 100 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 kW 100 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-100-3.html
+## /products/water-treatment/nh-wtr60-1000ma-2.html
+- title（58）：NH-WTR60-1000mA-2 0.06 kW 60 V / 1 A Water Treatment & ESP
+- description（156）：NH-WTR60-1000mA-2 0.06 kW 60 V / 1 A Water Treatment & ESP: 0.06 kW, 60 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.06 kW 60 V / 1 A Water Treatment & ESP Rectifiers (NH-WTR60-1000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
+- 词数：1443；图片：6
 
-## /products/crystal-growth/nh-cry600-1000-3.html
-- title（53）：NH-CRY600-1000-3 600 kW 600 V / 1000 A Crystal Growth
-- description（144）：NH-CRY600-1000-3 600 kW 600 V / 1000 A Crystal Growth: 600 kW, 600 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 kW 600 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1484；图片：6
-
-## /products/crystal-growth/page-16.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.16 | Nenghua
-- description（157）：Page 16. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 16
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-16.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1771；图片：51
-
-## /products/crystal-growth/nh-cry100-20000-25.html
-- title（59）：NH-CRY100-20000-25 100 V 20000 A vacuum sintering rectifier
-- description（158）：NH-CRY100-20000-25 100 V 20000 A vacuum sintering rectifier: 2000.0 kW, 100.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A vacuum sintering rectifier (NH-CRY100-20000-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry100-8000-3.html
-- title（53）：NH-CRY100-8000-3 800 kW 100 V / 8000 A Crystal Growth
-- description（144）：NH-CRY100-8000-3 800 kW 100 V / 8000 A Crystal Growth: 800 kW, 100 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：800 kW 100 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-8000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-8000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/crystal-growth/nh-cry80-200-3.html
-- title（48）：NH-CRY80-200-3 16 kW 80 V / 200 A Crystal Growth
-- description（135）：NH-CRY80-200-3 16 kW 80 V / 200 A Crystal Growth: 16 kW, 80 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：16 kW 80 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1475；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-6.html
-- title（53）：NH-CRY60-1000-6 60 V 1000 A SiC rod heating rectifier
-- description（147）：NH-CRY60-1000-6 60 V 1000 A SiC rod heating rectifier: 60.0 kW, 60.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 1000 A SiC rod heating rectifier (NH-CRY60-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry80-8000-5.html
-- title（54）：NH-CRY80-8000-5 80 V 8000 A vacuum sintering rectifier
-- description（150）：NH-CRY80-8000-5 80 V 8000 A vacuum sintering rectifier: 640.0 kW, 80.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 8000 A vacuum sintering rectifier (NH-CRY80-8000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-8000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-5.html
-- title（54）：NH-CRY400-3000-5 1200 kW 400 V / 3000 A Crystal Growth
-- description（146）：NH-CRY400-3000-5 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1200 kW 400 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/page-17.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.17 | Nenghua
-- description（157）：Page 17. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 17
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-17.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1772；图片：51
-
-## /products/crystal-growth/nh-cry600-200-9.html
-- title（52）：NH-CRY600-200-9 600 V 200 A vacuum melting rectifier
-- description（147）：NH-CRY600-200-9 600 V 200 A vacuum melting rectifier: 120.0 kW, 600.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 200 A vacuum melting rectifier (NH-CRY600-200-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-9.html
-- title（61）：NH-CRY80-25000-9 80 V 25000 A graphitising furnaces rectifier
-- description（153）：NH-CRY80-25000-9 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-9.html
+## /products/water-treatment/nh-wtr150-500-7.html
+- title（56）：NH-WTR150-500-7 150 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR150-500-7 150 V 500 A electrocoagulation rectifier: 75.0 kW, 150.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 500 A electrocoagulation rectifier (NH-WTR150-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-500-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1420；图片：6
 
-## /products/crystal-growth/nh-cry350-200-10.html
-- title（57）：NH-CRY350-200-10 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-10 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry50-20000-4.html
-- title（61）：NH-CRY50-20000-4 50 V 20000 A graphitising furnaces rectifier
-- description（151）：NH-CRY50-20000-4 50 V 20000 A graphitising furnaces rectifier: 1000.0 kW, 50.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air.
-- h1：50 V 20000 A graphitising furnaces rectifier (NH-CRY50-20000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry600-1000-6.html
-- title（54）：NH-CRY600-1000-6 600 V 1000 A crystal growth rectifier
-- description（151）：NH-CRY600-1000-6 600 V 1000 A crystal growth rectifier: 600.0 kW, 600.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 1000 A crystal growth rectifier (NH-CRY600-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/crystal-growth/nh-cry40-25000-5.html
-- title（56）：NH-CRY40-25000-5 40 V 25000 A graphite heating rectifier
-- description（154）：NH-CRY40-25000-5 40 V 25000 A graphite heating rectifier: 1000.0 kW, 40.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 25000 A graphite heating rectifier (NH-CRY40-25000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-9.html
-- title（53）：NH-CRY100-20000-9 100 V 20000 A graphitising furnaces
-- description（156）：NH-CRY100-20000-9 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry100-3000-2.html
-- title（53）：NH-CRY100-3000-2 300 kW 100 V / 3000 A Crystal Growth
-- description（144）：NH-CRY100-3000-2 300 kW 100 V / 3000 A Crystal Growth: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：300 kW 100 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/crystal-growth/nh-cry400-150.html
-- title（54）：NH-CRY400-150 400 V 150 A resistance heating rectifier
-- description（142）：NH-CRY400-150 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/nh-cry50-500-9.html
-- title（51）：NH-CRY50-500-9 50 V 500 A sapphire growth rectifier
-- description（144）：NH-CRY50-500-9 50 V 500 A sapphire growth rectifier: 25.0 kW, 50.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 500 A sapphire growth rectifier (NH-CRY50-500-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/nh-cry30-3000.html
-- title（48）：NH-CRY30-3000 90 kW 30 V / 3000 A Crystal Growth
-- description（136）：NH-CRY30-3000 90 kW 30 V / 3000 A Crystal Growth: 90 kW, 30 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：90 kW 30 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry80-100.html
-- title（45）：NH-CRY80-100 8 kW 80 V / 100 A Crystal Growth
-- description（131）：NH-CRY80-100 8 kW 80 V / 100 A Crystal Growth: 8 kW, 80 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：8 kW 80 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-5.html
-- title（53）：NH-CRY100-1000-5 100 kW 100 V / 1000 A Crystal Growth
-- description（143）：NH-CRY100-1000-5 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/crystal-growth/nh-cry40-1000-10.html
-- title（54）：NH-CRY40-1000-10 40 V 1000 A SiC rod heating rectifier
-- description（148）：NH-CRY40-1000-10 40 V 1000 A SiC rod heating rectifier: 40.0 kW, 40.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 1000 A SiC rod heating rectifier (NH-CRY40-1000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/crystal-growth/nh-cry80-15000.html
-- title（52）：NH-CRY80-15000 1200 kW 80 V / 15000 A Crystal Growth
-- description（144）：NH-CRY80-15000 1200 kW 80 V / 15000 A Crystal Growth: 1200 kW, 80 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1200 kW 80 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-16.html
-- title（62）：NH-CRY80-25000-16 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-16 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/crystal-growth/nh-cry40-1000-7.html
-- title（57）：NH-CRY40-1000-7 40 V 1000 A hot-press sintering rectifier
-- description（152）：NH-CRY40-1000-7 40 V 1000 A hot-press sintering rectifier: 40.0 kW, 40.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 1000 A hot-press sintering rectifier (NH-CRY40-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry200-2000-5.html
-- title（54）：NH-CRY200-2000-5 200 V 2000 A mono-Si growth rectifier
-- description（151）：NH-CRY200-2000-5 200 V 2000 A mono-Si growth rectifier: 400.0 kW, 200.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 2000 A mono-Si growth rectifier (NH-CRY200-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-12.html
-- title（58）：NH-CRY10-2000-12 10 V 2000 A hot-press sintering rectifier
-- description（152）：NH-CRY10-2000-12 10 V 2000 A hot-press sintering rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 2000 A hot-press sintering rectifier (NH-CRY10-2000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-17.html
-- title（62）：NH-CRY80-25000-17 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-17 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-11.html
-- title（55）：NH-CRY50-1000-11 50 V 1000 A vacuum sintering rectifier
-- description（149）：NH-CRY50-1000-11 50 V 1000 A vacuum sintering rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 1000 A vacuum sintering rectifier (NH-CRY50-1000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/crystal-growth/nh-cry1000-200-4.html
-- title（54）：NH-CRY1000-200-4 1000 V 200 A mono-Si growth rectifier
-- description（151）：NH-CRY1000-200-4 1000 V 200 A mono-Si growth rectifier: 200.0 kW, 1000.0 V, 200.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 200 A mono-Si growth rectifier (NH-CRY1000-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-200-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-11.html
-- title（55）：NH-CRY1000-100-11 1000 V 100 A vacuum melting rectifier
-- description（151）：NH-CRY1000-100-11 1000 V 100 A vacuum melting rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 100 A vacuum melting rectifier (NH-CRY1000-100-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-6.html
-- title（51）：NH-CRY50-3000-6 150 kW 50 V / 3000 A Crystal Growth
-- description（140）：NH-CRY50-3000-6 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1470；图片：6
-
-## /products/crystal-growth/nh-cry30-15000-6.html
-- title（56）：NH-CRY30-15000-6 30 V 15000 A graphite heating rectifier
-- description（153）：NH-CRY30-15000-6 30 V 15000 A graphite heating rectifier: 450.0 kW, 30.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 15000 A graphite heating rectifier (NH-CRY30-15000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/crystal-growth/nh-cry80-5000-4.html
-- title（48）：NH-CRY80-5000-4 80 V 5000 A SiC growth rectifier
-- description（144）：NH-CRY80-5000-4 80 V 5000 A SiC growth rectifier: 400.0 kW, 80.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 5000 A SiC growth rectifier (NH-CRY80-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry80-8000-8.html
-- title（57）：NH-CRY80-8000-8 80 V 8000 A hot-press sintering rectifier
-- description（153）：NH-CRY80-8000-8 80 V 8000 A hot-press sintering rectifier: 640.0 kW, 80.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 8000 A hot-press sintering rectifier (NH-CRY80-8000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-8000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry20-5000.html
-- title（49）：NH-CRY20-5000 100 kW 20 V / 5000 A Crystal Growth
-- description（138）：NH-CRY20-5000 100 kW 20 V / 5000 A Crystal Growth: 100 kW, 20 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 20 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1470；图片：6
-
-## /products/crystal-growth/nh-cry10-1000-3.html
-- title（57）：NH-CRY10-1000-3 10 V 1000 A hot-press sintering rectifier
-- description（141）：NH-CRY10-1000-3 10 V 1000 A hot-press sintering rectifier: 10.0 kW, 10.0 V, 1000.0 A, 6-pulse rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：10 V 1000 A hot-press sintering rectifier (NH-CRY10-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-4.html
-- title（54）：NH-CRY400-3000-4 1200 kW 400 V / 3000 A Crystal Growth
-- description（146）：NH-CRY400-3000-4 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1200 kW 400 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/crystal-growth/nh-cry50-500-5.html
-- title（48）：NH-CRY50-500-5 25 kW 50 V / 500 A Crystal Growth
-- description（135）：NH-CRY50-500-5 25 kW 50 V / 500 A Crystal Growth: 25 kW, 50 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：25 kW 50 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-500-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry30-2000-11.html
-- title（53）：NH-CRY30-2000-11 30 V 2000 A crystal growth rectifier
-- description（147）：NH-CRY30-2000-11 30 V 2000 A crystal growth rectifier: 60.0 kW, 30.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 2000 A crystal growth rectifier (NH-CRY30-2000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry1000-1000-9.html
-- title（56）：NH-CRY1000-1000-9 1000 V 1000 A mono-Si growth rectifier
-- description（155）：NH-CRY1000-1000-9 1000 V 1000 A mono-Si growth rectifier: 1000.0 kW, 1000.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 1000 A mono-Si growth rectifier (NH-CRY1000-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-4.html
-- title（53）：NH-CRY1000-100-4 100 kW 1000 V / 100 A Crystal Growth
-- description（143）：NH-CRY1000-100-4 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-3.html
-- title（50）：NH-CRY30-3000-3 90 kW 30 V / 3000 A Crystal Growth
-- description（138）：NH-CRY30-3000-3 90 kW 30 V / 3000 A Crystal Growth: 90 kW, 30 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：90 kW 30 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/crystal-growth/nh-cry100-5000.html
-- title（51）：NH-CRY100-5000 500 kW 100 V / 5000 A Crystal Growth
-- description（142）：NH-CRY100-5000 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1473；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-7.html
-- title（50）：NH-CRY50-1000-7 50 kW 50 V / 1000 A Crystal Growth
-- description（138）：NH-CRY50-1000-7 50 kW 50 V / 1000 A Crystal Growth: 50 kW, 50 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 kW 50 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/crystal-growth/nh-cry80-100-7.html
-- title（46）：NH-CRY80-100-7 80 V 100 A SiC growth rectifier
-- description（138）：NH-CRY80-100-7 80 V 100 A SiC growth rectifier: 8.0 kW, 80.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 100 A SiC growth rectifier (NH-CRY80-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-100-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry80-1000-5.html
-- title（50）：NH-CRY80-1000-5 80 kW 80 V / 1000 A Crystal Growth
-- description（138）：NH-CRY80-1000-5 80 kW 80 V / 1000 A Crystal Growth: 80 kW, 80 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 kW 80 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-5.html
-- title（50）：NH-CRY50-1000-5 50 kW 50 V / 1000 A Crystal Growth
-- description（138）：NH-CRY50-1000-5 50 kW 50 V / 1000 A Crystal Growth: 50 kW, 50 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 kW 50 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/crystal-growth/nh-cry80-500.html
-- title（46）：NH-CRY80-500 40 kW 80 V / 500 A Crystal Growth
-- description（133）：NH-CRY80-500 40 kW 80 V / 500 A Crystal Growth: 40 kW, 80 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 kW 80 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry30-10.html
-- title（45）：NH-CRY30-10 0.3 kW 30 V / 10 A Crystal Growth
-- description（132）：NH-CRY30-10 0.3 kW 30 V / 10 A Crystal Growth: 0.3 kW, 30 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：0.3 kW 30 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry30-2000-10.html
-- title（53）：NH-CRY30-2000-10 30 V 2000 A mono-Si growth rectifier
-- description（147）：NH-CRY30-2000-10 30 V 2000 A mono-Si growth rectifier: 60.0 kW, 30.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 2000 A mono-Si growth rectifier (NH-CRY30-2000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/crystal-growth/nh-cry600-1000-9.html
-- title（54）：NH-CRY600-1000-9 600 V 1000 A mono-Si growth rectifier
-- description（151）：NH-CRY600-1000-9 600 V 1000 A mono-Si growth rectifier: 600.0 kW, 600.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 1000 A mono-Si growth rectifier (NH-CRY600-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-4.html
-- title（53）：NH-CRY100-2000-4 200 kW 100 V / 2000 A Crystal Growth
-- description（144）：NH-CRY100-2000-4 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 100 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-2000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1472；图片：6
-
-## /products/crystal-growth/nh-cry40-2000.html
-- title（48）：NH-CRY40-2000 80 kW 40 V / 2000 A Crystal Growth
-- description（136）：NH-CRY40-2000 80 kW 40 V / 2000 A Crystal Growth: 80 kW, 40 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 kW 40 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/crystal-growth/nh-cry400-3000.html
-- title（52）：NH-CRY400-3000 1200 kW 400 V / 3000 A Crystal Growth
-- description（144）：NH-CRY400-3000 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1200 kW 400 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry100-2000.html
-- title（51）：NH-CRY100-2000 200 kW 100 V / 2000 A Crystal Growth
-- description（142）：NH-CRY100-2000 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 100 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/nh-cry30-2000-3.html
-- title（50）：NH-CRY30-2000-3 60 kW 30 V / 2000 A Crystal Growth
-- description（138）：NH-CRY30-2000-3 60 kW 30 V / 2000 A Crystal Growth: 60 kW, 30 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 kW 30 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-3.html
-- title（56）：NH-CRY100-20000-3 2000 kW 100 V / 20000 A Crystal Growth
-- description（149）：NH-CRY100-20000-3 2000 kW 100 V / 20000 A Crystal Growth: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 100 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-9.html
-- title（54）：NH-CRY10-2000-9 10 V 2000 A vacuum sintering rectifier
-- description（148）：NH-CRY10-2000-9 10 V 2000 A vacuum sintering rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 2000 A vacuum sintering rectifier (NH-CRY10-2000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-10.html
-- title（58）：NH-CRY100-5000-10 100 V 5000 A poly-Si reduction rectifier
-- description（155）：NH-CRY100-5000-10 100 V 5000 A poly-Si reduction rectifier: 500.0 kW, 100.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 5000 A poly-Si reduction rectifier (NH-CRY100-5000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry50-2000-6.html
-- title（54）：NH-CRY50-2000-6 50 V 2000 A vacuum sintering rectifier
-- description（149）：NH-CRY50-2000-6 50 V 2000 A vacuum sintering rectifier: 100.0 kW, 50.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 2000 A vacuum sintering rectifier (NH-CRY50-2000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-2000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-14.html
-- title（54）：NH-CRY36-4000-14 36 V 4000 A crystal growing rectifier
-- description（143）：NH-CRY36-4000-14 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/crystal-growth/nh-cry200-100-8.html
-- title（53）：NH-CRY200-100-8 200 V 100 A sapphire growth rectifier
-- description（147）：NH-CRY200-100-8 200 V 100 A sapphire growth rectifier: 20.0 kW, 200.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 100 A sapphire growth rectifier (NH-CRY200-100-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/crystal-growth/nh-cry36-4000.html
-- title（51）：NH-CRY36-4000 36 V 4000 A crystal growing rectifier
-- description（140）：NH-CRY36-4000 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/crystal-growth/nh-cry400-5000.html
-- title（52）：NH-CRY400-5000 2000 kW 400 V / 5000 A Crystal Growth
-- description（144）：NH-CRY400-5000 2000 kW 400 V / 5000 A Crystal Growth: 2000 kW, 400 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 400 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/page-8.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.8 | Nenghua
-- description（158）：Page 8. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 8
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-8.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1898；图片：51
-
-## /products/crystal-growth/nh-cry400-1000.html
-- title（51）：NH-CRY400-1000 400 kW 400 V / 1000 A Crystal Growth
-- description（142）：NH-CRY400-1000 400 kW 400 V / 1000 A Crystal Growth: 400 kW, 400 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 400 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1477；图片：6
-
-## /products/crystal-growth/nh-cry10-3000-6.html
-- title（53）：NH-CRY10-3000-6 10 V 3000 A SiC rod heating rectifier
-- description（147）：NH-CRY10-3000-6 10 V 3000 A SiC rod heating rectifier: 30.0 kW, 10.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 3000 A SiC rod heating rectifier (NH-CRY10-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-14.html
-- title（62）：NH-CRY80-25000-14 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-14 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-2.html
-- title（53）：NH-CRY1000-100-2 100 kW 1000 V / 100 A Crystal Growth
-- description（143）：NH-CRY1000-100-2 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry40-20000-8.html
-- title（56）：NH-CRY40-20000-8 40 V 20000 A vacuum sintering rectifier
-- description（153）：NH-CRY40-20000-8 40 V 20000 A vacuum sintering rectifier: 800.0 kW, 40.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 20000 A vacuum sintering rectifier (NH-CRY40-20000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-20000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-2.html
-- title（50）：NH-CRY60-1000-2 60 kW 60 V / 1000 A Crystal Growth
-- description（138）：NH-CRY60-1000-2 60 kW 60 V / 1000 A Crystal Growth: 60 kW, 60 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 kW 60 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/crystal-growth/nh-cry40-5000-3.html
-- title（51）：NH-CRY40-5000-3 200 kW 40 V / 5000 A Crystal Growth
-- description（141）：NH-CRY40-5000-3 200 kW 40 V / 5000 A Crystal Growth: 200 kW, 40 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 40 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/page-18.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.18 | Nenghua
-- description（157）：Page 18. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 18
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-18.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：621；图片：7
-
-## /products/crystal-growth/nh-cry100-20000-24.html
-- title（58）：NH-CRY100-20000-24 100 V 20000 A SiC rod heating rectifier
-- description（157）：NH-CRY100-20000-24 100 V 20000 A SiC rod heating rectifier: 2000.0 kW, 100.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A SiC rod heating rectifier (NH-CRY100-20000-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry30-10-3.html
-- title（47）：NH-CRY30-10-3 0.3 kW 30 V / 10 A Crystal Growth
-- description（134）：NH-CRY30-10-3 0.3 kW 30 V / 10 A Crystal Growth: 0.3 kW, 30 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：0.3 kW 30 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-10-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-10-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/crystal-growth/nh-cry60-2000-4.html
-- title（54）：NH-CRY60-2000-4 60 V 2000 A vacuum sintering rectifier
-- description（149）：NH-CRY60-2000-4 60 V 2000 A vacuum sintering rectifier: 120.0 kW, 60.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 2000 A vacuum sintering rectifier (NH-CRY60-2000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/nh-cry1000-500-4.html
-- title（55）：NH-CRY1000-500-4 1000 V 500 A sapphire growth rectifier
-- description（152）：NH-CRY1000-500-4 1000 V 500 A sapphire growth rectifier: 500.0 kW, 1000.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 500 A sapphire growth rectifier (NH-CRY1000-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-500-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/crystal-growth/nh-cry200-1000-10.html
-- title（55）：NH-CRY200-1000-10 200 V 1000 A vacuum melting rectifier
-- description（152）：NH-CRY200-1000-10 200 V 1000 A vacuum melting rectifier: 200.0 kW, 200.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 1000 A vacuum melting rectifier (NH-CRY200-1000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-3.html
-- title（53）：NH-CRY1000-100-3 100 kW 1000 V / 100 A Crystal Growth
-- description（143）：NH-CRY1000-100-3 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-12.html
-- title（54）：NH-CRY100-20000-12 100 V 20000 A graphitising furnaces
-- description（157）：NH-CRY100-20000-12 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-16.html
-- title（56）：NH-CRY1000-100-16 1000 V 100 A sapphire growth rectifier
-- description（152）：NH-CRY1000-100-16 1000 V 100 A sapphire growth rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 100 A sapphire growth rectifier (NH-CRY1000-100-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/crystal-growth/nh-cry20-3000-3.html
-- title（50）：NH-CRY20-3000-3 60 kW 20 V / 3000 A Crystal Growth
-- description（138）：NH-CRY20-3000-3 60 kW 20 V / 3000 A Crystal Growth: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 kW 20 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry600-200-2.html
-- title（51）：NH-CRY600-200-2 120 kW 600 V / 200 A Crystal Growth
-- description（140）：NH-CRY600-200-2 120 kW 600 V / 200 A Crystal Growth: 120 kW, 600 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：120 kW 600 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/crystal-growth/nh-cry200-500-4.html
-- title（55）：NH-CRY200-500-4 200 V 500 A poly-Si reduction rectifier
-- description（150）：NH-CRY200-500-4 200 V 500 A poly-Si reduction rectifier: 100.0 kW, 200.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 500 A poly-Si reduction rectifier (NH-CRY200-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-500-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry350-200-6.html
-- title（56）：NH-CRY350-200-6 350 V 200 A resistance heating rectifier
-- description（144）：NH-CRY350-200-6 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-11.html
-- title（54）：NH-CRY30-3000-11 30 V 3000 A SiC rod heating rectifier
-- description（148）：NH-CRY30-3000-11 30 V 3000 A SiC rod heating rectifier: 90.0 kW, 30.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 3000 A SiC rod heating rectifier (NH-CRY30-3000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry50-2000.html
-- title（49）：NH-CRY50-2000 100 kW 50 V / 2000 A Crystal Growth
-- description（138）：NH-CRY50-2000 100 kW 50 V / 2000 A Crystal Growth: 100 kW, 50 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 50 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1486；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-3.html
-- title（50）：NH-CRY60-1000-3 60 kW 60 V / 1000 A Crystal Growth
-- description（138）：NH-CRY60-1000-3 60 kW 60 V / 1000 A Crystal Growth: 60 kW, 60 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 kW 60 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/crystal-growth/nh-cry10-25000-4.html
-- title（59）：NH-CRY10-25000-4 10 V 25000 A hot-press sintering rectifier
-- description（156）：NH-CRY10-25000-4 10 V 25000 A hot-press sintering rectifier: 250.0 kW, 10.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 25000 A hot-press sintering rectifier (NH-CRY10-25000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-25000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry80-2000.html
-- title（49）：NH-CRY80-2000 160 kW 80 V / 2000 A Crystal Growth
-- description（138）：NH-CRY80-2000 160 kW 80 V / 2000 A Crystal Growth: 160 kW, 80 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：160 kW 80 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/crystal-growth/nh-cry80-15000-4.html
-- title（56）：NH-CRY80-15000-4 80 V 15000 A vacuum sintering rectifier
-- description（154）：NH-CRY80-15000-4 80 V 15000 A vacuum sintering rectifier: 1200.0 kW, 80.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 15000 A vacuum sintering rectifier (NH-CRY80-15000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-15000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-5.html
-- title（61）：NH-CRY60-30000-5 60 V 30000 A graphitising furnaces rectifier
-- description（153）：NH-CRY60-30000-5 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-13.html
-- title（55）：NH-CRY10-2000-13 10 V 2000 A graphite heating rectifier
-- description（149）：NH-CRY10-2000-13 10 V 2000 A graphite heating rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 2000 A graphite heating rectifier (NH-CRY10-2000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/crystal-growth/nh-cry400-5000-2.html
-- title（54）：NH-CRY400-5000-2 2000 kW 400 V / 5000 A Crystal Growth
-- description（146）：NH-CRY400-5000-2 2000 kW 400 V / 5000 A Crystal Growth: 2000 kW, 400 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 400 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry400-150-2.html
-- title（56）：NH-CRY400-150-2 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-2 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-10.html
-- title（56）：NH-CRY100-2000-10 100 V 2000 A SiC rod heating rectifier
-- description（153）：NH-CRY100-2000-10 100 V 2000 A SiC rod heating rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 2000 A SiC rod heating rectifier (NH-CRY100-2000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-5.html
-- title（53）：NH-CRY100-2000-5 200 kW 100 V / 2000 A Crystal Growth
-- description（144）：NH-CRY100-2000-5 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 100 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry50-20000.html
-- title（52）：NH-CRY50-20000 1000 kW 50 V / 20000 A Crystal Growth
-- description（144）：NH-CRY50-20000 1000 kW 50 V / 20000 A Crystal Growth: 1000 kW, 50 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 50 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-16.html
-- title（56）：NH-CRY100-1000-16 100 V 1000 A SiC rod heating rectifier
-- description（152）：NH-CRY100-1000-16 100 V 1000 A SiC rod heating rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 1000 A SiC rod heating rectifier (NH-CRY100-1000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/crystal-growth/nh-cry20-5000-2.html
-- title（51）：NH-CRY20-5000-2 100 kW 20 V / 5000 A Crystal Growth
-- description（140）：NH-CRY20-5000-2 100 kW 20 V / 5000 A Crystal Growth: 100 kW, 20 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 20 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/crystal-growth/nh-cry20-2000-4.html
-- title（53）：NH-CRY20-2000-4 20 V 2000 A SiC rod heating rectifier
-- description（147）：NH-CRY20-2000-4 20 V 2000 A SiC rod heating rectifier: 40.0 kW, 20.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 2000 A SiC rod heating rectifier (NH-CRY20-2000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry30-1000.html
-- title（48）：NH-CRY30-1000 30 kW 30 V / 1000 A Crystal Growth
-- description（136）：NH-CRY30-1000 30 kW 30 V / 1000 A Crystal Growth: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 kW 30 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1477；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-4.html
-- title（61）：NH-CRY80-25000-4 80 V 25000 A graphitising furnaces rectifier
-- description（153）：NH-CRY80-25000-4 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry600-200-6.html
-- title（52）：NH-CRY600-200-6 600 V 200 A vacuum melting rectifier
-- description（147）：NH-CRY600-200-6 600 V 200 A vacuum melting rectifier: 120.0 kW, 600.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 200 A vacuum melting rectifier (NH-CRY600-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-3.html
-- title（53）：NH-CRY400-1000-3 400 kW 400 V / 1000 A Crystal Growth
-- description（144）：NH-CRY400-1000-3 400 kW 400 V / 1000 A Crystal Growth: 400 kW, 400 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 400 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1479；图片：6
-
-## /products/crystal-growth/nh-cry400-100-4.html
-- title（52）：NH-CRY400-100-4 400 V 100 A vacuum melting rectifier
-- description（146）：NH-CRY400-100-4 400 V 100 A vacuum melting rectifier: 40.0 kW, 400.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 100 A vacuum melting rectifier (NH-CRY400-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-8.html
-- title（53）：NH-CRY100-1000-8 100 kW 100 V / 1000 A Crystal Growth
-- description（143）：NH-CRY100-1000-8 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry600-100-4.html
-- title（52）：NH-CRY600-100-4 600 V 100 A mono-Si growth rectifier
-- description（146）：NH-CRY600-100-4 600 V 100 A mono-Si growth rectifier: 60.0 kW, 600.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 100 A mono-Si growth rectifier (NH-CRY600-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry30-15000-5.html
-- title（56）：NH-CRY30-15000-5 30 V 15000 A graphite heating rectifier
-- description（153）：NH-CRY30-15000-5 30 V 15000 A graphite heating rectifier: 450.0 kW, 30.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 15000 A graphite heating rectifier (NH-CRY30-15000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-13.html
-- title（53）：NH-CRY50-1000-13 50 V 1000 A mono-Si growth rectifier
-- description（147）：NH-CRY50-1000-13 50 V 1000 A mono-Si growth rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 1000 A mono-Si growth rectifier (NH-CRY50-1000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-18.html
-- title（62）：NH-CRY80-25000-18 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-18 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-15.html
-- title（62）：NH-CRY60-30000-15 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-15 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-5.html
-- title（51）：NH-CRY50-3000-5 150 kW 50 V / 3000 A Crystal Growth
-- description（140）：NH-CRY50-3000-5 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1472；图片：6
-
-## /products/crystal-growth/nh-cry40-10.html
-- title（45）：NH-CRY40-10 0.4 kW 40 V / 10 A Crystal Growth
-- description（132）：NH-CRY40-10 0.4 kW 40 V / 10 A Crystal Growth: 0.4 kW, 40 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：0.4 kW 40 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/crystal-growth/nh-cry10-15000-3.html
-- title（61）：NH-CRY10-15000-3 10 V 15000 A graphitising furnaces rectifier
-- description（157）：NH-CRY10-15000-3 10 V 15000 A graphitising furnaces rectifier: 150.0 kW, 10.0 V, 15000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 15000 A graphitising furnaces rectifier (NH-CRY10-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-15000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry20-3000.html
-- title（48）：NH-CRY20-3000 60 kW 20 V / 3000 A Crystal Growth
-- description（136）：NH-CRY20-3000 60 kW 20 V / 3000 A Crystal Growth: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 kW 20 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1473；图片：6
-
-## /products/crystal-growth/nh-cry80-3000-3.html
-- title（54）：NH-CRY80-3000-3 80 V 3000 A vacuum sintering rectifier
-- description（150）：NH-CRY80-3000-3 80 V 3000 A vacuum sintering rectifier: 240.0 kW, 80.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 3000 A vacuum sintering rectifier (NH-CRY80-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-7.html
-- title（54）：NH-CRY400-3000-7 400 V 3000 A vacuum melting rectifier
-- description（152）：NH-CRY400-3000-7 400 V 3000 A vacuum melting rectifier: 1200.0 kW, 400.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 3000 A vacuum melting rectifier (NH-CRY400-3000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-3.html
-- title（53）：NH-CRY40-3000-3 40 V 3000 A crystal growing rectifier
-- description（142）：NH-CRY40-3000-3 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry80-1000-8.html
-- title（52）：NH-CRY80-1000-8 80 V 1000 A mono-Si growth rectifier
-- description（146）：NH-CRY80-1000-8 80 V 1000 A mono-Si growth rectifier: 80.0 kW, 80.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 1000 A mono-Si growth rectifier (NH-CRY80-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry600-100-6.html
-- title（53）：NH-CRY600-100-6 600 V 100 A sapphire growth rectifier
-- description（147）：NH-CRY600-100-6 600 V 100 A sapphire growth rectifier: 60.0 kW, 600.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 100 A sapphire growth rectifier (NH-CRY600-100-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-100-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/crystal-growth/nh-cry200-1000-4.html
-- title（53）：NH-CRY200-1000-4 200 kW 200 V / 1000 A Crystal Growth
-- description（144）：NH-CRY200-1000-4 200 kW 200 V / 1000 A Crystal Growth: 200 kW, 200 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 200 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-1000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1470；图片：6
-
-## /products/crystal-growth/nh-cry30-20000.html
-- title（51）：NH-CRY30-20000 600 kW 30 V / 20000 A Crystal Growth
-- description（142）：NH-CRY30-20000 600 kW 30 V / 20000 A Crystal Growth: 600 kW, 30 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 kW 30 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/crystal-growth/nh-cry60-15000-3.html
-- title（53）：NH-CRY60-15000-3 900 kW 60 V / 15000 A Crystal Growth
-- description（144）：NH-CRY60-15000-3 900 kW 60 V / 15000 A Crystal Growth: 900 kW, 60 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：900 kW 60 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/crystal-growth/page-6.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.6 | Nenghua
-- description（158）：Page 6. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 6
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-6.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2008；图片：51
-
-## /products/crystal-growth/nh-cry100-20000-6.html
-- title（53）：NH-CRY100-20000-6 100 V 20000 A graphitising furnaces
-- description（156）：NH-CRY100-20000-6 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/crystal-growth/nh-cry50-100.html
-- title（45）：NH-CRY50-100 5 kW 50 V / 100 A Crystal Growth
-- description（131）：NH-CRY50-100 5 kW 50 V / 100 A Crystal Growth: 5 kW, 50 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：5 kW 50 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/crystal-growth/nh-cry80-1000-4.html
-- title（50）：NH-CRY80-1000-4 80 kW 80 V / 1000 A Crystal Growth
-- description（138）：NH-CRY80-1000-4 80 kW 80 V / 1000 A Crystal Growth: 80 kW, 80 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 kW 80 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-1000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry400-100-2.html
-- title（50）：NH-CRY400-100-2 40 kW 400 V / 100 A Crystal Growth
-- description（138）：NH-CRY400-100-2 40 kW 400 V / 100 A Crystal Growth: 40 kW, 400 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 kW 400 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry50-10.html
-- title（45）：NH-CRY50-10 0.5 kW 50 V / 10 A Crystal Growth
-- description（132）：NH-CRY50-10 0.5 kW 50 V / 10 A Crystal Growth: 0.5 kW, 50 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：0.5 kW 50 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/crystal-growth/nh-cry80-20000-2.html
-- title（54）：NH-CRY80-20000-2 1600 kW 80 V / 20000 A Crystal Growth
-- description（146）：NH-CRY80-20000-2 1600 kW 80 V / 20000 A Crystal Growth: 1600 kW, 80 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1600 kW 80 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/nh-cry30-1000-7.html
-- title（52）：NH-CRY30-1000-7 30 V 1000 A crystal growth rectifier
-- description（146）：NH-CRY30-1000-7 30 V 1000 A crystal growth rectifier: 30.0 kW, 30.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 1000 A crystal growth rectifier (NH-CRY30-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-7.html
+## /products/water-treatment/nh-wtr12-1000-14.html
+- title（56）：NH-WTR12-1000-14 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-14 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/water-treatment/nh-wtr36-300-13.html
+- title（55）：NH-WTR36-300-13 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-13 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1414；图片：6
 
-## /products/crystal-growth/nh-cry100-1000-9.html
-- title（53）：NH-CRY100-1000-9 100 kW 100 V / 1000 A Crystal Growth
-- description（143）：NH-CRY100-1000-9 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/crystal-growth/nh-cry40-5000.html
-- title（49）：NH-CRY40-5000 200 kW 40 V / 5000 A Crystal Growth
-- description（139）：NH-CRY40-5000 200 kW 40 V / 5000 A Crystal Growth: 200 kW, 40 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 40 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-17.html
-- title（58）：NH-CRY30-5000-17 30 V 5000 A hot-press sintering rectifier
-- description（153）：NH-CRY30-5000-17 30 V 5000 A hot-press sintering rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 5000 A hot-press sintering rectifier (NH-CRY30-5000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/crystal-growth/nh-cry80-2000-5.html
-- title（59）：NH-CRY80-2000-5 80 V 2000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-2000-5 80 V 2000 A graphitising furnaces rectifier: 160.0 kW, 80.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 2000 A graphitising furnaces rectifier (NH-CRY80-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-2000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry50-200.html
-- title（46）：NH-CRY50-200 10 kW 50 V / 200 A Crystal Growth
-- description（133）：NH-CRY50-200 10 kW 50 V / 200 A Crystal Growth: 10 kW, 50 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 kW 50 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/crystal-growth/nh-cry60-3000-3.html
-- title（57）：NH-CRY60-3000-3 60 V 3000 A hot-press sintering rectifier
-- description（152）：NH-CRY60-3000-3 60 V 3000 A hot-press sintering rectifier: 180.0 kW, 60.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 3000 A hot-press sintering rectifier (NH-CRY60-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-3.html
-- title（53）：NH-CRY100-2000-3 200 kW 100 V / 2000 A Crystal Growth
-- description（144）：NH-CRY100-2000-3 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 100 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-3.html
-- title（54）：NH-CRY80-25000-3 2000 kW 80 V / 25000 A Crystal Growth
-- description（146）：NH-CRY80-25000-3 2000 kW 80 V / 25000 A Crystal Growth: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 80 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-25000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-3.html
+## /products/water-treatment/nh-wtr120-50.html
+- title（52）：NH-WTR120-50 6 kW 120 V / 50 A Water Treatment & ESP
+- description（152）：NH-WTR120-50 6 kW 120 V / 50 A Water Treatment & ESP Rectifiers: 6 kW, 120 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 120 V / 50 A Water Treatment & ESP Rectifiers (NH-WTR120-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr120-50.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1461；图片：6
 
-## /products/crystal-growth/nh-cry80-20000.html
-- title（52）：NH-CRY80-20000 1600 kW 80 V / 20000 A Crystal Growth
-- description（144）：NH-CRY80-20000 1600 kW 80 V / 20000 A Crystal Growth: 1600 kW, 80 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1600 kW 80 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-20000.html
+## /products/water-treatment/nh-wtr48-500-6.html
+- title（51）：NH-WTR48-500-6 48 V 500 A electrodialysis rectifier
+- description（155）：NH-WTR48-500-6 48 V 500 A electrodialysis rectifier: 24.0 kW, 48.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 500 A electrodialysis rectifier (NH-WTR48-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
+- 词数：1444；图片：6
 
-## /products/crystal-growth/nh-cry400-150-7.html
-- title（56）：NH-CRY400-150-7 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-7 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-7.html
+## /products/water-treatment/nh-wtr48-200-21.html
+- title（55）：NH-WTR48-200-21 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-21 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
+- 词数：1405；图片：6
 
-## /products/crystal-growth/nh-cry40-1000-6.html
-- title（50）：NH-CRY40-1000-6 40 kW 40 V / 1000 A Crystal Growth
-- description（138）：NH-CRY40-1000-6 40 kW 40 V / 1000 A Crystal Growth: 40 kW, 40 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 kW 40 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-22.html
-- title（62）：NH-CRY80-25000-22 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-22 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-22.html
+## /products/water-treatment/nh-wtr250-80-8.html
+- title（51）：NH-WTR250-80-8 250 V 80 A electrodialysis rectifier
+- description（149）：NH-WTR250-80-8 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-8.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1426；图片：6
 
-## /products/crystal-growth/nh-cry50-2000-5.html
-- title（53）：NH-CRY50-2000-5 50 V 2000 A sapphire growth rectifier
-- description（148）：NH-CRY50-2000-5 50 V 2000 A sapphire growth rectifier: 100.0 kW, 50.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 2000 A sapphire growth rectifier (NH-CRY50-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-2000-5.html
+## /products/water-treatment/nh-wtr36-500-6.html
+- title（48）：NH-WTR36-500-6 36 V 500 A desalination rectifier
+- description（152）：NH-WTR36-500-6 36 V 500 A desalination rectifier: 18.0 kW, 36.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 500 A desalination rectifier (NH-WTR36-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-500-6.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
+- 词数：1426；图片：6
 
-## /products/crystal-growth/nh-cry100-20000-21.html
-- title（54）：NH-CRY100-20000-21 100 V 20000 A graphitising furnaces
-- description（157）：NH-CRY100-20000-21 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-21.html
+## /products/water-treatment/nh-wtr24-800-20.html
+- title（54）：NH-WTR24-800-20 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-20 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-20.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
+- 词数：1398；图片：6
 
-## /products/crystal-growth/nh-cry40-3000-8.html
-- title（53）：NH-CRY40-3000-8 40 V 3000 A crystal growing rectifier
-- description（142）：NH-CRY40-3000-8 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-8.html
+## /products/water-treatment/nh-wtr12-1000-19.html
+- title（56）：NH-WTR12-1000-19 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-19 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-19.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
+- 词数：1417；图片：6
 
-## /products/crystal-growth/nh-cry400-150-17.html
-- title（57）：NH-CRY400-150-17 400 V 150 A resistance heating rectifier
-- description（145）：NH-CRY400-150-17 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry20-5000-5.html
-- title（54）：NH-CRY20-5000-5 20 V 5000 A graphite heating rectifier
-- description（149）：NH-CRY20-5000-5 20 V 5000 A graphite heating rectifier: 100.0 kW, 20.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 5000 A graphite heating rectifier (NH-CRY20-5000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-5000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-13.html
-- title（51）：NH-CRY100-5000-13 100 V 5000 A SiC growth rectifier
-- description（148）：NH-CRY100-5000-13 100 V 5000 A SiC growth rectifier: 500.0 kW, 100.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 5000 A SiC growth rectifier (NH-CRY100-5000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-7.html
-- title（53）：NH-CRY400-1000-7 400 kW 400 V / 1000 A Crystal Growth
-- description（144）：NH-CRY400-1000-7 400 kW 400 V / 1000 A Crystal Growth: 400 kW, 400 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 400 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1474；图片：6
-
-## /products/crystal-growth/nh-cry50-200-2.html
-- title（53）：NH-CRY50-200-2 50 V 200 A poly-Si reduction rectifier
-- description（146）：NH-CRY50-200-2 50 V 200 A poly-Si reduction rectifier: 10.0 kW, 50.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 200 A poly-Si reduction rectifier (NH-CRY50-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-4.html
-- title（53）：NH-CRY100-5000-4 500 kW 100 V / 5000 A Crystal Growth
-- description（144）：NH-CRY100-5000-4 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-18.html
-- title（62）：NH-CRY60-30000-18 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-18 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry200-1000-11.html
-- title（58）：NH-CRY200-1000-11 200 V 1000 A poly-Si reduction rectifier
-- description（155）：NH-CRY200-1000-11 200 V 1000 A poly-Si reduction rectifier: 200.0 kW, 200.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 1000 A poly-Si reduction rectifier (NH-CRY200-1000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/crystal-growth/nh-cry20-8000-2.html
-- title（51）：NH-CRY20-8000-2 160 kW 20 V / 8000 A Crystal Growth
-- description（130）：NH-CRY20-8000-2 160 kW 20 V / 8000 A Crystal Growth: 160 kW, 20 V, 8000 A, 6-pulse rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：160 kW 20 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry80-200-8.html
-- title（50）：NH-CRY80-200-8 80 V 200 A vacuum melting rectifier
-- description（143）：NH-CRY80-200-8 80 V 200 A vacuum melting rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 200 A vacuum melting rectifier (NH-CRY80-200-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry400-500.html
-- title（49）：NH-CRY400-500 200 kW 400 V / 500 A Crystal Growth
-- description（139）：NH-CRY400-500 200 kW 400 V / 500 A Crystal Growth: 200 kW, 400 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 400 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/nh-cry80-500-2.html
-- title（48）：NH-CRY80-500-2 40 kW 80 V / 500 A Crystal Growth
-- description（135）：NH-CRY80-500-2 40 kW 80 V / 500 A Crystal Growth: 40 kW, 80 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 kW 80 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-500-2.html
+## /products/water-treatment/nh-wtr72-5000ma-3.html
+- title（58）：NH-WTR72-5000mA-3 0.36 kW 72 V / 5 A Water Treatment & ESP
+- description（156）：NH-WTR72-5000mA-3 0.36 kW 72 V / 5 A Water Treatment & ESP: 0.36 kW, 72 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.36 kW 72 V / 5 A Water Treatment & ESP Rectifiers (NH-WTR72-5000mA-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-5000ma-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1451；图片：6
 
-## /products/crystal-growth/nh-cry50-1000-8.html
-- title（54）：NH-CRY50-1000-8 50 V 1000 A graphite heating rectifier
-- description（148）：NH-CRY50-1000-8 50 V 1000 A graphite heating rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 1000 A graphite heating rectifier (NH-CRY50-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/crystal-growth/nh-cry50-500-4.html
-- title（48）：NH-CRY50-500-4 25 kW 50 V / 500 A Crystal Growth
-- description（135）：NH-CRY50-500-4 25 kW 50 V / 500 A Crystal Growth: 25 kW, 50 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：25 kW 50 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry50-500-8.html
-- title（50）：NH-CRY50-500-8 50 V 500 A vacuum melting rectifier
-- description（143）：NH-CRY50-500-8 50 V 500 A vacuum melting rectifier: 25.0 kW, 50.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 500 A vacuum melting rectifier (NH-CRY50-500-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry200-100-5.html
-- title（50）：NH-CRY200-100-5 20 kW 200 V / 100 A Crystal Growth
-- description（138）：NH-CRY200-100-5 20 kW 200 V / 100 A Crystal Growth: 20 kW, 200 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 200 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry30-10-2.html
-- title（47）：NH-CRY30-10-2 0.3 kW 30 V / 10 A Crystal Growth
-- description（134）：NH-CRY30-10-2 0.3 kW 30 V / 10 A Crystal Growth: 0.3 kW, 30 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：0.3 kW 30 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-10-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-10-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/nh-cry30-100.html
-- title（45）：NH-CRY30-100 3 kW 30 V / 100 A Crystal Growth
-- description（131）：NH-CRY30-100 3 kW 30 V / 100 A Crystal Growth: 3 kW, 30 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：3 kW 30 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1475；图片：6
-
-## /products/crystal-growth/nh-cry1000-1000-8.html
-- title（52）：NH-CRY1000-1000-8 1000 V 1000 A SiC growth rectifier
-- description（151）：NH-CRY1000-1000-8 1000 V 1000 A SiC growth rectifier: 1000.0 kW, 1000.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 1000 A SiC growth rectifier (NH-CRY1000-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/crystal-growth/nh-cry40-1000-11.html
-- title（54）：NH-CRY40-1000-11 40 V 1000 A SiC rod heating rectifier
-- description（148）：NH-CRY40-1000-11 40 V 1000 A SiC rod heating rectifier: 40.0 kW, 40.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 1000 A SiC rod heating rectifier (NH-CRY40-1000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry60-2000.html
-- title（49）：NH-CRY60-2000 120 kW 60 V / 2000 A Crystal Growth
-- description（138）：NH-CRY60-2000 120 kW 60 V / 2000 A Crystal Growth: 120 kW, 60 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：120 kW 60 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1493；图片：6
-
-## /products/crystal-growth/nh-cry40-10000.html
-- title（51）：NH-CRY40-10000 400 kW 40 V / 10000 A Crystal Growth
-- description（142）：NH-CRY40-10000 400 kW 40 V / 10000 A Crystal Growth: 400 kW, 40 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 40 V / 10000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-10000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1486；图片：6
-
-## /products/crystal-growth/nh-cry200-100-4.html
-- title（50）：NH-CRY200-100-4 20 kW 200 V / 100 A Crystal Growth
-- description（138）：NH-CRY200-100-4 20 kW 200 V / 100 A Crystal Growth: 20 kW, 200 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 200 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-17.html
-- title（54）：NH-CRY40-3000-17 40 V 3000 A crystal growing rectifier
-- description（143）：NH-CRY40-3000-17 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-21.html
-- title（62）：NH-CRY80-25000-21 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-21 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-21)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-21.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry40-1000-5.html
-- title（50）：NH-CRY40-1000-5 40 kW 40 V / 1000 A Crystal Growth
-- description（138）：NH-CRY40-1000-5 40 kW 40 V / 1000 A Crystal Growth: 40 kW, 40 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 kW 40 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/crystal-growth/nh-cry100-8000-2.html
-- title（53）：NH-CRY100-8000-2 800 kW 100 V / 8000 A Crystal Growth
-- description（144）：NH-CRY100-8000-2 800 kW 100 V / 8000 A Crystal Growth: 800 kW, 100 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：800 kW 100 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-2.html
-- title（53）：NH-CRY100-5000-2 500 kW 100 V / 5000 A Crystal Growth
-- description（144）：NH-CRY100-5000-2 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-9.html
-- title（61）：NH-CRY60-30000-9 60 V 30000 A graphitising furnaces rectifier
-- description（153）：NH-CRY60-30000-9 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry40-15000-2.html
-- title（53）：NH-CRY40-15000-2 600 kW 40 V / 15000 A Crystal Growth
-- description（144）：NH-CRY40-15000-2 600 kW 40 V / 15000 A Crystal Growth: 600 kW, 40 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 kW 40 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-15000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-15000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-3.html
-- title（54）：NH-CRY400-3000-3 1200 kW 400 V / 3000 A Crystal Growth
-- description（146）：NH-CRY400-3000-3 1200 kW 400 V / 3000 A Crystal Growth: 1200 kW, 400 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1200 kW 400 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/crystal-growth/nh-cry400-150-8.html
-- title（56）：NH-CRY400-150-8 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-8 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry350-200-11.html
-- title（57）：NH-CRY350-200-11 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-11 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry50-5000-3.html
-- title（51）：NH-CRY50-5000-3 250 kW 50 V / 5000 A Crystal Growth
-- description（141）：NH-CRY50-5000-3 250 kW 50 V / 5000 A Crystal Growth: 250 kW, 50 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：250 kW 50 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry10-5000-2.html
-- title（50）：NH-CRY10-5000-2 50 kW 10 V / 5000 A Crystal Growth
-- description（138）：NH-CRY10-5000-2 50 kW 10 V / 5000 A Crystal Growth: 50 kW, 10 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 kW 10 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/crystal-growth/nh-cry10-15000.html
-- title（51）：NH-CRY10-15000 150 kW 10 V / 15000 A Crystal Growth
-- description（141）：NH-CRY10-15000 150 kW 10 V / 15000 A Crystal Growth: 150 kW, 10 V, 15000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 10 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1495；图片：6
-
-## /products/crystal-growth/nh-cry600-500-2.html
-- title（51）：NH-CRY600-500-2 300 kW 600 V / 500 A Crystal Growth
-- description（141）：NH-CRY600-500-2 300 kW 600 V / 500 A Crystal Growth: 300 kW, 600 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：300 kW 600 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-4.html
-- title（51）：NH-CRY30-5000-4 150 kW 30 V / 5000 A Crystal Growth
-- description（140）：NH-CRY30-5000-4 150 kW 30 V / 5000 A Crystal Growth: 150 kW, 30 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 30 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-10.html
-- title（54）：NH-CRY40-3000-10 40 V 3000 A crystal growing rectifier
-- description（143）：NH-CRY40-3000-10 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/crystal-growth/nh-cry80-200-11.html
-- title（47）：NH-CRY80-200-11 80 V 200 A SiC growth rectifier
-- description（140）：NH-CRY80-200-11 80 V 200 A SiC growth rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 200 A SiC growth rectifier (NH-CRY80-200-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
-
-## /products/crystal-growth/nh-cry200-200-3.html
-- title（52）：NH-CRY200-200-3 200 V 200 A mono-Si growth rectifier
-- description（146）：NH-CRY200-200-3 200 V 200 A mono-Si growth rectifier: 40.0 kW, 200.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 200 A mono-Si growth rectifier (NH-CRY200-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/nh-cry600-3000-3.html
-- title（54）：NH-CRY600-3000-3 1800 kW 600 V / 3000 A Crystal Growth
-- description（136）：NH-CRY600-3000-3 1800 kW 600 V / 3000 A Crystal Growth: 1800 kW, 600 V, 3000 A, 12-pulse rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：1800 kW 600 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry1000-2000-2.html
-- title（56）：NH-CRY1000-2000-2 2000 kW 1000 V / 2000 A Crystal Growth
-- description（149）：NH-CRY1000-2000-2 2000 kW 1000 V / 2000 A Crystal Growth: 2000 kW, 1000 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 1000 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-5.html
-- title（53）：NH-CRY36-4000-5 36 V 4000 A crystal growing rectifier
-- description（142）：NH-CRY36-4000-5 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1471；图片：6
-
-## /products/crystal-growth/nh-cry1000-1000.html
-- title（54）：NH-CRY1000-1000 1000 kW 1000 V / 1000 A Crystal Growth
-- description（147）：NH-CRY1000-1000 1000 kW 1000 V / 1000 A Crystal Growth: 1000 kW, 1000 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 1000 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry40-15000.html
-- title（51）：NH-CRY40-15000 600 kW 40 V / 15000 A Crystal Growth
-- description（142）：NH-CRY40-15000 600 kW 40 V / 15000 A Crystal Growth: 600 kW, 40 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 kW 40 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/crystal-growth/nh-cry200-10.html
-- title（45）：NH-CRY200-10 2 kW 200 V / 10 A Crystal Growth
-- description（131）：NH-CRY200-10 2 kW 200 V / 10 A Crystal Growth: 2 kW, 200 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2 kW 200 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-6.html
-- title（50）：NH-CRY10-2000-6 20 kW 10 V / 2000 A Crystal Growth
-- description（138）：NH-CRY10-2000-6 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 10 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-2000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-2.html
-- title（51）：NH-CRY50-3000-2 150 kW 50 V / 3000 A Crystal Growth
-- description（140）：NH-CRY50-3000-2 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry30-200-5.html
-- title（50）：NH-CRY30-200-5 30 V 200 A mono-Si growth rectifier
-- description（142）：NH-CRY30-200-5 30 V 200 A mono-Si growth rectifier: 6.0 kW, 30.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 200 A mono-Si growth rectifier (NH-CRY30-200-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-200-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/crystal-growth/nh-cry400-100.html
-- title（48）：NH-CRY400-100 40 kW 400 V / 100 A Crystal Growth
-- description（136）：NH-CRY400-100 40 kW 400 V / 100 A Crystal Growth: 40 kW, 400 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 kW 400 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1476；图片：6
-
-## /products/crystal-growth/nh-cry10-3000-5.html
-- title（57）：NH-CRY10-3000-5 10 V 3000 A hot-press sintering rectifier
-- description（151）：NH-CRY10-3000-5 10 V 3000 A hot-press sintering rectifier: 30.0 kW, 10.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 3000 A hot-press sintering rectifier (NH-CRY10-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry600-3000.html
-- title（52）：NH-CRY600-3000 1800 kW 600 V / 3000 A Crystal Growth
-- description（144）：NH-CRY600-3000 1800 kW 600 V / 3000 A Crystal Growth: 1800 kW, 600 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1800 kW 600 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-10.html
-- title（55）：NH-CRY50-3000-10 50 V 3000 A graphite heating rectifier
-- description（150）：NH-CRY50-3000-10 50 V 3000 A graphite heating rectifier: 150.0 kW, 50.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 3000 A graphite heating rectifier (NH-CRY50-3000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry1000-2000-3.html
-- title（56）：NH-CRY1000-2000-3 2000 kW 1000 V / 2000 A Crystal Growth
-- description（149）：NH-CRY1000-2000-3 2000 kW 1000 V / 2000 A Crystal Growth: 2000 kW, 1000 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 1000 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/crystal-growth/nh-cry20-15000.html
-- title（51）：NH-CRY20-15000 300 kW 20 V / 15000 A Crystal Growth
-- description（142）：NH-CRY20-15000 300 kW 20 V / 15000 A Crystal Growth: 300 kW, 20 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：300 kW 20 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1470；图片：6
-
-## /products/crystal-growth/nh-cry10-5000-6.html
-- title（59）：NH-CRY10-5000-6 10 V 5000 A graphitising furnaces rectifier
-- description（153）：NH-CRY10-5000-6 10 V 5000 A graphitising furnaces rectifier: 50.0 kW, 10.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 5000 A graphitising furnaces rectifier (NH-CRY10-5000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/crystal-growth/nh-cry200-100-9.html
-- title（52）：NH-CRY200-100-9 200 V 100 A crystal growth rectifier
-- description（146）：NH-CRY200-100-9 200 V 100 A crystal growth rectifier: 20.0 kW, 200.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 100 A crystal growth rectifier (NH-CRY200-100-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-2.html
-- title（50）：NH-CRY30-3000-2 90 kW 30 V / 3000 A Crystal Growth
-- description（138）：NH-CRY30-3000-2 90 kW 30 V / 3000 A Crystal Growth: 90 kW, 30 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：90 kW 30 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/crystal-growth/nh-cry600-2000-5.html
-- title（54）：NH-CRY600-2000-5 600 V 2000 A mono-Si growth rectifier
-- description（152）：NH-CRY600-2000-5 600 V 2000 A mono-Si growth rectifier: 1200.0 kW, 600.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 2000 A mono-Si growth rectifier (NH-CRY600-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-2000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/nh-cry80-1000-7.html
-- title（52）：NH-CRY80-1000-7 80 V 1000 A vacuum melting rectifier
-- description（146）：NH-CRY80-1000-7 80 V 1000 A vacuum melting rectifier: 80.0 kW, 80.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 1000 A vacuum melting rectifier (NH-CRY80-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry350-200-15.html
-- title（57）：NH-CRY350-200-15 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-15 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-8.html
-- title（59）：NH-CRY60-1000-8 60 V 1000 A graphitising furnaces rectifier
-- description（153）：NH-CRY60-1000-8 60 V 1000 A graphitising furnaces rectifier: 60.0 kW, 60.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 1000 A graphitising furnaces rectifier (NH-CRY60-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-4.html
-- title（51）：NH-CRY50-3000-4 150 kW 50 V / 3000 A Crystal Growth
-- description（140）：NH-CRY50-3000-4 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-10.html
-- title（55）：NH-CRY400-1000-10 400 V 1000 A crystal growth rectifier
-- description（152）：NH-CRY400-1000-10 400 V 1000 A crystal growth rectifier: 400.0 kW, 400.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 1000 A crystal growth rectifier (NH-CRY400-1000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry600-3000-6.html
-- title（54）：NH-CRY600-3000-6 600 V 3000 A mono-Si growth rectifier
-- description（152）：NH-CRY600-3000-6 600 V 3000 A mono-Si growth rectifier: 1800.0 kW, 600.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 3000 A mono-Si growth rectifier (NH-CRY600-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry1000-2000-5.html
-- title（56）：NH-CRY1000-2000-5 1000 V 2000 A crystal growth rectifier
-- description（155）：NH-CRY1000-2000-5 1000 V 2000 A crystal growth rectifier: 2000.0 kW, 1000.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 2000 A crystal growth rectifier (NH-CRY1000-2000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/crystal-growth/nh-cry60-8000.html
-- title（49）：NH-CRY60-8000 480 kW 60 V / 8000 A Crystal Growth
-- description（139）：NH-CRY60-8000 480 kW 60 V / 8000 A Crystal Growth: 480 kW, 60 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：480 kW 60 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-8000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-8000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1477；图片：6
-
-## /products/crystal-growth/nh-cry10-3000-2.html
-- title（50）：NH-CRY10-3000-2 30 kW 10 V / 3000 A Crystal Growth
-- description（138）：NH-CRY10-3000-2 30 kW 10 V / 3000 A Crystal Growth: 30 kW, 10 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 kW 10 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-24.html
-- title（62）：NH-CRY80-25000-24 80 V 25000 A graphitising furnaces rectifier
-- description（152）：NH-CRY80-25000-24 80 V 25000 A graphitising furnaces rectifier: 2000.0 kW, 80.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/crystal-growth/nh-cry100-100.html
-- title（48）：NH-CRY100-100 10 kW 100 V / 100 A Crystal Growth
-- description（136）：NH-CRY100-100 10 kW 100 V / 100 A Crystal Growth: 10 kW, 100 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 kW 100 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1485；图片：6
-
-## /products/crystal-growth/nh-cry400-2000-3.html
-- title（57）：NH-CRY400-2000-3 400 V 2000 A poly-Si reduction rectifier
-- description（154）：NH-CRY400-2000-3 400 V 2000 A poly-Si reduction rectifier: 800.0 kW, 400.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 2000 A poly-Si reduction rectifier (NH-CRY400-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/crystal-growth/nh-cry60-10000-6.html
-- title（55）：NH-CRY60-10000-6 60 V 10000 A SiC rod heating rectifier
-- description（152）：NH-CRY60-10000-6 60 V 10000 A SiC rod heating rectifier: 600.0 kW, 60.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 10000 A SiC rod heating rectifier (NH-CRY60-10000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry60-2000-3.html
-- title（53）：NH-CRY60-2000-3 60 V 2000 A SiC rod heating rectifier
-- description（148）：NH-CRY60-2000-3 60 V 2000 A SiC rod heating rectifier: 120.0 kW, 60.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 2000 A SiC rod heating rectifier (NH-CRY60-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-12.html
-- title（54）：NH-CRY50-1000-12 50 V 1000 A sapphire growth rectifier
-- description（148）：NH-CRY50-1000-12 50 V 1000 A sapphire growth rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 1000 A sapphire growth rectifier (NH-CRY50-1000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/crystal-growth/nh-cry200-100.html
-- title（48）：NH-CRY200-100 20 kW 200 V / 100 A Crystal Growth
-- description（136）：NH-CRY200-100 20 kW 200 V / 100 A Crystal Growth: 20 kW, 200 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 200 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/crystal-growth/nh-cry10-5000-4.html
-- title（54）：NH-CRY10-5000-4 10 V 5000 A graphite heating rectifier
-- description（148）：NH-CRY10-5000-4 10 V 5000 A graphite heating rectifier: 50.0 kW, 10.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 5000 A graphite heating rectifier (NH-CRY10-5000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-9.html
-- title（53）：NH-CRY1000-100-9 100 kW 1000 V / 100 A Crystal Growth
-- description（143）：NH-CRY1000-100-9 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-13.html
-- title（56）：NH-CRY100-1000-13 100 V 1000 A sapphire growth rectifier
-- description（152）：NH-CRY100-1000-13 100 V 1000 A sapphire growth rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 1000 A sapphire growth rectifier (NH-CRY100-1000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry10-20000-4.html
-- title（59）：NH-CRY10-20000-4 10 V 20000 A hot-press sintering rectifier
-- description（156）：NH-CRY10-20000-4 10 V 20000 A hot-press sintering rectifier: 200.0 kW, 10.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 20000 A hot-press sintering rectifier (NH-CRY10-20000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-20000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry30-500-8.html
-- title（50）：NH-CRY30-500-8 30 V 500 A mono-Si growth rectifier
-- description（143）：NH-CRY30-500-8 30 V 500 A mono-Si growth rectifier: 15.0 kW, 30.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 500 A mono-Si growth rectifier (NH-CRY30-500-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-500-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-13.html
-- title（54）：NH-CRY36-4000-13 36 V 4000 A crystal growing rectifier
-- description（143）：NH-CRY36-4000-13 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/crystal-growth/nh-cry350-200-7.html
-- title（56）：NH-CRY350-200-7 350 V 200 A resistance heating rectifier
-- description（144）：NH-CRY350-200-7 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/crystal-growth/nh-cry200-5000-5.html
-- title（54）：NH-CRY200-5000-5 1000 kW 200 V / 5000 A Crystal Growth
-- description（146）：NH-CRY200-5000-5 1000 kW 200 V / 5000 A Crystal Growth: 1000 kW, 200 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 200 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-5000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1478；图片：6
-
-## /products/crystal-growth/nh-cry1000-200-5.html
-- title（54）：NH-CRY1000-200-5 1000 V 200 A mono-Si growth rectifier
-- description（151）：NH-CRY1000-200-5 1000 V 200 A mono-Si growth rectifier: 200.0 kW, 1000.0 V, 200.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 200 A mono-Si growth rectifier (NH-CRY1000-200-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-200-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1424；图片：6
-
-## /products/crystal-growth/nh-cry600-500-4.html
-- title（53）：NH-CRY600-500-4 600 V 500 A sapphire growth rectifier
-- description（149）：NH-CRY600-500-4 600 V 500 A sapphire growth rectifier: 300.0 kW, 600.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 500 A sapphire growth rectifier (NH-CRY600-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-500-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry40-3000.html
-- title（49）：NH-CRY40-3000 120 kW 40 V / 3000 A Crystal Growth
-- description（138）：NH-CRY40-3000 120 kW 40 V / 3000 A Crystal Growth: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：120 kW 40 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1478；图片：6
-
-## /products/crystal-growth/nh-cry80-20000-5.html
-- title（61）：NH-CRY80-20000-5 80 V 20000 A graphitising furnaces rectifier
-- description（151）：NH-CRY80-20000-5 80 V 20000 A graphitising furnaces rectifier: 1600.0 kW, 80.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air.
-- h1：80 V 20000 A graphitising furnaces rectifier (NH-CRY80-20000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-20000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry100-3000-4.html
-- title（59）：NH-CRY100-3000-4 100 V 3000 A hot-press sintering rectifier
-- description（156）：NH-CRY100-3000-4 100 V 3000 A hot-press sintering rectifier: 300.0 kW, 100.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 3000 A hot-press sintering rectifier (NH-CRY100-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/crystal-growth/nh-cry100-15000-3.html
-- title（58）：NH-CRY100-15000-3 100 V 15000 A graphite heating rectifier
-- description（157）：NH-CRY100-15000-3 100 V 15000 A graphite heating rectifier: 1500.0 kW, 100.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 15000 A graphite heating rectifier (NH-CRY100-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-15000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/crystal-growth/nh-cry350-200-16.html
-- title（57）：NH-CRY350-200-16 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-16 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-19.html
-- title（60）：NH-CRY40-3000-19 40 V 3000 A graphitising furnaces rectifier
-- description（155）：NH-CRY40-3000-19 40 V 3000 A graphitising furnaces rectifier: 120.0 kW, 40.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A graphitising furnaces rectifier (NH-CRY40-3000-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-12.html
-- title（54）：NH-CRY40-3000-12 40 V 3000 A crystal growing rectifier
-- description（143）：NH-CRY40-3000-12 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-11.html
-- title（54）：NH-CRY36-4000-11 36 V 4000 A crystal growing rectifier
-- description（143）：NH-CRY36-4000-11 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-10.html
-- title（58）：NH-CRY100-1000-10 100 V 1000 A poly-Si reduction rectifier
-- description（154）：NH-CRY100-1000-10 100 V 1000 A poly-Si reduction rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 1000 A poly-Si reduction rectifier (NH-CRY100-1000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry400-200-3.html
-- title（50）：NH-CRY400-200-3 80 kW 400 V / 200 A Crystal Growth
-- description（138）：NH-CRY400-200-3 80 kW 400 V / 200 A Crystal Growth: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 kW 400 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry50-100-4.html
-- title（50）：NH-CRY50-100-4 50 V 100 A crystal growth rectifier
-- description（142）：NH-CRY50-100-4 50 V 100 A crystal growth rectifier: 5.0 kW, 50.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 100 A crystal growth rectifier (NH-CRY50-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-2.html
-- title（56）：NH-CRY100-20000-2 2000 kW 100 V / 20000 A Crystal Growth
-- description（149）：NH-CRY100-20000-2 2000 kW 100 V / 20000 A Crystal Growth: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2000 kW 100 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-17.html
-- title（55）：NH-CRY1000-100-17 1000 V 100 A vacuum melting rectifier
-- description（151）：NH-CRY1000-100-17 1000 V 100 A vacuum melting rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 100 A vacuum melting rectifier (NH-CRY1000-100-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
-
-## /products/crystal-growth/nh-cry20-3000-7.html
-- title（54）：NH-CRY20-3000-7 20 V 3000 A vacuum sintering rectifier
-- description（148）：NH-CRY20-3000-7 20 V 3000 A vacuum sintering rectifier: 60.0 kW, 20.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 3000 A vacuum sintering rectifier (NH-CRY20-3000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-7.html
+## /products/water-treatment/nh-wtr500-50-2.html
+- title（39）：NH-WTR500-50-2 500 V 50 A ESP rectifier
+- description（143）：NH-WTR500-50-2 500 V 50 A ESP rectifier: 25.0 kW, 500.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 50 A ESP rectifier (NH-WTR500-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr500-50-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1413；图片：6
 
-## /products/crystal-growth/nh-cry40-1000-8.html
-- title（54）：NH-CRY40-1000-8 40 V 1000 A vacuum sintering rectifier
-- description（148）：NH-CRY40-1000-8 40 V 1000 A vacuum sintering rectifier: 40.0 kW, 40.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 1000 A vacuum sintering rectifier (NH-CRY40-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-2.html
-- title（53）：NH-CRY100-2000-2 200 kW 100 V / 2000 A Crystal Growth
-- description（144）：NH-CRY100-2000-2 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 100 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1486；图片：6
-
-## /products/crystal-growth/nh-cry60-15000-2.html
-- title（53）：NH-CRY60-15000-2 900 kW 60 V / 15000 A Crystal Growth
-- description（144）：NH-CRY60-15000-2 900 kW 60 V / 15000 A Crystal Growth: 900 kW, 60 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：900 kW 60 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-15000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1474；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-16.html
-- title（54）：NH-CRY100-20000-16 100 V 20000 A graphitising furnaces
-- description（157）：NH-CRY100-20000-16 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry80-20000-4.html
-- title（56）：NH-CRY80-20000-4 80 V 20000 A vacuum sintering rectifier
-- description（154）：NH-CRY80-20000-4 80 V 20000 A vacuum sintering rectifier: 1600.0 kW, 80.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 20000 A vacuum sintering rectifier (NH-CRY80-20000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-20000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/crystal-growth/nh-cry80-15000-3.html
-- title（55）：NH-CRY80-15000-3 80 V 15000 A SiC rod heating rectifier
-- description（153）：NH-CRY80-15000-3 80 V 15000 A SiC rod heating rectifier: 1200.0 kW, 80.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 15000 A SiC rod heating rectifier (NH-CRY80-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-15000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-5.html
-- title（53）：NH-CRY100-5000-5 500 kW 100 V / 5000 A Crystal Growth
-- description（144）：NH-CRY100-5000-5 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/crystal-growth/nh-cry600-200-7.html
-- title（52）：NH-CRY600-200-7 600 V 200 A mono-Si growth rectifier
-- description（147）：NH-CRY600-200-7 600 V 200 A mono-Si growth rectifier: 120.0 kW, 600.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 200 A mono-Si growth rectifier (NH-CRY600-200-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-16.html
-- title（53）：NH-CRY50-3000-16 50 V 3000 A crystal growth rectifier
-- description（148）：NH-CRY50-3000-16 50 V 3000 A crystal growth rectifier: 150.0 kW, 50.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 3000 A crystal growth rectifier (NH-CRY50-3000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/crystal-growth/nh-cry100-500-4.html
-- title（55）：NH-CRY100-500-4 100 V 500 A poly-Si reduction rectifier
-- description（149）：NH-CRY100-500-4 100 V 500 A poly-Si reduction rectifier: 50.0 kW, 100.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 500 A poly-Si reduction rectifier (NH-CRY100-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-500-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-17.html
-- title（54）：NH-CRY100-20000-17 100 V 20000 A graphitising furnaces
-- description（157）：NH-CRY100-20000-17 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/crystal-growth/nh-cry60-25000-2.html
-- title（54）：NH-CRY60-25000-2 1500 kW 60 V / 25000 A Crystal Growth
-- description（146）：NH-CRY60-25000-2 1500 kW 60 V / 25000 A Crystal Growth: 1500 kW, 60 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1500 kW 60 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/crystal-growth/nh-cry50-500-3.html
-- title（48）：NH-CRY50-500-3 25 kW 50 V / 500 A Crystal Growth
-- description（135）：NH-CRY50-500-3 25 kW 50 V / 500 A Crystal Growth: 25 kW, 50 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：25 kW 50 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/nh-cry30-500-7.html
-- title（50）：NH-CRY30-500-7 30 V 500 A crystal growth rectifier
-- description（143）：NH-CRY30-500-7 30 V 500 A crystal growth rectifier: 15.0 kW, 30.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 500 A crystal growth rectifier (NH-CRY30-500-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-500-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry40-20000-4.html
-- title（53）：NH-CRY40-20000-4 800 kW 40 V / 20000 A Crystal Growth
-- description（144）：NH-CRY40-20000-4 800 kW 40 V / 20000 A Crystal Growth: 800 kW, 40 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：800 kW 40 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-20000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-20000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-11.html
-- title（55）：NH-CRY30-5000-11 30 V 5000 A graphite heating rectifier
-- description（150）：NH-CRY30-5000-11 30 V 5000 A graphite heating rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 5000 A graphite heating rectifier (NH-CRY30-5000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/crystal-growth/nh-cry400-150-6.html
-- title（56）：NH-CRY400-150-6 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-6 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry600-3000-8.html
-- title（57）：NH-CRY600-3000-8 600 V 3000 A poly-Si reduction rectifier
-- description（145）：NH-CRY600-3000-8 600 V 3000 A poly-Si reduction rectifier: 1800.0 kW, 600.0 V, 3000.0 A, 12-pulse rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：600 V 3000 A poly-Si reduction rectifier (NH-CRY600-3000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry10-1000-2.html
-- title（59）：NH-CRY10-1000-2 10 V 1000 A graphitising furnaces rectifier
-- description（153）：NH-CRY10-1000-2 10 V 1000 A graphitising furnaces rectifier: 10.0 kW, 10.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 1000 A graphitising furnaces rectifier (NH-CRY10-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-7.html
-- title（53）：NH-CRY1000-100-7 100 kW 1000 V / 100 A Crystal Growth
-- description（143）：NH-CRY1000-100-7 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1486；图片：6
-
-## /products/crystal-growth/nh-cry50-8000-2.html
-- title（51）：NH-CRY50-8000-2 400 kW 50 V / 8000 A Crystal Growth
-- description（141）：NH-CRY50-8000-2 400 kW 50 V / 8000 A Crystal Growth: 400 kW, 50 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 50 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-5.html
-- title（53）：NH-CRY100-20000-5 100 V 20000 A graphitising furnaces
-- description（156）：NH-CRY100-20000-5 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/crystal-growth/nh-cry10-10000-3.html
-- title（61）：NH-CRY10-10000-3 10 V 10000 A graphitising furnaces rectifier
-- description（157）：NH-CRY10-10000-3 10 V 10000 A graphitising furnaces rectifier: 100.0 kW, 10.0 V, 10000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 10000 A graphitising furnaces rectifier (NH-CRY10-10000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-10000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry600-200.html
-- title（49）：NH-CRY600-200 120 kW 600 V / 200 A Crystal Growth
-- description（138）：NH-CRY600-200 120 kW 600 V / 200 A Crystal Growth: 120 kW, 600 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：120 kW 600 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/crystal-growth/page-4.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.4 | Nenghua
-- description（158）：Page 4. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 4
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-4.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2008；图片：51
-
-## /products/crystal-growth/nh-cry40-2000-2.html
-- title（53）：NH-CRY40-2000-2 40 V 2000 A SiC rod heating rectifier
-- description（147）：NH-CRY40-2000-2 40 V 2000 A SiC rod heating rectifier: 80.0 kW, 40.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 2000 A SiC rod heating rectifier (NH-CRY40-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry600-200-3.html
-- title（51）：NH-CRY600-200-3 120 kW 600 V / 200 A Crystal Growth
-- description（140）：NH-CRY600-200-3 120 kW 600 V / 200 A Crystal Growth: 120 kW, 600 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：120 kW 600 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-200-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1458；图片：6
-
-## /products/crystal-growth/nh-cry80-8000-7.html
-- title（59）：NH-CRY80-8000-7 80 V 8000 A graphitising furnaces rectifier
-- description（155）：NH-CRY80-8000-7 80 V 8000 A graphitising furnaces rectifier: 640.0 kW, 80.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 8000 A graphitising furnaces rectifier (NH-CRY80-8000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-8000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/crystal-growth/nh-cry30-1000-6.html
-- title（52）：NH-CRY30-1000-6 30 V 1000 A crystal growth rectifier
-- description（146）：NH-CRY30-1000-6 30 V 1000 A crystal growth rectifier: 30.0 kW, 30.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 1000 A crystal growth rectifier (NH-CRY30-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/crystal-growth/nh-cry40-20000-9.html
-- title（55）：NH-CRY40-20000-9 40 V 20000 A SiC rod heating rectifier
-- description（152）：NH-CRY40-20000-9 40 V 20000 A SiC rod heating rectifier: 800.0 kW, 40.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 20000 A SiC rod heating rectifier (NH-CRY40-20000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-20000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-16.html
-- title（54）：NH-CRY40-3000-16 40 V 3000 A crystal growing rectifier
-- description（143）：NH-CRY40-3000-16 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-16)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/page-12.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.12 | Nenghua
-- description（157）：Page 12. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 12
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-12.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1769；图片：51
-
-## /products/crystal-growth/nh-cry60-30000-2.html
-- title（61）：NH-CRY60-30000-2 60 V 30000 A graphitising furnaces rectifier
-- description（153）：NH-CRY60-30000-2 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-13.html
-- title（51）：NH-CRY400-1000-13 400 V 1000 A SiC growth rectifier
-- description（148）：NH-CRY400-1000-13 400 V 1000 A SiC growth rectifier: 400.0 kW, 400.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 1000 A SiC growth rectifier (NH-CRY400-1000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry20-3000-6.html
-- title（54）：NH-CRY20-3000-6 20 V 3000 A vacuum sintering rectifier
-- description（148）：NH-CRY20-3000-6 20 V 3000 A vacuum sintering rectifier: 60.0 kW, 20.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 3000 A vacuum sintering rectifier (NH-CRY20-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-7.html
-- title（53）：NH-CRY100-1000-7 100 kW 100 V / 1000 A Crystal Growth
-- description（143）：NH-CRY100-1000-7 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-7.html
-- title（53）：NH-CRY100-5000-7 500 kW 100 V / 5000 A Crystal Growth
-- description（144）：NH-CRY100-5000-7 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：500 kW 100 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-5000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/crystal-growth/nh-cry200-1000-2.html
-- title（53）：NH-CRY200-1000-2 200 kW 200 V / 1000 A Crystal Growth
-- description（144）：NH-CRY200-1000-2 200 kW 200 V / 1000 A Crystal Growth: 200 kW, 200 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 200 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/crystal-growth/nh-cry10-20000.html
-- title（51）：NH-CRY10-20000 200 kW 10 V / 20000 A Crystal Growth
-- description（142）：NH-CRY10-20000 200 kW 10 V / 20000 A Crystal Growth: 200 kW, 10 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 10 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-20000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-20000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/crystal-growth/nh-cry60-25000-3.html
-- title（56）：NH-CRY60-25000-3 60 V 25000 A vacuum sintering rectifier
-- description（154）：NH-CRY60-25000-3 60 V 25000 A vacuum sintering rectifier: 1500.0 kW, 60.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 25000 A vacuum sintering rectifier (NH-CRY60-25000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-25000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry400-500-2.html
-- title（51）：NH-CRY400-500-2 200 kW 400 V / 500 A Crystal Growth
-- description（141）：NH-CRY400-500-2 200 kW 400 V / 500 A Crystal Growth: 200 kW, 400 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 400 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-23.html
-- title（54）：NH-CRY100-20000-23 100 V 20000 A graphitising furnaces
-- description（155）：NH-CRY100-20000-23 100 V 20000 A graphitising furnaces rectifier: 2000.0 kW, 100.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-23)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-23.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-2.html
-- title（50）：NH-CRY50-1000-2 50 kW 50 V / 1000 A Crystal Growth
-- description（138）：NH-CRY50-1000-2 50 kW 50 V / 1000 A Crystal Growth: 50 kW, 50 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 kW 50 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/crystal-growth/nh-cry80-500-6.html
-- title（50）：NH-CRY80-500-6 80 V 500 A vacuum melting rectifier
-- description（143）：NH-CRY80-500-6 80 V 500 A vacuum melting rectifier: 40.0 kW, 80.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 500 A vacuum melting rectifier (NH-CRY80-500-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-500-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry80-3000-4.html
-- title（48）：NH-CRY80-3000-4 80 V 3000 A SiC growth rectifier
-- description（144）：NH-CRY80-3000-4 80 V 3000 A SiC growth rectifier: 240.0 kW, 80.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 3000 A SiC growth rectifier (NH-CRY80-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-3000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/crystal-growth/nh-cry400-150-13.html
-- title（57）：NH-CRY400-150-13 400 V 150 A resistance heating rectifier
-- description（145）：NH-CRY400-150-13 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-8.html
-- title（61）：NH-CRY80-25000-8 80 V 25000 A graphitising furnaces rectifier
-- description（153）：NH-CRY80-25000-8 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-13.html
-- title（54）：NH-CRY40-3000-13 40 V 3000 A crystal growing rectifier
-- description（143）：NH-CRY40-3000-13 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry80-2000-3.html
-- title（51）：NH-CRY80-2000-3 160 kW 80 V / 2000 A Crystal Growth
-- description（140）：NH-CRY80-2000-3 160 kW 80 V / 2000 A Crystal Growth: 160 kW, 80 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：160 kW 80 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-4.html
-- title（50）：NH-CRY10-2000-4 20 kW 10 V / 2000 A Crystal Growth
-- description（138）：NH-CRY10-2000-4 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 10 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-2000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-14.html
-- title（55）：NH-CRY100-1000-14 100 V 1000 A mono-Si growth rectifier
-- description（151）：NH-CRY100-1000-14 100 V 1000 A mono-Si growth rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 1000 A mono-Si growth rectifier (NH-CRY100-1000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-14.html
-- title（56）：NH-CRY1000-100-14 1000 V 100 A sapphire growth rectifier
-- description（152）：NH-CRY1000-100-14 1000 V 100 A sapphire growth rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 100 A sapphire growth rectifier (NH-CRY1000-100-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/crystal-growth/nh-cry100-25000.html
-- title（54）：NH-CRY100-25000 2500 kW 100 V / 25000 A Crystal Growth
-- description（147）：NH-CRY100-25000 2500 kW 100 V / 25000 A Crystal Growth: 2500 kW, 100 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：2500 kW 100 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-25000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-25000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/nh-cry50-25000-6.html
-- title（56）：NH-CRY50-25000-6 50 V 25000 A vacuum sintering rectifier
-- description（154）：NH-CRY50-25000-6 50 V 25000 A vacuum sintering rectifier: 1250.0 kW, 50.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 25000 A vacuum sintering rectifier (NH-CRY50-25000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-25000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-9.html
-- title（54）：NH-CRY100-5000-9 100 V 5000 A vacuum melting rectifier
-- description（151）：NH-CRY100-5000-9 100 V 5000 A vacuum melting rectifier: 500.0 kW, 100.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 5000 A vacuum melting rectifier (NH-CRY100-5000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/crystal-growth/nh-cry30-15000-3.html
-- title（53）：NH-CRY30-15000-3 450 kW 30 V / 15000 A Crystal Growth
-- description（144）：NH-CRY30-15000-3 450 kW 30 V / 15000 A Crystal Growth: 450 kW, 30 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：450 kW 30 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/crystal-growth/page-5.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.5 | Nenghua
-- description（158）：Page 5. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 5
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-5.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2008；图片：51
-
-## /products/crystal-growth/nh-cry80-20000-6.html
-- title（55）：NH-CRY80-20000-6 80 V 20000 A SiC rod heating rectifier
-- description（153）：NH-CRY80-20000-6 80 V 20000 A SiC rod heating rectifier: 1600.0 kW, 80.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 20000 A SiC rod heating rectifier (NH-CRY80-20000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-20000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry80-200-10.html
-- title（54）：NH-CRY80-200-10 80 V 200 A poly-Si reduction rectifier
-- description（147）：NH-CRY80-200-10 80 V 200 A poly-Si reduction rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 200 A poly-Si reduction rectifier (NH-CRY80-200-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-7.html
-- title（51）：NH-CRY50-3000-7 150 kW 50 V / 3000 A Crystal Growth
-- description（140）：NH-CRY50-3000-7 150 kW 50 V / 3000 A Crystal Growth: 150 kW, 50 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 50 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-3000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-8.html
-- title（57）：NH-CRY30-3000-8 30 V 3000 A hot-press sintering rectifier
-- description（151）：NH-CRY30-3000-8 30 V 3000 A hot-press sintering rectifier: 90.0 kW, 30.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 3000 A hot-press sintering rectifier (NH-CRY30-3000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/nh-cry50-5000-2.html
-- title（51）：NH-CRY50-5000-2 250 kW 50 V / 5000 A Crystal Growth
-- description（141）：NH-CRY50-5000-2 250 kW 50 V / 5000 A Crystal Growth: 250 kW, 50 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：250 kW 50 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-5000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1483；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-22.html
-- title（54）：NH-CRY100-20000-22 100 V 20000 A graphitising furnaces
-- description（157）：NH-CRY100-20000-22 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-15.html
-- title（55）：NH-CRY100-1000-15 100 V 1000 A vacuum melting rectifier
-- description（151）：NH-CRY100-1000-15 100 V 1000 A vacuum melting rectifier: 100.0 kW, 100.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 1000 A vacuum melting rectifier (NH-CRY100-1000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/crystal-growth/nh-cry600-3000-9.html
-- title（50）：NH-CRY600-3000-9 600 V 3000 A SiC growth rectifier
-- description（148）：NH-CRY600-3000-9 600 V 3000 A SiC growth rectifier: 1800.0 kW, 600.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 3000 A SiC growth rectifier (NH-CRY600-3000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry20-15000-4.html
-- title（55）：NH-CRY20-15000-4 20 V 15000 A SiC rod heating rectifier
-- description（152）：NH-CRY20-15000-4 20 V 15000 A SiC rod heating rectifier: 300.0 kW, 20.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 15000 A SiC rod heating rectifier (NH-CRY20-15000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-15000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry80-100-2.html
-- title（47）：NH-CRY80-100-2 8 kW 80 V / 100 A Crystal Growth
-- description（133）：NH-CRY80-100-2 8 kW 80 V / 100 A Crystal Growth: 8 kW, 80 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：8 kW 80 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/nh-cry30-2000-9.html
-- title（55）：NH-CRY30-2000-9 30 V 2000 A poly-Si reduction rectifier
-- description（149）：NH-CRY30-2000-9 30 V 2000 A poly-Si reduction rectifier: 60.0 kW, 30.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 2000 A poly-Si reduction rectifier (NH-CRY30-2000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/crystal-growth/nh-cry350-200-17.html
-- title（57）：NH-CRY350-200-17 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-17 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry50-5000.html
-- title（49）：NH-CRY50-5000 250 kW 50 V / 5000 A Crystal Growth
-- description（139）：NH-CRY50-5000 250 kW 50 V / 5000 A Crystal Growth: 250 kW, 50 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：250 kW 50 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-6.html
-- title（53）：NH-CRY36-4000-6 36 V 4000 A crystal growing rectifier
-- description（142）：NH-CRY36-4000-6 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry1000-200.html
-- title（51）：NH-CRY1000-200 200 kW 1000 V / 200 A Crystal Growth
-- description（142）：NH-CRY1000-200 200 kW 1000 V / 200 A Crystal Growth: 200 kW, 1000 V, 200 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 1000 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-14.html
-- title（57）：NH-CRY100-2000-14 100 V 2000 A graphite heating rectifier
-- description（154）：NH-CRY100-2000-14 100 V 2000 A graphite heating rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 2000 A graphite heating rectifier (NH-CRY100-2000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-5.html
-- title（57）：NH-CRY60-1000-5 60 V 1000 A hot-press sintering rectifier
-- description（151）：NH-CRY60-1000-5 60 V 1000 A hot-press sintering rectifier: 60.0 kW, 60.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 1000 A hot-press sintering rectifier (NH-CRY60-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/crystal-growth/nh-cry200-500-3.html
-- title（51）：NH-CRY200-500-3 100 kW 200 V / 500 A Crystal Growth
-- description（140）：NH-CRY200-500-3 100 kW 200 V / 500 A Crystal Growth: 100 kW, 200 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 200 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-500-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/crystal-growth/nh-cry30-1000-3.html
-- title（50）：NH-CRY30-1000-3 30 kW 30 V / 1000 A Crystal Growth
-- description（138）：NH-CRY30-1000-3 30 kW 30 V / 1000 A Crystal Growth: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 kW 30 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-4.html
-- title（53）：NH-CRY40-3000-4 40 V 3000 A crystal growing rectifier
-- description（142）：NH-CRY40-3000-4 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry350-200-13.html
-- title（57）：NH-CRY350-200-13 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-13 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry100-100-4.html
-- title（52）：NH-CRY100-100-4 100 V 100 A vacuum melting rectifier
-- description（146）：NH-CRY100-100-4 100 V 100 A vacuum melting rectifier: 10.0 kW, 100.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 100 A vacuum melting rectifier (NH-CRY100-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-12.html
-- title（57）：NH-CRY100-5000-12 100 V 5000 A graphite heating rectifier
-- description（154）：NH-CRY100-5000-12 100 V 5000 A graphite heating rectifier: 500.0 kW, 100.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 5000 A graphite heating rectifier (NH-CRY100-5000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1440；图片：6
-
-## /products/crystal-growth/nh-cry1000-100.html
-- title（51）：NH-CRY1000-100 100 kW 1000 V / 100 A Crystal Growth
-- description（141）：NH-CRY1000-100 100 kW 1000 V / 100 A Crystal Growth: 100 kW, 1000 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 1000 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-100)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/crystal-growth/nh-cry1000-500-2.html
-- title（53）：NH-CRY1000-500-2 500 kW 1000 V / 500 A Crystal Growth
-- description（144）：NH-CRY1000-500-2 500 kW 1000 V / 500 A Crystal Growth: 500 kW, 1000 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：500 kW 1000 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY1000-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/page-2.html
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers — p.2 | Nenghua
-- description（158）：Page 2. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by p
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 2
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-2.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2007；图片：51
-
-## /products/crystal-growth/nh-cry40-3000-5.html
-- title（53）：NH-CRY40-3000-5 40 V 3000 A crystal growing rectifier
-- description（142）：NH-CRY40-3000-5 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/page-11.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.11 | Nenghua
-- description（157）：Page 11. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 11
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-11.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1772；图片：51
-
-## /products/crystal-growth/nh-cry50-2000-4.html
-- title（51）：NH-CRY50-2000-4 100 kW 50 V / 2000 A Crystal Growth
-- description（140）：NH-CRY50-2000-4 100 kW 50 V / 2000 A Crystal Growth: 100 kW, 50 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 50 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-2000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-10.html
-- title（55）：NH-CRY1000-100-10 1000 V 100 A vacuum melting rectifier
-- description（151）：NH-CRY1000-100-10 1000 V 100 A vacuum melting rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 100 A vacuum melting rectifier (NH-CRY1000-100-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-6.html
-- title（61）：NH-CRY80-25000-6 80 V 25000 A graphitising furnaces rectifier
-- description（153）：NH-CRY80-25000-6 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/crystal-growth/nh-cry30-1000-5.html
-- title（52）：NH-CRY30-1000-5 30 V 1000 A crystal growth rectifier
-- description（146）：NH-CRY30-1000-5 30 V 1000 A crystal growth rectifier: 30.0 kW, 30.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 1000 A crystal growth rectifier (NH-CRY30-1000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry30-10000-2.html
-- title（59）：NH-CRY30-10000-2 30 V 10000 A hot-press sintering rectifier
-- description（156）：NH-CRY30-10000-2 30 V 10000 A hot-press sintering rectifier: 300.0 kW, 30.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 10000 A hot-press sintering rectifier (NH-CRY30-10000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-10000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-12.html
-- title（55）：NH-CRY400-1000-12 400 V 1000 A vacuum melting rectifier
-- description（152）：NH-CRY400-1000-12 400 V 1000 A vacuum melting rectifier: 400.0 kW, 400.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 1000 A vacuum melting rectifier (NH-CRY400-1000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/crystal-growth/nh-cry400-150-5.html
-- title（56）：NH-CRY400-150-5 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-5 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/crystal-growth/nh-cry80-200-2.html
-- title（48）：NH-CRY80-200-2 16 kW 80 V / 200 A Crystal Growth
-- description（135）：NH-CRY80-200-2 16 kW 80 V / 200 A Crystal Growth: 16 kW, 80 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：16 kW 80 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/crystal-growth/nh-cry60-15000.html
-- title（51）：NH-CRY60-15000 900 kW 60 V / 15000 A Crystal Growth
-- description（142）：NH-CRY60-15000 900 kW 60 V / 15000 A Crystal Growth: 900 kW, 60 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：900 kW 60 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1479；图片：6
-
-## /products/crystal-growth/nh-cry600-3000-7.html
-- title（55）：NH-CRY600-3000-7 600 V 3000 A sapphire growth rectifier
-- description（153）：NH-CRY600-3000-7 600 V 3000 A sapphire growth rectifier: 1800.0 kW, 600.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 3000 A sapphire growth rectifier (NH-CRY600-3000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-3000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-3.html
-- title（50）：NH-CRY50-1000-3 50 kW 50 V / 1000 A Crystal Growth
-- description（138）：NH-CRY50-1000-3 50 kW 50 V / 1000 A Crystal Growth: 50 kW, 50 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 kW 50 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/crystal-growth/nh-cry200-100-3.html
-- title（50）：NH-CRY200-100-3 20 kW 200 V / 100 A Crystal Growth
-- description（138）：NH-CRY200-100-3 20 kW 200 V / 100 A Crystal Growth: 20 kW, 200 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 200 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-3.html
+## /products/water-treatment/nh-wtr80-1000-2.html
+- title（57）：NH-WTR80-1000-2 80 kW 80 V / 1000 A Water Treatment & ESP
+- description（156）：NH-WTR80-1000-2 80 kW 80 V / 1000 A Water Treatment & ESP: 80 kW, 80 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 80 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR80-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1000-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1459；图片：6
 
-## /products/crystal-growth/nh-cry50-500-2.html
-- title（48）：NH-CRY50-500-2 25 kW 50 V / 500 A Crystal Growth
-- description（135）：NH-CRY50-500-2 25 kW 50 V / 500 A Crystal Growth: 25 kW, 50 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：25 kW 50 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-2.html
+## /products/water-treatment/nh-wtr300-100-3.html
+- title（41）：NH-WTR300-100-3 300 V 100 A ESP rectifier
+- description（146）：NH-WTR300-100-3 300 V 100 A ESP rectifier: 30.0 kW, 300.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 100 A ESP rectifier (NH-WTR300-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-100-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1473；图片：6
+- 词数：1404；图片：6
 
-## /products/crystal-growth/nh-cry100-20000-8.html
-- title（53）：NH-CRY100-20000-8 100 V 20000 A graphitising furnaces
-- description（156）：NH-CRY100-20000-8 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/crystal-growth/nh-cry400-1000-8.html
-- title（53）：NH-CRY400-1000-8 400 kW 400 V / 1000 A Crystal Growth
-- description（144）：NH-CRY400-1000-8 400 kW 400 V / 1000 A Crystal Growth: 400 kW, 400 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 400 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/crystal-growth/nh-cry20-3000-2.html
-- title（50）：NH-CRY20-3000-2 60 kW 20 V / 3000 A Crystal Growth
-- description（138）：NH-CRY20-3000-2 60 kW 20 V / 3000 A Crystal Growth: 60 kW, 20 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 kW 20 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1450；图片：6
-
-## /products/crystal-growth/nh-cry80-1000.html
-- title（48）：NH-CRY80-1000 80 kW 80 V / 1000 A Crystal Growth
-- description（136）：NH-CRY80-1000 80 kW 80 V / 1000 A Crystal Growth: 80 kW, 80 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 kW 80 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1487；图片：6
-
-## /products/crystal-growth/nh-cry40-1000-9.html
-- title（57）：NH-CRY40-1000-9 40 V 1000 A hot-press sintering rectifier
-- description（151）：NH-CRY40-1000-9 40 V 1000 A hot-press sintering rectifier: 40.0 kW, 40.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 1000 A hot-press sintering rectifier (NH-CRY40-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1429；图片：6
-
-## /products/crystal-growth/nh-cry20-10000.html
-- title（51）：NH-CRY20-10000 200 kW 20 V / 10000 A Crystal Growth
-- description（142）：NH-CRY20-10000 200 kW 20 V / 10000 A Crystal Growth: 200 kW, 20 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 20 V / 10000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-10000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry80-200-12.html
-- title（54）：NH-CRY80-200-12 80 V 200 A poly-Si reduction rectifier
-- description（147）：NH-CRY80-200-12 80 V 200 A poly-Si reduction rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 200 A poly-Si reduction rectifier (NH-CRY80-200-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/
-- title（64）：Crystal Growth &amp; High-Temperature Rectifiers - Nenghua Power
-- description（158）：Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by power and
-- h1：Crystal Growth &amp; High-Temperature Rectifiers
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, CollectionPage, ItemList, ListItem
-- 词数：2001；图片：51
-
-## /products/crystal-growth/nh-cry30-100-3.html
-- title（47）：NH-CRY30-100-3 3 kW 30 V / 100 A Crystal Growth
-- description（133）：NH-CRY30-100-3 3 kW 30 V / 100 A Crystal Growth: 3 kW, 30 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：3 kW 30 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-100-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/crystal-growth/nh-cry600-200-10.html
-- title（53）：NH-CRY600-200-10 600 V 200 A mono-Si growth rectifier
-- description（148）：NH-CRY600-200-10 600 V 200 A mono-Si growth rectifier: 120.0 kW, 600.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 200 A mono-Si growth rectifier (NH-CRY600-200-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-200-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry200-200-4.html
-- title（52）：NH-CRY200-200-4 200 V 200 A vacuum melting rectifier
-- description（146）：NH-CRY200-200-4 200 V 200 A vacuum melting rectifier: 40.0 kW, 200.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 200 A vacuum melting rectifier (NH-CRY200-200-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-200-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/nh-cry80-100-6.html
-- title（50）：NH-CRY80-100-6 80 V 100 A vacuum melting rectifier
-- description（142）：NH-CRY80-100-6 80 V 100 A vacuum melting rectifier: 8.0 kW, 80.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 100 A vacuum melting rectifier (NH-CRY80-100-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-100-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-7.html
-- title（53）：NH-CRY40-3000-7 40 V 3000 A crystal growing rectifier
-- description（142）：NH-CRY40-3000-7 40 V 3000 A crystal growing rectifier: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 3000 A crystal growing rectifier (NH-CRY40-3000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry400-150-12.html
-- title（57）：NH-CRY400-150-12 400 V 150 A resistance heating rectifier
-- description（145）：NH-CRY400-150-12 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry10-3000-7.html
-- title（53）：NH-CRY10-3000-7 10 V 3000 A SiC rod heating rectifier
-- description（147）：NH-CRY10-3000-7 10 V 3000 A SiC rod heating rectifier: 30.0 kW, 10.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 3000 A SiC rod heating rectifier (NH-CRY10-3000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-3000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
-
-## /products/crystal-growth/nh-cry30-500.html
-- title（46）：NH-CRY30-500 15 kW 30 V / 500 A Crystal Growth
-- description（133）：NH-CRY30-500 15 kW 30 V / 500 A Crystal Growth: 15 kW, 30 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：15 kW 30 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry60-10000-3.html
-- title（53）：NH-CRY60-10000-3 600 kW 60 V / 10000 A Crystal Growth
-- description（144）：NH-CRY60-10000-3 600 kW 60 V / 10000 A Crystal Growth: 600 kW, 60 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 kW 60 V / 10000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-10000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-10000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-13.html
-- title（58）：NH-CRY30-3000-13 30 V 3000 A hot-press sintering rectifier
-- description（152）：NH-CRY30-3000-13 30 V 3000 A hot-press sintering rectifier: 90.0 kW, 30.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 3000 A hot-press sintering rectifier (NH-CRY30-3000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/crystal-growth/nh-cry40-25000-4.html
-- title（55）：NH-CRY40-25000-4 40 V 25000 A SiC rod heating rectifier
-- description（153）：NH-CRY40-25000-4 40 V 25000 A SiC rod heating rectifier: 1000.0 kW, 40.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 25000 A SiC rod heating rectifier (NH-CRY40-25000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1422；图片：6
-
-## /products/crystal-growth/nh-cry200-500.html
-- title（49）：NH-CRY200-500 100 kW 200 V / 500 A Crystal Growth
-- description（138）：NH-CRY200-500 100 kW 200 V / 500 A Crystal Growth: 100 kW, 200 V, 500 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 200 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1475；图片：6
-
-## /products/crystal-growth/nh-cry10-10000-4.html
-- title（61）：NH-CRY10-10000-4 10 V 10000 A graphitising furnaces rectifier
-- description（157）：NH-CRY10-10000-4 10 V 10000 A graphitising furnaces rectifier: 100.0 kW, 10.0 V, 10000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 10000 A graphitising furnaces rectifier (NH-CRY10-10000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-10000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-10.html
-- title（62）：NH-CRY60-30000-10 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-10 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry50-100-2.html
-- title（47）：NH-CRY50-100-2 5 kW 50 V / 100 A Crystal Growth
-- description（133）：NH-CRY50-100-2 5 kW 50 V / 100 A Crystal Growth: 5 kW, 50 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：5 kW 50 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1479；图片：6
-
-## /products/crystal-growth/nh-cry40-25000-2.html
-- title（54）：NH-CRY40-25000-2 1000 kW 40 V / 25000 A Crystal Growth
-- description（146）：NH-CRY40-25000-2 1000 kW 40 V / 25000 A Crystal Growth: 1000 kW, 40 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 40 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry200-100-7.html
-- title（52）：NH-CRY200-100-7 200 V 100 A crystal growth rectifier
-- description（146）：NH-CRY200-100-7 200 V 100 A crystal growth rectifier: 20.0 kW, 200.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 100 A crystal growth rectifier (NH-CRY200-100-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-100-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry200-1000-9.html
-- title（54）：NH-CRY200-1000-9 200 V 1000 A vacuum melting rectifier
-- description（151）：NH-CRY200-1000-9 200 V 1000 A vacuum melting rectifier: 200.0 kW, 200.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 1000 A vacuum melting rectifier (NH-CRY200-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/page-13.html
-- title（65）：Crystal Growth &amp; High-Temperature Rectifiers — p.13 | Nenghua
-- description（157）：Page 13. Supply for silicon, sapphire and SiC growth, graphitisation, sintering and melting furnaces with low ripple and high availability. Pre-configured by
-- h1：Crystal Growth &amp; High-Temperature Rectifiers - page 13
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/page-13.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1779；图片：51
-
-## /products/crystal-growth/nh-cry30-2000-7.html
-- title（52）：NH-CRY30-2000-7 30 V 2000 A mono-Si growth rectifier
-- description（146）：NH-CRY30-2000-7 30 V 2000 A mono-Si growth rectifier: 60.0 kW, 30.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 2000 A mono-Si growth rectifier (NH-CRY30-2000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-2000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/crystal-growth/nh-cry40-3000-2.html
-- title（51）：NH-CRY40-3000-2 120 kW 40 V / 3000 A Crystal Growth
-- description（140）：NH-CRY40-3000-2 120 kW 40 V / 3000 A Crystal Growth: 120 kW, 40 V, 3000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：120 kW 40 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-6.html
-- title（53）：NH-CRY100-1000-6 100 kW 100 V / 1000 A Crystal Growth
-- description（143）：NH-CRY100-1000-6 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/crystal-growth/nh-cry40-8000-2.html
-- title（51）：NH-CRY40-8000-2 320 kW 40 V / 8000 A Crystal Growth
-- description（141）：NH-CRY40-8000-2 320 kW 40 V / 8000 A Crystal Growth: 320 kW, 40 V, 8000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：320 kW 40 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1472；图片：6
-
-## /products/crystal-growth/nh-cry50-8000-3.html
-- title（53）：NH-CRY50-8000-3 50 V 8000 A SiC rod heating rectifier
-- description（149）：NH-CRY50-8000-3 50 V 8000 A SiC rod heating rectifier: 400.0 kW, 50.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 8000 A SiC rod heating rectifier (NH-CRY50-8000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-8000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-4.html
-- title（53）：NH-CRY36-4000-4 36 V 4000 A crystal growing rectifier
-- description（142）：NH-CRY36-4000-4 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
-
-## /products/crystal-growth/nh-cry350-200-12.html
-- title（57）：NH-CRY350-200-12 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-12 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/crystal-growth/nh-cry350-200-8.html
-- title（56）：NH-CRY350-200-8 350 V 200 A resistance heating rectifier
-- description（144）：NH-CRY350-200-8 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/crystal-growth/nh-cry200-5000-8.html
-- title（57）：NH-CRY200-5000-8 200 V 5000 A poly-Si reduction rectifier
-- description（155）：NH-CRY200-5000-8 200 V 5000 A poly-Si reduction rectifier: 1000.0 kW, 200.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 5000 A poly-Si reduction rectifier (NH-CRY200-5000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/crystal-growth/nh-cry10-15000-4.html
-- title（56）：NH-CRY10-15000-4 10 V 15000 A graphite heating rectifier
-- description（153）：NH-CRY10-15000-4 10 V 15000 A graphite heating rectifier: 150.0 kW, 10.0 V, 15000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 15000 A graphite heating rectifier (NH-CRY10-15000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-15000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1441；图片：6
-
-## /products/crystal-growth/nh-cry20-25000-2.html
-- title（61）：NH-CRY20-25000-2 20 V 25000 A graphitising furnaces rectifier
-- description（158）：NH-CRY20-25000-2 20 V 25000 A graphitising furnaces rectifier: 500.0 kW, 20.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 25000 A graphitising furnaces rectifier (NH-CRY20-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry400-200-2.html
-- title（50）：NH-CRY400-200-2 80 kW 400 V / 200 A Crystal Growth
-- description（138）：NH-CRY400-200-2 80 kW 400 V / 200 A Crystal Growth: 80 kW, 400 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 kW 400 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-10.html
-- title（54）：NH-CRY30-3000-10 30 V 3000 A SiC rod heating rectifier
-- description（148）：NH-CRY30-3000-10 30 V 3000 A SiC rod heating rectifier: 90.0 kW, 30.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 3000 A SiC rod heating rectifier (NH-CRY30-3000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1420；图片：6
-
-## /products/crystal-growth/nh-cry400-3000-9.html
-- title（54）：NH-CRY400-3000-9 400 V 3000 A vacuum melting rectifier
-- description（152）：NH-CRY400-3000-9 400 V 3000 A vacuum melting rectifier: 1200.0 kW, 400.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 3000 A vacuum melting rectifier (NH-CRY400-3000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-3000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/crystal-growth/nh-cry30-15000-4.html
-- title（53）：NH-CRY30-15000-4 450 kW 30 V / 15000 A Crystal Growth
-- description（144）：NH-CRY30-15000-4 450 kW 30 V / 15000 A Crystal Growth: 450 kW, 30 V, 15000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：450 kW 30 V / 15000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-15000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-15000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1476；图片：6
-
-## /products/crystal-growth/nh-cry50-3000-15.html
-- title（54）：NH-CRY50-3000-15 50 V 3000 A sapphire growth rectifier
-- description（149）：NH-CRY50-3000-15 50 V 3000 A sapphire growth rectifier: 150.0 kW, 50.0 V, 3000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 3000 A sapphire growth rectifier (NH-CRY50-3000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-3000-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/nh-cry100-100-2.html
-- title（50）：NH-CRY100-100-2 10 kW 100 V / 100 A Crystal Growth
-- description（138）：NH-CRY100-100-2 10 kW 100 V / 100 A Crystal Growth: 10 kW, 100 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 kW 100 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/crystal-growth/nh-cry400-5000-3.html
-- title（54）：NH-CRY400-5000-3 400 V 5000 A crystal growth rectifier
-- description（152）：NH-CRY400-5000-3 400 V 5000 A crystal growth rectifier: 2000.0 kW, 400.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 5000 A crystal growth rectifier (NH-CRY400-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-10.html
-- title（62）：NH-CRY80-25000-10 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-10 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/crystal-growth/nh-cry50-1000.html
-- title（48）：NH-CRY50-1000 50 kW 50 V / 1000 A Crystal Growth
-- description（136）：NH-CRY50-1000 50 kW 50 V / 1000 A Crystal Growth: 50 kW, 50 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 kW 50 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-15.html
-- title（53）：NH-CRY30-5000-15 30 V 5000 A mono-Si growth rectifier
-- description（148）：NH-CRY30-5000-15 30 V 5000 A mono-Si growth rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 5000 A mono-Si growth rectifier (NH-CRY30-5000-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-15.html
+## /products/water-treatment/nh-wtr24-500-16.html
+- title（55）：NH-WTR24-500-16 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-16 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-16.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1421；图片：6
 
-## /products/crystal-growth/nh-cry100-10000.html
-- title（54）：NH-CRY100-10000 1000 kW 100 V / 10000 A Crystal Growth
-- description（147）：NH-CRY100-10000 1000 kW 100 V / 10000 A Crystal Growth: 1000 kW, 100 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 100 V / 10000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-10000.html
+## /products/water-treatment/nh-wtr200-100-13.html
+- title（54）：NH-WTR200-100-13 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-13 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-13.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
+- 词数：1415；图片：6
 
-## /products/crystal-growth/nh-cry200-5000-3.html
-- title（54）：NH-CRY200-5000-3 1000 kW 200 V / 5000 A Crystal Growth
-- description（146）：NH-CRY200-5000-3 1000 kW 200 V / 5000 A Crystal Growth: 1000 kW, 200 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 kW 200 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000-3.html
+## /products/water-treatment/nh-wtr24-500-11.html
+- title（55）：NH-WTR24-500-11 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-11 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-11.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
+- 词数：1407；图片：6
 
-## /products/crystal-growth/nh-cry100-1000.html
-- title（51）：NH-CRY100-1000 100 kW 100 V / 1000 A Crystal Growth
-- description（141）：NH-CRY100-1000 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000.html
+## /products/water-treatment/nh-wtr24-800-21.html
+- title（54）：NH-WTR24-800-21 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-21 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-21.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1483；图片：6
+- 词数：1405；图片：6
 
-## /products/crystal-growth/nh-cry600-100-3.html
-- title（50）：NH-CRY600-100-3 60 kW 600 V / 100 A Crystal Growth
-- description（138）：NH-CRY600-100-3 60 kW 600 V / 100 A Crystal Growth: 60 kW, 600 V, 100 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 kW 600 V / 100 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-100-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-100-3.html
+## /products/water-treatment/nh-wtr12-1000-33.html
+- title（56）：NH-WTR12-1000-33 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-33 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-33)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-33.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1464；图片：6
+- 词数：1440；图片：6
 
-## /products/crystal-growth/nh-cry80-25000-26.html
-- title（60）：NH-CRY80-25000-26 80 V 25000 A hot-press sintering rectifier
-- description（158）：NH-CRY80-25000-26 80 V 25000 A hot-press sintering rectifier: 2000.0 kW, 80.0 V, 25000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A hot-press sintering rectifier (NH-CRY80-25000-26)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-26.html
+## /products/water-treatment/nh-wtr12-2000-9.html
+- title（50）：NH-WTR12-2000-9 12 V 2000 A hypochlorite rectifier
+- description（149）：NH-WTR12-2000-9 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-9.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
+- 词数：1421；图片：6
 
-## /products/crystal-growth/nh-cry100-1000-4.html
-- title（53）：NH-CRY100-1000-4 100 kW 100 V / 1000 A Crystal Growth
-- description（143）：NH-CRY100-1000-4 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-4.html
+## /products/water-treatment/nh-wtr100-800-2.html
+- title（57）：NH-WTR100-800-2 80 kW 100 V / 800 A Water Treatment & ESP
+- description（156）：NH-WTR100-800-2 80 kW 100 V / 800 A Water Treatment & ESP: 80 kW, 100 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 kW 100 V / 800 A Water Treatment & ESP Rectifiers (NH-WTR100-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-800-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
+- 词数：1438；图片：6
 
-## /products/crystal-growth/nh-cry40-8000-3.html
-- title（53）：NH-CRY40-8000-3 40 V 8000 A SiC rod heating rectifier
-- description（149）：NH-CRY40-8000-3 40 V 8000 A SiC rod heating rectifier: 320.0 kW, 40.0 V, 8000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 8000 A SiC rod heating rectifier (NH-CRY40-8000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-8000-3.html
+## /products/water-treatment/nh-wtr60-300-5.html
+- title（49）：NH-WTR60-300-5 60 V 300 A cooling water rectifier
+- description（153）：NH-WTR60-300-5 60 V 300 A cooling water rectifier: 18.0 kW, 60.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 300 A cooling water rectifier (NH-WTR60-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-300-5.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
+- 词数：1421；图片：6
 
-## /products/crystal-growth/nh-cry1000-500-3.html
-- title（54）：NH-CRY1000-500-3 1000 V 500 A mono-Si growth rectifier
-- description（151）：NH-CRY1000-500-3 1000 V 500 A mono-Si growth rectifier: 500.0 kW, 1000.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 500 A mono-Si growth rectifier (NH-CRY1000-500-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-500-3.html
+## /products/water-treatment/nh-wtr12-2000.html
+- title（48）：NH-WTR12-2000 12 V 2000 A hypochlorite rectifier
+- description（147）：NH-WTR12-2000 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-15.html
+- title（51）：NH-WTR12-2000-15 12 V 2000 A hypochlorite rectifier
+- description（150）：NH-WTR12-2000-15 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/water-treatment/nh-wtr250-80-21.html
+- title（52）：NH-WTR250-80-21 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-21 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr60-50-5.html
+- title（37）：NH-WTR60-50-5 60 V 50 A ESP rectifier
+- description（139）：NH-WTR60-50-5 60 V 50 A ESP rectifier: 3.0 kW, 60.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A ESP rectifier (NH-WTR60-50-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-50-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/water-treatment/nh-wtr100-10000.html
+- title（51）：NH-WTR100-10000 100 V 10000 A ozone cells rectifier
+- description（152）：NH-WTR100-10000 100 V 10000 A ozone cells rectifier: 1000.0 kW, 100.0 V, 10000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 10000 A ozone cells rectifier (NH-WTR100-10000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1425；图片：6
 
-## /products/crystal-growth/nh-cry60-25000.html
-- title（52）：NH-CRY60-25000 1500 kW 60 V / 25000 A Crystal Growth
-- description（144）：NH-CRY60-25000 1500 kW 60 V / 25000 A Crystal Growth: 1500 kW, 60 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1500 kW 60 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-25000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-25000.html
+## /products/water-treatment/nh-wtr12-2000-7.html
+- title（50）：NH-WTR12-2000-7 12 V 2000 A hypochlorite rectifier
+- description（149）：NH-WTR12-2000-7 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-7.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
+- 词数：1405；图片：6
 
-## /products/crystal-growth/nh-cry400-1000-4.html
-- title（53）：NH-CRY400-1000-4 400 kW 400 V / 1000 A Crystal Growth
-- description（144）：NH-CRY400-1000-4 400 kW 400 V / 1000 A Crystal Growth: 400 kW, 400 V, 1000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 400 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-1000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-1000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/crystal-growth/nh-cry40-20000-3.html
-- title（53）：NH-CRY40-20000-3 800 kW 40 V / 20000 A Crystal Growth
-- description（144）：NH-CRY40-20000-3 800 kW 40 V / 20000 A Crystal Growth: 800 kW, 40 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：800 kW 40 V / 20000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY40-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-20000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry10-20000-3.html
-- title（56）：NH-CRY10-20000-3 10 V 20000 A graphite heating rectifier
-- description（153）：NH-CRY10-20000-3 10 V 20000 A graphite heating rectifier: 200.0 kW, 10.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 20000 A graphite heating rectifier (NH-CRY10-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-20000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-9.html
-- title（55）：NH-CRY100-2000-9 100 V 2000 A SiC rod heating rectifier
-- description（152）：NH-CRY100-2000-9 100 V 2000 A SiC rod heating rectifier: 200.0 kW, 100.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 2000 A SiC rod heating rectifier (NH-CRY100-2000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry10-8000-2.html
-- title（50）：NH-CRY10-8000-2 80 kW 10 V / 8000 A Crystal Growth
-- description（138）：NH-CRY10-8000-2 80 kW 10 V / 8000 A Crystal Growth: 80 kW, 10 V, 8000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 kW 10 V / 8000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/crystal-growth/nh-cry400-150-9.html
-- title（56）：NH-CRY400-150-9 400 V 150 A resistance heating rectifier
-- description（144）：NH-CRY400-150-9 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry20-8000-3.html
-- title（53）：NH-CRY20-8000-3 20 V 8000 A SiC rod heating rectifier
-- description（148）：NH-CRY20-8000-3 20 V 8000 A SiC rod heating rectifier: 160.0 kW, 20.0 V, 8000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 8000 A SiC rod heating rectifier (NH-CRY20-8000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-8000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry50-25000-3.html
-- title（54）：NH-CRY50-25000-3 1250 kW 50 V / 25000 A Crystal Growth
-- description（146）：NH-CRY50-25000-3 1250 kW 50 V / 25000 A Crystal Growth: 1250 kW, 50 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1250 kW 50 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY50-25000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-25000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry100-3000.html
-- title（51）：NH-CRY100-3000 300 kW 100 V / 3000 A Crystal Growth
-- description（142）：NH-CRY100-3000 300 kW 100 V / 3000 A Crystal Growth: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：300 kW 100 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry100-3000-3.html
-- title（53）：NH-CRY100-3000-3 300 kW 100 V / 3000 A Crystal Growth
-- description（144）：NH-CRY100-3000-3 300 kW 100 V / 3000 A Crystal Growth: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：300 kW 100 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-3000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-3000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry200-2000-4.html
-- title（54）：NH-CRY200-2000-4 200 V 2000 A vacuum melting rectifier
-- description（151）：NH-CRY200-2000-4 200 V 2000 A vacuum melting rectifier: 400.0 kW, 200.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 2000 A vacuum melting rectifier (NH-CRY200-2000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-18.html
-- title（54）：NH-CRY100-20000-18 100 V 20000 A graphitising furnaces
-- description（157）：NH-CRY100-20000-18 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-18)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1437；图片：6
-
-## /products/crystal-growth/nh-cry400-500-8.html
-- title（52）：NH-CRY400-500-8 400 V 500 A mono-Si growth rectifier
-- description（148）：NH-CRY400-500-8 400 V 500 A mono-Si growth rectifier: 200.0 kW, 400.0 V, 500.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 500 A mono-Si growth rectifier (NH-CRY400-500-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1439；图片：6
-
-## /products/crystal-growth/nh-cry100-10.html
-- title（45）：NH-CRY100-10 1 kW 100 V / 10 A Crystal Growth
-- description（131）：NH-CRY100-10 1 kW 100 V / 10 A Crystal Growth: 1 kW, 100 V, 10 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1 kW 100 V / 10 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry60-20000-2.html
-- title（59）：NH-CRY60-20000-2 60 V 20000 A hot-press sintering rectifier
-- description（157）：NH-CRY60-20000-2 60 V 20000 A hot-press sintering rectifier: 1200.0 kW, 60.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 20000 A hot-press sintering rectifier (NH-CRY60-20000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-20000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/crystal-growth/nh-cry30-5000-7.html
-- title（51）：NH-CRY30-5000-7 150 kW 30 V / 5000 A Crystal Growth
-- description（140）：NH-CRY30-5000-7 150 kW 30 V / 5000 A Crystal Growth: 150 kW, 30 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：150 kW 30 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-5000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1463；图片：6
-
-## /products/crystal-growth/nh-cry200-5000-9.html
-- title（50）：NH-CRY200-5000-9 200 V 5000 A SiC growth rectifier
-- description（148）：NH-CRY200-5000-9 200 V 5000 A SiC growth rectifier: 1000.0 kW, 200.0 V, 5000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 V 5000 A SiC growth rectifier (NH-CRY200-5000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-5000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1446；图片：6
-
-## /products/crystal-growth/nh-cry600-1000-8.html
-- title（54）：NH-CRY600-1000-8 600 V 1000 A vacuum melting rectifier
-- description（151）：NH-CRY600-1000-8 600 V 1000 A vacuum melting rectifier: 600.0 kW, 600.0 V, 1000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：600 V 1000 A vacuum melting rectifier (NH-CRY600-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-2.html
-- title（53）：NH-CRY100-1000-2 100 kW 100 V / 1000 A Crystal Growth
-- description（143）：NH-CRY100-1000-2 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1467；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-11.html
-- title（62）：NH-CRY80-25000-11 80 V 25000 A graphitising furnaces rectifier
-- description（154）：NH-CRY80-25000-11 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/crystal-growth/nh-cry400-2000.html
-- title（51）：NH-CRY400-2000 800 kW 400 V / 2000 A Crystal Growth
-- description（142）：NH-CRY400-2000 800 kW 400 V / 2000 A Crystal Growth: 800 kW, 400 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：800 kW 400 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-12.html
-- title（55）：NH-CRY30-3000-12 30 V 3000 A graphite heating rectifier
-- description（150）：NH-CRY30-3000-12 30 V 3000 A graphite heating rectifier: 90.0 kW, 30.0 V, 3000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 3000 A graphite heating rectifier (NH-CRY30-3000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-9.html
-- title（52）：NH-CRY50-1000-9 50 V 1000 A crystal growth rectifier
-- description（146）：NH-CRY50-1000-9 50 V 1000 A crystal growth rectifier: 50.0 kW, 50.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 1000 A crystal growth rectifier (NH-CRY50-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/crystal-growth/nh-cry200-2000-3.html
-- title（53）：NH-CRY200-2000-3 400 kW 200 V / 2000 A Crystal Growth
-- description（144）：NH-CRY200-2000-3 400 kW 200 V / 2000 A Crystal Growth: 400 kW, 200 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 200 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-2000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1469；图片：6
-
-## /products/crystal-growth/nh-cry200-2000.html
-- title（51）：NH-CRY200-2000 400 kW 200 V / 2000 A Crystal Growth
-- description（142）：NH-CRY200-2000 400 kW 200 V / 2000 A Crystal Growth: 400 kW, 200 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 kW 200 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY200-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry200-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1476；图片：6
-
-## /products/crystal-growth/nh-cry30-1000-8.html
-- title（53）：NH-CRY30-1000-8 30 V 1000 A sapphire growth rectifier
-- description（147）：NH-CRY30-1000-8 30 V 1000 A sapphire growth rectifier: 30.0 kW, 30.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 1000 A sapphire growth rectifier (NH-CRY30-1000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-1000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry10-2000.html
-- title（48）：NH-CRY10-2000 20 kW 10 V / 2000 A Crystal Growth
-- description（136）：NH-CRY10-2000 20 kW 10 V / 2000 A Crystal Growth: 20 kW, 10 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 10 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1482；图片：6
-
-## /products/crystal-growth/nh-cry20-1000-2.html
-- title（54）：NH-CRY20-1000-2 20 V 1000 A graphite heating rectifier
-- description（148）：NH-CRY20-1000-2 20 V 1000 A graphite heating rectifier: 20.0 kW, 20.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 V 1000 A graphite heating rectifier (NH-CRY20-1000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/crystal-growth/nh-cry30-3000-5.html
-- title（50）：NH-CRY30-3000-5 90 kW 30 V / 3000 A Crystal Growth
-- description（139）：NH-CRY30-3000-5 90 kW 30 V / 3000 A Crystal Growth: 90 kW, 30 V, 3000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：90 kW 30 V / 3000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1468；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-7.html
-- title（54）：NH-CRY60-1000-7 60 V 1000 A vacuum sintering rectifier
-- description（148）：NH-CRY60-1000-7 60 V 1000 A vacuum sintering rectifier: 60.0 kW, 60.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 1000 A vacuum sintering rectifier (NH-CRY60-1000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1430；图片：6
-
-## /products/crystal-growth/nh-cry50-20000-3.html
-- title（56）：NH-CRY50-20000-3 50 V 20000 A graphite heating rectifier
-- description（154）：NH-CRY50-20000-3 50 V 20000 A graphite heating rectifier: 1000.0 kW, 50.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 20000 A graphite heating rectifier (NH-CRY50-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-20000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-14.html
-- title（54）：NH-CRY100-20000-14 100 V 20000 A graphitising furnaces
-- description（157）：NH-CRY100-20000-14 100 V 20000 A graphitising furnaces rectifier: 2000 kW, 100 V, 20000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-14)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-14.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry10-5000.html
-- title（48）：NH-CRY10-5000 50 kW 10 V / 5000 A Crystal Growth
-- description（136）：NH-CRY10-5000 50 kW 10 V / 5000 A Crystal Growth: 50 kW, 10 V, 5000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 kW 10 V / 5000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1480；图片：6
-
-## /products/crystal-growth/nh-cry600-2000.html
-- title（52）：NH-CRY600-2000 1200 kW 600 V / 2000 A Crystal Growth
-- description（144）：NH-CRY600-2000 1200 kW 600 V / 2000 A Crystal Growth: 1200 kW, 600 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1200 kW 600 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-2000.html
+## /products/water-treatment/nh-wtr24-500-3.html
+- title（55）：NH-WTR24-500-3 12 kW 24 V / 500 A Water Treatment & ESP
+- description（153）：NH-WTR24-500-3 12 kW 24 V / 500 A Water Treatment & ESP: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 kW 24 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR24-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-3.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1461；图片：6
 
-## /products/crystal-growth/nh-cry30-10000.html
-- title（51）：NH-CRY30-10000 300 kW 30 V / 10000 A Crystal Growth
-- description（142）：NH-CRY30-10000 300 kW 30 V / 10000 A Crystal Growth: 300 kW, 30 V, 10000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：300 kW 30 V / 10000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY30-10000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-10000.html
+## /products/water-treatment/nh-wtr24-800-28.html
+- title（54）：NH-WTR24-800-28 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-28 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-28.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
+- 词数：1418；图片：6
 
-## /products/crystal-growth/nh-cry80-2000-7.html
-- title（48）：NH-CRY80-2000-7 80 V 2000 A SiC growth rectifier
-- description（143）：NH-CRY80-2000-7 80 V 2000 A SiC growth rectifier: 160.0 kW, 80.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 2000 A SiC growth rectifier (NH-CRY80-2000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-2000-7.html
+## /products/water-treatment/nh-wtr12-10000.html
+- title（49）：NH-WTR12-10000 12 V 10000 A ozone cells rectifier
+- description（156）：NH-WTR12-10000 12 V 10000 A ozone cells rectifier: 120.0 kW, 12.0 V, 10000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 10000 A ozone cells rectifier (NH-WTR12-10000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-10000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1444；图片：6
+- 词数：1423；图片：6
 
-## /products/crystal-growth/nh-cry60-1000-4.html
-- title（50）：NH-CRY60-1000-4 60 kW 60 V / 1000 A Crystal Growth
-- description（138）：NH-CRY60-1000-4 60 kW 60 V / 1000 A Crystal Growth: 60 kW, 60 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 kW 60 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY60-1000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1455；图片：6
-
-## /products/crystal-growth/nh-cry10-25000-2.html
-- title（53）：NH-CRY10-25000-2 250 kW 10 V / 25000 A Crystal Growth
-- description（144）：NH-CRY10-25000-2 250 kW 10 V / 25000 A Crystal Growth: 250 kW, 10 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：250 kW 10 V / 25000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY10-25000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-25000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry80-1000-3.html
-- title（50）：NH-CRY80-1000-3 80 kW 80 V / 1000 A Crystal Growth
-- description（138）：NH-CRY80-1000-3 80 kW 80 V / 1000 A Crystal Growth: 80 kW, 80 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 kW 80 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY80-1000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-1000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1451；图片：6
-
-## /products/crystal-growth/nh-cry60-20000-3.html
-- title（55）：NH-CRY60-20000-3 60 V 20000 A SiC rod heating rectifier
-- description（153）：NH-CRY60-20000-3 60 V 20000 A SiC rod heating rectifier: 1200.0 kW, 60.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 20000 A SiC rod heating rectifier (NH-CRY60-20000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-20000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1443；图片：6
-
-## /products/crystal-growth/nh-cry80-200-9.html
-- title（46）：NH-CRY80-200-9 80 V 200 A SiC growth rectifier
-- description（139）：NH-CRY80-200-9 80 V 200 A SiC growth rectifier: 16.0 kW, 80.0 V, 200.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：80 V 200 A SiC growth rectifier (NH-CRY80-200-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-200-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-7.html
-- title（57）：NH-CRY10-2000-7 10 V 2000 A hot-press sintering rectifier
-- description（151）：NH-CRY10-2000-7 10 V 2000 A hot-press sintering rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 2000 A hot-press sintering rectifier (NH-CRY10-2000-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/crystal-growth/nh-cry100-100-5.html
-- title（48）：NH-CRY100-100-5 100 V 100 A SiC growth rectifier
-- description（142）：NH-CRY100-100-5 100 V 100 A SiC growth rectifier: 10.0 kW, 100.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 V 100 A SiC growth rectifier (NH-CRY100-100-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-100-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/nh-cry100-2000-8.html
-- title（53）：NH-CRY100-2000-8 200 kW 100 V / 2000 A Crystal Growth
-- description（144）：NH-CRY100-2000-8 200 kW 100 V / 2000 A Crystal Growth: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 100 V / 2000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-2000-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-2000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1460；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-11.html
-- title（62）：NH-CRY60-30000-11 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-11 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-11)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-11.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry100-20000-26.html
-- title（54）：NH-CRY100-20000-26 100 V 20000 A graphitising furnaces
-- description（155）：NH-CRY100-20000-26 100 V 20000 A graphitising furnaces rectifier: 2000.0 kW, 100.0 V, 20000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air.
-- h1：100 V 20000 A graphitising furnaces rectifier (NH-CRY100-20000-26)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-20000-26.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/crystal-growth/nh-cry20-1000.html
-- title（48）：NH-CRY20-1000 20 kW 20 V / 1000 A Crystal Growth
-- description（136）：NH-CRY20-1000 20 kW 20 V / 1000 A Crystal Growth: 20 kW, 20 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 20 V / 1000 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY20-1000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-1000.html
+## /products/water-treatment/nh-wtr48-100.html
+- title（54）：NH-WTR48-100 4.8 kW 48 V / 100 A Water Treatment & ESP
+- description（153）：NH-WTR48-100 4.8 kW 48 V / 100 A Water Treatment & ESP: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.8 kW 48 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR48-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-100.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1448；图片：6
 
-## /products/crystal-growth/nh-cry600-500.html
-- title（49）：NH-CRY600-500 300 kW 600 V / 500 A Crystal Growth
-- description（139）：NH-CRY600-500 300 kW 600 V / 500 A Crystal Growth: 300 kW, 600 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：300 kW 600 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY600-500)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry600-500.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1454；图片：6
-
-## /products/crystal-growth/nh-cry50-500-7.html
-- title（50）：NH-CRY50-500-7 50 V 500 A crystal growth rectifier
-- description（143）：NH-CRY50-500-7 50 V 500 A crystal growth rectifier: 25.0 kW, 50.0 V, 500.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：50 V 500 A crystal growth rectifier (NH-CRY50-500-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-500-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1438；图片：6
-
-## /products/crystal-growth/nh-cry10-2000-10.html
-- title（60）：NH-CRY10-2000-10 10 V 2000 A graphitising furnaces rectifier
-- description（154）：NH-CRY10-2000-10 10 V 2000 A graphitising furnaces rectifier: 20.0 kW, 10.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：10 V 2000 A graphitising furnaces rectifier (NH-CRY10-2000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry10-2000-10.html
+## /products/water-treatment/nh-wtr200-300-10.html
+- title（52）：NH-WTR200-300-10 200 V 300 A cooling water rectifier
+- description（157）：NH-WTR200-300-10 200 V 300 A cooling water rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 300 A cooling water rectifier (NH-WTR200-300-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-300-10.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1411；图片：6
 
-## /products/crystal-growth/nh-cry400-500-4.html
-- title（51）：NH-CRY400-500-4 200 kW 400 V / 500 A Crystal Growth
-- description（141）：NH-CRY400-500-4 200 kW 400 V / 500 A Crystal Growth: 200 kW, 400 V, 500 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：200 kW 400 V / 500 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY400-500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-500-4.html
+## /products/water-treatment/nh-wtr72-5000ma-2.html
+- title（58）：NH-WTR72-5000mA-2 0.36 kW 72 V / 5 A Water Treatment & ESP
+- description（156）：NH-WTR72-5000mA-2 0.36 kW 72 V / 5 A Water Treatment & ESP: 0.36 kW, 72 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.36 kW 72 V / 5 A Water Treatment & ESP Rectifiers (NH-WTR72-5000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-5000ma-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1479；图片：6
+- 词数：1443；图片：6
 
-## /products/crystal-growth/nh-cry40-1000-12.html
-- title（58）：NH-CRY40-1000-12 40 V 1000 A hot-press sintering rectifier
-- description（152）：NH-CRY40-1000-12 40 V 1000 A hot-press sintering rectifier: 40.0 kW, 40.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 V 1000 A hot-press sintering rectifier (NH-CRY40-1000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-1000-12.html
+## /products/water-treatment/nh-wtr36-15000.html
+- title（50）：NH-WTR36-15000 36 V 15000 A hypochlorite rectifier
+- description（157）：NH-WTR36-15000 36 V 15000 A hypochlorite rectifier: 540.0 kW, 36.0 V, 15000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 15000 A hypochlorite rectifier (NH-WTR36-15000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-15000.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1426；图片：6
 
-## /products/crystal-growth/nh-cry30-5000-9.html
-- title（48）：NH-CRY30-5000-9 30 V 5000 A SiC growth rectifier
-- description（143）：NH-CRY30-5000-9 30 V 5000 A SiC growth rectifier: 150.0 kW, 30.0 V, 5000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 5000 A SiC growth rectifier (NH-CRY30-5000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-5000-9.html
+## /products/water-treatment/nh-wtr300-0p5a.html
+- title（40）：NH-WTR300-0.5A 300 V 0.5 A ESP rectifier
+- description（143）：NH-WTR300-0.5A 300 V 0.5 A ESP rectifier: 0.15 kW, 300.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 0.5 A ESP rectifier (NH-WTR300-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr48-200-33.html
+- title（47）：NH-WTR48-200-33 48 V 200 A wastewater rectifier
+- description（150）：NH-WTR48-200-33 48 V 200 A wastewater rectifier: 9.6 kW, 48.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A wastewater rectifier (NH-WTR48-200-33)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-33.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-29.html
+- title（51）：NH-WTR15-1500-29 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-29 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr24-500-38.html
+- title（55）：NH-WTR24-500-38 24 V 500 A electrocoagulation rectifier
+- description（151）：NH-WTR24-500-38 24 V 500 A electrocoagulation rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-38)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-38.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr48-500-2.html
+- title（55）：NH-WTR48-500-2 24 kW 48 V / 500 A Water Treatment & ESP
+- description（153）：NH-WTR48-500-2 24 kW 48 V / 500 A Water Treatment & ESP: 24 kW, 48 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 kW 48 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR48-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1451；图片：6
 
-## /products/crystal-growth/nh-cry100-200.html
-- title（48）：NH-CRY100-200 20 kW 100 V / 200 A Crystal Growth
-- description（136）：NH-CRY100-200 20 kW 100 V / 200 A Crystal Growth: 20 kW, 100 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：20 kW 100 V / 200 A Crystal Growth &amp; High-Temperature Rectifiers (NH-CRY100-200)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-200.html
+## /products/water-treatment/nh-wtr15-1500-5.html
+- title（50）：NH-WTR15-1500-5 15 V 1500 A hypochlorite rectifier
+- description（151）：NH-WTR15-1500-5 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/water-treatment/nh-wtr80-100-6.html
+- title（54）：NH-WTR80-100-6 80 V 100 A electrocoagulation rectifier
+- description（157）：NH-WTR80-100-6 80 V 100 A electrocoagulation rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 100 A electrocoagulation rectifier (NH-WTR80-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/nh-wtr600-3a.html
+- title（36）：NH-WTR600-3A 600 V 3 A ESP rectifier
+- description（144）：NH-WTR600-3A 600 V 3 A ESP rectifier: 1.8 kW, 600.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：600 V 3 A ESP rectifier (NH-WTR600-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr150-5000-2.html
+- title（51）：NH-WTR150-5000-2 150 V 5000 A ozone cells rectifier
+- description（158）：NH-WTR150-5000-2 150 V 5000 A ozone cells rectifier: 750.0 kW, 150.0 V, 5000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 5000 A ozone cells rectifier (NH-WTR150-5000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-5000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/water-treatment/nh-wtr200-3000.html
+- title（50）：NH-WTR200-3000 200 V 3000 A hypochlorite rectifier
+- description（157）：NH-WTR200-3000 200 V 3000 A hypochlorite rectifier: 600.0 kW, 200.0 V, 3000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 3000 A hypochlorite rectifier (NH-WTR200-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/water-treatment/nh-wtr24-800-13.html
+- title（54）：NH-WTR24-800-13 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-13 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr48-200-30.html
+- title（55）：NH-WTR48-200-30 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-30 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/water-treatment/nh-wtr200-50.html
+- title（53）：NH-WTR200-50 10 kW 200 V / 50 A Water Treatment & ESP
+- description（154）：NH-WTR200-50 10 kW 200 V / 50 A Water Treatment & ESP Rectifiers: 10 kW, 200 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 200 V / 50 A Water Treatment & ESP Rectifiers (NH-WTR200-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/water-treatment/nh-wtr24-1500-2.html
+- title（57）：NH-WTR24-1500-2 36 kW 24 V / 1500 A Water Treatment & ESP
+- description（156）：NH-WTR24-1500-2 36 kW 24 V / 1500 A Water Treatment & ESP: 36 kW, 24 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 kW 24 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR24-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-1500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/water-treatment/nh-wtr80-100-4.html
+- title（48）：NH-WTR80-100-4 80 V 100 A desalination rectifier
+- description（151）：NH-WTR80-100-4 80 V 100 A desalination rectifier: 8.0 kW, 80.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 100 A desalination rectifier (NH-WTR80-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/water-treatment/nh-wtr150-1000-5.html
+- title（53）：NH-WTR150-1000-5 150 V 1000 A cooling water rectifier
+- description（152）：NH-WTR150-1000-5 150 V 1000 A cooling water rectifier: 150.0 kW, 150.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 1000 A cooling water rectifier (NH-WTR150-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/water-treatment/nh-wtr80-3a.html
+- title（38）：NH-WTR80-3A 80 V 3 A wet ESP rectifier
+- description（140）：NH-WTR80-3A 80 V 3 A wet ESP rectifier: 0.24 kW, 80.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 3 A wet ESP rectifier (NH-WTR80-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-14.html
+- title（51）：NH-WTR12-2000-14 12 V 2000 A hypochlorite rectifier
+- description（150）：NH-WTR12-2000-14 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr100-100.html
+- title（55）：NH-WTR100-100 10 kW 100 V / 100 A Water Treatment & ESP
+- description（154）：NH-WTR100-100 10 kW 100 V / 100 A Water Treatment & ESP: 10 kW, 100 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 100 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR100-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1470；图片：6
+
+## /products/water-treatment/nh-wtr100-10.html
+- title（52）：NH-WTR100-10 1 kW 100 V / 10 A Water Treatment & ESP
+- description（152）：NH-WTR100-10 1 kW 100 V / 10 A Water Treatment & ESP Rectifiers: 1 kW, 100 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1 kW 100 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr80-1000-6.html
+- title（50）：NH-WTR80-1000-6 80 V 1000 A hypochlorite rectifier
+- description（155）：NH-WTR80-1000-6 80 V 1000 A hypochlorite rectifier: 80.0 kW, 80.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 1000 A hypochlorite rectifier (NH-WTR80-1000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/water-treatment/nh-wtr150-500.html
+- title（55）：NH-WTR150-500 75 kW 150 V / 500 A Water Treatment & ESP
+- description（154）：NH-WTR150-500 75 kW 150 V / 500 A Water Treatment & ESP: 75 kW, 150 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：75 kW 150 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR150-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/water-treatment/nh-wtr200-300-9.html
+- title（48）：NH-WTR200-300-9 200 V 300 A wastewater rectifier
+- description（153）：NH-WTR200-300-9 200 V 300 A wastewater rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 300 A wastewater rectifier (NH-WTR200-300-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-300-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr48-15000.html
+- title（50）：NH-WTR48-15000 48 V 15000 A hypochlorite rectifier
+- description（157）：NH-WTR48-15000 48 V 15000 A hypochlorite rectifier: 720.0 kW, 48.0 V, 15000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 15000 A hypochlorite rectifier (NH-WTR48-15000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/water-treatment/nh-wtr24-800-16.html
+- title（54）：NH-WTR24-800-16 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-16 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/water-treatment/nh-wtr48-200.html
+- title（54）：NH-WTR48-200 9.6 kW 48 V / 200 A Water Treatment & ESP
+- description（153）：NH-WTR48-200 9.6 kW 48 V / 200 A Water Treatment & ESP: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：9.6 kW 48 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR48-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/water-treatment/nh-wtr100-500.html
+- title（55）：NH-WTR100-500 50 kW 100 V / 500 A Water Treatment & ESP
+- description（154）：NH-WTR100-500 50 kW 100 V / 500 A Water Treatment & ESP: 50 kW, 100 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50 kW 100 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR100-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr100-8000.html
+- title（49）：NH-WTR100-8000 100 V 8000 A ozone cells rectifier
+- description（156）：NH-WTR100-8000 100 V 8000 A ozone cells rectifier: 800.0 kW, 100.0 V, 8000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 8000 A ozone cells rectifier (NH-WTR100-8000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-8000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr300-200.html
+- title（55）：NH-WTR300-200 60 kW 300 V / 200 A Water Treatment & ESP
+- description（154）：NH-WTR300-200 60 kW 300 V / 200 A Water Treatment & ESP: 60 kW, 300 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 kW 300 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR300-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/water-treatment/nh-wtr100-500-2.html
+- title（53）：NH-WTR100-500-2 100 V 500 A electrodialysis rectifier
+- description（158）：NH-WTR100-500-2 100 V 500 A electrodialysis rectifier: 50.0 kW, 100.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A electrodialysis rectifier (NH-WTR100-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr200-5a.html
+- title（36）：NH-WTR200-5A 200 V 5 A ESP rectifier
+- description（138）：NH-WTR200-5A 200 V 5 A ESP rectifier: 1.0 kW, 200.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 5 A ESP rectifier (NH-WTR200-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr48-200-2.html
+- title（56）：NH-WTR48-200-2 9.6 kW 48 V / 200 A Water Treatment & ESP
+- description（155）：NH-WTR48-200-2 9.6 kW 48 V / 200 A Water Treatment & ESP: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：9.6 kW 48 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR48-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr80-100.html
+- title（52）：NH-WTR80-100 8 kW 80 V / 100 A Water Treatment & ESP
+- description（152）：NH-WTR80-100 8 kW 80 V / 100 A Water Treatment & ESP Rectifiers: 8 kW, 80 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：8 kW 80 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR80-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/water-treatment/nh-wtr150-10-3.html
+- title（39）：NH-WTR150-10-3 150 V 10 A ESP rectifier
+- description（142）：NH-WTR150-10-3 150 V 10 A ESP rectifier: 1.5 kW, 150.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 10 A ESP rectifier (NH-WTR150-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/water-treatment/nh-wtr24-300-10.html
+- title（55）：NH-WTR24-300-10 24 V 300 A electrocoagulation rectifier
+- description（158）：NH-WTR24-300-10 24 V 300 A electrocoagulation rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 300 A electrocoagulation rectifier (NH-WTR24-300-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-300-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/water-treatment/nh-wtr200-200-8.html
+- title（45）：NH-WTR200-200-8 200 V 200 A wet ESP rectifier
+- description（150）：NH-WTR200-200-8 200 V 200 A wet ESP rectifier: 40.0 kW, 200.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 200 A wet ESP rectifier (NH-WTR200-200-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-15.html
+- title（56）：NH-WTR12-1000-15 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-15 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr36-2000-2.html
+- title（52）：NH-WTR36-2000-2 36 V 2000 A dye wastewater rectifier
+- description（157）：NH-WTR36-2000-2 36 V 2000 A dye wastewater rectifier: 72.0 kW, 36.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 2000 A dye wastewater rectifier (NH-WTR36-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/water-treatment/nh-wtr150-2000-5.html
+- title（54）：NH-WTR150-2000-5 150 V 2000 A dye wastewater rectifier
+- description（153）：NH-WTR150-2000-5 150 V 2000 A dye wastewater rectifier: 300.0 kW, 150.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 2000 A dye wastewater rectifier (NH-WTR150-2000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/nh-wtr80-2000.html
+- title（56）：NH-WTR80-2000 160 kW 80 V / 2000 A Water Treatment & ESP
+- description（156）：NH-WTR80-2000 160 kW 80 V / 2000 A Water Treatment & ESP: 160 kW, 80 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：160 kW 80 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR80-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/water-treatment/nh-wtr200-300.html
+- title（55）：NH-WTR200-300 60 kW 200 V / 300 A Water Treatment & ESP
+- description（154）：NH-WTR200-300 60 kW 200 V / 300 A Water Treatment & ESP: 60 kW, 200 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 kW 200 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR200-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/water-treatment/nh-wtr300-20-2.html
+- title（39）：NH-WTR300-20-2 300 V 20 A ESP rectifier
+- description（142）：NH-WTR300-20-2 300 V 20 A ESP rectifier: 6.0 kW, 300.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 20 A ESP rectifier (NH-WTR300-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr200-2000-8.html
+- title（50）：NH-WTR200-2000-8 200 V 2000 A wastewater rectifier
+- description（157）：NH-WTR200-2000-8 200 V 2000 A wastewater rectifier: 400.0 kW, 200.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 2000 A wastewater rectifier (NH-WTR200-2000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr36-300-5.html
+- title（54）：NH-WTR36-300-5 36 V 300 A electrocoagulation rectifier
+- description（154）：NH-WTR36-300-5 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/water-treatment/nh-wtr24-500-6.html
+- title（54）：NH-WTR24-500-6 24 V 500 A electrocoagulation rectifier
+- description（152）：NH-WTR24-500-6 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/water-treatment/nh-wtr100-100-2.html
+- title（57）：NH-WTR100-100-2 10 kW 100 V / 100 A Water Treatment & ESP
+- description（156）：NH-WTR100-100-2 10 kW 100 V / 100 A Water Treatment & ESP: 10 kW, 100 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 100 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR100-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/water-treatment/nh-wtr600-0p5a-2.html
+- title（42）：NH-WTR600-0.5A-2 600 V 0.5 A ESP rectifier
+- description（144）：NH-WTR600-0.5A-2 600 V 0.5 A ESP rectifier: 0.3 kW, 600.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 0.5 A ESP rectifier (NH-WTR600-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/page-3.html
+- title（54）：Water Treatment & ESP Rectifiers — p.3 | Nenghua Power
+- description（158）：Page 3. Supply for electrocoagulation, electrodialysis, desalination, dyeing wastewater and electrostatic precipitators, corrosion-resistant with wide control
+- h1：Water Treatment & ESP Rectifiers - page 3
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/page-3.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2003；图片：51
+
+## /products/water-treatment/nh-wtr60-500-6.html
+- title（48）：NH-WTR60-500-6 60 V 500 A desalination rectifier
+- description（152）：NH-WTR60-500-6 60 V 500 A desalination rectifier: 30.0 kW, 60.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 500 A desalination rectifier (NH-WTR60-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr36-200-2.html
+- title（56）：NH-WTR36-200-2 7.2 kW 36 V / 200 A Water Treatment & ESP
+- description（155）：NH-WTR36-200-2 7.2 kW 36 V / 200 A Water Treatment & ESP: 7.2 kW, 36 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.2 kW 36 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR36-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
+
+## /products/water-treatment/nh-wtr36-1500-3.html
+- title（51）：NH-WTR36-1500-3 36 V 1500 A cooling water rectifier
+- description（156）：NH-WTR36-1500-3 36 V 1500 A cooling water rectifier: 54.0 kW, 36.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 1500 A cooling water rectifier (NH-WTR36-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr100-200.html
+- title（55）：NH-WTR100-200 20 kW 100 V / 200 A Water Treatment & ESP
+- description（152）：NH-WTR100-200 20 kW 100 V / 200 A Water Treatment & ESP: 20 kW, 100 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：20 kW 100 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR100-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/water-treatment/nh-wtr24-800-11.html
+- title（54）：NH-WTR24-800-11 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-11 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/nh-wtr200-100-10.html
+- title（54）：NH-WTR200-100-10 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-10 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/water-treatment/nh-wtr100-800-4.html
+- title（56）：NH-WTR100-800-4 100 V 800 A electrocoagulation rectifier
+- description（153）：NH-WTR100-800-4 100 V 800 A electrocoagulation rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 800 A electrocoagulation rectifier (NH-WTR100-800-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-800-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr60-1500-8.html
+- title（48）：NH-WTR60-1500-8 60 V 1500 A wastewater rectifier
+- description（153）：NH-WTR60-1500-8 60 V 1500 A wastewater rectifier: 90.0 kW, 60.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 1500 A wastewater rectifier (NH-WTR60-1500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/water-treatment/nh-wtr24-500-4.html
+- title（55）：NH-WTR24-500-4 12 kW 24 V / 500 A Water Treatment & ESP
+- description（153）：NH-WTR24-500-4 12 kW 24 V / 500 A Water Treatment & ESP: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 kW 24 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR24-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/water-treatment/nh-wtr72-500ma.html
+- title（57）：NH-WTR72-500mA 0.04 kW 72 V / 0.5 A Water Treatment & ESP
+- description（157）：NH-WTR72-500mA 0.04 kW 72 V / 0.5 A Water Treatment & ESP: 0.04 kW, 72 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.04 kW 72 V / 0.5 A Water Treatment & ESP Rectifiers (NH-WTR72-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/water-treatment/nh-wtr48-1000-8.html
+- title（49）：NH-WTR48-1000-8 48 V 1000 A ozone cells rectifier
+- description（154）：NH-WTR48-1000-8 48 V 1000 A ozone cells rectifier: 48.0 kW, 48.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 1000 A ozone cells rectifier (NH-WTR48-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-7.html
+- title（55）：NH-WTR12-1000-7 12 V 1000 A electro-oxidation rectifier
+- description（154）：NH-WTR12-1000-7 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/water-treatment/nh-wtr800-2a.html
+- title（36）：NH-WTR800-2A 800 V 2 A ESP rectifier
+- description（138）：NH-WTR800-2A 800 V 2 A ESP rectifier: 1.6 kW, 800.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 2 A ESP rectifier (NH-WTR800-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr800-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr200-100-23.html
+- title（54）：NH-WTR200-100-23 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-23 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/nh-wtr500-20-2.html
+- title（39）：NH-WTR500-20-2 500 V 20 A ESP rectifier
+- description（143）：NH-WTR500-20-2 500 V 20 A ESP rectifier: 10.0 kW, 500.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 20 A ESP rectifier (NH-WTR500-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr500-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr200-2000-5.html
+- title（60）：NH-WTR200-2000-5 400 kW 200 V / 2000 A Water Treatment & ESP
+- description（153）：NH-WTR200-2000-5 400 kW 200 V / 2000 A Water Treatment & ESP: 400 kW, 200 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 200 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR200-2000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/water-treatment/nh-wtr300-500-4.html
+- title（50）：NH-WTR300-500-4 300 V 500 A desalination rectifier
+- description（156）：NH-WTR300-500-4 300 V 500 A desalination rectifier: 150.0 kW, 300.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 500 A desalination rectifier (NH-WTR300-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr24-500-31.html
+- title（55）：NH-WTR24-500-31 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-31 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-31)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-31.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/water-treatment/nh-wtr48-200-17.html
+- title（55）：NH-WTR48-200-17 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-17 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr48-1500-8.html
+- title（56）：NH-WTR48-1500-8 48 V 1500 A electrocoagulation rectifier
+- description（155）：NH-WTR48-1500-8 48 V 1500 A electrocoagulation rectifier: 72.0 kW, 48.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：48 V 1500 A electrocoagulation rectifier (NH-WTR48-1500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr48-200-10.html
+- title（55）：NH-WTR48-200-10 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-10 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/water-treatment/nh-wtr36-300-22.html
+- title（55）：NH-WTR36-300-22 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-22 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/water-treatment/nh-wtr48-1500-3.html
+- title（57）：NH-WTR48-1500-3 72 kW 48 V / 1500 A Water Treatment & ESP
+- description（154）：NH-WTR48-1500-3 72 kW 48 V / 1500 A Water Treatment & ESP: 72 kW, 48 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：72 kW 48 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR48-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1481；图片：6
+
+## /products/water-treatment/nh-wtr100-8000-2.html
+- title（52）：NH-WTR100-8000-2 100 V 8000 A hypochlorite rectifier
+- description（151）：NH-WTR100-8000-2 100 V 8000 A hypochlorite rectifier: 800.0 kW, 100.0 V, 8000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 8000 A hypochlorite rectifier (NH-WTR100-8000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-8000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/water-treatment/nh-wtr150-3000-2.html
+- title（51）：NH-WTR150-3000-2 150 V 3000 A ozone cells rectifier
+- description（158）：NH-WTR150-3000-2 150 V 3000 A ozone cells rectifier: 450.0 kW, 150.0 V, 3000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 3000 A ozone cells rectifier (NH-WTR150-3000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/water-treatment/nh-wtr48-200-25.html
+- title（55）：NH-WTR48-200-25 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-25 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/water-treatment/nh-wtr60-2000-2.html
+- title（58）：NH-WTR60-2000-2 120 kW 60 V / 2000 A Water Treatment & ESP
+- description（158）：NH-WTR60-2000-2 120 kW 60 V / 2000 A Water Treatment & ESP: 120 kW, 60 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 kW 60 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR60-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/water-treatment/nh-wtr24-800-5.html
+- title（53）：NH-WTR24-800-5 24 V 800 A electro-oxidation rectifier
+- description（153）：NH-WTR24-800-5 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr200-100-3.html
+- title（57）：NH-WTR200-100-3 20 kW 200 V / 100 A Water Treatment & ESP
+- description（156）：NH-WTR200-100-3 20 kW 200 V / 100 A Water Treatment & ESP: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20 kW 200 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR200-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/water-treatment/nh-wtr24-800-27.html
+- title（54）：NH-WTR24-800-27 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-27 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1385；图片：6
+
+## /products/water-treatment/nh-wtr250-80-27.html
+- title（52）：NH-WTR250-80-27 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-27 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr60-500.html
+- title（53）：NH-WTR60-500 30 kW 60 V / 500 A Water Treatment & ESP
+- description（154）：NH-WTR60-500 30 kW 60 V / 500 A Water Treatment & ESP Rectifiers: 30 kW, 60 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：30 kW 60 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR60-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/water-treatment/nh-wtr800-50.html
+- title（53）：NH-WTR800-50 40 kW 800 V / 50 A Water Treatment & ESP
+- description（154）：NH-WTR800-50 40 kW 800 V / 50 A Water Treatment & ESP Rectifiers: 40 kW, 800 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：40 kW 800 V / 50 A Water Treatment & ESP Rectifiers (NH-WTR800-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr800-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/water-treatment/nh-wtr24-300.html
+- title（54）：NH-WTR24-300 7.2 kW 24 V / 300 A Water Treatment & ESP
+- description（153）：NH-WTR24-300 7.2 kW 24 V / 300 A Water Treatment & ESP: 7.2 kW, 24 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.2 kW 24 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR24-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/water-treatment/nh-wtr60-10-6.html
+- title（41）：NH-WTR60-10-6 60 V 10 A wet ESP rectifier
+- description（143）：NH-WTR60-10-6 60 V 10 A wet ESP rectifier: 0.6 kW, 60.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 10 A wet ESP rectifier (NH-WTR60-10-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-10-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/water-treatment/nh-wtr150-1000-3.html
+- title（60）：NH-WTR150-1000-3 150 kW 150 V / 1000 A Water Treatment & ESP
+- description（153）：NH-WTR150-1000-3 150 kW 150 V / 1000 A Water Treatment & ESP: 150 kW, 150 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 150 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR150-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1468；图片：6
+
+## /products/water-treatment/nh-wtr100-3000.html
+- title（50）：NH-WTR100-3000 100 V 3000 A hypochlorite rectifier
+- description（157）：NH-WTR100-3000 100 V 3000 A hypochlorite rectifier: 300.0 kW, 100.0 V, 3000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 3000 A hypochlorite rectifier (NH-WTR100-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/page-2.html
+- title（54）：Water Treatment & ESP Rectifiers — p.2 | Nenghua Power
+- description（158）：Page 2. Supply for electrocoagulation, electrodialysis, desalination, dyeing wastewater and electrostatic precipitators, corrosion-resistant with wide control
+- h1：Water Treatment & ESP Rectifiers - page 2
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2002；图片：51
+
+## /products/water-treatment/nh-wtr24-500-32.html
+- title（55）：NH-WTR24-500-32 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-32 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-32)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-32.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/water-treatment/nh-wtr60-10-2.html
+- title（54）：NH-WTR60-10-2 0.6 kW 60 V / 10 A Water Treatment & ESP
+- description（152）：NH-WTR60-10-2 0.6 kW 60 V / 10 A Water Treatment & ESP: 0.6 kW, 60 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.6 kW 60 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR60-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/water-treatment/nh-wtr24-800-29.html
+- title（54）：NH-WTR24-800-29 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-29 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr80-1000-4.html
+- title（52）：NH-WTR80-1000-4 80 V 1000 A dye wastewater rectifier
+- description（157）：NH-WTR80-1000-4 80 V 1000 A dye wastewater rectifier: 80.0 kW, 80.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 1000 A dye wastewater rectifier (NH-WTR80-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-4.html
+- title（55）：NH-WTR12-1000-4 12 V 1000 A electro-oxidation rectifier
+- description（154）：NH-WTR12-1000-4 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr24-200-2.html
+- title（49）：NH-WTR24-200-2 24 V 200 A cooling water rectifier
+- description（152）：NH-WTR24-200-2 24 V 200 A cooling water rectifier: 4.8 kW, 24.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 200 A cooling water rectifier (NH-WTR24-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr150-100.html
+- title（55）：NH-WTR150-100 15 kW 150 V / 100 A Water Treatment & ESP
+- description（154）：NH-WTR150-100 15 kW 150 V / 100 A Water Treatment & ESP: 15 kW, 150 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 150 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR150-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-7.html
+- title（50）：NH-WTR15-1500-7 15 V 1500 A hypochlorite rectifier
+- description（151）：NH-WTR15-1500-7 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr60-300-4.html
+- title（51）：NH-WTR60-300-4 60 V 300 A electrodialysis rectifier
+- description（155）：NH-WTR60-300-4 60 V 300 A electrodialysis rectifier: 18.0 kW, 60.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 300 A electrodialysis rectifier (NH-WTR60-300-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-300-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr80-1000-3.html
+- title（50）：NH-WTR80-1000-3 80 V 1000 A hypochlorite rectifier
+- description（155）：NH-WTR80-1000-3 80 V 1000 A hypochlorite rectifier: 80.0 kW, 80.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 1000 A hypochlorite rectifier (NH-WTR80-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr24-500-17.html
+- title（55）：NH-WTR24-500-17 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-17 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/water-treatment/nh-wtr36-10.html
+- title（53）：NH-WTR36-10 0.36 kW 36 V / 10 A Water Treatment & ESP
+- description（155）：NH-WTR36-10 0.36 kW 36 V / 10 A Water Treatment & ESP Rectifiers: 0.36 kW, 36 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.36 kW 36 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR36-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/water-treatment/nh-wtr60-800-6.html
+- title（48）：NH-WTR60-800-6 60 V 800 A desalination rectifier
+- description（152）：NH-WTR60-800-6 60 V 800 A desalination rectifier: 48.0 kW, 60.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 800 A desalination rectifier (NH-WTR60-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-800-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/water-treatment/nh-wtr60-100-2.html
+- title（54）：NH-WTR60-100-2 6 kW 60 V / 100 A Water Treatment & ESP
+- description（151）：NH-WTR60-100-2 6 kW 60 V / 100 A Water Treatment & ESP: 6 kW, 60 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 60 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR60-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/water-treatment/nh-wtr80-2000ma.html
+- title（56）：NH-WTR80-2000mA 0.16 kW 80 V / 2 A Water Treatment & ESP
+- description（154）：NH-WTR80-2000mA 0.16 kW 80 V / 2 A Water Treatment & ESP: 0.16 kW, 80 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.16 kW 80 V / 2 A Water Treatment & ESP Rectifiers (NH-WTR80-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/water-treatment/nh-wtr24-300-3.html
+- title（56）：NH-WTR24-300-3 7.2 kW 24 V / 300 A Water Treatment & ESP
+- description（155）：NH-WTR24-300-3 7.2 kW 24 V / 300 A Water Treatment & ESP: 7.2 kW, 24 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.2 kW 24 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR24-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/water-treatment/nh-wtr36-200-5.html
+- title（46）：NH-WTR36-200-5 36 V 200 A wastewater rectifier
+- description（149）：NH-WTR36-200-5 36 V 200 A wastewater rectifier: 7.2 kW, 36.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 200 A wastewater rectifier (NH-WTR36-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr60-2000-4.html
+- title（50）：NH-WTR60-2000-4 60 V 2000 A hypochlorite rectifier
+- description（156）：NH-WTR60-2000-4 60 V 2000 A hypochlorite rectifier: 120.0 kW, 60.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 2000 A hypochlorite rectifier (NH-WTR60-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/nh-wtr150-1000.html
+- title（58）：NH-WTR150-1000 150 kW 150 V / 1000 A Water Treatment & ESP
+- description（151）：NH-WTR150-1000 150 kW 150 V / 1000 A Water Treatment & ESP: 150 kW, 150 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 150 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR150-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/water-treatment/nh-wtr48-200-5.html
+- title（54）：NH-WTR48-200-5 48 V 200 A electrocoagulation rectifier
+- description（153）：NH-WTR48-200-5 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr36-300-27.html
+- title（52）：NH-WTR36-300-27 36 V 300 A electrodialysis rectifier
+- description（156）：NH-WTR36-300-27 36 V 300 A electrodialysis rectifier: 10.8 kW, 36.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrodialysis rectifier (NH-WTR36-300-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/water-treatment/nh-wtr500-2000ma.html
+- title（55）：NH-WTR500-2000mA 1 kW 500 V / 2 A Water Treatment & ESP
+- description（151）：NH-WTR500-2000mA 1 kW 500 V / 2 A Water Treatment & ESP: 1 kW, 500 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1 kW 500 V / 2 A Water Treatment & ESP Rectifiers (NH-WTR500-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr500-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/water-treatment/nh-wtr60-800.html
+- title（53）：NH-WTR60-800 48 kW 60 V / 800 A Water Treatment & ESP
+- description（154）：NH-WTR60-800 48 kW 60 V / 800 A Water Treatment & ESP Rectifiers: 48 kW, 60 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：48 kW 60 V / 800 A Water Treatment & ESP Rectifiers (NH-WTR60-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/water-treatment/nh-wtr300-1000-3.html
+- title（55）：NH-WTR300-1000-3 300 V 1000 A electrodialysis rectifier
+- description（154）：NH-WTR300-1000-3 300 V 1000 A electrodialysis rectifier: 300.0 kW, 300.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 V 1000 A electrodialysis rectifier (NH-WTR300-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr200-200-4.html
+- title（57）：NH-WTR200-200-4 40 kW 200 V / 200 A Water Treatment & ESP
+- description（156）：NH-WTR200-200-4 40 kW 200 V / 200 A Water Treatment & ESP: 40 kW, 200 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 200 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR200-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/water-treatment/nh-wtr150-5000-3.html
+- title（52）：NH-WTR150-5000-3 150 V 5000 A hypochlorite rectifier
+- description（151）：NH-WTR150-5000-3 150 V 5000 A hypochlorite rectifier: 750.0 kW, 150.0 V, 5000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 5000 A hypochlorite rectifier (NH-WTR150-5000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-3.html
+- title（57）：NH-WTR24-2000-3 48 kW 24 V / 2000 A Water Treatment & ESP
+- description（156）：NH-WTR24-2000-3 48 kW 24 V / 2000 A Water Treatment & ESP: 48 kW, 24 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 24 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR24-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-6.html
+- title（55）：NH-WTR12-1000-6 12 V 1000 A electro-oxidation rectifier
+- description（154）：NH-WTR12-1000-6 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/water-treatment/nh-wtr200-100-6.html
+- title（53）：NH-WTR200-100-6 200 V 100 A electrodialysis rectifier
+- description（152）：NH-WTR200-100-6 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr200-100-26.html
+- title（54）：NH-WTR200-100-26 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-26 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/water-treatment/nh-wtr200-100-30.html
+- title（49）：NH-WTR200-100-30 200 V 100 A wastewater rectifier
+- description（154）：NH-WTR200-100-30 200 V 100 A wastewater rectifier: 20.0 kW, 200.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A wastewater rectifier (NH-WTR200-100-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/page-8.html
+- title（54）：Water Treatment & ESP Rectifiers — p.8 | Nenghua Power
+- description（158）：Page 8. Supply for electrocoagulation, electrodialysis, desalination, dyeing wastewater and electrostatic precipitators, corrosion-resistant with wide control
+- h1：Water Treatment & ESP Rectifiers - page 8
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/page-8.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1715；图片：51
+
+## /products/water-treatment/nh-wtr250-80-24.html
+- title（52）：NH-WTR250-80-24 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-24 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/water-treatment/nh-wtr200-10-3.html
+- title（54）：NH-WTR200-10-3 2 kW 200 V / 10 A Water Treatment & ESP
+- description（151）：NH-WTR200-10-3 2 kW 200 V / 10 A Water Treatment & ESP: 2 kW, 200 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 200 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR200-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/water-treatment/nh-wtr48-5000.html
+- title（47）：NH-WTR48-5000 48 V 5000 A ozone cells rectifier
+- description（153）：NH-WTR48-5000 48 V 5000 A ozone cells rectifier: 240.0 kW, 48.0 V, 5000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 5000 A ozone cells rectifier (NH-WTR48-5000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-5000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/water-treatment/nh-wtr200-300-3.html
+- title（57）：NH-WTR200-300-3 60 kW 200 V / 300 A Water Treatment & ESP
+- description（156）：NH-WTR200-300-3 60 kW 200 V / 300 A Water Treatment & ESP: 60 kW, 200 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 kW 200 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR200-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/water-treatment/nh-wtr24-800-37.html
+- title（52）：NH-WTR24-800-37 24 V 800 A electrodialysis rectifier
+- description（156）：NH-WTR24-800-37 24 V 800 A electrodialysis rectifier: 19.2 kW, 24.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electrodialysis rectifier (NH-WTR24-800-37)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-37.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr60-100-7.html
+- title（39）：NH-WTR60-100-7 60 V 100 A ESP rectifier
+- description（142）：NH-WTR60-100-7 60 V 100 A ESP rectifier: 6.0 kW, 60.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 100 A ESP rectifier (NH-WTR60-100-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-100-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr24-500-15.html
+- title（55）：NH-WTR24-500-15 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-15 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/nh-wtr60-10.html
+- title（52）：NH-WTR60-10 0.6 kW 60 V / 10 A Water Treatment & ESP
+- description（153）：NH-WTR60-10 0.6 kW 60 V / 10 A Water Treatment & ESP Rectifiers: 0.6 kW, 60 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.6 kW 60 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR60-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/water-treatment/nh-wtr200-200-9.html
+- title（41）：NH-WTR200-200-9 200 V 200 A ESP rectifier
+- description（146）：NH-WTR200-200-9 200 V 200 A ESP rectifier: 40.0 kW, 200.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 200 A ESP rectifier (NH-WTR200-200-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/water-treatment/nh-wtr300-200-7.html
+- title（41）：NH-WTR300-200-7 300 V 200 A ESP rectifier
+- description（146）：NH-WTR300-200-7 300 V 200 A ESP rectifier: 60.0 kW, 300.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A ESP rectifier (NH-WTR300-200-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-200-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/water-treatment/nh-wtr36-300.html
+- title（55）：NH-WTR36-300 10.8 kW 36 V / 300 A Water Treatment & ESP
+- description（155）：NH-WTR36-300 10.8 kW 36 V / 300 A Water Treatment & ESP: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10.8 kW 36 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR36-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr100-200-2.html
+- title（51）：NH-WTR100-200-2 100 V 200 A cooling water rectifier
+- description（154）：NH-WTR100-200-2 100 V 200 A cooling water rectifier: 20.0 kW, 100.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：100 V 200 A cooling water rectifier (NH-WTR100-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/water-treatment/nh-wtr80-10-2.html
+- title（37）：NH-WTR80-10-2 80 V 10 A ESP rectifier
+- description（139）：NH-WTR80-10-2 80 V 10 A ESP rectifier: 0.8 kW, 80.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 10 A ESP rectifier (NH-WTR80-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/water-treatment/nh-wtr60-1000-5.html
+- title（50）：NH-WTR60-1000-5 60 V 1000 A hypochlorite rectifier
+- description（155）：NH-WTR60-1000-5 60 V 1000 A hypochlorite rectifier: 60.0 kW, 60.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 1000 A hypochlorite rectifier (NH-WTR60-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr150-2000.html
+- title（58）：NH-WTR150-2000 300 kW 150 V / 2000 A Water Treatment & ESP
+- description（151）：NH-WTR150-2000 300 kW 150 V / 2000 A Water Treatment & ESP: 300 kW, 150 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 150 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR150-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/water-treatment/nh-wtr250-80-20.html
+- title（52）：NH-WTR250-80-20 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-20 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/water-treatment/nh-wtr500-5a-2.html
+- title（42）：NH-WTR500-5A-2 500 V 5 A wet ESP rectifier
+- description（144）：NH-WTR500-5A-2 500 V 5 A wet ESP rectifier: 2.5 kW, 500.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 5 A wet ESP rectifier (NH-WTR500-5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr500-5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/water-treatment/nh-wtr250-80.html
+- title（49）：NH-WTR250-80 250 V 80 A electrodialysis rectifier
+- description（147）：NH-WTR250-80 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/water-treatment/nh-wtr250-80-17.html
+- title（52）：NH-WTR250-80-17 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-17 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-23.html
+- title（56）：NH-WTR12-1000-23 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-23 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr48-200-29.html
+- title（55）：NH-WTR48-200-29 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-29 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr36-800-2.html
+- title（57）：NH-WTR36-800-2 28.8 kW 36 V / 800 A Water Treatment & ESP
+- description（157）：NH-WTR36-800-2 28.8 kW 36 V / 800 A Water Treatment & ESP: 28.8 kW, 36 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：28.8 kW 36 V / 800 A Water Treatment & ESP Rectifiers (NH-WTR36-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr24-800-17.html
+- title（54）：NH-WTR24-800-17 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-17 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/water-treatment/nh-wtr200-1500-2.html
+- title（60）：NH-WTR200-1500-2 300 kW 200 V / 1500 A Water Treatment & ESP
+- description（153）：NH-WTR200-1500-2 300 kW 200 V / 1500 A Water Treatment & ESP: 300 kW, 200 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 200 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR200-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-1500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/water-treatment/nh-wtr80-1500-3.html
+- title（56）：NH-WTR80-1500-3 80 V 1500 A electrocoagulation rectifier
+- description（154）：NH-WTR80-1500-3 80 V 1500 A electrocoagulation rectifier: 120.0 kW, 80.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：80 V 1500 A electrocoagulation rectifier (NH-WTR80-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr250-80-18.html
+- title（52）：NH-WTR250-80-18 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-18 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/water-treatment/nh-wtr80-500-7.html
+- title（47）：NH-WTR80-500-7 80 V 500 A ozone cells rectifier
+- description（151）：NH-WTR80-500-7 80 V 500 A ozone cells rectifier: 40.0 kW, 80.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 500 A ozone cells rectifier (NH-WTR80-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr48-1500-4.html
+- title（57）：NH-WTR48-1500-4 72 kW 48 V / 1500 A Water Treatment & ESP
+- description（156）：NH-WTR48-1500-4 72 kW 48 V / 1500 A Water Treatment & ESP: 72 kW, 48 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 kW 48 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR48-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/water-treatment/nh-wtr100-800-5.html
+- title（53）：NH-WTR100-800-5 100 V 800 A electrodialysis rectifier
+- description（158）：NH-WTR100-800-5 100 V 800 A electrodialysis rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 800 A electrodialysis rectifier (NH-WTR100-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr36-300-23.html
+- title（55）：NH-WTR36-300-23 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-23 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr48-200-11.html
+- title（55）：NH-WTR48-200-11 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-11 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr300-200-6.html
+- title（50）：NH-WTR300-200-6 300 V 200 A desalination rectifier
+- description（155）：NH-WTR300-200-6 300 V 200 A desalination rectifier: 60.0 kW, 300.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 200 A desalination rectifier (NH-WTR300-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr500-2a.html
+- title（40）：NH-WTR500-2A 500 V 2 A wet ESP rectifier
+- description（142）：NH-WTR500-2A 500 V 2 A wet ESP rectifier: 1.0 kW, 500.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：500 V 2 A wet ESP rectifier (NH-WTR500-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr500-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr200-100-14.html
+- title（54）：NH-WTR200-100-14 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-14 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/water-treatment/nh-wtr36-300-24.html
+- title（55）：NH-WTR36-300-24 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-24 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/water-treatment/nh-wtr24-800-24.html
+- title（54）：NH-WTR24-800-24 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-24 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr300-1500.html
+- title（58）：NH-WTR300-1500 450 kW 300 V / 1500 A Water Treatment & ESP
+- description（151）：NH-WTR300-1500 450 kW 300 V / 1500 A Water Treatment & ESP: 450 kW, 300 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：450 kW 300 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR300-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr24-500-14.html
+- title（55）：NH-WTR24-500-14 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-14 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-9.html
+- title（55）：NH-WTR12-1000-9 12 V 1000 A electro-oxidation rectifier
+- description（154）：NH-WTR12-1000-9 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/page-16.html
+- title（55）：Water Treatment & ESP Rectifiers — p.16 | Nenghua Power
+- description（158）：Page 16. Supply for electrocoagulation, electrodialysis, desalination, dyeing wastewater and electrostatic precipitators, corrosion-resistant with wide contro
+- h1：Water Treatment & ESP Rectifiers - page 16
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/page-16.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1728；图片：51
+
+## /products/water-treatment/nh-wtr200-100-12.html
+- title（54）：NH-WTR200-100-12 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-12 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/water-treatment/nh-wtr80-1000ma.html
+- title（56）：NH-WTR80-1000mA 0.08 kW 80 V / 1 A Water Treatment & ESP
+- description（154）：NH-WTR80-1000mA 0.08 kW 80 V / 1 A Water Treatment & ESP: 0.08 kW, 80 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.08 kW 80 V / 1 A Water Treatment & ESP Rectifiers (NH-WTR80-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/water-treatment/nh-wtr150-2000-10.html
+- title（55）：NH-WTR150-2000-10 150 V 2000 A dye wastewater rectifier
+- description（154）：NH-WTR150-2000-10 150 V 2000 A dye wastewater rectifier: 300.0 kW, 150.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 2000 A dye wastewater rectifier (NH-WTR150-2000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr60-2000-3.html
+- title（58）：NH-WTR60-2000-3 120 kW 60 V / 2000 A Water Treatment & ESP
+- description（158）：NH-WTR60-2000-3 120 kW 60 V / 2000 A Water Treatment & ESP: 120 kW, 60 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 kW 60 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR60-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr48-200-4.html
+- title（54）：NH-WTR48-200-4 48 V 200 A electrocoagulation rectifier
+- description（153）：NH-WTR48-200-4 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/water-treatment/nh-wtr24-500-2.html
+- title（55）：NH-WTR24-500-2 12 kW 24 V / 500 A Water Treatment & ESP
+- description（153）：NH-WTR24-500-2 12 kW 24 V / 500 A Water Treatment & ESP: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 kW 24 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR24-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/water-treatment/nh-wtr24-500-30.html
+- title（55）：NH-WTR24-500-30 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-30 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/water-treatment/nh-wtr80-200-2.html
+- title（55）：NH-WTR80-200-2 16 kW 80 V / 200 A Water Treatment & ESP
+- description（153）：NH-WTR80-200-2 16 kW 80 V / 200 A Water Treatment & ESP: 16 kW, 80 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：16 kW 80 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR80-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1469；图片：6
+
+## /products/water-treatment/nh-wtr200-100-29.html
+- title（42）：NH-WTR200-100-29 200 V 100 A ESP rectifier
+- description（147）：NH-WTR200-100-29 200 V 100 A ESP rectifier: 20.0 kW, 200.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A ESP rectifier (NH-WTR200-100-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-16.html
+- title（51）：NH-WTR12-2000-16 12 V 2000 A hypochlorite rectifier
+- description（150）：NH-WTR12-2000-16 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr60-1500-3.html
+- title（57）：NH-WTR60-1500-3 90 kW 60 V / 1500 A Water Treatment & ESP
+- description（154）：NH-WTR60-1500-3 90 kW 60 V / 1500 A Water Treatment & ESP: 90 kW, 60 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：90 kW 60 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR60-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/water-treatment/nh-wtr250-80-4.html
+- title（51）：NH-WTR250-80-4 250 V 80 A electrodialysis rectifier
+- description（149）：NH-WTR250-80-4 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/water-treatment/nh-wtr300-800-4.html
+- title（53）：NH-WTR300-800-4 300 V 800 A electrodialysis rectifier
+- description（151）：NH-WTR300-800-4 300 V 800 A electrodialysis rectifier: 240.0 kW, 300.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 V 800 A electrodialysis rectifier (NH-WTR300-800-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-800-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/page-9.html
+- title（54）：Water Treatment & ESP Rectifiers — p.9 | Nenghua Power
+- description（158）：Page 9. Supply for electrocoagulation, electrodialysis, desalination, dyeing wastewater and electrostatic precipitators, corrosion-resistant with wide control
+- h1：Water Treatment & ESP Rectifiers - page 9
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/page-9.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1715；图片：51
+
+## /products/water-treatment/nh-wtr120-200-3.html
+- title（45）：NH-WTR120-200-3 120 V 200 A wet ESP rectifier
+- description（150）：NH-WTR120-200-3 120 V 200 A wet ESP rectifier: 24.0 kW, 120.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 V 200 A wet ESP rectifier (NH-WTR120-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr120-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr24-500-34.html
+- title（49）：NH-WTR24-500-34 24 V 500 A hypochlorite rectifier
+- description（153）：NH-WTR24-500-34 24 V 500 A hypochlorite rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A hypochlorite rectifier (NH-WTR24-500-34)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-34.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr48-200-31.html
+- title（55）：NH-WTR48-200-31 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-31 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-31)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-31.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr100-2000-2.html
+- title（50）：NH-WTR100-2000-2 100 V 2000 A wastewater rectifier
+- description（157）：NH-WTR100-2000-2 100 V 2000 A wastewater rectifier: 200.0 kW, 100.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 2000 A wastewater rectifier (NH-WTR100-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr300-2000-4.html
+- title（53）：NH-WTR300-2000-4 300 V 2000 A cooling water rectifier
+- description（152）：NH-WTR300-2000-4 300 V 2000 A cooling water rectifier: 600.0 kW, 300.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 V 2000 A cooling water rectifier (NH-WTR300-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr24-500-29.html
+- title（55）：NH-WTR24-500-29 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-29 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-29)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-29.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/water-treatment/nh-wtr24-100-2.html
+- title（56）：NH-WTR24-100-2 2.4 kW 24 V / 100 A Water Treatment & ESP
+- description（153）：NH-WTR24-100-2 2.4 kW 24 V / 100 A Water Treatment & ESP: 2.4 kW, 24 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：2.4 kW 24 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR24-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/water-treatment/nh-wtr36-800.html
+- title（55）：NH-WTR36-800 28.8 kW 36 V / 800 A Water Treatment & ESP
+- description（155）：NH-WTR36-800 28.8 kW 36 V / 800 A Water Treatment & ESP: 28.8 kW, 36 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：28.8 kW 36 V / 800 A Water Treatment & ESP Rectifiers (NH-WTR36-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1461；图片：6
+
+## /products/water-treatment/nh-wtr250-80-6.html
+- title（51）：NH-WTR250-80-6 250 V 80 A electrodialysis rectifier
+- description（149）：NH-WTR250-80-6 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr150-1a-2.html
+- title（42）：NH-WTR150-1A-2 150 V 1 A wet ESP rectifier
+- description（145）：NH-WTR150-1A-2 150 V 1 A wet ESP rectifier: 0.15 kW, 150.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 1 A wet ESP rectifier (NH-WTR150-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr60-1500-9.html
+- title（53）：NH-WTR60-1500-9 60 V 1500 A electrodialysis rectifier
+- description（158）：NH-WTR60-1500-9 60 V 1500 A electrodialysis rectifier: 90.0 kW, 60.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 1500 A electrodialysis rectifier (NH-WTR60-1500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr36-100.html
+- title（54）：NH-WTR36-100 3.6 kW 36 V / 100 A Water Treatment & ESP
+- description（153）：NH-WTR36-100 3.6 kW 36 V / 100 A Water Treatment & ESP: 3.6 kW, 36 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3.6 kW 36 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR36-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/water-treatment/nh-wtr24-800-18.html
+- title（54）：NH-WTR24-800-18 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-18 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr36-300-6.html
+- title（54）：NH-WTR36-300-6 36 V 300 A electrocoagulation rectifier
+- description（154）：NH-WTR36-300-6 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/water-treatment/nh-wtr200-100-16.html
+- title（54）：NH-WTR200-100-16 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-16 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr24-1500-8.html
+- title（52）：NH-WTR24-1500-8 24 V 1500 A dye wastewater rectifier
+- description（157）：NH-WTR24-1500-8 24 V 1500 A dye wastewater rectifier: 36.0 kW, 24.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 1500 A dye wastewater rectifier (NH-WTR24-1500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-1500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-30.html
+- title（56）：NH-WTR12-1000-30 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-30 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-30)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-30.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr48-200-20.html
+- title（55）：NH-WTR48-200-20 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-20 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr300-800-3.html
+- title（50）：NH-WTR300-800-3 300 V 800 A desalination rectifier
+- description（156）：NH-WTR300-800-3 300 V 800 A desalination rectifier: 240.0 kW, 300.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 800 A desalination rectifier (NH-WTR300-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr60-1500-5.html
+- title（52）：NH-WTR60-1500-5 60 V 1500 A dye wastewater rectifier
+- description（157）：NH-WTR60-1500-5 60 V 1500 A dye wastewater rectifier: 90.0 kW, 60.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 1500 A dye wastewater rectifier (NH-WTR60-1500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/water-treatment/nh-wtr100-300.html
+- title（55）：NH-WTR100-300 30 kW 100 V / 300 A Water Treatment & ESP
+- description（154）：NH-WTR100-300 30 kW 100 V / 300 A Water Treatment & ESP: 30 kW, 100 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 100 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR100-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/water-treatment/nh-wtr200-100-25.html
+- title（54）：NH-WTR200-100-25 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-25 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/water-treatment/nh-wtr150-800-3.html
+- title（56）：NH-WTR150-800-3 150 V 800 A electrocoagulation rectifier
+- description（154）：NH-WTR150-800-3 150 V 800 A electrocoagulation rectifier: 120.0 kW, 150.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 800 A electrocoagulation rectifier (NH-WTR150-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/water-treatment/nh-wtr24-1500-6.html
+- title（51）：NH-WTR24-1500-6 24 V 1500 A cooling water rectifier
+- description（156）：NH-WTR24-1500-6 24 V 1500 A cooling water rectifier: 36.0 kW, 24.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 1500 A cooling water rectifier (NH-WTR24-1500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-1500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr80-1a.html
+- title（34）：NH-WTR80-1A 80 V 1 A ESP rectifier
+- description（136）：NH-WTR80-1A 80 V 1 A ESP rectifier: 0.08 kW, 80.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 1 A ESP rectifier (NH-WTR80-1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/water-treatment/nh-wtr24-800-14.html
+- title（54）：NH-WTR24-800-14 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-14 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/nh-wtr200-3a-2.html
+- title（42）：NH-WTR200-3A-2 200 V 3 A wet ESP rectifier
+- description（144）：NH-WTR200-3A-2 200 V 3 A wet ESP rectifier: 0.6 kW, 200.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 3 A wet ESP rectifier (NH-WTR200-3A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-3a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/water-treatment/nh-wtr60-500-2.html
+- title（55）：NH-WTR60-500-2 30 kW 60 V / 500 A Water Treatment & ESP
+- description（153）：NH-WTR60-500-2 30 kW 60 V / 500 A Water Treatment & ESP: 30 kW, 60 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 60 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR60-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/water-treatment/nh-wtr36-100-2.html
+- title（56）：NH-WTR36-100-2 3.6 kW 36 V / 100 A Water Treatment & ESP
+- description（155）：NH-WTR36-100-2 3.6 kW 36 V / 100 A Water Treatment & ESP: 3.6 kW, 36 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3.6 kW 36 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR36-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/water-treatment/nh-wtr100-100-5.html
+- title（45）：NH-WTR100-100-5 100 V 100 A wet ESP rectifier
+- description（150）：NH-WTR100-100-5 100 V 100 A wet ESP rectifier: 10.0 kW, 100.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 100 A wet ESP rectifier (NH-WTR100-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr60-50-4.html
+- title（37）：NH-WTR60-50-4 60 V 50 A ESP rectifier
+- description（139）：NH-WTR60-50-4 60 V 50 A ESP rectifier: 3.0 kW, 60.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 50 A ESP rectifier (NH-WTR60-50-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-50-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/nh-wtr60-2000-6.html
+- title（51）：NH-WTR60-2000-6 60 V 2000 A cooling water rectifier
+- description（157）：NH-WTR60-2000-6 60 V 2000 A cooling water rectifier: 120.0 kW, 60.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 2000 A cooling water rectifier (NH-WTR60-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/water-treatment/nh-wtr48-200-23.html
+- title（55）：NH-WTR48-200-23 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-23 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/water-treatment/nh-wtr24-500-28.html
+- title（55）：NH-WTR24-500-28 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-28 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr36-10000.html
+- title（49）：NH-WTR36-10000 36 V 10000 A ozone cells rectifier
+- description（156）：NH-WTR36-10000 36 V 10000 A ozone cells rectifier: 360.0 kW, 36.0 V, 10000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 10000 A ozone cells rectifier (NH-WTR36-10000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-10000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/water-treatment/nh-wtr250-80-11.html
+- title（52）：NH-WTR250-80-11 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-11 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/water-treatment/nh-wtr48-200-3.html
+- title（54）：NH-WTR48-200-3 48 V 200 A electrocoagulation rectifier
+- description（153）：NH-WTR48-200-3 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/water-treatment/nh-wtr100-1000-3.html
+- title（60）：NH-WTR100-1000-3 100 kW 100 V / 1000 A Water Treatment & ESP
+- description（153）：NH-WTR100-1000-3 100 kW 100 V / 1000 A Water Treatment & ESP: 100 kW, 100 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 kW 100 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR100-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/water-treatment/nh-wtr300-500-3.html
+- title（51）：NH-WTR300-500-3 300 V 500 A cooling water rectifier
+- description（157）：NH-WTR300-500-3 300 V 500 A cooling water rectifier: 150.0 kW, 300.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 500 A cooling water rectifier (NH-WTR300-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr150-2000-9.html
+- title（55）：NH-WTR150-2000-9 150 V 2000 A electrodialysis rectifier
+- description（154）：NH-WTR150-2000-9 150 V 2000 A electrodialysis rectifier: 300.0 kW, 150.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 2000 A electrodialysis rectifier (NH-WTR150-2000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr600-500ma.html
+- title（58）：NH-WTR600-500mA 0.3 kW 600 V / 0.5 A Water Treatment & ESP
+- description（158）：NH-WTR600-500mA 0.3 kW 600 V / 0.5 A Water Treatment & ESP: 0.3 kW, 600 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.3 kW 600 V / 0.5 A Water Treatment & ESP Rectifiers (NH-WTR600-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/water-treatment/nh-wtr200-1000.html
+- title（58）：NH-WTR200-1000 200 kW 200 V / 1000 A Water Treatment & ESP
+- description（151）：NH-WTR200-1000 200 kW 200 V / 1000 A Water Treatment & ESP: 200 kW, 200 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 kW 200 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR200-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/water-treatment/nh-wtr150-500-9.html
+- title（50）：NH-WTR150-500-9 150 V 500 A desalination rectifier
+- description（155）：NH-WTR150-500-9 150 V 500 A desalination rectifier: 75.0 kW, 150.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 500 A desalination rectifier (NH-WTR150-500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/water-treatment/nh-wtr200-100-8.html
+- title（53）：NH-WTR200-100-8 200 V 100 A electrodialysis rectifier
+- description（152）：NH-WTR200-100-8 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/water-treatment/nh-wtr200-200-6.html
+- title（50）：NH-WTR200-200-6 200 V 200 A desalination rectifier
+- description（155）：NH-WTR200-200-6 200 V 200 A desalination rectifier: 40.0 kW, 200.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 200 A desalination rectifier (NH-WTR200-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/water-treatment/nh-wtr100-100-3.html
+- title（57）：NH-WTR100-100-3 10 kW 100 V / 100 A Water Treatment & ESP
+- description（156）：NH-WTR100-100-3 10 kW 100 V / 100 A Water Treatment & ESP: 10 kW, 100 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10 kW 100 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR100-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/water-treatment/nh-wtr600-10.html
+- title（52）：NH-WTR600-10 6 kW 600 V / 10 A Water Treatment & ESP
+- description（152）：NH-WTR600-10 6 kW 600 V / 10 A Water Treatment & ESP Rectifiers: 6 kW, 600 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 600 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR600-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/water-treatment/nh-wtr120-200-4.html
+- title（41）：NH-WTR120-200-4 120 V 200 A ESP rectifier
+- description（146）：NH-WTR120-200-4 120 V 200 A ESP rectifier: 24.0 kW, 120.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 V 200 A ESP rectifier (NH-WTR120-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr120-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr150-1000-4.html
+- title（58）：NH-WTR150-1000-4 150 V 1000 A electrocoagulation rectifier
+- description（153）：NH-WTR150-1000-4 150 V 1000 A electrocoagulation rectifier: 150.0 kW, 150.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：150 V 1000 A electrocoagulation rectifier (NH-WTR150-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr72-5a-3.html
+- title（36）：NH-WTR72-5A-3 72 V 5 A ESP rectifier
+- description（138）：NH-WTR72-5A-3 72 V 5 A ESP rectifier: 0.36 kW, 72.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 V 5 A ESP rectifier (NH-WTR72-5A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-5a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/water-treatment/nh-wtr24-3000.html
+- title（47）：NH-WTR24-3000 24 V 3000 A ozone cells rectifier
+- description（152）：NH-WTR24-3000 24 V 3000 A ozone cells rectifier: 72.0 kW, 24.0 V, 3000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 3000 A ozone cells rectifier (NH-WTR24-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/water-treatment/nh-wtr80-200.html
+- title（53）：NH-WTR80-200 16 kW 80 V / 200 A Water Treatment & ESP
+- description（154）：NH-WTR80-200 16 kW 80 V / 200 A Water Treatment & ESP Rectifiers: 16 kW, 80 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：16 kW 80 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR80-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr200-100-11.html
+- title（54）：NH-WTR200-100-11 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-11 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr200-10.html
+- title（52）：NH-WTR200-10 2 kW 200 V / 10 A Water Treatment & ESP
+- description（152）：NH-WTR200-10 2 kW 200 V / 10 A Water Treatment & ESP Rectifiers: 2 kW, 200 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：2 kW 200 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR200-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/water-treatment/nh-wtr36-100-3.html
+- title（46）：NH-WTR36-100-3 36 V 100 A wastewater rectifier
+- description（149）：NH-WTR36-100-3 36 V 100 A wastewater rectifier: 3.6 kW, 36.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 100 A wastewater rectifier (NH-WTR36-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr200-1000ma.html
+- title（57）：NH-WTR200-1000mA 0.2 kW 200 V / 1 A Water Treatment & ESP
+- description（155）：NH-WTR200-1000mA 0.2 kW 200 V / 1 A Water Treatment & ESP: 0.2 kW, 200 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.2 kW 200 V / 1 A Water Treatment & ESP Rectifiers (NH-WTR200-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1449；图片：6
+
+## /products/water-treatment/nh-wtr300-2000.html
+- title（58）：NH-WTR300-2000 600 kW 300 V / 2000 A Water Treatment & ESP
+- description（151）：NH-WTR300-2000 600 kW 300 V / 2000 A Water Treatment & ESP: 600 kW, 300 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 kW 300 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR300-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1471；图片：6
+
+## /products/water-treatment/nh-wtr100-1000-5.html
+- title（50）：NH-WTR100-1000-5 100 V 1000 A wastewater rectifier
+- description（157）：NH-WTR100-1000-5 100 V 1000 A wastewater rectifier: 100.0 kW, 100.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 1000 A wastewater rectifier (NH-WTR100-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/water-treatment/nh-wtr24-500.html
+- title（53）：NH-WTR24-500 12 kW 24 V / 500 A Water Treatment & ESP
+- description（154）：NH-WTR24-500 12 kW 24 V / 500 A Water Treatment & ESP Rectifiers: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：12 kW 24 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR24-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr48-200-13.html
+- title（55）：NH-WTR48-200-13 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-13 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/water-treatment/nh-wtr60-100.html
+- title（52）：NH-WTR60-100 6 kW 60 V / 100 A Water Treatment & ESP
+- description（152）：NH-WTR60-100 6 kW 60 V / 100 A Water Treatment & ESP Rectifiers: 6 kW, 60 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 60 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR60-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1459；图片：6
+
+## /products/water-treatment/nh-wtr200-200-5.html
+- title（57）：NH-WTR200-200-5 40 kW 200 V / 200 A Water Treatment & ESP
+- description（156）：NH-WTR200-200-5 40 kW 200 V / 200 A Water Treatment & ESP: 40 kW, 200 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 200 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR200-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/water-treatment/nh-wtr36-500.html
+- title（53）：NH-WTR36-500 18 kW 36 V / 500 A Water Treatment & ESP
+- description（154）：NH-WTR36-500 18 kW 36 V / 500 A Water Treatment & ESP Rectifiers: 18 kW, 36 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：18 kW 36 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR36-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr200-50-2.html
+- title（39）：NH-WTR200-50-2 200 V 50 A ESP rectifier
+- description（143）：NH-WTR200-50-2 200 V 50 A ESP rectifier: 10.0 kW, 200.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 50 A ESP rectifier (NH-WTR200-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-13.html
+- title（56）：NH-WTR12-1000-13 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-13 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/water-treatment/nh-wtr80-1500-4.html
+- title（51）：NH-WTR80-1500-4 80 V 1500 A cooling water rectifier
+- description（157）：NH-WTR80-1500-4 80 V 1500 A cooling water rectifier: 120.0 kW, 80.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 1500 A cooling water rectifier (NH-WTR80-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr150-100-4.html
+- title（51）：NH-WTR150-100-4 150 V 100 A cooling water rectifier
+- description（156）：NH-WTR150-100-4 150 V 100 A cooling water rectifier: 15.0 kW, 150.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 100 A cooling water rectifier (NH-WTR150-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-8.html
+- title（50）：NH-WTR12-2000-8 12 V 2000 A hypochlorite rectifier
+- description（149）：NH-WTR12-2000-8 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/water-treatment/nh-wtr80-20.html
+- title（52）：NH-WTR80-20 1.6 kW 80 V / 20 A Water Treatment & ESP
+- description（153）：NH-WTR80-20 1.6 kW 80 V / 20 A Water Treatment & ESP Rectifiers: 1.6 kW, 80 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.6 kW 80 V / 20 A Water Treatment & ESP Rectifiers (NH-WTR80-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/water-treatment/nh-wtr48-1500.html
+- title（55）：NH-WTR48-1500 72 kW 48 V / 1500 A Water Treatment & ESP
+- description（154）：NH-WTR48-1500 72 kW 48 V / 1500 A Water Treatment & ESP: 72 kW, 48 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 kW 48 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR48-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/water-treatment/nh-wtr300-500-2.html
+- title（58）：NH-WTR300-500-2 150 kW 300 V / 500 A Water Treatment & ESP
+- description（158）：NH-WTR300-500-2 150 kW 300 V / 500 A Water Treatment & ESP: 150 kW, 300 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 kW 300 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR300-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/water-treatment/nh-wtr300-300-3.html
+- title（48）：NH-WTR300-300-3 300 V 300 A wastewater rectifier
+- description（151）：NH-WTR300-300-3 300 V 300 A wastewater rectifier: 90.0 kW, 300.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：300 V 300 A wastewater rectifier (NH-WTR300-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr24-500-19.html
+- title（55）：NH-WTR24-500-19 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-19 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr24-500-8.html
+- title（54）：NH-WTR24-500-8 24 V 500 A electrocoagulation rectifier
+- description（152）：NH-WTR24-500-8 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr80-500-6.html
+- title（51）：NH-WTR80-500-6 80 V 500 A electrodialysis rectifier
+- description（155）：NH-WTR80-500-6 80 V 500 A electrodialysis rectifier: 40.0 kW, 80.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 500 A electrodialysis rectifier (NH-WTR80-500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/water-treatment/nh-wtr60-500-4.html
+- title（54）：NH-WTR60-500-4 60 V 500 A electrocoagulation rectifier
+- description（158）：NH-WTR60-500-4 60 V 500 A electrocoagulation rectifier: 30.0 kW, 60.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 500 A electrocoagulation rectifier (NH-WTR60-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-17.html
+- title（51）：NH-WTR12-2000-17 12 V 2000 A hypochlorite rectifier
+- description（156）：NH-WTR12-2000-17 12 V 2000 A hypochlorite rectifier: 24.0 kW, 12.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr200-300-6.html
+- title（52）：NH-WTR200-300-6 200 V 300 A dye wastewater rectifier
+- description（157）：NH-WTR200-300-6 200 V 300 A dye wastewater rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 300 A dye wastewater rectifier (NH-WTR200-300-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-300-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/water-treatment/nh-wtr200-200-7.html
+- title（45）：NH-WTR200-200-7 200 V 200 A wet ESP rectifier
+- description（150）：NH-WTR200-200-7 200 V 200 A wet ESP rectifier: 40.0 kW, 200.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 200 A wet ESP rectifier (NH-WTR200-200-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-13.html
+- title（57）：NH-WTR24-2000-13 24 V 2000 A electrocoagulation rectifier
+- description（154）：NH-WTR24-2000-13 24 V 2000 A electrocoagulation rectifier: 48.0 kW, 24.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：24 V 2000 A electrocoagulation rectifier (NH-WTR24-2000-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr150-10.html
+- title（54）：NH-WTR150-10 1.5 kW 150 V / 10 A Water Treatment & ESP
+- description（153）：NH-WTR150-10 1.5 kW 150 V / 10 A Water Treatment & ESP: 1.5 kW, 150 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1.5 kW 150 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR150-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/water-treatment/nh-wtr100-2a.html
+- title（36）：NH-WTR100-2A 100 V 2 A ESP rectifier
+- description（138）：NH-WTR100-2A 100 V 2 A ESP rectifier: 0.2 kW, 100.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 2 A ESP rectifier (NH-WTR100-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/water-treatment/nh-wtr24-1500-3.html
+- title（57）：NH-WTR24-1500-3 36 kW 24 V / 1500 A Water Treatment & ESP
+- description（156）：NH-WTR24-1500-3 36 kW 24 V / 1500 A Water Treatment & ESP: 36 kW, 24 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 kW 24 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR24-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-12.html
+- title（49）：NH-WTR24-2000-12 24 V 2000 A wastewater rectifier
+- description（154）：NH-WTR24-2000-12 24 V 2000 A wastewater rectifier: 48.0 kW, 24.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 2000 A wastewater rectifier (NH-WTR24-2000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-5.html
+- title（57）：NH-WTR24-2000-5 48 kW 24 V / 2000 A Water Treatment & ESP
+- description（156）：NH-WTR24-2000-5 48 kW 24 V / 2000 A Water Treatment & ESP: 48 kW, 24 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 24 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR24-2000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/water-treatment/nh-wtr200-800-2.html
+- title（48）：NH-WTR200-800-2 200 V 800 A wastewater rectifier
+- description（154）：NH-WTR200-800-2 200 V 800 A wastewater rectifier: 160.0 kW, 200.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 800 A wastewater rectifier (NH-WTR200-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr24-2000.html
+- title（55）：NH-WTR24-2000 48 kW 24 V / 2000 A Water Treatment & ESP
+- description（154）：NH-WTR24-2000 48 kW 24 V / 2000 A Water Treatment & ESP: 48 kW, 24 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 24 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR24-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-36.html
+- title（50）：NH-WTR12-1000-36 12 V 1000 A ozone cells rectifier
+- description（155）：NH-WTR12-1000-36 12 V 1000 A ozone cells rectifier: 12.0 kW, 12.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A ozone cells rectifier (NH-WTR12-1000-36)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-36.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/water-treatment/nh-wtr150-1000ma.html
+- title（58）：NH-WTR150-1000mA 0.15 kW 150 V / 1 A Water Treatment & ESP
+- description（157）：NH-WTR150-1000mA 0.15 kW 150 V / 1 A Water Treatment & ESP: 0.15 kW, 150 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.15 kW 150 V / 1 A Water Treatment & ESP Rectifiers (NH-WTR150-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr48-1500-7.html
+- title（52）：NH-WTR48-1500-7 48 V 1500 A dye wastewater rectifier
+- description（157）：NH-WTR48-1500-7 48 V 1500 A dye wastewater rectifier: 72.0 kW, 48.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 1500 A dye wastewater rectifier (NH-WTR48-1500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr80-800-3.html
+- title（46）：NH-WTR80-800-3 80 V 800 A wastewater rectifier
+- description（150）：NH-WTR80-800-3 80 V 800 A wastewater rectifier: 64.0 kW, 80.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 800 A wastewater rectifier (NH-WTR80-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr200-1500-3.html
+- title（58）：NH-WTR200-1500-3 200 V 1500 A electrocoagulation rectifier
+- description（153）：NH-WTR200-1500-3 200 V 1500 A electrocoagulation rectifier: 300.0 kW, 200.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：200 V 1500 A electrocoagulation rectifier (NH-WTR200-1500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-1500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/water-treatment/nh-wtr36-300-3.html
+- title（54）：NH-WTR36-300-3 36 V 300 A electrocoagulation rectifier
+- description（154）：NH-WTR36-300-3 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/nh-wtr250-80-14.html
+- title（52）：NH-WTR250-80-14 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-14 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr72-0p5a.html
+- title（38）：NH-WTR72-0.5A 72 V 0.5 A ESP rectifier
+- description（140）：NH-WTR72-0.5A 72 V 0.5 A ESP rectifier: 0.04 kW, 72.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 V 0.5 A ESP rectifier (NH-WTR72-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-12.html
+- title（56）：NH-WTR12-1000-12 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-12 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1385；图片：6
+
+## /products/water-treatment/nh-wtr72-200-2.html
+- title（39）：NH-WTR72-200-2 72 V 200 A ESP rectifier
+- description（149）：NH-WTR72-200-2 72 V 200 A ESP rectifier: 14.4 kW, 72.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：72 V 200 A ESP rectifier (NH-WTR72-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/water-treatment/nh-wtr24-800-25.html
+- title（54）：NH-WTR24-800-25 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-25 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr24-500-37.html
+- title（52）：NH-WTR24-500-37 24 V 500 A electrodialysis rectifier
+- description（156）：NH-WTR24-500-37 24 V 500 A electrodialysis rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrodialysis rectifier (NH-WTR24-500-37)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-37.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr60-100-4.html
+- title（54）：NH-WTR60-100-4 6 kW 60 V / 100 A Water Treatment & ESP
+- description（151）：NH-WTR60-100-4 6 kW 60 V / 100 A Water Treatment & ESP: 6 kW, 60 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 60 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR60-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/water-treatment/nh-wtr24-800-6.html
+- title（53）：NH-WTR24-800-6 24 V 800 A electro-oxidation rectifier
+- description（153）：NH-WTR24-800-6 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr60-100-10.html
+- title（47）：NH-WTR60-100-10 60 V 100 A wastewater rectifier
+- description（150）：NH-WTR60-100-10 60 V 100 A wastewater rectifier: 6.0 kW, 60.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 100 A wastewater rectifier (NH-WTR60-100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr300-2000-2.html
+- title（60）：NH-WTR300-2000-2 600 kW 300 V / 2000 A Water Treatment & ESP
+- description（153）：NH-WTR300-2000-2 600 kW 300 V / 2000 A Water Treatment & ESP: 600 kW, 300 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：600 kW 300 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR300-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/water-treatment/nh-wtr600-10-4.html
+- title（39）：NH-WTR600-10-4 600 V 10 A ESP rectifier
+- description（142）：NH-WTR600-10-4 600 V 10 A ESP rectifier: 6.0 kW, 600.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 10 A ESP rectifier (NH-WTR600-10-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-10-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr80-2a.html
+- title（34）：NH-WTR80-2A 80 V 2 A ESP rectifier
+- description（136）：NH-WTR80-2A 80 V 2 A ESP rectifier: 0.16 kW, 80.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 2 A ESP rectifier (NH-WTR80-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-27.html
+- title（51）：NH-WTR15-1500-27 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-27 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/water-treatment/nh-wtr24-800-22.html
+- title（54）：NH-WTR24-800-22 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-22 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-10.html
+- title（51）：NH-WTR12-2000-10 12 V 2000 A hypochlorite rectifier
+- description（150）：NH-WTR12-2000-10 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-6.html
+- title（57）：NH-WTR24-2000-6 48 kW 24 V / 2000 A Water Treatment & ESP
+- description（156）：NH-WTR24-2000-6 48 kW 24 V / 2000 A Water Treatment & ESP: 48 kW, 24 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 24 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR24-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1466；图片：6
+
+## /products/water-treatment/nh-wtr200-2000-3.html
+- title（60）：NH-WTR200-2000-3 400 kW 200 V / 2000 A Water Treatment & ESP
+- description（153）：NH-WTR200-2000-3 400 kW 200 V / 2000 A Water Treatment & ESP: 400 kW, 200 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 200 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR200-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-8.html
+- title（55）：NH-WTR12-1000-8 12 V 1000 A electro-oxidation rectifier
+- description（154）：NH-WTR12-1000-8 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/nh-wtr60-2000.html
+- title（56）：NH-WTR60-2000 120 kW 60 V / 2000 A Water Treatment & ESP
+- description（156）：NH-WTR60-2000 120 kW 60 V / 2000 A Water Treatment & ESP: 120 kW, 60 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 kW 60 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR60-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/water-treatment/nh-wtr200-100-17.html
+- title（54）：NH-WTR200-100-17 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-17 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-17)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-17.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr24-300-7.html
+- title（49）：NH-WTR24-300-7 24 V 300 A cooling water rectifier
+- description（152）：NH-WTR24-300-7 24 V 300 A cooling water rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 300 A cooling water rectifier (NH-WTR24-300-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-300-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-2.html
+- title（50）：NH-WTR12-2000-2 12 V 2000 A hypochlorite rectifier
+- description（149）：NH-WTR12-2000-2 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr48-200-8.html
+- title（54）：NH-WTR48-200-8 48 V 200 A electrocoagulation rectifier
+- description（153）：NH-WTR48-200-8 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr200-2000-6.html
+- title（55）：NH-WTR200-2000-6 200 V 2000 A electrodialysis rectifier
+- description（154）：NH-WTR200-2000-6 200 V 2000 A electrodialysis rectifier: 400.0 kW, 200.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 2000 A electrodialysis rectifier (NH-WTR200-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/water-treatment/nh-wtr150-500-4.html
+- title（57）：NH-WTR150-500-4 75 kW 150 V / 500 A Water Treatment & ESP
+- description（156）：NH-WTR150-500-4 75 kW 150 V / 500 A Water Treatment & ESP: 75 kW, 150 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：75 kW 150 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR150-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/water-treatment/nh-wtr48-200-15.html
+- title（55）：NH-WTR48-200-15 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-15 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-18.html
+- title（56）：NH-WTR12-1000-18 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-18 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/water-treatment/nh-wtr200-3000ma-2.html
+- title（59）：NH-WTR200-3000mA-2 0.6 kW 200 V / 3 A Water Treatment & ESP
+- description（157）：NH-WTR200-3000mA-2 0.6 kW 200 V / 3 A Water Treatment & ESP: 0.6 kW, 200 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.6 kW 200 V / 3 A Water Treatment & ESP Rectifiers (NH-WTR200-3000mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-3000ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/water-treatment/page-14.html
+- title（55）：Water Treatment & ESP Rectifiers — p.14 | Nenghua Power
+- description（158）：Page 14. Supply for electrocoagulation, electrodialysis, desalination, dyeing wastewater and electrostatic precipitators, corrosion-resistant with wide contro
+- h1：Water Treatment & ESP Rectifiers - page 14
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/page-14.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1732；图片：51
+
+## /products/water-treatment/nh-wtr15-1500-24.html
+- title（51）：NH-WTR15-1500-24 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-24 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr800-2000ma.html
+- title（57）：NH-WTR800-2000mA 1.6 kW 800 V / 2 A Water Treatment & ESP
+- description（155）：NH-WTR800-2000mA 1.6 kW 800 V / 2 A Water Treatment & ESP: 1.6 kW, 800 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1.6 kW 800 V / 2 A Water Treatment & ESP Rectifiers (NH-WTR800-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr800-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/water-treatment/nh-wtr100-20-4.html
+- title（43）：NH-WTR100-20-4 100 V 20 A wet ESP rectifier
+- description（146）：NH-WTR100-20-4 100 V 20 A wet ESP rectifier: 2.0 kW, 100.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 20 A wet ESP rectifier (NH-WTR100-20-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-20-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr100-500-4.html
+- title（48）：NH-WTR100-500-4 100 V 500 A wastewater rectifier
+- description（153）：NH-WTR100-500-4 100 V 500 A wastewater rectifier: 50.0 kW, 100.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 500 A wastewater rectifier (NH-WTR100-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/water-treatment/nh-wtr80-200-3.html
+- title（55）：NH-WTR80-200-3 16 kW 80 V / 200 A Water Treatment & ESP
+- description（153）：NH-WTR80-200-3 16 kW 80 V / 200 A Water Treatment & ESP: 16 kW, 80 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：16 kW 80 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR80-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr24-800-2.html
+- title（57）：NH-WTR24-800-2 19.2 kW 24 V / 800 A Water Treatment & ESP
+- description（157）：NH-WTR24-800-2 19.2 kW 24 V / 800 A Water Treatment & ESP: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：19.2 kW 24 V / 800 A Water Treatment & ESP Rectifiers (NH-WTR24-800-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/water-treatment/nh-wtr24-300-9.html
+- title（49）：NH-WTR24-300-9 24 V 300 A cooling water rectifier
+- description（152）：NH-WTR24-300-9 24 V 300 A cooling water rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 300 A cooling water rectifier (NH-WTR24-300-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-300-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr150-5000ma.html
+- title（58）：NH-WTR150-5000mA 0.75 kW 150 V / 5 A Water Treatment & ESP
+- description（157）：NH-WTR150-5000mA 0.75 kW 150 V / 5 A Water Treatment & ESP: 0.75 kW, 150 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.75 kW 150 V / 5 A Water Treatment & ESP Rectifiers (NH-WTR150-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/water-treatment/nh-wtr200-800-3.html
+- title（53）：NH-WTR200-800-3 200 V 800 A electrodialysis rectifier
+- description（151）：NH-WTR200-800-3 200 V 800 A electrodialysis rectifier: 160.0 kW, 200.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 800 A electrodialysis rectifier (NH-WTR200-800-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-800-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr36-500-4.html
+- title（46）：NH-WTR36-500-4 36 V 500 A wastewater rectifier
+- description（150）：NH-WTR36-500-4 36 V 500 A wastewater rectifier: 18.0 kW, 36.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 500 A wastewater rectifier (NH-WTR36-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-8.html
+- title（52）：NH-WTR24-2000-8 24 V 2000 A dye wastewater rectifier
+- description（157）：NH-WTR24-2000-8 24 V 2000 A dye wastewater rectifier: 48.0 kW, 24.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 2000 A dye wastewater rectifier (NH-WTR24-2000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1431；图片：6
+
+## /products/water-treatment/nh-wtr48-200-32.html
+- title（50）：NH-WTR48-200-32 48 V 200 A cooling water rectifier
+- description（153）：NH-WTR48-200-32 48 V 200 A cooling water rectifier: 9.6 kW, 48.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A cooling water rectifier (NH-WTR48-200-32)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-32.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1385；图片：6
+
+## /products/water-treatment/nh-wtr200-100-20.html
+- title（54）：NH-WTR200-100-20 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-20 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr80-200-5.html
+- title（50）：NH-WTR80-200-5 80 V 200 A dye wastewater rectifier
+- description（154）：NH-WTR80-200-5 80 V 200 A dye wastewater rectifier: 16.0 kW, 80.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 200 A dye wastewater rectifier (NH-WTR80-200-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-200-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr250-80-15.html
+- title（52）：NH-WTR250-80-15 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-15 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr200-1500-4.html
+- title（50）：NH-WTR200-1500-4 200 V 1500 A wastewater rectifier
+- description（157）：NH-WTR200-1500-4 200 V 1500 A wastewater rectifier: 300.0 kW, 200.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 1500 A wastewater rectifier (NH-WTR200-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/water-treatment/nh-wtr300-10-2.html
+- title（54）：NH-WTR300-10-2 3 kW 300 V / 10 A Water Treatment & ESP
+- description（151）：NH-WTR300-10-2 3 kW 300 V / 10 A Water Treatment & ESP: 3 kW, 300 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 kW 300 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR300-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/water-treatment/nh-wtr24-500-7.html
+- title（54）：NH-WTR24-500-7 24 V 500 A electrocoagulation rectifier
+- description（152）：NH-WTR24-500-7 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/water-treatment/nh-wtr300-10.html
+- title（52）：NH-WTR300-10 3 kW 300 V / 10 A Water Treatment & ESP
+- description（152）：NH-WTR300-10 3 kW 300 V / 10 A Water Treatment & ESP Rectifiers: 3 kW, 300 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：3 kW 300 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR300-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/water-treatment/nh-wtr72-20.html
+- title（53）：NH-WTR72-20 1.44 kW 72 V / 20 A Water Treatment & ESP
+- description（155）：NH-WTR72-20 1.44 kW 72 V / 20 A Water Treatment & ESP Rectifiers: 1.44 kW, 72 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.44 kW 72 V / 20 A Water Treatment & ESP Rectifiers (NH-WTR72-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr60-800-5.html
+- title（54）：NH-WTR60-800-5 60 V 800 A electrocoagulation rectifier
+- description（158）：NH-WTR60-800-5 60 V 800 A electrocoagulation rectifier: 48.0 kW, 60.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 800 A electrocoagulation rectifier (NH-WTR60-800-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-800-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/water-treatment/nh-wtr150-50.html
+- title（54）：NH-WTR150-50 7.5 kW 150 V / 50 A Water Treatment & ESP
+- description（153）：NH-WTR150-50 7.5 kW 150 V / 50 A Water Treatment & ESP: 7.5 kW, 150 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.5 kW 150 V / 50 A Water Treatment & ESP Rectifiers (NH-WTR150-50)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-50.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1453；图片：6
+
+## /products/water-treatment/nh-wtr150-5a-2.html
+- title（42）：NH-WTR150-5A-2 150 V 5 A wet ESP rectifier
+- description（145）：NH-WTR150-5A-2 150 V 5 A wet ESP rectifier: 0.75 kW, 150.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 5 A wet ESP rectifier (NH-WTR150-5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr100-10000-4.html
+- title（54）：NH-WTR100-10000-4 100 V 10000 A hypochlorite rectifier
+- description（155）：NH-WTR100-10000-4 100 V 10000 A hypochlorite rectifier: 1000.0 kW, 100.0 V, 10000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 10000 A hypochlorite rectifier (NH-WTR100-10000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-10000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr150-2000-3.html
+- title（60）：NH-WTR150-2000-3 300 kW 150 V / 2000 A Water Treatment & ESP
+- description（153）：NH-WTR150-2000-3 300 kW 150 V / 2000 A Water Treatment & ESP: 300 kW, 150 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 150 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR150-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/water-treatment/nh-wtr500-5000ma.html
+- title（57）：NH-WTR500-5000mA 2.5 kW 500 V / 5 A Water Treatment & ESP
+- description（155）：NH-WTR500-5000mA 2.5 kW 500 V / 5 A Water Treatment & ESP: 2.5 kW, 500 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2.5 kW 500 V / 5 A Water Treatment & ESP Rectifiers (NH-WTR500-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr500-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/water-treatment/nh-wtr60-100-11.html
+- title（40）：NH-WTR60-100-11 60 V 100 A ESP rectifier
+- description（143）：NH-WTR60-100-11 60 V 100 A ESP rectifier: 6.0 kW, 60.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 100 A ESP rectifier (NH-WTR60-100-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-100-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr250-80-7.html
+- title（51）：NH-WTR250-80-7 250 V 80 A electrodialysis rectifier
+- description（149）：NH-WTR250-80-7 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr150-10-2.html
+- title（56）：NH-WTR150-10-2 1.5 kW 150 V / 10 A Water Treatment & ESP
+- description（155）：NH-WTR150-10-2 1.5 kW 150 V / 10 A Water Treatment & ESP: 1.5 kW, 150 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1.5 kW 150 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR150-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
+
+## /products/water-treatment/nh-wtr80-2000-3.html
+- title（50）：NH-WTR80-2000-3 80 V 2000 A hypochlorite rectifier
+- description（156）：NH-WTR80-2000-3 80 V 2000 A hypochlorite rectifier: 160.0 kW, 80.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 2000 A hypochlorite rectifier (NH-WTR80-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr80-20-2.html
+- title（37）：NH-WTR80-20-2 80 V 20 A ESP rectifier
+- description（139）：NH-WTR80-20-2 80 V 20 A ESP rectifier: 1.6 kW, 80.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 20 A ESP rectifier (NH-WTR80-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/nh-wtr24-500-10.html
+- title（55）：NH-WTR24-500-10 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-10 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/water-treatment/nh-wtr36-1500.html
+- title（55）：NH-WTR36-1500 54 kW 36 V / 1500 A Water Treatment & ESP
+- description（154）：NH-WTR36-1500 54 kW 36 V / 1500 A Water Treatment & ESP: 54 kW, 36 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：54 kW 36 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR36-1500)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-1500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr200-200-3.html
+- title（57）：NH-WTR200-200-3 40 kW 200 V / 200 A Water Treatment & ESP
+- description（156）：NH-WTR200-200-3 40 kW 200 V / 200 A Water Treatment & ESP: 40 kW, 200 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：40 kW 200 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR200-200-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1460；图片：6
+
+## /products/water-treatment/nh-wtr200-100-27.html
+- title（54）：NH-WTR200-100-27 200 V 100 A electrodialysis rectifier
+- description（151）：NH-WTR200-100-27 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS), air.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-9.html
+- title（50）：NH-WTR15-1500-9 15 V 1500 A hypochlorite rectifier
+- description（151）：NH-WTR15-1500-9 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-7.html
+- title（49）：NH-WTR24-2000-7 24 V 2000 A ozone cells rectifier
+- description（154）：NH-WTR24-2000-7 24 V 2000 A ozone cells rectifier: 48.0 kW, 24.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 2000 A ozone cells rectifier (NH-WTR24-2000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr150-2000-2.html
+- title（60）：NH-WTR150-2000-2 300 kW 150 V / 2000 A Water Treatment & ESP
+- description（153）：NH-WTR150-2000-2 300 kW 150 V / 2000 A Water Treatment & ESP: 300 kW, 150 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：300 kW 150 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR150-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-3.html
+- title（50）：NH-WTR12-2000-3 12 V 2000 A hypochlorite rectifier
+- description（149）：NH-WTR12-2000-3 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr60-1500-7.html
+- title（56）：NH-WTR60-1500-7 60 V 1500 A electrocoagulation rectifier
+- description（155）：NH-WTR60-1500-7 60 V 1500 A electrocoagulation rectifier: 90.0 kW, 60.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5% (RMS),.
+- h1：60 V 1500 A electrocoagulation rectifier (NH-WTR60-1500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr150-8000-2.html
+- title（51）：NH-WTR150-8000-2 150 V 8000 A ozone cells rectifier
+- description（151）：NH-WTR150-8000-2 150 V 8000 A ozone cells rectifier: 1200.0 kW, 150.0 V, 8000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 V 8000 A ozone cells rectifier (NH-WTR150-8000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-8000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-9.html
+- title（50）：NH-WTR24-2000-9 24 V 2000 A desalination rectifier
+- description（155）：NH-WTR24-2000-9 24 V 2000 A desalination rectifier: 48.0 kW, 24.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 2000 A desalination rectifier (NH-WTR24-2000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr80-2a-3.html
+- title（36）：NH-WTR80-2A-3 80 V 2 A ESP rectifier
+- description（138）：NH-WTR80-2A-3 80 V 2 A ESP rectifier: 0.16 kW, 80.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 2 A ESP rectifier (NH-WTR80-2A-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-2a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr36-1000.html
+- title（55）：NH-WTR36-1000 36 kW 36 V / 1000 A Water Treatment & ESP
+- description（154）：NH-WTR36-1000 36 kW 36 V / 1000 A Water Treatment & ESP: 36 kW, 36 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 kW 36 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR36-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/water-treatment/nh-wtr80-1500-2.html
+- title（58）：NH-WTR80-1500-2 120 kW 80 V / 1500 A Water Treatment & ESP
+- description（158）：NH-WTR80-1500-2 120 kW 80 V / 1500 A Water Treatment & ESP: 120 kW, 80 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：120 kW 80 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR80-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1500-2.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1480；图片：6
 
+## /products/water-treatment/nh-wtr48-100-5.html
+- title（49）：NH-WTR48-100-5 48 V 100 A cooling water rectifier
+- description（152）：NH-WTR48-100-5 48 V 100 A cooling water rectifier: 4.8 kW, 48.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 100 A cooling water rectifier (NH-WTR48-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
 
-Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-25
+## /products/water-treatment/nh-wtr100-10000-3.html
+- title（54）：NH-WTR100-10000-3 100 V 10000 A hypochlorite rectifier
+- description（155）：NH-WTR100-10000-3 100 V 10000 A hypochlorite rectifier: 1000.0 kW, 100.0 V, 10000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 10000 A hypochlorite rectifier (NH-WTR100-10000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-10000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/water-treatment/nh-wtr24-500-27.html
+- title（55）：NH-WTR24-500-27 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-27 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-3.html
+- title（55）：NH-WTR12-1000-3 12 V 1000 A electro-oxidation rectifier
+- description（154）：NH-WTR12-1000-3 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/water-treatment/nh-wtr24-800-23.html
+- title（54）：NH-WTR24-800-23 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-23 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr80-15000-3.html
+- title（51）：NH-WTR80-15000-3 80 V 15000 A ozone cells rectifier
+- description（151）：NH-WTR80-15000-3 80 V 15000 A ozone cells rectifier: 1200.0 kW, 80.0 V, 15000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：80 V 15000 A ozone cells rectifier (NH-WTR80-15000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-15000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/water-treatment/nh-wtr80-500-4.html
+- title（50）：NH-WTR80-500-4 80 V 500 A dye wastewater rectifier
+- description（154）：NH-WTR80-500-4 80 V 500 A dye wastewater rectifier: 40.0 kW, 80.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 500 A dye wastewater rectifier (NH-WTR80-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/water-treatment/nh-wtr36-200.html
+- title（54）：NH-WTR36-200 7.2 kW 36 V / 200 A Water Treatment & ESP
+- description（153）：NH-WTR36-200 7.2 kW 36 V / 200 A Water Treatment & ESP: 7.2 kW, 36 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.2 kW 36 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR36-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/water-treatment/nh-wtr150-100-3.html
+- title（51）：NH-WTR150-100-3 150 V 100 A cooling water rectifier
+- description（156）：NH-WTR150-100-3 150 V 100 A cooling water rectifier: 15.0 kW, 150.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 100 A cooling water rectifier (NH-WTR150-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-28.html
+- title（56）：NH-WTR12-1000-28 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-28 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr36-300-18.html
+- title（55）：NH-WTR36-300-18 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-18 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr100-20000.html
+- title（51）：NH-WTR100-20000 100 V 20000 A ozone cells rectifier
+- description（152）：NH-WTR100-20000 100 V 20000 A ozone cells rectifier: 2000.0 kW, 100.0 V, 20000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 20000 A ozone cells rectifier (NH-WTR100-20000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr24-800-9.html
+- title（53）：NH-WTR24-800-9 24 V 800 A electro-oxidation rectifier
+- description（153）：NH-WTR24-800-9 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr24-1500-5.html
+- title（52）：NH-WTR24-1500-5 24 V 1500 A dye wastewater rectifier
+- description（157）：NH-WTR24-1500-5 24 V 1500 A dye wastewater rectifier: 36.0 kW, 24.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 1500 A dye wastewater rectifier (NH-WTR24-1500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-1500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr150-500-3.html
+- title（57）：NH-WTR150-500-3 75 kW 150 V / 500 A Water Treatment & ESP
+- description（156）：NH-WTR150-500-3 75 kW 150 V / 500 A Water Treatment & ESP: 75 kW, 150 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：75 kW 150 V / 500 A Water Treatment & ESP Rectifiers (NH-WTR150-500-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-500-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/water-treatment/nh-wtr200-200-11.html
+- title（42）：NH-WTR200-200-11 200 V 200 A ESP rectifier
+- description（147）：NH-WTR200-200-11 200 V 200 A ESP rectifier: 40.0 kW, 200.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 200 A ESP rectifier (NH-WTR200-200-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/water-treatment/nh-wtr300-500ma.html
+- title（59）：NH-WTR300-500mA 0.15 kW 300 V / 0.5 A Water Treatment & ESP
+- description（152）：NH-WTR300-500mA 0.15 kW 300 V / 0.5 A Water Treatment & ESP: 0.15 kW, 300 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：0.15 kW 300 V / 0.5 A Water Treatment & ESP Rectifiers (NH-WTR300-500mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/water-treatment/nh-wtr200-3000-2.html
+- title（51）：NH-WTR200-3000-2 200 V 3000 A ozone cells rectifier
+- description（158）：NH-WTR200-3000-2 200 V 3000 A ozone cells rectifier: 600.0 kW, 200.0 V, 3000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 3000 A ozone cells rectifier (NH-WTR200-3000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1391；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-10.html
+- title（56）：NH-WTR12-1000-10 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-10 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-6.html
+- title（50）：NH-WTR15-1500-6 15 V 1500 A hypochlorite rectifier
+- description（151）：NH-WTR15-1500-6 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/water-treatment/nh-wtr200-100-5.html
+- title（53）：NH-WTR200-100-5 200 V 100 A electrodialysis rectifier
+- description（152）：NH-WTR200-100-5 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-22.html
+- title（51）：NH-WTR15-1500-22 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-22 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/water-treatment/nh-wtr80-200-6.html
+- title（49）：NH-WTR80-200-6 80 V 200 A cooling water rectifier
+- description（153）：NH-WTR80-200-6 80 V 200 A cooling water rectifier: 16.0 kW, 80.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 200 A cooling water rectifier (NH-WTR80-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1382；图片：6
+
+## /products/water-treatment/nh-wtr200-300-7.html
+- title（52）：NH-WTR200-300-7 200 V 300 A dye wastewater rectifier
+- description（157）：NH-WTR200-300-7 200 V 300 A dye wastewater rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 300 A dye wastewater rectifier (NH-WTR200-300-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-300-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr200-300-2.html
+- title（57）：NH-WTR200-300-2 60 kW 200 V / 300 A Water Treatment & ESP
+- description（156）：NH-WTR200-300-2 60 kW 200 V / 300 A Water Treatment & ESP: 60 kW, 200 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 kW 200 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR200-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-300-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1446；图片：6
+
+## /products/water-treatment/nh-wtr24-500-39.html
+- title（51）：NH-WTR24-500-39 24 V 500 A dye wastewater rectifier
+- description（155）：NH-WTR24-500-39 24 V 500 A dye wastewater rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A dye wastewater rectifier (NH-WTR24-500-39)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-39.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr24-300-2.html
+- title（56）：NH-WTR24-300-2 7.2 kW 24 V / 300 A Water Treatment & ESP
+- description（155）：NH-WTR24-300-2 7.2 kW 24 V / 300 A Water Treatment & ESP: 7.2 kW, 24 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.2 kW 24 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR24-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-300-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/water-treatment/nh-wtr200-100-28.html
+- title（54）：NH-WTR200-100-28 200 V 100 A electrodialysis rectifier
+- description（153）：NH-WTR200-100-28 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-11.html
+- title（56）：NH-WTR12-1000-11 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-11 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr36-1000-2.html
+- title（48）：NH-WTR36-1000-2 36 V 1000 A wastewater rectifier
+- description（153）：NH-WTR36-1000-2 36 V 1000 A wastewater rectifier: 36.0 kW, 36.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 1000 A wastewater rectifier (NH-WTR36-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/water-treatment/nh-wtr80-100-3.html
+- title（54）：NH-WTR80-100-3 8 kW 80 V / 100 A Water Treatment & ESP
+- description（151）：NH-WTR80-100-3 8 kW 80 V / 100 A Water Treatment & ESP: 8 kW, 80 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：8 kW 80 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR80-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr100-100-4.html
+- title（48）：NH-WTR100-100-4 100 V 100 A wastewater rectifier
+- description（153）：NH-WTR100-100-4 100 V 100 A wastewater rectifier: 10.0 kW, 100.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 100 A wastewater rectifier (NH-WTR100-100-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-100-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr200-300-8.html
+- title（52）：NH-WTR200-300-8 200 V 300 A dye wastewater rectifier
+- description（157）：NH-WTR200-300-8 200 V 300 A dye wastewater rectifier: 60.0 kW, 200.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 V 300 A dye wastewater rectifier (NH-WTR200-300-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-300-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/water-treatment/nh-wtr150-100-2.html
+- title（57）：NH-WTR150-100-2 15 kW 150 V / 100 A Water Treatment & ESP
+- description（156）：NH-WTR150-100-2 15 kW 150 V / 100 A Water Treatment & ESP: 15 kW, 150 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 kW 150 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR150-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/water-treatment/nh-wtr200-2000-2.html
+- title（60）：NH-WTR200-2000-2 400 kW 200 V / 2000 A Water Treatment & ESP
+- description（153）：NH-WTR200-2000-2 400 kW 200 V / 2000 A Water Treatment & ESP: 400 kW, 200 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：400 kW 200 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR200-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1456；图片：6
+
+## /products/water-treatment/nh-wtr60-1000ma.html
+- title（56）：NH-WTR60-1000mA 0.06 kW 60 V / 1 A Water Treatment & ESP
+- description（154）：NH-WTR60-1000mA 0.06 kW 60 V / 1 A Water Treatment & ESP: 0.06 kW, 60 V, 1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.06 kW 60 V / 1 A Water Treatment & ESP Rectifiers (NH-WTR60-1000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/water-treatment/nh-wtr48-200-22.html
+- title（55）：NH-WTR48-200-22 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-22 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr36-1500-4.html
+- title（56）：NH-WTR36-1500-4 36 V 1500 A electrocoagulation rectifier
+- description（153）：NH-WTR36-1500-4 36 V 1500 A electrocoagulation rectifier: 54.0 kW, 36.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：36 V 1500 A electrocoagulation rectifier (NH-WTR36-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/water-treatment/nh-wtr36-15000-2.html
+- title（52）：NH-WTR36-15000-2 36 V 15000 A hypochlorite rectifier
+- description（151）：NH-WTR36-15000-2 36 V 15000 A hypochlorite rectifier: 540.0 kW, 36.0 V, 15000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：36 V 15000 A hypochlorite rectifier (NH-WTR36-15000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-15000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr150-1000-2.html
+- title（60）：NH-WTR150-1000-2 150 kW 150 V / 1000 A Water Treatment & ESP
+- description（153）：NH-WTR150-1000-2 150 kW 150 V / 1000 A Water Treatment & ESP: 150 kW, 150 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：150 kW 150 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR150-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1452；图片：6
+
+## /products/water-treatment/nh-wtr80-2a-2.html
+- title（36）：NH-WTR80-2A-2 80 V 2 A ESP rectifier
+- description（138）：NH-WTR80-2A-2 80 V 2 A ESP rectifier: 0.16 kW, 80.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 2 A ESP rectifier (NH-WTR80-2A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/water-treatment/nh-wtr60-10-3.html
+- title（54）：NH-WTR60-10-3 0.6 kW 60 V / 10 A Water Treatment & ESP
+- description（152）：NH-WTR60-10-3 0.6 kW 60 V / 10 A Water Treatment & ESP: 0.6 kW, 60 V, 10 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.6 kW 60 V / 10 A Water Treatment & ESP Rectifiers (NH-WTR60-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/water-treatment/nh-wtr36-300-9.html
+- title（54）：NH-WTR36-300-9 36 V 300 A electrocoagulation rectifier
+- description（154）：NH-WTR36-300-9 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/water-treatment/nh-wtr36-300-20.html
+- title（55）：NH-WTR36-300-20 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-20 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1436；图片：6
+
+## /products/water-treatment/nh-wtr250-80-23.html
+- title（52）：NH-WTR250-80-23 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-23 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1395；图片：6
+
+## /products/water-treatment/nh-wtr600-0p5a.html
+- title（44）：NH-WTR600-0.5A 600 V 0.5 A wet ESP rectifier
+- description（146）：NH-WTR600-0.5A 600 V 0.5 A wet ESP rectifier: 0.3 kW, 600.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 0.5 A wet ESP rectifier (NH-WTR600-0.5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-0p5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr24-800-35.html
+- title（52）：NH-WTR24-800-35 24 V 800 A electrodialysis rectifier
+- description（156）：NH-WTR24-800-35 24 V 800 A electrodialysis rectifier: 19.2 kW, 24.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electrodialysis rectifier (NH-WTR24-800-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-35.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-21.html
+- title（56）：NH-WTR12-1000-21 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-21 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1432；图片：6
+
+## /products/water-treatment/nh-wtr150-50-2.html
+- title（39）：NH-WTR150-50-2 150 V 50 A ESP rectifier
+- description（142）：NH-WTR150-50-2 150 V 50 A ESP rectifier: 7.5 kW, 150.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 50 A ESP rectifier (NH-WTR150-50-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-50-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
+## /products/water-treatment/nh-wtr60-10000.html
+- title（49）：NH-WTR60-10000 60 V 10000 A ozone cells rectifier
+- description（156）：NH-WTR60-10000 60 V 10000 A ozone cells rectifier: 600.0 kW, 60.0 V, 10000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 10000 A ozone cells rectifier (NH-WTR60-10000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-10000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/water-treatment/nh-wtr100-300-2.html
+- title（56）：NH-WTR100-300-2 100 V 300 A electrocoagulation rectifier
+- description（153）：NH-WTR100-300-2 100 V 300 A electrocoagulation rectifier: 30.0 kW, 100.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100 V 300 A electrocoagulation rectifier (NH-WTR100-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-300-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1433；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-11.html
+- title（51）：NH-WTR12-2000-11 12 V 2000 A hypochlorite rectifier
+- description（150）：NH-WTR12-2000-11 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr60-200-4.html
+- title（54）：NH-WTR60-200-4 60 V 200 A electrocoagulation rectifier
+- description（158）：NH-WTR60-200-4 60 V 200 A electrocoagulation rectifier: 12.0 kW, 60.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 200 A electrocoagulation rectifier (NH-WTR60-200-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-200-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr48-200-24.html
+- title（55）：NH-WTR48-200-24 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-24 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-24)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr24-800-34.html
+- title（47）：NH-WTR24-800-34 24 V 800 A wastewater rectifier
+- description（151）：NH-WTR24-800-34 24 V 800 A wastewater rectifier: 19.2 kW, 24.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A wastewater rectifier (NH-WTR24-800-34)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-34.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/water-treatment/nh-wtr48-200-19.html
+- title（55）：NH-WTR48-200-19 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-19 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/water-treatment/nh-wtr200-2000-11.html
+- title（54）：NH-WTR200-2000-11 200 V 2000 A cooling water rectifier
+- description（153）：NH-WTR200-2000-11 200 V 2000 A cooling water rectifier: 400.0 kW, 200.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 2000 A cooling water rectifier (NH-WTR200-2000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr150-500-5.html
+- title（49）：NH-WTR150-500-5 150 V 500 A ozone cells rectifier
+- description（154）：NH-WTR150-500-5 150 V 500 A ozone cells rectifier: 75.0 kW, 150.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 500 A ozone cells rectifier (NH-WTR150-500-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-500-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1424；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-4.html
+- title（57）：NH-WTR24-2000-4 48 kW 24 V / 2000 A Water Treatment & ESP
+- description（156）：NH-WTR24-2000-4 48 kW 24 V / 2000 A Water Treatment & ESP: 48 kW, 24 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 24 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR24-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1476；图片：6
+
+## /products/water-treatment/nh-wtr36-2000.html
+- title（55）：NH-WTR36-2000 72 kW 36 V / 2000 A Water Treatment & ESP
+- description（154）：NH-WTR36-2000 72 kW 36 V / 2000 A Water Treatment & ESP: 72 kW, 36 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 kW 36 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR36-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1445；图片：6
+
+## /products/water-treatment/nh-wtr24-5000-2.html
+- title（50）：NH-WTR24-5000-2 24 V 5000 A hypochlorite rectifier
+- description（156）：NH-WTR24-5000-2 24 V 5000 A hypochlorite rectifier: 120.0 kW, 24.0 V, 5000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 5000 A hypochlorite rectifier (NH-WTR24-5000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-5000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1443；图片：6
+
+## /products/water-treatment/nh-wtr100-3a.html
+- title（40）：NH-WTR100-3A 100 V 3 A wet ESP rectifier
+- description（142）：NH-WTR100-3A 100 V 3 A wet ESP rectifier: 0.3 kW, 100.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 3 A wet ESP rectifier (NH-WTR100-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr72-3a.html
+- title（34）：NH-WTR72-3A 72 V 3 A ESP rectifier
+- description（136）：NH-WTR72-3A 72 V 3 A ESP rectifier: 0.22 kW, 72.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 V 3 A ESP rectifier (NH-WTR72-3A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/water-treatment/nh-wtr60-200-2.html
+- title（55）：NH-WTR60-200-2 12 kW 60 V / 200 A Water Treatment & ESP
+- description（153）：NH-WTR60-200-2 12 kW 60 V / 200 A Water Treatment & ESP: 12 kW, 60 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 kW 60 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR60-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1467；图片：6
+
+## /products/water-treatment/nh-wtr200-100.html
+- title（55）：NH-WTR200-100 20 kW 200 V / 100 A Water Treatment & ESP
+- description（154）：NH-WTR200-100 20 kW 200 V / 100 A Water Treatment & ESP: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：20 kW 200 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR200-100)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/water-treatment/nh-wtr60-100-3.html
+- title（54）：NH-WTR60-100-3 6 kW 60 V / 100 A Water Treatment & ESP
+- description（151）：NH-WTR60-100-3 6 kW 60 V / 100 A Water Treatment & ESP: 6 kW, 60 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：6 kW 60 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR60-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr24-300-8.html
+- title（49）：NH-WTR24-300-8 24 V 300 A cooling water rectifier
+- description（152）：NH-WTR24-300-8 24 V 300 A cooling water rectifier: 7.2 kW, 24.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 300 A cooling water rectifier (NH-WTR24-300-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-300-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-28.html
+- title（51）：NH-WTR15-1500-28 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-28 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr36-20000.html
+- title（49）：NH-WTR36-20000 36 V 20000 A ozone cells rectifier
+- description（156）：NH-WTR36-20000 36 V 20000 A ozone cells rectifier: 720.0 kW, 36.0 V, 20000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 20000 A ozone cells rectifier (NH-WTR36-20000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-20000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/water-treatment/nh-wtr60-2a.html
+- title（34）：NH-WTR60-2A 60 V 2 A ESP rectifier
+- description（136）：NH-WTR60-2A 60 V 2 A ESP rectifier: 0.12 kW, 60.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：60 V 2 A ESP rectifier (NH-WTR60-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/water-treatment/nh-wtr200-1000-2.html
+- title（54）：NH-WTR200-1000-2 200 V 1000 A dye wastewater rectifier
+- description（153）：NH-WTR200-1000-2 200 V 1000 A dye wastewater rectifier: 200.0 kW, 200.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 1000 A dye wastewater rectifier (NH-WTR200-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-26.html
+- title（56）：NH-WTR12-1000-26 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-26 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/water-treatment/nh-wtr24-100-3.html
+- title（50）：NH-WTR24-100-3 24 V 100 A dye wastewater rectifier
+- description（153）：NH-WTR24-100-3 24 V 100 A dye wastewater rectifier: 2.4 kW, 24.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 100 A dye wastewater rectifier (NH-WTR24-100-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-100-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/water-treatment/nh-wtr120-5000ma.html
+- title（57）：NH-WTR120-5000mA 0.6 kW 120 V / 5 A Water Treatment & ESP
+- description（155）：NH-WTR120-5000mA 0.6 kW 120 V / 5 A Water Treatment & ESP: 0.6 kW, 120 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.6 kW 120 V / 5 A Water Treatment & ESP Rectifiers (NH-WTR120-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr120-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1451；图片：6
+
+## /products/water-treatment/nh-wtr150-2000-6.html
+- title（58）：NH-WTR150-2000-6 150 V 2000 A electrocoagulation rectifier
+- description（153）：NH-WTR150-2000-6 150 V 2000 A electrocoagulation rectifier: 300.0 kW, 150.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：150 V 2000 A electrocoagulation rectifier (NH-WTR150-2000-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-2000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr80-800.html
+- title（53）：NH-WTR80-800 64 kW 80 V / 800 A Water Treatment & ESP
+- description（154）：NH-WTR80-800 64 kW 80 V / 800 A Water Treatment & ESP Rectifiers: 64 kW, 80 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：64 kW 80 V / 800 A Water Treatment & ESP Rectifiers (NH-WTR80-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/water-treatment/nh-wtr36-300-19.html
+- title（55）：NH-WTR36-300-19 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-19 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/nh-wtr24-500-25.html
+- title（55）：NH-WTR24-500-25 24 V 500 A electrocoagulation rectifier
+- description（153）：NH-WTR24-500-25 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-25)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-2.html
+- title（57）：NH-WTR24-2000-2 48 kW 24 V / 2000 A Water Treatment & ESP
+- description（156）：NH-WTR24-2000-2 48 kW 24 V / 2000 A Water Treatment & ESP: 48 kW, 24 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 24 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR24-2000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-20.html
+- title（51）：NH-WTR15-1500-20 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-20 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr300-800.html
+- title（56）：NH-WTR300-800 240 kW 300 V / 800 A Water Treatment & ESP
+- description（156）：NH-WTR300-800 240 kW 300 V / 800 A Water Treatment & ESP: 240 kW, 300 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：240 kW 300 V / 800 A Water Treatment & ESP Rectifiers (NH-WTR300-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+## /products/water-treatment/nh-wtr600-5a-2.html
+- title（38）：NH-WTR600-5A-2 600 V 5 A ESP rectifier
+- description（140）：NH-WTR600-5A-2 600 V 5 A ESP rectifier: 3.0 kW, 600.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 5 A ESP rectifier (NH-WTR600-5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-2.html
+- title（50）：NH-WTR15-1500-2 15 V 1500 A hypochlorite rectifier
+- description（151）：NH-WTR15-1500-2 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/water-treatment/nh-wtr100-10-3.html
+- title（39）：NH-WTR100-10-3 100 V 10 A ESP rectifier
+- description（142）：NH-WTR100-10-3 100 V 10 A ESP rectifier: 1.0 kW, 100.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 10 A ESP rectifier (NH-WTR100-10-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-10-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1381；图片：6
+
+## /products/water-treatment/page-13.html
+- title（55）：Water Treatment & ESP Rectifiers — p.13 | Nenghua Power
+- description（158）：Page 13. Supply for electrocoagulation, electrodialysis, desalination, dyeing wastewater and electrostatic precipitators, corrosion-resistant with wide contro
+- h1：Water Treatment & ESP Rectifiers - page 13
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/page-13.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1734；图片：51
+
+## /products/water-treatment/nh-wtr200-2000-10.html
+- title（54）：NH-WTR200-2000-10 200 V 2000 A cooling water rectifier
+- description（153）：NH-WTR200-2000-10 200 V 2000 A cooling water rectifier: 400.0 kW, 200.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：200 V 2000 A cooling water rectifier (NH-WTR200-2000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-2000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1440；图片：6
+
+## /products/water-treatment/nh-wtr500-20.html
+- title（53）：NH-WTR500-20 10 kW 500 V / 20 A Water Treatment & ESP
+- description（154）：NH-WTR500-20 10 kW 500 V / 20 A Water Treatment & ESP Rectifiers: 10 kW, 500 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 500 V / 20 A Water Treatment & ESP Rectifiers (NH-WTR500-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr500-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr100-800-6.html
+- title（53）：NH-WTR100-800-6 100 V 800 A electrodialysis rectifier
+- description（158）：NH-WTR100-800-6 100 V 800 A electrodialysis rectifier: 80.0 kW, 100.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：100 V 800 A electrodialysis rectifier (NH-WTR100-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-800-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr12-2000-13.html
+- title（51）：NH-WTR12-2000-13 12 V 2000 A hypochlorite rectifier
+- description（150）：NH-WTR12-2000-13 12 V 2000 A hypochlorite rectifier: 24 kW, 12 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 2000 A hypochlorite rectifier (NH-WTR12-2000-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-2000-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-26.html
+- title（51）：NH-WTR15-1500-26 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-26 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-26)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-26.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/water-treatment/nh-wtr300-20.html
+- title（52）：NH-WTR300-20 6 kW 300 V / 20 A Water Treatment & ESP
+- description（152）：NH-WTR300-20 6 kW 300 V / 20 A Water Treatment & ESP Rectifiers: 6 kW, 300 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：6 kW 300 V / 20 A Water Treatment & ESP Rectifiers (NH-WTR300-20)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-20.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/water-treatment/nh-wtr100-20-2.html
+- title（54）：NH-WTR100-20-2 2 kW 100 V / 20 A Water Treatment & ESP
+- description（151）：NH-WTR100-20-2 2 kW 100 V / 20 A Water Treatment & ESP: 2 kW, 100 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：2 kW 100 V / 20 A Water Treatment & ESP Rectifiers (NH-WTR100-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-14.html
+- title（57）：NH-WTR24-2000-14 24 V 2000 A electrocoagulation rectifier
+- description（154）：NH-WTR24-2000-14 24 V 2000 A electrocoagulation rectifier: 48.0 kW, 24.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：24 V 2000 A electrocoagulation rectifier (NH-WTR24-2000-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1427；图片：6
+
+## /products/water-treatment/nh-wtr12-1000-32.html
+- title（56）：NH-WTR12-1000-32 12 V 1000 A electro-oxidation rectifier
+- description（155）：NH-WTR12-1000-32 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000-32)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000-32.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/water-treatment/nh-wtr100-2000ma.html
+- title（57）：NH-WTR100-2000mA 0.2 kW 100 V / 2 A Water Treatment & ESP
+- description（155）：NH-WTR100-2000mA 0.2 kW 100 V / 2 A Water Treatment & ESP: 0.2 kW, 100 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：0.2 kW 100 V / 2 A Water Treatment & ESP Rectifiers (NH-WTR100-2000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-2000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1472；图片：6
+
+## /products/water-treatment/nh-wtr24-2000-10.html
+- title（51）：NH-WTR24-2000-10 24 V 2000 A hypochlorite rectifier
+- description（156）：NH-WTR24-2000-10 24 V 2000 A hypochlorite rectifier: 48.0 kW, 24.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 2000 A hypochlorite rectifier (NH-WTR24-2000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/water-treatment/nh-wtr80-300-2.html
+- title（51）：NH-WTR80-300-2 80 V 300 A electrodialysis rectifier
+- description（155）：NH-WTR80-300-2 80 V 300 A electrodialysis rectifier: 24.0 kW, 80.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 300 A electrodialysis rectifier (NH-WTR80-300-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-300-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/page-17.html
+- title（55）：Water Treatment & ESP Rectifiers — p.17 | Nenghua Power
+- description（158）：Page 17. Supply for electrocoagulation, electrodialysis, desalination, dyeing wastewater and electrostatic precipitators, corrosion-resistant with wide contro
+- h1：Water Treatment & ESP Rectifiers - page 17
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/page-17.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1733；图片：51
+
+## /products/water-treatment/nh-wtr15-1500-10.html
+- title（51）：NH-WTR15-1500-10 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-10 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr80-1000-5.html
+- title（50）：NH-WTR80-1000-5 80 V 1000 A desalination rectifier
+- description（155）：NH-WTR80-1000-5 80 V 1000 A desalination rectifier: 80.0 kW, 80.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 1000 A desalination rectifier (NH-WTR80-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/water-treatment/nh-wtr48-100-2.html
+- title（56）：NH-WTR48-100-2 4.8 kW 48 V / 100 A Water Treatment & ESP
+- description（155）：NH-WTR48-100-2 4.8 kW 48 V / 100 A Water Treatment & ESP: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.8 kW 48 V / 100 A Water Treatment & ESP Rectifiers (NH-WTR48-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/water-treatment/nh-wtr12-1000.html
+- title（53）：NH-WTR12-1000 12 V 1000 A electro-oxidation rectifier
+- description（152）：NH-WTR12-1000 12 V 1000 A electro-oxidation rectifier: 12 kW, 12 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：12 V 1000 A electro-oxidation rectifier (NH-WTR12-1000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr12-1000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr300-5000ma.html
+- title（57）：NH-WTR300-5000mA 1.5 kW 300 V / 5 A Water Treatment & ESP
+- description（155）：NH-WTR300-5000mA 1.5 kW 300 V / 5 A Water Treatment & ESP: 1.5 kW, 300 V, 5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1.5 kW 300 V / 5 A Water Treatment & ESP Rectifiers (NH-WTR300-5000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-5000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1438；图片：6
+
+## /products/water-treatment/nh-wtr48-1000-7.html
+- title（52）：NH-WTR48-1000-7 48 V 1000 A dye wastewater rectifier
+- description（157）：NH-WTR48-1000-7 48 V 1000 A dye wastewater rectifier: 48.0 kW, 48.0 V, 1000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 1000 A dye wastewater rectifier (NH-WTR48-1000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-14.html
+- title（51）：NH-WTR15-1500-14 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-14 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-14)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-14.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1413；图片：6
+
+## /products/water-treatment/nh-wtr15-1500-23.html
+- title（51）：NH-WTR15-1500-23 15 V 1500 A hypochlorite rectifier
+- description（152）：NH-WTR15-1500-23 15 V 1500 A hypochlorite rectifier: 22.5 kW, 15 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：15 V 1500 A hypochlorite rectifier (NH-WTR15-1500-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr15-1500-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/water-treatment/nh-wtr72-2a.html
+- title（38）：NH-WTR72-2A 72 V 2 A wet ESP rectifier
+- description（140）：NH-WTR72-2A 72 V 2 A wet ESP rectifier: 0.14 kW, 72.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 V 2 A wet ESP rectifier (NH-WTR72-2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr24-800-15.html
+- title（54）：NH-WTR24-800-15 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-15 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr72-5a.html
+- title（38）：NH-WTR72-5A 72 V 5 A wet ESP rectifier
+- description（140）：NH-WTR72-5A 72 V 5 A wet ESP rectifier: 0.36 kW, 72.0 V, 5.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 V 5 A wet ESP rectifier (NH-WTR72-5A)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-5a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/water-treatment/nh-wtr300-1500-4.html
+- title（50）：NH-WTR300-1500-4 300 V 1500 A wastewater rectifier
+- description（157）：NH-WTR300-1500-4 300 V 1500 A wastewater rectifier: 450.0 kW, 300.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：300 V 1500 A wastewater rectifier (NH-WTR300-1500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr300-1500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/water-treatment/nh-wtr24-300-5.html
+- title（56）：NH-WTR24-300-5 7.2 kW 24 V / 300 A Water Treatment & ESP
+- description（155）：NH-WTR24-300-5 7.2 kW 24 V / 300 A Water Treatment & ESP: 7.2 kW, 24 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.2 kW 24 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR24-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/water-treatment/nh-wtr24-800-10.html
+- title（54）：NH-WTR24-800-10 24 V 800 A electro-oxidation rectifier
+- description（154）：NH-WTR24-800-10 24 V 800 A electro-oxidation rectifier: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A electro-oxidation rectifier (NH-WTR24-800-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/water-treatment/nh-wtr24-500-35.html
+- title（47）：NH-WTR24-500-35 24 V 500 A wastewater rectifier
+- description（151）：NH-WTR24-500-35 24 V 500 A wastewater rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A wastewater rectifier (NH-WTR24-500-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-35.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/water-treatment/nh-wtr80-15000.html
+- title（50）：NH-WTR80-15000 80 V 15000 A hypochlorite rectifier
+- description（158）：NH-WTR80-15000 80 V 15000 A hypochlorite rectifier: 1200.0 kW, 80.0 V, 15000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 15000 A hypochlorite rectifier (NH-WTR80-15000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/nh-wtr250-80-22.html
+- title（52）：NH-WTR250-80-22 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-22 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/water-treatment/nh-wtr24-800-38.html
+- title（49）：NH-WTR24-800-38 24 V 800 A desalination rectifier
+- description（153）：NH-WTR24-800-38 24 V 800 A desalination rectifier: 19.2 kW, 24.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A desalination rectifier (NH-WTR24-800-38)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-38.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr72-20-2.html
+- title（41）：NH-WTR72-20-2 72 V 20 A wet ESP rectifier
+- description（144）：NH-WTR72-20-2 72 V 20 A wet ESP rectifier: 1.44 kW, 72.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 V 20 A wet ESP rectifier (NH-WTR72-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr60-300.html
+- title（53）：NH-WTR60-300 18 kW 60 V / 300 A Water Treatment & ESP
+- description（154）：NH-WTR60-300 18 kW 60 V / 300 A Water Treatment & ESP Rectifiers: 18 kW, 60 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：18 kW 60 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR60-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/water-treatment/nh-wtr36-300-21.html
+- title（55）：NH-WTR36-300-21 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-21 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr48-2000.html
+- title（55）：NH-WTR48-2000 96 kW 48 V / 2000 A Water Treatment & ESP
+- description（154）：NH-WTR48-2000 96 kW 48 V / 2000 A Water Treatment & ESP: 96 kW, 48 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：96 kW 48 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR48-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/water-treatment/nh-wtr48-200-28.html
+- title（55）：NH-WTR48-200-28 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-28 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/water-treatment/nh-wtr48-1000-2.html
+- title（57）：NH-WTR48-1000-2 48 kW 48 V / 1000 A Water Treatment & ESP
+- description（156）：NH-WTR48-1000-2 48 kW 48 V / 1000 A Water Treatment & ESP: 48 kW, 48 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 48 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR48-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr150-8000.html
+- title（49）：NH-WTR150-8000 150 V 8000 A ozone cells rectifier
+- description（157）：NH-WTR150-8000 150 V 8000 A ozone cells rectifier: 1200.0 kW, 150.0 V, 8000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 8000 A ozone cells rectifier (NH-WTR150-8000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-8000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
+
+Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26
