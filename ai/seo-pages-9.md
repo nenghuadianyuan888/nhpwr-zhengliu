@@ -61,7 +61,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：798；图片：3
+- 词数：802；图片：3
 
 ## /news/case/case-anodizing-6031-4125.html
 - title（32）：24V1500A电解整流电源 阳极氧化生产设备配套 - 整流电源
@@ -601,7 +601,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-42.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：903；图片：3
+- 词数：906；图片：3
 
 ## /news/case/case-plating-0648-4799.html
 - title（49）：五金电镀卫浴件挂镀镍铬（新建产线首调）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
@@ -2491,7 +2491,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-34.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：815；图片：3
+- 词数：820；图片：3
 
 ## /news/case/case-cu-6180-7271.html
 - title（25）：6V5000A电镀整流电源 电解专用 - 整流电源
@@ -3247,7 +3247,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-35.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：981；图片：3
+- 词数：982；图片：3
 
 ## /news/case/case-chlor-0029-7399.html
 - title（39）：氯碱电解氯碱扩产改造单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
@@ -3400,7 +3400,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-33.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：823；图片：3
+- 词数：827；图片：3
 
 ## /news/case/case-h2-6260-8509.html
 - title（26）：36V5000A电镀整流电源 制氢专用 - 整流电源
@@ -3751,7 +3751,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-14.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：771；图片：3
+- 词数：775；图片：3
 
 ## /news/case/case-battery-6611-4396.html
 - title（29）：高压整流电源 800V 20A 电缆配套电源 - 整流电源
@@ -4156,7 +4156,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：823；图片：3
+- 词数：828；图片：3
 
 ## /news/case/case-cu-6937-6400.html
 - title（25）：380V20A直流整流电源 电解专用 - 整流电源
@@ -4201,7 +4201,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-26.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：772；图片：3
+- 词数：776；图片：3
 
 ## /news/case/case-battery-4112-2557.html
 - title（29）：110V200A高频开关整流电源 直流屏专用 - 整流电源

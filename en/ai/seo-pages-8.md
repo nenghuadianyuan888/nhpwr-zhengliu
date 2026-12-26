@@ -1510,7 +1510,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-30.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1634；图片：3
+- 词数：1615；图片：3
 
 ## /news/case/case-plating-3087-4622.html
 - title（52）：1000 A 12 V SCR phase-control for metal stripping #3
@@ -1744,7 +1744,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1603；图片：3
+- 词数：1623；图片：3
 
 ## /news/case/case-plating-4919-7942.html
 - title（53）：60 V 5,000 A water-cooled rectifier for metal surface
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1619；图片：3
+- 词数：1616；图片：3
 
 ## /news/case/case-plating-3257-560.html
 - title（61）：5000 A 12 V SCR phase-control for hard chrome: retrofit notes
@@ -2671,7 +2671,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1634；图片：3
+- 词数：1617；图片：3
 
 ## /news/case/case-battery-5402-5650.html
 - title（46）：24 V 300 A modular rectifier for cable testing
@@ -3625,7 +3625,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1623；图片：3
+- 词数：1617；图片：3
 
 ## /news/case/case-alu-0726-426.html
 - title（61）：Al smelting: 400 kA large prebake cells 12-pulse (shock load)
@@ -3715,7 +3715,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1599；图片：3
+- 词数：1587；图片：3
 
 ## /news/case/case-battery-2691-7666.html
 - title（53）：400 A 250 V high-frequency switching for e-coat lines
@@ -3787,7 +3787,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-19.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1581；图片：3
+- 词数：1582；图片：3
 
 ## /news/case/case-h2-0884-7693.html
 - title（62）：H2 electrolysis: industrial by-product 12-pulse(energy saving)
@@ -4048,7 +4048,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1616；图片：3
+- 词数：1618；图片：3
 
 ## /news/case/case-h2-0041-3862.html
 - title（55）：H2 electrolysis: on-site hydrogen at refuelling 6-pulse

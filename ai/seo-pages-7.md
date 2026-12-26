@@ -43,7 +43,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-20.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：825；图片：3
+- 词数：836；图片：3
 
 ## /news/case/case-battery-6849-4863.html
 - title（29）：60V150A直流整流电源 光伏生产设备配套 - 整流电源
@@ -1456,7 +1456,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：801；图片：3
+- 词数：798；图片：3
 
 ## /news/case/case-battery-5444-9602.html
 - title（30）：48V200A模块化整流电源 机床生产设备配套 - 整流电源
@@ -1519,7 +1519,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：761；图片：3
+- 词数：758；图片：3
 
 ## /news/case/case-ec-2898-3493.html
 - title（39）：电絮凝废水处理扩产配套：36V/300A 模块化直流电源配置建议 - 整流电源
@@ -2041,7 +2041,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-41.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：943；图片：3
+- 词数：940；图片：3
 
 ## /news/case/case-cu-0619-4887.html
 - title（42）：电解铜锌电积锌电积车间（新建产线首调）节能替换：3 MW 整流电源配置 - 整流电源
@@ -2437,7 +2437,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-32.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：863；图片：3
+- 词数：847；图片：3
 
 ## /news/case/case-pcb-0180-307.html
 - title（51）：PCB 电镀铜通孔板电镀铜（老整流柜改造）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：894；图片：3
+- 词数：886；图片：3
 
 ## /news/case/case-battery-2591-5248.html
 - title（37）：电池包测试扩产配套：300V/200A 可控硅整流柜配置建议 - 整流电源

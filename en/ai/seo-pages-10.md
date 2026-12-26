@@ -691,7 +691,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-27.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1619；图片：3
+- 词数：1634；图片：3
 
 ## /news/case/case-ec-0453-8410.html
 - title（62）：electrocoagulation: oily wastewater, 150 kW 6-pulse(acid mist)
@@ -1771,7 +1771,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-36.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2030；图片：3
+- 词数：2047；图片：3
 
 ## /news/case/case-ec-0932-1695.html
 - title（59）：electrocoagulation: oily wastewater 12-pulse(energy saving)
@@ -2194,7 +2194,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1614；图片：3
+- 词数：1597；图片：3
 
 ## /news/case/case-plating-0177-1459.html
 - title（61）：plating: fastener barrel plating, 35 kW new 6-pulse(retrofit)
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-17.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1657；图片：3
+- 词数：1682；图片：3
 
 ## /news/case/case-foil-0238-7264.html
 - title（62）：copper foil: carrier and blackened foil, 97 12-pulse(retrofit)
@@ -2941,7 +2941,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-29.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1629；图片：3
+- 词数：1643；图片：3
 
 ## /news/case/case-plating-5156-771.html
 - title（60）：380 V 500 A air-cooled rectifier for metal surface finishing
@@ -3679,7 +3679,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-31.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1579；图片：3
+- 词数：1598；图片：3
 
 ## /news/case/case-plating-0297-2645.html
 - title（60）：plating: fastener barrel plating, 107 kW 6-pulse(multi-tank)

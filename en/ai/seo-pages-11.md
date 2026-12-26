@@ -709,7 +709,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1681；图片：3
+- 词数：1669；图片：3
 
 ## /news/case/case-plating-0537-7669.html
 - title（59）：plating: fastener barrel plating, 110 kW 6-pulse(24/7 duty)
@@ -1069,7 +1069,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1631；图片：3
+- 词数：1617；图片：3
 
 ## /news/case/page-45.html
 - title（43）：Application Cases - page 45 - Nenghua Power
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-24.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1612；图片：3
+- 词数：1629；图片：3
 
 ## /news/case/case-plating-2193-2420.html
 - title（53）：2000 A 18 V IGBT water-cooled for plastics plating #4
@@ -2140,7 +2140,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1647；图片：3
+- 词数：1625；图片：3
 
 ## /news/case/case-alu-0006-4105.html
 - title（55）：Al smelting: 400 kA large prebake cells, 29 MW 12-pulse
@@ -2203,7 +2203,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-11.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1546；图片：3
+- 词数：1560；图片：3
 
 ## /news/case/case-plating-5895-4616.html
 - title（55）：72 V 500 A pulsed rectifier for metal surface finishing
@@ -2329,7 +2329,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1561；图片：3
+- 词数：1584；图片：3
 
 ## /news/case/case-battery-6548-3710.html
 - title（48）：380 V 30 A battery charger for electric vehicles
@@ -2500,7 +2500,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-21.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1616；图片：3
+- 词数：1593；图片：3
 
 ## /news/case/case-cu-0494-9843.html
 - title（61）：Cu/Zn electrowinning: copper tankhouse, 9 12-pulse(24/7 duty)
@@ -3220,7 +3220,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1585；图片：3
+- 词数：1586；图片：3
 
 ## /news/case/case-battery-3419-200.html
 - title（61）：100 A 220 V high-frequency switching for station DC panels #2

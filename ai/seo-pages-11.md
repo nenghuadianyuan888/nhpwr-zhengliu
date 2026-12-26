@@ -799,7 +799,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：833；图片：3
+- 词数：825；图片：3
 
 ## /news/case/case-ec-2891-2579.html
 - title（36）：脉冲整流柜护航电絮凝废水处理：36V/300A稳定输出方案 - 整流电源
@@ -1186,7 +1186,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：774；图片：3
+- 词数：767；图片：3
 
 ## /news/case/page-45.html
 - title（26）：应用案例（2345 篇） - 第45页 - 能华机电
@@ -1393,7 +1393,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-24.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：802；图片：3
+- 词数：809；图片：3
 
 ## /news/case/case-battery-6751-3350.html
 - title（32）：高压整流电源 2000V 30A 静电除尘配套电源 - 整流电源
@@ -2221,7 +2221,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：824；图片：3
+- 词数：813；图片：3
 
 ## /news/case/case-anodizing-4917-5972.html
 - title（32）：水冷整流电源 60V 3000A 阳极氧化配套电源 - 整流电源
@@ -2356,7 +2356,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-11.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：775；图片：3
+- 词数：781；图片：3
 
 ## /news/case/case-pcb-0780-686.html
 - title（49）：通孔板电镀铜（大电流短时冲击）整线改造的电源选型——PCB 电镀铜 52 kW 算例 - 整流电源
@@ -2527,7 +2527,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：782；图片：3
+- 词数：793；图片：3
 
 ## /news/case/case-cu-3116-9784.html
 - title（37）：电解铜产线直流电源改造：200V/10000A配置与节能思路 - 整流电源
@@ -2644,7 +2644,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-21.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：796；图片：3
+- 词数：785；图片：3
 
 ## /news/case/case-plating-2101-6471.html
 - title（37）：五金电镀扩产配套：15V/2000A 高频开关整流器配置建议 - 整流电源
@@ -3256,7 +3256,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：777；图片：3
+- 词数：775；图片：3
 
 ## /news/case/case-anodizing-0197-5916.html
 - title（43）：铝型材阳极氧化硬质氧化（老整流柜改造）单槽新增：67 kW 整流电源配置 - 整流电源

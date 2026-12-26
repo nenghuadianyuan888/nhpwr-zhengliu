@@ -1447,7 +1447,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-27.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：793；图片：3
+- 词数：795；图片：3
 
 ## /news/case/case-battery-6577-8663.html
 - title（30）：600V30A高压整流电源 电容器生产设备配套 - 整流电源
@@ -2410,7 +2410,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-36.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：944；图片：3
+- 词数：950；图片：3
 
 ## /news/case/case-cu-6768-6052.html
 - title（28）：12V50A直流整流电源 电解生产设备配套 - 整流电源
@@ -2824,7 +2824,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：777；图片：3
+- 词数：770；图片：3
 
 ## /news/case/case-battery-5632-2441.html
 - title（30）：稳压整流电源 48V 150A 电容器配套电源 - 整流电源
@@ -3049,7 +3049,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-17.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：819；图片：3
+- 词数：835；图片：3
 
 ## /news/case/case-chlor-0387-2802.html
 - title（45）：离子膜烧碱装置（高湿酸雾车间）节能替换的电源选型——氯碱电解 5 MW 算例 - 整流电源
@@ -3373,7 +3373,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-29.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：787；图片：3
+- 词数：794；图片：3
 
 ## /news/case/case-pcb-0188-4925.html
 - title（47）：PCB 电镀铜柔性板卷对卷镀铜（老整流柜改造）整线改造：47 kW 整流电源配置 - 整流电源
@@ -4093,7 +4093,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-31.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：764；图片：3
+- 词数：771；图片：3
 
 ## /news/case/case-h2-0638-2034.html
 - title（42）：水电解制氢绿氢示范项目（新建产线首调）产能爬坡：2 MW 整流电源配置 - 整流电源

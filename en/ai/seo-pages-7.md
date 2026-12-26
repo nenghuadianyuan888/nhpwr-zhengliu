@@ -16,7 +16,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-20.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1669；图片：3
+- 词数：1690；图片：3
 
 ## /news/case/case-chlor-0147-763.html
 - title（61）：chlor-alkali: membrane caustic plant, 5 MW 6-pulse (retrofit)
@@ -1294,7 +1294,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1639；图片：3
+- 词数：1628；图片：3
 
 ## /news/case/page-15.html
 - title（43）：Application Cases - page 15 - Nenghua Power
@@ -1303,7 +1303,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1601；图片：3
+- 词数：1600；图片：3
 
 ## /news/case/case-ec-5459-9981.html
 - title（53）：60 V 100 A modular rectifier for wastewater treatment
@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-41.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2005；图片：3
+- 词数：1996；图片：3
 
 ## /news/case/case-anodizing-5167-9342.html
 - title（45）：12 V 30 A three-phase rectifier for anodising
@@ -2095,7 +2095,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-32.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1731；图片：3
+- 词数：1707；图片：3
 
 ## /news/case/case-plating-5468-860.html
 - title（47）：60 V 200 A modular rectifier for electroplating
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1704；图片：3
+- 词数：1684；图片：3
 
 ## /news/case/case-battery-0344-5167.html
 - title（60）：battery formation: storage pack cycling 12-pulse(multi-tank)

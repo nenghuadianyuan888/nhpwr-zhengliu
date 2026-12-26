@@ -313,7 +313,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-42.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2041；图片：3
+- 词数：2050；图片：3
 
 ## /news/case/case-battery-4094-1432.html
 - title（53）：110 V 30 A high-frequency rectifier for machine tools
@@ -2032,7 +2032,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-34.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1615；图片：3
+- 词数：1617；图片：3
 
 ## /news/case/case-plating-4386-24.html
 - title（52）：36 V 1,500 A high-power rectifier for electroplating
@@ -2590,7 +2590,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-35.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1951；图片：3
+- 词数：1955；图片：3
 
 ## /news/case/case-pcb-0789-915.html
 - title（49）：PCB plating: flexible circuit 6-pulse(shock load)
@@ -2716,7 +2716,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-33.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1669；图片：3
+- 词数：1670；图片：3
 
 ## /news/case/case-battery-4587-8442.html
 - title（40）：24 V 20 A smart rectifier for capacitors
@@ -2914,7 +2914,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-14.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1596；图片：3
+- 词数：1595；图片：3
 
 ## /news/case/case-h2-0404-2294.html
 - title（58）：H2 electrolysis: industrial by-product 12-pulse(acid mist)
@@ -3364,7 +3364,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1638；图片：3
+- 词数：1647；图片：3
 
 ## /news/case/case-h2-0526-21.html
 - title（59）：H2 electrolysis: industrial by-product 12-pulse (24/7 duty)
@@ -3391,7 +3391,7 @@
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-26.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1596；图片：3
+- 词数：1593；图片：3
 
 ## /news/case/case-alu-0361-92.html
 - title（60）：Al smelting: 200 kA prebake series, 36 MW 6-pulse(acid mist)

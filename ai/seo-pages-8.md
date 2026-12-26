@@ -1834,7 +1834,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-30.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：806；图片：3
+- 词数：799；图片：3
 
 ## /news/case/case-battery-5049-2581.html
 - title（29）：风冷整流电源 60V 150A 光伏配套电源 - 整流电源
@@ -2113,7 +2113,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：809；图片：3
+- 词数：817；图片：3
 
 ## /news/case/case-alu-0365-2894.html
 - title（52）：电解铝400 kA 大型预焙槽（高湿酸雾车间）单槽新增，为什么把整流方式改成 6 脉波整机 - 整流电源
@@ -2833,7 +2833,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：768；图片：3
+- 词数：767；图片：3
 
 ## /news/case/case-anodizing-3824-2604.html
 - title（40）：高频开关整流电源护航铝型材阳极氧化：20V/6000A稳定输出方案 - 整流电源
@@ -3301,7 +3301,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：812；图片：3
+- 词数：804；图片：3
 
 ## /news/case/case-battery-5442-8422.html
 - title（28）：48V150A模块化整流电源 轨道交通专用 - 整流电源
@@ -4264,7 +4264,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：843；图片：3
+- 词数：833；图片：3
 
 ## /news/case/case-h2-0760-5172.html
 - title（51）：水电解制氢加氢站现场制氢（大电流短时冲击）整线改造，为什么把整流方式改成 12 脉波整机 - 整流电源
@@ -4318,7 +4318,7 @@
 - canonical：https://zhengliu.nhpwr.com/news/case/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：789；图片：3
+- 词数：783；图片：3
 
 ## /news/case/case-anodizing-0802-4582.html
 - title（52）：铝型材阳极氧化着色阳极氧化（大电流短时冲击）产能爬坡，为什么把整流方式改成 12 脉波整机 - 整流电源
