@@ -1,5 +1,95 @@
 # 整流电源 — seo-pages (13/36)
 
+## /news/qa/qa-plating-3073-2965.html
+- title（35）：12V/1000A 可控硅整流装置在电解退镀中的应用要点 - 整流电源
+- description（100）：电解退镀·12V/1000A 可控硅整流装置在电解退镀中的应用要点：530 A / 12 V（5 kW 单柜），按 81 dm²、电流密度 3–10 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：12V/1000A 可控硅整流装置在电解退镀中的应用要点
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-3073-2965.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：425；图片：3
+
+## /news/qa/qa-ec-1256-7376.html
+- title（32）：水冷和风冷怎么选？——电化学水处理工况下的实用答案 - 整流电源
+- description（79）：电化学水处理 · 水冷和风冷怎么选：7,300 A / 60 V（500 kW 单柜），按 3672 dm²、20.0 核算；含工艺窗口、参数配置与验收指标。
+- h1：水冷和风冷怎么选？——电化学水处理工况下的实用答案
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-ec-1256-7376.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：406；图片：3
+
+## /news/qa/qa-anodizing-1221-997.html
+- title（40）：整流电源要不要配有载调压变压器？——铝型材阳极氧化工况下的实用答案 - 整流电源
+- description（85）：铝型材阳极氧化 · 整流电源要不要配有载调压变压器：1,700 A / 18 V（30 kW 单柜），按 1127 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
+- h1：整流电源要不要配有载调压变压器？——铝型材阳极氧化工况下的实用答案
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-anodizing-1221-997.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：429；图片：3
+
+## /news/qa/qa-chlor-1456-4314.html
+- title（28）：氯碱电解：水冷和风冷怎么选（老整流柜改造） - 整流电源
+- description（101）：氯碱电解 · 水冷和风冷怎么选（老整流柜改造）：9,000 A / 400 V（单柜 1000 kW × 4 台（合计 4,000 kW）），按 2 m²、4.5 核算；含工艺窗口、参数配置与验收指标。
+- h1：氯碱电解：水冷和风冷怎么选（老整流柜改造）
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-chlor-1456-4314.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：427；图片：3
+
+## /news/qa/qa-plating-2244-2106.html
+- title（35）：30V/100A 可控硅整流装置在实验室电解中的应用要点 - 整流电源
+- description（111）：实验室电解·30V/100A 可控硅整流装置在实验室电解中的应用要点：8,700 A / 12 V（100 kW 单柜），按 1748 dm²、电流密度 0.1–100 mA/cm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：30V/100A 可控硅整流装置在实验室电解中的应用要点
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-2244-2106.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：405；图片：3
+
+## /news/qa/qa-foil-1346-4608.html
+- title（41）：电源容量按负载总电流的多少倍留余量？——电解铜箔生箔工况下的实用答案 - 整流电源
+- description（87）：电解铜箔生箔 · 电源容量按负载总电流的多少倍留余量：16,100 A / 6 V（100 kW 单柜），按 402 dm²、40.0 核算；含工艺窗口、参数配置与验收指标。
+- h1：电源容量按负载总电流的多少倍留余量？——电解铜箔生箔工况下的实用答案
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-foil-1346-4608.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：409；图片：3
+
+## /news/qa/qa-battery-2702-1322.html
+- title（34）：250V/400A 可控硅整流器在电泳涂装中的应用要点 - 整流电源
+- description（108）：电泳涂装·250V/400A 可控硅整流器在电泳涂装中的应用要点：150 A / 300 V（50 kW 单柜），按 34 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：250V/400A 可控硅整流器在电泳涂装中的应用要点
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-2702-1322.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：417；图片：3
+
+## /news/qa/qa-plating-3854-1283.html
+- title（38）：20V/5000A IGBT水冷整流电源在铝箔腐蚀中的应用要点 - 整流电源
+- description（110）：铝箔腐蚀·20V/5000A IGBT水冷整流电源在铝箔腐蚀中的应用要点：31,500 A / 12 V（500 kW 单柜），按 2518 dm²、电流密度 5–20 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：20V/5000A IGBT水冷整流电源在铝箔腐蚀中的应用要点
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-plating-3854-1283.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：407；图片：3
+
+## /news/qa/qa-battery-1661-3909.html
+- title（48）：6 脉波和 12 脉波怎么选（老整流柜改造）？——电池化成与充放电工况下的实用答案 - 整流电源
+- description（90）：电池化成与充放电 · 6 脉波和 12 脉波怎么选（老整流柜改造）：390 A / 300 V（150 kW 单柜），按 59 通道、0.1 核算；含工艺窗口、参数配置与验收指标。
+- h1：6 脉波和 12 脉波怎么选（老整流柜改造）？——电池化成与充放电工况下的实用答案
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-battery-1661-3909.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：445；图片：3
+
+## /news/qa/qa-foil-3744-9182.html
+- title（39）：15V/20000A IGBT水冷直流电源在铜箔电解中的应用要点 - 整流电源
+- description（108）：铜箔电解·15V/20000A IGBT水冷直流电源在铜箔电解中的应用要点：4,300 A / 6 V（30 kW 单柜），按 108 dm²、电流密度 30–50 A/dm² 核算；含工艺窗口、参数配置与验收指标。
+- h1：15V/20000A IGBT水冷直流电源在铜箔电解中的应用要点
+- canonical：https://zhengliu.nhpwr.com/news/qa/qa-foil-3744-9182.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：422；图片：3
+
 ## /news/qa/qa-anodizing-1231-4506.html
 - title（30）：铝型材阳极氧化：多槽共用一台整流电源要注意什么 - 整流电源
 - description（85）：铝型材阳极氧化 · 多槽共用一台整流电源要注意什么：2,200 A / 18 V（50 kW 单柜），按 1497 dm²、1.5 核算；含工艺窗口、参数配置与验收指标。
@@ -1657,13 +1747,13 @@
 - 词数：466；图片：3
 
 ## /news/buying/page-20.html
-- title（26）：采购参考（1119 篇） - 第20页 - 能华机电
-- description（79）：按行业整理的采购参考，含参数表与验收指标。 第 20 页，按时间倒序排列。 共 1119 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：采购参考（1119 篇）（第 20 页）
+- title（26）：采购参考（1120 篇） - 第20页 - 能华机电
+- description（79）：按行业整理的采购参考，含参数表与验收指标。 第 20 页，按时间倒序排列。 共 1120 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：采购参考（1120 篇）（第 20 页）
 - canonical：https://zhengliu.nhpwr.com/news/buying/page-20.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：816；图片：3
+- 词数：814；图片：3
 
 ## /news/buying/buying-plating-6439-5693.html
 - title（27）：充电整流电源 60V30A 实验室定制款 - 整流电源
@@ -1900,9 +1990,9 @@
 - 词数：464；图片：3
 
 ## /news/buying/page-4.html
-- title（25）：采购参考（1119 篇） - 第4页 - 能华机电
-- description（78）：按行业整理的采购参考，含参数表与验收指标。 第 4 页，按时间倒序排列。 共 1119 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：采购参考（1119 篇）（第 4 页）
+- title（25）：采购参考（1120 篇） - 第4页 - 能华机电
+- description（78）：按行业整理的采购参考，含参数表与验收指标。 第 4 页，按时间倒序排列。 共 1120 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：采购参考（1120 篇）（第 4 页）
 - canonical：https://zhengliu.nhpwr.com/news/buying/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
@@ -2215,9 +2305,9 @@
 - 词数：461；图片：3
 
 ## /news/buying/page-6.html
-- title（25）：采购参考（1119 篇） - 第6页 - 能华机电
-- description（78）：按行业整理的采购参考，含参数表与验收指标。 第 6 页，按时间倒序排列。 共 1119 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：采购参考（1119 篇）（第 6 页）
+- title（25）：采购参考（1120 篇） - 第6页 - 能华机电
+- description（78）：按行业整理的采购参考，含参数表与验收指标。 第 6 页，按时间倒序排列。 共 1120 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：采购参考（1120 篇）（第 6 页）
 - canonical：https://zhengliu.nhpwr.com/news/buying/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
@@ -2233,13 +2323,13 @@
 - 词数：460；图片：3
 
 ## /news/buying/page-15.html
-- title（26）：采购参考（1119 篇） - 第15页 - 能华机电
-- description（79）：按行业整理的采购参考，含参数表与验收指标。 第 15 页，按时间倒序排列。 共 1119 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：采购参考（1119 篇）（第 15 页）
+- title（26）：采购参考（1120 篇） - 第15页 - 能华机电
+- description（79）：按行业整理的采购参考，含参数表与验收指标。 第 15 页，按时间倒序排列。 共 1120 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：采购参考（1120 篇）（第 15 页）
 - canonical：https://zhengliu.nhpwr.com/news/buying/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：812；图片：3
+- 词数：810；图片：3
 
 ## /news/buying/buying-ec-6562-5662.html
 - title（32）：污水处理高压整流电源 600V 10A 整流电源柜 - 整流电源
@@ -2953,13 +3043,13 @@
 - 词数：466；图片：3
 
 ## /news/buying/
-- title（27）：采购参考（1119 篇） - 济南能华机电设备有限公司
-- description（63）：按行业整理的采购参考，含参数表与验收指标。 共 1119 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：采购参考（1119 篇）
+- title（27）：采购参考（1120 篇） - 济南能华机电设备有限公司
+- description（63）：按行业整理的采购参考，含参数表与验收指标。 共 1120 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：采购参考（1120 篇）
 - canonical：https://zhengliu.nhpwr.com/news/buying/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：803；图片：3
+- 词数：798；图片：3
 
 ## /news/buying/buying-battery-3976-9124.html
 - title（33）：充电站高频开关整流电源 12V 500A 整流电源柜 - 整流电源
@@ -3266,6 +3356,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：465；图片：3
+
+## /news/buying/buying-battery-6961-7449.html
+- title（26）：真空镀膜出厂验收与现场老化，现场怎么核 - 整流电源
+- description（63）：以 167.1 kW 实例说明真空镀膜的出厂验收与现场老化：电流 220 A、电压 758.4 V，附边界条件与现场核对方法。
+- h1：真空镀膜出厂验收与现场老化，现场怎么核
+- canonical：https://zhengliu.nhpwr.com/news/buying/buying-battery-6961-7449.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：432；图片：3
 
 ## /news/buying/buying-plating-5781-431.html
 - title（29）：脉冲整流电源机 12V 300A 电镀一体机 - 整流电源
@@ -4087,9 +4186,9 @@
 - 词数：462；图片：3
 
 ## /news/buying/page-3.html
-- title（25）：采购参考（1119 篇） - 第3页 - 能华机电
-- description（78）：按行业整理的采购参考，含参数表与验收指标。 第 3 页，按时间倒序排列。 共 1119 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：采购参考（1119 篇）（第 3 页）
+- title（25）：采购参考（1120 篇） - 第3页 - 能华机电
+- description（78）：按行业整理的采购参考，含参数表与验收指标。 第 3 页，按时间倒序排列。 共 1120 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：采购参考（1120 篇）（第 3 页）
 - canonical：https://zhengliu.nhpwr.com/news/buying/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：464；图片：3
-
-## /news/buying/buying-chlor-4843-8775.html
-- title（30）：水冷整流电源 24V2000A 氯碱化工定制款 - 整流电源
-- description（64）：水冷整流电源 24V2000A 氯碱化工定制款：24 V / 2,000 A，标称 48 kW，含工艺窗口、容量核算与验收要点。
-- h1：水冷整流电源 24V2000A 氯碱化工定制款
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-chlor-4843-8775.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/buying/buying-ec-5434-4614.html
-- title（32）：污水处理模块化整流电源 48V 30A 整流电源柜 - 整流电源
-- description（65）：污水处理模块化整流电源 48V 30A 整流电源柜：48 V / 30 A，标称 1.44 kW，含工艺窗口、容量核算与验收要点。
-- h1：污水处理模块化整流电源 48V 30A 整流电源柜
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-ec-5434-4614.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：459；图片：3
-
-## /news/buying/buying-battery-5932-8585.html
-- title（32）：电池化成脉冲整流电源 220V 30A 整流电源柜 - 整流电源
-- description（66）：电池化成脉冲整流电源 220V 30A 整流电源柜：220 V / 30 A，标称 6.60 kW，含工艺窗口、容量核算与验收要点。
-- h1：电池化成脉冲整流电源 220V 30A 整流电源柜
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-battery-5932-8585.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：461；图片：3
-
-## /news/buying/buying-battery-4575-423.html
-- title（31）：热处理智能整流电源 12V 200A 整流电源柜 - 整流电源
-- description（65）：热处理智能整流电源 12V 200A 整流电源柜：12 V / 200 A，标称 2.40 kW，含工艺窗口、容量核算与验收要点。
-- h1：热处理智能整流电源 12V 200A 整流电源柜
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-battery-4575-423.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/buying/buying-battery-4819-1398.html
-- title（31）：水冷整流电源机 15V 1500A 石墨化一体机 - 整流电源
-- description（68）：水冷整流电源机 15V 1500A 石墨化一体机：15 V / 1,500 A，标称 22.50 kW，含工艺窗口、容量核算与验收要点。
-- h1：水冷整流电源机 15V 1500A 石墨化一体机
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-battery-4819-1398.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：475；图片：3
-
-## /news/buying/buying-battery-5427-7646.html
-- title（28）：模块化整流电源 36V500A 机床定制款 - 整流电源
-- description（60）：模块化整流电源 36V500A 机床定制款：36 V / 500 A，标称 18 kW，含工艺窗口、容量核算与验收要点。
-- h1：模块化整流电源 36V500A 机床定制款
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-battery-5427-7646.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：468；图片：3
-
-## /news/buying/buying-battery-5409-809.html
-- title（32）：电池化成模块化整流电源 36V 20A 整流电源柜 - 整流电源
-- description（65）：电池化成模块化整流电源 36V 20A 整流电源柜：36 V / 20 A，标称 0.72 kW，含工艺窗口、容量核算与验收要点。
-- h1：电池化成模块化整流电源 36V 20A 整流电源柜
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-battery-5409-809.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：462；图片：3
-
-## /news/buying/buying-ec-4624-4960.html
-- title（32）：污水处理智能整流电源 36V 200A 整流电源柜 - 整流电源
-- description（66）：污水处理智能整流电源 36V 200A 整流电源柜：36 V / 200 A，标称 7.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：污水处理智能整流电源 36V 200A 整流电源柜
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-ec-4624-4960.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：471；图片：3
-
-## /news/buying/buying-battery-4053-8499.html
-- title（30）：高频开关整流电源 60V150A 充电站定制款 - 整流电源
-- description（61）：高频开关整流电源 60V150A 充电站定制款：60 V / 150 A，标称 9 kW，含工艺窗口、容量核算与验收要点。
-- h1：高频开关整流电源 60V150A 充电站定制款
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-battery-4053-8499.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：463；图片：3
-
-## /news/buying/page-2.html
-- title（25）：采购参考（1119 篇） - 第2页 - 能华机电
-- description（78）：按行业整理的采购参考，含参数表与验收指标。 第 2 页，按时间倒序排列。 共 1119 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：采购参考（1119 篇）（第 2 页）
-- canonical：https://zhengliu.nhpwr.com/news/buying/page-2.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：813；图片：3
-
-## /news/buying/buying-battery-4196-146.html
-- title（29）：可控硅整流电源 24V50A 感应加热定制款 - 整流电源
-- description（62）：可控硅整流电源 24V50A 感应加热定制款：24 V / 50 A，标称 1.20 kW，含工艺窗口、容量核算与验收要点。
-- h1：可控硅整流电源 24V50A 感应加热定制款
-- canonical：https://zhengliu.nhpwr.com/news/buying/buying-battery-4196-146.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：467；图片：3
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

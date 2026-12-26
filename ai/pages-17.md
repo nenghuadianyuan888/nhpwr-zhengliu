@@ -1,5 +1,6 @@
 # 整流电源 — pages (17/18)
 
+- /news/case/case-battery-5049-2581.html（news）
 - /news/case/case-cu-5050-3609.html（news）
 - /news/case/case-plating-5051-1236.html（news）
 - /news/guide/guide-battery-5052-3209.html（news）
@@ -999,6 +1000,5 @@
 - /news/guide/guide-anodizing-6046-2599.html（news）
 - /news/process/process-ec-6047-8508.html（news）
 - /news/process/process-plating-6048-4914.html（news）
-- /news/case/case-anodizing-6049-404.html（news）
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

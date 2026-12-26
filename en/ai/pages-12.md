@@ -1,5 +1,6 @@
 # Rectifier Power Supply — pages (12/18)
 
+- /news/case/case-plating-0049-6178.html（news）
 - /news/case/case-plating-0050-6178.html（news）
 - /news/case/case-plating-0051-6178.html（news）
 - /news/case/case-plating-0052-2498.html（news）
@@ -999,6 +1000,5 @@
 - /news/qa/qa-chlor-1046-7976.html（news）
 - /news/maint/maint-cu-1047-9177.html（news）
 - /news/process/process-h2-1048-9572.html（news）
-- /news/buying/buying-pcb-1049-3881.html（news）
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

@@ -800,5 +800,55 @@
 - Section: Application Cases　Date: 2026-12-24
 - Summary: 380 V 500 A DC rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
 
+## copper electrowinning control modes (37,800 A / 200 V)
+- URL: https://zhengliu.nhpwr.com/en/news/guide/guide-cu-6960-9708.html
+- Section: Selection Guides　Date: 2026-12-26
+- Summary: A 38.1 kW example of control modes and communication in copper electrowinning: 20,068 A at 1.9 V, with boundary conditions and on-site verification.
+
+## vacuum coating factory acceptance and burn-in (290 A / 300 V)
+- URL: https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6961-6862.html
+- Section: Buying Guides　Date: 2026-12-26
+- Summary: A 167.1 kW example of factory acceptance and burn-in in vacuum coating: 220 A at 758.4 V, with boundary conditions and on-site verification.
+
+## laser power supply efficiency, energy (310 A / 300 V)
+- URL: https://zhengliu.nhpwr.com/en/news/process/process-battery-6962-290.html
+- Section: Process & Standards　Date: 2026-12-26
+- Summary: A 7.6 kW example of efficiency, energy and power cost in laser power supply: 9,536 A at 0.8 V, with boundary conditions and on-site verification.
+
+## cathodic protection harmonics, power factor (39 A / 60 V)
+- URL: https://zhengliu.nhpwr.com/en/news/process/process-ec-6963-5641.html
+- Section: Process & Standards　Date: 2026-12-26
+- Summary: A 1,323.0 kW example of harmonics, power factor and the rectifier transformer in cathodic protection: 30,000 A at 44.1 V, with boundary conditions and on-site verification.
+
+## electrocoagulation wastewater retrofitting old (740 A / 60 V)
+- URL: https://zhengliu.nhpwr.com/en/news/case/case-ec-6964-9361.html
+- Section: Application Cases　Date: 2026-12-26
+- Summary: retrofitting old cabinets for savings for electrocoagulation wastewater at 3 m² and 24.34 A/dm² gives 30,000 A / 26.5 V / 795.0 kW, with parameter window, worked example and acceptance checks.
+
+## laboratory electrolysis ripple control (9,900 A / 12 V)
+- URL: https://zhengliu.nhpwr.com/en/news/process/process-plating-6965-9669.html
+- Section: Process & Standards　Date: 2026-12-26
+- Summary: A 744.0 kW example of ripple control and coating quality in laboratory electrolysis: 30,000 A at 24.8 V, with boundary conditions and on-site verification.
+
+## electro-catalytic oxidation current sizing (1,300 A / 60 V)
+- URL: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-6966-6903.html
+- Section: Selection Guides　Date: 2026-12-26
+- Summary: current sizing and rectifier selection for electro-catalytic oxidation at 3 m² and 31.60 A/dm² gives 30,000 A / 17.0 V / 510.0 kW, with parameter window, worked example and acceptance checks.
+
+## electromagnetic separation protection settings (370 A / 300 V)
+- URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-6967-2789.html
+- Section: Fault & Maintenance　Date: 2026-12-26
+- Summary: A 816.2 kW example of protection settings and fault finding in electromagnetic separation: 4,122 A at 198.0 V, with boundary conditions and on-site verification.
+
+## manganese electrowinning insulation (70,400 A / 200 V)
+- URL: https://zhengliu.nhpwr.com/en/news/process/process-cu-6968-247.html
+- Section: Process & Standards　Date: 2026-12-26
+- Summary: insulation, earthing and interlocks for manganese electrowinning at 60 m² and 385.90 A/dm² gives 23,154 A / 4.8 V / 111.1 kW, with parameter window, worked example and acceptance checks.
+
+## vacuum coating cooling and temperature rise: 3 (400 A / 300 V)
+- URL: https://zhengliu.nhpwr.com/en/news/maint/maint-battery-6969-7639.html
+- Section: Fault & Maintenance　Date: 2026-12-26
+- Summary: cooling and temperature rise for vacuum coating at 3 m² and 177.39 A/dm² gives 532 A / 721.6 V / 384.0 kW, with parameter window, worked example and acceptance checks.
+
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

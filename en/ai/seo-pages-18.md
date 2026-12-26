@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (18/36)
 
+## /products/hydrogen/nh-hyd75-4000-9.html
+- title（46）：NH-HYD75-4000-9 75 V 4000 A hydrogen rectifier
+- description（118）：NH-HYD75-4000-9 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1401；图片：6
+
+## /products/hydrogen/nh-hyd24-15000-5.html
+- title（48）：NH-HYD24-15000-5 24 V 15000 A hydrogen rectifier
+- description（127）：NH-HYD24-15000-5 24 V 15000 A hydrogen rectifier: 360.0 kW, 24.0 V, 15000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：24 V 15000 A hydrogen rectifier (NH-HYD24-15000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1415；图片：6
+
+## /products/hydrogen/nh-hyd24-15000-3.html
+- title（57）：NH-HYD24-15000-3 360 kW 24 V / 15000 A Water Electrolysis
+- description（130）：NH-HYD24-15000-3 360 kW 24 V / 15000 A Water Electrolysis: 360 kW, 24 V, 15000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：360 kW 24 V / 15000 A Water Electrolysis Rectifiers (NH-HYD24-15000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/hydrogen/nh-hyd12-3000-2.html
+- title（46）：NH-HYD12-3000-2 12 V 3000 A hydrogen rectifier
+- description（122）：NH-HYD12-3000-2 12 V 3000 A hydrogen rectifier: 36.0 kW, 12.0 V, 3000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：12 V 3000 A hydrogen rectifier (NH-HYD12-3000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-3000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1374；图片：6
+
+## /products/hydrogen/nh-hyd200-3000.html
+- title（55）：NH-HYD200-3000 600 kW 200 V / 3000 A Water Electrolysis
+- description（128）：NH-HYD200-3000 600 kW 200 V / 3000 A Water Electrolysis: 600 kW, 200 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：600 kW 200 V / 3000 A Water Electrolysis Rectifiers (NH-HYD200-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd200-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/hydrogen/nh-hyd36-3000.html
+- title（53）：NH-HYD36-3000 108 kW 36 V / 3000 A Water Electrolysis
+- description（135）：NH-HYD36-3000 108 kW 36 V / 3000 A Water Electrolysis Rectifiers: 108 kW, 36 V, 3000 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：108 kW 36 V / 3000 A Water Electrolysis Rectifiers (NH-HYD36-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/hydrogen/nh-hyd75-4000-12.html
+- title（47）：NH-HYD75-4000-12 75 V 4000 A hydrogen rectifier
+- description（119）：NH-HYD75-4000-12 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1402；图片：6
+
+## /products/hydrogen/nh-hyd60-5000.html
+- title（44）：NH-HYD60-5000 60 V 5000 A hydrogen rectifier
+- description（116）：NH-HYD60-5000 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/hydrogen/nh-hyd12-3000.html
+- title（52）：NH-HYD12-3000 36 kW 12 V / 3000 A Water Electrolysis
+- description（133）：NH-HYD12-3000 36 kW 12 V / 3000 A Water Electrolysis Rectifiers: 36 kW, 12 V, 3000 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：36 kW 12 V / 3000 A Water Electrolysis Rectifiers (NH-HYD12-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/hydrogen/nh-hyd100-3000.html
+- title（55）：NH-HYD100-3000 300 kW 100 V / 3000 A Water Electrolysis
+- description（128）：NH-HYD100-3000 300 kW 100 V / 3000 A Water Electrolysis: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：300 kW 100 V / 3000 A Water Electrolysis Rectifiers (NH-HYD100-3000)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/hydrogen/nh-hyd100-3000-5.html
+- title（48）：NH-HYD100-3000-5 100 V 3000 A hydrogen rectifier
+- description（121）：NH-HYD100-3000-5 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1399；图片：6
+
 ## /products/hydrogen/nh-hyd100-3000-10.html
 - title（49）：NH-HYD100-3000-10 100 V 3000 A hydrogen rectifier
 - description（122）：NH-HYD100-3000-10 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1420；图片：6
-
-## /products/metal-electrolysis/nh-met24-1000-36.html
-- title（55）：NH-MET24-1000-36 24 V 1000 A electropolishing rectifier
-- description（125）：NH-MET24-1000-36 24 V 1000 A electropolishing rectifier: 24 kW, 24 V, 1000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 V 1000 A electropolishing rectifier (NH-MET24-1000-36)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-36.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1393；图片：6
-
-## /products/metal-electrolysis/nh-met48-8000-4.html
-- title（54）：NH-MET48-8000-4 48 V 8000 A electropolishing rectifier
-- description（132）：NH-MET48-8000-4 48 V 8000 A electropolishing rectifier: 384.0 kW, 48.0 V, 8000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：48 V 8000 A electropolishing rectifier (NH-MET48-8000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-8000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1381；图片：6
-
-## /products/metal-electrolysis/nh-met12-500-2.html
-- title（54）：NH-MET12-500-2 6 kW 12 V / 500 A Metals Electrowinning
-- description（122）：NH-MET12-500-2 6 kW 12 V / 500 A Metals Electrowinning: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：6 kW 12 V / 500 A Metals Electrowinning Rectifiers (NH-MET12-500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met12-500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/metal-electrolysis/nh-met500-16000-19.html
-- title（55）：NH-MET500-16000-19 500 V 16000 A chlor-alkali rectifier
-- description（130）：NH-MET500-16000-19 500 V 16000 A chlor-alkali rectifier: 8000 kW, 500 V, 16000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：500 V 16000 A chlor-alkali rectifier (NH-MET500-16000-19)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met500-16000-19.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1381；图片：6
-
-## /products/metal-electrolysis/nh-met350-15000.html
-- title（47）：NH-MET350-15000 350 V 15000 A zinc EW rectifier
-- description（122）：NH-MET350-15000 350 V 15000 A zinc EW rectifier: 5250 kW, 350 V, 15000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：350 V 15000 A zinc EW rectifier (NH-MET350-15000)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/metal-electrolysis/nh-met100-2000-2.html
-- title（60）：NH-MET100-2000-2 200 kW 100 V / 2000 A Metals Electrowinning
-- description（133）：NH-MET100-2000-2 200 kW 100 V / 2000 A Metals Electrowinning: 200 kW, 100 V, 2000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：200 kW 100 V / 2000 A Metals Electrowinning Rectifiers (NH-MET100-2000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-2000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/metal-electrolysis/nh-met30-2000-32.html
-- title（55）：NH-MET30-2000-32 30 V 2000 A electropolishing rectifier
-- description（125）：NH-MET30-2000-32 30 V 2000 A electropolishing rectifier: 60 kW, 30 V, 2000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：30 V 2000 A electropolishing rectifier (NH-MET30-2000-32)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met30-2000-32.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1388；图片：6
-
-## /products/metal-electrolysis/nh-met20-5000-3.html
-- title（50）：NH-MET20-5000-3 20 V 5000 A foil etching rectifier
-- description（129）：NH-MET20-5000-3 20 V 5000 A foil etching rectifier: 100 kW, 20 V, 5000 A, 6-pulse rectification, ripple ≤0.5% (RMS), air cooling.
-- h1：20 V 5000 A foil etching rectifier (NH-MET20-5000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1427；图片：6
-
-## /products/metal-electrolysis/nh-met18-3000-2.html
-- title（54）：NH-MET18-3000-2 18 V 3000 A electropolishing rectifier
-- description（130）：NH-MET18-3000-2 18 V 3000 A electropolishing rectifier: 54.0 kW, 18.0 V, 3000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：18 V 3000 A electropolishing rectifier (NH-MET18-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1386；图片：6
-
-## /products/metal-electrolysis/nh-met280-10000-3.html
-- title（54）：NH-MET280-10000-3 280 V 10000 A manganese EW rectifier
-- description（129）：NH-MET280-10000-3 280 V 10000 A manganese EW rectifier: 2800 kW, 280 V, 10000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：280 V 10000 A manganese EW rectifier (NH-MET280-10000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met280-10000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/metal-electrolysis/nh-met24-8000-2.html
-- title（58）：NH-MET24-8000-2 192 kW 24 V / 8000 A Metals Electrowinning
-- description（129）：NH-MET24-8000-2 192 kW 24 V / 8000 A Metals Electrowinning: 192 kW, 24 V, 8000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：192 kW 24 V / 8000 A Metals Electrowinning Rectifiers (NH-MET24-8000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-8000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

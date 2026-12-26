@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (25/36)
 
+## /products/plating-finishing/nh-plt12-5000-4.html
+- title（49）：NH-PLT12-5000-4 12 V 5000 A hard chrome rectifier
+- description（119）：NH-PLT12-5000-4 12 V 5000 A hard chrome rectifier: 60 kW, 12 V, 5000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 5000 A hard chrome rectifier (NH-PLT12-5000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/plating-finishing/nh-plt12-500-48.html
+- title（53）：NH-PLT12-500-48 12 V 500 A hardware plating rectifier
+- description（121）：NH-PLT12-500-48 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-48)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-48.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/plating-finishing/nh-plt100-1000-16.html
+- title（55）：NH-PLT100-1000-16 100 V 1000 A hard anodising rectifier
+- description（127）：NH-PLT100-1000-16 100 V 1000 A hard anodising rectifier: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：100 V 1000 A hard anodising rectifier (NH-PLT100-1000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt100-1000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/plating-finishing/nh-plt750-30-15.html
+- title（56）：NH-PLT750-30-15 750 V 30 A micro-arc oxidation rectifier
+- description（127）：NH-PLT750-30-15 750 V 30 A micro-arc oxidation rectifier: 22.5 kW, 750 V, 30 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：750 V 30 A micro-arc oxidation rectifier (NH-PLT750-30-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt750-30-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1390；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-15.html
+- title（48）：NH-PLT6-1000-15 6 V 1000 A PCB plating rectifier
+- description（116）：NH-PLT6-1000-15 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1392；图片：6
+
+## /products/plating-finishing/nh-plt48-800-8.html
+- title（48）：NH-PLT48-800-8 48 V 800 A e-coat lines rectifier
+- description（131）：NH-PLT48-800-8 48 V 800 A e-coat lines rectifier: 38.4 kW, 48.0 V, 800.0 A, 6-pulse rectification, ripple ≤0.5% (RMS), air cooling.
+- h1：48 V 800 A e-coat lines rectifier (NH-PLT48-800-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-800-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-5.html
+- title（60）：NH-PLT6-1000-5 6 kW 6 V / 1000 A Plating & Surface Finishing
+- description（128）：NH-PLT6-1000-5 6 kW 6 V / 1000 A Plating & Surface Finishing: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 kW 6 V / 1000 A Plating & Surface Finishing Rectifiers (NH-PLT6-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/plating-finishing/nh-plt6-1000-28.html
+- title（48）：NH-PLT6-1000-28 6 V 1000 A PCB plating rectifier
+- description（116）：NH-PLT6-1000-28 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1394；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-27.html
+- title（58）：NH-PLT15-1000-27 15 V 1000 A zinc-nickel plating rectifier
+- description（128）：NH-PLT15-1000-27 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1398；图片：6
+
+## /products/plating-finishing/nh-plt80-50-3.html
+- title（48）：NH-PLT80-50-3 80 V 50 A powder coating rectifier
+- description（121）：NH-PLT80-50-3 80 V 50 A powder coating rectifier: 4.0 kW, 80.0 V, 50.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：80 V 50 A powder coating rectifier (NH-PLT80-50-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-50-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/plating-finishing/nh-plt15-500-18.html
+- title（51）：NH-PLT15-500-18 15 V 500 A electroforming rectifier
+- description（121）：NH-PLT15-500-18 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-18)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-18.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
 ## /products/plating-finishing/nh-plt20-6000-13.html
 - title（56）：NH-PLT20-6000-13 20 V 6000 A profile anodising rectifier
 - description（127）：NH-PLT20-6000-13 20 V 6000 A profile anodising rectifier: 120 kW, 20 V, 6000 A, 6-pulse rectification, ripple ≤5%, air cooling.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1447；图片：6
-
-## /products/water-treatment/nh-wtr24-1500-4.html
-- title（57）：NH-WTR24-1500-4 36 kW 24 V / 1500 A Water Treatment & ESP
-- description（156）：NH-WTR24-1500-4 36 kW 24 V / 1500 A Water Treatment & ESP: 36 kW, 24 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：36 kW 24 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR24-1500-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-1500-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/water-treatment/nh-wtr200-100-15.html
-- title（54）：NH-WTR200-100-15 200 V 100 A electrodialysis rectifier
-- description（153）：NH-WTR200-100-15 200 V 100 A electrodialysis rectifier: 20 kW, 200 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：200 V 100 A electrodialysis rectifier (NH-WTR200-100-15)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-100-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/water-treatment/nh-wtr24-500-22.html
-- title（55）：NH-WTR24-500-22 24 V 500 A electrocoagulation rectifier
-- description（153）：NH-WTR24-500-22 24 V 500 A electrocoagulation rectifier: 12 kW, 24 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 500 A electrocoagulation rectifier (NH-WTR24-500-22)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-22.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/water-treatment/nh-wtr150-200-2.html
-- title（50）：NH-WTR150-200-2 150 V 200 A desalination rectifier
-- description（155）：NH-WTR150-200-2 150 V 200 A desalination rectifier: 30.0 kW, 150.0 V, 200.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：150 V 200 A desalination rectifier (NH-WTR150-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1391；图片：6
-
-## /products/water-treatment/nh-wtr48-1500-2.html
-- title（57）：NH-WTR48-1500-2 72 kW 48 V / 1500 A Water Treatment & ESP
-- description（156）：NH-WTR48-1500-2 72 kW 48 V / 1500 A Water Treatment & ESP: 72 kW, 48 V, 1500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：72 kW 48 V / 1500 A Water Treatment & ESP Rectifiers (NH-WTR48-1500-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1500-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1457；图片：6
-
-## /products/water-treatment/nh-wtr100-20.html
-- title（52）：NH-WTR100-20 2 kW 100 V / 20 A Water Treatment & ESP
-- description（152）：NH-WTR100-20 2 kW 100 V / 20 A Water Treatment & ESP Rectifiers: 2 kW, 100 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：2 kW 100 V / 20 A Water Treatment & ESP Rectifiers (NH-WTR100-20)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr100-20.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/water-treatment/nh-wtr60-1500-6.html
-- title（50）：NH-WTR60-1500-6 60 V 1500 A desalination rectifier
-- description（155）：NH-WTR60-1500-6 60 V 1500 A desalination rectifier: 90.0 kW, 60.0 V, 1500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 1500 A desalination rectifier (NH-WTR60-1500-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-1500-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1395；图片：6
-
-## /products/water-treatment/nh-wtr200-200-2.html
-- title（57）：NH-WTR200-200-2 40 kW 200 V / 200 A Water Treatment & ESP
-- description（156）：NH-WTR200-200-2 40 kW 200 V / 200 A Water Treatment & ESP: 40 kW, 200 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：40 kW 200 V / 200 A Water Treatment & ESP Rectifiers (NH-WTR200-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr200-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1449；图片：6
-
-## /products/water-treatment/nh-wtr60-2000ma.html
-- title（56）：NH-WTR60-2000mA 0.12 kW 60 V / 2 A Water Treatment & ESP
-- description（154）：NH-WTR60-2000mA 0.12 kW 60 V / 2 A Water Treatment & ESP: 0.12 kW, 60 V, 2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：0.12 kW 60 V / 2 A Water Treatment & ESP Rectifiers (NH-WTR60-2000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-2000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/water-treatment/nh-wtr24-800-3.html
-- title（57）：NH-WTR24-800-3 19.2 kW 24 V / 800 A Water Treatment & ESP
-- description（157）：NH-WTR24-800-3 19.2 kW 24 V / 800 A Water Treatment & ESP: 19.2 kW, 24 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：19.2 kW 24 V / 800 A Water Treatment & ESP Rectifiers (NH-WTR24-800-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1445；图片：6
-
-## /products/water-treatment/nh-wtr48-200-6.html
-- title（54）：NH-WTR48-200-6 48 V 200 A electrocoagulation rectifier
-- description（153）：NH-WTR48-200-6 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

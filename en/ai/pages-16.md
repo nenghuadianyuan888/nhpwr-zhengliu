@@ -1,5 +1,6 @@
 # Rectifier Power Supply — pages (16/18)
 
+- /news/guide/guide-ec-4049-1114.html（news）
 - /news/buying/buying-battery-4050-5845.html（news）
 - /news/guide/guide-battery-4051-8926.html（news）
 - /news/buying/buying-ec-4052-5281.html（news）
@@ -999,6 +1000,5 @@
 - /news/buying/buying-cu-5046-4146.html（news）
 - /news/guide/guide-pcb-5047-3894.html（news）
 - /news/buying/buying-battery-5048-8196.html（news）
-- /news/case/case-battery-5049-778.html（news）
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

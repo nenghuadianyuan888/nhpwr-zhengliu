@@ -1,5 +1,104 @@
 # 整流电源 — seo-pages (28/36)
 
+## /products/research-test/nh-rsc20000-3a.html
+- title（36）：20kV3A高功率因数整流电源 加速器专用｜NH-RSC20000-3A
+- description（125）：20kV3A高功率因数整流电源 加速器专用：NH-RSC20000-3A，60.0 kW / 20000.0 V / 3.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：20kV3A高功率因数整流电源 加速器专用（NH-RSC20000-3A，3.0A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc20000-3a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
+## /products/research-test/nh-rsc1000-0p02a.html
+- title（36）：电缆测试用1kV20mA紧凑型整流电源｜NH-RSC1000-0.02A
+- description（125）：电缆测试用1kV20mA紧凑型整流电源：NH-RSC1000-0.02A，0.02 kW / 1000.0 V / 0.02 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电缆测试用1kV20mA紧凑型整流电源（NH-RSC1000-0.02A，0.02A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc1000-0p02a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
+
+## /products/research-test/nh-rsc10000-10-7.html
+- title（41）：超导磁体专用触摸屏控制整流电源 10kV/10A｜NH-RSC10000-10-7
+- description（132）：超导磁体专用触摸屏控制整流电源 10kV/10A：NH-RSC10000-10-7，100.0 kW / 10000.0 V / 10.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：超导磁体专用触摸屏控制整流电源 10kV/10A（NH-RSC10000-10-7，10.0A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-10-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：644；图片：6
+
+## /products/research-test/nh-rsc2000-0p05a-3.html
+- title（44）：氙灯整流电源 0.1kW 2kV50mA 高频开关｜NH-RSC2000-0.05A-3
+- description（132）：氙灯整流电源 0.1kW 2kV50mA 高频开关：NH-RSC2000-0.05A-3，0.1 kW / 2000.0 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：氙灯整流电源 0.1kW 2kV50mA 高频开关（NH-RSC2000-0.05A-3，0.05A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc2000-0p05a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：689；图片：6
+
+## /products/research-test/nh-rsc200000-500ma.html
+- title（46）：远程监控整流电源 绝缘耐压试验用 200kV500mA｜NH-RSC200000-500mA
+- description（133）：远程监控整流电源 绝缘耐压试验用 200kV500mA：NH-RSC200000-500mA，100 kW / 200000 V / 0.5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：远程监控整流电源 绝缘耐压试验用 200kV500mA（NH-RSC200000-500mA，0.5A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-500ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：672；图片：6
+
+## /products/research-test/page-2.html
+- title（39）：科研与试验整流电源（459 个型号） - 第2页 - 济南能华机电设备有限公司
+- description（117）：第 2 页。绝缘耐压、电缆测试、科研实验装置与核聚变实验供电，高电压、微电流、可编程。整流电源按功率与电压档预配置，参数逐台标注。 共 459 个型号，覆盖 6 V–200 kV、10 mA–30 kA，附参数表、选型计算与验收指标。
+- h1：科研与试验整流电源（459 个型号）（第 2 页）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1121；图片：51
+
+## /products/research-test/nh-rsc10000-2a-2.html
+- title（36）：核聚变实验用10kV2A可控硅整流电源｜NH-RSC10000-2A-2
+- description（125）：核聚变实验用10kV2A可控硅整流电源：NH-RSC10000-2A-2，20.0 kW / 10000.0 V / 2.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：核聚变实验用10kV2A可控硅整流电源（NH-RSC10000-2A-2，2.0A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc10000-2a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/research-test/nh-rsc80000-0p01a-3.html
+- title（50）：绝缘耐压试验整流电源 0.8kW 80kV10mA 有源滤波｜NH-RSC80000-0.01A-3
+- description（139）：绝缘耐压试验整流电源 0.8kW 80kV10mA 有源滤波：NH-RSC80000-0.01A-3，0.8 kW / 80000.0 V / 0.01 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：绝缘耐压试验整流电源 0.8kW 80kV10mA 有源滤波（NH-RSC80000-0.01A-3，0.01A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc80000-0p01a-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：661；图片：6
+
+## /products/research-test/nh-rsc600-300.html
+- title（36）：600V300A 电火花加工无级调压整流电源｜NH-RSC600-300
+- description（126）：600V300A 电火花加工无级调压整流电源：NH-RSC600-300，180.0 kW / 600.0 V / 300.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：600V300A 电火花加工无级调压整流电源（NH-RSC600-300，300.0A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc600-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：657；图片：6
+
+## /products/research-test/nh-rsc60-50-24.html
+- title（43）：60V/50A 电解电源 模块化整流装置 稳压稳流精度高｜NH-RSC60-50-24
+- description（123）：60V/50A 电解电源 模块化整流装置 稳压稳流精度高：NH-RSC60-50-24，3 kW / 60 V / 50 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：60V/50A 电解电源 模块化整流装置 稳压稳流精度高（NH-RSC60-50-24，50A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc60-50-24.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/research-test/nh-rsc200000-0p2a.html
+- title（49）：核聚变实验工艺200kV200mAModbus通讯整流电源装置｜NH-RSC200000-0.2A
+- description（139）：核聚变实验工艺200kV200mAModbus通讯整流电源装置：NH-RSC200000-0.2A，40.0 kW / 200000.0 V / 0.2 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：核聚变实验工艺200kV200mAModbus通讯整流电源装置（NH-RSC200000-0.2A，0.2A）
+- canonical：https://zhengliu.nhpwr.com/products/research-test/nh-rsc200000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：635；图片：6
+
 ## /products/research-test/nh-rsc20000-5000ma.html
 - title（41）：电缆测试专用十二脉波整流电源 20kV/5A｜NH-RSC20000-5000mA
 - description（125）：电缆测试专用十二脉波整流电源 20kV/5A：NH-RSC20000-5000mA，100 kW / 20000 V / 5 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：657；图片：6
-
-## /products/crystal-growth/nh-cry80-25000.html
-- title（45）：石墨化炉直流整流电源 80V25000A RS485通讯机型｜NH-CRY80-25000
-- description（134）：石墨化炉直流整流电源 80V25000A RS485通讯机型：NH-CRY80-25000，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：石墨化炉直流整流电源 80V25000A RS485通讯机型（NH-CRY80-25000，25000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：645；图片：6
-
-## /products/crystal-growth/nh-cry1000-2000-4.html
-- title（45）：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货｜NH-CRY1000-2000-4
-- description（141）：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货：NH-CRY1000-2000-4，2000.0 kW / 1000.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货（NH-CRY1000-2000-4，2000.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：653；图片：6
-
-## /products/crystal-growth/nh-cry40-2000.html
-- title（36）：40V2000A 硅碳棒加热高频开关整流电源｜NH-CRY40-2000
-- description（135）：40V2000A 硅碳棒加热高频开关整流电源：NH-CRY40-2000，80 kW / 40 V / 2000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：40V2000A 硅碳棒加热高频开关整流电源（NH-CRY40-2000，2000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：645；图片：6
-
-## /products/crystal-growth/nh-cry400-2000-4.html
-- title（44）：400V大电流晶体生长整流电源 2000A 宽范围输入｜NH-CRY400-2000-4
-- description（138）：400V大电流晶体生长整流电源 2000A 宽范围输入：NH-CRY400-2000-4，800.0 kW / 400.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：400V大电流晶体生长整流电源 2000A 宽范围输入（NH-CRY400-2000-4，2000.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：650；图片：6
-
-## /products/crystal-growth/nh-cry50-1000-5.html
-- title（40）：有载调压整流电源 蓝宝石生长用 50V1000A｜NH-CRY50-1000-5
-- description（125）：有载调压整流电源 蓝宝石生长用 50V1000A：NH-CRY50-1000-5，50 kW / 50 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：有载调压整流电源 蓝宝石生长用 50V1000A（NH-CRY50-1000-5，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：655；图片：6
-
-## /products/crystal-growth/nh-cry20-1000-2.html
-- title（37）：可逆整流电源 石墨加热用 20V1000A｜NH-CRY20-1000-2
-- description（128）：可逆整流电源 石墨加热用 20V1000A：NH-CRY20-1000-2，20.0 kW / 20.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：可逆整流电源 石墨加热用 20V1000A（NH-CRY20-1000-2，1000.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-1000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：649；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-9.html
-- title（51）：石墨化电源 80V/25000A 2000kW 可控硅 温控风冷散热｜NH-CRY80-25000-9
-- description（140）：石墨化电源 80V/25000A 2000kW 可控硅 温控风冷散热：NH-CRY80-25000-9，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：石墨化电源 80V/25000A 2000kW 可控硅 温控风冷散热（NH-CRY80-25000-9，25000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：683；图片：6
-
-## /products/crystal-growth/nh-cry50-5000-3.html
-- title（38）：可编程整流电源 晶体生长用 50V5000A｜NH-CRY50-5000-3
-- description（125）：可编程整流电源 晶体生长用 50V5000A：NH-CRY50-5000-3，250 kW / 50 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：可编程整流电源 晶体生长用 50V5000A（NH-CRY50-5000-3，5000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：647；图片：6
-
-## /products/crystal-growth/nh-cry80-25000-16.html
-- title（46）：石墨化炉可控硅整流器 80V/25000A 可编程工艺段｜NH-CRY80-25000-16
-- description（135）：石墨化炉可控硅整流器 80V/25000A 可编程工艺段：NH-CRY80-25000-16，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：石墨化炉可控硅整流器 80V/25000A 可编程工艺段（NH-CRY80-25000-16，25000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：652；图片：6
-
-## /products/crystal-growth/nh-cry36-4000-8.html
-- title（47）：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高｜NH-CRY36-4000-8
-- description（133）：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高：NH-CRY36-4000-8，144 kW / 36 V / 4000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高（NH-CRY36-4000-8，4000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：675；图片：6
-
-## /products/crystal-growth/nh-cry100-5000-3.html
-- title（42）：多晶硅还原工艺100V5000A晶闸管整流电源装置｜NH-CRY100-5000-3
-- description（130）：多晶硅还原工艺100V5000A晶闸管整流电源装置：NH-CRY100-5000-3，500 kW / 100 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：多晶硅还原工艺100V5000A晶闸管整流电源装置（NH-CRY100-5000-3，5000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：640；图片：6
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

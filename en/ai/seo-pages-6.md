@@ -1,5 +1,41 @@
 # Rectifier Power Supply — seo-pages (6/36)
 
+## /news/process/process-ec-3899-1200.html
+- title（57）：50 A 50 V modular for cathodic protection: process window
+- description（150）：cathodic protection: 50 A 50 V modular for cathodic protection: process window. 200 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protection cur
+- h1：50 A 50 V modular for cathodic protection: process window
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-3899-1200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：984；图片：3
+
+## /news/process/process-foil-4472-321.html
+- title（60）：60 V 5,000 A high-power rectifier for copper foil production
+- description（121）：60 V 5,000 A high-power rectifier for copper foil production: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 5,000 A high-power rectifier for copper foil production
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-foil-4472-321.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/process/process-h2-1553-1968.html
+- title（58）：H2 electrolysis: bath temperature and current (multi-tank)
+- description（150）：water electrolysis for hydrogen — bath temperature and current efficiency (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 k
+- h1：H2 electrolysis: bath temperature and current (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-h2-1553-1968.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：993；图片：3
+
+## /news/process/process-battery-5122-7884.html
+- title（51）：220 V 150 A air-cooled rectifier for heat treatment
+- description（112）：220 V 150 A air-cooled rectifier for heat treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 150 A air-cooled rectifier for heat treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-5122-7884.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：856；图片：3
+
 ## /news/process/process-alu-1228-7400.html
 - title（52）：Al smelting: bath temperature and current (retrofit)
 - description（150）：aluminium smelting — bath temperature and current efficiency (legacy rectifier retrofit): 16,000 A at 900 V (1000 kW × 15 cabinets (15,000 kW in total
@@ -1235,12 +1271,12 @@
 
 ## /news/process/page-14.html
 - title（45）：Process & Standards - page 14 - Nenghua Power
-- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 14, newest first. 795 articles with parameter tables, worked examples and
+- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 14, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 14
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-14.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1850；图片：3
+- 词数：1858；图片：3
 
 ## /news/process/process-anodizing-4522-9352.html
 - title（54）：110 V 800 A high-power rectifier for aluminium profile
@@ -2277,6 +2313,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：856；图片：3
 
+## /news/process/process-plating-6965-9669.html
+- title（58）：laboratory electrolysis ripple control and coating quality
+- description（150）：A 744.0 kW example of ripple control and coating quality in laboratory electrolysis: 30,000 A at 24.8 V, with boundary conditions and on-site verifica
+- h1：laboratory electrolysis ripple control and coating quality
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-plating-6965-9669.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1249；图片：3
+
 ## /news/process/process-battery-4271-3924.html
 - title（44）：72 V 20 A thyristor rectifier for capacitors
 - description（105）：72 V 20 A thyristor rectifier for capacitors: process window, cable and busbar sizing, acceptance checks.
@@ -2441,12 +2486,12 @@
 
 ## /news/process/page-13.html
 - title（45）：Process & Standards - page 13 - Nenghua Power
-- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 13, newest first. 795 articles with parameter tables, worked examples and
+- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 13, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 13
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1796；图片：3
+- 词数：1781；图片：3
 
 ## /news/process/process-battery-5601-3551.html
 - title（52）：36 V 20 A stabilised rectifier for charging stations
@@ -2531,12 +2576,12 @@
 
 ## /news/process/page-17.html
 - title（45）：Process & Standards - page 17 - Nenghua Power
-- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 17, newest first. 795 articles with parameter tables, worked examples and
+- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 17, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 17
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-17.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2188；图片：3
+- 词数：2184；图片：3
 
 ## /news/process/process-battery-2792-3610.html
 - title（55）：200 A 300 V modular for burn-in testing: process window
@@ -3044,12 +3089,12 @@
 
 ## /news/process/page-12.html
 - title（45）：Process & Standards - page 12 - Nenghua Power
-- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 12, newest first. 795 articles with parameter tables, worked examples and
+- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 12, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 12
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-12.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1817；图片：3
+- 词数：1805；图片：3
 
 ## /news/process/process-anodizing-2275-9768.html
 - title（53）：2000 A 24 V high-frequency switching (1,100 A / 18 V)
@@ -3242,12 +3287,12 @@
 
 ## /news/process/page-5.html
 - title（44）：Process & Standards - page 5 - Nenghua Power
-- description（157）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 5, newest first. 795 articles with parameter tables, worked examples and
+- description（157）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 5, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 5
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1565；图片：3
+- 词数：1574；图片：3
 
 ## /news/process/process-cu-1248-5972.html
 - title（60）：Cu/Zn electrowinning: electrode spacing and plate (retrofit)
@@ -3773,7 +3818,7 @@
 
 ## /news/process/page-18.html
 - title（45）：Process & Standards - page 18 - Nenghua Power
-- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 18, newest first. 795 articles with parameter tables, worked examples and
+- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 18, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 18
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-18.html
 - hreflang：en,x-default,zh-CN
@@ -3800,12 +3845,12 @@
 
 ## /news/process/page-11.html
 - title（45）：Process & Standards - page 11 - Nenghua Power
-- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 11, newest first. 795 articles with parameter tables, worked examples and
+- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 11, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 11
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-11.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1542；图片：3
+- 词数：1532；图片：3
 
 ## /news/process/process-plating-3307-9430.html
 - title（55）：2000 A 18 V high-frequency switching for hard chrome #3
@@ -3854,12 +3899,21 @@
 
 ## /news/process/page-7.html
 - title（44）：Process & Standards - page 7 - Nenghua Power
-- description（157）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 7, newest first. 795 articles with parameter tables, worked examples and
+- description（157）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 7, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 7
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1544；图片：3
+- 词数：1541；图片：3
+
+## /news/process/process-battery-6962-290.html
+- title（61）：laser power supply efficiency, energy and power cost on a 7.6
+- description（145）：A 7.6 kW example of efficiency, energy and power cost in laser power supply: 9,536 A at 0.8 V, with boundary conditions and on-site verification.
+- h1：laser power supply efficiency, energy and power cost on a 7.6
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-battery-6962-290.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1177；图片：3
 
 ## /news/process/process-battery-5192-1133.html
 - title（54）：24 V 150 A three-phase rectifier for battery formation
@@ -3923,6 +3977,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：887；图片：3
+
+## /news/process/process-ec-6963-5641.html
+- title（61）：cathodic protection harmonics, power factor and the rectifier
+- description（150）：A 1,323.0 kW example of harmonics, power factor and the rectifier transformer in cathodic protection: 30,000 A at 44.1 V, with boundary conditions and
+- h1：cathodic protection harmonics, power factor and the rectifier
+- canonical：https://zhengliu.nhpwr.com/en/news/process/process-ec-6963-5641.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1174；图片：3
 
 ## /news/process/process-h2-1743-1659.html
 - title（59）：H2 electrolysis: current density and throughput (acid mist)
@@ -4106,12 +4169,12 @@
 
 ## /news/process/page-10.html
 - title（45）：Process & Standards - page 10 - Nenghua Power
-- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 10, newest first. 795 articles with parameter tables, worked examples and
+- description（158）：Process & Standards by industry, with parameter tables and acceptance criteria. Page 10, newest first. 799 articles with parameter tables, worked examples and
 - h1：Process & Standards — page 10
 - canonical：https://zhengliu.nhpwr.com/en/news/process/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1613；图片：3
+- 词数：1617；图片：3
 
 ## /news/process/process-anodizing-4048-3108.html
 - title（48）：60 V 30 A high-frequency rectifier for anodising
@@ -4250,12 +4313,12 @@
 
 ## /news/case/page-51.html
 - title（43）：Application Cases - page 51 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 51, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 51, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 51
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-51.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2154；图片：3
+- 词数：2151；图片：3
 
 ## /news/case/case-pcb-2018-7327.html
 - title（60）：500 A 12 V IGBT water-cooled for PCB plating: retrofit notes
@@ -4295,12 +4358,12 @@
 
 ## /news/case/page-58.html
 - title（43）：Application Cases - page 58 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 58, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 58, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 58
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-58.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2088；图片：3
+- 词数：2091；图片：3
 
 ## /news/case/case-battery-2750-8637.html
 - title（61）：200 A 400 V pulse for electrophoretic coating: retrofit notes
@@ -4436,69 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：885；图片：3
-
-## /news/case/case-battery-6477-6952.html
-- title（45）：72 V 200 A battery charger for energy storage
-- description（106）：72 V 200 A battery charger for energy storage: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 200 A battery charger for energy storage
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6477-6952.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：863；图片：3
-
-## /news/case/page-20.html
-- title（43）：Application Cases - page 20 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 20, newest first. 2344 articles with parameter tables, worked examples and
-- h1：Application Cases — page 20
-- canonical：https://zhengliu.nhpwr.com/en/news/case/page-20.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1675；图片：3
-
-## /news/case/case-chlor-0147-763.html
-- title（61）：chlor-alkali: membrane caustic plant, 5 MW 6-pulse (retrofit)
-- description（150）：chlor-alkali electrolysis an efficiency replacement — membrane caustic plant (legacy rectifier retrofit): 13,500 A at 400 V (1000 kW × 6 cabinets (6,0
-- h1：chlor-alkali: membrane caustic plant, 5 MW 6-pulse (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-chlor-0147-763.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1073；图片：3
-
-## /news/case/case-battery-6621-2118.html
-- title（53）：800 V 30 A high-voltage rectifier for electrodialysis
-- description（114）：800 V 30 A high-voltage rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
-- h1：800 V 30 A high-voltage rectifier for electrodialysis
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6621-2118.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：891；图片：3
-
-## /news/case/case-battery-0347-5167.html
-- title（60）：battery formation: storage pack cycling 6-pulse (multi-tank)
-- description（150）：battery formation and cycling an efficiency replacement — storage pack cycling (multi-tank parallel line): 110 A at 300 V (30 kW single cabinet) for a
-- h1：battery formation: storage pack cycling 6-pulse (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-0347-5167.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1105；图片：3
-
-## /news/case/case-cu-0857-2411.html
-- title（49）：Cu/Zn electrowinning: zinc 6-pulse(energy saving)
-- description（150）：copper and zinc electrowinning a single-tank addition — zinc electrowinning plant (energy cost sensitive): 37,500 A at 200 V (1000 kW × 8 cabinets (8,
-- h1：Cu/Zn electrowinning: zinc 6-pulse(energy saving)
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0857-2411.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：1128；图片：3
-
-## /news/case/case-ec-5277-635.html
-- title（56）：72 V 30 A three-phase rectifier for wastewater treatment
-- description（117）：72 V 30 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 30 A three-phase rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-5277-635.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：881；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

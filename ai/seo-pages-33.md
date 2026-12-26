@@ -1,5 +1,104 @@
 # 整流电源 — seo-pages (33/36)
 
+## /products/cathodic-protection/nh-cpr24-80-5.html
+- title（43）：埋地管网防腐整流电源 1.92kW 24V80A 有源滤波｜NH-CPR24-80-5
+- description（126）：埋地管网防腐整流电源 1.92kW 24V80A 有源滤波：NH-CPR24-80-5，1.92 kW / 24 V / 80 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：埋地管网防腐整流电源 1.92kW 24V80A 有源滤波（NH-CPR24-80-5，80A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr24-80-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：673；图片：6
+
+## /products/cathodic-protection/nh-cpr36-300-12.html
+- title（41）：桥梁防腐专用恒压恒流可调整流电源 36V/300A｜NH-CPR36-300-12
+- description（129）：桥梁防腐专用恒压恒流可调整流电源 36V/300A：NH-CPR36-300-12，10.8 kW / 36.0 V / 300.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：桥梁防腐专用恒压恒流可调整流电源 36V/300A（NH-CPR36-300-12，300.0A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr36-300-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
+
+## /products/cathodic-protection/nh-cpr24-80-12.html
+- title（42）：海洋平台防腐整流电源 1.92kW 24V80A 可逆｜NH-CPR24-80-12
+- description（129）：海洋平台防腐整流电源 1.92kW 24V80A 可逆：NH-CPR24-80-12，1.92 kW / 24.0 V / 80.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：海洋平台防腐整流电源 1.92kW 24V80A 可逆（NH-CPR24-80-12，80.0A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr24-80-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/cathodic-protection/nh-cpr24-150-10.html
+- title（40）：储罐阴极保护工艺24V150A晶闸管整流电源装置｜NH-CPR24-150-10
+- description（127）：储罐阴极保护工艺24V150A晶闸管整流电源装置：NH-CPR24-150-10，3.6 kW / 24.0 V / 150.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：储罐阴极保护工艺24V150A晶闸管整流电源装置（NH-CPR24-150-10，150.0A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr24-150-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
+
+## /products/cathodic-protection/nh-cpr24-50-12.html
+- title（39）：24V50A触摸屏控制整流电源 埋地管网防腐专用｜NH-CPR24-50-12
+- description（125）：24V50A触摸屏控制整流电源 埋地管网防腐专用：NH-CPR24-50-12，1.2 kW / 24.0 V / 50.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：24V50A触摸屏控制整流电源 埋地管网防腐专用（NH-CPR24-50-12，50.0A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr24-50-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：671；图片：6
+
+## /products/cathodic-protection/nh-cpr36-200-2.html
+- title（36）：36V200A 海洋平台防腐紧凑型整流电源｜NH-CPR36-200-2
+- description（119）：36V200A 海洋平台防腐紧凑型整流电源：NH-CPR36-200-2，7.2 kW / 36 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V200A 海洋平台防腐紧凑型整流电源（NH-CPR36-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr36-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：648；图片：6
+
+## /products/cathodic-protection/nh-cpr60-300-8.html
+- title（42）：桥梁防腐PLC控制整流电源柜 60V300A 成套供货｜NH-CPR60-300-8
+- description（130）：桥梁防腐PLC控制整流电源柜 60V300A 成套供货：NH-CPR60-300-8，18.0 kW / 60.0 V / 300.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：桥梁防腐PLC控制整流电源柜 60V300A 成套供货（NH-CPR60-300-8，300.0A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr60-300-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：676；图片：6
+
+## /products/cathodic-protection/nh-cpr24-20-6.html
+- title（39）：恒压恒流可调整流电源 海洋平台防腐用 24V20A｜NH-CPR24-20-6
+- description（126）：恒压恒流可调整流电源 海洋平台防腐用 24V20A：NH-CPR24-20-6，0.48 kW / 24.0 V / 20.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：恒压恒流可调整流电源 海洋平台防腐用 24V20A（NH-CPR24-20-6，20.0A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr24-20-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：656；图片：6
+
+## /products/cathodic-protection/nh-cpr48-30-9.html
+- title（36）：储罐阴极保护工艺48V30A防爆整流电源装置｜NH-CPR48-30-9
+- description（123）：储罐阴极保护工艺48V30A防爆整流电源装置：NH-CPR48-30-9，1.44 kW / 48.0 V / 30.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：储罐阴极保护工艺48V30A防爆整流电源装置（NH-CPR48-30-9，30.0A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr48-30-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
+## /products/cathodic-protection/nh-cpr48-100-2.html
+- title（37）：48V100A 埋地管网防腐双反星形整流电源｜NH-CPR48-100-2
+- description（120）：48V100A 埋地管网防腐双反星形整流电源：NH-CPR48-100-2，4.8 kW / 48 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：48V100A 埋地管网防腐双反星形整流电源（NH-CPR48-100-2，100A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr48-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
+
+## /products/cathodic-protection/nh-cpr60-100-10.html
+- title（40）：埋地管网防腐专用双极性整流电源 60V/100A｜NH-CPR60-100-10
+- description（127）：埋地管网防腐专用双极性整流电源 60V/100A：NH-CPR60-100-10，6.0 kW / 60.0 V / 100.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：埋地管网防腐专用双极性整流电源 60V/100A（NH-CPR60-100-10，100.0A）
+- canonical：https://zhengliu.nhpwr.com/products/cathodic-protection/nh-cpr60-100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：658；图片：6
+
 ## /products/cathodic-protection/nh-cpr24-50-5.html
 - title（38）：24V50A触摸屏控制整流电源 埋地管网防腐专用｜NH-CPR24-50-5
 - description（120）：24V50A触摸屏控制整流电源 埋地管网防腐专用：NH-CPR24-50-5，1.2 kW / 24 V / 50 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：627；图片：6
-
-## /products/power-cabinet/nh-pwr0003-800.html
-- title（52）：NH-PWR0003-800 3kW/800V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（82）：NH-PWR0003-800 大功率整流柜：3 kW，800 V，4 A，12 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：3kW/800V 大功率整流柜（4A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0003-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：631；图片：6
-
-## /products/power-cabinet/nh-pwr0002-110.html
-- title（52）：NH-PWR0002-110 2kW/110V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（82）：NH-PWR0002-110 大功率整流柜：2 kW，110 V，18 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：2kW/110V 大功率整流柜（18A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0002-110.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
-
-## /products/power-cabinet/nh-pwr0002-750.html
-- title（52）：NH-PWR0002-750 2kW/750V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（82）：NH-PWR0002-750 大功率整流柜：2 kW，750 V，3 A，12 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：2kW/750V 大功率整流柜（3A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0002-750.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：615；图片：6
-
-## /products/power-cabinet/nh-pwr0001-220.html
-- title（52）：NH-PWR0001-220 1kW/220V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（81）：NH-PWR0001-220 大功率整流柜：1 kW，220 V，5 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：1kW/220V 大功率整流柜（5A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0001-220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：628；图片：6
-
-## /products/power-cabinet/nh-pwr0003-380.html
-- title（52）：NH-PWR0003-380 3kW/380V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（81）：NH-PWR0003-380 大功率整流柜：3 kW，380 V，8 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：3kW/380V 大功率整流柜（8A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0003-380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：613；图片：6
-
-## /products/power-cabinet/nh-pwr0002-200.html
-- title（52）：NH-PWR0002-200 2kW/200V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（82）：NH-PWR0002-200 大功率整流柜：2 kW，200 V，10 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：2kW/200V 大功率整流柜（10A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0002-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：609；图片：6
-
-## /products/power-cabinet/nh-pwr0003-290.html
-- title（52）：NH-PWR0003-290 3kW/290V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（82）：NH-PWR0003-290 大功率整流柜：3 kW，290 V，10 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：3kW/290V 大功率整流柜（10A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0003-290.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：620；图片：6
-
-## /products/power-cabinet/nh-pwr0002-170.html
-- title（52）：NH-PWR0002-170 2kW/170V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（82）：NH-PWR0002-170 大功率整流柜：2 kW，170 V，12 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：2kW/170V 大功率整流柜（12A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0002-170.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
-
-## /products/power-cabinet/nh-pwr0003-180.html
-- title（52）：NH-PWR0003-180 3kW/180V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（82）：NH-PWR0003-180 大功率整流柜：3 kW，180 V，17 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：3kW/180V 大功率整流柜（17A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0003-180.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：629；图片：6
-
-## /products/power-cabinet/nh-pwr0002-210.html
-- title（52）：NH-PWR0002-210 2kW/210V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（82）：NH-PWR0002-210 大功率整流柜：2 kW，210 V，10 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：2kW/210V 大功率整流柜（10A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0002-210.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：625；图片：6
-
-## /products/power-cabinet/nh-pwr0002-300.html
-- title（52）：NH-PWR0002-300 2kW/300V 大功率整流柜 - 整流电源·可控硅整流电源 - 能华机电
-- description（81）：NH-PWR0002-300 大功率整流柜：2 kW，300 V，7 A，6 脉波整流，纹波 ≤1.5%，风冷。济南能华机电设备有限公司生产，附参数表与选型建议。
-- h1：2kW/300V 大功率整流柜（7A）
-- canonical：https://zhengliu.nhpwr.com/products/power-cabinet/nh-pwr0002-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：612；图片：6
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (15/36)
 
+## /news/buying/buying-plating-4485-9936.html
+- title（52）：72 V 1,000 A high-power rectifier for electroplating
+- description（113）：72 V 1,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 1,000 A high-power rectifier for electroplating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4485-9936.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：886；图片：3
+
+## /news/buying/buying-ec-4845-5963.html
+- title（53）：24V 2,000A water-cooled rectifier for electrochemical
+- description（124）：24V 2,000A water-cooled rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
+- h1：24V 2,000A water-cooled rectifier for electrochemical
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4845-5963.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：845；图片：3
+
+## /news/buying/buying-pcb-5862-4699.html
+- title（48）：60 V 30 A pulsed rectifier for PCB manufacturing
+- description（109）：60 V 30 A pulsed rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 30 A pulsed rectifier for PCB manufacturing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5862-4699.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：887；图片：3
+
+## /news/buying/buying-battery-5144-5370.html
+- title（53）：380 V 50 A air-cooled rectifier for induction heating
+- description（114）：380 V 50 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：380 V 50 A air-cooled rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5144-5370.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-battery-4132-2557.html
+- title（53）：220 V 150 A high-frequency rectifier for rail transit
+- description（114）：220 V 150 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
+- h1：220 V 150 A high-frequency rectifier for rail transit
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4132-2557.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/buying/buying-cu-1134-141.html
+- title（53）：Cu/Zn electrowinning rectifier: acceptance (retrofit)
+- description（150）：copper and zinc electrowinning — acceptance and burn-in testing (legacy rectifier retrofit): 43,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in tota
+- h1：Cu/Zn electrowinning rectifier: acceptance (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1134-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：932；图片：3
+
+## /news/buying/buying-battery-1239-141.html
+- title（62）：battery formation rectifier: acceptance and burn-in (retrofit)
+- description（150）：battery formation and cycling — acceptance and burn-in testing (legacy rectifier retrofit): 310 A at 300 V (100 kW single cabinet) for a 57 通道 load at
+- h1：battery formation rectifier: acceptance and burn-in (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1239-141.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：934；图片：3
+
+## /news/buying/buying-ec-5378-874.html
+- title（53）：12 V 300 A modular rectifier for wastewater treatment
+- description（114）：12 V 300 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 300 A modular rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5378-874.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：862；图片：3
+
+## /news/buying/buying-battery-4644-5768.html
+- title（44）：48 V 150 A smart rectifier for cable testing
+- description（105）：48 V 150 A smart rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 150 A smart rectifier for cable testing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4644-5768.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：864；图片：3
+
+## /news/buying/buying-plating-6892-7331.html
+- title（51）：110 V 30 A DC rectifier for metal surface finishing
+- description（112）：110 V 30 A DC rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A DC rectifier for metal surface finishing
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6892-7331.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：892；图片：3
+
+## /news/buying/buying-h2-1319-2920.html
+- title（58）：H2 electrolysis rectifier: spares and service (multi-tank)
+- description（150）：water electrolysis for hydrogen — spares and service response (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total))
+- h1：H2 electrolysis rectifier: spares and service (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1319-2920.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：937；图片：3
+
 ## /news/buying/buying-anodizing-6264-8383.html
 - title（42）：48 V 500 A plating rectifier for anodising
 - description（103）：48 V 500 A plating rectifier for anodising: process window, cable and busbar sizing, acceptance checks.
@@ -11,12 +110,12 @@
 
 ## /news/buying/page-13.html
 - title（39）：Buying Guides - page 13 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 13, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 13, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 13
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1441；图片：3
+- 词数：1439；图片：3
 
 ## /news/buying/buying-anodizing-6860-7707.html
 - title（62）：60 V 300 A DC rectifier for anodising - Rectifier Power Supply
@@ -74,7 +173,7 @@
 
 ## /news/buying/page-17.html
 - title（39）：Buying Guides - page 17 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 17, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 17, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 17
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-17.html
 - hreflang：en,x-default,zh-CN
@@ -1100,12 +1199,12 @@
 
 ## /news/buying/page-12.html
 - title（39）：Buying Guides - page 12 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 12, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 12, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 12
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-12.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1435；图片：3
+- 词数：1437；图片：3
 
 ## /news/buying/buying-battery-5126-5261.html
 - title（54）：220 V 200 A air-cooled rectifier for charging stations
@@ -1442,12 +1541,12 @@
 
 ## /news/buying/page-5.html
 - title（38）：Buying Guides - page 5 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 5, newest first. 1119 articles with parameter tables, worked examples and accep
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 5, newest first. 1120 articles with parameter tables, worked examples and accep
 - h1：Buying Guides — page 5
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1437；图片：3
+- 词数：1435；图片：3
 
 ## /news/buying/buying-battery-5224-5361.html
 - title（46）：48 V 20 A three-phase rectifier for capacitors
@@ -1622,12 +1721,12 @@
 
 ## /news/buying/page-28.html
 - title（39）：Buying Guides - page 28 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 28, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 28, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 28
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2065；图片：3
+- 词数：2108；图片：3
 
 ## /news/buying/buying-cu-4407-7814.html
 - title（50）：36 V 5,000 A high-power rectifier for electrolysis
@@ -1730,12 +1829,12 @@
 
 ## /news/buying/page-24.html
 - title（39）：Buying Guides - page 24 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 24, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 24, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 24
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-24.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1423；图片：3
+- 词数：1425；图片：3
 
 ## /news/buying/buying-plating-5078-2560.html
 - title（59）：72 V 300 A air-cooled rectifier for metal surface finishing
@@ -2171,12 +2270,12 @@
 
 ## /news/buying/page-18.html
 - title（39）：Buying Guides - page 18 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 18, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 18, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 18
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1436；图片：3
+- 词数：1432；图片：3
 
 ## /news/buying/buying-battery-6521-6063.html
 - title（44）：220 V 20 A battery charger for photovoltaics
@@ -2198,12 +2297,12 @@
 
 ## /news/buying/page-11.html
 - title（39）：Buying Guides - page 11 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 11, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 11, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 11
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-11.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1429；图片：3
+- 词数：1427；图片：3
 
 ## /news/buying/buying-battery-6349-9552.html
 - title（55）：110 V 1,500 A plating rectifier for rare earth smelting
@@ -2270,7 +2369,7 @@
 
 ## /news/buying/page-7.html
 - title（38）：Buying Guides - page 7 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 7, newest first. 1119 articles with parameter tables, worked examples and accep
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 7, newest first. 1120 articles with parameter tables, worked examples and accep
 - h1：Buying Guides — page 7
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-7.html
 - hreflang：en,x-default,zh-CN
@@ -2441,7 +2540,7 @@
 
 ## /news/buying/page-21.html
 - title（39）：Buying Guides - page 21 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 21, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 21, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 21
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-21.html
 - hreflang：en,x-default,zh-CN
@@ -2792,7 +2891,7 @@
 
 ## /news/buying/page-10.html
 - title（39）：Buying Guides - page 10 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 10, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 10, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 10
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-10.html
 - hreflang：en,x-default,zh-CN
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
 - 词数：2042；图片：51
-
-## /products/page-126.html
-- title（52）：All rectifier power supplies — p.126 | Nenghua Power
-- description（158）：Page 126. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
-- h1：All rectifier power supplies - page 126
-- canonical：https://zhengliu.nhpwr.com/en/products/page-126.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2090；图片：51
-
-## /products/page-158.html
-- title（52）：All rectifier power supplies — p.158 | Nenghua Power
-- description（158）：Page 158. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
-- h1：All rectifier power supplies - page 158
-- canonical：https://zhengliu.nhpwr.com/en/products/page-158.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2045；图片：51
-
-## /products/page-120.html
-- title（52）：All rectifier power supplies — p.120 | Nenghua Power
-- description（158）：Page 120. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
-- h1：All rectifier power supplies - page 120
-- canonical：https://zhengliu.nhpwr.com/en/products/page-120.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1994；图片：51
-
-## /products/page-28.html
-- title（51）：All rectifier power supplies — p.28 | Nenghua Power
-- description（158）：Page 28. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, ea
-- h1：All rectifier power supplies - page 28
-- canonical：https://zhengliu.nhpwr.com/en/products/page-28.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2278；图片：51
-
-## /products/page-45.html
-- title（51）：All rectifier power supplies — p.45 | Nenghua Power
-- description（158）：Page 45. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, ea
-- h1：All rectifier power supplies - page 45
-- canonical：https://zhengliu.nhpwr.com/en/products/page-45.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2274；图片：51
-
-## /products/page-84.html
-- title（51）：All rectifier power supplies — p.84 | Nenghua Power
-- description（158）：Page 84. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, ea
-- h1：All rectifier power supplies - page 84
-- canonical：https://zhengliu.nhpwr.com/en/products/page-84.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2160；图片：51
-
-## /products/page-118.html
-- title（52）：All rectifier power supplies — p.118 | Nenghua Power
-- description（158）：Page 118. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
-- h1：All rectifier power supplies - page 118
-- canonical：https://zhengliu.nhpwr.com/en/products/page-118.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2090；图片：51
-
-## /products/page-143.html
-- title（52）：All rectifier power supplies — p.143 | Nenghua Power
-- description（158）：Page 143. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
-- h1：All rectifier power supplies - page 143
-- canonical：https://zhengliu.nhpwr.com/en/products/page-143.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2018；图片：51
-
-## /products/page-24.html
-- title（51）：All rectifier power supplies — p.24 | Nenghua Power
-- description（158）：Page 24. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, ea
-- h1：All rectifier power supplies - page 24
-- canonical：https://zhengliu.nhpwr.com/en/products/page-24.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2288；图片：51
-
-## /products/page-202.html
-- title（52）：All rectifier power supplies — p.202 | Nenghua Power
-- description（158）：Page 202. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, e
-- h1：All rectifier power supplies - page 202
-- canonical：https://zhengliu.nhpwr.com/en/products/page-202.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2068；图片：51
-
-## /products/page-93.html
-- title（51）：All rectifier power supplies — p.93 | Nenghua Power
-- description（158）：Page 93. 10000 pre-configured models arranged by power and voltage class; open any model for its datasheet. 10000 models from 1 to 1000 kW and 6 to 1200 V, ea
-- h1：All rectifier power supplies - page 93
-- canonical：https://zhengliu.nhpwr.com/en/products/page-93.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2081；图片：51
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

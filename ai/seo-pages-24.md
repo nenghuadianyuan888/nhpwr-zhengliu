@@ -1,5 +1,104 @@
 # 整流电源 — seo-pages (24/36)
 
+## /products/plating-finishing/nh-plt12-500-66.html
+- title（47）：6kW大功率电镀电源 12V/500A IGBT水冷 输出稳定｜NH-PLT12-500-66
+- description（126）：6kW大功率电镀电源 12V/500A IGBT水冷 输出稳定：NH-PLT12-500-66，6 kW / 12 V / 500 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：6kW大功率电镀电源 12V/500A IGBT水冷 输出稳定（NH-PLT12-500-66，500A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-66.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：695；图片：6
+
+## /products/plating-finishing/nh-plt36-30000-5.html
+- title（40）：36V30000A 镀锌RS485通讯整流电源｜NH-PLT36-30000-5
+- description（117）：36V30000A 镀锌RS485通讯整流电源：NH-PLT36-30000-5，1080.0 kW / 36.0 V / 30000.0 A，12 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V30000A 镀锌RS485通讯整流电源（NH-PLT36-30000-5，30000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt36-30000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：636；图片：6
+
+## /products/plating-finishing/nh-plt15-1000-25.html
+- title（45）：合金电镀电源 15V/1000A 15kW 高频开关机型｜NH-PLT15-1000-25
+- description（126）：合金电镀电源 15V/1000A 15kW 高频开关机型：NH-PLT15-1000-25，15 kW / 15 V / 1000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：合金电镀电源 15V/1000A 15kW 高频开关机型（NH-PLT15-1000-25，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-25.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：687；图片：6
+
+## /products/plating-finishing/nh-plt15-2000-10.html
+- title（45）：定制30kW 15V/2000A 电镀整流电源 脉冲结构｜NH-PLT15-2000-10
+- description（112）：定制30kW 15V/2000A 电镀整流电源 脉冲结构：NH-PLT15-2000-10，30 kW / 15 V / 2000 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：定制30kW 15V/2000A 电镀整流电源 脉冲结构（NH-PLT15-2000-10，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：667；图片：6
+
+## /products/plating-finishing/nh-plt600-50-8.html
+- title（42）：微弧氧化电源 600V/50A 30kW 高频开关机型｜NH-PLT600-50-8
+- description（122）：微弧氧化电源 600V/50A 30kW 高频开关机型：NH-PLT600-50-8，30 kW / 600 V / 50 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：微弧氧化电源 600V/50A 30kW 高频开关机型（NH-PLT600-50-8，50A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt600-50-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/plating-finishing/nh-plt12-300-12.html
+- title（40）：电铸可控硅整流器 12V/300A 可编程工艺段｜NH-PLT12-300-12
+- description（107）：电铸可控硅整流器 12V/300A 可编程工艺段：NH-PLT12-300-12，3.6 kW / 12 V / 300 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电铸可控硅整流器 12V/300A 可编程工艺段（NH-PLT12-300-12，300A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-300-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：625；图片：6
+
+## /products/plating-finishing/nh-plt80-1500-6.html
+- title（46）：硬质氧化用大功率整流柜 80V/1500A 可控硅 恒压恒流｜NH-PLT80-1500-6
+- description（114）：硬质氧化用大功率整流柜 80V/1500A 可控硅 恒压恒流：NH-PLT80-1500-6，120 kW / 80 V / 1500 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：硬质氧化用大功率整流柜 80V/1500A 可控硅 恒压恒流（NH-PLT80-1500-6，1500A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-1500-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：674；图片：6
+
+## /products/plating-finishing/nh-plt48-30000-2.html
+- title（40）：软启动整流电源 阴极电泳用 48V30000A｜NH-PLT48-30000-2
+- description（117）：软启动整流电源 阴极电泳用 48V30000A：NH-PLT48-30000-2，1440.0 kW / 48.0 V / 30000.0 A，12 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：软启动整流电源 阴极电泳用 48V30000A（NH-PLT48-30000-2，30000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-30000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：632；图片：6
+
+## /products/plating-finishing/nh-plt24-3000-6.html
+- title（41）：镀铬十二脉波整流电源柜 24V3000A 成套供货｜NH-PLT24-3000-6
+- description（115）：镀铬十二脉波整流电源柜 24V3000A 成套供货：NH-PLT24-3000-6，72.0 kW / 24.0 V / 3000.0 A，12 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：镀铬十二脉波整流电源柜 24V3000A 成套供货（NH-PLT24-3000-6，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt24-3000-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/plating-finishing/nh-plt15-500-7.html
+- title（43）：电铸可控硅整流柜 15V/500A 模块化并联 支持定制｜NH-PLT15-500-7
+- description（110）：电铸可控硅整流柜 15V/500A 模块化并联 支持定制：NH-PLT15-500-7，7.5 kW / 15 V / 500 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电铸可控硅整流柜 15V/500A 模块化并联 支持定制（NH-PLT15-500-7，500A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：640；图片：6
+
+## /products/plating-finishing/nh-plt18-25000-4.html
+- title（38）：镀铬用18V25000A全封闭防腐整流电源｜NH-PLT18-25000-4
+- description（114）：镀铬用18V25000A全封闭防腐整流电源：NH-PLT18-25000-4，450.0 kW / 18.0 V / 25000.0 A，12 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：镀铬用18V25000A全封闭防腐整流电源（NH-PLT18-25000-4，25000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-25000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
 ## /products/plating-finishing/nh-plt12-15000-6.html
 - title（40）：电镀专用多路输出整流电源 12V/15000A｜NH-PLT12-15000-6
 - description（115）：电镀专用多路输出整流电源 12V/15000A：NH-PLT12-15000-6，180.0 kW / 12.0 V / 15000.0 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：640；图片：6
-
-## /products/plating-finishing/nh-plt12-5000-4.html
-- title（47）：电镀硬铬IGBT水冷整流电源 12V/5000A 可编程工艺段｜NH-PLT12-5000-4
-- description（128）：电镀硬铬IGBT水冷整流电源 12V/5000A 可编程工艺段：NH-PLT12-5000-4，60 kW / 12 V / 5000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电镀硬铬IGBT水冷整流电源 12V/5000A 可编程工艺段（NH-PLT12-5000-4，5000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-5000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：660；图片：6
-
-## /products/plating-finishing/nh-plt12-500-48.html
-- title（47）：12V/500A 五金电镀专用IGBT水冷直流电源 功率因数高｜NH-PLT12-500-48
-- description（126）：12V/500A 五金电镀专用IGBT水冷直流电源 功率因数高：NH-PLT12-500-48，6 kW / 12 V / 500 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：12V/500A 五金电镀专用IGBT水冷直流电源 功率因数高（NH-PLT12-500-48，500A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-48.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：687；图片：6
-
-## /products/plating-finishing/nh-plt100-1000-16.html
-- title（50）：定制100kW 100V/1000A 高压氧化电源 高频开关结构｜NH-PLT100-1000-16
-- description（133）：定制100kW 100V/1000A 高压氧化电源 高频开关结构：NH-PLT100-1000-16，100 kW / 100 V / 1000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：定制100kW 100V/1000A 高压氧化电源 高频开关结构（NH-PLT100-1000-16，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt100-1000-16.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：661；图片：6
-
-## /products/plating-finishing/nh-plt750-30-15.html
-- title（50）：22.5kW大功率微弧氧化电源 750V/30A 高频开关 输出稳定｜NH-PLT750-30-15
-- description（132）：22.5kW大功率微弧氧化电源 750V/30A 高频开关 输出稳定：NH-PLT750-30-15，22.5 kW / 750 V / 30 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：22.5kW大功率微弧氧化电源 750V/30A 高频开关 输出稳定（NH-PLT750-30-15，30A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt750-30-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：654；图片：6
-
-## /products/plating-finishing/nh-plt6-1000-15.html
-- title（49）：6kW 脉冲整流柜 PCB电镀电源 6V/1000A 连续满载运行｜NH-PLT6-1000-15
-- description（114）：6kW 脉冲整流柜 PCB电镀电源 6V/1000A 连续满载运行：NH-PLT6-1000-15，6 kW / 6 V / 1000 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：6kW 脉冲整流柜 PCB电镀电源 6V/1000A 连续满载运行（NH-PLT6-1000-15，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-15.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：649；图片：6
-
-## /products/plating-finishing/nh-plt48-800-8.html
-- title（40）：阴极电泳低纹波整流电源柜 48V800A 成套供货｜NH-PLT48-800-8
-- description（119）：阴极电泳低纹波整流电源柜 48V800A 成套供货：NH-PLT48-800-8，38.4 kW / 48.0 V / 800.0 A，6 脉波整流，纹波 ≤0.5%（RMS），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：阴极电泳低纹波整流电源柜 48V800A 成套供货（NH-PLT48-800-8，800.0A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt48-800-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：633；图片：6
-
-## /products/plating-finishing/nh-plt6-1000-5.html
-- title（36）：6V大电流镀锌整流电源 1000A 紧凑型｜NH-PLT6-1000-5
-- description（101）：6V大电流镀锌整流电源 1000A 紧凑型：NH-PLT6-1000-5，6 kW / 6 V / 1000 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：6V大电流镀锌整流电源 1000A 紧凑型（NH-PLT6-1000-5，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：634；图片：6
-
-## /products/plating-finishing/nh-plt6-1000-28.html
-- title（42）：PCB电镀电源 6V/1000A 6kW 可控硅机型｜NH-PLT6-1000-28
-- description（107）：PCB电镀电源 6V/1000A 6kW 可控硅机型：NH-PLT6-1000-28，6 kW / 6 V / 1000 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：PCB电镀电源 6V/1000A 6kW 可控硅机型（NH-PLT6-1000-28，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-28.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：649；图片：6
-
-## /products/plating-finishing/nh-plt15-1000-27.html
-- title（45）：电镀锌镍合金脉冲整流器 15V/1000A 可编程工艺段｜NH-PLT15-1000-27
-- description（112）：电镀锌镍合金脉冲整流器 15V/1000A 可编程工艺段：NH-PLT15-1000-27，15 kW / 15 V / 1000 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电镀锌镍合金脉冲整流器 15V/1000A 可编程工艺段（NH-PLT15-1000-27，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-1000-27.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：658；图片：6
-
-## /products/plating-finishing/nh-plt80-50-3.html
-- title（35）：有载调压整流电源 静电喷涂用 80V50A｜NH-PLT80-50-3
-- description（105）：有载调压整流电源 静电喷涂用 80V50A：NH-PLT80-50-3，4.0 kW / 80.0 V / 50.0 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：有载调压整流电源 静电喷涂用 80V50A（NH-PLT80-50-3，50.0A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt80-50-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：670；图片：6
-
-## /products/plating-finishing/nh-plt15-500-18.html
-- title（47）：电铸用大功率整流装置 15V/500A IGBT水冷 恒压恒流｜NH-PLT15-500-18
-- description（128）：电铸用大功率整流装置 15V/500A IGBT水冷 恒压恒流：NH-PLT15-500-18，7.5 kW / 15 V / 500 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电铸用大功率整流装置 15V/500A IGBT水冷 恒压恒流（NH-PLT15-500-18，500A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-500-18.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：674；图片：6
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

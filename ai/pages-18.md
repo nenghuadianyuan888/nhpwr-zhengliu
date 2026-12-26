@@ -1,5 +1,6 @@
 # 整流电源 — pages (18/18)
 
+- /news/case/case-anodizing-6049-404.html（news）
 - /news/guide/guide-plating-6050-9422.html（news）
 - /news/process/process-ec-6051-4424.html（news）
 - /news/guide/guide-foil-6052-5735.html（news）
@@ -910,6 +911,16 @@
 - /news/process/process-battery-6957-8654.html（news）
 - /news/process/process-battery-6958-8386.html（news）
 - /news/case/case-battery-6959-8637.html（news）
+- /news/guide/guide-cu-6960-3283.html（news）
+- /news/buying/buying-battery-6961-7449.html（news）
+- /news/process/process-battery-6962-6094.html（news）
+- /news/process/process-ec-6963-4797.html（news）
+- /news/case/case-ec-6964-2227.html（news）
+- /news/process/process-plating-6965-6913.html（news）
+- /news/guide/guide-ec-6966-4543.html（news）
+- /news/maint/maint-battery-6967-343.html（news）
+- /news/process/process-cu-6968-7516.html（news）
+- /news/maint/maint-battery-6969-1092.html（news）
 - /solutions/aluminium（solutions）
 - /solutions/copper-zinc（solutions）
 - /solutions/chlor-alkali（solutions）

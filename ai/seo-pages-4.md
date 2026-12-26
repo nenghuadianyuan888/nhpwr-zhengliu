@@ -1,5 +1,14 @@
 # 整流电源 — seo-pages (4/36)
 
+## /news/guide/guide-battery-2746-6043.html
+- title（35）：电泳涂装直流供电方案：400V/200A整流柜与母线配置 - 整流电源
+- description（109）：电泳涂装·电泳涂装直流供电方案：400V/200A整流柜与母线配置：120 A / 300 V（50 kW 单柜），按 54 路负载、0.5–1.5 A/dm²（按膜厚换算） 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：电泳涂装直流供电方案：400V/200A整流柜与母线配置
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-2746-6043.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：415；图片：3
+
 ## /news/guide/guide-cu-1545-3498.html
 - title（39）：从多槽共用（老整流柜改造）看电解铜锌电积整流电源的容量与型号选择 - 整流电源
 - description（104）：电解铜锌电积 · 多槽共用（老整流柜改造）：42,500 A / 200 V（单柜 1000 kW × 9 台（合计 9,000 kW）），按 135 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
@@ -64,13 +73,13 @@
 - 词数：466；图片：3
 
 ## /news/guide/page-27.html
-- title（26）：选型指南（1922 篇） - 第27页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 27 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 27 页）
+- title（26）：选型指南（1924 篇） - 第27页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 27 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 27 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-27.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：915；图片：3
+- 词数：909；图片：3
 
 ## /news/guide/guide-cu-3115-4611.html
 - title（34）：电解铜用200V/10000A整流装置的散热与防护设计 - 整流电源
@@ -928,13 +937,13 @@
 - 词数：429；图片：3
 
 ## /news/guide/page-36.html
-- title（26）：选型指南（1922 篇） - 第36页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 36 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 36 页）
+- title（26）：选型指南（1924 篇） - 第36页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 36 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 36 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-36.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：858；图片：3
+- 词数：856；图片：3
 
 ## /news/guide/guide-plating-2966-8791.html
 - title（39）：60kW 20V/3000A整流装置：电解抛光工况下的可靠性设计 - 整流电源
@@ -1342,13 +1351,13 @@
 - 词数：412；图片：3
 
 ## /news/guide/page-13.html
-- title（26）：选型指南（1922 篇） - 第13页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 13 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 13 页）
+- title（26）：选型指南（1924 篇） - 第13页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 13 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 13 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：752；图片：3
+- 词数：749；图片：3
 
 ## /news/guide/guide-plating-5850-395.html
 - title（32）：48V300A脉冲整流电源 五金表面处理用高效整流 - 整流电源
@@ -1548,10 +1557,19 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：415；图片：3
 
+## /news/guide/guide-ec-6966-4543.html
+- title（37）：电催化氧化电流核算与整流柜选型怎么看：510.0 kW 实例 - 整流电源
+- description（84）：电催化氧化的电流核算与整流柜选型按 3 m²、31.60 A/dm² 折算 30,000 A / 17.0 V / 510.0 kW，含参数窗口、算例、排查与验收清单。
+- h1：电催化氧化电流核算与整流柜选型怎么看：510.0 kW 实例
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-6966-4543.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：461；图片：3
+
 ## /news/guide/page-17.html
-- title（26）：选型指南（1922 篇） - 第17页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 17 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 17 页）
+- title（26）：选型指南（1924 篇） - 第17页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 17 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 17 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-17.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
@@ -1565,6 +1583,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：459；图片：3
+
+## /news/guide/guide-cu-6960-3283.html
+- title（25）：电解铜控制方式与通讯接口，现场怎么核 - 整流电源
+- description（62）：以 38.1 kW 实例说明电解铜的控制方式与通讯接口：电流 20,068 A、电压 1.9 V，附边界条件与现场核对方法。
+- h1：电解铜控制方式与通讯接口，现场怎么核
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-6960-3283.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：452；图片：3
 
 ## /news/guide/guide-battery-6198-2944.html
 - title（32）：连续铸锭用电镀整流电源 12V5000A 稳定输出 - 整流电源
@@ -1936,9 +1963,9 @@
 - 词数：425；图片：3
 
 ## /news/guide/page-29.html
-- title（26）：选型指南（1922 篇） - 第29页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 29 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 29 页）
+- title（26）：选型指南（1924 篇） - 第29页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 29 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 29 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-29.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
@@ -2341,13 +2368,13 @@
 - 词数：414；图片：3
 
 ## /news/guide/page-37.html
-- title（26）：选型指南（1922 篇） - 第37页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 37 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 37 页）
+- title（26）：选型指南（1924 篇） - 第37页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 37 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 37 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-37.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：884；图片：3
+- 词数：888；图片：3
 
 ## /news/guide/guide-battery-3603-6461.html
 - title（33）：288kW级稀土电解整流器：36V/8000A怎么选 - 整流电源
@@ -2449,13 +2476,13 @@
 - 词数：454；图片：3
 
 ## /news/guide/page-31.html
-- title（26）：选型指南（1922 篇） - 第31页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 31 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 31 页）
+- title（26）：选型指南（1924 篇） - 第31页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 31 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 31 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-31.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：830；图片：3
+- 词数：836；图片：3
 
 ## /news/guide/guide-plating-3281-5587.html
 - title（37）：整流器在电镀硬铬中的防腐防尘结构设计：15V/3000A实例 - 整流电源
@@ -3205,13 +3232,13 @@
 - 词数：465；图片：3
 
 ## /news/guide/page-12.html
-- title（26）：选型指南（1922 篇） - 第12页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 12 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 12 页）
+- title（26）：选型指南（1924 篇） - 第12页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 12 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 12 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-12.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：742；图片：3
+- 词数：746；图片：3
 
 ## /news/guide/guide-ec-2903-4093.html
 - title（36）：10.8kW级电絮凝废水处理整流器：36V/300A怎么选 - 整流电源
@@ -3844,13 +3871,13 @@
 - 词数：410；图片：3
 
 ## /news/guide/page-5.html
-- title（25）：选型指南（1922 篇） - 第5页 - 能华机电
-- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 5 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 5 页）
+- title（25）：选型指南（1924 篇） - 第5页 - 能华机电
+- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 5 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 5 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：758；图片：3
+- 词数：763；图片：3
 
 ## /news/guide/guide-plating-2205-2156.html
 - title（33）：塑料电镀用15V/1200A整流装置的散热与防护设计 - 整流电源
@@ -4078,22 +4105,22 @@
 - 词数：465；图片：3
 
 ## /news/guide/page-28.html
-- title（26）：选型指南（1922 篇） - 第28页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 28 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 28 页）
+- title（26）：选型指南（1924 篇） - 第28页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 28 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 28 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：933；图片：3
+- 词数：937；图片：3
 
 ## /news/guide/page-45.html
-- title（26）：选型指南（1922 篇） - 第45页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 45 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 45 页）
+- title（26）：选型指南（1924 篇） - 第45页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 45 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 45 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-45.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：823；图片：3
+- 词数：813；图片：3
 
 ## /news/guide/guide-plating-2091-3950.html
 - title（33）：五金电镀用15V/2000A直流电源的散热与防护设计 - 整流电源
@@ -4222,13 +4249,13 @@
 - 词数：405；图片：3
 
 ## /news/guide/page-24.html
-- title（26）：选型指南（1922 篇） - 第24页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 24 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 24 页）
+- title（26）：选型指南（1924 篇） - 第24页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 24 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 24 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-24.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：737；图片：3
+- 词数：740；图片：3
 
 ## /news/guide/guide-plating-2036-8014.html
 - title（35）：大功率五金电镀整流柜技术解析：18V/3000A方案设计 - 整流电源
@@ -4472,33 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：410；图片：3
-
-## /news/guide/guide-cu-1550-8705.html
-- title（35）：电解铜锌电积整流电源怎么选（过载能力（老整流柜改造）篇） - 整流电源
-- description（106）：电解铜锌电积 · 过载能力（老整流柜改造）：53,600 A / 200 V（单柜 1000 kW × 11 台（合计 11,000 kW）），按 170 m²、315.0 核算；含工艺窗口、参数配置与验收指标。
-- h1：电解铜锌电积整流电源怎么选（过载能力（老整流柜改造）篇）
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-1550-8705.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：428；图片：3
-
-## /news/guide/guide-cu-2453-643.html
-- title（36）：大功率湿法冶金整流器技术解析：200V/5000A方案设计 - 整流电源
-- description（116）：湿法冶金·大功率湿法冶金整流器技术解析：200V/5000A方案设计：39,300 A / 200 V（单柜 1000 kW × 8 台），按 131 m²、电流密度 250–350 A/m² 核算；含工艺窗口、参数配置与验收指标。
-- h1：大功率湿法冶金整流器技术解析：200V/5000A方案设计
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-cu-2453-643.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：400；图片：3
-
-## /news/guide/guide-pcb-1970-7851.html
-- title（40）：PCB电镀电源工艺匹配：18V/800A 高频开关整流装置调试要点 - 整流电源
-- description（125）：PCB电镀·PCB电镀电源工艺匹配：18V/800A 高频开关整流装置调试要点：1,400 A / 18 V（30 kW 单柜），按 410 dm²、电流密度 板面 2–5 A/dm²、孔内 1–2 A/dm² 核算；含工艺窗口、参数配置与验收指标。
-- h1：PCB电镀电源工艺匹配：18V/800A 高频开关整流装置调试要点
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-pcb-1970-7851.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：430；图片：3
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

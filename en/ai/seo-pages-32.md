@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (32/36)
 
+## /products/vacuum-coating/nh-vac400-500-2.html
+- title（58）：NH-VAC400-500-2 200 kW 400 V / 500 A Vacuum Coating & Beam
+- description（158）：NH-VAC400-500-2 200 kW 400 V / 500 A Vacuum Coating & Beam: 200 kW, 400 V, 500 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：200 kW 400 V / 500 A Vacuum Coating & Beam Rectifiers (NH-VAC400-500-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac400-500-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1465；图片：6
+
+## /products/vacuum-coating/nh-vac800-20-13.html
+- title（51）：NH-VAC800-20-13 800 V 20 A vacuum coating rectifier
+- description（149）：NH-VAC800-20-13 800 V 20 A vacuum coating rectifier: 16 kW, 800 V, 20 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 20 A vacuum coating rectifier (NH-VAC800-20-13)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-20-13.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1425；图片：6
+
+## /products/vacuum-coating/nh-vac100000-100ma-2.html
+- title（58）：NH-VAC100000-100mA-2 10 kW 100000 V / 0.1 A Vacuum Coating
+- description（152）：NH-VAC100000-100mA-2 10 kW 100000 V / 0.1 A Vacuum Coating: 10 kW, 100000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：10 kW 100000 V / 0.1 A Vacuum Coating & Beam Rectifiers (NH-VAC100000-100mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1442；图片：6
+
+## /products/vacuum-coating/nh-vac150000-0p5a-2.html
+- title（58）：NH-VAC150000-0.5A-2 150000 V 0.5 A electron guns rectifier
+- description（152）：NH-VAC150000-0.5A-2 150000 V 0.5 A electron guns rectifier: 75.0 kW, 150000.0 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：150000 V 0.5 A electron guns rectifier (NH-VAC150000-0.5A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac150000-0p5a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/vacuum-coating/nh-vac100000-0p1a.html
+- title（57）：NH-VAC100000-0.1A 100000 V 0.1 A laser supplies rectifier
+- description（155）：NH-VAC100000-0.1A 100000 V 0.1 A laser supplies rectifier: 10.0 kW, 100000.0 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 0.1 A laser supplies rectifier (NH-VAC100000-0.1A)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac100000-0p1a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/vacuum-coating/nh-vac800-80-5.html
+- title（50）：NH-VAC800-80-5 800 V 80 A plasma systems rectifier
+- description（148）：NH-VAC800-80-5 800 V 80 A plasma systems rectifier: 64 kW, 800 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：800 V 80 A plasma systems rectifier (NH-VAC800-80-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac800-80-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/vacuum-coating/nh-vac600-800.html
+- title（50）：NH-VAC600-800 600 V 800 A vacuum coating rectifier
+- description（156）：NH-VAC600-800 600 V 800 A vacuum coating rectifier: 480.0 kW, 600.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：600 V 800 A vacuum coating rectifier (NH-VAC600-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac600-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1439；图片：6
+
+## /products/vacuum-coating/nh-vac10000-100ma-2.html
+- title（62）：NH-VAC10000-100mA-2 1 kW 10000 V / 0.1 A Vacuum Coating & Beam
+- description（154）：NH-VAC10000-100mA-2 1 kW 10000 V / 0.1 A Vacuum Coating & Beam: 1 kW, 10000 V, 0.1 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1 kW 10000 V / 0.1 A Vacuum Coating & Beam Rectifiers (NH-VAC10000-100mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac10000-100ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/vacuum-coating/nh-vac1500-3000ma.html
+- title（59）：NH-VAC1500-3000mA 4.5 kW 1500 V / 3 A Vacuum Coating & Beam
+- description（158）：NH-VAC1500-3000mA 4.5 kW 1500 V / 3 A Vacuum Coating & Beam: 4.5 kW, 1500 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.5 kW 1500 V / 3 A Vacuum Coating & Beam Rectifiers (NH-VAC1500-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1464；图片：6
+
+## /products/vacuum-coating/nh-vac48-200-19.html
+- title（51）：NH-VAC48-200-19 48 V 200 A laser supplies rectifier
+- description（150）：NH-VAC48-200-19 48 V 200 A laser supplies rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A laser supplies rectifier (NH-VAC48-200-19)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac48-200-19.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/vacuum-coating/nh-vac1500-50ma.html
+- title（61）：NH-VAC1500-50mA 0.07 kW 1500 V / 0.05 A Vacuum Coating & Beam
+- description（152）：NH-VAC1500-50mA 0.07 kW 1500 V / 0.05 A Vacuum Coating & Beam: 0.07 kW, 1500 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：0.07 kW 1500 V / 0.05 A Vacuum Coating & Beam Rectifiers (NH-VAC1500-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/vacuum-coating/nh-vac1500-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1474；图片：6
+
 ## /products/vacuum-coating/nh-vac800-25-21.html
 - title（57）：NH-VAC800-25-21 800 V 25 A magnetron sputtering rectifier
 - description（155）：NH-VAC800-25-21 800 V 25 A magnetron sputtering rectifier: 20 kW, 800 V, 25 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1417；图片：6
-
-## /products/cathodic-protection/nh-cpr24-80-5.html
-- title（53）：NH-CPR24-80-5 1.92 kW 24 V / 80 A Cathodic Protection
-- description（155）：NH-CPR24-80-5 1.92 kW 24 V / 80 A Cathodic Protection Rectifiers: 1.92 kW, 24 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：1.92 kW 24 V / 80 A Cathodic Protection Rectifiers (NH-CPR24-80-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/cathodic-protection/nh-cpr36-300-12.html
-- title（56）：NH-CPR36-300-12 36 V 300 A cathodic protection rectifier
-- description（152）：NH-CPR36-300-12 36 V 300 A cathodic protection rectifier: 10.8 kW, 36.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：36 V 300 A cathodic protection rectifier (NH-CPR36-300-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-300-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1408；图片：6
-
-## /products/cathodic-protection/nh-cpr24-80-12.html
-- title（54）：NH-CPR24-80-12 24 V 80 A cathodic protection rectifier
-- description（157）：NH-CPR24-80-12 24 V 80 A cathodic protection rectifier: 1.92 kW, 24.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 80 A cathodic protection rectifier (NH-CPR24-80-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
-
-## /products/cathodic-protection/nh-cpr24-150-10.html
-- title（56）：NH-CPR24-150-10 24 V 150 A cathodic protection rectifier
-- description（151）：NH-CPR24-150-10 24 V 150 A cathodic protection rectifier: 3.6 kW, 24.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：24 V 150 A cathodic protection rectifier (NH-CPR24-150-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/cathodic-protection/nh-cpr24-50-12.html
-- title（54）：NH-CPR24-50-12 24 V 50 A cathodic protection rectifier
-- description（156）：NH-CPR24-50-12 24 V 50 A cathodic protection rectifier: 1.2 kW, 24.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 50 A cathodic protection rectifier (NH-CPR24-50-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1396；图片：6
-
-## /products/cathodic-protection/nh-cpr36-200-2.html
-- title（54）：NH-CPR36-200-2 7.2 kW 36 V / 200 A Cathodic Protection
-- description（153）：NH-CPR36-200-2 7.2 kW 36 V / 200 A Cathodic Protection: 7.2 kW, 36 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：7.2 kW 36 V / 200 A Cathodic Protection Rectifiers (NH-CPR36-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1428；图片：6
-
-## /products/cathodic-protection/nh-cpr60-300-8.html
-- title（55）：NH-CPR60-300-8 60 V 300 A cathodic protection rectifier
-- description（151）：NH-CPR60-300-8 60 V 300 A cathodic protection rectifier: 18.0 kW, 60.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：60 V 300 A cathodic protection rectifier (NH-CPR60-300-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-300-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1397；图片：6
-
-## /products/cathodic-protection/nh-cpr24-20-6.html
-- title（53）：NH-CPR24-20-6 24 V 20 A cathodic protection rectifier
-- description（156）：NH-CPR24-20-6 24 V 20 A cathodic protection rectifier: 0.48 kW, 24.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：24 V 20 A cathodic protection rectifier (NH-CPR24-20-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-20-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/cathodic-protection/nh-cpr48-30-9.html
-- title（53）：NH-CPR48-30-9 48 V 30 A cathodic protection rectifier
-- description（156）：NH-CPR48-30-9 48 V 30 A cathodic protection rectifier: 1.44 kW, 48.0 V, 30.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：48 V 30 A cathodic protection rectifier (NH-CPR48-30-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-30-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/cathodic-protection/nh-cpr48-100-2.html
-- title（54）：NH-CPR48-100-2 4.8 kW 48 V / 100 A Cathodic Protection
-- description（153）：NH-CPR48-100-2 4.8 kW 48 V / 100 A Cathodic Protection: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：4.8 kW 48 V / 100 A Cathodic Protection Rectifiers (NH-CPR48-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/cathodic-protection/nh-cpr60-100-10.html
-- title（56）：NH-CPR60-100-10 60 V 100 A cathodic protection rectifier
-- description（151）：NH-CPR60-100-10 60 V 100 A cathodic protection rectifier: 6.0 kW, 60.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：60 V 100 A cathodic protection rectifier (NH-CPR60-100-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-100-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

@@ -1,5 +1,6 @@
 # Rectifier Power Supply — pages (15/18)
 
+- /news/guide/guide-anodizing-3049-9768.html（news）
 - /news/guide/guide-plating-3050-158.html（news）
 - /news/case/case-plating-3051-158.html（news）
 - /news/guide/guide-plating-3052-5927.html（news）
@@ -999,6 +1000,5 @@
 - /news/guide/guide-cu-4046-6661.html（news）
 - /news/buying/buying-plating-4047-6661.html（news）
 - /news/process/process-anodizing-4048-3108.html（news）
-- /news/guide/guide-ec-4049-1114.html（news）
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

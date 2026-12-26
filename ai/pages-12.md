@@ -1,5 +1,6 @@
 # 整流电源 — pages (12/18)
 
+- /news/case/case-plating-0049-9214.html（news）
 - /news/case/case-plating-0050-9214.html（news）
 - /news/case/case-plating-0051-9214.html（news）
 - /news/case/case-plating-0052-5205.html（news）
@@ -999,6 +1000,5 @@
 - /news/qa/qa-chlor-1046-4737.html（news）
 - /news/maint/maint-cu-1047-265.html（news）
 - /news/process/process-h2-1048-1753.html（news）
-- /news/buying/buying-pcb-1049-8075.html（news）
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

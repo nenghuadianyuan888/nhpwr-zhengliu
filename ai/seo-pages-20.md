@@ -1,5 +1,104 @@
 # 整流电源 — seo-pages (20/36)
 
+## /products/metal-electrolysis/nh-met36-1000-3.html
+- title（36）：36V1000A高效率整流电源 电解专用｜NH-MET36-1000-3
+- description（103）：36V1000A高效率整流电源 电解专用：NH-MET36-1000-3，36 kW / 36 V / 1000 A，6 脉波整流，纹波 ≤2%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V1000A高效率整流电源 电解专用（NH-MET36-1000-3，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met36-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
+
+## /products/metal-electrolysis/nh-met24-1000-39.html
+- title（42）：24V大电流铜箔电解整流电源 1000A 高频开关｜NH-MET24-1000-39
+- description（129）：24V大电流铜箔电解整流电源 1000A 高频开关：NH-MET24-1000-39，24.0 kW / 24.0 V / 1000.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤2%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：24V大电流铜箔电解整流电源 1000A 高频开关（NH-MET24-1000-39，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met24-1000-39.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：643；图片：6
+
+## /products/metal-electrolysis/nh-met250-6000-15.html
+- title（49）：250V/6000A 电解镍钴专用IGBT水冷整流器 高效节能｜NH-MET250-6000-15
+- description（133）：250V/6000A 电解镍钴专用IGBT水冷整流器 高效节能：NH-MET250-6000-15，1500 kW / 250 V / 6000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤2%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：250V/6000A 电解镍钴专用IGBT水冷整流器 高效节能（NH-MET250-6000-15，6000A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met250-6000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：693；图片：6
+
+## /products/metal-electrolysis/nh-met150-10.html
+- title（36）：电解臭氧用150V8000AN+1冗余整流电源｜NH-MET150-10
+- description（103）：电解臭氧用150V8000AN+1冗余整流电源：NH-MET150-10，1.5 kW / 150 V / 10 A，6 脉波整流，纹波 ≤2%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电解臭氧用150V8000AN+1冗余整流电源（NH-MET150-10，10A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met150-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：634；图片：6
+
+## /products/metal-electrolysis/nh-met36-8000-8.html
+- title（52）：288kW大功率稀土电解电源 36V/8000A IGBT水冷 输出稳定｜NH-MET36-8000-8
+- description（134）：288kW大功率稀土电解电源 36V/8000A IGBT水冷 输出稳定：NH-MET36-8000-8，288 kW / 36 V / 8000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤2%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：288kW大功率稀土电解电源 36V/8000A IGBT水冷 输出稳定（NH-MET36-8000-8，8000A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met36-8000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
+
+## /products/metal-electrolysis/nh-met60-3000-5.html
+- title（38）：电解铜专用软启动整流电源 60V/3000A｜NH-MET60-3000-5
+- description（106）：电解铜专用软启动整流电源 60V/3000A：NH-MET60-3000-5，180 kW / 60 V / 3000 A，6 脉波整流，纹波 ≤2%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电解铜专用软启动整流电源 60V/3000A（NH-MET60-3000-5，3000A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met60-3000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：639；图片：6
+
+## /products/metal-electrolysis/nh-met48-2000-16.html
+- title（42）：恒压恒流可调整流电源 电解制氯用 48V2000A｜NH-MET48-2000-16
+- description（115）：恒压恒流可调整流电源 电解制氯用 48V2000A：NH-MET48-2000-16，96.0 kW / 48.0 V / 2000.0 A，6 脉波整流，纹波 ≤2%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：恒压恒流可调整流电源 电解制氯用 48V2000A（NH-MET48-2000-16，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met48-2000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/metal-electrolysis/nh-met18-1000-4.html
+- title（37）：18V1000A水冷整流电源 电解抛光专用｜NH-MET18-1000-4
+- description（110）：18V1000A水冷整流电源 电解抛光专用：NH-MET18-1000-4，18.0 kW / 18.0 V / 1000.0 A，6 脉波整流，纹波 ≤2%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：18V1000A水冷整流电源 电解抛光专用（NH-MET18-1000-4，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met18-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
+
+## /products/metal-electrolysis/nh-met100-3000-7.html
+- title（40）：100V3000A自动换向整流电源 电解锌专用｜NH-MET100-3000-7
+- description（116）：100V3000A自动换向整流电源 电解锌专用：NH-MET100-3000-7，300.0 kW / 100.0 V / 3000.0 A，12 脉波整流，纹波 ≤2%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：100V3000A自动换向整流电源 电解锌专用（NH-MET100-3000-7，3000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met100-3000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：639；图片：6
+
+## /products/metal-electrolysis/nh-met36-10000-10.html
+- title（48）：36V大电流电解制氯整流电源 10000A Modbus通讯｜NH-MET36-10000-10
+- description（124）：36V大电流电解制氯整流电源 10000A Modbus通讯：NH-MET36-10000-10，360.0 kW / 36.0 V / 10000.0 A，12 脉波整流，纹波 ≤2%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V大电流电解制氯整流电源 10000A Modbus通讯（NH-MET36-10000-10，10000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met36-10000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：619；图片：6
+
+## /products/metal-electrolysis/nh-met100-10000-2.html
+- title（45）：电解锌直流整流电源 100V10000A 有源滤波机型｜NH-MET100-10000-2
+- description（117）：电解锌直流整流电源 100V10000A 有源滤波机型：NH-MET100-10000-2，1000 kW / 100 V / 10000 A，12 脉波整流，纹波 ≤2%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电解锌直流整流电源 100V10000A 有源滤波机型（NH-MET100-10000-2，10000A）
+- canonical：https://zhengliu.nhpwr.com/products/metal-electrolysis/nh-met100-10000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：625；图片：6
+
 ## /products/metal-electrolysis/nh-met400-12000-12.html
 - title（57）：电解锌电源 400V/12000A 4800kW IGBT水冷 过流过压保护｜NH-MET400-12000-12
 - description（142）：电解锌电源 400V/12000A 4800kW IGBT水冷 过流过压保护：NH-MET400-12000-12，4800 kW / 400 V / 12000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤2%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：656；图片：6
-
-## /products/military-test/nh-mil200000-0p01a.html
-- title（43）：雷达发射工艺200kV10mA高效率整流电源装置｜NH-MIL200000-0.01A
-- description（133）：雷达发射工艺200kV10mA高效率整流电源装置：NH-MIL200000-0.01A，2.0 kW / 200000.0 V / 0.01 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：雷达发射工艺200kV10mA高效率整流电源装置（NH-MIL200000-0.01A，0.01A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil200000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：659；图片：6
-
-## /products/military-test/nh-mil600-200-2.html
-- title（44）：电容老炼触摸屏控制整流电源柜 600V200A 成套供货｜NH-MIL600-200-2
-- description（128）：电容老炼触摸屏控制整流电源柜 600V200A 成套供货：NH-MIL600-200-2，120 kW / 600 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电容老炼触摸屏控制整流电源柜 600V200A 成套供货（NH-MIL600-200-2，200A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil600-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：662；图片：6
-
-## /products/military-test/nh-mil100-300.html
-- title（42）：有源滤波型等离子喷涂整流电源 100V/300A 可定制｜NH-MIL100-300
-- description（125）：有源滤波型等离子喷涂整流电源 100V/300A 可定制：NH-MIL100-300，30 kW / 100 V / 300 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：有源滤波型等离子喷涂整流电源 100V/300A 可定制（NH-MIL100-300，300A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil100-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：651；图片：6
-
-## /products/military-test/nh-mil50000-0p2a.html
-- title（45）：远程监控型脉冲功率整流电源 50kV/200mA 可定制｜NH-MIL50000-0.2A
-- description（134）：远程监控型脉冲功率整流电源 50kV/200mA 可定制：NH-MIL50000-0.2A，10.0 kW / 50000.0 V / 0.2 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：远程监控型脉冲功率整流电源 50kV/200mA 可定制（NH-MIL50000-0.2A，0.2A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil50000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：663；图片：6
-
-## /products/military-test/nh-mil48-100-2.html
-- title（34）：48V100A 电渗析双反星形整流电源｜NH-MIL48-100-2
-- description（117）：48V100A 电渗析双反星形整流电源：NH-MIL48-100-2，4.8 kW / 48 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：48V100A 电渗析双反星形整流电源（NH-MIL48-100-2，100A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil48-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：655；图片：6
-
-## /products/military-test/nh-mil600-800.html
-- title（42）：等离子切割远程监控整流电源柜 600V800A 成套供货｜NH-MIL600-800
-- description（126）：等离子切割远程监控整流电源柜 600V800A 成套供货：NH-MIL600-800，480 kW / 600 V / 800 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：等离子切割远程监控整流电源柜 600V800A 成套供货（NH-MIL600-800，800A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil600-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：680；图片：6
-
-## /products/military-test/nh-mil1000-3000ma.html
-- title（42）：多路输出型军工试验整流电源 1kV/3A 可定制｜NH-MIL1000-3000mA
-- description（123）：多路输出型军工试验整流电源 1kV/3A 可定制：NH-MIL1000-3000mA，3 kW / 1000 V / 3 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：多路输出型军工试验整流电源 1kV/3A 可定制（NH-MIL1000-3000mA，3A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil1000-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：670；图片：6
-
-## /products/military-test/nh-mil100000-1a-2.html
-- title（43）：雷达发射直流整流电源 100kV1A 能量回馈机型｜NH-MIL100000-1A-2
-- description（134）：雷达发射直流整流电源 100kV1A 能量回馈机型：NH-MIL100000-1A-2，100.0 kW / 100000.0 V / 1.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：雷达发射直流整流电源 100kV1A 能量回馈机型（NH-MIL100000-1A-2，1.0A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil100000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：670；图片：6
-
-## /products/military-test/nh-mil30000-50ma.html
-- title（41）：超导磁体专用双反星形整流电源 30kV/50mA｜NH-MIL30000-50mA
-- description（128）：超导磁体专用双反星形整流电源 30kV/50mA：NH-MIL30000-50mA，1.5 kW / 30000 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：超导磁体专用双反星形整流电源 30kV/50mA（NH-MIL30000-50mA，0.05A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil30000-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：664；图片：6
-
-## /products/military-test/nh-mil36-300.html
-- title（36）：36V300A 电渗析Modbus通讯整流电源｜NH-MIL36-300
-- description（120）：36V300A 电渗析Modbus通讯整流电源：NH-MIL36-300，10.8 kW / 36 V / 300 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：36V300A 电渗析Modbus通讯整流电源（NH-MIL36-300，300A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil36-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：644；图片：6
-
-## /products/military-test/nh-mil100000-50ma-2.html
-- title（41）：超导磁体用100kV50mA紧凑型整流电源｜NH-MIL100000-50mA-2
-- description（127）：超导磁体用100kV50mA紧凑型整流电源：NH-MIL100000-50mA-2，5 kW / 100000 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：超导磁体用100kV50mA紧凑型整流电源（NH-MIL100000-50mA-2，0.05A）
-- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil100000-50ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：652；图片：6
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

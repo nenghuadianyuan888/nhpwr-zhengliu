@@ -1,5 +1,6 @@
 # Rectifier Power Supply — pages (17/18)
 
+- /news/case/case-battery-5049-778.html（news）
 - /news/case/case-cu-5050-1810.html（news）
 - /news/case/case-plating-5051-1810.html（news）
 - /news/guide/guide-battery-5052-5992.html（news）
@@ -999,6 +1000,5 @@
 - /news/guide/guide-anodizing-6046-7032.html（news）
 - /news/process/process-ec-6047-7473.html（news）
 - /news/process/process-plating-6048-3694.html（news）
-- /news/case/case-anodizing-6049-3694.html（news）
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

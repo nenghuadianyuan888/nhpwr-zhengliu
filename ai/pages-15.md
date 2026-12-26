@@ -1,5 +1,6 @@
 # 整流电源 — pages (15/18)
 
+- /news/guide/guide-anodizing-3049-4518.html（news）
 - /news/guide/guide-plating-3050-7882.html（news）
 - /news/case/case-plating-3051-2188.html（news）
 - /news/guide/guide-plating-3052-9638.html（news）
@@ -999,6 +1000,5 @@
 - /news/guide/guide-cu-4046-1729.html（news）
 - /news/buying/buying-plating-4047-5058.html（news）
 - /news/process/process-anodizing-4048-2554.html（news）
-- /news/guide/guide-ec-4049-1661.html（news）
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

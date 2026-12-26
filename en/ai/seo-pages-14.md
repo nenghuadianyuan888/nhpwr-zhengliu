@@ -1,5 +1,95 @@
 # Rectifier Power Supply — seo-pages (14/36)
 
+## /news/buying/buying-cu-4309-4130.html
+- title（48）：110 V 500 A thyristor rectifier for electrolysis
+- description（109）：110 V 500 A thyristor rectifier for electrolysis: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 500 A thyristor rectifier for electrolysis
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-4309-4130.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：866；图片：3
+
+## /news/buying/page-2.html
+- title（38）：Buying Guides - page 2 - Nenghua Power
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 2, newest first. 1120 articles with parameter tables, worked examples and accep
+- h1：Buying Guides — page 2
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/page-2.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1411；图片：3
+
+## /news/buying/buying-battery-5366-6942.html
+- title（41）：12 V 50 A modular rectifier for DC panels
+- description（102）：12 V 50 A modular rectifier for DC panels: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 50 A modular rectifier for DC panels
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5366-6942.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：873；图片：3
+
+## /news/buying/buying-battery-6409-9455.html
+- title（44）：48 V 20 A battery charger for energy storage
+- description（105）：48 V 20 A battery charger for energy storage: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 20 A battery charger for energy storage
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6409-9455.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：875；图片：3
+
+## /news/buying/buying-ec-5264-7811.html
+- title（57）：60 V 150 A three-phase rectifier for wastewater treatment
+- description（118）：60 V 150 A three-phase rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 150 A three-phase rectifier for wastewater treatment
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5264-7811.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：846；图片：3
+
+## /news/buying/buying-plating-6361-5169.html
+- title（40）：12 V 10 A battery charger for laboratory
+- description（101）：12 V 10 A battery charger for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：12 V 10 A battery charger for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6361-5169.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：878；图片：3
+
+## /news/buying/buying-plating-5846-4014.html
+- title（42）：48 V 200 A pulsed rectifier for laboratory
+- description（103）：48 V 200 A pulsed rectifier for laboratory: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 200 A pulsed rectifier for laboratory
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-5846-4014.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：860；图片：3
+
+## /news/buying/buying-battery-4041-3914.html
+- title（57）：48 V 500 A high-frequency rectifier for induction heating
+- description（118）：48 V 500 A high-frequency rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 500 A high-frequency rectifier for induction heating
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4041-3914.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：900；图片：3
+
+## /news/buying/buying-battery-6443-2412.html
+- title（43）：60 V 50 A battery charger for photovoltaics
+- description（104）：60 V 50 A battery charger for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 50 A battery charger for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6443-2412.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：872；图片：3
+
+## /news/buying/buying-battery-6282-5443.html
+- title（51）：60 V 500 A plating rectifier for continuous casting
+- description（112）：60 V 500 A plating rectifier for continuous casting: process window, cable and busbar sizing, acceptance checks.
+- h1：60 V 500 A plating rectifier for continuous casting
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6282-5443.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：892；图片：3
+
 ## /news/buying/buying-plating-4237-6630.html
 - title（58）：48 V 300 A thyristor rectifier for metal surface finishing
 - description（119）：48 V 300 A thyristor rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
@@ -227,12 +317,12 @@
 
 ## /news/buying/page-23.html
 - title（39）：Buying Guides - page 23 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 23, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 23, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 23
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1443；图片：3
+- 词数：1441；图片：3
 
 ## /news/buying/buying-battery-6391-8435.html
 - title（47）：24 V 30 A battery charger for charging stations
@@ -416,12 +506,12 @@
 
 ## /news/buying/page-8.html
 - title（38）：Buying Guides - page 8 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 8, newest first. 1119 articles with parameter tables, worked examples and accep
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 8, newest first. 1120 articles with parameter tables, worked examples and accep
 - h1：Buying Guides — page 8
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1440；图片：3
+- 词数：1444；图片：3
 
 ## /news/buying/buying-ec-6916-9784.html
 - title（48）：220 V 50 A DC rectifier for wastewater treatment
@@ -774,6 +864,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：870；图片：3
 
+## /news/buying/buying-battery-6961-6862.html
+- title（60）：vacuum coating factory acceptance and burn-in: how to verify
+- description（140）：A 167.1 kW example of factory acceptance and burn-in in vacuum coating: 220 A at 758.4 V, with boundary conditions and on-site verification.
+- h1：vacuum coating factory acceptance and burn-in: how to verify
+- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-6961-6862.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1176；图片：3
+
 ## /news/buying/buying-chlor-6274-1582.html
 - title（47）：48 V 1,500 A plating rectifier for chlor-alkali
 - description（108）：48 V 1,500 A plating rectifier for chlor-alkali: process window, cable and busbar sizing, acceptance checks.
@@ -875,7 +974,7 @@
 
 ## /news/buying/page-16.html
 - title（39）：Buying Guides - page 16 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 16, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 16, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 16
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-16.html
 - hreflang：en,x-default,zh-CN
@@ -902,12 +1001,12 @@
 
 ## /news/buying/page-25.html
 - title（39）：Buying Guides - page 25 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 25, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 25, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 25
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1453；图片：3
+- 词数：1437；图片：3
 
 ## /news/buying/buying-ec-6676-1720.html
 - title（60）：1,200 V 20 A high-voltage rectifier for wastewater treatment
@@ -947,12 +1046,12 @@
 
 ## /news/buying/page-19.html
 - title（39）：Buying Guides - page 19 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 19, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 19, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 19
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-19.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1442；图片：3
+- 词数：1444；图片：3
 
 ## /news/buying/buying-plating-1034-3881.html
 - title（46）：plating rectifier: spares and service response
@@ -1055,7 +1154,7 @@
 
 ## /news/buying/page-9.html
 - title（38）：Buying Guides - page 9 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 9, newest first. 1119 articles with parameter tables, worked examples and accep
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 9, newest first. 1120 articles with parameter tables, worked examples and accep
 - h1：Buying Guides — page 9
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-9.html
 - hreflang：en,x-default,zh-CN
@@ -2711,7 +2810,7 @@
 
 ## /news/buying/page-14.html
 - title（39）：Buying Guides - page 14 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 14, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 14, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 14
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-14.html
 - hreflang：en,x-default,zh-CN
@@ -2918,12 +3017,12 @@
 
 ## /news/buying/page-22.html
 - title（39）：Buying Guides - page 22 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 22, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 22, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 22
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1441；图片：3
+- 词数：1443；图片：3
 
 ## /news/buying/buying-foil-1099-4193.html
 - title（53）：copper foil rectifier: technical agreement essentials
@@ -2945,12 +3044,12 @@
 
 ## /news/buying/page-26.html
 - title（39）：Buying Guides - page 26 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 26, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 26, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 26
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-26.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2046；图片：3
+- 词数：2039；图片：3
 
 ## /news/buying/buying-foil-4537-5419.html
 - title（61）：110 V 2,000 A high-power rectifier for copper foil production
@@ -3764,12 +3863,12 @@
 
 ## /news/buying/page-27.html
 - title（39）：Buying Guides - page 27 - Nenghua Power
-- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 27, newest first. 1119 articles with parameter tables, worked examples and acce
+- description（158）：Buying Guides by industry, with parameter tables and acceptance criteria. Page 27, newest first. 1120 articles with parameter tables, worked examples and acce
 - h1：Buying Guides — page 27
 - canonical：https://zhengliu.nhpwr.com/en/news/buying/page-27.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2084；图片：3
+- 词数：2091；图片：3
 
 ## /news/buying/buying-battery-6286-5914.html
 - title（58）：60 V 1,000 A plating rectifier for electrophoretic coating
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：891；图片：3
-
-## /news/buying/buying-plating-4485-9936.html
-- title（52）：72 V 1,000 A high-power rectifier for electroplating
-- description（113）：72 V 1,000 A high-power rectifier for electroplating: process window, cable and busbar sizing, acceptance checks.
-- h1：72 V 1,000 A high-power rectifier for electroplating
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-4485-9936.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：886；图片：3
-
-## /news/buying/buying-ec-4845-5963.html
-- title（53）：24V 2,000A water-cooled rectifier for electrochemical
-- description（124）：24V 2,000A water-cooled rectifier for electrochemical synthesis: process window, cable and busbar sizing, acceptance checks.
-- h1：24V 2,000A water-cooled rectifier for electrochemical
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-4845-5963.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：845；图片：3
-
-## /news/buying/buying-pcb-5862-4699.html
-- title（48）：60 V 30 A pulsed rectifier for PCB manufacturing
-- description（109）：60 V 30 A pulsed rectifier for PCB manufacturing: process window, cable and busbar sizing, acceptance checks.
-- h1：60 V 30 A pulsed rectifier for PCB manufacturing
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-5862-4699.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：887；图片：3
-
-## /news/buying/buying-battery-5144-5370.html
-- title（53）：380 V 50 A air-cooled rectifier for induction heating
-- description（114）：380 V 50 A air-cooled rectifier for induction heating: process window, cable and busbar sizing, acceptance checks.
-- h1：380 V 50 A air-cooled rectifier for induction heating
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-5144-5370.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：875；图片：3
-
-## /news/buying/buying-battery-4132-2557.html
-- title（53）：220 V 150 A high-frequency rectifier for rail transit
-- description（114）：220 V 150 A high-frequency rectifier for rail transit: process window, cable and busbar sizing, acceptance checks.
-- h1：220 V 150 A high-frequency rectifier for rail transit
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4132-2557.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：900；图片：3
-
-## /news/buying/buying-cu-1134-141.html
-- title（53）：Cu/Zn electrowinning rectifier: acceptance (retrofit)
-- description（150）：copper and zinc electrowinning — acceptance and burn-in testing (legacy rectifier retrofit): 43,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in tota
-- h1：Cu/Zn electrowinning rectifier: acceptance (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-cu-1134-141.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：932；图片：3
-
-## /news/buying/buying-battery-1239-141.html
-- title（62）：battery formation rectifier: acceptance and burn-in (retrofit)
-- description（150）：battery formation and cycling — acceptance and burn-in testing (legacy rectifier retrofit): 310 A at 300 V (100 kW single cabinet) for a 57 通道 load at
-- h1：battery formation rectifier: acceptance and burn-in (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-1239-141.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：934；图片：3
-
-## /news/buying/buying-ec-5378-874.html
-- title（53）：12 V 300 A modular rectifier for wastewater treatment
-- description（114）：12 V 300 A modular rectifier for wastewater treatment: process window, cable and busbar sizing, acceptance checks.
-- h1：12 V 300 A modular rectifier for wastewater treatment
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-ec-5378-874.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：862；图片：3
-
-## /news/buying/buying-battery-4644-5768.html
-- title（44）：48 V 150 A smart rectifier for cable testing
-- description（105）：48 V 150 A smart rectifier for cable testing: process window, cable and busbar sizing, acceptance checks.
-- h1：48 V 150 A smart rectifier for cable testing
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-battery-4644-5768.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：864；图片：3
-
-## /news/buying/buying-plating-6892-7331.html
-- title（51）：110 V 30 A DC rectifier for metal surface finishing
-- description（112）：110 V 30 A DC rectifier for metal surface finishing: process window, cable and busbar sizing, acceptance checks.
-- h1：110 V 30 A DC rectifier for metal surface finishing
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-plating-6892-7331.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：892；图片：3
-
-## /news/buying/buying-h2-1319-2920.html
-- title（58）：H2 electrolysis rectifier: spares and service (multi-tank)
-- description（150）：water electrolysis for hydrogen — spares and service response (multi-tank parallel line): 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total))
-- h1：H2 electrolysis rectifier: spares and service (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/buying/buying-h2-1319-2920.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

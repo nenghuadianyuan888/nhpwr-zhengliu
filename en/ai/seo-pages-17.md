@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (17/36)
 
+## /products/traction-heavy/nh-trc600-200.html
+- title（60）：NH-TRC600-200 120 kW 600 V / 200 A Traction & Heavy-Industry
+- description（133）：NH-TRC600-200 120 kW 600 V / 200 A Traction & Heavy-Industry: 120 kW, 600 V, 200 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：120 kW 600 V / 200 A Traction & Heavy-Industry Electromagnet Rectifiers (NH-TRC600-200)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-200.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1450；图片：6
+
+## /products/traction-heavy/nh-trc315-200-6.html
+- title（50）：NH-TRC315-200-6 315 V 200 A EM vibration rectifier
+- description（128）：NH-TRC315-200-6 315 V 200 A EM vibration rectifier: 63.0 kW, 315.0 V, 200.0 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：315 V 200 A EM vibration rectifier (NH-TRC315-200-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-200-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/traction-heavy/nh-trc220-100-9.html
+- title（57）：NH-TRC220-100-9 220 V 100 A magnetic separation rectifier
+- description（129）：NH-TRC220-100-9 220 V 100 A magnetic separation rectifier: 22 kW, 220 V, 100 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：220 V 100 A magnetic separation rectifier (NH-TRC220-100-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc220-100-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/traction-heavy/nh-trc315-800-6.html
+- title（62）：NH-TRC315-800-6 252 kW 315 V / 800 A Traction & Heavy-Industry
+- description（136）：NH-TRC315-800-6 252 kW 315 V / 800 A Traction & Heavy-Industry: 252 kW, 315 V, 800 A, 12-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：252 kW 315 V / 800 A Traction & Heavy-Industry Electromagnet Rectifiers (NH-TRC315-800-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc315-800-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/traction-heavy/nh-trc400-1000-5.html
+- title（51）：NH-TRC400-1000-5 400 V 1000 A EM stirring rectifier
+- description（132）：NH-TRC400-1000-5 400 V 1000 A EM stirring rectifier: 400.0 kW, 400.0 V, 1000.0 A, 12-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：400 V 1000 A EM stirring rectifier (NH-TRC400-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/traction-heavy/nh-trc400-300-5.html
+- title（62）：NH-TRC400-300-5 120 kW 400 V / 300 A Traction & Heavy-Industry
+- description（135）：NH-TRC400-300-5 120 kW 400 V / 300 A Traction & Heavy-Industry: 120 kW, 400 V, 300 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：120 kW 400 V / 300 A Traction & Heavy-Industry Electromagnet Rectifiers (NH-TRC400-300-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-300-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
+## /products/traction-heavy/nh-trc750-500-4.html
+- title（62）：NH-TRC750-500-4 375 kW 750 V / 500 A Traction & Heavy-Industry
+- description（136）：NH-TRC750-500-4 375 kW 750 V / 500 A Traction & Heavy-Industry: 375 kW, 750 V, 500 A, 12-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：375 kW 750 V / 500 A Traction & Heavy-Industry Electromagnet Rectifiers (NH-TRC750-500-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc750-500-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1437；图片：6
+
+## /products/traction-heavy/nh-trc30-500-7.html
+- title（47）：NH-TRC30-500-7 30 V 500 A EM stirring rectifier
+- description（118）：NH-TRC30-500-7 30 V 500 A EM stirring rectifier: 15 kW, 30 V, 500 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：30 V 500 A EM stirring rectifier (NH-TRC30-500-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/traction-heavy/nh-trc90-300-3.html
+- title（55）：NH-TRC90-300-3 90 V 300 A magnetic separation rectifier
+- description（126）：NH-TRC90-300-3 90 V 300 A magnetic separation rectifier: 27 kW, 90 V, 300 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：90 V 300 A magnetic separation rectifier (NH-TRC90-300-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/traction-heavy/nh-trc24-10-2.html
+- title（59）：NH-TRC24-10-2 0.24 kW 24 V / 10 A Traction & Heavy-Industry
+- description（131）：NH-TRC24-10-2 0.24 kW 24 V / 10 A Traction & Heavy-Industry: 0.24 kW, 24 V, 10 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：0.24 kW 24 V / 10 A Traction & Heavy-Industry Electromagnet Rectifiers (NH-TRC24-10-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc24-10-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
+## /products/traction-heavy/nh-trc30-500-15.html
+- title（48）：NH-TRC30-500-15 30 V 500 A EM stirring rectifier
+- description（119）：NH-TRC30-500-15 30 V 500 A EM stirring rectifier: 15 kW, 30 V, 500 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
+- h1：30 V 500 A EM stirring rectifier (NH-TRC30-500-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc30-500-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1429；图片：6
+
 ## /products/traction-heavy/nh-trc220-800.html
 - title（60）：NH-TRC220-800 176 kW 220 V / 800 A Traction & Heavy-Industry
 - description（133）：NH-TRC220-800 176 kW 220 V / 800 A Traction & Heavy-Industry: 176 kW, 220 V, 800 A, 6-pulse rectification, ripple ≤1.5%, air cooling.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1419；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-9.html
-- title（46）：NH-HYD75-4000-9 75 V 4000 A hydrogen rectifier
-- description（118）：NH-HYD75-4000-9 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1401；图片：6
-
-## /products/hydrogen/nh-hyd24-15000-5.html
-- title（48）：NH-HYD24-15000-5 24 V 15000 A hydrogen rectifier
-- description（127）：NH-HYD24-15000-5 24 V 15000 A hydrogen rectifier: 360.0 kW, 24.0 V, 15000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：24 V 15000 A hydrogen rectifier (NH-HYD24-15000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1415；图片：6
-
-## /products/hydrogen/nh-hyd24-15000-3.html
-- title（57）：NH-HYD24-15000-3 360 kW 24 V / 15000 A Water Electrolysis
-- description（130）：NH-HYD24-15000-3 360 kW 24 V / 15000 A Water Electrolysis: 360 kW, 24 V, 15000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：360 kW 24 V / 15000 A Water Electrolysis Rectifiers (NH-HYD24-15000-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd24-15000-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1412；图片：6
-
-## /products/hydrogen/nh-hyd12-3000-2.html
-- title（46）：NH-HYD12-3000-2 12 V 3000 A hydrogen rectifier
-- description（122）：NH-HYD12-3000-2 12 V 3000 A hydrogen rectifier: 36.0 kW, 12.0 V, 3000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：12 V 3000 A hydrogen rectifier (NH-HYD12-3000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-3000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1374；图片：6
-
-## /products/hydrogen/nh-hyd200-3000.html
-- title（55）：NH-HYD200-3000 600 kW 200 V / 3000 A Water Electrolysis
-- description（128）：NH-HYD200-3000 600 kW 200 V / 3000 A Water Electrolysis: 600 kW, 200 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：600 kW 200 V / 3000 A Water Electrolysis Rectifiers (NH-HYD200-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd200-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1398；图片：6
-
-## /products/hydrogen/nh-hyd36-3000.html
-- title（53）：NH-HYD36-3000 108 kW 36 V / 3000 A Water Electrolysis
-- description（135）：NH-HYD36-3000 108 kW 36 V / 3000 A Water Electrolysis Rectifiers: 108 kW, 36 V, 3000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：108 kW 36 V / 3000 A Water Electrolysis Rectifiers (NH-HYD36-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd36-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1409；图片：6
-
-## /products/hydrogen/nh-hyd75-4000-12.html
-- title（47）：NH-HYD75-4000-12 75 V 4000 A hydrogen rectifier
-- description（119）：NH-HYD75-4000-12 75 V 4000 A hydrogen rectifier: 300 kW, 75 V, 4000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：75 V 4000 A hydrogen rectifier (NH-HYD75-4000-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd75-4000-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1402；图片：6
-
-## /products/hydrogen/nh-hyd60-5000.html
-- title（44）：NH-HYD60-5000 60 V 5000 A hydrogen rectifier
-- description（116）：NH-HYD60-5000 60 V 5000 A hydrogen rectifier: 300 kW, 60 V, 5000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：60 V 5000 A hydrogen rectifier (NH-HYD60-5000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1403；图片：6
-
-## /products/hydrogen/nh-hyd12-3000.html
-- title（52）：NH-HYD12-3000 36 kW 12 V / 3000 A Water Electrolysis
-- description（133）：NH-HYD12-3000 36 kW 12 V / 3000 A Water Electrolysis Rectifiers: 36 kW, 12 V, 3000 A, 6-pulse rectification, ripple ≤2%, air cooling.
-- h1：36 kW 12 V / 3000 A Water Electrolysis Rectifiers (NH-HYD12-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd12-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/hydrogen/nh-hyd100-3000.html
-- title（55）：NH-HYD100-3000 300 kW 100 V / 3000 A Water Electrolysis
-- description（128）：NH-HYD100-3000 300 kW 100 V / 3000 A Water Electrolysis: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：300 kW 100 V / 3000 A Water Electrolysis Rectifiers (NH-HYD100-3000)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
-
-## /products/hydrogen/nh-hyd100-3000-5.html
-- title（48）：NH-HYD100-3000-5 100 V 3000 A hydrogen rectifier
-- description（121）：NH-HYD100-3000-5 100 V 3000 A hydrogen rectifier: 300 kW, 100 V, 3000 A, 12-pulse rectification, ripple ≤2%, air cooling.
-- h1：100 V 3000 A hydrogen rectifier (NH-HYD100-3000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd100-3000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1399；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

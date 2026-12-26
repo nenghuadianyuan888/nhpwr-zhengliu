@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (29/36)
 
+## /products/crystal-growth/nh-cry80-25000.html
+- title（52）：NH-CRY80-25000 2000 kW 80 V / 25000 A Crystal Growth
+- description（144）：NH-CRY80-25000 2000 kW 80 V / 25000 A Crystal Growth: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：2000 kW 80 V / 25000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY80-25000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1457；图片：6
+
+## /products/crystal-growth/nh-cry1000-2000-4.html
+- title（57）：NH-CRY1000-2000-4 1000 V 2000 A sapphire growth rectifier
+- description（156）：NH-CRY1000-2000-4 1000 V 2000 A sapphire growth rectifier: 2000.0 kW, 1000.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：1000 V 2000 A sapphire growth rectifier (NH-CRY1000-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/crystal-growth/nh-cry40-2000.html
+- title（48）：NH-CRY40-2000 80 kW 40 V / 2000 A Crystal Growth
+- description（136）：NH-CRY40-2000 80 kW 40 V / 2000 A Crystal Growth: 80 kW, 40 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 kW 40 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY40-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry40-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1458；图片：6
+
+## /products/crystal-growth/nh-cry400-2000-4.html
+- title（54）：NH-CRY400-2000-4 400 V 2000 A crystal growth rectifier
+- description（151）：NH-CRY400-2000-4 400 V 2000 A crystal growth rectifier: 800.0 kW, 400.0 V, 2000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：400 V 2000 A crystal growth rectifier (NH-CRY400-2000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/crystal-growth/nh-cry50-1000-5.html
+- title（50）：NH-CRY50-1000-5 50 kW 50 V / 1000 A Crystal Growth
+- description（138）：NH-CRY50-1000-5 50 kW 50 V / 1000 A Crystal Growth: 50 kW, 50 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：50 kW 50 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-1000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1454；图片：6
+
+## /products/crystal-growth/nh-cry20-1000-2.html
+- title（54）：NH-CRY20-1000-2 20 V 1000 A graphite heating rectifier
+- description（148）：NH-CRY20-1000-2 20 V 1000 A graphite heating rectifier: 20.0 kW, 20.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：20 V 1000 A graphite heating rectifier (NH-CRY20-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-9.html
+- title（61）：NH-CRY80-25000-9 80 V 25000 A graphitising furnaces rectifier
+- description（153）：NH-CRY80-25000-9 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/crystal-growth/nh-cry50-5000-3.html
+- title（51）：NH-CRY50-5000-3 250 kW 50 V / 5000 A Crystal Growth
+- description（141）：NH-CRY50-5000-3 250 kW 50 V / 5000 A Crystal Growth: 250 kW, 50 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：250 kW 50 V / 5000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY50-5000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry50-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1455；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-16.html
+- title（62）：NH-CRY80-25000-16 80 V 25000 A graphitising furnaces rectifier
+- description（154）：NH-CRY80-25000-16 80 V 25000 A graphitising furnaces rectifier: 2000 kW, 80 V, 25000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：80 V 25000 A graphitising furnaces rectifier (NH-CRY80-25000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry80-25000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/crystal-growth/nh-cry36-4000-8.html
+- title（53）：NH-CRY36-4000-8 36 V 4000 A crystal growing rectifier
+- description（142）：NH-CRY36-4000-8 36 V 4000 A crystal growing rectifier: 144 kW, 36 V, 4000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：36 V 4000 A crystal growing rectifier (NH-CRY36-4000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry36-4000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/crystal-growth/nh-cry100-5000-3.html
+- title（53）：NH-CRY100-5000-3 500 kW 100 V / 5000 A Crystal Growth
+- description（144）：NH-CRY100-5000-3 500 kW 100 V / 5000 A Crystal Growth: 500 kW, 100 V, 5000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
+- h1：500 kW 100 V / 5000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-5000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1462；图片：6
+
 ## /products/crystal-growth/nh-cry1000-100-14.html
 - title（56）：NH-CRY1000-100-14 1000 V 100 A sapphire growth rectifier
 - description（152）：NH-CRY1000-100-14 1000 V 100 A sapphire growth rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1467；图片：6
-
-## /products/crystal-growth/nh-cry30-10000-2.html
-- title（59）：NH-CRY30-10000-2 30 V 10000 A hot-press sintering rectifier
-- description（156）：NH-CRY30-10000-2 30 V 10000 A hot-press sintering rectifier: 300.0 kW, 30.0 V, 10000.0 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：30 V 10000 A hot-press sintering rectifier (NH-CRY30-10000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry30-10000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-9.html
-- title（53）：NH-CRY100-1000-9 100 kW 100 V / 1000 A Crystal Growth
-- description（143）：NH-CRY100-1000-9 100 kW 100 V / 1000 A Crystal Growth: 100 kW, 100 V, 1000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：100 kW 100 V / 1000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY100-1000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry100-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1456；图片：6
-
-## /products/crystal-growth/nh-cry350-200-12.html
-- title（57）：NH-CRY350-200-12 350 V 200 A resistance heating rectifier
-- description（145）：NH-CRY350-200-12 350 V 200 A resistance heating rectifier: 70 kW, 350 V, 200 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：350 V 200 A resistance heating rectifier (NH-CRY350-200-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry350-200-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-12.html
-- title（55）：NH-CRY1000-100-12 1000 V 100 A mono-Si growth rectifier
-- description（151）：NH-CRY1000-100-12 1000 V 100 A mono-Si growth rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 100 A mono-Si growth rectifier (NH-CRY1000-100-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1431；图片：6
-
-## /products/crystal-growth/nh-cry400-100-4.html
-- title（52）：NH-CRY400-100-4 400 V 100 A vacuum melting rectifier
-- description（146）：NH-CRY400-100-4 400 V 100 A vacuum melting rectifier: 40.0 kW, 400.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 100 A vacuum melting rectifier (NH-CRY400-100-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry400-150-12.html
-- title（57）：NH-CRY400-150-12 400 V 150 A resistance heating rectifier
-- description（145）：NH-CRY400-150-12 400 V 150 A resistance heating rectifier: 60 kW, 400 V, 150 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：400 V 150 A resistance heating rectifier (NH-CRY400-150-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry400-150-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1447；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-17.html
-- title（62）：NH-CRY60-30000-17 60 V 30000 A graphitising furnaces rectifier
-- description（154）：NH-CRY60-30000-17 60 V 30000 A graphitising furnaces rectifier: 1800 kW, 60 V, 30000 A, 12-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 30000 A graphitising furnaces rectifier (NH-CRY60-30000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-30000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1421；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-6.html
-- title（53）：NH-CRY60-1000-6 60 V 1000 A SiC rod heating rectifier
-- description（147）：NH-CRY60-1000-6 60 V 1000 A SiC rod heating rectifier: 60.0 kW, 60.0 V, 1000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 1000 A SiC rod heating rectifier (NH-CRY60-1000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-1000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1433；图片：6
-
-## /products/crystal-growth/nh-cry20-2000.html
-- title（48）：NH-CRY20-2000 40 kW 20 V / 2000 A Crystal Growth
-- description（136）：NH-CRY20-2000 40 kW 20 V / 2000 A Crystal Growth: 40 kW, 20 V, 2000 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：40 kW 20 V / 2000 A Crystal Growth & High-Temperature Rectifiers (NH-CRY20-2000)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry20-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1461；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-13.html
-- title（55）：NH-CRY1000-100-13 1000 V 100 A mono-Si growth rectifier
-- description（151）：NH-CRY1000-100-13 1000 V 100 A mono-Si growth rectifier: 100.0 kW, 1000.0 V, 100.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：1000 V 100 A mono-Si growth rectifier (NH-CRY1000-100-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry1000-100-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1442；图片：6
-
-## /products/crystal-growth/nh-cry60-2000-4.html
-- title（54）：NH-CRY60-2000-4 60 V 2000 A vacuum sintering rectifier
-- description（149）：NH-CRY60-2000-4 60 V 2000 A vacuum sintering rectifier: 120.0 kW, 60.0 V, 2000.0 A, 6-pulse rectification, ripple ≤4%（6 脉波）/ ≤2%（12 脉波）, air cooling.
-- h1：60 V 2000 A vacuum sintering rectifier (NH-CRY60-2000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/crystal-growth/nh-cry60-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (21/36)
 
+## /products/military-test/nh-mil200000-0p01a.html
+- title（59）：NH-MIL200000-0.01A 200000 V 0.01 A radar supplies rectifier
+- description（153）：NH-MIL200000-0.01A 200000 V 0.01 A radar supplies rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
+- h1：200000 V 0.01 A radar supplies rectifier (NH-MIL200000-0.01A)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1409；图片：6
+
+## /products/military-test/nh-mil600-200-2.html
+- title（61）：NH-MIL600-200-2 120 kW 600 V / 200 A Military Test Rectifiers
+- description（153）：NH-MIL600-200-2 120 kW 600 V / 200 A Military Test Rectifiers: 120 kW, 600 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：120 kW 600 V / 200 A Military Test Rectifiers (NH-MIL600-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil600-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/military-test/nh-mil100-300.html
+- title（58）：NH-MIL100-300 30 kW 100 V / 300 A Military Test Rectifiers
+- description（157）：NH-MIL100-300 30 kW 100 V / 300 A Military Test Rectifiers: 30 kW, 100 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：30 kW 100 V / 300 A Military Test Rectifiers (NH-MIL100-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1416；图片：6
+
+## /products/military-test/nh-mil50000-0p2a.html
+- title（53）：NH-MIL50000-0.2A 50000 V 0.2 A pulsed power rectifier
+- description（158）：NH-MIL50000-0.2A 50000 V 0.2 A pulsed power rectifier: 10.0 kW, 50000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：50000 V 0.2 A pulsed power rectifier (NH-MIL50000-0.2A)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil50000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
+## /products/military-test/nh-mil48-100-2.html
+- title（59）：NH-MIL48-100-2 4.8 kW 48 V / 100 A Military Test Rectifiers
+- description（158）：NH-MIL48-100-2 4.8 kW 48 V / 100 A Military Test Rectifiers: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.8 kW 48 V / 100 A Military Test Rectifiers (NH-MIL48-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil48-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1434；图片：6
+
+## /products/military-test/nh-mil600-800.html
+- title（59）：NH-MIL600-800 480 kW 600 V / 800 A Military Test Rectifiers
+- description（151）：NH-MIL600-800 480 kW 600 V / 800 A Military Test Rectifiers: 480 kW, 600 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：480 kW 600 V / 800 A Military Test Rectifiers (NH-MIL600-800)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil600-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/military-test/nh-mil1000-3000ma.html
+- title（60）：NH-MIL1000-3000mA 3 kW 1000 V / 3 A Military Test Rectifiers
+- description（157）：NH-MIL1000-3000mA 3 kW 1000 V / 3 A Military Test Rectifiers: 3 kW, 1000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：3 kW 1000 V / 3 A Military Test Rectifiers (NH-MIL1000-3000mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/military-test/nh-mil100000-1a-2.html
+- title（55）：NH-MIL100000-1A-2 100000 V 1 A radar supplies rectifier
+- description（154）：NH-MIL100000-1A-2 100000 V 1 A radar supplies rectifier: 100.0 kW, 100000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：100000 V 1 A radar supplies rectifier (NH-MIL100000-1A-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100000-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/military-test/nh-mil30000-50ma.html
+- title（54）：NH-MIL30000-50mA 1.5 kW 30000 V / 0.05 A Military Test
+- description（157）：NH-MIL30000-50mA 1.5 kW 30000 V / 0.05 A Military Test: 1.5 kW, 30000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：1.5 kW 30000 V / 0.05 A Military Test Rectifiers (NH-MIL30000-50mA)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil30000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/military-test/nh-mil36-300.html
+- title（58）：NH-MIL36-300 10.8 kW 36 V / 300 A Military Test Rectifiers
+- description（158）：NH-MIL36-300 10.8 kW 36 V / 300 A Military Test Rectifiers: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：10.8 kW 36 V / 300 A Military Test Rectifiers (NH-MIL36-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil36-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/military-test/nh-mil100000-50ma-2.html
+- title（56）：NH-MIL100000-50mA-2 5 kW 100000 V / 0.05 A Military Test
+- description（158）：NH-MIL100000-50mA-2 5 kW 100000 V / 0.05 A Military Test: 5 kW, 100000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：5 kW 100000 V / 0.05 A Military Test Rectifiers (NH-MIL100000-50mA-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100000-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1419；图片：6
+
 ## /products/military-test/nh-mil50000-0p05a.html
 - title（57）：NH-MIL50000-0.05A 50000 V 0.05 A radar supplies rectifier
 - description（154）：NH-MIL50000-0.05A 50000 V 0.05 A radar supplies rectifier: 2.5 kW, 50000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1403；图片：6
-
-## /products/plating-finishing/nh-plt18-800-8.html
-- title（47）：NH-PLT18-800-8 18 V 800 A PCB plating rectifier
-- description（118）：NH-PLT18-800-8 18 V 800 A PCB plating rectifier: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：18 V 800 A PCB plating rectifier (NH-PLT18-800-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/plating-finishing/nh-plt30-1000-17.html
-- title（59）：NH-PLT30-1000-17 30 V 1000 A small-part anodising rectifier
-- description（129）：NH-PLT30-1000-17 30 V 1000 A small-part anodising rectifier: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：30 V 1000 A small-part anodising rectifier (NH-PLT30-1000-17)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/plating-finishing/nh-plt12-500-49.html
-- title（53）：NH-PLT12-500-49 12 V 500 A hardware plating rectifier
-- description（121）：NH-PLT12-500-49 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-49)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-49.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1395；图片：6
-
-## /products/plating-finishing/nh-plt22-10000-9.html
-- title（57）：NH-PLT22-10000-9 22 V 10000 A profile anodising rectifier
-- description（130）：NH-PLT22-10000-9 22 V 10000 A profile anodising rectifier: 220 kW, 22 V, 10000 A, 12-pulse rectification, ripple ≤5%, air cooling.
-- h1：22 V 10000 A profile anodising rectifier (NH-PLT22-10000-9)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt22-10000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/plating-finishing/nh-plt12-500-81.html
-- title（53）：NH-PLT12-500-81 12 V 500 A hardware plating rectifier
-- description（121）：NH-PLT12-500-81 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-81)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-81.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1402；图片：6
-
-## /products/plating-finishing/nh-plt6-30000.html
-- title（62）：NH-PLT6-30000 180 kW 6 V / 30000 A Plating & Surface Finishing
-- description（133）：NH-PLT6-30000 180 kW 6 V / 30000 A Plating & Surface Finishing: 180 kW, 6 V, 30000 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：180 kW 6 V / 30000 A Plating & Surface Finishing Rectifiers (NH-PLT6-30000)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-30000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1417；图片：6
-
-## /products/plating-finishing/nh-plt15-2000-24.html
-- title（55）：NH-PLT15-2000-24 15 V 2000 A hardware plating rectifier
-- description（125）：NH-PLT15-2000-24 15 V 2000 A hardware plating rectifier: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：15 V 2000 A hardware plating rectifier (NH-PLT15-2000-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/plating-finishing/nh-plt6-1000-36.html
-- title（48）：NH-PLT6-1000-36 6 V 1000 A PCB plating rectifier
-- description（116）：NH-PLT6-1000-36 6 V 1000 A PCB plating rectifier: 6 kW, 6 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：6 V 1000 A PCB plating rectifier (NH-PLT6-1000-36)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1000-36.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1409；图片：6
-
-## /products/plating-finishing/nh-plt15-3000-13.html
-- title（50）：NH-PLT15-3000-13 15 V 3000 A hard chrome rectifier
-- description（120）：NH-PLT15-3000-13 15 V 3000 A hard chrome rectifier: 45 kW, 15 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：15 V 3000 A hard chrome rectifier (NH-PLT15-3000-13)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-3000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/plating-finishing/nh-plt12-200-25.html
-- title（51）：NH-PLT12-200-25 12 V 200 A diamond wheels rectifier
-- description（121）：NH-PLT12-200-25 12 V 200 A diamond wheels rectifier: 2.4 kW, 12 V, 200 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：12 V 200 A diamond wheels rectifier (NH-PLT12-200-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-200-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1379；图片：6
-
-## /products/plating-finishing/nh-plt18-800-10.html
-- title（48）：NH-PLT18-800-10 18 V 800 A PCB plating rectifier
-- description（119）：NH-PLT18-800-10 18 V 800 A PCB plating rectifier: 14.4 kW, 18 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：18 V 800 A PCB plating rectifier (NH-PLT18-800-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1425；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

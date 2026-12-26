@@ -1,5 +1,6 @@
 # Rectifier Power Supply — pages (18/18)
 
+- /news/case/case-anodizing-6049-3694.html（news）
 - /news/guide/guide-plating-6050-2472.html（news）
 - /news/process/process-ec-6051-9465.html（news）
 - /news/guide/guide-foil-6052-2472.html（news）
@@ -910,6 +911,16 @@
 - /news/process/process-battery-6957-6240.html（news）
 - /news/process/process-battery-6958-8296.html（news）
 - /news/case/case-battery-6959-4517.html（news）
+- /news/guide/guide-cu-6960-9708.html（news）
+- /news/buying/buying-battery-6961-6862.html（news）
+- /news/process/process-battery-6962-290.html（news）
+- /news/process/process-ec-6963-5641.html（news）
+- /news/case/case-ec-6964-9361.html（news）
+- /news/process/process-plating-6965-9669.html（news）
+- /news/guide/guide-ec-6966-6903.html（news）
+- /news/maint/maint-battery-6967-2789.html（news）
+- /news/process/process-cu-6968-247.html（news）
+- /news/maint/maint-battery-6969-7639.html（news）
 - /solutions/aluminium（solutions）
 - /solutions/copper-zinc（solutions）
 - /solutions/chlor-alkali（solutions）

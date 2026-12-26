@@ -1,5 +1,104 @@
 # 整流电源 — seo-pages (29/36)
 
+## /products/crystal-growth/nh-cry80-25000.html
+- title（45）：石墨化炉直流整流电源 80V25000A RS485通讯机型｜NH-CRY80-25000
+- description（134）：石墨化炉直流整流电源 80V25000A RS485通讯机型：NH-CRY80-25000，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉直流整流电源 80V25000A RS485通讯机型（NH-CRY80-25000，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
+
+## /products/crystal-growth/nh-cry1000-2000-4.html
+- title（45）：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货｜NH-CRY1000-2000-4
+- description（141）：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货：NH-CRY1000-2000-4，2000.0 kW / 1000.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：蓝宝石生长紧凑型整流电源柜 1kV2000A 成套供货（NH-CRY1000-2000-4，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：653；图片：6
+
+## /products/crystal-growth/nh-cry40-2000.html
+- title（36）：40V2000A 硅碳棒加热高频开关整流电源｜NH-CRY40-2000
+- description（135）：40V2000A 硅碳棒加热高频开关整流电源：NH-CRY40-2000，80 kW / 40 V / 2000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：40V2000A 硅碳棒加热高频开关整流电源（NH-CRY40-2000，2000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry40-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：645；图片：6
+
+## /products/crystal-growth/nh-cry400-2000-4.html
+- title（44）：400V大电流晶体生长整流电源 2000A 宽范围输入｜NH-CRY400-2000-4
+- description（138）：400V大电流晶体生长整流电源 2000A 宽范围输入：NH-CRY400-2000-4，800.0 kW / 400.0 V / 2000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：400V大电流晶体生长整流电源 2000A 宽范围输入（NH-CRY400-2000-4，2000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-2000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：650；图片：6
+
+## /products/crystal-growth/nh-cry50-1000-5.html
+- title（40）：有载调压整流电源 蓝宝石生长用 50V1000A｜NH-CRY50-1000-5
+- description（125）：有载调压整流电源 蓝宝石生长用 50V1000A：NH-CRY50-1000-5，50 kW / 50 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：有载调压整流电源 蓝宝石生长用 50V1000A（NH-CRY50-1000-5，1000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-1000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/crystal-growth/nh-cry20-1000-2.html
+- title（37）：可逆整流电源 石墨加热用 20V1000A｜NH-CRY20-1000-2
+- description（128）：可逆整流电源 石墨加热用 20V1000A：NH-CRY20-1000-2，20.0 kW / 20.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可逆整流电源 石墨加热用 20V1000A（NH-CRY20-1000-2，1000.0A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：649；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-9.html
+- title（51）：石墨化电源 80V/25000A 2000kW 可控硅 温控风冷散热｜NH-CRY80-25000-9
+- description（140）：石墨化电源 80V/25000A 2000kW 可控硅 温控风冷散热：NH-CRY80-25000-9，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化电源 80V/25000A 2000kW 可控硅 温控风冷散热（NH-CRY80-25000-9，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：683；图片：6
+
+## /products/crystal-growth/nh-cry50-5000-3.html
+- title（38）：可编程整流电源 晶体生长用 50V5000A｜NH-CRY50-5000-3
+- description（125）：可编程整流电源 晶体生长用 50V5000A：NH-CRY50-5000-3，250 kW / 50 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：可编程整流电源 晶体生长用 50V5000A（NH-CRY50-5000-3，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry50-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：647；图片：6
+
+## /products/crystal-growth/nh-cry80-25000-16.html
+- title（46）：石墨化炉可控硅整流器 80V/25000A 可编程工艺段｜NH-CRY80-25000-16
+- description（135）：石墨化炉可控硅整流器 80V/25000A 可编程工艺段：NH-CRY80-25000-16，2000 kW / 80 V / 25000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：石墨化炉可控硅整流器 80V/25000A 可编程工艺段（NH-CRY80-25000-16，25000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry80-25000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
+## /products/crystal-growth/nh-cry36-4000-8.html
+- title（47）：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高｜NH-CRY36-4000-8
+- description（133）：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高：NH-CRY36-4000-8，144 kW / 36 V / 4000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V/4000A 加热整流电源 可控硅整流器 稳压稳流精度高（NH-CRY36-4000-8，4000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry36-4000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：675；图片：6
+
+## /products/crystal-growth/nh-cry100-5000-3.html
+- title（42）：多晶硅还原工艺100V5000A晶闸管整流电源装置｜NH-CRY100-5000-3
+- description（130）：多晶硅还原工艺100V5000A晶闸管整流电源装置：NH-CRY100-5000-3，500 kW / 100 V / 5000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多晶硅还原工艺100V5000A晶闸管整流电源装置（NH-CRY100-5000-3，5000A）
+- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-5000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：640；图片：6
+
 ## /products/crystal-growth/nh-cry1000-100-14.html
 - title（43）：蓝宝石生长直流整流电源 1kV100A 高效率机型｜NH-CRY1000-100-14
 - description（136）：蓝宝石生长直流整流电源 1kV100A 高效率机型：NH-CRY1000-100-14，100.0 kW / 1000.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：663；图片：6
-
-## /products/crystal-growth/nh-cry30-10000-2.html
-- title（42）：热压烧结直流整流电源 30V10000A 风冷机型｜NH-CRY30-10000-2
-- description（136）：热压烧结直流整流电源 30V10000A 风冷机型：NH-CRY30-10000-2，300.0 kW / 30.0 V / 10000.0 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：热压烧结直流整流电源 30V10000A 风冷机型（NH-CRY30-10000-2，10000.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry30-10000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：655；图片：6
-
-## /products/crystal-growth/nh-cry100-1000-9.html
-- title（44）：石墨加热直流整流电源 100V1000A 无级调压机型｜NH-CRY100-1000-9
-- description（131）：石墨加热直流整流电源 100V1000A 无级调压机型：NH-CRY100-1000-9，100 kW / 100 V / 1000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：石墨加热直流整流电源 100V1000A 无级调压机型（NH-CRY100-1000-9，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry100-1000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：662；图片：6
-
-## /products/crystal-growth/nh-cry350-200-12.html
-- title（45）：电阻加热配套可控硅整流柜 350V/200A 按工况定制｜NH-CRY350-200-12
-- description（130）：电阻加热配套可控硅整流柜 350V/200A 按工况定制：NH-CRY350-200-12，70 kW / 350 V / 200 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电阻加热配套可控硅整流柜 350V/200A 按工况定制（NH-CRY350-200-12，200A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry350-200-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：647；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-12.html
-- title（44）：单晶硅生长可控硅整流电源柜 1kV100A 成套供货｜NH-CRY1000-100-12
-- description（137）：单晶硅生长可控硅整流电源柜 1kV100A 成套供货：NH-CRY1000-100-12，100.0 kW / 1000.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：单晶硅生长可控硅整流电源柜 1kV100A 成套供货（NH-CRY1000-100-12，100.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：658；图片：6
-
-## /products/crystal-growth/nh-cry400-100-4.html
-- title（42）：真空熔炼整流电源 40kW 400V100A 可控硅｜NH-CRY400-100-4
-- description（133）：真空熔炼整流电源 40kW 400V100A 可控硅：NH-CRY400-100-4，40.0 kW / 400.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：真空熔炼整流电源 40kW 400V100A 可控硅（NH-CRY400-100-4，100.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-100-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：670；图片：6
-
-## /products/crystal-growth/nh-cry400-150-12.html
-- title（49）：电阻加热整流电源 400V/150A 60kW IGBT水冷机型｜NH-CRY400-150-12
-- description（148）：电阻加热整流电源 400V/150A 60kW IGBT水冷机型：NH-CRY400-150-12，60 kW / 400 V / 150 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电阻加热整流电源 400V/150A 60kW IGBT水冷机型（NH-CRY400-150-12，150A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry400-150-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：703；图片：6
-
-## /products/crystal-growth/nh-cry60-30000-17.html
-- title（56）：1800kW 可控硅直流电源 石墨化电源 60V/30000A 连续满载运行｜NH-CRY60-30000-17
-- description（145）：1800kW 可控硅直流电源 石墨化电源 60V/30000A 连续满载运行：NH-CRY60-30000-17，1800 kW / 60 V / 30000 A，12 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：1800kW 可控硅直流电源 石墨化电源 60V/30000A 连续满载运行（NH-CRY60-30000-17，30000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-30000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：655；图片：6
-
-## /products/crystal-growth/nh-cry60-1000-6.html
-- title（39）：硅碳棒加热用60V1000A高精度恒流整流电源｜NH-CRY60-1000-6
-- description（130）：硅碳棒加热用60V1000A高精度恒流整流电源：NH-CRY60-1000-6，60.0 kW / 60.0 V / 1000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：硅碳棒加热用60V1000A高精度恒流整流电源（NH-CRY60-1000-6，1000.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-1000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：637；图片：6
-
-## /products/crystal-growth/nh-cry20-2000.html
-- title（39）：石墨化炉专用触摸屏控制整流电源 20V/2000A｜NH-CRY20-2000
-- description（124）：石墨化炉专用触摸屏控制整流电源 20V/2000A：NH-CRY20-2000，40 kW / 20 V / 2000 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：石墨化炉专用触摸屏控制整流电源 20V/2000A（NH-CRY20-2000，2000A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry20-2000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：673；图片：6
-
-## /products/crystal-growth/nh-cry1000-100-13.html
-- title（47）：单晶硅生长整流电源 100kW 1kV100A 高精度恒流｜NH-CRY1000-100-13
-- description（140）：单晶硅生长整流电源 100kW 1kV100A 高精度恒流：NH-CRY1000-100-13，100.0 kW / 1000.0 V / 100.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：单晶硅生长整流电源 100kW 1kV100A 高精度恒流（NH-CRY1000-100-13，100.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry1000-100-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：644；图片：6
-
-## /products/crystal-growth/nh-cry60-2000-4.html
-- title（38）：真空烧结专用柜式整流电源 60V/2000A｜NH-CRY60-2000-4
-- description（130）：真空烧结专用柜式整流电源 60V/2000A：NH-CRY60-2000-4，120.0 kW / 60.0 V / 2000.0 A，6 脉波整流，纹波 ≤4%（6 脉波）/ ≤2%（12 脉波），风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：真空烧结专用柜式整流电源 60V/2000A（NH-CRY60-2000-4，2000.0A）
-- canonical：https://zhengliu.nhpwr.com/products/crystal-growth/nh-cry60-2000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：658；图片：6
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

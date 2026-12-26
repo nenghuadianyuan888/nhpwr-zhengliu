@@ -1,5 +1,6 @@
 # 整流电源 — pages (16/18)
 
+- /news/guide/guide-ec-4049-1661.html（news）
 - /news/buying/buying-battery-4050-7582.html（news）
 - /news/guide/guide-battery-4051-3509.html（news）
 - /news/buying/buying-ec-4052-7076.html（news）
@@ -999,6 +1000,5 @@
 - /news/buying/buying-cu-5046-4867.html（news）
 - /news/guide/guide-pcb-5047-2851.html（news）
 - /news/buying/buying-battery-5048-5448.html（news）
-- /news/case/case-battery-5049-2581.html（news）
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

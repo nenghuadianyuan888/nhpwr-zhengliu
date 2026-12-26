@@ -16,7 +16,7 @@
 
 - modular（450）: https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2245-3955.html, https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2248-1025.html, https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2257-7674.html, https://zhengliu.nhpwr.com/en/news/case/case-plating-2258-7674.html
 
-- electrolysis（436）: https://zhengliu.nhpwr.com/en/news/case/case-h2-0036-2590.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0037-2590.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0038-2590.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0039-2590.html
+- electrolysis（437）: https://zhengliu.nhpwr.com/en/news/case/case-h2-0036-2590.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0037-2590.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0038-2590.html, https://zhengliu.nhpwr.com/en/news/case/case-h2-0039-2590.html
 
 - 电镀与表面处理整流电源（422）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-44.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-500-7.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt6-1500-5.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-68.html
 
@@ -26,7 +26,7 @@
 
 - 环保与水处理整流电源（334）: https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr120-100-2.html, https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-7.html, https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr600-5a.html, https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-2000-8.html
 
-- copper（326）: https://zhengliu.nhpwr.com/en/news/case/case-cu-0012-6002.html, https://zhengliu.nhpwr.com/en/news/case/case-cu-0013-6002.html, https://zhengliu.nhpwr.com/en/news/case/case-cu-0014-6002.html, https://zhengliu.nhpwr.com/en/news/case/case-cu-0015-6002.html
+- copper（327）: https://zhengliu.nhpwr.com/en/news/case/case-cu-0012-6002.html, https://zhengliu.nhpwr.com/en/news/case/case-cu-0013-6002.html, https://zhengliu.nhpwr.com/en/news/case/case-cu-0014-6002.html, https://zhengliu.nhpwr.com/en/news/case/case-cu-0015-6002.html
 
 - 交通牵引与重工电磁整流电源（305）: https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc400-100-3.html, https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc600-300-4.html, https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-300-8.html, https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc110-800-5.html
 
@@ -38,7 +38,7 @@
 
 - 科研与试验整流电源（273）: https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc100000-1a.html, https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1500-0p01a.html, https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc600-100.html, https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc150000-0p02a.html
 
-- electrocoagulation（228）: https://zhengliu.nhpwr.com/en/news/case/case-ec-0084-125.html, https://zhengliu.nhpwr.com/en/news/case/case-ec-0085-125.html, https://zhengliu.nhpwr.com/en/news/case/case-ec-0086-125.html, https://zhengliu.nhpwr.com/en/news/case/case-ec-0087-125.html
+- electrocoagulation（229）: https://zhengliu.nhpwr.com/en/news/case/case-ec-0084-125.html, https://zhengliu.nhpwr.com/en/news/case/case-ec-0085-125.html, https://zhengliu.nhpwr.com/en/news/case/case-ec-0086-125.html, https://zhengliu.nhpwr.com/en/news/case/case-ec-0087-125.html
 
 - thyristor（225）: https://zhengliu.nhpwr.com/en/news/maint/maint-alu-0972-3242.html, https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1017-3242.html, https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1062-3242.html, https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1107-3242.html
 
@@ -70,7 +70,7 @@
 
 - 阳极氧化电源（86）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-3.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-4.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-6.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-7.html
 
-- laboratory（80）: https://zhengliu.nhpwr.com/en/news/case/case-plating-2240-2390.html, https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2245-3955.html, https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2252-2471.html, https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2257-7674.html
+- laboratory（81）: https://zhengliu.nhpwr.com/en/news/case/case-plating-2240-2390.html, https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2245-3955.html, https://zhengliu.nhpwr.com/en/news/maint/maint-plating-2252-2471.html, https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2257-7674.html
 
 - 电解电源（74）: https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-3.html, https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-4.html, https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-7.html, https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc30-100-9.html
 
@@ -82,23 +82,23 @@
 
 - 水处理电源（58）: https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-8.html, https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-9.html, https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-10.html, https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-11.html
 
+- magnet（55）: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3549-6079.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3550-6079.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3553-4241.html, https://zhengliu.nhpwr.com/en/news/process/process-battery-3556-6079.html
+
 - 氧化电源（55）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-2.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-5.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-11.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-2000-12.html
 
 - 硬铬电镀电源（55）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-3.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-4.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-5.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-5000-6.html
 
 - PCB电镀电源（54）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-9.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-12.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-13.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-800-15.html
 
-- magnet（54）: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3549-6079.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3550-6079.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3553-4241.html, https://zhengliu.nhpwr.com/en/news/process/process-battery-3556-6079.html
-
 - 电镀整流器（54）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-3.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-5.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-6.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-12.html
 
 - 塑料电镀电源（53）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-2.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-4.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-7.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-2000-8.html
 
-- cooling（51）: https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0976-6815.html, https://zhengliu.nhpwr.com/en/news/guide/guide-alu-0985-9467.html, https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1016-6815.html, https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1035-9467.html
+- cooling（52）: https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0976-6815.html, https://zhengliu.nhpwr.com/en/news/guide/guide-alu-0985-9467.html, https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1016-6815.html, https://zhengliu.nhpwr.com/en/news/guide/guide-cu-1035-9467.html
+
+- burn-in（51）: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1029-7012.html, https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1044-7012.html, https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1059-7012.html, https://zhengliu.nhpwr.com/en/news/buying/buying-foil-1104-7012.html
 
 - 电解抛光电源（51）: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-3.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-4.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-5.html
-
-- burn-in（50）: https://zhengliu.nhpwr.com/en/news/buying/buying-plating-1029-7012.html, https://zhengliu.nhpwr.com/en/news/buying/buying-pcb-1044-7012.html, https://zhengliu.nhpwr.com/en/news/buying/buying-anodizing-1059-7012.html, https://zhengliu.nhpwr.com/en/news/buying/buying-foil-1104-7012.html
 
 - 抛光整流电源（50）: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-2.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-6.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-11.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met20-3000-13.html
 
@@ -114,7 +114,7 @@
 
 - 恒电位仪电源（42）: https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-6.html, https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-8.html, https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-10.html, https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-80-11.html
 
-- ripple（40）: https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0971-1420.html, https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1011-1420.html, https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1051-1420.html, https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1091-1420.html
+- ripple（41）: https://zhengliu.nhpwr.com/en/news/qa/qa-alu-0971-1420.html, https://zhengliu.nhpwr.com/en/news/qa/qa-cu-1011-1420.html, https://zhengliu.nhpwr.com/en/news/qa/qa-chlor-1051-1420.html, https://zhengliu.nhpwr.com/en/news/qa/qa-h2-1091-1420.html
 
 - 高压氧化电源（40）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-3.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-4.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt60-2000-5.html
 
@@ -132,6 +132,8 @@
 
 - 脉冲氧化电源（38）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-2.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-5.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-6.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt500-100-7.html
 
+- vacuum coating（37）: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3420-2882.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3421-2431.html, https://zhengliu.nhpwr.com/en/news/case/case-battery-3422-2635.html, https://zhengliu.nhpwr.com/en/news/case/case-battery-3423-5120.html
+
 - 充电整流电源（37）: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-11.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-15.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-16.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess48-100-17.html
 
 - 冶金整流电源（37）: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-4.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-5.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-7.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met350-15000-9.html
@@ -148,17 +150,15 @@
 
 - e-coat（35）: https://zhengliu.nhpwr.com/en/news/process/process-battery-2687-270.html, https://zhengliu.nhpwr.com/en/news/process/process-battery-2688-1097.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2690-1097.html, https://zhengliu.nhpwr.com/en/news/case/case-battery-2692-1097.html
 
-- vacuum coating（35）: https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3420-2882.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-3421-2431.html, https://zhengliu.nhpwr.com/en/news/case/case-battery-3422-2635.html, https://zhengliu.nhpwr.com/en/news/case/case-battery-3423-5120.html
-
 - 操作电源（35）: https://zhengliu.nhpwr.com/en/products/dc-panel/nh-dcp220-200.html, https://zhengliu.nhpwr.com/en/products/dc-panel/nh-dcp220-200-4.html, https://zhengliu.nhpwr.com/en/products/dc-panel/nh-dcp220-200-8.html, https://zhengliu.nhpwr.com/en/products/dc-panel/nh-dcp220-200-9.html
 
 - 精密电铸电源（35）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-5.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-7.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-10.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-11.html
 
 - 试验整流电源（35）: https://zhengliu.nhpwr.com/en/products/aging-test/nh-age300-200.html, https://zhengliu.nhpwr.com/en/products/aging-test/nh-age300-200-4.html, https://zhengliu.nhpwr.com/en/products/aging-test/nh-age300-200-10.html, https://zhengliu.nhpwr.com/en/products/aging-test/nh-age300-200-11.html
 
-- 电池测试电源（34）: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-4.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-7.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-8.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-13.html
+- laser（34）: https://zhengliu.nhpwr.com/en/news/case/case-battery-2466-7271.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2467-1480.html, https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2468-2195.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2469-1480.html
 
-- laser（33）: https://zhengliu.nhpwr.com/en/news/case/case-battery-2466-7271.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2467-1480.html, https://zhengliu.nhpwr.com/en/news/maint/maint-battery-2468-2195.html, https://zhengliu.nhpwr.com/en/news/guide/guide-battery-2469-1480.html
+- 电池测试电源（34）: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-4.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-7.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-8.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess300-200-13.html
 
 - hard anodising（32）: https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0076-4851.html, https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0077-4851.html, https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0078-4851.html, https://zhengliu.nhpwr.com/en/news/case/case-anodizing-0079-4851.html
 
@@ -224,6 +224,8 @@
 
 - 除铁器电源（22）: https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-5.html, https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-6.html, https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-9.html, https://zhengliu.nhpwr.com/en/products/traction-heavy/nh-trc90-300-10.html
 
+- cathodic protection（20）: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3875-5928.html, https://zhengliu.nhpwr.com/en/news/case/case-ec-3876-5928.html, https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3879-5928.html, https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3883-5928.html
+
 - 制氢整流电源（20）: https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000.html, https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-4.html, https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-7.html, https://zhengliu.nhpwr.com/en/products/hydrogen/nh-hyd60-5000-8.html
 
 - 化成整流电源（20）: https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-4.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-5.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-7.html, https://zhengliu.nhpwr.com/en/products/energy-storage/nh-ess3-200-8.html
@@ -233,8 +235,6 @@
 - 氯碱电解电源（20）: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-2.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-6.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-10.html
 
 - 电解着色电源（20）: https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-7.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-10.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-14.html, https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt20-3000-15.html
-
-- cathodic protection（19）: https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3875-5928.html, https://zhengliu.nhpwr.com/en/news/case/case-ec-3876-5928.html, https://zhengliu.nhpwr.com/en/news/maint/maint-ec-3879-5928.html, https://zhengliu.nhpwr.com/en/news/guide/guide-ec-3883-5928.html
 
 - 大功率电解电源（19）: https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-3.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-4.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-5.html, https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met400-20000-7.html
 

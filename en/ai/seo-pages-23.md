@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (23/36)
 
+## /products/plating-finishing/nh-plt15-500.html
+- title（60）：NH-PLT15-500 7.5 kW 15 V / 500 A Plating & Surface Finishing
+- description（130）：NH-PLT15-500 7.5 kW 15 V / 500 A Plating & Surface Finishing: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：7.5 kW 15 V / 500 A Plating & Surface Finishing Rectifiers (NH-PLT15-500)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1444；图片：6
+
+## /products/plating-finishing/nh-plt18-10000-3.html
+- title（56）：NH-PLT18-10000-3 18 V 10000 A hardware plating rectifier
+- description（134）：NH-PLT18-10000-3 18 V 10000 A hardware plating rectifier: 180.0 kW, 18.0 V, 10000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 10000 A hardware plating rectifier (NH-PLT18-10000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-10000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/nh-plt15-8000-2.html
+- title（54）：NH-PLT15-8000-2 120 kW 15 V / 8000 A Plating & Surface
+- description（125）：NH-PLT15-8000-2 120 kW 15 V / 8000 A Plating & Surface: 120 kW, 15 V, 8000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：120 kW 15 V / 8000 A Plating & Surface Finishing Rectifiers (NH-PLT15-8000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-8000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1420；图片：6
+
+## /products/plating-finishing/page-16.html
+- title（61）：Plating & Surface Finishing Rectifiers — p.16 | Nenghua Power
+- description（158）：Page 16. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configure
+- h1：Plating & Surface Finishing Rectifiers - page 16
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-16.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1769；图片：51
+
+## /products/plating-finishing/nh-plt30-1000-23.html
+- title（59）：NH-PLT30-1000-23 30 V 1000 A small-part anodising rectifier
+- description（129）：NH-PLT30-1000-23 30 V 1000 A small-part anodising rectifier: 30 kW, 30 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：30 V 1000 A small-part anodising rectifier (NH-PLT30-1000-23)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt30-1000-23.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1400；图片：6
+
+## /products/plating-finishing/nh-plt18-3000-27.html
+- title（55）：NH-PLT18-3000-27 18 V 3000 A hardware plating rectifier
+- description（125）：NH-PLT18-3000-27 18 V 3000 A hardware plating rectifier: 54 kW, 18 V, 3000 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：18 V 3000 A hardware plating rectifier (NH-PLT18-3000-27)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-3000-27.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/plating-finishing/nh-plt36-1000-4.html
+- title（55）：NH-PLT36-1000-4 36 V 1000 A profile anodising rectifier
+- description（131）：NH-PLT36-1000-4 36 V 1000 A profile anodising rectifier: 36.0 kW, 36.0 V, 1000.0 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：36 V 1000 A profile anodising rectifier (NH-PLT36-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1414；图片：6
+
+## /products/plating-finishing/nh-plt24-25000-11.html
+- title（57）：NH-PLT24-25000-11 24 V 25000 A plastics plating rectifier
+- description（136）：NH-PLT24-25000-11 24 V 25000 A plastics plating rectifier: 600.0 kW, 24.0 V, 25000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 V 25000 A plastics plating rectifier (NH-PLT24-25000-11)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-25000-11.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1385；图片：6
+
+## /products/plating-finishing/nh-plt24-1000-2.html
+- title（53）：NH-PLT24-1000-2 24 kW 24 V / 1000 A Plating & Surface
+- description（134）：NH-PLT24-1000-2 24 kW 24 V / 1000 A Plating & Surface Finishing: 24 kW, 24 V, 1000 A, 12-pulse rectification, ripple ≤5%, air cooling.
+- h1：24 kW 24 V / 1000 A Plating & Surface Finishing Rectifiers (NH-PLT24-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1411；图片：6
+
+## /products/plating-finishing/page-25.html
+- title（61）：Plating & Surface Finishing Rectifiers — p.25 | Nenghua Power
+- description（158）：Page 25. Rack, barrel, hard-chrome and plastic plating plus anodising, hard anodising and e-coat supply with reversing and ampere-hour metering. Pre-configure
+- h1：Plating & Surface Finishing Rectifiers - page 25
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/page-25.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：1746；图片：51
+
+## /products/plating-finishing/nh-plt12-800-21.html
+- title（53）：NH-PLT12-800-21 12 V 800 A plastics plating rectifier
+- description（123）：NH-PLT12-800-21 12 V 800 A plastics plating rectifier: 9.6 kW, 12 V, 800 A, 6-pulse rectification, ripple ≤5%, air cooling.
+- h1：12 V 800 A plastics plating rectifier (NH-PLT12-800-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-800-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1389；图片：6
+
 ## /products/plating-finishing/nh-plt12-500-62.html
 - title（53）：NH-PLT12-500-62 12 V 500 A hardware plating rectifier
 - description（121）：NH-PLT12-500-62 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1403；图片：6
-
-## /products/plating-finishing/nh-plt12-500-66.html
-- title（53）：NH-PLT12-500-66 12 V 500 A hardware plating rectifier
-- description（121）：NH-PLT12-500-66 12 V 500 A hardware plating rectifier: 6 kW, 12 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：12 V 500 A hardware plating rectifier (NH-PLT12-500-66)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-500-66.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/plating-finishing/nh-plt36-30000-5.html
-- title（56）：NH-PLT36-30000-5 36 V 30000 A hardware plating rectifier
-- description（136）：NH-PLT36-30000-5 36 V 30000 A hardware plating rectifier: 1080.0 kW, 36.0 V, 30000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
-- h1：36 V 30000 A hardware plating rectifier (NH-PLT36-30000-5)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt36-30000-5.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1402；图片：6
-
-## /products/plating-finishing/nh-plt15-1000-25.html
-- title（58）：NH-PLT15-1000-25 15 V 1000 A zinc-nickel plating rectifier
-- description（128）：NH-PLT15-1000-25 15 V 1000 A zinc-nickel plating rectifier: 15 kW, 15 V, 1000 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：15 V 1000 A zinc-nickel plating rectifier (NH-PLT15-1000-25)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-1000-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/plating-finishing/nh-plt15-2000-10.html
-- title（55）：NH-PLT15-2000-10 15 V 2000 A hardware plating rectifier
-- description（125）：NH-PLT15-2000-10 15 V 2000 A hardware plating rectifier: 30 kW, 15 V, 2000 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：15 V 2000 A hardware plating rectifier (NH-PLT15-2000-10)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-2000-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1393；图片：6
-
-## /products/plating-finishing/nh-plt600-50-8.html
-- title（55）：NH-PLT600-50-8 600 V 50 A micro-arc oxidation rectifier
-- description（124）：NH-PLT600-50-8 600 V 50 A micro-arc oxidation rectifier: 30 kW, 600 V, 50 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：600 V 50 A micro-arc oxidation rectifier (NH-PLT600-50-8)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt600-50-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1397；图片：6
-
-## /products/plating-finishing/nh-plt12-300-12.html
-- title（51）：NH-PLT12-300-12 12 V 300 A electroforming rectifier
-- description（121）：NH-PLT12-300-12 12 V 300 A electroforming rectifier: 3.6 kW, 12 V, 300 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：12 V 300 A electroforming rectifier (NH-PLT12-300-12)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt12-300-12.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1379；图片：6
-
-## /products/plating-finishing/nh-plt80-1500-6.html
-- title（52）：NH-PLT80-1500-6 80 V 1500 A hard anodising rectifier
-- description（123）：NH-PLT80-1500-6 80 V 1500 A hard anodising rectifier: 120 kW, 80 V, 1500 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：80 V 1500 A hard anodising rectifier (NH-PLT80-1500-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt80-1500-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/plating-finishing/nh-plt48-30000-2.html
-- title（52）：NH-PLT48-30000-2 48 V 30000 A e-coat lines rectifier
-- description（132）：NH-PLT48-30000-2 48 V 30000 A e-coat lines rectifier: 1440.0 kW, 48.0 V, 30000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
-- h1：48 V 30000 A e-coat lines rectifier (NH-PLT48-30000-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt48-30000-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/plating-finishing/nh-plt24-3000-6.html
-- title（54）：NH-PLT24-3000-6 24 V 3000 A hardware plating rectifier
-- description（131）：NH-PLT24-3000-6 24 V 3000 A hardware plating rectifier: 72.0 kW, 24.0 V, 3000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
-- h1：24 V 3000 A hardware plating rectifier (NH-PLT24-3000-6)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt24-3000-6.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1405；图片：6
-
-## /products/plating-finishing/nh-plt15-500-7.html
-- title（50）：NH-PLT15-500-7 15 V 500 A electroforming rectifier
-- description（120）：NH-PLT15-500-7 15 V 500 A electroforming rectifier: 7.5 kW, 15 V, 500 A, 6-pulse rectification, ripple ≤5%, air cooling.
-- h1：15 V 500 A electroforming rectifier (NH-PLT15-500-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt15-500-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1387；图片：6
-
-## /products/plating-finishing/nh-plt18-25000-4.html
-- title（56）：NH-PLT18-25000-4 18 V 25000 A hardware plating rectifier
-- description（135）：NH-PLT18-25000-4 18 V 25000 A hardware plating rectifier: 450.0 kW, 18.0 V, 25000.0 A, 12-pulse rectification, ripple ≤5%, air cooling.
-- h1：18 V 25000 A hardware plating rectifier (NH-PLT18-25000-4)
-- canonical：https://zhengliu.nhpwr.com/en/products/plating-finishing/nh-plt18-25000-4.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1411；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

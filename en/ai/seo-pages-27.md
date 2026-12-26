@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (27/36)
 
+## /products/water-treatment/nh-wtr24-500-35.html
+- title（47）：NH-WTR24-500-35 24 V 500 A wastewater rectifier
+- description（151）：NH-WTR24-500-35 24 V 500 A wastewater rectifier: 12.0 kW, 24.0 V, 500.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 500 A wastewater rectifier (NH-WTR24-500-35)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-500-35.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/water-treatment/nh-wtr80-15000.html
+- title（50）：NH-WTR80-15000 80 V 15000 A hypochlorite rectifier
+- description（158）：NH-WTR80-15000 80 V 15000 A hypochlorite rectifier: 1200.0 kW, 80.0 V, 15000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：80 V 15000 A hypochlorite rectifier (NH-WTR80-15000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr80-15000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1422；图片：6
+
+## /products/water-treatment/nh-wtr250-80-22.html
+- title（52）：NH-WTR250-80-22 250 V 80 A electrodialysis rectifier
+- description（150）：NH-WTR250-80-22 250 V 80 A electrodialysis rectifier: 20 kW, 250 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：250 V 80 A electrodialysis rectifier (NH-WTR250-80-22)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr250-80-22.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/water-treatment/nh-wtr24-800-38.html
+- title（49）：NH-WTR24-800-38 24 V 800 A desalination rectifier
+- description（153）：NH-WTR24-800-38 24 V 800 A desalination rectifier: 19.2 kW, 24.0 V, 800.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 800 A desalination rectifier (NH-WTR24-800-38)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr24-800-38.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1410；图片：6
+
+## /products/water-treatment/nh-wtr72-20-2.html
+- title（41）：NH-WTR72-20-2 72 V 20 A wet ESP rectifier
+- description（144）：NH-WTR72-20-2 72 V 20 A wet ESP rectifier: 1.44 kW, 72.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：72 V 20 A wet ESP rectifier (NH-WTR72-20-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr72-20-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1421；图片：6
+
+## /products/water-treatment/nh-wtr60-300.html
+- title（53）：NH-WTR60-300 18 kW 60 V / 300 A Water Treatment & ESP
+- description（154）：NH-WTR60-300 18 kW 60 V / 300 A Water Treatment & ESP Rectifiers: 18 kW, 60 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：18 kW 60 V / 300 A Water Treatment & ESP Rectifiers (NH-WTR60-300)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr60-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1448；图片：6
+
+## /products/water-treatment/nh-wtr36-300-21.html
+- title（55）：NH-WTR36-300-21 36 V 300 A electrocoagulation rectifier
+- description（155）：NH-WTR36-300-21 36 V 300 A electrocoagulation rectifier: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：36 V 300 A electrocoagulation rectifier (NH-WTR36-300-21)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr36-300-21.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/water-treatment/nh-wtr48-2000.html
+- title（55）：NH-WTR48-2000 96 kW 48 V / 2000 A Water Treatment & ESP
+- description（154）：NH-WTR48-2000 96 kW 48 V / 2000 A Water Treatment & ESP: 96 kW, 48 V, 2000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：96 kW 48 V / 2000 A Water Treatment & ESP Rectifiers (NH-WTR48-2000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-2000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1463；图片：6
+
+## /products/water-treatment/nh-wtr48-200-28.html
+- title（55）：NH-WTR48-200-28 48 V 200 A electrocoagulation rectifier
+- description（154）：NH-WTR48-200-28 48 V 200 A electrocoagulation rectifier: 9.6 kW, 48 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 200 A electrocoagulation rectifier (NH-WTR48-200-28)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-200-28.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1407；图片：6
+
+## /products/water-treatment/nh-wtr48-1000-2.html
+- title（57）：NH-WTR48-1000-2 48 kW 48 V / 1000 A Water Treatment & ESP
+- description（156）：NH-WTR48-1000-2 48 kW 48 V / 1000 A Water Treatment & ESP: 48 kW, 48 V, 1000 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 kW 48 V / 1000 A Water Treatment & ESP Rectifiers (NH-WTR48-1000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr48-1000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1430；图片：6
+
+## /products/water-treatment/nh-wtr150-8000.html
+- title（49）：NH-WTR150-8000 150 V 8000 A ozone cells rectifier
+- description（157）：NH-WTR150-8000 150 V 8000 A ozone cells rectifier: 1200.0 kW, 150.0 V, 8000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：150 V 8000 A ozone cells rectifier (NH-WTR150-8000)
+- canonical：https://zhengliu.nhpwr.com/en/products/water-treatment/nh-wtr150-8000.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1447；图片：6
+
 ## /products/water-treatment/nh-wtr80-2000-4.html
 - title（48）：NH-WTR80-2000-4 80 V 2000 A wastewater rectifier
 - description（154）：NH-WTR80-2000-4 80 V 2000 A wastewater rectifier: 160.0 kW, 80.0 V, 2000.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1420；图片：6
-
-## /products/research-test/nh-rsc20000-3a.html
-- title（49）：NH-RSC20000-3A 20000 V 3 A accelerators rectifier
-- description（154）：NH-RSC20000-3A 20000 V 3 A accelerators rectifier: 60.0 kW, 20000.0 V, 3.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：20000 V 3 A accelerators rectifier (NH-RSC20000-3A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc20000-3a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1413；图片：6
-
-## /products/research-test/nh-rsc1000-0p02a.html
-- title（51）：NH-RSC1000-0.02A 1000 V 0.02 A cable test rectifier
-- description（156）：NH-RSC1000-0.02A 1000 V 0.02 A cable test rectifier: 0.02 kW, 1000.0 V, 0.02 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1000 V 0.02 A cable test rectifier (NH-RSC1000-0.02A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc1000-0p02a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/research-test/nh-rsc10000-10-7.html
-- title（50）：NH-RSC10000-10-7 10000 V 10 A SC magnets rectifier
-- description（157）：NH-RSC10000-10-7 10000 V 10 A SC magnets rectifier: 100.0 kW, 10000.0 V, 10.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10000 V 10 A SC magnets rectifier (NH-RSC10000-10-7)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-10-7.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1436；图片：6
-
-## /products/research-test/nh-rsc2000-0p05a-3.html
-- title（54）：NH-RSC2000-0.05A-3 2000 V 0.05 A xenon lamps rectifier
-- description（158）：NH-RSC2000-0.05A-3 2000 V 0.05 A xenon lamps rectifier: 0.1 kW, 2000.0 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：2000 V 0.05 A xenon lamps rectifier (NH-RSC2000-0.05A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc2000-0p05a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1432；图片：6
-
-## /products/research-test/nh-rsc200000-500ma.html
-- title（58）：NH-RSC200000-500mA 100 kW 200000 V / 0.5 A Research & Test
-- description（153）：NH-RSC200000-500mA 100 kW 200000 V / 0.5 A Research & Test: 100 kW, 200000 V, 0.5 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100 kW 200000 V / 0.5 A Research & Test Rectifiers (NH-RSC200000-500mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-500ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1452；图片：6
-
-## /products/research-test/page-2.html
-- title（48）：Research & Test Rectifiers — p.2 | Nenghua Power
-- description（157）：Page 2. High-voltage low-current programmable supply for dielectric testing, cable testing, research rigs and fusion experiments. Pre-configured by power and
-- h1：Research & Test Rectifiers - page 2
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/page-2.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：1900；图片：51
-
-## /products/research-test/nh-rsc10000-2a-2.html
-- title（54）：NH-RSC10000-2A-2 10000 V 2 A fusion supplies rectifier
-- description（151）：NH-RSC10000-2A-2 10000 V 2 A fusion supplies rectifier: 20.0 kW, 10000.0 V, 2.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：10000 V 2 A fusion supplies rectifier (NH-RSC10000-2A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc10000-2a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/research-test/nh-rsc80000-0p01a-3.html
-- title（55）：NH-RSC80000-0.01A-3 80000 V 0.01 A hipot sets rectifier
-- description（152）：NH-RSC80000-0.01A-3 80000 V 0.01 A hipot sets rectifier: 0.8 kW, 80000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：80000 V 0.01 A hipot sets rectifier (NH-RSC80000-0.01A-3)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc80000-0p01a-3.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1426；图片：6
-
-## /products/research-test/nh-rsc600-300.html
-- title（39）：NH-RSC600-300 600 V 300 A EDM rectifier
-- description（145）：NH-RSC600-300 600 V 300 A EDM rectifier: 180.0 kW, 600.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：600 V 300 A EDM rectifier (NH-RSC600-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc600-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/research-test/nh-rsc60-50-24.html
-- title（51）：NH-RSC60-50-24 60 V 50 A lab electrolysis rectifier
-- description（147）：NH-RSC60-50-24 60 V 50 A lab electrolysis rectifier: 3 kW, 60 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：60 V 50 A lab electrolysis rectifier (NH-RSC60-50-24)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc60-50-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1404；图片：6
-
-## /products/research-test/nh-rsc200000-0p2a.html
-- title（58）：NH-RSC200000-0.2A 200000 V 0.2 A fusion supplies rectifier
-- description（152）：NH-RSC200000-0.2A 200000 V 0.2 A fusion supplies rectifier: 40.0 kW, 200000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：200000 V 0.2 A fusion supplies rectifier (NH-RSC200000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/research-test/nh-rsc200000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1400；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

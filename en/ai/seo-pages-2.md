@@ -1,5 +1,14 @@
 # Rectifier Power Supply — seo-pages (2/36)
 
+## /news/guide/guide-plating-2998-4844.html
+- title（57）：1000 A 24 V high-frequency switching for electropolishing
+- description（135）：electropolishing: 1000 A 24 V high-frequency switching for electropolishing. 6,800 A at 12 V DC (100 kW cabinet), sized at 15–40 A/dm².
+- h1：1000 A 24 V high-frequency switching for electropolishing
+- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2998-4844.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：894；图片：3
+
 ## /news/guide/guide-battery-1380-3792.html
 - title（41）：battery formation rectifier: power margin
 - description（150）：battery formation and cycling — power margin: 340 A at 300 V (100 kW single cabinet) for a 36 通道 load at 0.1, with process window, settings and accept
@@ -1820,12 +1829,12 @@
 
 ## /news/guide/page-3.html
 - title（41）：Selection Guides - page 3 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 3, newest first. 1922 articles with parameter tables, worked examples and ac
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 3, newest first. 1924 articles with parameter tables, worked examples and ac
 - h1：Selection Guides — page 3
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1618；图片：3
+- 词数：1612；图片：3
 
 ## /news/guide/guide-battery-3947-9033.html
 - title（56）：100 A 220 V SCR phase-control for magnetic separation #2
@@ -2306,12 +2315,12 @@
 
 ## /news/guide/page-30.html
 - title（42）：Selection Guides - page 30 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 30, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 30, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 30
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-30.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1713；图片：3
+- 词数：1707；图片：3
 
 ## /news/guide/guide-battery-6506-5396.html
 - title（43）：110 V 50 A battery charger for rail transit
@@ -2423,12 +2432,12 @@
 
 ## /news/guide/page-38.html
 - title（42）：Selection Guides - page 38 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 38, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 38, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 38
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-38.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1777；图片：3
+- 词数：1789；图片：3
 
 ## /news/guide/guide-battery-3398-4140.html
 - title（54）：200 A 110 V SCR phase-control for station DC panels #6
@@ -2468,12 +2477,12 @@
 
 ## /news/guide/page-44.html
 - title（42）：Selection Guides - page 44 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 44, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 44, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 44
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-44.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1864；图片：3
+- 词数：1874；图片：3
 
 ## /news/guide/guide-plating-4790-7925.html
 - title（53）：12 V 1,000 A water-cooled rectifier for metal surface
@@ -2513,12 +2522,12 @@
 
 ## /news/guide/page-2.html
 - title（41）：Selection Guides - page 2 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 2, newest first. 1922 articles with parameter tables, worked examples and ac
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 2, newest first. 1924 articles with parameter tables, worked examples and ac
 - h1：Selection Guides — page 2
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1564；图片：3
+- 词数：1563；图片：3
 
 ## /news/guide/guide-battery-4860-176.html
 - title（52）：36 V 500 A water-cooled rectifier for graphitisation
@@ -3044,12 +3053,12 @@
 
 ## /news/guide/page-23.html
 - title（42）：Selection Guides - page 23 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 23, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 23, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 23
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1601；图片：3
+- 词数：1597；图片：3
 
 ## /news/guide/guide-battery-5808-552.html
 - title（45）：36 V 20 A pulsed rectifier for heat treatment
@@ -3224,12 +3233,12 @@
 
 ## /news/guide/page-8.html
 - title（41）：Selection Guides - page 8 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 8, newest first. 1922 articles with parameter tables, worked examples and ac
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 8, newest first. 1924 articles with parameter tables, worked examples and ac
 - h1：Selection Guides — page 8
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1553；图片：3
+- 词数：1568；图片：3
 
 ## /news/guide/guide-battery-2656-2452.html
 - title（49）：200 A 3 V SCR phase-control for battery formation
@@ -4142,12 +4151,12 @@
 
 ## /news/guide/page-16.html
 - title（42）：Selection Guides - page 16 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 16, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 16, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 16
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1577；图片：3
+- 词数：1564；图片：3
 
 ## /news/guide/guide-plating-2137-2455.html
 - title（51）：500 A 12 V pulse for hardware plating: sizing notes
@@ -4214,12 +4223,12 @@
 
 ## /news/guide/page-25.html
 - title（42）：Selection Guides - page 25 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 25, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 25, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 25
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1562；图片：3
+- 词数：1566；图片：3
 
 ## /news/guide/guide-plating-4248-4564.html
 - title（57）：60 V 30 A thyristor rectifier for metal surface finishing
@@ -4259,12 +4268,12 @@
 
 ## /news/guide/page-19.html
 - title（42）：Selection Guides - page 19 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 19, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 19, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 19
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-19.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1569；图片：3
+- 词数：1576；图片：3
 
 ## /news/guide/guide-battery-3362-8005.html
 - title（55）：150 A 400 V SCR phase-control for resistance heating #3
@@ -4457,12 +4466,12 @@
 
 ## /news/guide/page-9.html
 - title（41）：Selection Guides - page 9 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 9, newest first. 1922 articles with parameter tables, worked examples and ac
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 9, newest first. 1924 articles with parameter tables, worked examples and ac
 - h1：Selection Guides — page 9
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1559；图片：3
+- 词数：1554；图片：3
 
 ## /news/guide/guide-cu-3195-7432.html
 - title（54）：6000 A 250 V IGBT water-cooled for nickel-cobalt EW #2
@@ -4490,15 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：941；图片：3
-
-## /news/guide/guide-plating-3286-3336.html
-- title（59）：2000 A 18 V IGBT water-cooled for hard chrome: sizing notes
-- description（120）：hard chrome plating: 2000 A 18 V IGBT water-cooled for hard chrome: sizing notes. 93,700 A at 12 V DC (500 kW x 2 units)
-- h1：2000 A 18 V IGBT water-cooled for hard chrome: sizing notes
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-3286-3336.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：921；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

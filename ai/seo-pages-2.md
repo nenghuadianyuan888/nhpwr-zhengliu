@@ -1,5 +1,14 @@
 # 整流电源 — seo-pages (2/36)
 
+## /news/guide/guide-battery-3924-7215.html
+- title（30）：从90V/300A看除铁器磁选整流柜的选型逻辑 - 整流电源
+- description（99）：除铁器磁选·从90V/300A看除铁器磁选整流柜的选型逻辑：130 A / 300 V（50 kW 单柜），按 92 路负载、线圈 200–2,000 A 工况核算；含工艺窗口、参数配置与验收指标。
+- h1：从90V/300A看除铁器磁选整流柜的选型逻辑
+- canonical：https://zhengliu.nhpwr.com/news/guide/guide-battery-3924-7215.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：423；图片：3
+
 ## /news/guide/guide-battery-2643-5042.html
 - title（33）：电池包测试用600V/50A整流电源的散热与防护设计 - 整流电源
 - description（101）：电池包测试·电池包测试用600V/50A整流电源的散热与防护设计：280 A / 300 V（100 kW 单柜），按 53 路负载、0.5–2 C（充放电） 工况核算；含工艺窗口、参数配置与验收指标。
@@ -1585,13 +1594,13 @@
 - 词数：462；图片：3
 
 ## /news/guide/page-3.html
-- title（25）：选型指南（1922 篇） - 第3页 - 能华机电
-- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 3 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 3 页）
+- title（25）：选型指南（1924 篇） - 第3页 - 能华机电
+- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 3 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 3 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：761；图片：3
+- 词数：763；图片：3
 
 ## /news/guide/guide-battery-2755-4081.html
 - title（32）：20kW级电渗析整流电源：200V/100A怎么选 - 整流电源
@@ -2062,13 +2071,13 @@
 - 词数：412；图片：3
 
 ## /news/guide/page-30.html
-- title（26）：选型指南（1922 篇） - 第30页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 30 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 30 页）
+- title（26）：选型指南（1924 篇） - 第30页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 30 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 30 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-30.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：873；图片：3
+- 词数：867；图片：3
 
 ## /news/guide/guide-battery-2613-4711.html
 - title（39）：电池测试电源工艺匹配：100V/500A 高频开关整流器调试要点 - 整流电源
@@ -2206,13 +2215,13 @@
 - 词数：414；图片：3
 
 ## /news/guide/page-38.html
-- title（26）：选型指南（1922 篇） - 第38页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 38 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 38 页）
+- title（26）：选型指南（1924 篇） - 第38页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 38 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 38 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-38.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：803；图片：3
+- 词数：806；图片：3
 
 ## /news/guide/guide-battery-2862-8920.html
 - title（36）：整流装置在电磁搅拌中的低纹波输出设计：45V/300A实例 - 整流电源
@@ -2251,13 +2260,13 @@
 - 词数：446；图片：3
 
 ## /news/guide/page-44.html
-- title（26）：选型指南（1922 篇） - 第44页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 44 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 44 页）
+- title（26）：选型指南（1924 篇） - 第44页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 44 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 44 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-44.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：893；图片：3
+- 词数：903；图片：3
 
 ## /news/guide/guide-battery-4631-7318.html
 - title（30）：电容器用智能整流电源 36V500A 稳定输出 - 整流电源
@@ -2296,9 +2305,9 @@
 - 词数：417；图片：3
 
 ## /news/guide/page-2.html
-- title（25）：选型指南（1922 篇） - 第2页 - 能华机电
-- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 2 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 2 页）
+- title（25）：选型指南（1924 篇） - 第2页 - 能华机电
+- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 2 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 2 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
@@ -2854,13 +2863,13 @@
 - 词数：417；图片：3
 
 ## /news/guide/page-23.html
-- title（26）：选型指南（1922 篇） - 第23页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 23 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 23 页）
+- title（26）：选型指南（1924 篇） - 第23页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 23 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 23 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：778；图片：3
+- 词数：777；图片：3
 
 ## /news/guide/guide-plating-3328-9359.html
 - title（38）：解析电镀锌镍合金整流电源：12V/1500A 高频开关方案对比 - 整流电源
@@ -3223,13 +3232,13 @@
 - 词数：459；图片：3
 
 ## /news/guide/page-8.html
-- title（25）：选型指南（1922 篇） - 第8页 - 能华机电
-- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 8 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 8 页）
+- title（25）：选型指南（1924 篇） - 第8页 - 能华机电
+- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 8 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 8 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：766；图片：3
+- 词数：769；图片：3
 
 ## /news/guide/guide-chlor-1943-5389.html
 - title（33）：氯碱电解整流电源怎么选（输出电压（多槽并联产线）篇） - 整流电源
@@ -3826,13 +3835,13 @@
 - 词数：457；图片：3
 
 ## /news/guide/page-16.html
-- title（26）：选型指南（1922 篇） - 第16页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 16 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 16 页）
+- title（26）：选型指南（1924 篇） - 第16页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 16 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 16 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：755；图片：3
+- 词数：750；图片：3
 
 ## /news/guide/guide-alu-1475-6278.html
 - title（34）：电解铝整流电源选型：稳流精度（老整流柜改造）到底怎么定 - 整流电源
@@ -3880,13 +3889,13 @@
 - 词数：423；图片：3
 
 ## /news/guide/page-25.html
-- title（26）：选型指南（1922 篇） - 第25页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 25 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 25 页）
+- title（26）：选型指南（1924 篇） - 第25页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 25 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 25 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：762；图片：3
+- 词数：760；图片：3
 
 ## /news/guide/guide-battery-5607-2267.html
 - title（29）：36V100A稳压整流电源 电容器用高效整流 - 整流电源
@@ -3925,13 +3934,13 @@
 - 词数：408；图片：3
 
 ## /news/guide/page-19.html
-- title（26）：选型指南（1922 篇） - 第19页 - 能华机电
-- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 19 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 19 页）
+- title（26）：选型指南（1924 篇） - 第19页 - 能华机电
+- description（79）：按行业整理的选型指南，含参数表与验收指标。 第 19 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 19 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-19.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：749；图片：3
+- 词数：748；图片：3
 
 ## /news/guide/guide-foil-1455-6358.html
 - title（32）：电解铜箔生箔整流电源选型：效率与功率因数到底怎么定 - 整流电源
@@ -4159,9 +4168,9 @@
 - 词数：472；图片：3
 
 ## /news/guide/page-9.html
-- title（25）：选型指南（1922 篇） - 第9页 - 能华机电
-- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 9 页，按时间倒序排列。 共 1922 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
-- h1：选型指南（1922 篇）（第 9 页）
+- title（25）：选型指南（1924 篇） - 第9页 - 能华机电
+- description（78）：按行业整理的选型指南，含参数表与验收指标。 第 9 页，按时间倒序排列。 共 1924 篇，含工艺参数、核算示例与验收指标，由济南能华机电设备有限公司整理。
+- h1：选型指南（1924 篇）（第 9 页）
 - canonical：https://zhengliu.nhpwr.com/news/guide/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
@@ -4490,15 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：427；图片：3
-
-## /news/guide/guide-ec-3920-9478.html
-- title（33）：解析阴极保护整流器：24V/100A 可控硅方案对比 - 整流电源
-- description（111）：阴极保护·解析阴极保护整流器：24V/100A 可控硅方案对比：290 A / 60 V（20 kW 单柜），按 2420 dm²、电流密度 0.5–2 mA/cm²（保护电流密度） 核算；含工艺窗口、参数配置与验收指标。
-- h1：解析阴极保护整流器：24V/100A 可控硅方案对比
-- canonical：https://zhengliu.nhpwr.com/news/guide/guide-ec-3920-9478.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：421；图片：3
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

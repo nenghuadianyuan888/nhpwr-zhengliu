@@ -1,5 +1,104 @@
 # 整流电源 — seo-pages (21/36)
 
+## /products/military-test/nh-mil200000-0p01a.html
+- title（43）：雷达发射工艺200kV10mA高效率整流电源装置｜NH-MIL200000-0.01A
+- description（133）：雷达发射工艺200kV10mA高效率整流电源装置：NH-MIL200000-0.01A，2.0 kW / 200000.0 V / 0.01 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：雷达发射工艺200kV10mA高效率整流电源装置（NH-MIL200000-0.01A，0.01A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil200000-0p01a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：659；图片：6
+
+## /products/military-test/nh-mil600-200-2.html
+- title（44）：电容老炼触摸屏控制整流电源柜 600V200A 成套供货｜NH-MIL600-200-2
+- description（128）：电容老炼触摸屏控制整流电源柜 600V200A 成套供货：NH-MIL600-200-2，120 kW / 600 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：电容老炼触摸屏控制整流电源柜 600V200A 成套供货（NH-MIL600-200-2，200A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil600-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：662；图片：6
+
+## /products/military-test/nh-mil100-300.html
+- title（42）：有源滤波型等离子喷涂整流电源 100V/300A 可定制｜NH-MIL100-300
+- description（125）：有源滤波型等离子喷涂整流电源 100V/300A 可定制：NH-MIL100-300，30 kW / 100 V / 300 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：有源滤波型等离子喷涂整流电源 100V/300A 可定制（NH-MIL100-300，300A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil100-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：651；图片：6
+
+## /products/military-test/nh-mil50000-0p2a.html
+- title（45）：远程监控型脉冲功率整流电源 50kV/200mA 可定制｜NH-MIL50000-0.2A
+- description（134）：远程监控型脉冲功率整流电源 50kV/200mA 可定制：NH-MIL50000-0.2A，10.0 kW / 50000.0 V / 0.2 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：远程监控型脉冲功率整流电源 50kV/200mA 可定制（NH-MIL50000-0.2A，0.2A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil50000-0p2a.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：663；图片：6
+
+## /products/military-test/nh-mil48-100-2.html
+- title（34）：48V100A 电渗析双反星形整流电源｜NH-MIL48-100-2
+- description（117）：48V100A 电渗析双反星形整流电源：NH-MIL48-100-2，4.8 kW / 48 V / 100 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：48V100A 电渗析双反星形整流电源（NH-MIL48-100-2，100A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil48-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：655；图片：6
+
+## /products/military-test/nh-mil600-800.html
+- title（42）：等离子切割远程监控整流电源柜 600V800A 成套供货｜NH-MIL600-800
+- description（126）：等离子切割远程监控整流电源柜 600V800A 成套供货：NH-MIL600-800，480 kW / 600 V / 800 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：等离子切割远程监控整流电源柜 600V800A 成套供货（NH-MIL600-800，800A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil600-800.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：680；图片：6
+
+## /products/military-test/nh-mil1000-3000ma.html
+- title（42）：多路输出型军工试验整流电源 1kV/3A 可定制｜NH-MIL1000-3000mA
+- description（123）：多路输出型军工试验整流电源 1kV/3A 可定制：NH-MIL1000-3000mA，3 kW / 1000 V / 3 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：多路输出型军工试验整流电源 1kV/3A 可定制（NH-MIL1000-3000mA，3A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil1000-3000ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/military-test/nh-mil100000-1a-2.html
+- title（43）：雷达发射直流整流电源 100kV1A 能量回馈机型｜NH-MIL100000-1A-2
+- description（134）：雷达发射直流整流电源 100kV1A 能量回馈机型：NH-MIL100000-1A-2，100.0 kW / 100000.0 V / 1.0 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：雷达发射直流整流电源 100kV1A 能量回馈机型（NH-MIL100000-1A-2，1.0A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil100000-1a-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：670；图片：6
+
+## /products/military-test/nh-mil30000-50ma.html
+- title（41）：超导磁体专用双反星形整流电源 30kV/50mA｜NH-MIL30000-50mA
+- description（128）：超导磁体专用双反星形整流电源 30kV/50mA：NH-MIL30000-50mA，1.5 kW / 30000 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：超导磁体专用双反星形整流电源 30kV/50mA（NH-MIL30000-50mA，0.05A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil30000-50ma.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：664；图片：6
+
+## /products/military-test/nh-mil36-300.html
+- title（36）：36V300A 电渗析Modbus通讯整流电源｜NH-MIL36-300
+- description（120）：36V300A 电渗析Modbus通讯整流电源：NH-MIL36-300，10.8 kW / 36 V / 300 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：36V300A 电渗析Modbus通讯整流电源（NH-MIL36-300，300A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil36-300.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：644；图片：6
+
+## /products/military-test/nh-mil100000-50ma-2.html
+- title（41）：超导磁体用100kV50mA紧凑型整流电源｜NH-MIL100000-50mA-2
+- description（127）：超导磁体用100kV50mA紧凑型整流电源：NH-MIL100000-50mA-2，5 kW / 100000 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
+- h1：超导磁体用100kV50mA紧凑型整流电源（NH-MIL100000-50mA-2，0.05A）
+- canonical：https://zhengliu.nhpwr.com/products/military-test/nh-mil100000-50ma-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：652；图片：6
+
 ## /products/military-test/nh-mil50000-0p05a.html
 - title（42）：雷达发射直流整流电源 50kV50mA 水冷机型｜NH-MIL50000-0.05A
 - description（131）：雷达发射直流整流电源 50kV50mA 水冷机型：NH-MIL50000-0.05A，2.5 kW / 50000.0 V / 0.05 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤0.5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：655；图片：6
-
-## /products/plating-finishing/nh-plt18-800-8.html
-- title（46）：PCB电镀脉冲整流器 18V/800A 过流过压保护 支持定制｜NH-PLT18-800-8
-- description（114）：PCB电镀脉冲整流器 18V/800A 过流过压保护 支持定制：NH-PLT18-800-8，14.4 kW / 18 V / 800 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：PCB电镀脉冲整流器 18V/800A 过流过压保护 支持定制（NH-PLT18-800-8，800A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：660；图片：6
-
-## /products/plating-finishing/nh-plt30-1000-17.html
-- title（47）：小件阳极氧化配套可控硅整流器 30V/1000A 按工况定制｜NH-PLT30-1000-17
-- description（114）：小件阳极氧化配套可控硅整流器 30V/1000A 按工况定制：NH-PLT30-1000-17，30 kW / 30 V / 1000 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：小件阳极氧化配套可控硅整流器 30V/1000A 按工况定制（NH-PLT30-1000-17，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt30-1000-17.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：656；图片：6
-
-## /products/plating-finishing/nh-plt12-500-49.html
-- title（43）：电镀电源 12V/500A 6kW 高频开关 高效节能｜NH-PLT12-500-49
-- description（122）：电镀电源 12V/500A 6kW 高频开关 高效节能：NH-PLT12-500-49，6 kW / 12 V / 500 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电镀电源 12V/500A 6kW 高频开关 高效节能（NH-PLT12-500-49，500A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-49.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：684；图片：6
-
-## /products/plating-finishing/nh-plt22-10000-9.html
-- title（52）：铝型材阳极氧化用大功率直流电源 22V/10000A 可控硅 恒压恒流｜NH-PLT22-10000-9
-- description（122）：铝型材阳极氧化用大功率直流电源 22V/10000A 可控硅 恒压恒流：NH-PLT22-10000-9，220 kW / 22 V / 10000 A，12 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：铝型材阳极氧化用大功率直流电源 22V/10000A 可控硅 恒压恒流（NH-PLT22-10000-9，10000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt22-10000-9.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：645；图片：6
-
-## /products/plating-finishing/nh-plt12-500-81.html
-- title（41）：电镀电源 12V/500A 6kW 脉冲 高效节能｜NH-PLT12-500-81
-- description（106）：电镀电源 12V/500A 6kW 脉冲 高效节能：NH-PLT12-500-81，6 kW / 12 V / 500 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电镀电源 12V/500A 6kW 脉冲 高效节能（NH-PLT12-500-81，500A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-500-81.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：659；图片：6
-
-## /products/plating-finishing/nh-plt6-30000.html
-- title（38）：电镀工艺6V30000A过流过压保护整流电源装置｜NH-PLT6-30000
-- description（106）：电镀工艺6V30000A过流过压保护整流电源装置：NH-PLT6-30000，180 kW / 6 V / 30000 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：电镀工艺6V30000A过流过压保护整流电源装置（NH-PLT6-30000，30000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-30000.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：639；图片：6
-
-## /products/plating-finishing/nh-plt15-2000-24.html
-- title（49）：五金电镀可控硅整流器 15V/2000A 水冷循环散热 支持定制｜NH-PLT15-2000-24
-- description（116）：五金电镀可控硅整流器 15V/2000A 水冷循环散热 支持定制：NH-PLT15-2000-24，30 kW / 15 V / 2000 A，6 脉波整流，纹波 ≤5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：五金电镀可控硅整流器 15V/2000A 水冷循环散热 支持定制（NH-PLT15-2000-24，2000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-2000-24.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：663；图片：6
-
-## /products/plating-finishing/nh-plt6-1000-36.html
-- title（44）：定制6kW 6V/1000A 线路板电镀电源 可控硅结构｜NH-PLT6-1000-36
-- description（109）：定制6kW 6V/1000A 线路板电镀电源 可控硅结构：NH-PLT6-1000-36，6 kW / 6 V / 1000 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：定制6kW 6V/1000A 线路板电镀电源 可控硅结构（NH-PLT6-1000-36，1000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt6-1000-36.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：645；图片：6
-
-## /products/plating-finishing/nh-plt15-3000-13.html
-- title（52）：45kW大功率硬铬电镀电源 15V/3000A IGBT水冷 输出稳定｜NH-PLT15-3000-13
-- description（133）：45kW大功率硬铬电镀电源 15V/3000A IGBT水冷 输出稳定：NH-PLT15-3000-13，45 kW / 15 V / 3000 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，水冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：45kW大功率硬铬电镀电源 15V/3000A IGBT水冷 输出稳定（NH-PLT15-3000-13，3000A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt15-3000-13.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：684；图片：6
-
-## /products/plating-finishing/nh-plt12-200-25.html
-- title（53）：金刚石砂轮电镀高频开关整流电源 12V/200A 恒压恒流双闭环 支持定制｜NH-PLT12-200-25
-- description（134）：金刚石砂轮电镀高频开关整流电源 12V/200A 恒压恒流双闭环 支持定制：NH-PLT12-200-25，2.4 kW / 12 V / 200 A，高频开关（等效 20 kHz 以上）整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：金刚石砂轮电镀高频开关整流电源 12V/200A 恒压恒流双闭环 支持定制（NH-PLT12-200-25，200A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt12-200-25.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：658；图片：6
-
-## /products/plating-finishing/nh-plt18-800-10.html
-- title（45）：PCB电镀整流器 18V/800A 脉冲 三相380V进线｜NH-PLT18-800-10
-- description（113）：PCB电镀整流器 18V/800A 脉冲 三相380V进线：NH-PLT18-800-10，14.4 kW / 18 V / 800 A，6 脉波整流，纹波 ≤5%，风冷。济南能华机电设备有限公司整机配置，附参数表与选型建议。
-- h1：PCB电镀整流器 18V/800A 脉冲 三相380V进线（NH-PLT18-800-10，800A）
-- canonical：https://zhengliu.nhpwr.com/products/plating-finishing/nh-plt18-800-10.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：653；图片：6
 
 
 来源: https://zhengliu.nhpwr.com/  生成: 2026-12-26

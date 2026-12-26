@@ -1,8 +1,19 @@
 {
- "built_utc": "2026-12-26 07:22 UTC",
+ "built_utc": "2026-12-26 08:27 UTC",
  "lang": "zh",
  "site": "zhengliu",
- "pages": 17927,
- "articles": 6960,
- "new_urls": []
+ "pages": 17938,
+ "articles": 6970,
+ "new_urls": [
+  "/news/guide/guide-cu-6960-3283.html",
+  "/news/buying/buying-battery-6961-7449.html",
+  "/news/process/process-battery-6962-6094.html",
+  "/news/process/process-ec-6963-4797.html",
+  "/news/case/case-ec-6964-2227.html",
+  "/news/process/process-plating-6965-6913.html",
+  "/news/guide/guide-ec-6966-4543.html",
+  "/news/maint/maint-battery-6967-343.html",
+  "/news/process/process-cu-6968-7516.html",
+  "/news/maint/maint-battery-6969-1092.html"
+ ]
 }

@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (33/36)
 
+## /products/cathodic-protection/nh-cpr24-80-5.html
+- title（53）：NH-CPR24-80-5 1.92 kW 24 V / 80 A Cathodic Protection
+- description（155）：NH-CPR24-80-5 1.92 kW 24 V / 80 A Cathodic Protection Rectifiers: 1.92 kW, 24 V, 80 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：1.92 kW 24 V / 80 A Cathodic Protection Rectifiers (NH-CPR24-80-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1426；图片：6
+
+## /products/cathodic-protection/nh-cpr36-300-12.html
+- title（56）：NH-CPR36-300-12 36 V 300 A cathodic protection rectifier
+- description（152）：NH-CPR36-300-12 36 V 300 A cathodic protection rectifier: 10.8 kW, 36.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：36 V 300 A cathodic protection rectifier (NH-CPR36-300-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-300-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1408；图片：6
+
+## /products/cathodic-protection/nh-cpr24-80-12.html
+- title（54）：NH-CPR24-80-12 24 V 80 A cathodic protection rectifier
+- description（157）：NH-CPR24-80-12 24 V 80 A cathodic protection rectifier: 1.92 kW, 24.0 V, 80.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 80 A cathodic protection rectifier (NH-CPR24-80-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-80-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/cathodic-protection/nh-cpr24-150-10.html
+- title（56）：NH-CPR24-150-10 24 V 150 A cathodic protection rectifier
+- description（151）：NH-CPR24-150-10 24 V 150 A cathodic protection rectifier: 3.6 kW, 24.0 V, 150.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：24 V 150 A cathodic protection rectifier (NH-CPR24-150-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-150-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1405；图片：6
+
+## /products/cathodic-protection/nh-cpr24-50-12.html
+- title（54）：NH-CPR24-50-12 24 V 50 A cathodic protection rectifier
+- description（156）：NH-CPR24-50-12 24 V 50 A cathodic protection rectifier: 1.2 kW, 24.0 V, 50.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 50 A cathodic protection rectifier (NH-CPR24-50-12)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-50-12.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1396；图片：6
+
+## /products/cathodic-protection/nh-cpr36-200-2.html
+- title（54）：NH-CPR36-200-2 7.2 kW 36 V / 200 A Cathodic Protection
+- description（153）：NH-CPR36-200-2 7.2 kW 36 V / 200 A Cathodic Protection: 7.2 kW, 36 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：7.2 kW 36 V / 200 A Cathodic Protection Rectifiers (NH-CPR36-200-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr36-200-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1428；图片：6
+
+## /products/cathodic-protection/nh-cpr60-300-8.html
+- title（55）：NH-CPR60-300-8 60 V 300 A cathodic protection rectifier
+- description（151）：NH-CPR60-300-8 60 V 300 A cathodic protection rectifier: 18.0 kW, 60.0 V, 300.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 V 300 A cathodic protection rectifier (NH-CPR60-300-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-300-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1397；图片：6
+
+## /products/cathodic-protection/nh-cpr24-20-6.html
+- title（53）：NH-CPR24-20-6 24 V 20 A cathodic protection rectifier
+- description（156）：NH-CPR24-20-6 24 V 20 A cathodic protection rectifier: 0.48 kW, 24.0 V, 20.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：24 V 20 A cathodic protection rectifier (NH-CPR24-20-6)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr24-20-6.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1403；图片：6
+
+## /products/cathodic-protection/nh-cpr48-30-9.html
+- title（53）：NH-CPR48-30-9 48 V 30 A cathodic protection rectifier
+- description（156）：NH-CPR48-30-9 48 V 30 A cathodic protection rectifier: 1.44 kW, 48.0 V, 30.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：48 V 30 A cathodic protection rectifier (NH-CPR48-30-9)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-30-9.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
+## /products/cathodic-protection/nh-cpr48-100-2.html
+- title（54）：NH-CPR48-100-2 4.8 kW 48 V / 100 A Cathodic Protection
+- description（153）：NH-CPR48-100-2 4.8 kW 48 V / 100 A Cathodic Protection: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
+- h1：4.8 kW 48 V / 100 A Cathodic Protection Rectifiers (NH-CPR48-100-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr48-100-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1435；图片：6
+
+## /products/cathodic-protection/nh-cpr60-100-10.html
+- title（56）：NH-CPR60-100-10 60 V 100 A cathodic protection rectifier
+- description（151）：NH-CPR60-100-10 60 V 100 A cathodic protection rectifier: 6.0 kW, 60.0 V, 100.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
+- h1：60 V 100 A cathodic protection rectifier (NH-CPR60-100-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/cathodic-protection/nh-cpr60-100-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1412；图片：6
+
 ## /products/cathodic-protection/nh-cpr24-50-5.html
 - title（52）：NH-CPR24-50-5 1.2 kW 24 V / 50 A Cathodic Protection
 - description（153）：NH-CPR24-50-5 1.2 kW 24 V / 50 A Cathodic Protection Rectifiers: 1.2 kW, 24 V, 50 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1474；图片：6
-
-## /products/power-cabinet/nh-pwr0003-800.html
-- title（52）：NH-PWR0003-800 3kW/800V High-Power Rectifier Cabinet
-- description（110）：NH-PWR0003-800 High-Power Rectifier Cabinet: 3 kW, 800 V, 4 A, 12 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：3 kW / 800 V High-Power Rectifier Cabinet (4 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1466；图片：6
-
-## /products/power-cabinet/nh-pwr0002-110.html
-- title（52）：NH-PWR0002-110 2kW/110V High-Power Rectifier Cabinet
-- description（110）：NH-PWR0002-110 High-Power Rectifier Cabinet: 2 kW, 110 V, 18 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：2 kW / 110 V High-Power Rectifier Cabinet (18 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-110.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1474；图片：6
-
-## /products/power-cabinet/nh-pwr0002-750.html
-- title（52）：NH-PWR0002-750 2kW/750V High-Power Rectifier Cabinet
-- description（110）：NH-PWR0002-750 High-Power Rectifier Cabinet: 2 kW, 750 V, 3 A, 12 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：2 kW / 750 V High-Power Rectifier Cabinet (3 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-750.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1488；图片：6
-
-## /products/power-cabinet/nh-pwr0001-220.html
-- title（52）：NH-PWR0001-220 1kW/220V High-Power Rectifier Cabinet
-- description（109）：NH-PWR0001-220 High-Power Rectifier Cabinet: 1 kW, 220 V, 5 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：1 kW / 220 V High-Power Rectifier Cabinet (5 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0001-220.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1459；图片：6
-
-## /products/power-cabinet/nh-pwr0003-380.html
-- title（52）：NH-PWR0003-380 3kW/380V High-Power Rectifier Cabinet
-- description（109）：NH-PWR0003-380 High-Power Rectifier Cabinet: 3 kW, 380 V, 8 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：3 kW / 380 V High-Power Rectifier Cabinet (8 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-380.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1475；图片：6
-
-## /products/power-cabinet/nh-pwr0002-200.html
-- title（52）：NH-PWR0002-200 2kW/200V High-Power Rectifier Cabinet
-- description（110）：NH-PWR0002-200 High-Power Rectifier Cabinet: 2 kW, 200 V, 10 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：2 kW / 200 V High-Power Rectifier Cabinet (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-200.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1448；图片：6
-
-## /products/power-cabinet/nh-pwr0003-290.html
-- title（52）：NH-PWR0003-290 3kW/290V High-Power Rectifier Cabinet
-- description（110）：NH-PWR0003-290 High-Power Rectifier Cabinet: 3 kW, 290 V, 10 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：3 kW / 290 V High-Power Rectifier Cabinet (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-290.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1475；图片：6
-
-## /products/power-cabinet/nh-pwr0002-170.html
-- title（52）：NH-PWR0002-170 2kW/170V High-Power Rectifier Cabinet
-- description（110）：NH-PWR0002-170 High-Power Rectifier Cabinet: 2 kW, 170 V, 12 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：2 kW / 170 V High-Power Rectifier Cabinet (12 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-170.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1465；图片：6
-
-## /products/power-cabinet/nh-pwr0003-180.html
-- title（52）：NH-PWR0003-180 3kW/180V High-Power Rectifier Cabinet
-- description（110）：NH-PWR0003-180 High-Power Rectifier Cabinet: 3 kW, 180 V, 17 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：3 kW / 180 V High-Power Rectifier Cabinet (17 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0003-180.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1462；图片：6
-
-## /products/power-cabinet/nh-pwr0002-210.html
-- title（52）：NH-PWR0002-210 2kW/210V High-Power Rectifier Cabinet
-- description（110）：NH-PWR0002-210 High-Power Rectifier Cabinet: 2 kW, 210 V, 10 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：2 kW / 210 V High-Power Rectifier Cabinet (10 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-210.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1453；图片：6
-
-## /products/power-cabinet/nh-pwr0002-300.html
-- title（52）：NH-PWR0002-300 2kW/300V High-Power Rectifier Cabinet
-- description（109）：NH-PWR0002-300 High-Power Rectifier Cabinet: 2 kW, 300 V, 7 A, 6 脉波 rectification, ripple ≤1.5%, air cooling.
-- h1：2 kW / 300 V High-Power Rectifier Cabinet (7 A)
-- canonical：https://zhengliu.nhpwr.com/en/products/power-cabinet/nh-pwr0002-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1475；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

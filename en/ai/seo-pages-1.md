@@ -20,25 +20,25 @@
 
 ## /news/page-51.html
 - title（41）：Technical notes - page 51 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 51, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 51, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 51
 - canonical：https://zhengliu.nhpwr.com/en/news/page-51.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1560；图片：3
+- 词数：1548；图片：3
 
 ## /news/page-58.html
 - title（41）：Technical notes - page 58 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 58, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 58, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 58
 - canonical：https://zhengliu.nhpwr.com/en/news/page-58.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1558；图片：3
+- 词数：1550；图片：3
 
 ## /news/page-89.html
 - title（41）：Technical notes - page 89 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 89, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 89, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 89
 - canonical：https://zhengliu.nhpwr.com/en/news/page-89.html
 - hreflang：en,x-default,zh-CN
@@ -47,70 +47,70 @@
 
 ## /news/page-141.html
 - title（42）：Technical notes - page 141 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 141, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 141, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 141
 - canonical：https://zhengliu.nhpwr.com/en/news/page-141.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2061；图片：3
+- 词数：2043；图片：3
 
 ## /news/page-20.html
 - title（41）：Technical notes - page 20 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 20, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 20, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 20
 - canonical：https://zhengliu.nhpwr.com/en/news/page-20.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1534；图片：3
+- 词数：1549；图片：3
 
 ## /news/page-88.html
 - title（41）：Technical notes - page 88 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 88, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 88, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 88
 - canonical：https://zhengliu.nhpwr.com/en/news/page-88.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1619；图片：3
+- 词数：1617；图片：3
 
 ## /news/page-108.html
 - title（42）：Technical notes - page 108 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 108, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 108, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 108
 - canonical：https://zhengliu.nhpwr.com/en/news/page-108.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1947；图片：3
+- 词数：1954；图片：3
 
 ## /news/page-170.html
 - title（42）：Technical notes - page 170 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 170, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 170, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 170
 - canonical：https://zhengliu.nhpwr.com/en/news/page-170.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2126；图片：3
+- 词数：2144；图片：3
 
 ## /news/page-128.html
 - title（42）：Technical notes - page 128 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 128, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 128, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 128
 - canonical：https://zhengliu.nhpwr.com/en/news/page-128.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2034；图片：3
+- 词数：2032；图片：3
 
 ## /news/page-49.html
 - title（41）：Technical notes - page 49 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 49, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 49, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 49
 - canonical：https://zhengliu.nhpwr.com/en/news/page-49.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1589；图片：3
+- 词数：1565；图片：3
 
 ## /news/page-4.html
 - title（40）：Technical notes - page 4 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 4, newest first. 6960 articles with parameter tables, worked ex
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 4, newest first. 6970 articles with parameter tables, worked ex
 - h1：Technical notes — page 4
 - canonical：https://zhengliu.nhpwr.com/en/news/page-4.html
 - hreflang：en,x-default,zh-CN
@@ -119,394 +119,403 @@
 
 ## /news/page-82.html
 - title（41）：Technical notes - page 82 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 82, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 82, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 82
 - canonical：https://zhengliu.nhpwr.com/en/news/page-82.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1618；图片：3
+- 词数：1601；图片：3
 
 ## /news/page-149.html
 - title（42）：Technical notes - page 149 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 149, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 149, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 149
 - canonical：https://zhengliu.nhpwr.com/en/news/page-149.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2120；图片：3
+- 词数：2087；图片：3
 
 ## /news/page-142.html
 - title（42）：Technical notes - page 142 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 142, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 142, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 142
 - canonical：https://zhengliu.nhpwr.com/en/news/page-142.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2106；图片：3
+- 词数：2109；图片：3
 
 ## /news/page-6.html
 - title（40）：Technical notes - page 6 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 6, newest first. 6960 articles with parameter tables, worked ex
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 6, newest first. 6970 articles with parameter tables, worked ex
 - h1：Technical notes — page 6
 - canonical：https://zhengliu.nhpwr.com/en/news/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1571；图片：3
+- 词数：1557；图片：3
 
 ## /news/page-15.html
 - title（41）：Technical notes - page 15 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 15, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 15, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 15
 - canonical：https://zhengliu.nhpwr.com/en/news/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1564；图片：3
+- 词数：1572；图片：3
 
 ## /news/page-169.html
 - title（42）：Technical notes - page 169 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 169, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 169, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 169
 - canonical：https://zhengliu.nhpwr.com/en/news/page-169.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2170；图片：3
+- 词数：2162；图片：3
 
 ## /news/page-123.html
 - title（42）：Technical notes - page 123 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 123, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 123, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 123
 - canonical：https://zhengliu.nhpwr.com/en/news/page-123.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2050；图片：3
+- 词数：2024；图片：3
 
 ## /news/page-46.html
 - title（41）：Technical notes - page 46 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 46, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 46, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 46
 - canonical：https://zhengliu.nhpwr.com/en/news/page-46.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1576；图片：3
+- 词数：1549；图片：3
 
 ## /news/page-61.html
 - title（41）：Technical notes - page 61 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 61, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 61, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 61
 - canonical：https://zhengliu.nhpwr.com/en/news/page-61.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1566；图片：3
+- 词数：1539；图片：3
 
 ## /news/page-41.html
 - title（41）：Technical notes - page 41 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 41, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 41, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 41
 - canonical：https://zhengliu.nhpwr.com/en/news/page-41.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1551；图片：3
+- 词数：1560；图片：3
 
 ## /news/page-102.html
 - title（42）：Technical notes - page 102 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 102, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 102, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 102
 - canonical：https://zhengliu.nhpwr.com/en/news/page-102.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1880；图片：3
+- 词数：1857；图片：3
 
 ## /news/page-65.html
 - title（41）：Technical notes - page 65 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 65, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 65, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 65
 - canonical：https://zhengliu.nhpwr.com/en/news/page-65.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1569；图片：3
+- 词数：1568；图片：3
 
 ## /news/page-32.html
 - title（41）：Technical notes - page 32 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 32, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 32, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 32
 - canonical：https://zhengliu.nhpwr.com/en/news/page-32.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1513；图片：3
+- 词数：1501；图片：3
 
 ## /news/page-151.html
 - title（42）：Technical notes - page 151 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 151, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 151, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 151
 - canonical：https://zhengliu.nhpwr.com/en/news/page-151.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2122；图片：3
+- 词数：2124；图片：3
 
 ## /news/page-76.html
 - title（41）：Technical notes - page 76 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 76, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 76, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 76
 - canonical：https://zhengliu.nhpwr.com/en/news/page-76.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1567；图片：3
+- 词数：1557；图片：3
 
 ## /news/page-67.html
 - title（41）：Technical notes - page 67 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 67, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 67, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 67
 - canonical：https://zhengliu.nhpwr.com/en/news/page-67.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1566；图片：3
+- 词数：1568；图片：3
 
 ## /news/
 - title（31）：Technical notes - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. 6960 articles with parameter tables, worked examples and acceptance
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. 6970 articles with parameter tables, worked examples and acceptance
 - h1：Technical notes
 - canonical：https://zhengliu.nhpwr.com/en/news/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1574；图片：3
+- 词数：1641；图片：3
 
 ## /news/page-112.html
 - title（42）：Technical notes - page 112 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 112, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 112, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 112
 - canonical：https://zhengliu.nhpwr.com/en/news/page-112.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1825；图片：3
+- 词数：1854；图片：3
 
 ## /news/page-56.html
 - title（41）：Technical notes - page 56 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 56, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 56, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 56
 - canonical：https://zhengliu.nhpwr.com/en/news/page-56.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1548；图片：3
+- 词数：1558；图片：3
+
+## /news/page-175.html
+- title（42）：Technical notes - page 175 - Nenghua Power
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 175, newest first. 6970 articles with parameter tables, worked
+- h1：Technical notes — page 175
+- canonical：https://zhengliu.nhpwr.com/en/news/page-175.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：745；图片：3
 
 ## /news/page-172.html
 - title（42）：Technical notes - page 172 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 172, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 172, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 172
 - canonical：https://zhengliu.nhpwr.com/en/news/page-172.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2152；图片：3
+- 词数：2164；图片：3
 
 ## /news/page-125.html
 - title（42）：Technical notes - page 125 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 125, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 125, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 125
 - canonical：https://zhengliu.nhpwr.com/en/news/page-125.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1851；图片：3
+- 词数：1854；图片：3
 
 ## /news/page-78.html
 - title（41）：Technical notes - page 78 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 78, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 78, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 78
 - canonical：https://zhengliu.nhpwr.com/en/news/page-78.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1568；图片：3
+- 词数：1581；图片：3
 
 ## /news/page-54.html
 - title（41）：Technical notes - page 54 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 54, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 54, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 54
 - canonical：https://zhengliu.nhpwr.com/en/news/page-54.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1604；图片：3
+- 词数：1583；图片：3
 
 ## /news/page-69.html
 - title（41）：Technical notes - page 69 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 69, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 69, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 69
 - canonical：https://zhengliu.nhpwr.com/en/news/page-69.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1559；图片：3
+- 词数：1543；图片：3
 
 ## /news/page-165.html
 - title（42）：Technical notes - page 165 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 165, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 165, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 165
 - canonical：https://zhengliu.nhpwr.com/en/news/page-165.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2137；图片：3
+- 词数：2171；图片：3
 
 ## /news/page-60.html
 - title（41）：Technical notes - page 60 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 60, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 60, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 60
 - canonical：https://zhengliu.nhpwr.com/en/news/page-60.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1582；图片：3
+- 词数：1586；图片：3
 
 ## /news/page-106.html
 - title（42）：Technical notes - page 106 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 106, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 106, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 106
 - canonical：https://zhengliu.nhpwr.com/en/news/page-106.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1903；图片：3
+- 词数：1916；图片：3
 
 ## /news/page-3.html
 - title（40）：Technical notes - page 3 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 3, newest first. 6960 articles with parameter tables, worked ex
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 3, newest first. 6970 articles with parameter tables, worked ex
 - h1：Technical notes — page 3
 - canonical：https://zhengliu.nhpwr.com/en/news/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1557；图片：3
+- 词数：1549；图片：3
 
 ## /news/page-77.html
 - title（41）：Technical notes - page 77 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 77, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 77, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 77
 - canonical：https://zhengliu.nhpwr.com/en/news/page-77.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1574；图片：3
+- 词数：1573；图片：3
 
 ## /news/page-144.html
 - title（42）：Technical notes - page 144 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 144, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 144, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 144
 - canonical：https://zhengliu.nhpwr.com/en/news/page-144.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2089；图片：3
+- 词数：2079；图片：3
 
 ## /news/page-63.html
 - title（41）：Technical notes - page 63 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 63, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 63, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 63
 - canonical：https://zhengliu.nhpwr.com/en/news/page-63.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1532；图片：3
+- 词数：1544；图片：3
 
 ## /news/page-161.html
 - title（42）：Technical notes - page 161 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 161, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 161, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 161
 - canonical：https://zhengliu.nhpwr.com/en/news/page-161.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2154；图片：3
+- 词数：2121；图片：3
 
 ## /news/page-30.html
 - title（41）：Technical notes - page 30 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 30, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 30, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 30
 - canonical：https://zhengliu.nhpwr.com/en/news/page-30.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1513；图片：3
+- 词数：1527；图片：3
 
 ## /news/page-171.html
 - title（42）：Technical notes - page 171 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 171, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 171, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 171
 - canonical：https://zhengliu.nhpwr.com/en/news/page-171.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2186；图片：3
+- 词数：2162；图片：3
 
 ## /news/page-130.html
 - title（42）：Technical notes - page 130 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 130, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 130, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 130
 - canonical：https://zhengliu.nhpwr.com/en/news/page-130.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2093；图片：3
+- 词数：2038；图片：3
 
 ## /news/page-38.html
 - title（41）：Technical notes - page 38 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 38, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 38, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 38
 - canonical：https://zhengliu.nhpwr.com/en/news/page-38.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1520；图片：3
+- 词数：1541；图片：3
 
 ## /news/page-44.html
 - title（41）：Technical notes - page 44 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 44, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 44, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 44
 - canonical：https://zhengliu.nhpwr.com/en/news/page-44.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1536；图片：3
+- 词数：1563；图片：3
 
 ## /news/page-83.html
 - title（41）：Technical notes - page 83 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 83, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 83, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 83
 - canonical：https://zhengliu.nhpwr.com/en/news/page-83.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1610；图片：3
+- 词数：1613；图片：3
 
 ## /news/page-2.html
 - title（40）：Technical notes - page 2 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 2, newest first. 6960 articles with parameter tables, worked ex
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 2, newest first. 6970 articles with parameter tables, worked ex
 - h1：Technical notes — page 2
 - canonical：https://zhengliu.nhpwr.com/en/news/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1555；图片：3
+- 词数：1554；图片：3
 
 ## /news/page-131.html
 - title（42）：Technical notes - page 131 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 131, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 131, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 131
 - canonical：https://zhengliu.nhpwr.com/en/news/page-131.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2045；图片：3
+- 词数：2099；图片：3
 
 ## /news/page-137.html
 - title（42）：Technical notes - page 137 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 137, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 137, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 137
 - canonical：https://zhengliu.nhpwr.com/en/news/page-137.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2145；图片：3
+- 词数：2139；图片：3
 
 ## /news/page-70.html
 - title（41）：Technical notes - page 70 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 70, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 70, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 70
 - canonical：https://zhengliu.nhpwr.com/en/news/page-70.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1534；图片：3
+- 词数：1565；图片：3
 
 ## /news/page-23.html
 - title（41）：Technical notes - page 23 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 23, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 23, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 23
 - canonical：https://zhengliu.nhpwr.com/en/news/page-23.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1536；图片：3
+- 词数：1529；图片：3
 
 ## /news/page-111.html
 - title（42）：Technical notes - page 111 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 111, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 111, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 111
 - canonical：https://zhengliu.nhpwr.com/en/news/page-111.html
 - hreflang：en,x-default,zh-CN
@@ -515,205 +524,205 @@
 
 ## /news/page-113.html
 - title（42）：Technical notes - page 113 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 113, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 113, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 113
 - canonical：https://zhengliu.nhpwr.com/en/news/page-113.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1757；图片：3
+- 词数：1767；图片：3
 
 ## /news/page-154.html
 - title（42）：Technical notes - page 154 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 154, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 154, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 154
 - canonical：https://zhengliu.nhpwr.com/en/news/page-154.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2041；图片：3
+- 词数：2059；图片：3
 
 ## /news/page-122.html
 - title（42）：Technical notes - page 122 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 122, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 122, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 122
 - canonical：https://zhengliu.nhpwr.com/en/news/page-122.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2005；图片：3
+- 词数：2020；图片：3
 
 ## /news/page-8.html
 - title（40）：Technical notes - page 8 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 8, newest first. 6960 articles with parameter tables, worked ex
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 8, newest first. 6970 articles with parameter tables, worked ex
 - h1：Technical notes — page 8
 - canonical：https://zhengliu.nhpwr.com/en/news/page-8.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1534；图片：3
+- 词数：1511；图片：3
 
 ## /news/page-59.html
 - title（41）：Technical notes - page 59 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 59, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 59, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 59
 - canonical：https://zhengliu.nhpwr.com/en/news/page-59.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1564；图片：3
+- 词数：1557；图片：3
 
 ## /news/page-155.html
 - title（42）：Technical notes - page 155 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 155, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 155, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 155
 - canonical：https://zhengliu.nhpwr.com/en/news/page-155.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1948；图片：3
+- 词数：1969；图片：3
 
 ## /news/page-159.html
 - title（42）：Technical notes - page 159 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 159, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 159, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 159
 - canonical：https://zhengliu.nhpwr.com/en/news/page-159.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1985；图片：3
+- 词数：1988；图片：3
 
 ## /news/page-110.html
 - title（42）：Technical notes - page 110 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 110, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 110, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 110
 - canonical：https://zhengliu.nhpwr.com/en/news/page-110.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1870；图片：3
+- 词数：1852；图片：3
 
 ## /news/page-80.html
 - title（41）：Technical notes - page 80 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 80, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 80, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 80
 - canonical：https://zhengliu.nhpwr.com/en/news/page-80.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1601；图片：3
+- 词数：1604；图片：3
 
 ## /news/page-152.html
 - title（42）：Technical notes - page 152 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 152, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 152, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 152
 - canonical：https://zhengliu.nhpwr.com/en/news/page-152.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2039；图片：3
+- 词数：2057；图片：3
 
 ## /news/page-16.html
 - title（41）：Technical notes - page 16 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 16, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 16, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 16
 - canonical：https://zhengliu.nhpwr.com/en/news/page-16.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1578；图片：3
+- 词数：1556；图片：3
 
 ## /news/page-101.html
 - title（42）：Technical notes - page 101 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 101, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 101, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 101
 - canonical：https://zhengliu.nhpwr.com/en/news/page-101.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1834；图片：3
+- 词数：1883；图片：3
 
 ## /news/page-25.html
 - title（41）：Technical notes - page 25 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 25, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 25, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 25
 - canonical：https://zhengliu.nhpwr.com/en/news/page-25.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1577；图片：3
+- 词数：1572；图片：3
 
 ## /news/page-19.html
 - title（41）：Technical notes - page 19 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 19, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 19, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 19
 - canonical：https://zhengliu.nhpwr.com/en/news/page-19.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1549；图片：3
+- 词数：1541；图片：3
 
 ## /news/page-114.html
 - title（42）：Technical notes - page 114 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 114, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 114, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 114
 - canonical：https://zhengliu.nhpwr.com/en/news/page-114.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1822；图片：3
+- 词数：1796；图片：3
 
 ## /news/page-9.html
 - title（40）：Technical notes - page 9 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 9, newest first. 6960 articles with parameter tables, worked ex
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 9, newest first. 6970 articles with parameter tables, worked ex
 - h1：Technical notes — page 9
 - canonical：https://zhengliu.nhpwr.com/en/news/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1551；图片：3
+- 词数：1559；图片：3
 
 ## /news/page-116.html
 - title（42）：Technical notes - page 116 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 116, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 116, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 116
 - canonical：https://zhengliu.nhpwr.com/en/news/page-116.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2008；图片：3
+- 词数：2000；图片：3
 
 ## /news/page-62.html
 - title（41）：Technical notes - page 62 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 62, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 62, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 62
 - canonical：https://zhengliu.nhpwr.com/en/news/page-62.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1584；图片：3
+- 词数：1590；图片：3
 
 ## /news/page-57.html
 - title（41）：Technical notes - page 57 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 57, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 57, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 57
 - canonical：https://zhengliu.nhpwr.com/en/news/page-57.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1566；图片：3
+- 词数：1579；图片：3
 
 ## /news/page-95.html
 - title（41）：Technical notes - page 95 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 95, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 95, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 95
 - canonical：https://zhengliu.nhpwr.com/en/news/page-95.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1575；图片：3
+- 词数：1570；图片：3
 
 ## /news/page-163.html
 - title（42）：Technical notes - page 163 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 163, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 163, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 163
 - canonical：https://zhengliu.nhpwr.com/en/news/page-163.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2231；图片：3
+- 词数：2237；图片：3
 
 ## /news/page-103.html
 - title（42）：Technical notes - page 103 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 103, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 103, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 103
 - canonical：https://zhengliu.nhpwr.com/en/news/page-103.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1880；图片：3
+- 词数：1892；图片：3
 
 ## /news/page-42.html
 - title（41）：Technical notes - page 42 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 42, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 42, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 42
 - canonical：https://zhengliu.nhpwr.com/en/news/page-42.html
 - hreflang：en,x-default,zh-CN
@@ -722,367 +731,367 @@
 
 ## /news/page-79.html
 - title（41）：Technical notes - page 79 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 79, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 79, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 79
 - canonical：https://zhengliu.nhpwr.com/en/news/page-79.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1554；图片：3
+- 词数：1539；图片：3
 
 ## /news/page-107.html
 - title（42）：Technical notes - page 107 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 107, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 107, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 107
 - canonical：https://zhengliu.nhpwr.com/en/news/page-107.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1931；图片：3
+- 词数：1910；图片：3
 
 ## /news/page-74.html
 - title（41）：Technical notes - page 74 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 74, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 74, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 74
 - canonical：https://zhengliu.nhpwr.com/en/news/page-74.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1556；图片：3
+- 词数：1547；图片：3
 
 ## /news/page-72.html
 - title（41）：Technical notes - page 72 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 72, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 72, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 72
 - canonical：https://zhengliu.nhpwr.com/en/news/page-72.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1580；图片：3
+- 词数：1573；图片：3
 
 ## /news/page-139.html
 - title（42）：Technical notes - page 139 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 139, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 139, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 139
 - canonical：https://zhengliu.nhpwr.com/en/news/page-139.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2012；图片：3
+- 词数：1985；图片：3
 
 ## /news/page-146.html
 - title（42）：Technical notes - page 146 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 146, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 146, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 146
 - canonical：https://zhengliu.nhpwr.com/en/news/page-146.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2140；图片：3
+- 词数：2098；图片：3
 
 ## /news/page-53.html
 - title（41）：Technical notes - page 53 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 53, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 53, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 53
 - canonical：https://zhengliu.nhpwr.com/en/news/page-53.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1553；图片：3
+- 词数：1572；图片：3
 
 ## /news/page-47.html
 - title（41）：Technical notes - page 47 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 47, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 47, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 47
 - canonical：https://zhengliu.nhpwr.com/en/news/page-47.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1592；图片：3
+- 词数：1596；图片：3
 
 ## /news/page-133.html
 - title（42）：Technical notes - page 133 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 133, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 133, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 133
 - canonical：https://zhengliu.nhpwr.com/en/news/page-133.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1955；图片：3
+- 词数：1947；图片：3
 
 ## /news/page-174.html
 - title（42）：Technical notes - page 174 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 174, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 174, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 174
 - canonical：https://zhengliu.nhpwr.com/en/news/page-174.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2111；图片：3
+- 词数：2143；图片：3
 
 ## /news/page-34.html
 - title（41）：Technical notes - page 34 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 34, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 34, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 34
 - canonical：https://zhengliu.nhpwr.com/en/news/page-34.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1540；图片：3
+- 词数：1542；图片：3
 
 ## /news/page-117.html
 - title（42）：Technical notes - page 117 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 117, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 117, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 117
 - canonical：https://zhengliu.nhpwr.com/en/news/page-117.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1914；图片：3
+- 词数：1924；图片：3
 
 ## /news/page-48.html
 - title（41）：Technical notes - page 48 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 48, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 48, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 48
 - canonical：https://zhengliu.nhpwr.com/en/news/page-48.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1541；图片：3
+- 词数：1555；图片：3
 
 ## /news/page-153.html
 - title（42）：Technical notes - page 153 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 153, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 153, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 153
 - canonical：https://zhengliu.nhpwr.com/en/news/page-153.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2061；图片：3
+- 词数：2039；图片：3
 
 ## /news/page-87.html
 - title（41）：Technical notes - page 87 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 87, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 87, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 87
 - canonical：https://zhengliu.nhpwr.com/en/news/page-87.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1611；图片：3
+- 词数：1602；图片：3
 
 ## /news/page-35.html
 - title（41）：Technical notes - page 35 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 35, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 35, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 35
 - canonical：https://zhengliu.nhpwr.com/en/news/page-35.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1543；图片：3
+- 词数：1555；图片：3
 
 ## /news/page-33.html
 - title（41）：Technical notes - page 33 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 33, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 33, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 33
 - canonical：https://zhengliu.nhpwr.com/en/news/page-33.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1532；图片：3
+- 词数：1528；图片：3
 
 ## /news/page-14.html
 - title（41）：Technical notes - page 14 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 14, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 14, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 14
 - canonical：https://zhengliu.nhpwr.com/en/news/page-14.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1584；图片：3
+- 词数：1610；图片：3
 
 ## /news/page-100.html
 - title（42）：Technical notes - page 100 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 100, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 100, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 100
 - canonical：https://zhengliu.nhpwr.com/en/news/page-100.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2000；图片：3
+- 词数：2011；图片：3
 
 ## /news/page-22.html
 - title（41）：Technical notes - page 22 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 22, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 22, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 22
 - canonical：https://zhengliu.nhpwr.com/en/news/page-22.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1560；图片：3
+- 词数：1565；图片：3
 
 ## /news/page-26.html
 - title（41）：Technical notes - page 26 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 26, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 26, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 26
 - canonical：https://zhengliu.nhpwr.com/en/news/page-26.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1547；图片：3
+- 词数：1562；图片：3
 
 ## /news/page-140.html
 - title（42）：Technical notes - page 140 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 140, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 140, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 140
 - canonical：https://zhengliu.nhpwr.com/en/news/page-140.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2076；图片：3
+- 词数：2096；图片：3
 
 ## /news/page-43.html
 - title（41）：Technical notes - page 43 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 43, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 43, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 43
 - canonical：https://zhengliu.nhpwr.com/en/news/page-43.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1552；图片：3
+- 词数：1530；图片：3
 
 ## /news/page-129.html
 - title（42）：Technical notes - page 129 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 129, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 129, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 129
 - canonical：https://zhengliu.nhpwr.com/en/news/page-129.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1944；图片：3
+- 词数：1954；图片：3
 
 ## /news/page-104.html
 - title（42）：Technical notes - page 104 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 104, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 104, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 104
 - canonical：https://zhengliu.nhpwr.com/en/news/page-104.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1870；图片：3
+- 词数：1857；图片：3
 
 ## /news/page-132.html
 - title（42）：Technical notes - page 132 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 132, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 132, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 132
 - canonical：https://zhengliu.nhpwr.com/en/news/page-132.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1898；图片：3
+- 词数：1899；图片：3
 
 ## /news/page-66.html
 - title（41）：Technical notes - page 66 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 66, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 66, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 66
 - canonical：https://zhengliu.nhpwr.com/en/news/page-66.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1527；图片：3
+- 词数：1526；图片：3
 
 ## /news/page-71.html
 - title（41）：Technical notes - page 71 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 71, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 71, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 71
 - canonical：https://zhengliu.nhpwr.com/en/news/page-71.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1530；图片：3
+- 词数：1523；图片：3
 
 ## /news/page-75.html
 - title（41）：Technical notes - page 75 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 75, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 75, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 75
 - canonical：https://zhengliu.nhpwr.com/en/news/page-75.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1568；图片：3
+- 词数：1569；图片：3
 
 ## /news/page-90.html
 - title（41）：Technical notes - page 90 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 90, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 90, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 90
 - canonical：https://zhengliu.nhpwr.com/en/news/page-90.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1592；图片：3
+- 词数：1605；图片：3
 
 ## /news/page-86.html
 - title（41）：Technical notes - page 86 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 86, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 86, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 86
 - canonical：https://zhengliu.nhpwr.com/en/news/page-86.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1571；图片：3
+- 词数：1599；图片：3
 
 ## /news/page-85.html
 - title（41）：Technical notes - page 85 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 85, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 85, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 85
 - canonical：https://zhengliu.nhpwr.com/en/news/page-85.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1633；图片：3
+- 词数：1608；图片：3
 
 ## /news/page-168.html
 - title（42）：Technical notes - page 168 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 168, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 168, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 168
 - canonical：https://zhengliu.nhpwr.com/en/news/page-168.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2135；图片：3
+- 词数：2115；图片：3
 
 ## /news/page-27.html
 - title（41）：Technical notes - page 27 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 27, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 27, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 27
 - canonical：https://zhengliu.nhpwr.com/en/news/page-27.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1542；图片：3
+- 词数：1548；图片：3
 
 ## /news/page-166.html
 - title（42）：Technical notes - page 166 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 166, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 166, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 166
 - canonical：https://zhengliu.nhpwr.com/en/news/page-166.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2110；图片：3
+- 词数：2104；图片：3
 
 ## /news/page-68.html
 - title（41）：Technical notes - page 68 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 68, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 68, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 68
 - canonical：https://zhengliu.nhpwr.com/en/news/page-68.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1553；图片：3
+- 词数：1563；图片：3
 
 ## /news/page-136.html
 - title（42）：Technical notes - page 136 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 136, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 136, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 136
 - canonical：https://zhengliu.nhpwr.com/en/news/page-136.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2022；图片：3
+- 词数：1954；图片：3
 
 ## /news/page-97.html
 - title（41）：Technical notes - page 97 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 97, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 97, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 97
 - canonical：https://zhengliu.nhpwr.com/en/news/page-97.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1556；图片：3
+- 词数：1547；图片：3
 
 ## /news/page-36.html
 - title（41）：Technical notes - page 36 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 36, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 36, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 36
 - canonical：https://zhengliu.nhpwr.com/en/news/page-36.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1556；图片：3
+- 词数：1539；图片：3
 
 ## /news/page-147.html
 - title（42）：Technical notes - page 147 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 147, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 147, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 147
 - canonical：https://zhengliu.nhpwr.com/en/news/page-147.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2310；图片：3
+- 词数：2300；图片：3
 
 ## /news/page-173.html
 - title（42）：Technical notes - page 173 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 173, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 173, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 173
 - canonical：https://zhengliu.nhpwr.com/en/news/page-173.html
 - hreflang：en,x-default,zh-CN
@@ -1091,498 +1100,498 @@
 
 ## /news/page-13.html
 - title（41）：Technical notes - page 13 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 13, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 13, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 13
 - canonical：https://zhengliu.nhpwr.com/en/news/page-13.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1563；图片：3
+- 词数：1537；图片：3
 
 ## /news/page-50.html
 - title（41）：Technical notes - page 50 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 50, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 50, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 50
 - canonical：https://zhengliu.nhpwr.com/en/news/page-50.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1570；图片：3
+- 词数：1585；图片：3
 
 ## /news/page-17.html
 - title（41）：Technical notes - page 17 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 17, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 17, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 17
 - canonical：https://zhengliu.nhpwr.com/en/news/page-17.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1559；图片：3
+- 词数：1578；图片：3
 
 ## /news/page-99.html
 - title（41）：Technical notes - page 99 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 99, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 99, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 99
 - canonical：https://zhengliu.nhpwr.com/en/news/page-99.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2005；图片：3
+- 词数：1946；图片：3
 
 ## /news/page-29.html
 - title（41）：Technical notes - page 29 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 29, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 29, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 29
 - canonical：https://zhengliu.nhpwr.com/en/news/page-29.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1533；图片：3
+- 词数：1548；图片：3
 
 ## /news/page-55.html
 - title（41）：Technical notes - page 55 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 55, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 55, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 55
 - canonical：https://zhengliu.nhpwr.com/en/news/page-55.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1556；图片：3
+- 词数：1571；图片：3
 
 ## /news/page-160.html
 - title（42）：Technical notes - page 160 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 160, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 160, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 160
 - canonical：https://zhengliu.nhpwr.com/en/news/page-160.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2042；图片：3
+- 词数：2031；图片：3
 
 ## /news/page-127.html
 - title（42）：Technical notes - page 127 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 127, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 127, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 127
 - canonical：https://zhengliu.nhpwr.com/en/news/page-127.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1977；图片：3
+- 词数：1936；图片：3
 
 ## /news/page-37.html
 - title（41）：Technical notes - page 37 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 37, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 37, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 37
 - canonical：https://zhengliu.nhpwr.com/en/news/page-37.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1582；图片：3
+- 词数：1580；图片：3
 
 ## /news/page-91.html
 - title（41）：Technical notes - page 91 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 91, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 91, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 91
 - canonical：https://zhengliu.nhpwr.com/en/news/page-91.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1578；图片：3
+- 词数：1582；图片：3
 
 ## /news/page-164.html
 - title（42）：Technical notes - page 164 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 164, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 164, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 164
 - canonical：https://zhengliu.nhpwr.com/en/news/page-164.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2194；图片：3
+- 词数：2185；图片：3
 
 ## /news/page-150.html
 - title（42）：Technical notes - page 150 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 150, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 150, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 150
 - canonical：https://zhengliu.nhpwr.com/en/news/page-150.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2104；图片：3
+- 词数：2130；图片：3
 
 ## /news/page-31.html
 - title（41）：Technical notes - page 31 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 31, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 31, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 31
 - canonical：https://zhengliu.nhpwr.com/en/news/page-31.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1520；图片：3
+- 词数：1501；图片：3
 
 ## /news/page-109.html
 - title（42）：Technical notes - page 109 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 109, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 109, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 109
 - canonical：https://zhengliu.nhpwr.com/en/news/page-109.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1875；图片：3
+- 词数：1897；图片：3
 
 ## /news/page-96.html
 - title（41）：Technical notes - page 96 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 96, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 96, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 96
 - canonical：https://zhengliu.nhpwr.com/en/news/page-96.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1546；图片：3
+- 词数：1556；图片：3
 
 ## /news/page-64.html
 - title（41）：Technical notes - page 64 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 64, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 64, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 64
 - canonical：https://zhengliu.nhpwr.com/en/news/page-64.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1554；图片：3
+- 词数：1545；图片：3
 
 ## /news/page-162.html
 - title（42）：Technical notes - page 162 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 162, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 162, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 162
 - canonical：https://zhengliu.nhpwr.com/en/news/page-162.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2197；图片：3
+- 词数：2183；图片：3
 
 ## /news/page-81.html
 - title（41）：Technical notes - page 81 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 81, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 81, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 81
 - canonical：https://zhengliu.nhpwr.com/en/news/page-81.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1539；图片：3
+- 词数：1554；图片：3
 
 ## /news/page-156.html
 - title（42）：Technical notes - page 156 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 156, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 156, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 156
 - canonical：https://zhengliu.nhpwr.com/en/news/page-156.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1983；图片：3
+- 词数：1970；图片：3
 
 ## /news/page-12.html
 - title（41）：Technical notes - page 12 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 12, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 12, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 12
 - canonical：https://zhengliu.nhpwr.com/en/news/page-12.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1570；图片：3
+- 词数：1567；图片：3
 
 ## /news/page-119.html
 - title（42）：Technical notes - page 119 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 119, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 119, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 119
 - canonical：https://zhengliu.nhpwr.com/en/news/page-119.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1934；图片：3
+- 词数：1955；图片：3
 
 ## /news/page-98.html
 - title（41）：Technical notes - page 98 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 98, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 98, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 98
 - canonical：https://zhengliu.nhpwr.com/en/news/page-98.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1624；图片：3
+- 词数：1570；图片：3
 
 ## /news/page-105.html
 - title（42）：Technical notes - page 105 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 105, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 105, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 105
 - canonical：https://zhengliu.nhpwr.com/en/news/page-105.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1904；图片：3
+- 词数：1897；图片：3
 
 ## /news/page-52.html
 - title（41）：Technical notes - page 52 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 52, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 52, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 52
 - canonical：https://zhengliu.nhpwr.com/en/news/page-52.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1581；图片：3
+- 词数：1583；图片：3
 
 ## /news/page-121.html
 - title（42）：Technical notes - page 121 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 121, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 121, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 121
 - canonical：https://zhengliu.nhpwr.com/en/news/page-121.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2003；图片：3
+- 词数：2006；图片：3
 
 ## /news/page-115.html
 - title（42）：Technical notes - page 115 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 115, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 115, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 115
 - canonical：https://zhengliu.nhpwr.com/en/news/page-115.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1950；图片：3
+- 词数：1925；图片：3
 
 ## /news/page-5.html
 - title（40）：Technical notes - page 5 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 5, newest first. 6960 articles with parameter tables, worked ex
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 5, newest first. 6970 articles with parameter tables, worked ex
 - h1：Technical notes — page 5
 - canonical：https://zhengliu.nhpwr.com/en/news/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1520；图片：3
+- 词数：1525；图片：3
 
 ## /news/page-126.html
 - title（42）：Technical notes - page 126 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 126, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 126, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 126
 - canonical：https://zhengliu.nhpwr.com/en/news/page-126.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1783；图片：3
+- 词数：1793；图片：3
 
 ## /news/page-158.html
 - title（42）：Technical notes - page 158 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 158, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 158, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 158
 - canonical：https://zhengliu.nhpwr.com/en/news/page-158.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2039；图片：3
+- 词数：2044；图片：3
 
 ## /news/page-120.html
 - title（42）：Technical notes - page 120 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 120, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 120, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 120
 - canonical：https://zhengliu.nhpwr.com/en/news/page-120.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1937；图片：3
+- 词数：1907；图片：3
 
 ## /news/page-28.html
 - title（41）：Technical notes - page 28 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 28, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 28, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 28
 - canonical：https://zhengliu.nhpwr.com/en/news/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1524；图片：3
+- 词数：1511；图片：3
 
 ## /news/page-45.html
 - title（41）：Technical notes - page 45 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 45, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 45, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 45
 - canonical：https://zhengliu.nhpwr.com/en/news/page-45.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1582；图片：3
+- 词数：1578；图片：3
 
 ## /news/page-84.html
 - title（41）：Technical notes - page 84 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 84, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 84, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 84
 - canonical：https://zhengliu.nhpwr.com/en/news/page-84.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1583；图片：3
+- 词数：1592；图片：3
 
 ## /news/page-118.html
 - title（42）：Technical notes - page 118 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 118, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 118, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 118
 - canonical：https://zhengliu.nhpwr.com/en/news/page-118.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1984；图片：3
+- 词数：1978；图片：3
 
 ## /news/page-143.html
 - title（42）：Technical notes - page 143 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 143, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 143, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 143
 - canonical：https://zhengliu.nhpwr.com/en/news/page-143.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2032；图片：3
+- 词数：2038；图片：3
 
 ## /news/page-24.html
 - title（41）：Technical notes - page 24 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 24, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 24, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 24
 - canonical：https://zhengliu.nhpwr.com/en/news/page-24.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1588；图片：3
+- 词数：1594；图片：3
 
 ## /news/page-93.html
 - title（41）：Technical notes - page 93 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 93, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 93, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 93
 - canonical：https://zhengliu.nhpwr.com/en/news/page-93.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1562；图片：3
+- 词数：1576；图片：3
 
 ## /news/page-148.html
 - title（42）：Technical notes - page 148 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 148, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 148, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 148
 - canonical：https://zhengliu.nhpwr.com/en/news/page-148.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2176；图片：3
+- 词数：2227；图片：3
 
 ## /news/page-73.html
 - title（41）：Technical notes - page 73 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 73, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 73, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 73
 - canonical：https://zhengliu.nhpwr.com/en/news/page-73.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1561；图片：3
+- 词数：1568；图片：3
 
 ## /news/page-94.html
 - title（41）：Technical notes - page 94 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 94, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 94, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 94
 - canonical：https://zhengliu.nhpwr.com/en/news/page-94.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1531；图片：3
+- 词数：1526；图片：3
 
 ## /news/page-145.html
 - title（42）：Technical notes - page 145 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 145, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 145, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 145
 - canonical：https://zhengliu.nhpwr.com/en/news/page-145.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2072；图片：3
+- 词数：2076；图片：3
 
 ## /news/page-157.html
 - title（42）：Technical notes - page 157 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 157, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 157, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 157
 - canonical：https://zhengliu.nhpwr.com/en/news/page-157.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2015；图片：3
+- 词数：2008；图片：3
 
 ## /news/page-138.html
 - title（42）：Technical notes - page 138 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 138, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 138, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 138
 - canonical：https://zhengliu.nhpwr.com/en/news/page-138.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2074；图片：3
+- 词数：2115；图片：3
 
 ## /news/page-18.html
 - title（41）：Technical notes - page 18 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 18, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 18, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 18
 - canonical：https://zhengliu.nhpwr.com/en/news/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1532；图片：3
+- 词数：1522；图片：3
 
 ## /news/page-39.html
 - title（41）：Technical notes - page 39 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 39, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 39, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 39
 - canonical：https://zhengliu.nhpwr.com/en/news/page-39.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1559；图片：3
+- 词数：1546；图片：3
 
 ## /news/page-11.html
 - title（41）：Technical notes - page 11 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 11, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 11, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 11
 - canonical：https://zhengliu.nhpwr.com/en/news/page-11.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1550；图片：3
+- 词数：1558；图片：3
 
 ## /news/page-7.html
 - title（40）：Technical notes - page 7 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 7, newest first. 6960 articles with parameter tables, worked ex
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 7, newest first. 6970 articles with parameter tables, worked ex
 - h1：Technical notes — page 7
 - canonical：https://zhengliu.nhpwr.com/en/news/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1513；图片：3
+- 词数：1536；图片：3
 
 ## /news/page-40.html
 - title（41）：Technical notes - page 40 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 40, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 40, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 40
 - canonical：https://zhengliu.nhpwr.com/en/news/page-40.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1545；图片：3
+- 词数：1548；图片：3
 
 ## /news/page-21.html
 - title（41）：Technical notes - page 21 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 21, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 21, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 21
 - canonical：https://zhengliu.nhpwr.com/en/news/page-21.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1559；图片：3
+- 词数：1546；图片：3
 
 ## /news/page-134.html
 - title（42）：Technical notes - page 134 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 134, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 134, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 134
 - canonical：https://zhengliu.nhpwr.com/en/news/page-134.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1902；图片：3
+- 词数：1932；图片：3
 
 ## /news/page-124.html
 - title（42）：Technical notes - page 124 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 124, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 124, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 124
 - canonical：https://zhengliu.nhpwr.com/en/news/page-124.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1901；图片：3
+- 词数：1943；图片：3
 
 ## /news/page-167.html
 - title（42）：Technical notes - page 167 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 167, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 167, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 167
 - canonical：https://zhengliu.nhpwr.com/en/news/page-167.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2067；图片：3
+- 词数：2075；图片：3
 
 ## /news/page-10.html
 - title（41）：Technical notes - page 10 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 10, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 10, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 10
 - canonical：https://zhengliu.nhpwr.com/en/news/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1520；图片：3
+- 词数：1528；图片：3
 
 ## /news/page-92.html
 - title（41）：Technical notes - page 92 - Nenghua Power
-- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 92, newest first. 6960 articles with parameter tables, worked e
+- description（158）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 92, newest first. 6970 articles with parameter tables, worked e
 - h1：Technical notes — page 92
 - canonical：https://zhengliu.nhpwr.com/en/news/page-92.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1586；图片：3
+- 词数：1563；图片：3
 
 ## /news/page-135.html
 - title（42）：Technical notes - page 135 - Nenghua Power
-- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 135, newest first. 6960 articles with parameter tables, worked
+- description（157）：Process windows, sizing methods and on-site troubleshooting notes, organised by industry. Page 135, newest first. 6970 articles with parameter tables, worked
 - h1：Technical notes — page 135
 - canonical：https://zhengliu.nhpwr.com/en/news/page-135.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1885；图片：3
+- 词数：1889；图片：3
 
 ## /news/guide/guide-battery-5704-6390.html
 - title（53）：220 V 20 A stabilised rectifier for induction heating
@@ -1883,7 +1892,7 @@
 
 ## /news/guide/page-20.html
 - title（42）：Selection Guides - page 20 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 20, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 20, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 20
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-20.html
 - hreflang：en,x-default,zh-CN
@@ -2315,12 +2324,12 @@
 
 ## /news/guide/page-49.html
 - title（42）：Selection Guides - page 49 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 49, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 49, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 49
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-49.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：392；图片：3
+- 词数：480；图片：3
 
 ## /news/guide/guide-battery-6375-9915.html
 - title（47）：12 V 50 A battery charger for battery formation
@@ -2414,12 +2423,12 @@
 
 ## /news/guide/page-4.html
 - title（41）：Selection Guides - page 4 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 4, newest first. 1922 articles with parameter tables, worked examples and ac
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 4, newest first. 1924 articles with parameter tables, worked examples and ac
 - h1：Selection Guides — page 4
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1594；图片：3
+- 词数：1596；图片：3
 
 ## /news/guide/guide-plating-4456-3171.html
 - title（52）：60 V 2,000 A high-power rectifier for electroplating
@@ -2927,12 +2936,12 @@
 
 ## /news/guide/page-6.html
 - title（41）：Selection Guides - page 6 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 6, newest first. 1922 articles with parameter tables, worked examples and ac
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 6, newest first. 1924 articles with parameter tables, worked examples and ac
 - h1：Selection Guides — page 6
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1555；图片：3
+- 词数：1553；图片：3
 
 ## /news/guide/guide-anodizing-3794-7740.html
 - title（61）：8000 A 24 V SCR phase-control for aluminium profile anodising
@@ -2954,12 +2963,12 @@
 
 ## /news/guide/page-15.html
 - title（42）：Selection Guides - page 15 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 15, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 15, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 15
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-15.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1558；图片：3
+- 词数：1571；图片：3
 
 ## /news/guide/guide-plating-2027-7561.html
 - title（52）：3000 A 18 V pulse for hardware plating: sizing notes
@@ -3215,12 +3224,12 @@
 
 ## /news/guide/page-46.html
 - title（42）：Selection Guides - page 46 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 46, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 46, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 46
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-46.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2133；图片：3
+- 词数：2145；图片：3
 
 ## /news/guide/guide-battery-3449-6435.html
 - title（57）：20 A 800 V high-frequency switching for vacuum coating #7
@@ -3404,12 +3413,12 @@
 
 ## /news/guide/page-41.html
 - title（42）：Selection Guides - page 41 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 41, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 41, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 41
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-41.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1969；图片：3
+- 词数：1964；图片：3
 
 ## /news/guide/guide-plating-2057-4160.html
 - title（58）：1500 A 24 V IGBT water-cooled for hardware plating: sizing
@@ -3638,12 +3647,12 @@
 
 ## /news/guide/page-32.html
 - title（42）：Selection Guides - page 32 - Nenghua Power
-- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 32, newest first. 1922 articles with parameter tables, worked examples and a
+- description（158）：Selection Guides by industry, with parameter tables and acceptance criteria. Page 32, newest first. 1924 articles with parameter tables, worked examples and a
 - h1：Selection Guides — page 32
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/page-32.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1868；图片：3
+- 词数：1869；图片：3
 
 ## /news/guide/guide-ec-4799-6489.html
 - title（53）：12V 2,000A water-cooled rectifier for electrochemical
@@ -4358,12 +4367,12 @@
 
 ## /news/guide/
 - title（32）：Selection Guides - Nenghua Power
-- description（154）：Selection Guides by industry, with parameter tables and acceptance criteria. 1922 articles with parameter tables, worked examples and acceptance criteria.
+- description（154）：Selection Guides by industry, with parameter tables and acceptance criteria. 1924 articles with parameter tables, worked examples and acceptance criteria.
 - h1：Selection Guides
 - canonical：https://zhengliu.nhpwr.com/en/news/guide/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1510；图片：3
+- 词数：1520；图片：3
 
 ## /news/guide/guide-battery-2565-3790.html
 - title（62）：300 A 300 V modular for machine excitation: rating and reserve
@@ -4490,15 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：929；图片：3
-
-## /news/guide/guide-plating-2998-4844.html
-- title（57）：1000 A 24 V high-frequency switching for electropolishing
-- description（135）：electropolishing: 1000 A 24 V high-frequency switching for electropolishing. 6,800 A at 12 V DC (100 kW cabinet), sized at 15–40 A/dm².
-- h1：1000 A 24 V high-frequency switching for electropolishing
-- canonical：https://zhengliu.nhpwr.com/en/news/guide/guide-plating-2998-4844.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：894；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

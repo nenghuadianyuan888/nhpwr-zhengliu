@@ -1,5 +1,104 @@
 # Rectifier Power Supply — seo-pages (20/36)
 
+## /products/metal-electrolysis/nh-met36-1000-3.html
+- title（57）：NH-MET36-1000-3 36 kW 36 V / 1000 A Metals Electrowinning
+- description（127）：NH-MET36-1000-3 36 kW 36 V / 1000 A Metals Electrowinning: 36 kW, 36 V, 1000 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：36 kW 36 V / 1000 A Metals Electrowinning Rectifiers (NH-MET36-1000-3)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-1000-3.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1417；图片：6
+
+## /products/metal-electrolysis/nh-met24-1000-39.html
+- title（50）：NH-MET24-1000-39 24 V 1000 A copper foil rectifier
+- description（126）：NH-MET24-1000-39 24 V 1000 A copper foil rectifier: 24.0 kW, 24.0 V, 1000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：24 V 1000 A copper foil rectifier (NH-MET24-1000-39)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met24-1000-39.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1378；图片：6
+
+## /products/metal-electrolysis/nh-met250-6000-15.html
+- title（57）：NH-MET250-6000-15 250 V 6000 A nickel-cobalt EW rectifier
+- description（131）：NH-MET250-6000-15 250 V 6000 A nickel-cobalt EW rectifier: 1500 kW, 250 V, 6000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：250 V 6000 A nickel-cobalt EW rectifier (NH-MET250-6000-15)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met250-6000-15.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1418；图片：6
+
+## /products/metal-electrolysis/nh-met150-10.html
+- title（54）：NH-MET150-10 1.5 kW 150 V / 10 A Metals Electrowinning
+- description（124）：NH-MET150-10 1.5 kW 150 V / 10 A Metals Electrowinning: 1.5 kW, 150 V, 10 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：1.5 kW 150 V / 10 A Metals Electrowinning Rectifiers (NH-MET150-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met150-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1393；图片：6
+
+## /products/metal-electrolysis/nh-met36-8000-8.html
+- title（51）：NH-MET36-8000-8 36 V 8000 A rare-earth EW rectifier
+- description（123）：NH-MET36-8000-8 36 V 8000 A rare-earth EW rectifier: 288 kW, 36 V, 8000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：36 V 8000 A rare-earth EW rectifier (NH-MET36-8000-8)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-8000-8.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1406；图片：6
+
+## /products/metal-electrolysis/nh-met60-3000-5.html
+- title（58）：NH-MET60-3000-5 180 kW 60 V / 3000 A Metals Electrowinning
+- description（129）：NH-MET60-3000-5 180 kW 60 V / 3000 A Metals Electrowinning: 180 kW, 60 V, 3000 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：180 kW 60 V / 3000 A Metals Electrowinning Rectifiers (NH-MET60-3000-5)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met60-3000-5.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1441；图片：6
+
+## /products/metal-electrolysis/nh-met48-2000-16.html
+- title（51）：NH-MET48-2000-16 48 V 2000 A chlor-alkali rectifier
+- description（127）：NH-MET48-2000-16 48 V 2000 A chlor-alkali rectifier: 96.0 kW, 48.0 V, 2000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：48 V 2000 A chlor-alkali rectifier (NH-MET48-2000-16)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met48-2000-16.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1390；图片：6
+
+## /products/metal-electrolysis/nh-met18-1000-4.html
+- title（54）：NH-MET18-1000-4 18 V 1000 A electropolishing rectifier
+- description（130）：NH-MET18-1000-4 18 V 1000 A electropolishing rectifier: 18.0 kW, 18.0 V, 1000.0 A, 6-pulse rectification, ripple ≤2%, air cooling.
+- h1：18 V 1000 A electropolishing rectifier (NH-MET18-1000-4)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met18-1000-4.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1386；图片：6
+
+## /products/metal-electrolysis/nh-met100-3000-7.html
+- title（47）：NH-MET100-3000-7 100 V 3000 A zinc EW rectifier
+- description（126）：NH-MET100-3000-7 100 V 3000 A zinc EW rectifier: 300.0 kW, 100.0 V, 3000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：100 V 3000 A zinc EW rectifier (NH-MET100-3000-7)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-3000-7.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1404；图片：6
+
+## /products/metal-electrolysis/nh-met36-10000-10.html
+- title（53）：NH-MET36-10000-10 36 V 10000 A chlor-alkali rectifier
+- description（132）：NH-MET36-10000-10 36 V 10000 A chlor-alkali rectifier: 360.0 kW, 36.0 V, 10000.0 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：36 V 10000 A chlor-alkali rectifier (NH-MET36-10000-10)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met36-10000-10.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1377；图片：6
+
+## /products/metal-electrolysis/nh-met100-10000-2.html
+- title（48）：NH-MET100-10000-2 1000 kW 100 V / 10000 A Metals
+- description（138）：NH-MET100-10000-2 1000 kW 100 V / 10000 A Metals Electrowinning: 1000 kW, 100 V, 10000 A, 12-pulse rectification, ripple ≤2%, air cooling.
+- h1：1000 kW 100 V / 10000 A Metals Electrowinning Rectifiers (NH-MET100-10000-2)
+- canonical：https://zhengliu.nhpwr.com/en/products/metal-electrolysis/nh-met100-10000-2.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
+- 词数：1423；图片：6
+
 ## /products/metal-electrolysis/nh-met400-12000-12.html
 - title（50）：NH-MET400-12000-12 400 V 12000 A zinc EW rectifier
 - description（125）：NH-MET400-12000-12 400 V 12000 A zinc EW rectifier: 4800 kW, 400 V, 12000 A, 12-pulse rectification, ripple ≤2%, air cooling.
@@ -4400,105 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
 - 词数：1421；图片：6
-
-## /products/military-test/nh-mil200000-0p01a.html
-- title（59）：NH-MIL200000-0.01A 200000 V 0.01 A radar supplies rectifier
-- description（153）：NH-MIL200000-0.01A 200000 V 0.01 A radar supplies rectifier: 2.0 kW, 200000.0 V, 0.01 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%,.
-- h1：200000 V 0.01 A radar supplies rectifier (NH-MIL200000-0.01A)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil200000-0p01a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1409；图片：6
-
-## /products/military-test/nh-mil600-200-2.html
-- title（61）：NH-MIL600-200-2 120 kW 600 V / 200 A Military Test Rectifiers
-- description（153）：NH-MIL600-200-2 120 kW 600 V / 200 A Military Test Rectifiers: 120 kW, 600 V, 200 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：120 kW 600 V / 200 A Military Test Rectifiers (NH-MIL600-200-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil600-200-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1418；图片：6
-
-## /products/military-test/nh-mil100-300.html
-- title（58）：NH-MIL100-300 30 kW 100 V / 300 A Military Test Rectifiers
-- description（157）：NH-MIL100-300 30 kW 100 V / 300 A Military Test Rectifiers: 30 kW, 100 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：30 kW 100 V / 300 A Military Test Rectifiers (NH-MIL100-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1416；图片：6
-
-## /products/military-test/nh-mil50000-0p2a.html
-- title（53）：NH-MIL50000-0.2A 50000 V 0.2 A pulsed power rectifier
-- description（158）：NH-MIL50000-0.2A 50000 V 0.2 A pulsed power rectifier: 10.0 kW, 50000.0 V, 0.2 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：50000 V 0.2 A pulsed power rectifier (NH-MIL50000-0.2A)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil50000-0p2a.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1423；图片：6
-
-## /products/military-test/nh-mil48-100-2.html
-- title（59）：NH-MIL48-100-2 4.8 kW 48 V / 100 A Military Test Rectifiers
-- description（158）：NH-MIL48-100-2 4.8 kW 48 V / 100 A Military Test Rectifiers: 4.8 kW, 48 V, 100 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：4.8 kW 48 V / 100 A Military Test Rectifiers (NH-MIL48-100-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil48-100-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1434；图片：6
-
-## /products/military-test/nh-mil600-800.html
-- title（59）：NH-MIL600-800 480 kW 600 V / 800 A Military Test Rectifiers
-- description（151）：NH-MIL600-800 480 kW 600 V / 800 A Military Test Rectifiers: 480 kW, 600 V, 800 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：480 kW 600 V / 800 A Military Test Rectifiers (NH-MIL600-800)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil600-800.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/military-test/nh-mil1000-3000ma.html
-- title（60）：NH-MIL1000-3000mA 3 kW 1000 V / 3 A Military Test Rectifiers
-- description（157）：NH-MIL1000-3000mA 3 kW 1000 V / 3 A Military Test Rectifiers: 3 kW, 1000 V, 3 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：3 kW 1000 V / 3 A Military Test Rectifiers (NH-MIL1000-3000mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil1000-3000ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1414；图片：6
-
-## /products/military-test/nh-mil100000-1a-2.html
-- title（55）：NH-MIL100000-1A-2 100000 V 1 A radar supplies rectifier
-- description（154）：NH-MIL100000-1A-2 100000 V 1 A radar supplies rectifier: 100.0 kW, 100000.0 V, 1.0 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air.
-- h1：100000 V 1 A radar supplies rectifier (NH-MIL100000-1A-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100000-1a-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1410；图片：6
-
-## /products/military-test/nh-mil30000-50ma.html
-- title（54）：NH-MIL30000-50mA 1.5 kW 30000 V / 0.05 A Military Test
-- description（157）：NH-MIL30000-50mA 1.5 kW 30000 V / 0.05 A Military Test: 1.5 kW, 30000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：1.5 kW 30000 V / 0.05 A Military Test Rectifiers (NH-MIL30000-50mA)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil30000-50ma.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1435；图片：6
-
-## /products/military-test/nh-mil36-300.html
-- title（58）：NH-MIL36-300 10.8 kW 36 V / 300 A Military Test Rectifiers
-- description（158）：NH-MIL36-300 10.8 kW 36 V / 300 A Military Test Rectifiers: 10.8 kW, 36 V, 300 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：10.8 kW 36 V / 300 A Military Test Rectifiers (NH-MIL36-300)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil36-300.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1400；图片：6
-
-## /products/military-test/nh-mil100000-50ma-2.html
-- title（56）：NH-MIL100000-50mA-2 5 kW 100000 V / 0.05 A Military Test
-- description（158）：NH-MIL100000-50mA-2 5 kW 100000 V / 0.05 A Military Test: 5 kW, 100000 V, 0.05 A, high-frequency switching (20 kHz+) rectification, ripple ≤0.5%, air cooling.
-- h1：5 kW 100000 V / 0.05 A Military Test Rectifiers (NH-MIL100000-50mA-2)
-- canonical：https://zhengliu.nhpwr.com/en/products/military-test/nh-mil100000-50ma-2.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Brand, BreadcrumbList, FAQPage, ListItem, Organization, Product, PropertyValue, Question
-- 词数：1419；图片：6
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

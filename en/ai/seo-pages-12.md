@@ -1,5 +1,77 @@
 # Rectifier Power Supply — seo-pages (12/36)
 
+## /news/maint/maint-alu-1802-4681.html
+- title（54）：Al smelting: output current will not rise (multi-tank)
+- description（150）：aluminium smelting — output current will not rise (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m
+- h1：Al smelting: output current will not rise (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1802-4681.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/maint/maint-ec-1297-1368.html
+- title（57）：electrocoagulation: poor current sharing between parallel
+- description（150）：electrochemical water treatment — poor current sharing between parallel cabinets: 2,600 A at 60 V (200 kW single cabinet) for a 1289 dm² load at 20.0,
+- h1：electrocoagulation: poor current sharing between parallel
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1297-1368.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：924；图片：3
+
+## /news/maint/page-8.html
+- title（44）：Fault & Maintenance - page 8 - Nenghua Power
+- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 8, newest first. 410 articles with parameter tables, worked examples and
+- h1：Fault & Maintenance — page 8
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-8.html
+- hreflang：en,x-default,zh-CN
+- schema：BreadcrumbList, ListItem
+- 词数：2323；图片：3
+
+## /news/maint/maint-foil-3214-6764.html
+- title（54）：500 A 15 V SCR phase-control for electroforming: fault
+- description（137）：electroforming: 500 A 15 V SCR phase-control for electroforming: fault checklist. 3,000 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
+- h1：500 A 15 V SCR phase-control for electroforming: fault
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3214-6764.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：911；图片：3
+
+## /news/maint/maint-cu-1850-1281.html
+- title（59）：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
+- description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature (multi-tank parallel line): 59,800 A at 200 V (1000 kW × 12 cabine
+- h1：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1850-1281.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：945；图片：3
+
+## /news/maint/maint-h2-1127-340.html
+- title（58）：H2 electrolysis: reversing faults and shoot-through alarms
+- description（150）：water electrolysis for hydrogen — reversing faults and shoot-through alarms: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² l
+- h1：H2 electrolysis: reversing faults and shoot-through alarms
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1127-340.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：931；图片：3
+
+## /news/maint/maint-chlor-1057-7257.html
+- title（47）：chlor-alkali: low DC voltage with rising ripple
+- description（150）：chlor-alkali electrolysis — low DC voltage with rising ripple: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, wi
+- h1：chlor-alkali: low DC voltage with rising ripple
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1057-7257.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：908；图片：3
+
+## /news/maint/maint-foil-1786-451.html
+- title（49）：copper foil: current display disagrees (retrofit)
+- description（150）：copper foil electrodeposition — current display disagrees with measurement (legacy rectifier retrofit): 7,300 A at 6 V (50 kW single cabinet) for a 18
+- h1：copper foil: current display disagrees (retrofit)
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1786-451.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：938；图片：3
+
 ## /news/maint/maint-plating-1586-3148.html
 - title（48）：plating: output current will not rise (retrofit)
 - description（150）：hardware electroplating — output current will not rise (legacy rectifier retrofit): 11,500 A at 12 V (150 kW single cabinet) for a 2882 dm² load at 4.
@@ -218,12 +290,12 @@
 
 ## /news/maint/page-9.html
 - title（44）：Fault & Maintenance - page 9 - Nenghua Power
-- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 9, newest first. 408 articles with parameter tables, worked examples and
+- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 9, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 9
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-9.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2168；图片：3
+- 词数：2173；图片：3
 
 ## /news/maint/maint-ec-1722-3657.html
 - title（60）：electrocoagulation: low power factor and harmonic (retrofit)
@@ -305,6 +377,15 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：930；图片：3
+
+## /news/maint/maint-battery-6969-7639.html
+- title（58）：vacuum coating cooling and temperature rise: 3 checks that
+- description（150）：cooling and temperature rise for vacuum coating at 3 m² and 177.39 A/dm² gives 532 A / 721.6 V / 384.0 kW, with parameter window, worked example and a
+- h1：vacuum coating cooling and temperature rise: 3 checks that
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-6969-7639.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1234；图片：3
 
 ## /news/maint/maint-plating-2025-39.html
 - title（57）：3000 A 18 V high-frequency switching for hardware plating
@@ -2061,6 +2142,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：947；图片：3
 
+## /news/maint/maint-battery-6967-2789.html
+- title（56）：electromagnetic separation protection settings and fault
+- description（150）：A 816.2 kW example of protection settings and fault finding in electromagnetic separation: 4,122 A at 198.0 V, with boundary conditions and on-site ve
+- h1：electromagnetic separation protection settings and fault
+- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-battery-6967-2789.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1180；图片：3
+
 ## /news/maint/maint-foil-1397-340.html
 - title（54）：copper foil: reversing faults and shoot-through alarms
 - description（150）：copper foil electrodeposition — reversing faults and shoot-through alarms: 11,600 A at 6 V (75 kW single cabinet) for a 289 dm² load at 40.0, with pro
@@ -2108,12 +2198,12 @@
 
 ## /news/maint/page-5.html
 - title（44）：Fault & Maintenance - page 5 - Nenghua Power
-- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 5, newest first. 408 articles with parameter tables, worked examples and
+- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 5, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 5
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2121；图片：3
+- 词数：2111；图片：3
 
 ## /news/maint/maint-battery-2828-528.html
 - title（56）：50 A 1000 V high-frequency switching for burn-in test #2
@@ -2333,12 +2423,12 @@
 
 ## /news/maint/page-11.html
 - title（45）：Fault & Maintenance - page 11 - Nenghua Power
-- description（158）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 11, newest first. 408 articles with parameter tables, worked examples and
+- description（158）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 11, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 11
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-11.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：671；图片：3
+- 词数：763；图片：3
 
 ## /news/maint/maint-battery-2669-1209.html
 - title（53）：100 A 5 V high-frequency switching for cell formation
@@ -2378,12 +2468,12 @@
 
 ## /news/maint/page-7.html
 - title（44）：Fault & Maintenance - page 7 - Nenghua Power
-- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 7, newest first. 408 articles with parameter tables, worked examples and
+- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 7, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 7
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2111；图片：3
+- 词数：2092；图片：3
 
 ## /news/maint/maint-h2-1112-105.html
 - title（55）：H2 electrolysis: cabinet over-temperature or high water
@@ -2522,12 +2612,12 @@
 
 ## /news/maint/page-10.html
 - title（45）：Fault & Maintenance - page 10 - Nenghua Power
-- description（158）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 10, newest first. 408 articles with parameter tables, worked examples and
+- description（158）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 10, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 10
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2348；图片：3
+- 词数：2347；图片：3
 
 ## /news/maint/maint-pcb-1634-6591.html
 - title（62）：PCB plating: cabinet over-temperature or high water (retrofit)
@@ -4409,96 +4499,6 @@
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：913；图片：3
-
-## /news/qa/qa-cu-3171-9079.html
-- title（50）：8000 A 300 V IGBT water-cooled for manganese EW #2
-- description（143）：manganese electrowinning: 8000 A 300 V IGBT water-cooled for manganese EW #2. 78,800 A at 200 V DC (1000 kW x 16 units), sized at 350–450 A/m².
-- h1：8000 A 300 V IGBT water-cooled for manganese EW #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-3171-9079.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：923；图片：3
-
-## /news/qa/qa-battery-1657-8582.html
-- title（56）：battery formation: rectifier versus switching (retrofit)
-- description（150）：battery formation and cycling — rectifier versus switching supply (legacy rectifier retrofit): 340 A at 300 V (100 kW single cabinet) for a 31 通道 load
-- h1：battery formation: rectifier versus switching (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-battery-1657-8582.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：955；图片：3
-
-## /news/qa/qa-alu-1381-2510.html
-- title（50）：Al smelting: on-load tap changer or not (retrofit)
-- description（150）：aluminium smelting — on-load tap changer or not (legacy rectifier retrofit): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in total)) for a 5 m²
-- h1：Al smelting: on-load tap changer or not (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-alu-1381-2510.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：944；图片：3
-
-## /news/qa/qa-cu-2465-8157.html
-- title（53）：5000 A 200 V IGBT water-cooled for hydrometallurgy #7
-- description（136）：hydrometallurgy: 5000 A 200 V IGBT water-cooled for hydrometallurgy #7. 16,500 A at 200 V DC (1000 kW x 4 units), sized at 250–350 A/m².
-- h1：5000 A 200 V IGBT water-cooled for hydrometallurgy #7
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-cu-2465-8157.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：899；图片：3
-
-## /news/qa/qa-foil-1697-8.html
-- title（62）：copper foil: ripple target (retrofit) - Rectifier Power Supply
-- description（150）：copper foil electrodeposition — ripple target (legacy rectifier retrofit): 15,600 A at 6 V (100 kW single cabinet) for a 389 dm² load at 40.0, with pr
-- h1：copper foil: ripple target (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1697-8.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：930；图片：3
-
-## /news/qa/qa-foil-1709-7736.html
-- title（57）：copper foil: capacity margin over load current (retrofit)
-- description（150）：copper foil electrodeposition — capacity margin over load current (legacy rectifier retrofit): 13,300 A at 6 V (100 kW single cabinet) for a 333 dm² l
-- h1：copper foil: capacity margin over load current (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-foil-1709-7736.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/qa/qa-anodizing-3822-7477.html
-- title（61）：6000 A 20 V high-frequency switching for profile anodising #4
-- description（124）：aluminium profile anodising: 6000 A 20 V high-frequency switching for profile anodising #4. 520 A at 18 V DC (10 kW cabinet)
-- h1：6000 A 20 V high-frequency switching for profile anodising #4
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-anodizing-3822-7477.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：896；图片：3
-
-## /news/qa/qa-ec-3911-6358.html
-- title（55）：100 A 24 V SCR phase-control for cathodic protection #2
-- description（150）：cathodic protection: 100 A 24 V SCR phase-control for cathodic protection #2. 250 A at 60 V DC (15 kW cabinet), sized at 0.5–2 mA/cm² protection curre
-- h1：100 A 24 V SCR phase-control for cathodic protection #2
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-ec-3911-6358.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：937；图片：3
-
-## /news/qa/qa-plating-2968-5993.html
-- title（56）：3000 A 20 V pulse for electropolishing: common questions
-- description（135）：electropolishing: 3000 A 20 V pulse for electropolishing: common questions. 57,100 A at 12 V DC (800 kW cabinet), sized at 15–40 A/dm².
-- h1：3000 A 20 V pulse for electropolishing: common questions
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2968-5993.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：896；图片：3
-
-## /news/qa/qa-plating-2253-4571.html
-- title（62）：50 A 60 V high-frequency switching for laboratory electrolysis
-- description（125）：laboratory electrolysis: 50 A 60 V high-frequency switching for laboratory electrolysis. 10,400 A at 12 V DC (150 kW cabinet)
-- h1：50 A 60 V high-frequency switching for laboratory electrolysis
-- canonical：https://zhengliu.nhpwr.com/en/news/qa/qa-plating-2253-4571.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：901；图片：3
 
 
 Source: https://zhengliu.nhpwr.com/en/  Generated: 2026-12-26

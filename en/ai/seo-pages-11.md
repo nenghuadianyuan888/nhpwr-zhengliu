@@ -1,5 +1,68 @@
 # Rectifier Power Supply — seo-pages (11/36)
 
+## /news/case/case-battery-5435-1441.html
+- title（47）：48 V 50 A modular rectifier for electrodialysis
+- description（108）：48 V 50 A modular rectifier for electrodialysis: process window, cable and busbar sizing, acceptance checks.
+- h1：48 V 50 A modular rectifier for electrodialysis
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5435-1441.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：887；图片：3
+
+## /news/case/case-battery-5892-1324.html
+- title（45）：72 V 300 A pulsed rectifier for photovoltaics
+- description（106）：72 V 300 A pulsed rectifier for photovoltaics: process window, cable and busbar sizing, acceptance checks.
+- h1：72 V 300 A pulsed rectifier for photovoltaics
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-5892-1324.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：895；图片：3
+
+## /news/case/case-battery-6499-3534.html
+- title（48）：110 V 30 A battery charger for battery formation
+- description（109）：110 V 30 A battery charger for battery formation: process window, cable and busbar sizing, acceptance checks.
+- h1：110 V 30 A battery charger for battery formation
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-6499-3534.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：860；图片：3
+
+## /news/case/case-battery-2576-7894.html
+- title（62）：800 A 110 V modular for machine excitation: throughput ramp-up
+- description（130）：motor and generator excitation: 800 A 110 V modular for machine excitation: throughput ramp-up. 310 A at 300 V DC (100 kW cabinet)
+- h1：800 A 110 V modular for machine excitation: throughput ramp-up
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-battery-2576-7894.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1096；图片：3
+
+## /news/case/case-cu-0014-6002.html
+- title（61）：Cu/Zn electrowinning: copper tankhouse, 9 MW ramp-up 12-pulse
+- description（150）：copper and zinc electrowinning a capacity ramp-up — copper tankhouse: 43,500 A at 200 V (1000 kW × 9 cabinets (9,000 kW in total)) for a 138 m² load a
+- h1：Cu/Zn electrowinning: copper tankhouse, 9 MW ramp-up 12-pulse
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0014-6002.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1090；图片：3
+
+## /news/case/case-alu-0845-241.html
+- title（56）：Al smelting: 400 kA large prebake 6-pulse(energy saving)
+- description（150）：aluminium smelting a single-tank addition — 400 kA large prebake cells (energy cost sensitive): 40,000 A at 900 V (1000 kW × 36 cabinets (36,000 kW in
+- h1：Al smelting: 400 kA large prebake 6-pulse(energy saving)
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-alu-0845-241.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1099；图片：3
+
+## /news/case/case-cu-0501-4162.html
+- title（55）：Cu/Zn electrowinning: precious-metal 6-pulse(24/7 duty)
+- description（150）：copper and zinc electrowinning a single-tank addition — precious-metal electrorefining (24 h continuous duty): 58,900 A at 200 V (1000 kW × 12 cabinet
+- h1：Cu/Zn electrowinning: precious-metal 6-pulse(24/7 duty)
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-cu-0501-4162.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1099；图片：3
+
 ## /news/case/case-anodizing-0563-1256.html
 - title（53）：anodising: colour anodising, 34 kW 6-pulse(24/7 duty)
 - description（150）：aluminium anodising an efficiency replacement — colour anodising (24 h continuous duty): 1,900 A at 18 V (30 kW single cabinet) for a 1281 dm² load at
@@ -200,7 +263,7 @@
 
 ## /news/case/page-52.html
 - title（43）：Application Cases - page 52 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 52, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 52, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 52
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-52.html
 - hreflang：en,x-default,zh-CN
@@ -423,6 +486,15 @@
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：908；图片：3
 
+## /news/case/case-ec-6964-9361.html
+- title（55）：electrocoagulation wastewater retrofitting old cabinets
+- description（150）：retrofitting old cabinets for savings for electrocoagulation wastewater at 3 m² and 24.34 A/dm² gives 30,000 A / 26.5 V / 795.0 kW, with parameter win
+- h1：electrocoagulation wastewater retrofitting old cabinets
+- canonical：https://zhengliu.nhpwr.com/en/news/case/case-ec-6964-9361.html
+- hreflang：en,x-default,zh-CN
+- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
+- 词数：1150；图片：3
+
 ## /news/case/case-ec-0084-125.html
 - title（55）：electrocoagulation: textile wastewater, 384 kW 12-pulse
 - description（150）：electrochemical water treatment a full-line retrofit — textile wastewater: 6,400 A at 60 V (500 kW single cabinet) for a 3208 dm² load at 20.0, with p
@@ -632,12 +704,12 @@
 
 ## /news/case/page-5.html
 - title（42）：Application Cases - page 5 - Nenghua Power
-- description（158）：Application Cases by industry, with parameter tables and acceptance criteria. Page 5, newest first. 2344 articles with parameter tables, worked examples and a
+- description（158）：Application Cases by industry, with parameter tables and acceptance criteria. Page 5, newest first. 2345 articles with parameter tables, worked examples and a
 - h1：Application Cases — page 5
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-5.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1673；图片：3
+- 词数：1681；图片：3
 
 ## /news/case/case-plating-0537-7669.html
 - title（59）：plating: fastener barrel plating, 110 kW 6-pulse(24/7 duty)
@@ -992,21 +1064,21 @@
 
 ## /news/case/page-28.html
 - title（43）：Application Cases - page 28 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 28, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 28, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 28
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-28.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1635；图片：3
+- 词数：1631；图片：3
 
 ## /news/case/page-45.html
 - title（43）：Application Cases - page 45 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 45, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 45, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 45
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-45.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2130；图片：3
+- 词数：2136；图片：3
 
 ## /news/case/case-battery-5359-7073.html
 - title（52）：380 V 500 A three-phase rectifier for heat treatment
@@ -1217,12 +1289,12 @@
 
 ## /news/case/page-24.html
 - title（43）：Application Cases - page 24 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 24, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 24, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 24
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-24.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1630；图片：3
+- 词数：1612；图片：3
 
 ## /news/case/case-plating-2193-2420.html
 - title（53）：2000 A 18 V IGBT water-cooled for plastics plating #4
@@ -2063,12 +2135,12 @@
 
 ## /news/case/page-18.html
 - title（43）：Application Cases - page 18 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 18, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 18, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 18
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-18.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1626；图片：3
+- 词数：1647；图片：3
 
 ## /news/case/case-alu-0006-4105.html
 - title（55）：Al smelting: 400 kA large prebake cells, 29 MW 12-pulse
@@ -2081,12 +2153,12 @@
 
 ## /news/case/page-39.html
 - title（43）：Application Cases - page 39 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 39, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 39, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 39
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-39.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2154；图片：3
+- 词数：2151；图片：3
 
 ## /news/case/case-battery-2541-7238.html
 - title（55）：500 A 200 V SCR phase-control for machine excitation #2
@@ -2126,7 +2198,7 @@
 
 ## /news/case/page-11.html
 - title（43）：Application Cases - page 11 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 11, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 11, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 11
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-11.html
 - hreflang：en,x-default,zh-CN
@@ -2252,12 +2324,12 @@
 
 ## /news/case/page-7.html
 - title（42）：Application Cases - page 7 - Nenghua Power
-- description（158）：Application Cases by industry, with parameter tables and acceptance criteria. Page 7, newest first. 2344 articles with parameter tables, worked examples and a
+- description（158）：Application Cases by industry, with parameter tables and acceptance criteria. Page 7, newest first. 2345 articles with parameter tables, worked examples and a
 - h1：Application Cases — page 7
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-7.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1559；图片：3
+- 词数：1561；图片：3
 
 ## /news/case/case-battery-6548-3710.html
 - title（48）：380 V 30 A battery charger for electric vehicles
@@ -2414,21 +2486,21 @@
 
 ## /news/case/page-40.html
 - title（43）：Application Cases - page 40 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 40, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 40, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 40
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-40.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2143；图片：3
+- 词数：2146；图片：3
 
 ## /news/case/page-21.html
 - title（43）：Application Cases - page 21 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 21, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 21, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 21
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-21.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1610；图片：3
+- 词数：1616；图片：3
 
 ## /news/case/case-cu-0494-9843.html
 - title（61）：Cu/Zn electrowinning: copper tankhouse, 9 12-pulse(24/7 duty)
@@ -3143,12 +3215,12 @@
 
 ## /news/case/page-10.html
 - title（43）：Application Cases - page 10 - Nenghua Power
-- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 10, newest first. 2344 articles with parameter tables, worked examples and
+- description（157）：Application Cases by industry, with parameter tables and acceptance criteria. Page 10, newest first. 2345 articles with parameter tables, worked examples and
 - h1：Application Cases — page 10
 - canonical：https://zhengliu.nhpwr.com/en/news/case/page-10.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1583；图片：3
+- 词数：1585；图片：3
 
 ## /news/case/case-battery-3419-200.html
 - title（61）：100 A 220 V high-frequency switching for station DC panels #2
@@ -3476,12 +3548,12 @@
 
 ## /news/maint/page-4.html
 - title（44）：Fault & Maintenance - page 4 - Nenghua Power
-- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 4, newest first. 408 articles with parameter tables, worked examples and
+- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 4, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 4
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-4.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1851；图片：3
+- 词数：1838；图片：3
 
 ## /news/maint/maint-chlor-1077-9016.html
 - title（56）：chlor-alkali: current display disagrees with measurement
@@ -3539,12 +3611,12 @@
 
 ## /news/maint/page-6.html
 - title（44）：Fault & Maintenance - page 6 - Nenghua Power
-- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 6, newest first. 408 articles with parameter tables, worked examples and
+- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 6, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 6
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-6.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：2118；图片：3
+- 词数：2134；图片：3
 
 ## /news/maint/maint-plating-1182-9177.html
 - title（61）：plating: fan noise and dust build-up - Rectifier Power Supply
@@ -3827,12 +3899,12 @@
 
 ## /news/maint/
 - title（35）：Fault & Maintenance - Nenghua Power
-- description（156）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. 408 articles with parameter tables, worked examples and acceptance criteria.
+- description（156）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. 410 articles with parameter tables, worked examples and acceptance criteria.
 - h1：Fault & Maintenance
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1857；图片：3
+- 词数：1852；图片：3
 
 ## /news/maint/maint-foil-1387-1368.html
 - title（59）：copper foil: poor current sharing between parallel cabinets
@@ -4151,12 +4223,12 @@
 
 ## /news/maint/page-3.html
 - title（44）：Fault & Maintenance - page 3 - Nenghua Power
-- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 3, newest first. 408 articles with parameter tables, worked examples and
+- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 3, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 3
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-3.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1798；图片：3
+- 词数：1799；图片：3
 
 ## /news/maint/maint-ec-3895-1200.html
 - title（58）：50 A 50 V modular for cathodic protection: fault checklist
@@ -4286,12 +4358,12 @@
 
 ## /news/maint/page-2.html
 - title（44）：Fault & Maintenance - page 2 - Nenghua Power
-- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 2, newest first. 408 articles with parameter tables, worked examples and
+- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 2, newest first. 410 articles with parameter tables, worked examples and
 - h1：Fault & Maintenance — page 2
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/page-2.html
 - hreflang：en,x-default,zh-CN
 - schema：BreadcrumbList, ListItem
-- 词数：1894；图片：3
+- 词数：1898；图片：3
 
 ## /news/maint/maint-plating-3063-9492.html
 - title（51）：600 A 24 V IGBT water-cooled for metal stripping #2
@@ -4424,78 +4496,6 @@
 - description（150）：PCB copper plating — fan noise and dust build-up: 700 A at 18 V (15 kW single cabinet) for a 199 dm² load at 3.5, with process window, settings and ac
 - h1：PCB plating: fan noise and dust build-up
 - canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-pcb-1227-9177.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：938；图片：3
-
-## /news/maint/maint-alu-1802-4681.html
-- title（54）：Al smelting: output current will not rise (multi-tank)
-- description（150）：aluminium smelting — output current will not rise (multi-tank parallel line): 32,000 A at 900 V (1000 kW × 29 cabinets (29,000 kW in total)) for a 4 m
-- h1：Al smelting: output current will not rise (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-alu-1802-4681.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/maint/maint-ec-1297-1368.html
-- title（57）：electrocoagulation: poor current sharing between parallel
-- description（150）：electrochemical water treatment — poor current sharing between parallel cabinets: 2,600 A at 60 V (200 kW single cabinet) for a 1289 dm² load at 20.0,
-- h1：electrocoagulation: poor current sharing between parallel
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-ec-1297-1368.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：924；图片：3
-
-## /news/maint/page-8.html
-- title（44）：Fault & Maintenance - page 8 - Nenghua Power
-- description（157）：Fault & Maintenance by industry, with parameter tables and acceptance criteria. Page 8, newest first. 408 articles with parameter tables, worked examples and
-- h1：Fault & Maintenance — page 8
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/page-8.html
-- hreflang：en,x-default,zh-CN
-- schema：BreadcrumbList, ListItem
-- 词数：2316；图片：3
-
-## /news/maint/maint-foil-3214-6764.html
-- title（54）：500 A 15 V SCR phase-control for electroforming: fault
-- description（137）：electroforming: 500 A 15 V SCR phase-control for electroforming: fault checklist. 3,000 A at 6 V DC (20 kW cabinet), sized at 2–10 A/dm².
-- h1：500 A 15 V SCR phase-control for electroforming: fault
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-3214-6764.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：911；图片：3
-
-## /news/maint/maint-cu-1850-1281.html
-- title（59）：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
-- description（150）：copper and zinc electrowinning — cabinet over-temperature or high water temperature (multi-tank parallel line): 59,800 A at 200 V (1000 kW × 12 cabine
-- h1：Cu/Zn electrowinning: cabinet over-temperature (multi-tank)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-cu-1850-1281.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：945；图片：3
-
-## /news/maint/maint-h2-1127-340.html
-- title（58）：H2 electrolysis: reversing faults and shoot-through alarms
-- description（150）：water electrolysis for hydrogen — reversing faults and shoot-through alarms: 12,000 A at 300 V (1000 kW × 4 cabinets (4,000 kW in total)) for a 2 m² l
-- h1：H2 electrolysis: reversing faults and shoot-through alarms
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-h2-1127-340.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：931；图片：3
-
-## /news/maint/maint-chlor-1057-7257.html
-- title（47）：chlor-alkali: low DC voltage with rising ripple
-- description（150）：chlor-alkali electrolysis — low DC voltage with rising ripple: 13,500 A at 400 V (1000 kW × 6 cabinets (6,000 kW in total)) for a 3 m² load at 4.5, wi
-- h1：chlor-alkali: low DC voltage with rising ripple
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-chlor-1057-7257.html
-- hreflang：en,x-default,zh-CN
-- schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
-- 词数：908；图片：3
-
-## /news/maint/maint-foil-1786-451.html
-- title（49）：copper foil: current display disagrees (retrofit)
-- description（150）：copper foil electrodeposition — current display disagrees with measurement (legacy rectifier retrofit): 7,300 A at 6 V (50 kW single cabinet) for a 18
-- h1：copper foil: current display disagrees (retrofit)
-- canonical：https://zhengliu.nhpwr.com/en/news/maint/maint-foil-1786-451.html
 - hreflang：en,x-default,zh-CN
 - schema：Answer, Article, BreadcrumbList, FAQPage, ListItem, Organization, Question
 - 词数：938；图片：3
